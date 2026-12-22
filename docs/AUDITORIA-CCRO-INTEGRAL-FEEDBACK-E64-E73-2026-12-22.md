@@ -173,3 +173,28 @@ Nenhum item recebe cycle_executed=true apenas por estar no manifesto, por existi
 - Artifact: 17581158675; SHA-256: f9823761a2281c9f5b40227d97cc02d55807e8d89af454d5979eb5ab99b42f28.
 
 A validação demonstra a consistência do motor, do contrato de evidência e do manifesto; não constitui prova de compreensão ou metabolização semântica dos alvos.
+
+
+## 12. Revisão do próprio escopo — novos alvos obrigatórios
+
+A comparação do conteúdo do feedback com o manifesto revelou que a fila de 284 alvos ainda omitira identidades próprias para:
+- os eventos E64–E71 e E73;
+- os conflitos COUNT-003, COUNT-004, COUNT-005 e TRIDEVI-002;
+- cada um dos 19 findings do preflight RG-109.
+
+Esses eventos/conflitos/findings não podem existir apenas como texto explicativo ou como regra alternativa derivada. São alvos distintos que precisam ser investigados pelo CC, metabolizados pela RO e devolvidos ao horizonte.
+
+O inventário de fontes é parcial e conhecido. Não foi criado E72: não há evidência fornecida de um evento com esse identificador.
+
+O novo manifesto substitui o escopo planejado anterior de 284 por **316 registros individuais**, ainda pendentes:
+- 297 alvos-base;
+- 19 regras alternativas;
+- 31 categorias;
+- 144 registros RG;
+- 9 eventos novos: E64–E71 e E73;
+- quatro alvos de conflito;
+- 19 alvos de finding.
+
+O manifesto está em data/horizon-cycle.v1.json e a ampliação é gerada pelo engine para reproduzir os mesmos IDs/tipos. O ciclo anterior de 284 permanece como histórico e não é apagado.
+
+Estado: REAL documental e estrutural; execução semântica de cada alvo continua PENDENTE. Todos os 316 permanecem cycle_executed=false.

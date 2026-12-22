@@ -140,7 +140,16 @@ def route_for_finding(item_id: str, finding: dict[str, Any]) -> dict[str, Any]:
         action=["Solicitar consentimento e delimitação do escopo.","Não executar ações não autorizadas.","Retomar quando consentimento válido estiver registrado."]
     else:
         action=["Diagnosticar a causa do finding.","Reutilizar, melhorar ou fundir capacidade antes de criar.","Persistir rota alternativa e reaplicar o escopo global."]
-    return {"route_id":route_id,"governed_by":["RG-127","RG-128","RG-129"],
+    alt_rule_id=f"RGA-{clean(item_id)}-{clean(code)}"
+    rule_card={"id":alt_rule_id,"type":"ALTERNATIVE_RECOVERY_RULE",
+               "name":f"Regra alternativa para {item_id}: {code}",
+               "formulation":"Quando este finding ocorrer, executar a seguinte rota alternativa: "+" ".join(action),
+               "origin_finding":finding,"target_item":item_id,
+               "governed_by":["RG-127","RG-128","RG-129"],
+               "not_equivalent_to_missing_historical_source":True,
+               "status":"PROPOSTA_DERIVADA_PERSISTIDA","cycle_executed":False}
+    return {"route_id":route_id,"alternative_rule_id":alt_rule_id,"rule_card":rule_card,
+            "governed_by":["RG-127","RG-128","RG-129"],
             "source_finding":finding,"target_item":item_id,
             "principle":"Bloqueio como sinal de transmutação, nunca como resultado terminal.",
             "alternative_action":action,
@@ -225,8 +234,10 @@ def cycle(item_id: str, tocha_path: Path, rules_path: Path, config_path: Path,
         route=route_for_finding(item_id,finding)
         if route["route_id"] not in existing:
             write_json_atomic(runtime_dir/"recovery_routes"/(route["route_id"]+".json"),route)
+            write_json_atomic(runtime_dir/"recovery_rules"/(route["alternative_rule_id"]+".json"),route["rule_card"])
             append_jsonl(event_path,{"event_type":"ALTERNATIVE_ROUTE_PERSISTED","cycle_id":cycle_id,
-                                     "route_id":route["route_id"],"finding":finding,"timestamp":now()})
+                                     "route_id":route["route_id"],"alternative_rule_id":route["alternative_rule_id"],
+                                     "finding":finding,"timestamp":now()})
         routes.append(route)
 
     reapply_id="REAPPLY-"+cycle_id
@@ -253,6 +264,7 @@ def cycle(item_id: str, tocha_path: Path, rules_path: Path, config_path: Path,
         "status":NONTERMINAL_RECOVERY,"detection_state":"FINDINGS_DETECTED",
         "finding_count":len(findings),"findings":findings,
         "alternative_routes_created":[r["route_id"] for r in routes],
+        "alternative_rules_created":[r["alternative_rule_id"] for r in routes],
         "alternative_routes_state":"ACTIVE",
         "self_application":"rotas aplicadas aos registros de findings; aplicação semântica aos alvos aguarda entradas/evidências",
         "global_reapplication_id":reapply_id,"global_reapplication_target_count":len(targets),

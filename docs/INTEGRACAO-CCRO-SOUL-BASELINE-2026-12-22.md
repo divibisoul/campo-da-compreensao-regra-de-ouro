@@ -121,9 +121,14 @@ Os achados FUS-002 a FUS-008 pertencem à fronteira RGO/identidade/execução e 
 
 | FUS-014 | O workflow CI continha sequências literais de escape no bloco YAML de artefatos; as execuções 97 e 98 falharam antes da criação de jobs. | CORRIGIDO E VALIDADO NO CI #103 | A formatação foi corrigida; o workflow executou os 33 testes e a composição de 434 alvos sem executar semanticamente nenhum alvo. |
 
+
+| FUS-015 | A entrada Mesh N07 verifica HMAC com segredo compartilhado; o campo `source` do envelope continua sendo uma declaração do remetente e `Engine.Submit` usa essa declaração como chave de rate limit. Não foi encontrada autorização por origem/capability nesse caminho. | BLOQUEADOR DE AUTORIDADE; NÃO CORRIGIDO | Não ativar capability CC–RO até vincular identidade única, origem, destino, capability e delegação a um verificador confiável. |
+| FUS-016 | N02/N05 permitem e emitem `kind=event`; o normalizador HTTP N07 mapeia request/response/error, mas não event, embora o contrato Mesh liste EVENT. | INCOMPATIBILIDADE DE PROTOCOLO; NÃO CORRIGIDA | Corrigir a normalização e adicionar teste de entrada real para EVENT, preservando a semântica do envelope. |
+| FUS-017 | Os helpers N02/N05 enviam `rgo.finding.ingest` com o finding no payload; N07 registra `rgo.ingest@1.0.0`, exige `metadata.rgo_envelope_json` e não inclui `rgo.*` no mapeamento de payload estruturado. | INCOMPATIBILIDADE DE CONTRATO; NÃO CORRIGIDA | Criar alias explícito, conversão estruturada e teste E2E; manter RGO separado de registros semânticos CC–RO. |
+
 ## 7. Manifesto de escopo
 
-O arquivo `data/soul-federation-targets.v1.json` registra **70 alvos SOUL** identificados por fonte. Ele é aditivo ao horizonte CC–RO 002, não o substitui. O manifesto contém também alvos separados para a identidade temporal do CC e da RO e para reconciliar as formulações de origem sem apagar a diretriz conceitual atual.
+O arquivo `data/soul-federation-targets.v1.json` registra **73 alvos SOUL** identificados por fonte. Ele é aditivo ao horizonte CC–RO 002, não o substitui. O manifesto contém também alvos separados para a identidade temporal do CC e da RO e para reconciliar as formulações de origem sem apagar a diretriz conceitual atual.
 
 O manifesto inclui:
 
@@ -177,8 +182,8 @@ Já foram adicionados, de forma aditiva:
 - exigência de verificador de autoridade injetado: o validador não considera campos declarativos suficientes para provar identidade/autorização;
 - testes para composição, colisão, fonte desconhecida, preservação de proveniência, paridade de versão, consistência dos eixos temporais/3D e fronteira de escalada RGO.
 
-A versão importável do pacote foi alinhada a 0.6.0 na branch. A validação dos eixos temporais e 3D foi compatibilizada com a estrutura real da fila. **Validação CI:** execução pull_request #103 (`51190088225`) concluída com sucesso: 33 testes, horizonte anterior com 364 alvos e horizonte federado com 434 alvos (70 externos, 29 fontes). A fila permaneceu com `cycle_executed=false`; isso não é execução semântica.
+A versão importável do pacote foi alinhada a 0.6.0 na branch. A validação dos eixos temporais e 3D foi compatibilizada com a estrutura real da fila. **Validação CI anterior:** pull_request #103 (`51190088225`) concluiu 33 testes, preservou o horizonte de 364 e compôs 434 alvos (70 externos, 28 fontes naquele snapshot). Depois dessa execução, o inventário foi ampliado para 73 alvos/36 fontes e o workflow foi atualizado para exigir 437 alvos; essa expansão aguarda nova execução CI. Em ambos os casos, a fila mantém `cycle_executed=false`; isso não é execução semântica.
 
 ## 11. Limite desta versão
 
-Esta versão implementa apenas a entrada aditiva de escopo externo e sua preservação de proveniência. Não implementa ainda o adaptador/runtime CC–RO ↔ N07, não conecta um verificador de autoridade de produção, não altera os runtimes N01–N07/SARA, não executa os 364 alvos anteriores nem os 70 novos alvos, não corrige ainda as fronteiras RGO/HortaCore e não comprova operação em produção.
+Esta versão implementa apenas a entrada aditiva de escopo externo e sua preservação de proveniência. Não implementa ainda o adaptador/runtime CC–RO ↔ N07, não conecta um verificador de autoridade de produção, não altera os runtimes N01–N07/SARA, não executa os 364 alvos anteriores nem os 73 novos alvos, não corrige ainda as fronteiras RGO/HortaCore e não comprova operação em produção.

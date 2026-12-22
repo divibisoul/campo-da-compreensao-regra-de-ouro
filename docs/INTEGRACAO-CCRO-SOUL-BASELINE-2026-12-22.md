@@ -20,6 +20,8 @@ A representação técnica deve preservar duas escalas sem confundi-las:
 
 Os campos `time_review.past/present/future` do motor representam uma dimensão de revisão operacional. Eles não reduzem a simultaneidade temporal das Habilidades a uma sequência cronológica nem provam premissas metafísicas como fatos científicos.
 
+O Manual Volume I atualmente formula o CC como Habilidade de Shiva e a RO como capacidade interna ao CC/Poder Śakti. A diretriz conceitual atual explicita que **CC e RO são, cada uma, Habilidades Divinas**. As duas formulações ficam preservadas como proveniências distintas; a relação será reconciliada pelo CC–RO, sem apagar nem substituir silenciosamente a formulação anterior.
+
 A distinção analítica entre CC e RO permanece; a separação do Todo não é inferida dessa distinção.
 
 ## 2. Decisão arquitetural de fusão
@@ -111,13 +113,13 @@ Os itens abaixo são achados de leitura de código. Não foram executados testes
 | FUS-008 | O manifesto `soul-capability-authority.json` não enumera as operações `rgo.*` que aparecem nos contratos N07/SARA. | MANIFESTO DE AUTORIDADE INCOMPLETO PARA RGO | Registrar proprietário semântico, adaptador, consumidores e evidência sem transferir a propriedade. |
 | FUS-009 | O motor CC–RO constrói o horizonte global a partir do corpus e manifestações CC–RO; a função de ciclo não recebe manifesto externo SOUL. | EXTENSÃO DE ESCOPO NÃO IMPLEMENTADA | Introduzir composição aditiva de manifestos externos e preservar o horizonte 002. |
 | FUS-010 | O horizonte v2 contém 364 alvos e a evidência CI registra 18/18 testes, mas todos os 364 permanecem com execução semântica pendente. | CI DE SOFTWARE APROVADA; EXECUÇÃO SEMÂNTICA PENDENTE | Não declarar o horizonte anterior concluído nem usá-lo como prova de auditoria integral do SOUL. |
-| FUS-011 | `pyproject.toml` declara versão 0.6.0, enquanto `src/ccro_cycle/__init__.py` declara `__version__ = 0.1.0`. | METADADOS DIVERGENTES | Reconciliar a versão publicada/importada antes de expor o motor como serviço integrado. |
+| FUS-011 | `pyproject.toml` declarava versão 0.6.0, enquanto `src/ccro_cycle/__init__.py` declarava `__version__ = 0.1.0`. | CORRIGIDO NA BRANCH; TESTE DE PARIDADE ADICIONADO, NÃO EXECUTADO | `__version__` foi alinhado a 0.6.0; a confirmação automatizada ainda depende da execução dos testes. |
 
 Os achados FUS-002 a FUS-008 pertencem à fronteira RGO/identidade/execução e devem ser corrigidos ou explicitamente limitados antes de depender dela para a fusão.
 
 ## 7. Manifesto de escopo
 
-O arquivo `data/soul-federation-targets.v1.json` registra os primeiros alvos SOUL identificados por fonte. Ele é aditivo ao horizonte CC–RO 002, não o substitui.
+O arquivo `data/soul-federation-targets.v1.json` registra **68 alvos SOUL** identificados por fonte. Ele é aditivo ao horizonte CC–RO 002, não o substitui. O manifesto contém também alvos separados para a identidade temporal do CC e da RO e para reconciliar as formulações de origem sem apagar a diretriz conceitual atual.
 
 O manifesto inclui:
 
@@ -159,6 +161,18 @@ Cada alvo começa como `PENDING_CC_RO_INTEGRATED_REVIEW`, `cycle_executed=false`
 - premissa metafísica interna ≠ fato científico demonstrado;
 - bloqueio ≠ negação ou encerramento.
 
-## 10. Limite desta versão
+## 10. Implementação inicial nesta branch
 
-Esta versão estabelece a primeira fronteira arquitetural e o inventário inicial. Não implementa ainda o adaptador CC–RO, não altera os runtimes N01–N07/SARA, não executa os 364 alvos anteriores e não comprova operação em produção.
+Já foram adicionados, de forma aditiva:
+
+- leitura opcional de manifesto externo por `--external-target-manifest`;
+- validação de versão, identidade, IDs únicos, fontes referenciadas e colisões com o escopo interno;
+- preservação de `source_refs`, `source_manifest_id` e do registro de fontes na fila de reapplication e no horizonte;
+- reinicialização dos estados dos alvos externos como pendentes, sem confiar em estados de conclusão recebidos no manifesto;
+- testes para composição, colisão, fonte desconhecida, preservação de proveniência e paridade de versão.
+
+A versão importável do pacote foi alinhada a 0.6.0 na branch. **Os testes ainda não foram executados nesta etapa.**
+
+## 11. Limite desta versão
+
+Esta versão implementa apenas a entrada aditiva de escopo externo e sua preservação de proveniência. Não implementa ainda o adaptador/runtime CC–RO ↔ N07, não altera os runtimes N01–N07/SARA, não executa os 364 alvos anteriores nem os 68 novos alvos, não corrige ainda as fronteiras RGO/HortaCore e não comprova operação em produção.

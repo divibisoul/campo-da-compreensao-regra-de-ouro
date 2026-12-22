@@ -122,8 +122,8 @@ Os achados FUS-002 a FUS-008 pertencem à fronteira RGO/identidade/execução e 
 | FUS-014 | O workflow CI continha sequências literais de escape no bloco YAML de artefatos; as execuções 97 e 98 falharam antes da criação de jobs. | CORRIGIDO E VALIDADO NO CI #103 | A formatação foi corrigida; o workflow #110 executou os 33 testes e compôs 437 alvos sem executar semanticamente nenhum alvo. |
 
 
-| FUS-015 | A entrada Mesh N07 verifica HMAC com segredo compartilhado; o campo `source` do envelope continua sendo uma declaração do remetente e `Engine.Submit` usa essa declaração como chave de rate limit. Não foi encontrada autorização por origem/capability nesse caminho. | BLOQUEADOR DE AUTORIDADE; NÃO CORRIGIDO | Não ativar capability CC–RO até vincular identidade única, origem, destino, capability e delegação a um verificador confiável. |
-| FUS-016 | N02/N05 permitem e emitem `kind=event`; o normalizador HTTP N07 mapeava request/response/error, mas não event, embora o contrato Mesh liste EVENT. | CORRIGIDO EM PR DRAFT #168; CI #870 PASSOU; NÃO MERGIDO | N07 normaliza EVENT e preserva `mesh_kind`; teste de entrada HTTP real passou. |
+| FUS-015 | A entrada Mesh N07 usava HMAC compartilhado e `Engine.Submit` confiava no `source` declarado. | PARCIALMENTE CORRIGIDO EM PR DRAFT #168; CI #923 PASSOU; NÃO MERGIDO/NÃO OPERACIONAL | Para `rgo.*` e `ccro.*`, a branch exige chave HMAC exclusiva por peer, allowlist de destino/capability e atestação N07 assinada; bloqueia bypass direto e fallback genérico. Ainda faltam chaves de produção, atualização dos remetentes N02/N05, migração das demais capabilities e verificador CC–RO confiável. |
+| FUS-016 | N02/N05 permitem e emitem `kind=event`; o normalizador HTTP N07 mapeava request/response/error, mas não event, embora o contrato Mesh liste EVENT. | CORRIGIDO EM PR DRAFT #168; CI #870 E #923 PASSARAM; NÃO MERGIDO | N07 normaliza EVENT e preserva `mesh_kind`; teste de entrada HTTP real passou. |
 | FUS-017 | Os helpers N02/N05 enviam `rgo.finding.ingest` com o finding no payload; N07 registrava apenas `rgo.ingest@1.0.0`, exigia `metadata.rgo_envelope_json` e não incluía `rgo.*` no mapeamento estruturado. | CORRIGIDO EM PR DRAFT #168; CI #870 PASSOU; NÃO MERGIDO | N07 cria o alias legado, serializa o payload estruturado e mantém SARA como proprietária semântica; testes e verificador de autoridade passaram. |
 
 ## 7. Manifesto de escopo
@@ -182,13 +182,15 @@ Já foram adicionados, de forma aditiva:
 - exigência de verificador de autoridade injetado: o validador não considera campos declarativos suficientes para provar identidade/autorização;
 - testes para composição, colisão, fonte desconhecida, preservação de proveniência, paridade de versão, consistência dos eixos temporais/3D e fronteira de escalada RGO.
 
-A versão importável do pacote foi alinhada a 0.6.0 na branch. A validação dos eixos temporais e 3D foi compatibilizada com a estrutura real da fila. **Validação CI atual:** pull_request #114 (`51192492251`) concluiu **33 testes** com sucesso, preservou o horizonte CC–RO 002 com 364 alvos e compôs o horizonte federado com **437 alvos** (73 externos, 43 fontes). A fila mantém `cycle_executed=false`; isso valida a composição e a proveniência, não a execução semântica dos alvos.
+A versão importável do pacote foi alinhada a 0.6.0 na branch. A validação dos eixos temporais e 3D foi compatibilizada com a estrutura real da fila. **Validação CI atual:** pull_request #124 (`51195772229`) concluiu **33 testes** com sucesso, preservou o horizonte CC–RO 002 com 364 alvos e compôs o horizonte federado com **437 alvos** (73 externos, 59 fontes). A fila mantém `cycle_executed=false`; isso valida a composição e a proveniência, não a execução semântica dos alvos.
 
 ### Validação cruzada N07
 
-A PR draft [#168](https://github.com/divibisoul/Orquestrador-/pull/168) passou no CI #870: `go test ./rgo ./mesh ./orchestrator -count=1`, `gofmt` e verificação de autoridade (87 capabilities canônicas, 80 evidências, zero falhas). FUS-016 e FUS-017 estão implementados nessa branch, mas ainda não foram mesclados. FUS-015 — identidade única e autorização por origem/capability — permanece bloqueador.
+A PR draft [#168](https://github.com/divibisoul/Orquestrador-/pull/168) passou no CI #923: `go test ./protocol ./rgo ./mesh ./orchestrator -count=1`, `gofmt` e verificação de autoridade (87 capabilities canônicas, 80 evidências, zero falhas). Os testes cobrem HMAC exclusivo por peer, allowlist de destino/capability, atestação N07 assinada, rejeição de bypass direto ao Engine e bloqueio de fallback/delegação sensível. FUS-015 foi parcialmente corrigido para `rgo.*`/`ccro.*`; FUS-016 e FUS-017 também passaram. A PR continua draft e não foi mesclada.
 
-O manifesto desta branch registra 73 alvos e 43 fontes; o CI CC–RO #114 validou exatamente essa versão.
+Ainda não há chaves de produção observadas; N02/N05 não foram atualizados para assinar com chaves exclusivas; as demais capabilities Mesh continuam no modelo legado; e o `CCROReviewRecord` não está ligado a um verificador confiável do serviço CC–RO. Logo, o código está testado, mas a federação não está operacional.
+
+O manifesto desta branch registra 73 alvos e 59 fontes; o CI CC–RO #124 validou exatamente essa versão.
 
 ## 11. Limite desta versão
 

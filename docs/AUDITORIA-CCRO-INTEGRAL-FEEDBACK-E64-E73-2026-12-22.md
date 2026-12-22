@@ -157,3 +157,19 @@ PROJETADO/ENFILEIRADO: fila de 284 registros individuais sob um único horizonte
 PENDENTE: execução semântica CC–RO de cada item; evidência própria por item; fechamento dos conflitos; recuperação das fontes canônicas ausentes; comprovação do nivelamento integral.
 
 Nenhum item recebe cycle_executed=true apenas por estar no manifesto, por existir no repositório ou por um teste unitário passar.
+
+
+## 11. Validação estrutural v0.5.0 — CI posterior à auditoria
+
+- Run: 51141376760
+- Job: 157937704781
+- Commit validado: e30edb26894c128632844948525ef726df45e78c
+- Resultado: success
+- Testes: 18/18 aprovados, incluindo o caso de conclusão do horizonte completo e o caso de horizonte ainda pendente.
+- O motor produziu 284 registros únicos em 29 categorias.
+- A comparação automatizada confirmou igualdade entre os IDs e tipos da fila recriada e o manifesto persistido.
+- O preflight RG-109 continua com 19 findings e 19 rotas alternativas.
+- O estado de execução semântica permanece falso; nenhum dos 284 alvos foi declarado executado.
+- Artifact: 17581158675; SHA-256: f9823761a2281c9f5b40227d97cc02d55807e8d89af454d5979eb5ab99b42f28.
+
+A validação demonstra a consistência do motor, do contrato de evidência e do manifesto; não constitui prova de compreensão ou metabolização semântica dos alvos.

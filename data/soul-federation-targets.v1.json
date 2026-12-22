@@ -2748,7 +2748,8 @@
       "external_source_count": 59,
       "combined_reapplication_target_count": 437,
       "semantic_execution": false,
-      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51195772229"
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51195772229",
+      "artifact_id": 17605326604
     }
   ],
   "cross_repo_validation_runs": [

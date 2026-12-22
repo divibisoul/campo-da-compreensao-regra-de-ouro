@@ -313,6 +313,11 @@
       "id": "E111",
       "summary": "The first v5 candidate duplicated newly added RG/source/error/conflict targets by listing them both in primary registries and additional_horizon_targets, inflating the global reapplication target count to 472.",
       "resolution": "Removed the eleven duplicate entries from additional_horizon_targets; retained only the two unique additional targets JEV and DIVINE-ABILITIES; added E111 to the event ledger; expected counts are 441 global targets and 461 full horizon targets, pending CI retest."
+    },
+    {
+      "id": "E112",
+      "summary": "SOURCE-SOUL-JEV existed in source_registry and in the ten-repository inventory but had no matching source_reference target in horizon v5, causing a one-target discrepancy between global reapplication and durable horizon.",
+      "resolution": "Added SOURCE-SOUL-JEV to horizon v5 as source_reference and E112 as error_event; expected global target count 443 and durable horizon target count 463, pending CI retest."
     }
   ],
   "execution_state": {
@@ -324,19 +329,19 @@
     "semantic_cc_ro_reapplication": "PENDING",
     "no_merge_or_deploy": true,
     "horizon_id": "HORIZON-CCRO-2026-12-22-005",
-    "horizon_target_count": 461,
+    "horizon_target_count": 463,
     "horizon_category_count": 44,
-    "current_branch_ci": "PENDING_AFTER_E111_RECONCILIATION_AND_CURRENT_HEAD",
+    "current_branch_ci": "PENDING_AFTER_E112_AND_CURRENT_HEAD",
     "previous_ci": {
       "run_id": 51197237585,
       "head_sha": "f2cb4dc4129fa66d9266e7255eb0cf8ffc16778d",
       "target_count": 447,
       "semantic_execution": false
     },
-    "global_reapplication_target_count": 441,
+    "global_reapplication_target_count": 443,
     "rule_records": 165,
-    "horizon_error_event_count": 48,
-    "horizon_error_event_target_count": 53
+    "horizon_error_event_count": 49,
+    "horizon_error_event_target_count": 54
   },
   "limitations": [
     "This is a repository/source audit of identified primary files, not proof that all submodules, branches, or runtime environments were exhaustively tested.",
@@ -346,6 +351,7 @@
     "N07 candidate PR #166 is not main; no staging or production publish was executed.",
     "JEV is counted as an existing repository for audit completeness but remains excluded from active nucleus/peer topology.",
     "Incoming source identifiers E99/E100 collide with prior repository findings; the source identifiers are preserved and the new collision findings are E108/E109.",
-    "E111 records a self-introduced duplicate-target defect in the first v5 candidate; the corrective data edits are persisted but require a fresh CI run."
+    "E111 records a self-introduced duplicate-target defect in the first v5 candidate; the corrective data edits are persisted but require a fresh CI run.",
+    "E112 records and repairs the missing JEV source_reference target; CI must validate the reconciled 443/463 counts."
   ]
 }

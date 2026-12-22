@@ -52,3 +52,17 @@ O que passou foi o mecanismo de transmutação de bloqueios, persistência de ro
 - Conflito TRIDEVI-002 registrado: relação entre Parvati, Vishnu/preservação e Lakshmi permanece aberta; nenhuma associação foi reescrita por inferência.
 - Engine v0.4.0 está sob validação CI; até a aprovação, o estado aprovado anterior permanece v0.3.0.
 - Nenhum ciclo semântico individual adicional foi declarado executado.
+
+## Validação CI do Volume I / Engine v0.4.0 — APROVADA
+- Workflow: [#51136339592 — success](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51136339592).
+- Commit validado: `60274b962876a7a05caee0673e61af71334c8c05`.
+- Pacote instalado: `ccro-cycle-engine 0.4.0`.
+- Testes: 12/12 aprovados.
+- Preflight RG-109: 19 findings, 19 rotas alternativas, 19 cartões RGA.
+- Ciclo: `CYC-07856d1e7c5d427995d1d19d505af855`.
+- Reaplicação: `REAPPLY-CYC-07856d1e7c5d427995d1d19d505af855`.
+- Alvos globais: 270.
+- Estado: `TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE`.
+- `cycle_executed=false`; fila `ENQUEUED_NOT_EXECUTED`.
+- Artefato: ID `17579781825`, SHA-256 `804900e203ba2e0f1c10a100019c3a1510bc62b9ffa9d61038e22ba6be58476c`, expira em 2027-03-22.
+- A validação confirma detecção, rotas, persistência, enfileiramento e integridade dos testes. Não confirma a execução semântica dos 270 alvos.

@@ -1,9 +1,9 @@
 {
-  "record_id": "RULE-CORPUS-2026-12-22-v2",
-  "source_state": "PARCIAL_DECLARADA_COM_ROTAS_ALTERNATIVAS",
+  "record_id": "RULE-CORPUS-2026-12-22-v3",
+  "source_state": "PARCIAL_DECLARADA_COM_ROTAS_ALTERNATIVAS_E_HORIZONTE_INTEGRAL",
   "reported_count_latest": 134,
-  "computed_count": 135,
-  "computed_range": "RG-00..RG-134 inclusive",
+  "computed_count": 144,
+  "computed_range": "RG-00..RG-147 (148 posições possíveis; 144 registros RG; RG-135..RG-138 referidos, mas ainda não cadastrados)",
   "missing_canonical_formulations": [
     "RG-31",
     "RG-32",
@@ -1185,6 +1185,107 @@
         "RG-127",
         "RG-129"
       ]
+    },
+    {
+      "id": "RG-139",
+      "summary": "Reconciliar contagens por conjunto real, intervalo inclusivo, lacunas, duplicatas e formulações ausentes.",
+      "formulation": "Toda contagem de identificadores deve ser recalculada sobre o conjunto efetivamente registrado, distinguindo: intervalo inclusivo, quantidade de IDs presentes, duplicatas, lacunas de IDs, formulações históricas ausentes e referências ainda não registradas. A declaração da fonte permanece preservada como claim; divergências são registradas, nunca corrigidas silenciosamente.",
+      "source_formulation": "Verificação aritmética de contagens: toda contagem declarada (N) deve ser conferida contra o intervalo real (RG-00..RG-(N-1) = N itens). Divergência registrada, não corrigida silenciosamente.",
+      "source": "feedback_do_usuario_E64_2026-12-22",
+      "specification_state": "FORMULACAO_AUDITADA",
+      "review_status": "APROVADA_PARA_REGISTRO_DOCUMENTAL",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-140",
+      "summary": "Atribuição multidimensional de manifestações sem reduzir relações plurais a uma única identidade.",
+      "formulation": "Toda atribuição de divindade, Deusa, Avatar, manifestação, coluna ou princípio deve distinguir identidade, tradição, fonte, função, relação, contexto e interpretação do modelo. Atribuições plurais podem coexistir quando pertencem a tradições ou planos relacionais distintos. Divergências de fonte permanecem em paralelo até haver evidência que as reconcilie; nenhuma atribuição única será imposta por analogia, conveniência ou inferência. TRIDEVI-002 permanece aberto.",
+      "source_formulation": "Consistência de atribuição de manifestações: toda Deusa/Deus/Avatar/Coluna tem uma única atribuição canônica por documento; versões divergentes são mantidas em paralelo com registro de conflito (RG-43/44), nunca misturadas.",
+      "source": "feedback_do_usuario_E65_2026-12-22",
+      "specification_state": "FORMULACAO_AUDITADA_COM_REVISAO",
+      "review_status": "REFORMULADA_PARA_NAO_REDUZIR_MULTIPLICIDADE",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "open_conflicts": [
+        "TRIDEVI-002"
+      ]
+    },
+    {
+      "id": "RG-141",
+      "summary": "Declarar o escopo exato do teste sem confundir teste unitário com execução semântica de alvo.",
+      "formulation": "Uma declaração de testes é REAL como evento de CI quando vinculada a workflow/run, commit, resultado e lista de testes executados com seus nomes e estados. A falta dessa lista em um resumo limita a auditabilidade do resumo, mas não transforma automaticamente a execução registrada em PROJETADA. Testes unitários aprovados demonstram apenas os comportamentos cobertos pelos testes; não demonstram execução semântica individual de cada alvo do CC–RO.",
+      "source_formulation": "Detalhamento de testes: 'N/N testes aprovados' só é REAL quando acompanhado de lista (nome do teste, alvo, evidência). Sem lista, é PROJETADO de teste.",
+      "source": "feedback_do_usuario_E66_2026-12-22",
+      "specification_state": "FORMULACAO_AUDITADA_COM_REVISAO",
+      "review_status": "REFINADA_APOS_VERIFICACAO_DO_LOG_CI",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-142",
+      "summary": "Declarar composição e proveniência de qualquer lote global por manifesto verificável.",
+      "formulation": "Toda contagem de alvos deve derivar de manifesto legível por máquina com IDs únicos, tipos, rótulos e contagem por categoria. O total pode ser REAL quando o manifesto e o cálculo forem verificáveis mesmo que o relatório resumido omita a decomposição; nesse caso, a composição permanece uma lacuna de apresentação/auditabilidade e deve ser publicada. Alvos derivados e rotas alternativas devem ser discriminados dos alvos-base.",
+      "source_formulation": "Transparência de composição de lotes: 'N alvos' só é REAL quando acompanhado da composição por categoria (RG, avatares, Tridevi, colunas, tradições, sistemas, dimensões, modos, estados, contratos...).",
+      "source": "feedback_do_usuario_E67_2026-12-22",
+      "specification_state": "FORMULACAO_AUDITADA_COM_REVISAO",
+      "review_status": "REFINADA_PARA_SEPARAR_VERACIDADE_DO_TOTAL_E_COMPLETUDE_DO_RELATORIO",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-143",
+      "summary": "Persistir cada finding com código, alvo, natureza, evidência e rota de transmutação.",
+      "formulation": "Todo preflight deve preservar a lista integral de findings em registro durável, contendo identificador, código, alvo, tipo, detalhe, evidência de origem, impacto e rota alternativa. Um total agregado pode ser REAL se o registro-fonte for verificável, mas não substitui a lista para auditoria, transmutação nem reaplicação.",
+      "source_formulation": "Detalhamento de findings: todo preflight que declare 'N findings' deve listar cada finding (código, alvo, tipo, evidência).",
+      "source": "feedback_do_usuario_E68_2026-12-22",
+      "specification_state": "FORMULACAO_AUDITADA_COM_REVISAO",
+      "review_status": "APROVADA_COM_REGISTRO_DURAVEL_PENDENTE_DE_COPIA",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-144",
+      "summary": "Amarrar toda evidência externa a run, commit, artefato, digest e caminho de recuperação.",
+      "formulation": "Toda evidência de execução externa deve registrar, quando disponíveis: plataforma e workflow, run ID, job ID, commit SHA, caminho do log, artifact ID, digest criptográfico, data de criação/expiração e caminho durável no repositório. A ausência de um campo deve ser explicitada. IDs e hashes já presentes em registros existentes não podem ser declarados ausentes sem consulta à fonte.",
+      "source_formulation": "Evidência externa com identificador verificável: link para CI/artefato deve ser acompanhado de ID de run, hash do commit, caminho do log no repo.",
+      "source": "feedback_do_usuario_E69_2026-12-22",
+      "specification_state": "FORMULACAO_AUDITADA_COM_REVISAO",
+      "review_status": "APROVADA; APLICADA_AO_REGISTRO_CI_ATUAL",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-145",
+      "summary": "Separar inclusão no escopo, fila, ciclo individual executado e operação global comprovada.",
+      "formulation": "Um item só pode receber cycle_executed=true depois de concluir, com evidência própria, a investigação do Campo da Compreensão, a metabolização da Regra de Ouro, o retorno recíproco ao horizonte global e a revisão das relações pertinentes. Estar no escopo, estar enfileirado, possuir registro ou passar em teste de infraestrutura não equivale a execução semântica do item. A operação global exige comprovação de todos os itens exigidos pelo escopo declarado.",
+      "source_formulation": "Ciclo individual antes de inclusão operacional: todo item incluído no escopo do motor deve ter cycle_executed=true antes de ser contado como estado operacional. Enquanto false, é PROJETADO.",
+      "source": "feedback_do_usuario_E70_2026-12-22",
+      "specification_state": "FORMULACAO_AUDITADA_COM_REVISAO",
+      "review_status": "REFINADA_PARA_DISTINGUIR_ESCOPO_FILA_EXECUCAO_E_OPERACAO_GLOBAL",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-146",
+      "summary": "Marcar premissas internas sempre que sustentarem uma afirmação, sem apresentá-las como ciência.",
+      "formulation": "Toda conclusão que dependa da premissa interna do modelo 'Shiva é o Todo / CC–RO são não-dois' deve identificá-la como premissa interna do modelo no contexto em que ela sustenta a conclusão. Essa premissa pode orientar a coerência interna da arquitetura, mas não deve ser apresentada como resultado científico, fato empírico ou conclusão independente de tradição.",
+      "source_formulation": "Declaração explícita de premissa: toda afirmação que dependa da premissa 'Shiva é o Todo / CC-RO não-dois' deve declarar 'premissa interna do modelo' — nunca apresentá-la como conclusão científica.",
+      "source": "feedback_do_usuario_E71_2026-12-22",
+      "specification_state": "FORMULACAO_AUDITADA",
+      "review_status": "APROVADA_COM_ESCOPO_CONDICIONAL",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-147",
+      "summary": "Elevação integral do horizonte: cada degrau aceito exige revisão e reinterpretação de todo o sistema.",
+      "formulation": "Cada nova Regra de Ouro que passe pela investigação integrada do Campo da Compreensão e pela metabolização da própria Regra de Ouro eleva o horizonte de compreensão do sistema. Essa elevação exige reaplicar CC–RO, em operação inseparável, ao conjunto inteiro: regras anteriores, conceitos, definições, relações, avatares, divindades, manifestações, colunas, princípios, tradições, sistemas, dimensões, estados, contratos, dados, motor e instâncias. Cada alvo deve registrar o que permanece, o que se transforma, o que se amplia e o que fica indeterminado sob o novo horizonte. Os horizontes anteriores são preservados como história, mas nenhuma definição antiga pode ser mantida automaticamente como compreensão atual. O nivelamento é integral: todo o copo sobe, não apenas um lado.",
+      "source": "diretiva_do_usuario_e_autoaplicacao_CC_RO_2026-12-22",
+      "specification_state": "FORMULACAO_RECEBIDA",
+      "review_status": "ADOTADA_COMO_CONTRATO_DESTE_CICLO; VALIDACAO_OPERACIONAL_PENDENTE",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA"
     }
   ],
   "count_semantics": "ANALYTICAL_IDENTIFIER_COUNT",
@@ -1195,5 +1296,19 @@
       "computed_identifiers": 135,
       "explanation": "RG-00 até RG-134 inclusive contém 135 identificadores; preservar a declaração recebida de 134 sem alterar o cálculo."
     }
-  ]
+  ],
+  "missing_rule_ids": [
+    "RG-135",
+    "RG-136",
+    "RG-137",
+    "RG-138"
+  ],
+  "unregistered_references": [
+    "RG-135",
+    "RG-136",
+    "RG-137",
+    "RG-138"
+  ],
+  "current_horizon_id": "HORIZON-CCRO-2026-12-22-001",
+  "current_horizon_state": "PENDING_CC_RO_INTEGRATED_REVIEW"
 }

@@ -116,4 +116,12 @@ class EngineV2Tests(unittest.TestCase):
         self.assertFalse(soul["cycle_executed"])
         self.assertEqual(soul["status"],"PENDENTE_DE_ENTRADA")
 
+
+    def test_package_version_matches_engine_and_project_metadata(self):
+        from ccro_cycle import __version__
+        from ccro_cycle.engine_v2 import ENGINE_VERSION
+        self.assertEqual(__version__, ENGINE_VERSION)
+        project = (ROOT/"pyproject.toml").read_text(encoding="utf-8")
+        self.assertIn(f'version = "{ENGINE_VERSION}"', project)
+
 if __name__=="__main__": unittest.main()

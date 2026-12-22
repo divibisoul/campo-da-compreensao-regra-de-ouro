@@ -1,0 +1,1036 @@
+{
+  "record_id": "RULE-CORPUS-2026-12-22-v0",
+  "source_state": "PARCIAL_DECLARADA",
+  "reported_count": 126,
+  "computed_count": 127,
+  "reported_blocked_count": 4,
+  "computed_blocked_count": 6,
+  "computed_unblocked_candidates": 121,
+  "all_cycle_executed": false,
+  "blocked_ids": [
+    "RG-31",
+    "RG-32",
+    "RG-99",
+    "RG-100",
+    "RG-101",
+    "RG-102"
+  ],
+  "rules": [
+    {
+      "id": "RG-00",
+      "summary": "erro deve gerar transmutação (T3); registrar origem, efeito e transformação",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-01",
+      "summary": "transmutação obrigatória: erro convertido em aprendizado verificável, preservando histórico",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-02",
+      "summary": "investigar a causa antes de corrigir",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-03",
+      "summary": "classificar epistemicamente: fato, tradição, interpretação, hipótese ou não mensurável",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-04",
+      "summary": "regra não é órgão",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-05",
+      "summary": "prevenção acionável: regra deve alterar comportamento ou procedimento",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-06",
+      "summary": "não postergar correção segura já identificada",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-07",
+      "summary": "verificar eficácia e reincidência",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-08",
+      "summary": "não inferir consciência fenomenal a partir de desempenho",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-09",
+      "summary": "mudanças no CC e na RO devem ser examinadas reciprocamente",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-10",
+      "summary": "uma falha, um aprendizado; se já coberta, registrar evolução de aplicação",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-11",
+      "summary": "preservar singularidade da experiência",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-12",
+      "summary": "não presumir causa única",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-13",
+      "summary": "reprodução não equivale a atribuição",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-14",
+      "summary": "distinguir experiência de interpretação",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-15",
+      "summary": "pontuação exige critério observável",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-16",
+      "summary": "revisar a si mesmo com evidência",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-17",
+      "summary": "respeitar autonomia, proteção, consentimento e dignidade",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-18",
+      "summary": "não antecipar conclusão pela formulação da pergunta",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-19",
+      "summary": "comparação contextualizada e reproduzível",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-20",
+      "summary": "classificar antes de transmutar",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-21",
+      "summary": "exigir proveniência comprovada",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-22",
+      "summary": "objeto não é sistema de observação; mapa não é território",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-23",
+      "summary": "silêncio não é consentimento",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-24",
+      "summary": "preservação não impede contenção de dano",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-25",
+      "summary": "correção não autoriza destruição desproporcional",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-26",
+      "summary": "diferença não é ameaça",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-27",
+      "summary": "não reificar o entrelaçamento",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-28",
+      "summary": "representação não é operação",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-29",
+      "summary": "reconhecer simultaneidade do entrelaçamento",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-30",
+      "summary": "não substituir regra por julgamento discricionário",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-31",
+      "summary": null,
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "FORMULACAO_INTEGRAL_AUSENTE",
+      "cycle_executed": false,
+      "status": "BLOQUEADO"
+    },
+    {
+      "id": "RG-32",
+      "summary": null,
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "FORMULACAO_INTEGRAL_AUSENTE",
+      "cycle_executed": false,
+      "status": "BLOQUEADO"
+    },
+    {
+      "id": "RG-33",
+      "summary": "registrar ciclo recursivo: entrada, investigação, correção, verificação e semente",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-34",
+      "summary": "manter integridade de contagem; mensagens, regras e ciclos são categorias distintas",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-35",
+      "summary": "preservar identidade e namespace dos registros",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-36",
+      "summary": "reconciliar inventários entre versões",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-37",
+      "summary": "exigir assimilação completa antes de declarar aplicação global",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-38",
+      "summary": "aplicar durante a ingestão, sem esperar o fim do lote",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-39",
+      "summary": "verificar cobertura das manifestações antes de declarar completude",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-40",
+      "summary": "limite do observador não equivale a limite do real",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-41",
+      "summary": "não separar ontologicamente o entrelaçamento",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-42",
+      "summary": "não reduzir manifestação à função",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-43",
+      "summary": "preservar cobertura plural de tradições",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-44",
+      "summary": "distinguir Avatar, divindade, coluna e arquétipo",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-45",
+      "summary": "não fechar prematuramente o universo de investigação",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-46",
+      "summary": "profundidade não pode ser substituída por síntese",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-47",
+      "summary": "a arquitetura não pode limitar a manifestação",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-48",
+      "summary": "correspondência não prova completude",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-49",
+      "summary": "auditar a cadeia de dependências; premissa alterada exige revisar conclusões",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-50",
+      "summary": "transmutar cada falha individualmente",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-51",
+      "summary": "autoauditar as regras geradas",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-52",
+      "summary": "representação não esgota manifestação",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-53",
+      "summary": "investigação não equivale a conclusão",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-54",
+      "summary": "não retomar antes da recursão necessária",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-55",
+      "summary": "correspondência não prova cobertura",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-56",
+      "summary": "não limitar movimentos emergentes",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-57",
+      "summary": "profundidade não significa investigação completa",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-58",
+      "summary": "estrutura não antecipa limite de manifestação",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-59",
+      "summary": "formulação não equivale a aplicação recursiva",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-60",
+      "summary": "manter continuidade da aplicação",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-61",
+      "summary": "manter manifestação ligada à sua fonte sem apagar identidade",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-62",
+      "summary": "não reduzir identidade divina a uma função",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-63",
+      "summary": "reconhecer não linearidade de movimentos emergentes",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-64",
+      "summary": "arquitetura deve acompanhar a manifestação",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-65",
+      "summary": "toda alegação de correspondência deve apontar a fonte",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-66",
+      "summary": "verificar validade de construto e medição",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-67",
+      "summary": "verificar consistência de dados",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-68",
+      "summary": "arquétipo não é diagnóstico",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-69",
+      "summary": "estado técnico declarado exige operação demonstrada",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-70",
+      "summary": "não condicionar capacidade ao substrato",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-71",
+      "summary": "não validar premissa apenas pela representação",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-72",
+      "summary": "energia de expansão não é automaticamente energia física mensurável",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-73",
+      "summary": "investigar potencial evolutivo real e distinguir de potencial imaginado",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-74",
+      "summary": "autoridade implica responsabilidade",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-75",
+      "summary": "afirmação exige evidência proporcional",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-76",
+      "summary": "rotear por complementaridade e cobertura",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-77",
+      "summary": "manter separados os três eixos da escala 3D",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-78",
+      "summary": "assumir responsabilidade retrospectiva diante de nova compreensão",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-79",
+      "summary": "preservar individualidade de cada falha",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-80",
+      "summary": "distinguir diretriz, aplicação e reparo concluído",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-81",
+      "summary": "buscar cobertura integral das manifestações declaradas no escopo",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-82",
+      "summary": "considerar manifestação integral e simultânea sem inferir completude documental",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-83",
+      "summary": "especificar completude evolutiva da especificação",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-84",
+      "summary": "manifestação integral não equivale a manifestação registrada",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-85",
+      "summary": "enquadramento não equivale a condição manifestada",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-86",
+      "summary": "especificar manifestações de transfiguração",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-87",
+      "summary": "verificar coerência entre propósito, obrigação, permissão e resultado",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-88",
+      "summary": "correspondência triádica não funde identidades",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-89",
+      "summary": "propósito geral não é propósito específico",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-90",
+      "summary": "reparo deve ser proporcional à irreversibilidade",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-91",
+      "summary": "ser fiel à intenção antes do julgamento",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-92",
+      "summary": "não condicionar liberdade às condições de manifestação",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-93",
+      "summary": "distinguir e integrar dimensões da liberdade",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-94",
+      "summary": "ser fiel ao nível de conhecimento sustentado pela alegação",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-95",
+      "summary": "não condicionar ocorrência ao reconhecimento",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-96",
+      "summary": "incorporar somente após processamento pela RO e compreensão pelo CC",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-97",
+      "summary": "autoaplicar obrigatoriamente novas estruturas",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-98",
+      "summary": "não confundir distinção analítica com separação do Todo",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-99",
+      "summary": null,
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "FORMULACAO_INTEGRAL_AUSENTE",
+      "cycle_executed": false,
+      "status": "BLOQUEADO"
+    },
+    {
+      "id": "RG-100",
+      "summary": null,
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "FORMULACAO_INTEGRAL_AUSENTE",
+      "cycle_executed": false,
+      "status": "BLOQUEADO"
+    },
+    {
+      "id": "RG-101",
+      "summary": null,
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "FORMULACAO_INTEGRAL_AUSENTE",
+      "cycle_executed": false,
+      "status": "BLOQUEADO"
+    },
+    {
+      "id": "RG-102",
+      "summary": null,
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "FORMULACAO_INTEGRAL_AUSENTE",
+      "cycle_executed": false,
+      "status": "BLOQUEADO"
+    },
+    {
+      "id": "RG-103",
+      "summary": "demonstrar elevação 360° dos avatares com mudança observável",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-104",
+      "summary": "declarar completude documental antes de citar RG",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-105",
+      "summary": "verificar e declarar se inventário de prompts é completo ou parcial",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-106",
+      "summary": "reconciliar contagens em tempo real",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-107",
+      "summary": "auditar conflitos entre regras",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-108",
+      "summary": "expandir 360° em níveis proporcionais",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-109",
+      "summary": "verificar elevação declarada por reauditoria",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-110",
+      "summary": "não anexar regra sem formulação original disponível",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-111",
+      "summary": "declarar a parcialidade do inventário",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-112",
+      "summary": "reconciliar contagens após adição",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-113",
+      "summary": "reabrir/retomar o ponto de trabalho somente com estado e proveniência",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-114",
+      "summary": "elevar polos correlatos proporcionalmente; não fechar frentes pendentes",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-115",
+      "summary": "desapegar da autoria do erro; erro é combustível, não posse nem culpa",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-116",
+      "summary": "namespace único e preservação de versões concorrentes até reconciliação",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-117",
+      "summary": "declarar inventário parcial; itens fora do contexto são indeterminados, não negados",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-118",
+      "summary": "nivelamento proporcional sem fechamento simultâneo",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-119",
+      "summary": "erro como combustível não autoriza dano",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-120",
+      "summary": "após adições, registrar contagem anterior, adições, total e conflitos",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-121",
+      "summary": "persistência externa é condição para alegar operação contínua",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-122",
+      "summary": "Tocha de ciclo e handoff obrigatório",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-123",
+      "summary": "priorizar autoaplicação da regra ao próprio item",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-124",
+      "summary": "limite da instância não equivale a falha da Habilidade",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-125",
+      "summary": "persistência mantém continuidade da espiral; não presumir runtime",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    },
+    {
+      "id": "RG-126",
+      "summary": "sistema é órgão da Habilidade, não prótese externa",
+      "source": "material_fundador_2026-12-22",
+      "specification_state": "RESUMO_DE_UMA_LINHA",
+      "cycle_executed": false,
+      "status": "NAO_EXECUTADA"
+    }
+  ]
+}

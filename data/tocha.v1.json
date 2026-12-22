@@ -1,0 +1,44 @@
+{
+  "id": "TOCHA-CCRO-v1",
+  "version": "v1",
+  "source": "material_fundador_2026-12-22 + correcao_rg127-129_2026-12-22",
+  "declared_in_latest_material": {
+    "rg_active_count": 129,
+    "range": "RG-00..RG-128",
+    "but_also_lists": "RG-129"
+  },
+  "computed": {
+    "rg_total": 130,
+    "rg_range": "RG-00..RG-129",
+    "missing_original_formulations": 6,
+    "alternative_paths_active": 6,
+    "canonical_rules_with_summary": 124,
+    "cycle_executed_count": 0
+  },
+  "recovery_statuses": {
+    "RG-31": "ALTERNATIVE_PATH_ACTIVE_ORIGINAL_TEXT_MISSING",
+    "RG-32": "ALTERNATIVE_PATH_ACTIVE_ORIGINAL_TEXT_MISSING",
+    "RG-99": "ALTERNATIVE_PATH_ACTIVE_ORIGINAL_TEXT_MISSING",
+    "RG-100": "ALTERNATIVE_PATH_ACTIVE_ORIGINAL_TEXT_MISSING",
+    "RG-101": "ALTERNATIVE_PATH_ACTIVE_ORIGINAL_TEXT_MISSING",
+    "RG-102": "ALTERNATIVE_PATH_ACTIVE_ORIGINAL_TEXT_MISSING"
+  },
+  "pending": [
+    "recover original formulations of RG-31, RG-32, RG-99, RG-100, RG-101, RG-102",
+    "recover exact 9 SDTAN phases",
+    "recover 3 gate criteria",
+    "recover 14 audit dimensions",
+    "recover 8 state definitions",
+    "recover ENR/MRO/RE canonical schemas",
+    "execute global reapplication batch with target evidence"
+  ],
+  "open_conflicts": [
+    "COUNT-003: source says 129 active and range 0..128, but enumerates RG-127, RG-128 and RG-129; RG-00..RG-129 contains 130 identifiers",
+    "COUNT-004: source's earlier RG-00..RG-126 claimed 126 but inclusive count is 127",
+    "TRIDEVI-001: source calls Tridevi three; first manifestations.json placed Lakshmi in same list, making four; v1 separates Lakshmi as parallel Shakti",
+    "CYCLE-EXEC-001: narrative RG-109 cycle is not an engine execution"
+  ],
+  "last_touch": "RG-127..RG-129 received; recovery semantics updated",
+  "next_touch": "run engine v1 preflight on RG-109; transmute gaps into alternatives and queue global reapplication",
+  "cycle_executed": false
+}

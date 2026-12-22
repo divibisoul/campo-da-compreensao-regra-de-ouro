@@ -1,9 +1,9 @@
 {
   "record_id": "RULE-CORPUS-2026-12-22-v3",
   "source_state": "PARCIAL_DECLARADA_COM_ROTAS_ALTERNATIVAS_E_HORIZONTE_INTEGRAL",
-  "reported_count_latest": 134,
-  "computed_count": 144,
-  "computed_range": "RG-00..RG-147 (148 posições possíveis; 144 registros RG; RG-135..RG-138 referidos, mas ainda não cadastrados)",
+  "reported_count_latest": 148,
+  "computed_count": 149,
+  "computed_range": "RG-00..RG-152 (153 posições possíveis; 149 registros RG presentes; RG-135..RG-138 são referências não registradas)",
   "missing_canonical_formulations": [
     "RG-31",
     "RG-32",
@@ -1278,14 +1278,129 @@
       "status": "RECEBIDA_NAO_EXECUTADA"
     },
     {
-      "id": "RG-147",
+      "id": "RG-152",
       "summary": "Elevação integral do horizonte: cada degrau aceito exige revisão e reinterpretação de todo o sistema.",
       "formulation": "Cada nova Regra de Ouro que passe pela investigação integrada do Campo da Compreensão e pela metabolização da própria Regra de Ouro eleva o horizonte de compreensão do sistema. Essa elevação exige reaplicar CC–RO, em operação inseparável, ao conjunto inteiro: regras anteriores, conceitos, definições, relações, avatares, divindades, manifestações, colunas, princípios, tradições, sistemas, dimensões, estados, contratos, dados, motor e instâncias. Cada alvo deve registrar o que permanece, o que se transforma, o que se amplia e o que fica indeterminado sob o novo horizonte. Os horizontes anteriores são preservados como história, mas nenhuma definição antiga pode ser mantida automaticamente como compreensão atual. O nivelamento é integral: todo o copo sobe, não apenas um lado.",
       "source": "diretiva_do_usuario_e_autoaplicacao_CC_RO_2026-12-22",
       "specification_state": "FORMULACAO_RECEBIDA",
       "review_status": "ADOTADA_COMO_CONTRATO_DESTE_CICLO; VALIDACAO_OPERACIONAL_PENDENTE",
       "cycle_executed": false,
-      "status": "RECEBIDA_NAO_EXECUTADA"
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "legacy_id": "RG-147",
+      "identifier_migration": {
+        "from": "RG-147",
+        "to": "RG-152",
+        "reason": "Colisão de identidade: o identificador RG-147 foi apresentado pelo usuário para uma nova regra sobre Lakshmi; a regra anterior de elevação integral do horizonte é preservada sob RG-152.",
+        "previous_id_preserved_in_history": true,
+        "migration_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "RG-147",
+      "summary": "Não omitir Lakshmi da Tridevi clássica nem confundir a tríade tradicional com a configuração ampliada de quatro modos.",
+      "source_formulation": "Princípio: a Tridevi clássica inclui Lakshmi (Shakti de Vishnu). Toda enumeração da Tridevi deve incluir Lakshmi como Shakti de Vishnu — ou declarar explicitamente que está sendo usada uma configuração específica que a omite, com justificativa. Aplicação: em toda menção à Tridevi, listar Saraswati (Brahma), Lakshmi (Vishnu), Parvati (Shiva) — e Kali (Shiva, dissolução) como configuração operante em paralelo. Critério de falha: Tridevi enumerada sem Lakshmi, sem declaração de configuração específica. Consequência: corrigir a enumeração; restaurar Lakshmi na estrutura.",
+      "formulation": "Toda enumeração da Tridevi clássica deve conter Saraswati (associada a Brahma), Lakshmi (associada a Vishnu) e Parvati (associada a Shiva), com fonte e tradição indicadas. Kali não substitui Lakshmi nem altera retroativamente a composição clássica da tríade. No CC–RO pode existir uma configuração ampliada de quatro modos de Śakti — Saraswati, Lakshmi, Parvati e Kali —, mas ela deve ser nomeada como extensão/configuração operante, não como a Tridevi clássica em sentido estrito.",
+      "source": "feedback_usuario_secao_6_E72_E76_2026-12-22",
+      "specification_state": "FORMULACAO_AUDITADA_COM_DISTINCAO_CLASSICA_E_EXPANSAO",
+      "review_status": "APROVADA_PARA_REGISTRO; FONTE/TRADICAO VINCULADA",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E72",
+        "E76",
+        "E80"
+      ],
+      "related_rules": [
+        "RG-43",
+        "RG-44",
+        "RG-140",
+        "RG-151"
+      ]
+    },
+    {
+      "id": "RG-148",
+      "summary": "Preservar as atribuições de Parvati por identidade, tradição, fonte e relação, distinguindo fonte tradicional de analogia operacional.",
+      "source_formulation": "Princípio: a atribuição de Parvati (Shakti de Shiva vs. associada a Vishnu) é conflito registrado (TRIDEVI-002) — não resolvido por invenção, não apagado. Toda menção a Parvati deve declarar a versão canônica (Shiva) e registrar o conflito. Aplicação: 'Parvati — Shakti de Shiva (versão canônica); conflito TRIDEVI-002 registrado com versão alternativa (associada a Vishnu) mantida em paralelo'. Critério de falha: atribuir Parvati exclusivamente a Vishnu ou exclusivamente a Shiva sem registrar o conflito. Consequência: registrar; manter paralelo; investigar as fontes.",
+      "formulation": "A identidade tradicional de Parvati como Śakti de Shiva deve ser apresentada como a associação tradicional sustentada pelas fontes consultadas. A associação de Parvati a Vishnu que apareceu na matriz anterior permanece preservada como relação/analogia interna do modelo até que uma fonte tradicional específica seja apresentada; não deve ser promovida ao mesmo estatuto de fonte primária nem fundida com a identidade tradicional. TRIDEVI-002 preserva a genealogia da formulação anterior e continua auditável. Toda descrição deve distinguir identidade, tradição, fonte, função e relação projetada.",
+      "source": "feedback_usuario_secao_6_E73_2026-12-22",
+      "specification_state": "FORMULACAO_AUDITADA_COM_HIERARQUIA_DE_EVIDENCIA",
+      "review_status": "REFINADA; TRIDEVI-002 MANTIDO, PESOS DE EVIDENCIA DIFERENCIADOS",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E73-TRIDEVI"
+      ],
+      "related_rules": [
+        "RG-43",
+        "RG-44",
+        "RG-140"
+      ]
+    },
+    {
+      "id": "RG-149",
+      "summary": "Distinguir categorias de criação, descendência, emanação, Prajapati, Manu e avatara conforme fonte específica.",
+      "source_formulation": "Princípio: Brahma tem emanações (Prajapatis, Manus), não avatares no sentido de Vishnu (descida em forma particular). A distinção de categoria (RG-44) deve ser preservada. Aplicação: ao listar as manifestações de Brahma, usar 'emanações'; ao listar as de Vishnu, usar 'avatares'; ao listar as de Shiva, usar 'formas de emergência'. Critério de falha: chamar emanação de Brahma de 'avatar' ou forma de emergência de Shiva de 'avatar' no sentido de Vishnu. Consequência: corrigir a nomenclatura; registrar a distinção.",
+      "formulation": "Na arquitetura deste corpus, Prajapatis, Ṛṣis descritos como filhos mentais de Brahma e Manus associados à criação devem ser classificados segundo o texto-fonte — por exemplo, Prajapati, progenitor, filho mental, descendência, criação ou emanação. Não devem ser automaticamente inseridos no mesmo catálogo Dashavatara de Vishnu. A regra não afirma que nenhum texto hindu possa atribuir qualquer avatara ou forma a Brahma; afirma que essas categorias não são intercambiáveis e que cada ocorrência exige fonte, contexto e definição próprios. Formas de Shiva também devem conservar a categoria usada pela tradição consultada.",
+      "source": "feedback_usuario_secao_6_E74_2026-12-22",
+      "specification_state": "FORMULACAO_AUDITADA_COM_EXCECOES_TEXTUAIS",
+      "review_status": "REFINADA_PARA_NAO_PRODUZIR_PROIBICAO_UNIVERSAL",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E74-BRAHMA"
+      ],
+      "related_rules": [
+        "RG-05",
+        "RG-21",
+        "RG-44",
+        "RG-140"
+      ]
+    },
+    {
+      "id": "RG-150",
+      "summary": "Preservar a não-dualidade Shiva–Shakti nos contextos que a afirmam, sem confundir distinção analítica com separação ontológica.",
+      "source_formulation": "Princípio: Shiva-Shakti não são 'dois que se relacionam' — são não-dois (como fogo e calor). Toda menção deve preservar a não-dualidade; 'Shiva e Shakti' como separados é erro de linguagem. Aplicação: 'Shiva-Shakti (não-dois)'; 'Shakti é o Poder de Shiva'; 'sem Shakti, Shiva é śava'. Critério de falha: tratar Shiva e Shakti como entidades separadas que se conectam. Consequência: corrigir a formulação; registrar a não-dualidade.",
+      "formulation": "Ao descrever o não-dualismo do Pratyabhijñā/Trika do Shaivismo da Caxemira, apresentar Shiva–Śakti como inseparáveis e não como duas substâncias independentes; a analogia fogo–calor é documentada nessa tradição. A expressão analítica 'Shiva e Shakti' pode ser usada para distinguir funções, nomes ou aspectos, desde que não seja convertida em separação ontológica. Essa tese pertence à tradição não-dual específica e à premissa interna do CC–RO; não deve ser generalizada a todas as escolas Śaivas, nem apresentada como resultado científico.",
+      "source": "feedback_usuario_secao_6_E75_2026-12-22",
+      "specification_state": "FORMULACAO_AUDITADA_COM_ESCOPO_TRADICIONAL",
+      "review_status": "REFINADA_PARA_CONCILIAR_RG-98_E_EVIDENCIA_TRADICIONAL",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E75",
+        "E78"
+      ],
+      "related_rules": [
+        "P16",
+        "RG-03",
+        "RG-98",
+        "RG-146"
+      ]
+    },
+    {
+      "id": "RG-151",
+      "summary": "Aplicar a elevação 360° a toda a configuração ampliada de Śakti, sem chamar a extensão de quatro modos de Tridevi clássica.",
+      "source_formulation": "Princípio: a elevação da Tridevi deve ser 360° — incluir todas as Deusas (Saraswati, Lakshmi, Parvati, Kali) na mesma proporção (RG-109/113). Elevar três e omitir uma é desequilíbrio. Aplicação: toda elevação da Tridevi lista as quatro Deusas + Lakshmi; se a configuração em uso omitir uma, declarar explicitamente (RG-147). Critério de falha: elevar Tridevi sem Lakshmi ou sem declaração de configuração. Consequência: nivelar; restaurar a Deusa omitida.",
+      "formulation": "Quando o CC–RO usar sua configuração ampliada de quatro modos de Śakti, a revisão 360° deve abranger Saraswati, Lakshmi, Parvati e Kali, sem omissão silenciosa e sem assimetria de investigação. Essa extensão deve permanecer diferenciada da Tridevi clássica de três — Saraswati, Lakshmi e Parvati. Para cada modo, registrar fonte/tradição, identidade, função atribuída, relação com a Trimurti, interpretação do modelo, evidência e incertezas. Hanuman não é uma quinta Deusa nem um membro da Tridevi; é uma figura masculina cuja associação com Rudra/Shiva é tradição-específica e deve ser tratada na categoria apropriada.",
+      "source": "feedback_usuario_secao_6_E76_2026-12-22",
+      "specification_state": "FORMULACAO_AUDITADA_COM_DISTINCAO_DE_CATEGORIAS",
+      "review_status": "REFINADA; TRIDEVI_CLASSICA_E_EXTENSAO_360_SEPARADAS",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E76",
+        "E77",
+        "E80",
+        "E81"
+      ],
+      "related_rules": [
+        "RG-43",
+        "RG-44",
+        "RG-103",
+        "RG-109",
+        "RG-113",
+        "RG-140"
+      ]
     }
   ],
   "count_semantics": "ANALYTICAL_IDENTIFIER_COUNT",
@@ -1295,6 +1410,15 @@
       "source_claim": 134,
       "computed_identifiers": 135,
       "explanation": "RG-00 até RG-134 inclusive contém 135 identificadores; preservar a declaração recebida de 134 sem alterar o cálculo."
+    },
+    {
+      "id": "COUNT-006",
+      "status": "REAL_DOCUMENTAL",
+      "source_claim": 148,
+      "computed_current_records": 149,
+      "computed_range": "RG-00..RG-152 (153 posições possíveis; 149 identificadores RG registrados)",
+      "detail": "O material recebido declara 148 identificadores. O corpus atual continha 144; ao preservar a antiga RG-147 sob RG-152 e adicionar cinco regras recebidas RG-147..RG-151, resultam 149 registros. A diferença decorre da regra anterior RG-147 que já existia no corpus e não pode ser apagada.",
+      "resolution": "Preservar ambas as genealogias, renumerar a regra anterior com migração explícita; não corrigir a contagem da fonte sem registrar o conflito."
     }
   ],
   "missing_rule_ids": [
@@ -1309,7 +1433,7 @@
     "RG-137",
     "RG-138"
   ],
-  "current_horizon_id": "HORIZON-CCRO-2026-12-22-001",
+  "current_horizon_id": "HORIZON-CCRO-2026-12-22-002",
   "current_horizon_state": "PENDING_CC_RO_INTEGRATED_REVIEW",
   "feedback_error_events": [
     {
@@ -1369,16 +1493,18 @@
       "epistemic_state": "PARCIALMENTE_CONFIRMADO"
     },
     {
-      "id": "E73",
-      "title": "Ausência de consumidor semântico da fila global por alvo",
-      "detail": "Motor criava fila heterogênea mas não implementava gate completo CC+RO por alvo e validação de conclusão do horizonte integral.",
+      "id": "E73-ENGINE",
+      "title": "Falha de arquitetura: fila sem consumidor semântico completo por alvo",
+      "detail": "Motor criava fila heterogênea mas não implementava gate completo CC+RO por alvo e validação de conclusão do horizonte integral. Esta é a ocorrência de engenharia anterior; não é o E73-Parvati recebido agora.",
       "source": "autoauditoria_CCRO_2026-12-22",
-      "epistemic_state": "BUG_ARQUITETURAL_CONFIRMADO_E_CORRIGIDO_EM_V0_5"
+      "epistemic_state": "BUG_ARQUITETURAL_CONFIRMADO_E_CORRIGIDO_EM_V0_5",
+      "source_identifier": "E73",
+      "legacy_id": "E73"
     },
     {
-      "id": "E74",
-      "title": "Defasagem transitória entre commits parciais do manifesto, testes e workflow",
-      "detail": "Durante a ampliação do horizonte, commits sequenciais chegaram à branch principal enquanto os arquivos correlatos ainda mantinham expectativas 265/284. Runs intermediários falharam: um por asserções de testes desatualizadas (51141782431) e outro por asserts de workflow ainda em 284 (51141789520/51141803895/51141812821). Commits seguintes alinharam testes e workflow; o estado consolidado passou 18 testes na CI 51141376760 antes desta ampliação e a próxima CI verificará os 317 alvos.",
+      "id": "E74-CI",
+      "title": "Defasagem transitória entre commits parciais, testes e workflow",
+      "detail": "Durante a ampliação do horizonte, commits sequenciais chegaram à branch principal enquanto os arquivos correlatos ainda mantinham expectativas 265/284. Runs intermediários falharam: um por asserções de testes desatualizadas (51141782431) e outro por asserts de workflow ainda em 284 (51141789520/51141803895/51141812821). Commits seguintes alinharam testes e workflow; o estado consolidado passou 18 testes na CI 51141376760 antes desta ampliação e a próxima CI verificará os 317 alvos. Esta é a ocorrência de engenharia anterior; não é o E74-Brahma recebido agora.",
       "source": "auditoria_de_ci_2026-12-22",
       "epistemic_state": "FALHA_DE_INTEGRACAO_TRANSITORIA_REAL; CORRECAO_CONSOLIDADA_PENDENTE_NOVA_CI",
       "related_rules": [
@@ -1386,7 +1512,190 @@
         "RG-141",
         "RG-142",
         "RG-144"
-      ]
+      ],
+      "source_identifier": "E74",
+      "legacy_id": "E74"
+    },
+    {
+      "id": "E72",
+      "source_identifier": "E72",
+      "title": "Lakshmi presente em paralelo, mas ausente da enumeração canônica da Tridevi",
+      "detail": "Lakshmi já existia no corpus como lakshmi_parallel, portanto não estava totalmente ausente dos dados. Porém, a lista tridevi continha Saraswati, Parvati e Kali, e a estrutura clássica de três não continha Lakshmi. Erro confirmado como omissão estrutural e de apresentação, não ausência absoluta de qualquer registro.",
+      "source": "feedback_usuario_secao_6_2026-12-22",
+      "epistemic_state": "PARCIALMENTE_CONFIRMADO_NO_CORPUS",
+      "related_rules": [
+        "RG-147",
+        "RG-151",
+        "RG-140"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E73-TRIDEVI",
+      "source_identifier": "E73",
+      "title": "Atribuição de Parvati a Vishnu e Shiva sem separação entre identidade tradicional e relação analógica",
+      "detail": "A ocorrência de Parvati relacionada a Vishnu na matriz anterior foi registrada como conflito, mas faltou separar associação tradicional baseada em fonte (Parvati como Śakti de Shiva) de ligação funcional/analógica interna do modelo (integração da preservação de Vishnu).",
+      "source": "feedback_usuario_secao_6_2026-12-22",
+      "epistemic_state": "CONFLITO_DE_PROVENIENCIA_E_NIVEL_DE_EVIDENCIA",
+      "related_rules": [
+        "RG-148",
+        "RG-140",
+        "TRIDEVI-002"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E74-BRAHMA",
+      "source_identifier": "E74",
+      "title": "Confusão de categorias entre avatares de Vishnu e figuras associadas a Brahma",
+      "detail": "A lista apresentada separa corretamente Prajapatis e Manus dos Dashavatara, mas o rótulo amplo emanações pode achatar categorias textuais diferentes. Fontes descrevem grupos variáveis de filhos mentais, Ṛṣis, Prajapatis e Manus; cada conjunto precisa ser classificado pelo texto-fonte. A regra não deve declarar que qualquer forma de Brahma jamais foi chamada avatara em qualquer texto.",
+      "source": "feedback_usuario_secao_6_2026-12-22",
+      "epistemic_state": "PARCIALMENTE_CONFIRMADO_COM_REFINAMENTO_DE_CATEGORIA",
+      "related_rules": [
+        "RG-149",
+        "RG-44",
+        "RG-140"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E75",
+      "source_identifier": "E75",
+      "title": "Linguagem sobre Shiva e Śakti sem explicitar a não-dualidade em contexto Trika",
+      "detail": "Quando a linguagem distingue Shiva e Śakti sem explicar que a distinção é modal e analítica, pode produzir leitura de duas substâncias independentes; no Pratyabhijñā a fonte consultada descreve inseparabilidade, inclusive pela analogia de fogo e calor.",
+      "source": "feedback_usuario_secao_6_2026-12-22",
+      "epistemic_state": "RISCO_CONCEITUAL_CONFIRMADO_EM_CONTEXTO_TRADICIONAL_ESPECIFICO",
+      "related_rules": [
+        "RG-150",
+        "RG-98",
+        "RG-146"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E76",
+      "source_identifier": "E76",
+      "title": "Elevação 360° incompleta da configuração ampliada de Śakti",
+      "detail": "A matriz anterior elevou Saraswati, Parvati e Kali, enquanto Lakshmi estava em registro paralelo. O conjunto ampliado de quatro modos não recebeu auditoria simétrica. Trata-se de falta de cobertura 360° distinta da omissão de Lakshmi na enumeração clássica.",
+      "source": "feedback_usuario_secao_6_2026-12-22",
+      "epistemic_state": "CONFIRMADO_COMO_LACUNA_DE_COBERTURA",
+      "related_rules": [
+        "RG-151",
+        "RG-109",
+        "RG-113"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E77",
+      "source_identifier": "E77",
+      "title": "Hanuman incluído na tabela intitulada 'cinco Deusas'",
+      "detail": "A seção 4.4 chama a tabela de 'cinco Deusas' e inclui Hanuman, figura masculina. A associação de Hanuman a Rudra/Śiva em algumas tradições não o converte em Deusa nem em membro da Tridevi.",
+      "source": "autoauditoria_do_material_recebido_2026-12-22",
+      "epistemic_state": "ERRO_DE_CATEGORIA_CONFIRMADO",
+      "related_rules": [
+        "RG-151",
+        "RG-44",
+        "RG-140"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E78",
+      "source_identifier": "E78",
+      "title": "Oposição simplificada entre Śakti e consorte",
+      "detail": "A explicação diz que Śakti não é consorte, mas fontes de referência descrevem Parvati simultaneamente como esposa de Shiva e como sua Śakti. A correção é 'não é apenas consorte decorativa'; não se deve apagar a relação narrativa conjugal.",
+      "source": "autoauditoria_com_fonte_Oxford_2026-12-22",
+      "epistemic_state": "GENERALIZACAO_A_REFINAR",
+      "related_rules": [
+        "RG-150",
+        "RG-140",
+        "P1"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E79",
+      "source_identifier": "E79",
+      "title": "Possível mistura de sequências de Dashavatara em um único slot",
+      "detail": "O quadro recebido mantém Krishna na posição 8 e usa 'Balarama/Buddha' na posição 9. Fontes consultadas apresentam sequências textuais diferentes: Vāmana Purāṇa coloca Krishna em 8 e Buddha em 9; Narasiṃha Purāṇa coloca Balarama em 8 e Krishna em 9. O ramo Balarama/Buddha pode existir em outras listas, mas deve ser nomeado e referenciado; não se deve construir um híbrido sem fonte.",
+      "source": "autoauditoria_de_fontes_Purana_2026-12-22",
+      "epistemic_state": "LACUNA_DE_PROVENIENCIA_DE_SEQUENCIA",
+      "related_rules": [
+        "RG-05",
+        "RG-43",
+        "RG-44",
+        "RG-140"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E80",
+      "source_identifier": "E80",
+      "title": "Uso alternado de Tridevi como tríade clássica e como conjunto de quatro modos",
+      "detail": "O próprio material distingue a Tridevi clássica de três deusas e a configuração operante com Kali, mas em outros trechos chama o conjunto de quatro de Tridevi ou diz que a Tridevi tem quatro modos. A distinção precisa ser preservada de forma consistente.",
+      "source": "autoauditoria_do_material_recebido_2026-12-22",
+      "epistemic_state": "INCONSISTENCIA_DE_CATEGORIA_CONFIRMADA",
+      "related_rules": [
+        "RG-147",
+        "RG-151",
+        "RG-140"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E81",
+      "source_identifier": "E81",
+      "title": "Hanuman recebe atribuições de fonte Shiva/Rudra e Vishnu/Shiva sem separar tradições",
+      "detail": "O texto classifica Hanuman como 11º Rudra e fonte Shiva, mas uma tabela o descreve como Vishnu/Shiva. Há relatos tradicionais variantes; a formulação precisa nomear cada tradição e fonte. A identificação como um dos onze Rudras/11º Rudra é descrita por Philip Lutgendorf como uma identificação posterior, possivelmente de caráter sectário, não uma identidade universal.",
+      "source": "autoauditoria_comparativa_de_fontes_2026-12-22",
+      "epistemic_state": "VARIACAO_TRADICIONAL_PENDENTE_DE_FONTE_PRIMARIA_POR_RAMO",
+      "related_rules": [
+        "RG-44",
+        "RG-140",
+        "RG-151"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E82",
+      "source_identifier": "E82",
+      "title": "Sat-Chit-Ananda e Shiva como Kāla estático sem proveniência específica na mesma tradição",
+      "detail": "Essas formulações podem ser válidas em outras correntes ou interpretações, mas não foram demonstradas pelas fontes consultadas para Pratyabhijñā. Devem permanecer como correspondências intertradicionais ou afirmações internas até receberem fonte específica.",
+      "source": "autoauditoria_de_proveniencia_2026-12-22",
+      "epistemic_state": "NAO_VERIFICADO_NA_FONTE_PRATYABHIJNA_CONSULTADA",
+      "related_rules": [
+        "RG-03",
+        "RG-21",
+        "RG-146"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E83",
+      "source_identifier": "E83",
+      "title": "Definição de avatāra tradicional e definição elevada do CC–RO sem etiqueta clara de planos",
+      "detail": "Avatāra é descrito em fontes como descida/manifestação de uma divindade, especialmente em listas de Vishnu. A definição RG-103 como entrelaçamento CC–RO é uma definição interna/analógica do modelo, não a definição histórica geral do termo.",
+      "source": "autoauditoria_de_proveniencia_2026-12-22",
+      "epistemic_state": "DISTINCAO_DE_PLANOS_NECESSARIA",
+      "related_rules": [
+        "RG-28",
+        "RG-103",
+        "RG-146"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
     }
   ],
   "open_conflict_targets": [
@@ -1413,6 +1722,41 @@
       "title": "Conflito relacional Parvati/Vishnu/Shiva/Lakshmi",
       "detail": "A atribuição e a relação integradora permanecem em paralelo; nenhuma resolução por inferência.",
       "source": "manual-volume-i-brahma"
+    },
+    {
+      "id": "RG-ID-COLLISION-147",
+      "title": "Colisão de identificador RG-147",
+      "detail": "RG-147 já nomeava a elevação integral do horizonte e é agora apresentado pelo usuário como Não Omitir Lakshmi. Ambas as formulações são preservadas: regra recebida ocupa RG-147 e a anterior migra para RG-152.",
+      "source": "corpus_previo_vs_feedback_2026-12-22",
+      "status": "RESOLVIDO_COM_MIGRACAO_AUDITAVEL"
+    },
+    {
+      "id": "ERROR-ID-COLLISION-E73",
+      "title": "Colisão de identificador de erro E73",
+      "detail": "E73 já nomeava o bug de consumidor semântico ausente; novo feedback usa E73 para o conflito de atribuição de Parvati. Ambas as ocorrências foram separadas como E73-ENGINE e E73-TRIDEVI.",
+      "source": "corpus_previo_vs_feedback_2026-12-22",
+      "status": "RESOLVIDO_COM_IDENTIDADES_DISTINTAS"
+    },
+    {
+      "id": "ERROR-ID-COLLISION-E74",
+      "title": "Colisão de identificador de erro E74",
+      "detail": "E74 já nomeava a defasagem transitória de commits/CI; novo feedback usa E74 para a distinção Brahma/avatara. Ambas as ocorrências foram separadas como E74-CI e E74-BRAHMA.",
+      "source": "corpus_previo_vs_feedback_2026-12-22",
+      "status": "RESOLVIDO_COM_IDENTIDADES_DISTINTAS"
+    },
+    {
+      "id": "DASHAVATARA-SEQUENCE-VARIANTS",
+      "title": "Variantes textuais da sequência Dashavatara",
+      "detail": "Vāmana Purāṇa e Narasiṃha Purāṇa apresentam variantes diferentes de Krishna/Balarama/Buddha; preservar cada sequência por fonte.",
+      "source": "fontes_Purana_consultadas_2026-12-22",
+      "status": "ABERTO_PARA_RECONCILIACAO_DE_RAMO"
+    },
+    {
+      "id": "HANUMAN-SOURCE-VARIANTS",
+      "title": "Atribuições tradicionais de Hanuman a Rudra/Shiva e outros polos",
+      "detail": "A identificação de Hanuman como um dos onze Rudras ou 11º Rudra é tradição documentada em contextos Shaiva, mas não universal; relatos adicionais precisam de fonte primária específica.",
+      "source": "Lutgendorf_Hanumans_Tale_e_fontes_recebidas",
+      "status": "ABERTO_PARA_FONTE_PRIMARIA_POR_RAMO"
     }
   ],
   "preflight_findings": [
@@ -1550,5 +1894,208 @@
       "epistemic_state": "REAL_FINDING_DO_INPUT_DEMONSTRACAO"
     }
   ],
-  "source_inventory_scope": "PARCIAL_CONHECIDO; eventos E64-E71, E73 e E74, quatro conflitos e 19 findings recuperados; não inferir ausência nem inventar E72 ou eventos fora das fontes disponíveis."
+  "source_inventory_scope": "PARCIAL_CONHECIDO; eventos E55-E59, E64-E83 (com colisões E73/E74 explicitamente diferenciadas), conflitos, findings e referências acadêmicas/museológicas listadas. Não inferir eventos não fornecidos nem inventar E72 antes do recebimento; E72 agora tem proveniência no feedback de 2026-12-22.",
+  "rule_id_migrations": [
+    {
+      "old_id": "RG-147",
+      "new_id": "RG-152",
+      "date": "2026-12-22",
+      "reason": "O usuário apresentou nova regra com o identificador RG-147. Para preservar ambos os conteúdos sem colisão, a regra de elevação integral anteriormente registrada sob RG-147 foi migrada para RG-152; a formulação antiga permanece integral no histórico e no objeto migrado.",
+      "old_content_fingerprint": "sha256-of-prior-record-not-computed",
+      "historical_snapshot_path": "data/rules.index.v1.json@before-RG147-migration",
+      "preserve_prior_horizon_targets": true
+    }
+  ],
+  "source_registry": [
+    {
+      "id": "SOURCE-S01-IEP-KASHMIRI",
+      "title": "Kashmiri Shaiva Philosophy",
+      "author": "Internet Encyclopedia of Philosophy",
+      "year": null,
+      "source_type": "academic_encyclopedia",
+      "url": "https://iep.utm.edu/kashmiri/",
+      "claims": [
+        "Pratyabhijña/Trika como tradições monistas específicas",
+        "Shiva-Shakti inseparáveis por analogia fogo-calor",
+        "Prakasha/Vimarsha e auto-reconhecimento"
+      ],
+      "limitations": "Não representa todas as escolas Shaivas; o próprio artigo distingue tradições monistas e Shaiva Siddhanta dualista."
+    },
+    {
+      "id": "SOURCE-S02-CAMBRIDGE-KARMA-REBIRTH",
+      "title": "Karma and Rebirth in Hinduism",
+      "author": "Swami Medhananda; Cambridge University Press",
+      "year": 2025,
+      "source_type": "academic_monograph_element",
+      "url": "https://www.cambridge.org/core/elements/karma-and-rebirth-in-hinduism/93C67F86CB4CA592A37E8BBD96F18018",
+      "claims": [
+        "No Shaivismo não-dual tântrico da Caxemira, Shiva é prakasha e vimarsha",
+        "Shiva manifesta-se no mundo por sua shakti"
+      ],
+      "limitations": "O capítulo trata de Kashmir Shaivism em contexto de karma/rebirth; não deve ser extrapolado a todas as tradições hindus."
+    },
+    {
+      "id": "SOURCE-S03-NATHAS-TRIKA",
+      "title": "Trika",
+      "author": "Natha Tradition Dictionary",
+      "year": null,
+      "source_type": "tradition_glossary",
+      "url": "https://www.nathas.org/en/dictionary/trika/",
+      "claims": [
+        "Iccha-shakti, Jnana-shakti e Kriya-shakti como tríade de potência"
+      ],
+      "limitations": "Fonte de tradição/glossário, não substitui edição crítica de Abhinavagupta/Utpaladeva."
+    },
+    {
+      "id": "SOURCE-S04-OXFORD-PARVATI",
+      "title": "Pārvatī",
+      "author": "Ellen Goldberg; Oxford Bibliographies in Hinduism",
+      "year": 2012,
+      "source_type": "academic_reference",
+      "url": "https://academic.oup.com/reference/62357/reference-article-abstract/554514879",
+      "claims": [
+        "Parvati descrita como esposa de Shiva e também sua shakti",
+        "Parvati como figura em seu próprio direito; associação com Shiva"
+      ],
+      "limitations": "Síntese de referência; não esgota todas as tradições locais e regionais."
+    },
+    {
+      "id": "SOURCE-S05-UWA-TRIDEVI",
+      "title": "Expressions of India — Berndt Museum of Anthropology",
+      "author": "Michael Houston e Sofie Nielsen; University of Western Australia",
+      "year": 2020,
+      "source_type": "museum_publication",
+      "url": "https://www.uwa.edu.au/lwag/-/media/documents/berndt-museum-of-anthropology_expressions-of-india_occasional-paper-no17.pdf",
+      "claims": [
+        "Tridevi como Saraswati, Lakshmi e Parvati",
+        "Correspondência da tríade com Brahma, Vishnu e Shiva"
+      ],
+      "limitations": "Material museológico de síntese; usar para a estrutura tradicional documentada, não como prova de unanimidade universal."
+    },
+    {
+      "id": "SOURCE-S06-OXFORD-TRIMURTI",
+      "title": "The Hindu Trinity (Trimūrti)",
+      "author": "Arvind Sharma; Oxford Academic",
+      "year": 2001,
+      "source_type": "academic_book_chapter",
+      "url": "https://academic.oup.com/book/12694/chapter-abstract/162719325",
+      "claims": [
+        "Trimurti como Brahma-criador, Vishnu-preservador, Shiva-destruidor",
+        "Doutrina desenvolvida até os tempos Gupta e ocasionalmente popular",
+        "Interpretação da tríade como manifestações de um Supremo"
+      ],
+      "limitations": "A fonte assinala que a doutrina não foi igualmente popular em todos os círculos."
+    },
+    {
+      "id": "SOURCE-S07-UCLA-VISHNU-AVATARS",
+      "title": "Avatars of Vishnu",
+      "author": "MANAS / UCLA South Asia",
+      "year": null,
+      "source_type": "university_educational_resource",
+      "url": "https://southasia.ucla.edu/religions/avatars-divinities/avatars-of-vishnu/",
+      "claims": [
+        "Avatara como descida/encarnação/manifestação de Vishnu",
+        "Puranas como fontes principais para a tradição dos avatares"
+      ],
+      "limitations": "A frase 'Vishnu alone has avatars' é uma síntese de um enquadramento da Trimurti e não deve ser convertida em proibição universal para todas as tradições."
+    },
+    {
+      "id": "SOURCE-S08-PURANA-AVATAR-LISTS",
+      "title": "Avatāras in Various Purāṇas",
+      "author": "Society for Asian Art",
+      "year": null,
+      "source_type": "museum_educational_handout",
+      "url": "https://www.societyforasianart.org/sites/default/files/Avata%CC%84ras%20of%20Vis%CC%A3n%CC%A3u%20Reduced.pdf",
+      "claims": [
+        "Vamana Purana: Krishna em 8, Buddha em 9",
+        "Narasimha Purana: Balarama em 8, Krishna em 9"
+      ],
+      "limitations": "Handout comparativo; listas específicas devem ser citadas com Purana, capítulo e tradição."
+    },
+    {
+      "id": "SOURCE-S09-SOAS-SAPTARSI",
+      "title": "Traditions of the Saptarsi Group Down to the End of the Gupta Period",
+      "author": "John Edward Mitchiner; PhD thesis, SOAS/University of London",
+      "year": 1976,
+      "source_type": "doctoral_thesis",
+      "url": "https://soas-repository.worktribe.com/previewfile/415471/10672692.pdf",
+      "claims": [
+        "Prajapatis e filhos mentais de Brahma são listas variáveis",
+        "O número e os membros dos filhos mentais mudam entre textos",
+        "Manus e rishis aparecem em classificações que não devem ser fundidas sem contexto"
+      ],
+      "limitations": "Estudo histórico de um corpus específico; a própria tese mostra diferenças entre textos."
+    },
+    {
+      "id": "SOURCE-S10-LUTGENDORF-HANUMAN",
+      "title": "Hanuman's Tale: The Messages of a Divine Monkey",
+      "author": "Philip Lutgendorf",
+      "year": 2007,
+      "source_type": "academic_monograph",
+      "url": "https://journeytothewestresearch.com/wp-content/uploads/2019/01/philip_lutgendorf_hanumans_tale_the_messages_obookfi.pdf",
+      "claims": [
+        "Hanuman como um dos onze Rudras/11º avatara de Rudra-Shiva em identificação posterior",
+        "A associação pode refletir reivindicação sectária Shaiva"
+      ],
+      "limitations": "A formulação de Lutgendorf qualifica a identidade como desenvolvimento posterior, não identidade pan-hindu universal."
+    },
+    {
+      "id": "SOURCE-S11-DAI-SHARABHA",
+      "title": "Tukkacci: A Royal Cola Temple at the Beginning of the 12th Century",
+      "author": "Vincent Lefèvre; Deutsches Archäologisches Institut",
+      "year": 2003,
+      "source_type": "archaeology_conference_proceedings",
+      "url": "https://publications.dainst.org/books/dai/catalog/view/2043/2485/4592",
+      "claims": [
+        "Iconografia de Sharabha em tradição Shaiva e relação com Narasimha"
+      ],
+      "limitations": "Estudo de objeto/templo e contexto iconográfico específico."
+    },
+    {
+      "id": "SOURCE-S12-OXFORD-KALI-PARVATI",
+      "title": "Caṇḍikā, Pārvatī’s Unwanted Self",
+      "author": "Bihani Sarkar; British Academy Scholarship Online / Oxford Academic",
+      "year": 2017,
+      "source_type": "academic_book_chapter",
+      "url": "https://doi.org/10.5871/bacad/9780197266106.003.0003",
+      "claims": [
+        "Kali/Durga e Parvati apresentam identificações e transformações em contextos Shaiva específicos",
+        "A relação não é uma identidade simples e universal"
+      ],
+      "limitations": "Capítulo trata de contextos históricos específicos, c. séculos V–VII."
+    },
+    {
+      "id": "SOURCE-S13-KINSLEY-KALI",
+      "title": "'The Taming of the Shrew' On the history of the goddess Kālī",
+      "author": "David R. Kinsley; Studies in Religion/Sciences Religieuses",
+      "year": 1972,
+      "source_type": "peer_reviewed_journal_article",
+      "url": "https://journals.sagepub.com/doi/10.1177/000842987200100406",
+      "claims": [
+        "Kali tem trajetória textual própria e relações variáveis com outras formas da Deusa"
+      ],
+      "limitations": "Artigo sobre trajetória histórica de Kali, não regra universal sobre sua identidade."
+    }
+  ],
+  "identifier_conflicts": [
+    {
+      "id": "RG-147",
+      "previous_rule_id": "RG-147",
+      "new_rule_id": "RG-147",
+      "resolution": "A regra anterior foi migrada para RG-152; a regra fornecida pelo usuário sobre Lakshmi passa a ocupar RG-147; migração preservada no histórico."
+    },
+    {
+      "id": "E73",
+      "previous_event_id": "E73-ENGINE",
+      "new_event_id": "E73-TRIDEVI",
+      "resolution": "Dois eventos distintos com o mesmo identificador declarado por fontes diferentes; nomes internos distintos e source_identifier preservado."
+    },
+    {
+      "id": "E74",
+      "previous_event_id": "E74-CI",
+      "new_event_id": "E74-BRAHMA",
+      "resolution": "Dois eventos distintos com o mesmo identificador declarado por fontes diferentes; nomes internos distintos e source_identifier preservado."
+    }
+  ],
+  "latest_source_id": "SHIVA-SHAKTI-TRIMURTI-AVATARES-TRIDEVI-RECEBIDO-2026-12-22"
 }

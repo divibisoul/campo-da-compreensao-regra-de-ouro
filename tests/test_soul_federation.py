@@ -1,0 +1,73 @@
+import json
+import unittest
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def load(name):
+    return json.loads((ROOT / "data" / name).read_text(encoding="utf-8"))
+
+
+class SoulFederationAuditTests(unittest.TestCase):
+    def test_nine_repository_roles_are_explicit(self):
+        manifest = load("manifestations.v1.json")
+        repos = {item["id"]: item for item in manifest["soul_repositories"]}
+        expected = {
+            "SOUL-REPO-CCRO", "SOUL-REPO-N01", "SOUL-REPO-N02",
+            "SOUL-REPO-N03", "SOUL-REPO-N04", "SOUL-REPO-N05",
+            "SOUL-REPO-N06", "SOUL-REPO-N07", "SOUL-REPO-SARA",
+        }
+        self.assertEqual(set(repos), expected)
+        self.assertEqual(repos["SOUL-REPO-CCRO"]["role"], "GOVERNANCE_AUDITOR")
+        self.assertEqual(repos["SOUL-REPO-SARA"]["role"], "TRANSVERSAL_NOT_N08")
+        self.assertFalse(repos["SOUL-REPO-CCRO"]["mesh_peer"])
+        self.assertFalse(repos["SOUL-REPO-SARA"]["mesh_peer"])
+
+    def test_mesh_health_matrix_distinguishes_advertisement_from_handler(self):
+        manifest = load("manifestations.v1.json")
+        health = manifest["soul_mesh_contract"]["health_matrix"]
+        self.assertEqual(set(health), {"N01", "N02", "N03", "N04", "N05", "N06"})
+        self.assertEqual(health["N01"], "PRESENT")
+        self.assertEqual(health["N02"], "PRESENT")
+        self.assertEqual(health["N04"], "PRESENT")
+        self.assertIn("MISSING", health["N03"])
+        self.assertIn("MISSING", health["N05"])
+        self.assertIn("MISSING", health["N06"])
+
+    def test_n07_candidate_is_not_main(self):
+        manifest = load("manifestations.v1.json")
+        n07 = next(x for x in manifest["soul_repositories"] if x["id"] == "SOUL-REPO-N07")
+        self.assertEqual(n07["candidate_pr"]["state"], "OPEN_NOT_MERGED")
+        self.assertNotEqual(n07["main_commit"], n07["candidate_pr"]["head_sha"])
+
+    def test_repository_sources_and_targets_are_all_registered(self):
+        rules = load("rules.index.v1.json")
+        source_ids = {x["id"] for x in rules["source_registry"]}
+        expected_sources = {f"SOURCE-SOUL-{n}" for n in ["CCRO", "N01", "N02", "N03", "N04", "N05", "N06", "N07", "SARA"]}
+        self.assertTrue(expected_sources.issubset(source_ids))
+        target_ids = {x["id"] for x in rules["additional_horizon_targets"]}
+        expected_targets = {f"SOUL-REPO-{n}" for n in ["CCRO", "N01", "N02", "N03", "N04", "N05", "N06", "N07", "SARA"]}
+        self.assertTrue(expected_targets.issubset(target_ids))
+        self.assertIn("SOUL-MESH-CONTRACT-1.1.0", target_ids)
+        self.assertIn("E107", {x["id"] for x in rules["feedback_error_events"]})
+
+    def test_horizon_v4_is_complete_as_a_queue_not_as_semantic_execution(self):
+        horizon = load("horizon-cycle.v4.json")
+        self.assertEqual(horizon["manifest"]["target_count"], 447)
+        self.assertEqual(horizon["manifest"]["unique_target_count"], 447)
+        self.assertEqual(horizon["manifest"]["category_count"], 44)
+        self.assertEqual(horizon["completed_target_count"], 0)
+        self.assertFalse(horizon["cycle_executed"])
+
+    def test_tocha_v6_points_to_horizon_v4_and_does_not_claim_current_head_ci(self):
+        tocha = load("tocha.v6.json")
+        self.assertEqual(tocha["current_horizon"]["horizon_id"], "HORIZON-CCRO-2026-12-22-004")
+        self.assertEqual(tocha["current_horizon"]["target_count"], 447)
+        self.assertFalse(tocha["cycle_executed"])
+        self.assertEqual(tocha["current_branch_ci_validation"]["status"], "NOT_RUN_FOR_CURRENT_HEAD")
+
+
+if __name__ == "__main__":
+    unittest.main()

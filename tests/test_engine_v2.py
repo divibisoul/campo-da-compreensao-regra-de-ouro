@@ -49,7 +49,7 @@ class EngineV2Tests(unittest.TestCase):
             DATA/"engine-config.v1.json",DATA/"manifestations.v1.json",
             self.runtime,DATA/"rg109-demo.received.json",self.evidence)
         self.assertEqual(result["status"],"TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE")
-        route_path=next((self.runtime/"recovery_routes").glob("*ITEM_SOURCE_FORMULATION_MISSING.json"))
+        route_path=next((self.runtime/"recovery_routes").glob("*ITEM-SOURCE-FORMULATION-MISSING.json"))
         route=json.loads(route_path.read_text(encoding="utf-8"))
         self.assertFalse(route["canonical_source_recovered"])
         self.assertTrue(route["rule_card"]["not_equivalent_to_missing_historical_source"])

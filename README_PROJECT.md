@@ -2,20 +2,28 @@
 
 Este repositório é o núcleo independente do **Campo da Compreensão (CC) + Regra de Ouro (RO)**.
 
-## Integridade
-- Preservação aditiva: não apagar nem substituir fontes históricas.
-- Proveniência: cada afirmação deve apontar para a fonte e versão.
-- Separação de estados: conceito, proposta, documentação, teste, persistência e operação não são equivalentes.
-- Ausência de fonte gera finding e rota alternativa, sem fabricar formulação histórica.
-- Sínteses são índices e não substituem os registros integrais.
-- Um bloqueio não é estado terminal: gera transmutação e reaplicação global (RG-127–RG-129).
+## Fundamento de operação
+CC e RO são distinções analíticas de uma operação integrada: o Campo investiga; a Regra de Ouro metaboliza; o resultado retorna ao Campo e reabre o horizonte. Nenhuma aplicação substantiva é considerada completa com apenas um desses movimentos.
 
-## Situação atual
-- Engine padrão: **v0.4.0** (corpus atualizado para RG-134; reaplicação global ampliada), com Evidence Binding por arquivo real e SHA-256; alvos individuais para as 14 dimensões, quatro modos de consciência e claims.
-- CI mais recente aprovado para o Volume I / Engine 0.4.0: [run #51136339592](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51136339592), com 12 testes aprovados.
-- Preflight RG-109: 19 findings, 19 rotas alternativas, 19 cartões RGA e 270 alvos no escopo global após Volume I e RG-130–RG-134.
-- Resultado do ciclo: `TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE`.
-- Execução integral dos 254 alvos: ainda não demonstrada.
+Cada degrau aceito eleva o horizonte do conjunto inteiro. As versões históricas são preservadas, mas as definições anteriores precisam ser revisitadas sob a nova compreensão. O nivelamento é integral: nenhum alvo sobe isoladamente.
+
+## Integridade
+- Preservação aditiva e não destrutiva: fontes, versões, conflitos e proveniência não são apagados.
+- Evidência verificável: estado documental, teste de software, persistência, ciclo individual e operação global são categorias distintas.
+- Ausência de fonte gera finding e rota alternativa, nunca uma formulação histórica inventada.
+- Um bloqueio é sinal para transmutação e reabertura, não estado terminal (RG-127–RG-129).
+- Nenhum alvo recebe cycle_executed=true apenas por estar no escopo ou na fila.
+- Premissas internas do modelo não são apresentadas como conclusões científicas.
+
+## Situação atual — 2026-12-22
+- Engine: **v0.5.0**; a arquitetura de horizonte integrado e a validação por item foram adicionadas.
+- Corpus: **144 registros RG**; RG-135–RG-138 aparecem como referências não localizadas, não como regras inventadas.
+- Seis formulações históricas seguem ausentes: RG-31, RG-32 e RG-99–RG-102.
+- O preflight anterior identificou 19 findings; a lista foi copiada para registro durável.
+- Ciclo v0.4: 270 alvos enfileirados, não executados.
+- Novo horizonte HORIZON-CCRO-2026-12-22-001: **284 registros individuais previstos**, todos pendentes de ciclo semântico CC–RO.
+- Operação semântica global: **PENDENTE**. Nenhuma das 284 execuções foi declarada concluída.
+- CI v0.4 anterior: [run #51136529025 — success](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51136529025). A CI da revisão v0.5.0 deve validar os novos contratos e testes.
 
 ## Documentação
 - [Estado inicial](docs/ESTADO-INICIAL.md)
@@ -26,6 +34,11 @@ Este repositório é o núcleo independente do **Campo da Compreensão (CC) + Re
 - [Rotas alternativas](docs/ROTAS-ALTERNATIVAS-RG127-129.md)
 - [Engine v1 — semântica não terminal](docs/ENGINE-V1-SEMANTICA-NAO-TERMINAL.md)
 - [Evidence Binding v0.3](docs/EVIDENCE-BINDING-v0.3.md)
-- [Estado atual da implementação v0.3](docs/ESTADO-IMPLEMENTACAO-CICLO360-v0.3.md)\n- [Manual Volume I — O Início (Brahma), texto recebido](docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md)\n- [Dados estruturados do Volume I](data/manual-volume-i-brahma.v1.json)\n- [Auditoria de claims, estados e contagens — Volume I](docs/AUDITORIA-VOLUME-I-E55-E59.md)
+- [Estado de implementação Ciclo 360°](docs/ESTADO-IMPLEMENTACAO-CICLO360-v0.3.md)
+- [Manual Volume I — O Início (Brahma)](docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md)
+- [Dados estruturados do Volume I](data/manual-volume-i-brahma.v1.json)
+- [Auditoria integrada E64–E73 e novo horizonte](docs/AUDITORIA-CCRO-INTEGRAL-FEEDBACK-E64-E73-2026-12-22.md)
+- [Registro durável do CI anterior](records/CI-51136339592-EVIDENCIA-DURAVEL.md)
+- [Ciclo de horizonte integral reaberto](records/CICLO-HORIZONTE-360-REABERTO-2026-12-22.md)
 
 A transcrição literal integral dos prompts históricos e a recuperação das formulações originais ausentes continuam em andamento.

@@ -2097,5 +2097,62 @@
       "resolution": "Dois eventos distintos com o mesmo identificador declarado por fontes diferentes; nomes internos distintos e source_identifier preservado."
     }
   ],
-  "latest_source_id": "SHIVA-SHAKTI-TRIMURTI-AVATARES-TRIDEVI-RECEBIDO-2026-12-22"
+  "latest_source_id": "SHIVA-SHAKTI-TRIMURTI-AVATARES-TRIDEVI-RECEBIDO-2026-12-22",
+  "additional_horizon_targets": [
+    {
+      "id": "TRIDEVI-CLASSICAL-TRIAD",
+      "target_type": "taxonomy_boundary",
+      "label": "Tridevi clássica: Saraswati-Lakshmi-Parvati"
+    },
+    {
+      "id": "SHAKTI-EXTENDED-FOUR-MODES",
+      "target_type": "taxonomy_boundary",
+      "label": "Configuração ampliada CC–RO: quatro modos de Śakti"
+    },
+    {
+      "id": "HANUMAN-CLASSIFICATION",
+      "target_type": "classification_boundary",
+      "label": "Hanuman: figura masculina/Rudra-linked, fora da Tridevi"
+    },
+    {
+      "id": "BRAHMA-CREATION-TAXONOMY",
+      "target_type": "tradition_branch",
+      "label": "Prajapatis, filhos mentais, Manus e outras criações associadas a Brahma"
+    },
+    {
+      "id": "AVATAR-SEQUENCE-VAMANA-PURANA",
+      "target_type": "tradition_branch",
+      "label": "Dashavatara no Vāmana Purāṇa 4.2"
+    },
+    {
+      "id": "AVATAR-SEQUENCE-NARASIMHA-PURANA",
+      "target_type": "tradition_branch",
+      "label": "Dashavatara no Narasiṃha Purāṇa 54"
+    },
+    {
+      "id": "AVATAR-SEQUENCE-CCRO-RECEIVED",
+      "target_type": "tradition_branch",
+      "label": "Ramo de sequência recebido pelo CC–RO — não equivalente a sequência-fonte sem citação"
+    },
+    {
+      "id": "AVATARA-TRADITION-VS-CCRO-DEFINITION",
+      "target_type": "claim_provenance",
+      "label": "Distinção entre avatāra tradicional e definição interna RG-103"
+    },
+    {
+      "id": "CLAIM-SAT-CHIT-ANANDA-SHIVA",
+      "target_type": "claim_provenance",
+      "label": "Sat-Cit-Ānanda aplicado a Shiva — proveniência tradicional específica pendente"
+    },
+    {
+      "id": "CLAIM-SHIVA-KALA-STATIC",
+      "target_type": "claim_provenance",
+      "label": "Shiva como Kāla estático — proveniência tradicional específica pendente"
+    },
+    {
+      "id": "CLAIM-TRIMURTI-SIMULTANEITY",
+      "target_type": "claim_provenance",
+      "label": "Simultaneidade 1+3 da Trimurti — premissa/síntese interna do modelo"
+    }
+  ]
 }

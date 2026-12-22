@@ -1310,5 +1310,232 @@
     "RG-138"
   ],
   "current_horizon_id": "HORIZON-CCRO-2026-12-22-001",
-  "current_horizon_state": "PENDING_CC_RO_INTEGRATED_REVIEW"
+  "current_horizon_state": "PENDING_CC_RO_INTEGRATED_REVIEW",
+  "feedback_error_events": [
+    {
+      "id": "E64",
+      "title": "Divergência aritmética entre total declarado e intervalo inclusivo",
+      "detail": "Manual Volume I declara 134; RG-00..RG-134 contém 135 posições inclusivas.",
+      "source": "feedback_usuario_2026-12-22",
+      "epistemic_state": "REAL_DOCUMENTAL"
+    },
+    {
+      "id": "E65",
+      "title": "Atribuição inconsistente Parvati/Lakshmi",
+      "detail": "Parvati aparece como Śakti de Vishnu e Shiva e em outra tabela como Śakti de Shiva; Lakshmi aparece em paralelo como Śakti de Vishnu. TRIDEVI-002 permanece sem resolução.",
+      "source": "feedback_usuario_2026-12-22",
+      "epistemic_state": "CONFLITO_DOCUMENTAL_REAL"
+    },
+    {
+      "id": "E66",
+      "title": "Resumo de 12/12 testes sem nomes",
+      "detail": "O resumo não listava os testes, embora o job CI possua os 12 nomes e resultados.",
+      "source": "feedback_usuario_2026-12-22",
+      "epistemic_state": "LACUNA_DE_APRESENTACAO_PARCIALMENTE_CORRIGIDA"
+    },
+    {
+      "id": "E67",
+      "title": "Resumo dos 270 alvos sem decomposição",
+      "detail": "O total foi validado por teste e composição do motor; faltava publicar distribuição por tipo e IDs.",
+      "source": "feedback_usuario_2026-12-22",
+      "epistemic_state": "LACUNA_DE_AUDITABILIDADE"
+    },
+    {
+      "id": "E68",
+      "title": "Resumo dos 19 findings sem enumeração",
+      "detail": "Os 19 findings estavam no log do job; a enumeração foi recuperada e copiada para registro durável.",
+      "source": "feedback_usuario_2026-12-22",
+      "epistemic_state": "LACUNA_DE_APRESENTACAO_CORRIGIDA"
+    },
+    {
+      "id": "E69",
+      "title": "Crítica sobre ausência de identificadores externos verificáveis",
+      "detail": "O repositório já continha Run ID, commit SHA, Artifact ID e digest; a crítica não considerou a fonte durável existente.",
+      "source": "feedback_usuario_2026-12-22",
+      "epistemic_state": "CRITICA_REFUTADA_APOS_VERIFICACAO"
+    },
+    {
+      "id": "E70",
+      "title": "Confusão entre inclusão no escopo e execução",
+      "detail": "cycle_executed=false enquanto item está no escopo/enfileirado é a distinção correta entre fila e execução, não inconsistência.",
+      "source": "feedback_usuario_2026-12-22",
+      "epistemic_state": "CRITICA_REFUTADA_APOS_VERIFICACAO"
+    },
+    {
+      "id": "E71",
+      "title": "Marcação contextual insuficiente da premissa interna",
+      "detail": "Premissa já estava em documentos-base e manifesto, mas deve ser marcada em cada claim que dela dependa.",
+      "source": "feedback_usuario_2026-12-22",
+      "epistemic_state": "PARCIALMENTE_CONFIRMADO"
+    },
+    {
+      "id": "E73",
+      "title": "Ausência de consumidor semântico da fila global por alvo",
+      "detail": "Motor criava fila heterogênea mas não implementava gate completo CC+RO por alvo e validação de conclusão do horizonte integral.",
+      "source": "autoauditoria_CCRO_2026-12-22",
+      "epistemic_state": "BUG_ARQUITETURAL_CONFIRMADO_E_CORRIGIDO_EM_V0_5"
+    }
+  ],
+  "open_conflict_targets": [
+    {
+      "id": "COUNT-003",
+      "title": "Total ativo declarado diverge dos registros RG carregados",
+      "detail": "Tocha histórica declara 129; corpus atual tem outro total. Preservar claims históricos e calcular sobre IDs.",
+      "source": "tocha-v2-and-engine-v1"
+    },
+    {
+      "id": "COUNT-004",
+      "title": "Intervalo RG-00..RG-128 omite o RG-129 referido no próprio material",
+      "detail": "Intervalo inclusivo contém 129 posições e conflita com a referência RG-129.",
+      "source": "tocha-v2-and-engine-v1"
+    },
+    {
+      "id": "COUNT-005",
+      "title": "Manual Volume I declara 134 mas RG-00..RG-134 possui 135 posições",
+      "detail": "Conservar o claim 134 e o cálculo 135 sem corrigir a fonte em silêncio.",
+      "source": "manual-volume-i-brahma"
+    },
+    {
+      "id": "TRIDEVI-002",
+      "title": "Conflito relacional Parvati/Vishnu/Shiva/Lakshmi",
+      "detail": "A atribuição e a relação integradora permanecem em paralelo; nenhuma resolução por inferência.",
+      "source": "manual-volume-i-brahma"
+    }
+  ],
+  "preflight_findings": [
+    {
+      "code": "CONSENT_REQUIRED",
+      "detail": "Consentimento e escopo autorizado não registrados na entrada de demonstração.",
+      "source_run": 51136339592,
+      "source_job": 157920103527,
+      "epistemic_state": "REAL_FINDING_DO_INPUT_DEMONSTRACAO"
+    },
+    {
+      "code": "SOURCE_EVIDENCE_MISSING",
+      "detail": "Nenhuma referência de evidência de origem fornecida.",
+      "source_run": 51136339592,
+      "source_job": 157920103527,
+      "epistemic_state": "REAL_FINDING_DO_INPUT_DEMONSTRACAO"
+    },
+    {
+      "code": "GATE_CRITERIA_MISSING",
+      "detail": "Critérios canônicos dos três portões não recuperados.",
+      "source_run": 51136339592,
+      "source_job": 157920103527,
+      "epistemic_state": "REAL_FINDING_DO_INPUT_DEMONSTRACAO"
+    },
+    {
+      "code": "SDTAN_DEFINITIONS_MISSING",
+      "detail": "Definições canônicas das nove fases SDTAN não recuperadas.",
+      "source_run": 51136339592,
+      "source_job": 157920103527,
+      "epistemic_state": "REAL_FINDING_DO_INPUT_DEMONSTRACAO"
+    },
+    {
+      "code": "AUDIT_DIMENSIONS_MISSING",
+      "detail": "Definições operacionais completas das 14 dimensões não carregadas.",
+      "source_run": 51136339592,
+      "source_job": 157920103527,
+      "epistemic_state": "REAL_FINDING_DO_INPUT_DEMONSTRACAO"
+    },
+    {
+      "code": "ARTIFACT-GATE_RESULTS",
+      "detail": "Três registros de resultados dos portões ausentes.",
+      "source_run": 51136339592,
+      "source_job": 157920103527,
+      "epistemic_state": "REAL_FINDING_DO_INPUT_DEMONSTRACAO"
+    },
+    {
+      "code": "ARTIFACT-SDTAN_PHASE_RESULTS",
+      "detail": "Nove registros de resultados das fases SDTAN ausentes.",
+      "source_run": 51136339592,
+      "source_job": 157920103527,
+      "epistemic_state": "REAL_FINDING_DO_INPUT_DEMONSTRACAO"
+    },
+    {
+      "code": "ARTIFACT-P1_LAYERS",
+      "detail": "Cinco registros das camadas P1 ausentes.",
+      "source_run": 51136339592,
+      "source_job": 157920103527,
+      "epistemic_state": "REAL_FINDING_DO_INPUT_DEMONSTRACAO"
+    },
+    {
+      "code": "ARTIFACT-T1_MODES",
+      "detail": "Três registros dos modos T1 ausentes.",
+      "source_run": 51136339592,
+      "source_job": 157920103527,
+      "epistemic_state": "REAL_FINDING_DO_INPUT_DEMONSTRACAO"
+    },
+    {
+      "code": "ARTIFACT-TRIDEVI_RESULTS",
+      "detail": "Três registros Tridevi ausentes.",
+      "source_run": 51136339592,
+      "source_job": 157920103527,
+      "epistemic_state": "REAL_FINDING_DO_INPUT_DEMONSTRACAO"
+    },
+    {
+      "code": "ARTIFACT-COLUMN_RESULTS",
+      "detail": "Dois registros das colunas ausentes.",
+      "source_run": 51136339592,
+      "source_job": 157920103527,
+      "epistemic_state": "REAL_FINDING_DO_INPUT_DEMONSTRACAO"
+    },
+    {
+      "code": "ARTIFACT-DIMENSION_RESULTS",
+      "detail": "Quatorze registros de dimensão ausentes.",
+      "source_run": 51136339592,
+      "source_job": 157920103527,
+      "epistemic_state": "REAL_FINDING_DO_INPUT_DEMONSTRACAO"
+    },
+    {
+      "code": "TRANSMUTATION_RULE_MISSING",
+      "detail": "Cartão de regra gerada não fornecido na entrada de demonstração.",
+      "source_run": 51136339592,
+      "source_job": 157920103527,
+      "epistemic_state": "REAL_FINDING_DO_INPUT_DEMONSTRACAO"
+    },
+    {
+      "code": "SELF_APPLICATION_EVIDENCE_MISSING",
+      "detail": "Autoaplicação sem evidência anexada à entrada.",
+      "source_run": 51136339592,
+      "source_job": 157920103527,
+      "epistemic_state": "REAL_FINDING_DO_INPUT_DEMONSTRACAO"
+    },
+    {
+      "code": "LEVELING_NOT_VERIFIED",
+      "detail": "Nivelamento 360° sem evidência.",
+      "source_run": 51136339592,
+      "source_job": 157920103527,
+      "epistemic_state": "REAL_FINDING_DO_INPUT_DEMONSTRACAO"
+    },
+    {
+      "code": "PERSISTENCE_NOT_VERIFIED",
+      "detail": "Persistência Tocha/RG/eventos não evidenciada pela entrada.",
+      "source_run": 51136339592,
+      "source_job": 157920103527,
+      "epistemic_state": "REAL_FINDING_DO_INPUT_DEMONSTRACAO"
+    },
+    {
+      "code": "RETURN_NOT_RECORDED",
+      "detail": "Retorno após persistência não registrado na entrada.",
+      "source_run": 51136339592,
+      "source_job": 157920103527,
+      "epistemic_state": "REAL_FINDING_DO_INPUT_DEMONSTRACAO"
+    },
+    {
+      "code": "CLOSURE_NOT_VERIFIED",
+      "detail": "Fechamento P7/P8 sem evidência na entrada.",
+      "source_run": 51136339592,
+      "source_job": 157920103527,
+      "epistemic_state": "REAL_FINDING_DO_INPUT_DEMONSTRACAO"
+    },
+    {
+      "code": "GLOBAL_REAPPLICATION_MISSING",
+      "detail": "Resultados da reaplicação global não fornecidos na entrada.",
+      "source_run": 51136339592,
+      "source_job": 157920103527,
+      "epistemic_state": "REAL_FINDING_DO_INPUT_DEMONSTRACAO"
+    }
+  ],
+  "source_inventory_scope": "PARCIAL_CONHECIDO; eventos E64-E71 e E73, quatro conflitos e 19 findings recuperados; não inferir ausência nem inventar E72 ou eventos fora das fontes disponíveis."
 }

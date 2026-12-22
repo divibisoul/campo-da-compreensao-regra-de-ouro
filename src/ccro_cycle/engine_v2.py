@@ -148,6 +148,13 @@ def build_global_reapplication_targets(rules_doc: dict[str, Any], manifestations
     add("MANUAL-VOLUME-I-BRAHMA","foundational_manual","Manual de Estruturação — Volume I: O Início (Brahma)")
     for error_id in ["E55","E56","E57","E58","E59"]:
         add("ERROR-"+error_id,"error_event",error_id)
+    for event in rules_doc.get("feedback_error_events", []):
+        add("ERROR-"+event["id"],"error_event",event.get("title",event["id"]))
+    for conflict in rules_doc.get("open_conflict_targets", []):
+        add("CONFLICT-"+conflict["id"],"open_conflict",conflict.get("title",conflict["id"]))
+    for finding in rules_doc.get("preflight_findings", []):
+        slug=re.sub(r"[^A-Z0-9]+","-",finding["code"].upper()).strip("-")
+        add("FINDING-RG109-"+slug,"preflight_finding",finding["code"])
     add("CLAIM-STATUS-MODEL","epistemic_model","Classificação epistemológica aplicada a afirmações (claims), não a entidades")
     for i in range(1,9): add(f"STATE-SLOT-{i:02d}","claim_state_slot","Estado epistemológico de claim; definição canônica pendente")
     for i in range(1,4): add(f"GATE-{i}","gate","Critérios canônicos pendentes")

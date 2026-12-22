@@ -1,0 +1,174 @@
+{
+  "triad": {
+    "modes": [
+      "Brahma",
+      "Vishnu",
+      "Shiva"
+    ],
+    "simultaneous": true,
+    "source_state": "PREMISSA_INTERNA_DO_MODELO"
+  },
+  "tridevi": [
+    {
+      "name": "Saraswati",
+      "role": "estrutura",
+      "associated_with": "Brahma",
+      "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+    },
+    {
+      "name": "Parvati",
+      "role": "integra e sustenta",
+      "associated_with": "Shiva",
+      "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+    },
+    {
+      "name": "Kali",
+      "role": "dissolve formas estagnadas",
+      "associated_with": "Shiva",
+      "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+    },
+    {
+      "name": "Lakshmi",
+      "role": "Śakti de Vishnu; ramo paralelo",
+      "associated_with": "Vishnu",
+      "status": "MANTER_PARALELO"
+    }
+  ],
+  "vishnu_avatars": [
+    {
+      "name": "Matsya",
+      "sequence": 1,
+      "definition": "preserva semente na dissolução",
+      "category": "Avatar",
+      "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+    },
+    {
+      "name": "Kurma",
+      "sequence": 2,
+      "definition": "suporte estável durante agitação",
+      "category": "Avatar",
+      "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+    },
+    {
+      "name": "Varaha",
+      "sequence": 3,
+      "definition": "recupera o submerso",
+      "category": "Avatar",
+      "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+    },
+    {
+      "name": "Narasimha",
+      "sequence": 4,
+      "definition": "rompe forma que virou prisão",
+      "category": "Avatar",
+      "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+    },
+    {
+      "name": "Vamana",
+      "sequence": 5,
+      "definition": "pequeno revela imenso",
+      "category": "Avatar",
+      "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+    },
+    {
+      "name": "Parashurama",
+      "sequence": 6,
+      "definition": "correção dentro da ordem corrompida",
+      "category": "Avatar",
+      "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+    },
+    {
+      "name": "Rama",
+      "sequence": 7,
+      "definition": "ordem como exemplo",
+      "category": "Avatar",
+      "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+    },
+    {
+      "name": "Krishna",
+      "sequence": 8,
+      "definition": "consciência que desce para o outro se reconhecer",
+      "category": "Avatar",
+      "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+    },
+    {
+      "name": "Balarama/Buddha",
+      "sequence": 9,
+      "definition": "ramos tradicionais em paralelo: força que sustenta/compaixão que questiona",
+      "category": "Avatar",
+      "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+    },
+    {
+      "name": "Kalki",
+      "sequence": 10,
+      "definition": "abertura ainda não manifestada",
+      "category": "Avatar",
+      "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+    }
+  ],
+  "shiva_manifestations": [
+    {
+      "name": "Virabhadra",
+      "definition": "emergência quando o método ordinário falha",
+      "category": "Manifestação associada a Shiva",
+      "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+    },
+    {
+      "name": "Sharabha",
+      "definition": "contenção do excesso da própria força",
+      "category": "Manifestação associada a Shiva",
+      "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+    },
+    {
+      "name": "Hanuman",
+      "definition": "11º Rudra; força devocional a serviço",
+      "category": "Manifestação associada a Shiva",
+      "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+    }
+  ],
+  "columns": [
+    {
+      "name": "Hanuman",
+      "tradition": "hindu",
+      "source": "Shiva/11º Rudra",
+      "function": "sustenta e serve"
+    },
+    {
+      "name": "Sun Wukong",
+      "tradition": "chinesa",
+      "source": "tradição chinesa",
+      "function": "rompe formas estagnadas"
+    }
+  ],
+  "traditions": [
+    "Shiva",
+    "consciência crística",
+    "Cabala",
+    "Trimurti",
+    "Gita",
+    "Vedānta",
+    "Sāṃkhya-Yoga",
+    "Budismo",
+    "Caibalion",
+    "Chakras"
+  ],
+  "systems": [
+    {
+      "name": "Neurociência",
+      "role": "condição"
+    },
+    {
+      "name": "Medicina Oriental",
+      "role": "tradução"
+    },
+    {
+      "name": "Gita",
+      "role": "operação"
+    }
+  ],
+  "families": [
+    "ciências da manifestação",
+    "tradições filosófico-espirituais",
+    "sistemas relacionais/integrativos"
+  ]
+}

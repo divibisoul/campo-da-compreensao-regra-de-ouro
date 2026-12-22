@@ -31,7 +31,7 @@
     "current_horizon_alternative_route_target_count": 20,
     "current_horizon_category_count": 44,
     "current_horizon_source_count": 26,
-    "current_horizon_new_target_count": 95,
+    "current_horizon_new_target_count": 96,
     "current_horizon_error_event_target_count": 52,
     "current_horizon_repository_count": 10,
     "current_horizon_error_event_count": 47
@@ -191,7 +191,7 @@
     "semantic_execution": false,
     "notes": "Testes validam o código, os contratos e a igualdade do manifesto; não provam investigação semântica individual de nenhum dos 364 alvos."
   },
-  "last_touch": "Registrados E108–E110 e RG-171–RG-174; inventário corrigido para dez repositórios; horizonte v5 criado, sem execução semântica.",
+  "last_touch": "Tocha v7 e horizonte v5 persistidos; 165 registros RG, 460 alvos/44 categorias, dez repositórios; ciclos semânticos permanecem false.",
   "next_touch": "Revalidar motor/Tocha v7/horizonte v5 em CI; completar JEV no audit federado e manual; reconciliar PR #3/#4.",
   "prior_horizon": {
     "horizon_id": "HORIZON-CCRO-2026-12-22-001",

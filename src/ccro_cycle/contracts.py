@@ -134,9 +134,14 @@ def validate_ccro_review_record(
         for item in source_registry
         if isinstance(item, dict)
     ] if isinstance(source_registry, list) else []
-    if not isinstance(source_registry, list) or len(registry_ids) != len(source_registry):
+    if (
+        not isinstance(source_registry, list)
+        or len(registry_ids) != len(source_registry)
+        or any(not _nonempty(source_id) for source_id in registry_ids)
+    ):
         findings.append("REVIEW_SOURCE_REGISTRY_INVALID")
-    if len(set(registry_ids)) != len(registry_ids):
+        registry_ids = []
+    elif len(set(registry_ids)) != len(registry_ids):
         findings.append("REVIEW_SOURCE_REGISTRY_DUPLICATED")
     unknown_sources = sorted(set(source_refs) - set(registry_ids))
     if unknown_sources:
@@ -187,13 +192,13 @@ def validate_ccro_review_record(
         findings.append("ACTIONABILITY_MISSING")
         actionability = {}
     actionability_state = actionability.get("status")
-    if actionability_state not in ACTIONABILITY_STATES:
+    if not isinstance(actionability_state, str) or actionability_state not in ACTIONABILITY_STATES:
         findings.append("ACTIONABILITY_STATE_INVALID")
     if not _nonempty(actionability.get("rationale")):
         findings.append("ACTIONABILITY_RATIONALE_MISSING")
 
     disposition = ro.get("disposition")
-    if disposition not in RO_DISPOSITIONS:
+    if not isinstance(disposition, str) or disposition not in RO_DISPOSITIONS:
         findings.append("RO_DISPOSITION_INVALID")
     rgo_ref = record.get("rgo_finding_ref")
     if disposition == "ESCALATE_TO_RGO":
@@ -227,8 +232,10 @@ def validate_ccro_review_record(
         findings.append("HORIZON_UPDATE_MISSING")
         horizon_update = {}
     normalized_update = dict(horizon_update)
-    normalized_update.setdefault("time_review", time_review)
-    normalized_update.setdefault("releveling_3d", releveling)
+    if not isinstance(normalized_update.get("time_review"), dict):
+        normalized_update["time_review"] = time_review
+    if not isinstance(normalized_update.get("releveling_3d"), dict):
+        normalized_update["releveling_3d"] = releveling
 
     item_record = {
         "target_id": target.get("target_id"),

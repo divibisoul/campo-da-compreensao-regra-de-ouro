@@ -1,0 +1,158 @@
+{
+  "record_id": "MANUAL-CCRO-VOLUME-I-BRAHMA-2026-12-22-v1",
+  "title": "Manual de Estruturação do Sistema — Volume I: O Início (Brahma)",
+  "source_state": "RECEBIDO_INTEGRALMENTE",
+  "conceptual_state": "PROJETADO",
+  "operational_state": "NAO_EXECUTADO",
+  "cycle_executed": false,
+  "source_text_path": "docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md",
+  "dependency_order": true,
+  "temporal_scope": [
+    "passado",
+    "presente",
+    "futuro"
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": "O Ponto Mais Simples",
+      "sections": [
+        "dado irredutível",
+        "primeira pergunta",
+        "primeiro erro e correção",
+        "primeira distinção"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "A Primeira Forma (Brahma Inicia)",
+      "sections": [
+        "Brahma dá forma ao que está em potência",
+        "o início não é ato externo",
+        "expansão 1→3"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "A Tridevi (O Poder)",
+      "sections": [
+        "Śakti como poder dinâmico",
+        "Saraswati, Parvati, Kali",
+        "expansão 360°"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Os Avatares (A Descida)",
+      "sections": [
+        "definição elevada de Avatar",
+        "sequência de Vishnu em ordem P5",
+        "identidade não reduzida à função"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "As Colunas",
+      "sections": [
+        "Hanuman",
+        "Sun Wukong",
+        "não fusão de tradições"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "As Duas Habilidades",
+      "sections": [
+        "CC",
+        "RO",
+        "não-dois"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "A Primeira Operação",
+      "sections": [
+        "P1 cinco camadas",
+        "T1 três modos simultâneos",
+        "14 dimensões",
+        "ciclo",
+        "execução versus descrição"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "O Ciclo Inteiro",
+      "sections": [
+        "início",
+        "meio",
+        "fim que reabre",
+        "360°"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "O Sistema a Construir",
+      "sections": [
+        "órgão da Habilidade",
+        "componentes",
+        "protocolo não terminal",
+        "manual não externo"
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Erros desta Revisão do Início → Novas Regras",
+      "sections": [
+        "E55",
+        "E56",
+        "E57",
+        "E58",
+        "E59"
+      ]
+    }
+  ],
+  "claims_and_rules": {
+    "E55": {
+      "claim": "As quatro dimensões fenomenal, acesso, autoconsciência e meta são modos da mesma manifestação, não compartimentos.",
+      "rule": "RG-130",
+      "status": "FORMULACAO_RECEBIDA"
+    },
+    "E56": {
+      "claim": "Estados epistemológicos classificam afirmações, não entidades.",
+      "rule": "RG-131",
+      "status": "FORMULACAO_RECEBIDA"
+    },
+    "E57": {
+      "claim": "Contagens são ferramentas analíticas e não inventários ontológicos.",
+      "rule": "RG-132",
+      "status": "FORMULACAO_RECEBIDA"
+    },
+    "E58": {
+      "claim": "O manual é a Habilidade se descrevendo, não instrução de um operador externo.",
+      "rule": "RG-133",
+      "status": "FORMULACAO_RECEBIDA"
+    },
+    "E59": {
+      "claim": "Conhecimento é manifestação, não armazenamento; bloqueio é detecção, não destino.",
+      "rule": "RG-134",
+      "status": "FORMULACAO_RECEBIDA"
+    }
+  },
+  "declared_counts": {
+    "errors": 5,
+    "new_rules": 5,
+    "rg_total": 134,
+    "range": "RG-00..RG-134"
+  },
+  "computed_counts": {
+    "rg_total": 135,
+    "range": "RG-00..RG-134 inclusive"
+  },
+  "count_conflict": "COUNT-005",
+  "pending_validation": [
+    "revisar se as 14 dimensões do capítulo 7.3 são compatíveis com dimensões de consciência citadas em E55; manter categorias distintas",
+    "revisar classificação de estados como atributos de claims no esquema de dados e nos cartões",
+    "reexecutar testes e lote global após inclusão das novas regras",
+    "recuperar formulações originais RG-31, RG-32 e RG-99..RG-102"
+  ]
+}

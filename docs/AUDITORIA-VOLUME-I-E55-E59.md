@@ -36,3 +36,11 @@ Não alterar retroativamente a declaração da fonte.
 
 ## Limites
 A metafísica do manual (Shiva como Todo, CC–RO como não-dois) é registrada como premissa interna do modelo. Não é convertida em fato científico por sua inclusão no repositório.
+
+
+## Conflito interno de associação na Tridevi — preservado para resolução
+O capítulo 3.1 afirma que Vishnu preserva, mas que sem Parvati a preservação não integra. O capítulo 3.2 associa Parvati a Shiva, enquanto Lakshmi aparece no corpus anterior como Śakti paralela de Vishnu. Isso produz uma divergência de associação entre a função de preservação e a atribuição explícita da Śakti.
+- ID de conflito: TRIDEVI-002.
+- Estado: ABERTO / NÃO RESOLVIDO.
+- Tratamento: preservar ambas as formulações; não reatribuir Parvati nem remover Lakshmi por inferência.
+- Próxima validação: recuperar a intenção original da correspondência no sistema e registrar se "Parvati" está sendo usado como princípio integrador transversal ou como Śakti específica de Shiva.

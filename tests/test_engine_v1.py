@@ -20,6 +20,8 @@ class EngineV1Tests(unittest.TestCase):
   self.assertTrue((self.runtime/"events.jsonl").exists())
   self.assertTrue((self.runtime/"reapplications"/(result["global_reapplication_id"]+".json")).exists())
   self.assertTrue(list((self.runtime/"recovery_routes").glob("*.json")))
+  rule_cards=list((self.runtime/"recovery_rules").glob("*.json"))
+  self.assertEqual(len(rule_cards),len(list((self.runtime/"recovery_routes").glob("*.json"))))
   events=[json.loads(x) for x in (self.runtime/"events.jsonl").read_text().splitlines()]
   self.assertIn("ALTERNATIVE_ROUTE_PERSISTED",{x["event_type"] for x in events})
   self.assertIn("GLOBAL_REAPPLICATION_ENQUEUED",{x["event_type"] for x in events})

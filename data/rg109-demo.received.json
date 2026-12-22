@@ -1,0 +1,11 @@
+{
+  "input_id": "RG109-DEMO-RECEBIDA",
+  "target_id": "RG-109",
+  "source": "material_fundador_2026-12-22/secao-6",
+  "declaration": "O texto descreve um ciclo RG-109 em 14 passos, com geração de RG-113 e revisão proposta de RG-109 v2.",
+  "epistemic_state": "NARRATIVA_DECLARADA",
+  "source_evidence_refs": [],
+  "engine_execution_evidence_refs": [],
+  "cycle_executed": false,
+  "interpretation": "Recebido como demonstração narrativa/especificação de fluxo, não como prova de execução pelo motor."
+}

@@ -221,5 +221,41 @@ class IntegratedHorizonTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "external target source refs unknown"):
             build_horizon_queue(cycle, reapp, "HORIZON-EXT")
 
+
+    def test_completion_reads_and_persists_top_level_time_and_3d_axes(self):
+        from ccro_cycle.horizon import apply_target_completion
+        with tempfile.TemporaryDirectory() as tmp:
+            evidence = Path(tmp)
+            file = evidence / "axes.txt"
+            file.write_text("top-level axes evidence\\n", encoding="utf-8")
+            digest = hashlib.sha256(file.read_bytes()).hexdigest()
+            ref = [{"path": "axes.txt", "sha256": digest}]
+            item = {
+                "target_id": "SOUL-AXES", "horizon_id": "H-AXES",
+                "time_review": {"past": "REVIEWED", "present": "REVIEWED", "future": "REVIEWED"},
+                "releveling_3d": {
+                    "breadth": "REVIEWED",
+                    "height_and_responsibility": "REVIEWED",
+                    "depth_of_understanding": "REVIEWED",
+                },
+            }
+            cc = {"status": "COMPLETED", "evidence_refs": ref}
+            ro = {"status": "COMPLETED", "evidence_refs": ref}
+            update = {
+                "prior_horizon_preserved": True,
+                "what_remains": "Identidade preservada.",
+                "what_changes": "A revisão é integrada.",
+                "what_expands": "O escopo passa a incluir relações.",
+                "what_remains_indeterminate": "A execução sem evidência permanece indeterminada.",
+                "related_targets_reviewed": ["SOUL-AXES"],
+            }
+            checked = validate_target_completion(item, cc, ro, update, ref, evidence)
+            self.assertTrue(checked["cycle_executed"])
+            applied = apply_target_completion(item, cc, ro, update, ref, evidence)
+            self.assertEqual(applied["time_review"], item["time_review"])
+            self.assertEqual(applied["releveling_3d"], item["releveling_3d"])
+            self.assertEqual(applied["horizon_update"]["time_review"], item["time_review"])
+            self.assertEqual(applied["horizon_update"]["releveling_3d"], item["releveling_3d"])
+
 if __name__ == "__main__":
     unittest.main()

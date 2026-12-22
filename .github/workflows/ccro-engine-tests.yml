@@ -116,16 +116,16 @@ jobs:
           assert len(cycles) == 1 and len(reapps) == 1
           cycle = json.loads(cycles[0].read_text(encoding="utf-8"))
           reapp = json.loads(reapps[0].read_text(encoding="utf-8"))
-          assert cycle["external_target_count"] == 70
-          assert cycle["global_reapplication_target_count"] == 434
-          assert reapp["target_count"] == 434
+          assert cycle["external_target_count"] == 73
+          assert cycle["global_reapplication_target_count"] == 437
+          assert reapp["target_count"] == 437
           assert len(reapp["external_manifests"]) == 1
           external = reapp["external_manifests"][0]
           assert external["manifest_id"] == "SOUL-CCRO-FEDERATION-TARGETS-2026-12-22-v1"
-          assert len(external["source_registry"]) == 28
+          assert len(external["source_registry"]) == 36
           queue = build_horizon_queue(cycle, reapp, "HORIZON-SOUL-CCRO-001")
-          assert queue["manifest"]["target_count"] == 434
-          assert queue["manifest"]["unique_target_count"] == 434
+          assert queue["manifest"]["target_count"] == 437
+          assert queue["manifest"]["unique_target_count"] == 437
           assert queue["cycle_executed"] is False
           assert all(item["cycle_executed"] is False for item in queue["items"])
           soul = next(item for item in queue["items"] if item["target_id"] == "SOUL-ORGANISM")

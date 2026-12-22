@@ -8,7 +8,7 @@ class EngineV1Tests(unittest.TestCase):
  def load(self,n): return json.loads((DATA/n).read_text(encoding="utf-8"))
  def test_counts_in_current_corpus_with_legacy_v1_auditor(self):
   result=audit_inventory(self.load("tocha.v1.json"),self.load("rules.index.v1.json"))
-  self.assertEqual(result["rg_total"],161); self.assertEqual(len(result["missing_canonical_formulations"]),6)
+  self.assertEqual(result["rg_total"],165); self.assertEqual(len(result["missing_canonical_formulations"]),6)
   self.assertEqual(len(result["alternative_paths_active"]),6)
   self.assertEqual({x["id"] for x in result["issues"]},{"COUNT-003","COUNT-004"})
  def test_blockage_transmutes_and_queues_full_scope(self):

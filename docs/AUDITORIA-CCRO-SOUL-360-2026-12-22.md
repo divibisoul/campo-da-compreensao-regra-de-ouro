@@ -18,10 +18,10 @@
 
 | Elemento | Evidência observada | Estado |
 |---|---|---|
-| Motor | engine v0.6.0; ciclo gera rotas alternativas e fila global | IMPLEMENTADO COMO ENFILEIRADOR/RECUPERAÇÃO |
+| Motor | engine v0.7.0; ciclo gera rotas alternativas e fila global | IMPLEMENTADO COMO ENFILEIRADOR/RECUPERAÇÃO |
 | Regras | 149 registros; faixa até RG-152; RG-135–138 sem formulação/registro canônico | INVENTÁRIO REAL |
-| Tocha | data/tocha.v4.json; 149 regras; 364 alvos; 19 rotas alternativas | REGISTRO REAL |
-| Horizonte | 364 alvos, 38 categorias, 0 ciclos semânticos executados | FILA PERSISTIDA, EXECUÇÃO 0 |
+| Tocha | data/tocha.v4.json; 149 regras; 427 alvos; 19 rotas alternativas | REGISTRO REAL |
+| Horizonte | 427 alvos, 38 categorias, 0 ciclos semânticos executados | FILA PERSISTIDA, EXECUÇÃO 0 |
 | Tridevi | Tríade clássica Saraswati/Lakshmi/Parvati e extensão Kali separada | ESTRUTURA PRESENTE |
 | Tradições | 10 nomes registrados | ELEVAÇÃO COMPLETA PENDENTE |
 | Sistemas | Neurociência, Medicina Oriental e Gita, com nome e papel | ELEVAÇÃO COMPLETA PENDENTE |
@@ -47,7 +47,7 @@ O módulo de horizonte exige, para completar um alvo, CC e RO concluídos, evid�
 
 ### 2.3. Findings do autoexame CC–RO
 
-- **E97 — Default de Tocha desatualizado:** o CLI de engine v0.6.0 usa `data/tocha.v1.json` como default, embora a Tocha atual registrada seja v4. A execução sem argumento explícito pode carregar estado antigo. Cobertura relacionada: RG-113, RG-125, RG-139, RG-144.
+- **E97 — Default de Tocha desatualizado:** o CLI de engine v0.7.0 usa `data/tocha.v1.json` como default, embora a Tocha atual registrada seja v4. A execução sem argumento explícito pode carregar estado antigo. Cobertura relacionada: RG-113, RG-125, RG-139, RG-144.
 - **E98 — CI de federação não acompanha o HEAD atual:** PR #3 teve execução aprovada no commit anterior `e7bc...`; o HEAD atual foi avançado para `b5ca...`. O workflow da branch ainda espera 28 fontes enquanto o manifesto atual contém 29. A execução aprovada não valida o HEAD atual. Cobertura: RG-139, RG-144.
 - **E99 — Inventário federado incompleto:** o manifesto federado contém 29 registros de fonte, mas a cobertura de código está concentrada em N01, N02, N05, N07 e SARA; N03, N04 e N06 não aparecem como fontes de código no registro consultado. Cobertura: RG-39, RG-43, RG-81, RG-144.
 - **E100 — Contrato de saúde inconsistente:** N03, N05 e N06 anunciam ou pressupõem saúde Mesh, mas não foi encontrado handler inbound consistente para `mesh.health` nos caminhos principais consultados. N03 declara `mesh.health` em um manifesto, mas o runtime registra `mesh.ping`, `mesh.describe` e `mesh.handshake`; um helper separado usa `soul.mesh.health` e não aparece ligado ao router. N05 anuncia `mesh.health`, mas a rota principal trata `mesh.ping`, `mesh.describe` e `core.health`. Cobertura: RG-69, RG-80, RG-87.

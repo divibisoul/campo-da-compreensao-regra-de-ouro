@@ -28,7 +28,7 @@ Cada degrau aceito eleva o horizonte do conjunto inteiro. As versões histórica
 - Hanuman é tratado como figura masculina/Rudra-linked em tradições específicas, e não como Deusa ou membro da Tridevi.
 - Sequências Dashavatara do Vāmana Purāṇa e do Narasiṃha Purāṇa estão separadas por fonte.
 - Novo horizonte: **364 registros individuais em 38 categorias** (345 alvos-base + 19 regras alternativas). Todos permanecem pendentes de execução semântica.
-- CI v0.5.0 anterior: [run #51142190713 — 18/18 testes aprovados para o horizonte anterior de 317 alvos](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51142190713). A CI v0.6.0 será executada no PR.
+- CI v0.5.0 anterior: [run #51142190713 — 18/18 testes aprovados para o horizonte anterior de 317 alvos](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51142190713). CI v0.6.0: [run #51145027117 — 18/18 testes aprovados](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51145027117); manifesto durável e fila do motor reconciliados em 364 IDs únicos/38 categorias.
 
 ## Documentação
 
@@ -47,3 +47,5 @@ Cada degrau aceito eleva o horizonte do conjunto inteiro. As versões histórica
 - [Registro de abertura do horizonte v2](records/CICLO-HORIZONTE-360-002-REABERTO-2026-12-22.md)
 
 A transcrição integral dos prompts históricos e a recuperação das formulações originais ausentes continuam em andamento.
+
+- [Evidência durável da CI v0.6.0](records/CI-51145027117-EVIDENCIA-DURAVEL.md)

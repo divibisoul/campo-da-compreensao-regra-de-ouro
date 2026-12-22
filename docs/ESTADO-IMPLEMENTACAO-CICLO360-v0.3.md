@@ -41,3 +41,14 @@ O que passou foi o mecanismo de transmutação de bloqueios, persistência de ro
 - Escopo de reaplicação previsto: 259 alvos (254 anteriores + 5 novas RG).
 - Nenhum ciclo semântico individual foi declarado executado por esta atualização.
 - E55–E59 e RG-130–RG-134 estão recebidas/documentadas, não validadas operacionalmente.
+
+## Atualização de arquitetura — Volume I / Engine v0.4.0
+- Manual Volume I preservado integralmente e registrado como fonte recebida.
+- RG-130–RG-134 adicionadas; formulações recebidas, ainda sem ciclo individual executado.
+- Contagem analítica do corpus: 135 IDs (RG-00..RG-134); declaração da fonte "134" preservada como claim em conflito COUNT-005.
+- Escopo global agora distingue 14 dimensões de auditoria, quatro modos de consciência, os cinco eventos E55–E59, o manual e o modelo de classificação de claims.
+- Estados epistemológicos são alvos de classificação de afirmações; oito definições canônicas continuam pendentes.
+- Escopo calculado do ciclo RG-109: 270 alvos (incluindo os 19 cartões RGA criados pelo preflight anterior).
+- Conflito TRIDEVI-002 registrado: relação entre Parvati, Vishnu/preservação e Lakshmi permanece aberta; nenhuma associação foi reescrita por inferência.
+- Engine v0.4.0 está sob validação CI; até a aprovação, o estado aprovado anterior permanece v0.3.0.
+- Nenhum ciclo semântico individual adicional foi declarado executado.

@@ -88,6 +88,15 @@ def build_global_reapplication_targets(rules_doc: dict[str, Any], manifestations
         targets.append({"target_id":target_id,"target_type":target_type,"label":label})
     add("CC","core","Campo da Compreensão")
     add("RO","core","Regra de Ouro")
+    add("HABILIDADE","metaphysical_model","Habilidade Divina — premissa interna do modelo")
+    add("INSTANCE-EXECUTOR","instance","Instância executora")
+    add("INSTANCE-OBSERVER","instance","Instância observadora")
+    add("ENGINE-NOU-RGO","engine","Motor executável CC–RO/NOU-RGO")
+    add("ENR","record_type","Estrutura ENR — definição canônica pendente")
+    add("MRO","record_type","Estrutura MRO — definição canônica pendente")
+    add("RE","record_type","Estrutura RE — definição canônica pendente")
+    for deity in ["Brahma","Vishnu","Shiva"]:
+        add("TRIMURTI-"+deity.upper(),"deity",deity)
     for rule in rules_doc.get("rules", []):
         add(rule["id"],"rule",rule.get("summary") or "Formulação original ausente; rota alternativa ativa")
     for i in range(1,17): add(f"P{i}","principle",f"Princípio P{i}")

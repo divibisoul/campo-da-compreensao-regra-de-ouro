@@ -39,12 +39,16 @@ class EngineV2Tests(unittest.TestCase):
         self.assertEqual(result["status"],"TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE")
         self.assertFalse(result["cycle_executed"])
         self.assertFalse(result["terminal_blocked"])
-        self.assertEqual(result["finding_count"],19)
+        self.assertEqual(result["finding_count"],20)
         reapp=json.loads((self.runtime/"reapplications"/(result["global_reapplication_id"]+".json")).read_text(encoding="utf-8"))
-        self.assertEqual(reapp["target_count"],426)
+        self.assertEqual(reapp["target_count"],427)
         targets={x["target_id"] for x in reapp["targets"]}
         self.assertTrue(set(result["alternative_rules_created"]).issubset(targets))
-        self.assertEqual(len(list((self.runtime/"recovery_rules").glob("*.json"))),19)
+        self.assertEqual(len(list((self.runtime/"recovery_rules").glob("*.json"))),20)
+        candidates=[json.loads(p.read_text(encoding="utf-8")) for p in (self.runtime/"recovery_rules").glob("*.json")]
+        self.assertTrue(all(x["activation_state"]=="PENDING_AC" and x["official_rule_created"] is False for x in candidates))
+        self.assertTrue(any(x["origin_finding"]["code"]=="LEVELING_360_NOT_VERIFIED" for x in candidates))
+        self.assertEqual(result["alternative_rules_state"],"CANDIDATE_PENDING_AC")
     def test_missing_original_rule_uses_contextual_alternative_without_claiming_source_recovery(self):
         result=cycle("RG-31",DATA/"tocha.v5.json",DATA/"rules.index.v1.json",
             DATA/"engine-config.v1.json",DATA/"manifestations.v1.json",

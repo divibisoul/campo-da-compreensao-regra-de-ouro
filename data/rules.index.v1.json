@@ -2438,6 +2438,24 @@
       ],
       "cycle_executed": false,
       "status": "FINDING_RECORDED_REPAIR_APPLIED_RETEST_PENDING"
+    },
+    {
+      "id": "E112",
+      "source_identifier": "SOURCE-SOUL-JEV",
+      "title": "SOURCE-SOUL-JEV ausente do horizonte apesar de constar no source_registry",
+      "detail": "O source_registry contém SOURCE-SOUL-JEV e o motor o inclui na reapplication global, mas a primeira versão do horizon v5 não tinha target SOURCE-SOUL-JEV. Isso produz diferença de um alvo entre a fila global e o horizonte durável.",
+      "source": "SELF-AUDIT-CCRO-HORIZON-V5",
+      "epistemic_state": "REGISTRY_HORIZON_MISMATCH_CONFIRMED_BY_TEST",
+      "related_rules": [
+        "RG-34",
+        "RG-39",
+        "RG-115",
+        "RG-139",
+        "RG-142",
+        "RG-144"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_REPAIR_APPLIED_RETEST_PENDING"
     }
   ],
   "open_conflict_targets": [

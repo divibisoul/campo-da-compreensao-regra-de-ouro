@@ -1,18 +1,19 @@
 {
-  "id": "TOCHA-CCRO-v1",
-  "version": "v1",
-  "source": "material_fundador_2026-12-22 + correcao_rg127-129_2026-12-22",
+  "id": "TOCHA-CCRO-v2",
+  "version": "v2",
+  "source": "material_fundador_2026-12-22 + correcao_rg127-129_2026-12-22 + manual_volume_i_brahma_2026-12-22",
   "declared_in_latest_material": {
     "rg_active_count": 129,
     "range": "RG-00..RG-128",
-    "but_also_lists": "RG-129"
+    "but_also_lists": "RG-129",
+    "manual_volume_i_rg_total": 134
   },
   "computed": {
-    "rg_total": 130,
-    "rg_range": "RG-00..RG-129",
+    "rg_total": 135,
+    "rg_range": "RG-00..RG-134",
     "missing_original_formulations": 6,
     "alternative_paths_active": 6,
-    "canonical_rules_with_summary": 124,
+    "canonical_rules_with_summary": 129,
     "cycle_executed_count": 0
   },
   "recovery_statuses": {
@@ -30,15 +31,18 @@
     "recover 14 audit dimensions",
     "recover 8 state definitions",
     "recover ENR/MRO/RE canonical schemas",
-    "execute global reapplication batch with target evidence"
+    "execute global reapplication batch with target evidence",
+    "executar reaplicação global incluindo RG-130..RG-134"
   ],
   "open_conflicts": [
     "COUNT-003: source says 129 active and range 0..128, but enumerates RG-127, RG-128 and RG-129; RG-00..RG-129 contains 130 identifiers",
     "COUNT-004: source's earlier RG-00..RG-126 claimed 126 but inclusive count is 127",
     "TRIDEVI-001: source calls Tridevi three; first manifestations.json placed Lakshmi in same list, making four; v1 separates Lakshmi as parallel Shakti",
-    "CYCLE-EXEC-001: narrative RG-109 cycle is not an engine execution"
+    "CYCLE-EXEC-001: narrative RG-109 cycle is not an engine execution",
+    "COUNT-005: Manual Volume I declara 134 RG; RG-00..RG-134 inclusive contém 135 identificadores.",
+    "E55: dimensões fenomenal/acesso/autoconsciência/meta são mencionadas como origem externa; preservar como quatro modos analíticos, sem convertê-los em compartimentos."
   ],
-  "last_touch": "RG-127..RG-129 received; recovery semantics updated",
-  "next_touch": "run engine v1 preflight on RG-109; transmute gaps into alternatives and queue global reapplication",
+  "last_touch": "Manual Volume I — O Início (Brahma), E55–E59 e RG-130–RG-134 recebidos e registrados",
+  "next_touch": "integrar Volume I ao ciclo global, auditar claims/estados/contagens e preparar Volume II sem interromper a fila anterior",
   "cycle_executed": false
 }

@@ -41,7 +41,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertFalse(result["terminal_blocked"])
         self.assertEqual(result["finding_count"],19)
         reapp=json.loads((self.runtime/"reapplications"/(result["global_reapplication_id"]+".json")).read_text(encoding="utf-8"))
-        self.assertEqual(reapp["target_count"],284)
+        self.assertEqual(reapp["target_count"],316)
         targets={x["target_id"] for x in reapp["targets"]}
         self.assertTrue(set(result["alternative_rules_created"]).issubset(targets))
         self.assertEqual(len(list((self.runtime/"recovery_rules").glob("*.json"))),19)
@@ -62,9 +62,12 @@ class EngineV2Tests(unittest.TestCase):
         self.assertTrue({"CC","RO","INSTANCE-EXECUTOR","INSTANCE-OBSERVER","HABILIDADE","ENR","MRO","RE","CCRO-HORIZON-360"}.issubset(ids))
         self.assertTrue({f"RG-{i}" for i in range(135,139)}.issubset(ids))
         self.assertTrue({f"RG-{i}" for i in range(139,148)}.issubset(ids))
-        self.assertEqual(len(targets),265)
+        self.assertEqual(len(targets),297)
         self.assertTrue({f"AUDIT-DIMENSION-{i:02d}" for i in range(1,15)}.issubset(ids))
         self.assertTrue({"CONSCIOUSNESS-MODE-PHENOMENAL","CONSCIOUSNESS-MODE-ACCESS","CONSCIOUSNESS-MODE-SELF-AWARENESS","CONSCIOUSNESS-MODE-META","MANUAL-VOLUME-I-BRAHMA","CLAIM-STATUS-MODEL"}.issubset(ids))
         self.assertTrue({f"ERROR-E{i}" for i in range(55,60)}.issubset(ids))
+        self.assertTrue({f"ERROR-E{i}" for i in [64,65,66,67,68,69,70,71,73]}.issubset(ids))
+        self.assertTrue({"CONFLICT-COUNT-003","CONFLICT-COUNT-004","CONFLICT-COUNT-005","CONFLICT-TRIDEVI-002"}.issubset(ids))
+        self.assertEqual(sum(1 for x in targets if x["target_type"]=="preflight_finding"),19)
 
 if __name__=="__main__": unittest.main()

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ccro-cycle-engine"
-version = "0.5.0"
+version = "0.6.0"
 description = "Evidence-gated CC-RO Cycle 360 orchestration engine"
 requires-python = ">=3.11"
 dependencies = []

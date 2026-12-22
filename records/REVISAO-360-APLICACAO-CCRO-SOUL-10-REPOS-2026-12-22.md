@@ -138,3 +138,8 @@ Na branch da PR #4:
 ## 9. E111 — autorreconhecimento de duplicação no horizonte v5
 
 A primeira construção do horizonte v5 duplicou 11 alvos ao registrar RG-171–RG-174, SOURCE-USER-AS-HABILIDADES-DIVINAS, ERROR-E108–E110 e conflitos simultaneamente nos registros primários e em additional_horizon_targets. O teste do motor mostrou 472 alvos globais, em vez do total reconciliado. A RO registrou E111; as 11 duplicações foram removidas da lista adicional. Permanecem nela apenas SOUL-REPO-JEV e DIVINE-ABILITIES-3D-TEMPORAL, que não são representados por registros primários equivalentes. O resultado esperado após a correção é 441 alvos globais e 461 alvos no horizonte completo, com 20 rotas alternativas. Estado: correção persistida; reteste CI pendente. Não declarar PASS.
+
+
+## 10. E112 — reconciliação da fonte JEV no horizonte
+
+A inspeção do motor mostrou que SOURCE-SOUL-JEV está no source_registry e é contado pela reapplication global, mas a primeira versão do horizonte v5 não possuía um target source_reference com esse ID. A diferença observada de um alvo não era uma nova duplicação: era uma fonte registrada sem alvo durável correspondente. A RO registrou E112 e adicionou SOURCE-SOUL-JEV ao horizonte v5, além do próprio evento ERROR-E112. Contagens esperadas após a correção: 443 alvos globais + 20 rotas alternativas = 463 alvos no horizonte; 54 targets de error_event; 49 eventos. Estado: correção persistida; reteste CI pendente.

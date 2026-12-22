@@ -69,7 +69,7 @@ jobs:
           durable = json.loads(Path("data/horizon-cycle.v1.json").read_text(encoding="utf-8"))
           durable_ids = {item["target_id"] for item in durable["items"]}
           runtime_ids = {item["target_id"] for item in queue["items"]}
-          assert durable["manifest"]["target_count"] == 284
+          assert durable["manifest"]["target_count"] == 316
           assert durable_ids == runtime_ids
           assert {
             item["target_id"]: item["target_type"] for item in durable["items"]
@@ -77,9 +77,13 @@ jobs:
             item["target_id"]: item["target_type"] for item in queue["items"]
           }
           assert all(item["cycle_executed"] is False for item in durable["items"])
-          assert queue["manifest"]["target_count"] == 284
-          assert queue["manifest"]["unique_target_count"] == 284
-          assert len(queue["items"]) == 284
+          assert durable["manifest"]["category_count"] == 31
+          assert len([item for item in queue["items"] if item["target_type"] == "preflight_finding"]) == 19
+          assert {f"ERROR-E{i}" for i in [64,65,66,67,68,69,70,71,73]}.issubset(runtime_ids)
+          assert {f"CONFLICT-{key}" for key in ["COUNT-003","COUNT-004","COUNT-005","TRIDEVI-002"]}.issubset(runtime_ids)
+          assert queue["manifest"]["target_count"] == 316
+          assert queue["manifest"]["unique_target_count"] == 316
+          assert len(queue["items"]) == 316
           assert queue["cycle_executed"] is False
           assert all(item["cycle_executed"] is False for item in queue["items"])
           out = root / "horizons" / (queue["horizon_id"] + ".json")

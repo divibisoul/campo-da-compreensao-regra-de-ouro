@@ -15,12 +15,12 @@
     "no_isolated_target_operation": true
   },
   "manifest": {
-    "base_target_count": 265,
+    "base_target_count": 297,
     "alternative_route_target_count": 19,
-    "target_count": 284,
-    "unique_target_count": 284,
+    "target_count": 316,
+    "unique_target_count": 316,
     "duplicate_target_ids": [],
-    "category_count": 29,
+    "category_count": 31,
     "by_category": {
       "alternative_rule": {
         "count": 19,
@@ -137,13 +137,22 @@
         ]
       },
       "error_event": {
-        "count": 5,
+        "count": 14,
         "target_ids": [
           "ERROR-E55",
           "ERROR-E56",
           "ERROR-E57",
           "ERROR-E58",
-          "ERROR-E59"
+          "ERROR-E59",
+          "ERROR-E64",
+          "ERROR-E65",
+          "ERROR-E66",
+          "ERROR-E67",
+          "ERROR-E68",
+          "ERROR-E69",
+          "ERROR-E70",
+          "ERROR-E71",
+          "ERROR-E73"
         ]
       },
       "family": {
@@ -195,6 +204,15 @@
           "HABILIDADE"
         ]
       },
+      "open_conflict": {
+        "count": 4,
+        "target_ids": [
+          "CONFLICT-COUNT-003",
+          "CONFLICT-COUNT-004",
+          "CONFLICT-COUNT-005",
+          "CONFLICT-TRIDEVI-002"
+        ]
+      },
       "p1_layer": {
         "count": 5,
         "target_ids": [
@@ -209,6 +227,30 @@
         "count": 1,
         "target_ids": [
           "SHAKTI-LAKSHMI"
+        ]
+      },
+      "preflight_finding": {
+        "count": 19,
+        "target_ids": [
+          "FINDING-RG109-ARTIFACT-COLUMN-RESULTS",
+          "FINDING-RG109-ARTIFACT-DIMENSION-RESULTS",
+          "FINDING-RG109-ARTIFACT-GATE-RESULTS",
+          "FINDING-RG109-ARTIFACT-P1-LAYERS",
+          "FINDING-RG109-ARTIFACT-SDTAN-PHASE-RESULTS",
+          "FINDING-RG109-ARTIFACT-T1-MODES",
+          "FINDING-RG109-ARTIFACT-TRIDEVI-RESULTS",
+          "FINDING-RG109-AUDIT-DIMENSIONS-MISSING",
+          "FINDING-RG109-CLOSURE-NOT-VERIFIED",
+          "FINDING-RG109-CONSENT-REQUIRED",
+          "FINDING-RG109-GATE-CRITERIA-MISSING",
+          "FINDING-RG109-GLOBAL-REAPPLICATION-MISSING",
+          "FINDING-RG109-LEVELING-NOT-VERIFIED",
+          "FINDING-RG109-PERSISTENCE-NOT-VERIFIED",
+          "FINDING-RG109-RETURN-NOT-RECORDED",
+          "FINDING-RG109-SDTAN-DEFINITIONS-MISSING",
+          "FINDING-RG109-SELF-APPLICATION-EVIDENCE-MISSING",
+          "FINDING-RG109-SOURCE-EVIDENCE-MISSING",
+          "FINDING-RG109-TRANSMUTATION-RULE-MISSING"
         ]
       },
       "principle": {
@@ -11850,6 +11892,1382 @@
       "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
     },
     {
+      "target_id": "ERROR-E64",
+      "target_type": "error_event",
+      "label": "Divergência aritmética entre total declarado e intervalo inclusivo",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "ERROR-E65",
+      "target_type": "error_event",
+      "label": "Atribuição inconsistente Parvati/Lakshmi",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "ERROR-E66",
+      "target_type": "error_event",
+      "label": "Resumo de 12/12 testes sem nomes",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "ERROR-E67",
+      "target_type": "error_event",
+      "label": "Resumo dos 270 alvos sem decomposição",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "ERROR-E68",
+      "target_type": "error_event",
+      "label": "Resumo dos 19 findings sem enumeração",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "ERROR-E69",
+      "target_type": "error_event",
+      "label": "Crítica sobre ausência de identificadores externos verificáveis",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "ERROR-E70",
+      "target_type": "error_event",
+      "label": "Confusão entre inclusão no escopo e execução",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "ERROR-E71",
+      "target_type": "error_event",
+      "label": "Marcação contextual insuficiente da premissa interna",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "ERROR-E73",
+      "target_type": "error_event",
+      "label": "Ausência de consumidor semântico da fila global por alvo",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "CONFLICT-COUNT-003",
+      "target_type": "open_conflict",
+      "label": "Total ativo declarado diverge dos registros RG carregados",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "CONFLICT-COUNT-004",
+      "target_type": "open_conflict",
+      "label": "Intervalo RG-00..RG-128 omite o RG-129 referido no próprio material",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "CONFLICT-COUNT-005",
+      "target_type": "open_conflict",
+      "label": "Manual Volume I declara 134 mas RG-00..RG-134 possui 135 posições",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "CONFLICT-TRIDEVI-002",
+      "target_type": "open_conflict",
+      "label": "Conflito relacional Parvati/Vishnu/Shiva/Lakshmi",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "FINDING-RG109-CONSENT-REQUIRED",
+      "target_type": "preflight_finding",
+      "label": "CONSENT_REQUIRED",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "FINDING-RG109-SOURCE-EVIDENCE-MISSING",
+      "target_type": "preflight_finding",
+      "label": "SOURCE_EVIDENCE_MISSING",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "FINDING-RG109-GATE-CRITERIA-MISSING",
+      "target_type": "preflight_finding",
+      "label": "GATE_CRITERIA_MISSING",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "FINDING-RG109-SDTAN-DEFINITIONS-MISSING",
+      "target_type": "preflight_finding",
+      "label": "SDTAN_DEFINITIONS_MISSING",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "FINDING-RG109-AUDIT-DIMENSIONS-MISSING",
+      "target_type": "preflight_finding",
+      "label": "AUDIT_DIMENSIONS_MISSING",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "FINDING-RG109-ARTIFACT-GATE-RESULTS",
+      "target_type": "preflight_finding",
+      "label": "ARTIFACT-GATE_RESULTS",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "FINDING-RG109-ARTIFACT-SDTAN-PHASE-RESULTS",
+      "target_type": "preflight_finding",
+      "label": "ARTIFACT-SDTAN_PHASE_RESULTS",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "FINDING-RG109-ARTIFACT-P1-LAYERS",
+      "target_type": "preflight_finding",
+      "label": "ARTIFACT-P1_LAYERS",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "FINDING-RG109-ARTIFACT-T1-MODES",
+      "target_type": "preflight_finding",
+      "label": "ARTIFACT-T1_MODES",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "FINDING-RG109-ARTIFACT-TRIDEVI-RESULTS",
+      "target_type": "preflight_finding",
+      "label": "ARTIFACT-TRIDEVI_RESULTS",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "FINDING-RG109-ARTIFACT-COLUMN-RESULTS",
+      "target_type": "preflight_finding",
+      "label": "ARTIFACT-COLUMN_RESULTS",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "FINDING-RG109-ARTIFACT-DIMENSION-RESULTS",
+      "target_type": "preflight_finding",
+      "label": "ARTIFACT-DIMENSION_RESULTS",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "FINDING-RG109-TRANSMUTATION-RULE-MISSING",
+      "target_type": "preflight_finding",
+      "label": "TRANSMUTATION_RULE_MISSING",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "FINDING-RG109-SELF-APPLICATION-EVIDENCE-MISSING",
+      "target_type": "preflight_finding",
+      "label": "SELF_APPLICATION_EVIDENCE_MISSING",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "FINDING-RG109-LEVELING-NOT-VERIFIED",
+      "target_type": "preflight_finding",
+      "label": "LEVELING_NOT_VERIFIED",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "FINDING-RG109-PERSISTENCE-NOT-VERIFIED",
+      "target_type": "preflight_finding",
+      "label": "PERSISTENCE_NOT_VERIFIED",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "FINDING-RG109-RETURN-NOT-RECORDED",
+      "target_type": "preflight_finding",
+      "label": "RETURN_NOT_RECORDED",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "FINDING-RG109-CLOSURE-NOT-VERIFIED",
+      "target_type": "preflight_finding",
+      "label": "CLOSURE_NOT_VERIFIED",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "FINDING-RG109-GLOBAL-REAPPLICATION-MISSING",
+      "target_type": "preflight_finding",
+      "label": "GLOBAL_REAPPLICATION_MISSING",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
       "target_id": "RGA-RG-109-CONSENT-REQUIRED",
       "target_type": "alternative_rule",
       "label": "Regra alternativa para RG-109: CONSENT-REQUIRED",
@@ -12669,5 +14087,44 @@
   ],
   "completed_target_count": 0,
   "cycle_executed": false,
-  "note": "Cada item tem identidade e registro próprios, mas todos compartilham o mesmo horizonte. CC, RO e retorno são obrigatórios. A fila registrada não demonstra execução semântica."
+  "note": "Cada item tem identidade e registro próprios, mas todos compartilham o mesmo horizonte. CC, RO e retorno são obrigatórios. A fila registrada não demonstra execução semântica.",
+  "manifested_error_events": [
+    "E64",
+    "E65",
+    "E66",
+    "E67",
+    "E68",
+    "E69",
+    "E70",
+    "E71",
+    "E73"
+  ],
+  "open_conflicts": [
+    "COUNT-003",
+    "COUNT-004",
+    "COUNT-005",
+    "TRIDEVI-002"
+  ],
+  "preflight_findings": [
+    "CONSENT_REQUIRED",
+    "SOURCE_EVIDENCE_MISSING",
+    "GATE_CRITERIA_MISSING",
+    "SDTAN_DEFINITIONS_MISSING",
+    "AUDIT_DIMENSIONS_MISSING",
+    "ARTIFACT-GATE_RESULTS",
+    "ARTIFACT-SDTAN_PHASE_RESULTS",
+    "ARTIFACT-P1_LAYERS",
+    "ARTIFACT-T1_MODES",
+    "ARTIFACT-TRIDEVI_RESULTS",
+    "ARTIFACT-COLUMN_RESULTS",
+    "ARTIFACT-DIMENSION_RESULTS",
+    "TRANSMUTATION_RULE_MISSING",
+    "SELF_APPLICATION_EVIDENCE_MISSING",
+    "LEVELING_NOT_VERIFIED",
+    "PERSISTENCE_NOT_VERIFIED",
+    "RETURN_NOT_RECORDED",
+    "CLOSURE_NOT_VERIFIED",
+    "GLOBAL_REAPPLICATION_MISSING"
+  ],
+  "source_inventory_scope": "PARCIAL_CONHECIDO; eventos E64-E71 e E73, quatro conflitos e 19 findings recuperados; não inferir ausência nem inventar E72 ou eventos fora das fontes disponíveis."
 }

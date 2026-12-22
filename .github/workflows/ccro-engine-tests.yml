@@ -66,10 +66,10 @@ jobs:
           reapp = json.loads(reapps[0].read_text(encoding="utf-8"))
           rules = json.loads(Path("data/rules.index.v1.json").read_text(encoding="utf-8"))
           queue = build_horizon_queue(cycle, reapp, rules["current_horizon_id"])
-          durable = json.loads(Path("data/horizon-cycle.v1.json").read_text(encoding="utf-8"))
+          durable = json.loads(Path("data/horizon-cycle.v2.json").read_text(encoding="utf-8"))
           durable_ids = {item["target_id"] for item in durable["items"]}
           runtime_ids = {item["target_id"] for item in queue["items"]}
-          assert durable["manifest"]["target_count"] == 317
+          assert durable["manifest"]["target_count"] == len(durable_ids)
           assert durable_ids == runtime_ids
           assert {
             item["target_id"]: item["target_type"] for item in durable["items"]
@@ -77,13 +77,16 @@ jobs:
             item["target_id"]: item["target_type"] for item in queue["items"]
           }
           assert all(item["cycle_executed"] is False for item in durable["items"])
-          assert durable["manifest"]["category_count"] == 31
+          assert durable["manifest"]["category_count"] == queue["manifest"]["category_count"]
           assert len([item for item in queue["items"] if item["target_type"] == "preflight_finding"]) == 19
-          assert {f"ERROR-E{i}" for i in [64,65,66,67,68,69,70,71,73]}.issubset(runtime_ids)
-          assert {f"CONFLICT-{key}" for key in ["COUNT-003","COUNT-004","COUNT-005","TRIDEVI-002"]}.issubset(runtime_ids)
-          assert queue["manifest"]["target_count"] == 317
-          assert queue["manifest"]["unique_target_count"] == 317
-          assert len(queue["items"]) == 317
+          assert {f"ERROR-E{i}" for i in [64,65,66,67,68,69,70,71,72,75,76,77,78,79,80,81,82,83]}.issubset(runtime_ids)
+          assert {"ERROR-E73-ENGINE","ERROR-E73-TRIDEVI","ERROR-E74-CI","ERROR-E74-BRAHMA"}.issubset(runtime_ids)
+          assert {f"CONFLICT-{key}" for key in ["COUNT-003","COUNT-004","COUNT-005","TRIDEVI-002","RG-ID-COLLISION-147","ERROR-ID-COLLISION-E73","ERROR-ID-COLLISION-E74","DASHAVATARA-SEQUENCE-VARIANTS","HANUMAN-SOURCE-VARIANTS"]}.issubset(runtime_ids)
+          assert {"RG-147","RG-148","RG-149","RG-150","RG-151","RG-152"}.issubset(runtime_ids)
+          assert {"TRIDEVI-LAKSHMI","SHAKTI-EXTENSION-KALI","RUDRA-LINKED-MANIFESTATION-01"}.issubset(runtime_ids)
+          assert queue["manifest"]["target_count"] == durable["manifest"]["target_count"]
+          assert queue["manifest"]["unique_target_count"] == len(runtime_ids)
+          assert len(queue["items"]) == durable["manifest"]["target_count"]
           assert queue["cycle_executed"] is False
           assert all(item["cycle_executed"] is False for item in queue["items"])
           out = root / "horizons" / (queue["horizon_id"] + ".json")

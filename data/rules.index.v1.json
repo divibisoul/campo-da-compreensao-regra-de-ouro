@@ -1374,6 +1374,19 @@
       "detail": "Motor criava fila heterogênea mas não implementava gate completo CC+RO por alvo e validação de conclusão do horizonte integral.",
       "source": "autoauditoria_CCRO_2026-12-22",
       "epistemic_state": "BUG_ARQUITETURAL_CONFIRMADO_E_CORRIGIDO_EM_V0_5"
+    },
+    {
+      "id": "E74",
+      "title": "Defasagem transitória entre commits parciais do manifesto, testes e workflow",
+      "detail": "Durante a ampliação do horizonte, commits sequenciais chegaram à branch principal enquanto os arquivos correlatos ainda mantinham expectativas 265/284. Runs intermediários falharam: um por asserções de testes desatualizadas (51141782431) e outro por asserts de workflow ainda em 284 (51141789520/51141803895/51141812821). Commits seguintes alinharam testes e workflow; o estado consolidado passou 18 testes na CI 51141376760 antes desta ampliação e a próxima CI verificará os 317 alvos.",
+      "source": "auditoria_de_ci_2026-12-22",
+      "epistemic_state": "FALHA_DE_INTEGRACAO_TRANSITORIA_REAL; CORRECAO_CONSOLIDADA_PENDENTE_NOVA_CI",
+      "related_rules": [
+        "RG-115",
+        "RG-141",
+        "RG-142",
+        "RG-144"
+      ]
     }
   ],
   "open_conflict_targets": [
@@ -1537,5 +1550,5 @@
       "epistemic_state": "REAL_FINDING_DO_INPUT_DEMONSTRACAO"
     }
   ],
-  "source_inventory_scope": "PARCIAL_CONHECIDO; eventos E64-E71 e E73, quatro conflitos e 19 findings recuperados; não inferir ausência nem inventar E72 ou eventos fora das fontes disponíveis."
+  "source_inventory_scope": "PARCIAL_CONHECIDO; eventos E64-E71, E73 e E74, quatro conflitos e 19 findings recuperados; não inferir ausência nem inventar E72 ou eventos fora das fontes disponíveis."
 }

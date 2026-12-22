@@ -1,0 +1,71 @@
+{
+  "id": "TOCHA-CCRO-v3",
+  "version": "v3",
+  "parent_tocha": "TOCHA-CCRO-v2",
+  "created_at": "2026-12-22",
+  "source": "feedback_E64-E71_2026-12-22 + diretiva_integral_CC_RO_2026-12-22 + corpus_RG_139_147",
+  "counts": {
+    "historical_volume_i_claimed_rule_total": 134,
+    "historical_volume_i_inclusive_interval_count": 135,
+    "historical_conflict": "COUNT-005",
+    "current_rule_records": 144,
+    "current_rule_id_span": "RG-00..RG-147; 148 positions possible; 144 records present",
+    "unregistered_referenced_ids": [
+      "RG-135",
+      "RG-136",
+      "RG-137",
+      "RG-138"
+    ],
+    "missing_canonical_formulations": [
+      "RG-31",
+      "RG-32",
+      "RG-99",
+      "RG-100",
+      "RG-101",
+      "RG-102"
+    ],
+    "cycle_executed_rule_count": 0
+  },
+  "feedback_audit": {
+    "E64": "CONFIRMED",
+    "E65": "CONFIRMED_AS_OPEN_CONFLICT; RG-140 revised",
+    "E66": "PARTIALLY_REFUTED_BY_CI_LOG; 12 named tests confirmed, not target execution",
+    "E67": "PARTIAL; 270 count verified, category composition was absent from summary",
+    "E68": "PARTIALLY_REFUTED; all 19 findings recovered from CI job log and copied durably",
+    "E69": "REFUTED_AFTER_REPOSITORY_AND_ARTIFACT_CHECK; run, commit, artifact ID and digest existed",
+    "E70": "REFUTED; enqueued is not executed, cycle_executed=false was correct",
+    "E71": "PARTIAL; premise already marked in source docs, requires claim-context tagging"
+  },
+  "prior_cycle": {
+    "cycle_id": "CYC-07856d1e7c5d427995d1d19d505af855",
+    "target_count": 270,
+    "state": "ENQUEUED_NOT_EXECUTED",
+    "cycle_executed": false
+  },
+  "current_horizon": {
+    "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+    "engine_version": "0.5.0",
+    "target_count": 284,
+    "base_target_count": 265,
+    "alternative_route_target_count": 19,
+    "state": "PERSISTED_QUEUE_PENDING_SEMANTIC_EXECUTION",
+    "cycle_executed": false,
+    "queue_file": "data/horizon-cycle.v1.json"
+  },
+  "open_conflicts": [
+    "TRIDEVI-002: relation between Parvati, Vishnu/preservation and Lakshmi remains unresolved.",
+    "RG-135..RG-138 are referred to in feedback but are not present in the canonical corpus; no formulas inferred.",
+    "Six historical RG formulations remain missing: RG-31, RG-32, RG-99..RG-102.",
+    "Criteria of three gates, nine SDTAN phases, eight epistemic-state definitions and ENR/MRO/RE schemas remain unrecovered.",
+    "Manual Volume I states 134 while RG-00..RG-134 inclusive contains 135 positions; preserve COUNT-005."
+  ],
+  "pending": [
+    "Execute CC investigation and RO metabolization for each of 284 target records with evidence.",
+    "Record reciprocal return and horizon delta for each target.",
+    "Review past, present, future and all three 3D qualitative axes per target.",
+    "Reconcile TRIDEVI-002 from primary context, not analogy.",
+    "Recover source references RG-135..RG-138 and six missing historical formulations without inventing text.",
+    "Persist individual execution evidence in Git as it is produced."
+  ],
+  "cycle_executed": false
+}

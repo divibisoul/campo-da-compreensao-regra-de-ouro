@@ -134,7 +134,7 @@ jobs:
           assert queue["operating_contract"]["divine_abilities"]["temporal_presence"] == "PAST_PRESENT_FUTURE_SIMULTANEOUS"
           out = root / "horizons" / "HORIZON-SOUL-CCRO-001.json"
           out.parent.mkdir(parents=True, exist_ok=True)
-          out.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+          out.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
           print({
             "horizon_id": queue["horizon_id"],
             "targets": queue["manifest"]["target_count"],
@@ -146,5 +146,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: ccro-cycle-runtime-evidence
-          path: |\n            runtime-ci/\n            runtime-ci-soul/
+          path: |
+            runtime-ci/
+            runtime-ci-soul/
           retention-days: 90

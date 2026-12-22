@@ -27,13 +27,13 @@ class EngineV2Tests(unittest.TestCase):
         self.assertFalse(verify_evidence_refs([{"path":"../escape.txt","sha256":digest}],self.evidence)[0])
         self.assertFalse(verify_evidence_refs(["just-a-label"],self.evidence)[0])
     def test_rg_inventory_and_alternative_routes(self):
-        result=audit_inventory(self.load("tocha.v6.json"),self.load("rules.index.v1.json"))
-        self.assertEqual(result["rg_total"],161)
+        result=audit_inventory(self.load("tocha.v7.json"),self.load("rules.index.v1.json"))
+        self.assertEqual(result["rg_total"],165)
         self.assertEqual(result["unregistered_rule_references"],["RG-135","RG-136","RG-137","RG-138"])
         self.assertEqual(len(result["missing_canonical_formulations"]),6)
         self.assertEqual(len(result["alternative_paths_active"]),6)
     def test_rg109_finding_creates_nonterminal_global_reapplication(self):
-        result=cycle("RG-109",DATA/"tocha.v6.json",DATA/"rules.index.v1.json",
+        result=cycle("RG-109",DATA/"tocha.v7.json",DATA/"rules.index.v1.json",
             DATA/"engine-config.v1.json",DATA/"manifestations.v1.json",
             self.runtime,DATA/"rg109-demo.received.json",self.evidence)
         self.assertEqual(result["status"],"TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE")
@@ -41,7 +41,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertFalse(result["terminal_blocked"])
         self.assertEqual(result["finding_count"],20)
         reapp=json.loads((self.runtime/"reapplications"/(result["global_reapplication_id"]+".json")).read_text(encoding="utf-8"))
-        self.assertEqual(reapp["target_count"],447)
+        self.assertEqual(reapp["target_count"],460)
         targets={x["target_id"] for x in reapp["targets"]}
         self.assertTrue(set(result["alternative_rules_created"]).issubset(targets))
         self.assertEqual(len(list((self.runtime/"recovery_rules").glob("*.json"))),20)
@@ -50,7 +50,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertTrue(any(x["origin_finding"]["code"]=="LEVELING_360_NOT_VERIFIED" for x in candidates))
         self.assertEqual(result["alternative_rules_state"],"CANDIDATE_PENDING_AC")
     def test_missing_original_rule_uses_contextual_alternative_without_claiming_source_recovery(self):
-        result=cycle("RG-31",DATA/"tocha.v6.json",DATA/"rules.index.v1.json",
+        result=cycle("RG-31",DATA/"tocha.v7.json",DATA/"rules.index.v1.json",
             DATA/"engine-config.v1.json",DATA/"manifestations.v1.json",
             self.runtime,DATA/"rg109-demo.received.json",self.evidence)
         self.assertEqual(result["status"],"TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE")
@@ -64,6 +64,20 @@ class EngineV2Tests(unittest.TestCase):
         self.assertEqual(finding["code"],"LEVELING_360_NOT_VERIFIED")
         self.assertIn("leveling_360:status_not_PASS",finding["missing_components"])
         self.assertIn("organ_results:expected_19",finding["missing_components"])
+
+    def test_new_skills_rules_and_ten_repository_inventory_are_pending_not_executed(self):
+        rules=self.load("rules.index.v1.json")
+        ids={x["id"] for x in rules["rules"]}
+        self.assertTrue({"RG-171","RG-172","RG-173","RG-174"}.issubset(ids))
+        errors={x["id"] for x in rules["feedback_error_events"]}
+        self.assertTrue({"E108","E109","E110"}.issubset(errors))
+        horizon=self.load("horizon-cycle.v5.json")
+        repo_items=[x for x in horizon["items"] if x["target_type"]=="soul_repository"]
+        self.assertEqual(len(repo_items),10)
+        jev=next(x for x in repo_items if x["target_id"]=="SOUL-REPO-JEV")
+        self.assertEqual(jev["exclusion_state"],"INVENTORY_ONLY_NOT_ACTIVE_NUCLEUS_OR_MESH_PEER")
+        self.assertFalse(horizon["cycle_executed"])
+        self.assertTrue(all(x["cycle_executed"] is False for x in horizon["items"]))
 
     def test_global_scope_contains_full_known_manifest_and_placeholder_slots(self):
         targets=build_global_reapplication_targets(self.load("rules.index.v1.json"),self.load("manifestations.v1.json"))

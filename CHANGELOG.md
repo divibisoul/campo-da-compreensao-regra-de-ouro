@@ -10,9 +10,9 @@
 - Novo módulo src/ccro_cycle/horizon.py cria um registro por alvo dentro do mesmo horizonte compartilhado.
 - Validador exige investigação CC, metabolização RO, retorno recíproco, releveling 3D, revisão temporal e evidência verificável.
 - CI passa a gerar arquivo de fila de horizonte com status pendente e a preservar a distinção entre fila e execução.
-- Novo horizonte: 284 alvos previstos, cada um com cycle_executed=false até comprovação individual.
+- Novo horizonte: 316 alvos previstos, cada um com cycle_executed=false até comprovação individual. Inclui E64–E71/E73, quatro conflitos e os 19 findings do preflight como alvos próprios.
 
-Validação CI: run #51141376760, commit e30edb26894c128632844948525ef726df45e78c, 18/18 testes aprovados. O manifesto persistido e a fila gerada coincidem em 284 IDs/tipos e 29 categorias. Limite: a fila e os registros pendentes não demonstram a execução semântica dos 284 alvos.
+Validação CI: run #51141376760, commit e30edb26894c128632844948525ef726df45e78c, 18/18 testes aprovados. O manifesto persistido e a fila gerada coincidem em 316 IDs/tipos e 31 categorias. Limite: a fila e os registros pendentes não demonstram a execução semântica dos 284 alvos.
 
 ## v0.4.0 — 2026-12-22 — CI aprovada
 - Preservação integral do Manual Volume I — O Início (Brahma).

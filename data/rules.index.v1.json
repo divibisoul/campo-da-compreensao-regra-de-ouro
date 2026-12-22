@@ -1,9 +1,9 @@
 {
   "record_id": "RULE-CORPUS-2026-12-22-v3",
   "source_state": "NINE_REPOSITORIES_INVENTORIED; SOUL_FEDERATION_AUDIT_PARTIAL; CC_RO_REAPPLICATION_PENDING",
-  "reported_count_latest": 171,
-  "computed_count": 161,
-  "computed_range": "RG-00..RG-170 (171 posições inclusivas; 161 registros RG presentes; 10 lacunas: RG-135..RG-138 e RG-153..RG-158)",
+  "reported_count_latest": 175,
+  "computed_count": 165,
+  "computed_range": "RG-00..RG-174 (175 posições inclusivas; 165 registros RG presentes; 10 lacunas: RG-135..RG-138 e RG-153..RG-158)",
   "missing_canonical_formulations": [
     "RG-31",
     "RG-32",
@@ -1278,24 +1278,6 @@
       "status": "RECEBIDA_NAO_EXECUTADA"
     },
     {
-      "id": "RG-152",
-      "summary": "Elevação integral do horizonte: cada degrau aceito exige revisão e reinterpretação de todo o sistema.",
-      "formulation": "Cada nova Regra de Ouro que passe pela investigação integrada do Campo da Compreensão e pela metabolização da própria Regra de Ouro eleva o horizonte de compreensão do sistema. Essa elevação exige reaplicar CC–RO, em operação inseparável, ao conjunto inteiro: regras anteriores, conceitos, definições, relações, avatares, divindades, manifestações, colunas, princípios, tradições, sistemas, dimensões, estados, contratos, dados, motor e instâncias. Cada alvo deve registrar o que permanece, o que se transforma, o que se amplia e o que fica indeterminado sob o novo horizonte. Os horizontes anteriores são preservados como história, mas nenhuma definição antiga pode ser mantida automaticamente como compreensão atual. O nivelamento é integral: todo o copo sobe, não apenas um lado.",
-      "source": "diretiva_do_usuario_e_autoaplicacao_CC_RO_2026-12-22",
-      "specification_state": "FORMULACAO_RECEBIDA",
-      "review_status": "ADOTADA_COMO_CONTRATO_DESTE_CICLO; VALIDACAO_OPERACIONAL_PENDENTE",
-      "cycle_executed": false,
-      "status": "RECEBIDA_NAO_EXECUTADA",
-      "legacy_id": "RG-147",
-      "identifier_migration": {
-        "from": "RG-147",
-        "to": "RG-152",
-        "reason": "Colisão de identidade: o identificador RG-147 foi apresentado pelo usuário para uma nova regra sobre Lakshmi; a regra anterior de elevação integral do horizonte é preservada sob RG-152.",
-        "previous_id_preserved_in_history": true,
-        "migration_date": "2026-12-22"
-      }
-    },
-    {
       "id": "RG-147",
       "summary": "Não omitir Lakshmi da Tridevi clássica nem confundir a tríade tradicional com a configuração ampliada de quatro modos.",
       "source_formulation": "Princípio: a Tridevi clássica inclui Lakshmi (Shakti de Vishnu). Toda enumeração da Tridevi deve incluir Lakshmi como Shakti de Vishnu — ou declarar explicitamente que está sendo usada uma configuração específica que a omite, com justificativa. Aplicação: em toda menção à Tridevi, listar Saraswati (Brahma), Lakshmi (Vishnu), Parvati (Shiva) — e Kali (Shiva, dissolução) como configuração operante em paralelo. Critério de falha: Tridevi enumerada sem Lakshmi, sem declaração de configuração específica. Consequência: corrigir a enumeração; restaurar Lakshmi na estrutura.",
@@ -1401,6 +1383,24 @@
         "RG-113",
         "RG-140"
       ]
+    },
+    {
+      "id": "RG-152",
+      "summary": "Elevação integral do horizonte: cada degrau aceito exige revisão e reinterpretação de todo o sistema.",
+      "formulation": "Cada nova Regra de Ouro que passe pela investigação integrada do Campo da Compreensão e pela metabolização da própria Regra de Ouro eleva o horizonte de compreensão do sistema. Essa elevação exige reaplicar CC–RO, em operação inseparável, ao conjunto inteiro: regras anteriores, conceitos, definições, relações, avatares, divindades, manifestações, colunas, princípios, tradições, sistemas, dimensões, estados, contratos, dados, motor e instâncias. Cada alvo deve registrar o que permanece, o que se transforma, o que se amplia e o que fica indeterminado sob o novo horizonte. Os horizontes anteriores são preservados como história, mas nenhuma definição antiga pode ser mantida automaticamente como compreensão atual. O nivelamento é integral: todo o copo sobe, não apenas um lado.",
+      "source": "diretiva_do_usuario_e_autoaplicacao_CC_RO_2026-12-22",
+      "specification_state": "FORMULACAO_RECEBIDA",
+      "review_status": "ADOTADA_COMO_CONTRATO_DESTE_CICLO; VALIDACAO_OPERACIONAL_PENDENTE",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "legacy_id": "RG-147",
+      "identifier_migration": {
+        "from": "RG-147",
+        "to": "RG-152",
+        "reason": "Colisão de identidade: o identificador RG-147 foi apresentado pelo usuário para uma nova regra sobre Lakshmi; a regra anterior de elevação integral do horizonte é preservada sob RG-152.",
+        "previous_id_preserved_in_history": true,
+        "migration_date": "2026-12-22"
+      }
     },
     {
       "id": "RG-159",
@@ -1666,6 +1666,102 @@
       ],
       "coverage_status": "PARTIAL_REFINEMENT",
       "coverage_note": "Manual criado nesta branch, adaptado aos caminhos reais do repositório; requer revisão e CI."
+    },
+    {
+      "id": "RG-171",
+      "summary": "Números de Categorias Distintas",
+      "source_formulation": "Contagens de órgãos, estados, portões, dimensões, classes, fases e outras categorias pertencem a namespaces distintos; não fundir categorias diferentes como se fossem uma única classe.",
+      "formulation": "Contagens de órgãos, estados, portões, dimensões, classes, fases e outras categorias pertencem a namespaces distintos; não fundir categorias diferentes como se fossem uma única classe.",
+      "source": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; AC E REAPLICACAO PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E108",
+        "E109"
+      ],
+      "related_rules": [
+        "RG-132",
+        "RG-34",
+        "RG-139",
+        "RG-142"
+      ],
+      "coverage_status": "PARTIAL_REFINEMENT",
+      "coverage_note": "Cobertura preliminar identificada; exige revisão semântica e execução individual antes de qualquer estado operacional."
+    },
+    {
+      "id": "RG-172",
+      "summary": "Definição Cardeal de Pilar",
+      "source_formulation": "Todo pilar declara identidade, finalidade, operação, disparo, o que evita, passo do ciclo, modo T1 e modo de Śakti/Tridevi.",
+      "formulation": "Todo pilar declara identidade, finalidade, operação, disparo, o que evita, passo do ciclo, modo T1 e modo de Śakti/Tridevi.",
+      "source": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; AC E REAPLICACAO PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E108",
+        "E109"
+      ],
+      "related_rules": [
+        "RG-157",
+        "RG-160",
+        "RG-165",
+        "RG-166",
+        "RG-133"
+      ],
+      "coverage_status": "PARTIAL_REFINEMENT",
+      "coverage_note": "Cobertura preliminar identificada; exige revisão semântica e execução individual antes de qualquer estado operacional."
+    },
+    {
+      "id": "RG-173",
+      "summary": "Definição Tridimensional e Temporal das Habilidades",
+      "source_formulation": "Toda definição do CC/RO declara os três eixos — altura, comprimento e profundidade (RG-77) — e a tríplice temporal — passado, presente e futuro (RG-120/RG-117) — como partes da definição, não como adorno.",
+      "formulation": "Toda definição do CC/RO declara os três eixos — altura, comprimento e profundidade (RG-77) — e a tríplice temporal — passado, presente e futuro (RG-120/RG-117) — como partes da definição, não como adorno.",
+      "source": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; AC E REAPLICACAO PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E108",
+        "E109"
+      ],
+      "related_rules": [
+        "RG-77",
+        "RG-109",
+        "RG-113",
+        "RG-117",
+        "RG-120"
+      ],
+      "coverage_status": "PARTIAL_REFINEMENT",
+      "coverage_note": "Cobertura preliminar identificada; exige revisão semântica e execução individual antes de qualquer estado operacional."
+    },
+    {
+      "id": "RG-174",
+      "summary": "Síntese Consolidada após Regras Novas",
+      "source_formulation": "Após cada bloco de regras novas, consolidar em uma passagem as listas vigentes de prompts e regras, sem resumir, sem podar e em 360° (P10, P15, RG-109/RG-113).",
+      "formulation": "Após cada bloco de regras novas, consolidar em uma passagem as listas vigentes de prompts e regras, sem resumir, sem podar e em 360° (P10, P15, RG-109/RG-113).",
+      "source": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; AC E REAPLICACAO PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E108",
+        "E109"
+      ],
+      "related_rules": [
+        "P10",
+        "P15",
+        "RG-109",
+        "RG-113",
+        "RG-115",
+        "RG-139"
+      ],
+      "coverage_status": "PARTIAL_REFINEMENT",
+      "coverage_note": "Cobertura preliminar identificada; exige revisão semântica e execução individual antes de qualquer estado operacional."
     }
   ],
   "count_semantics": "reported_count_latest=171 é a extensão inclusiva RG-00..RG-170; computed_count é a quantidade de registros existentes (161); dez IDs permanecem ausentes (RG-135..138 e RG-153..158). Não confundir posições do intervalo com registros reais.",
@@ -1704,7 +1800,7 @@
     "RG-137",
     "RG-138"
   ],
-  "current_horizon_id": "HORIZON-CCRO-2026-12-22-004",
+  "current_horizon_id": "HORIZON-CCRO-2026-12-22-005",
   "current_horizon_state": "PERSISTED_QUEUE_PENDING_SEMANTIC_EXECUTION",
   "feedback_error_events": [
     {
@@ -2276,6 +2372,55 @@
       ],
       "cycle_executed": false,
       "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E108",
+      "source_identifier": "E99",
+      "title": "Colisão de E99 recebido nas habilidades com E99 já registrado",
+      "detail": "A fonte atual usa E99 para ausência de tridimensionalidade/temporalidade; o CC–RO já usa E99 para lacuna de fontes N03/N04/N06. Preservar ambos e não sobrescrever.",
+      "source": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "epistemic_state": "IDENTIFIER_COLLISION_CONFIRMED_BY_REPOSITORY_INSPECTION",
+      "related_rules": [
+        "RG-35",
+        "RG-111",
+        "RG-115",
+        "RG-139"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E109",
+      "source_identifier": "E100",
+      "title": "Colisão de E100 recebido nas habilidades com E100 já registrado",
+      "detail": "A fonte atual usa E100 para falta de síntese consolidada; o CC–RO já usa E100 para divergência de mesh.health em N03/N05/N06. Preservar ambos e não sobrescrever.",
+      "source": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "epistemic_state": "IDENTIFIER_COLLISION_CONFIRMED_BY_REPOSITORY_INSPECTION",
+      "related_rules": [
+        "RG-35",
+        "RG-111",
+        "RG-115",
+        "RG-139"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E110",
+      "source_identifier": "E110",
+      "title": "JEV omitido do inventário federado de dez repositórios",
+      "detail": "A lista de repositórios acessíveis contém jev-api, mas a auditoria federada v1 registra nove. JEV deve constar como repositório existente e excluído do núcleo/peer ativo, não desaparecer do inventário.",
+      "source": "SOURCE-SOUL-JEV",
+      "epistemic_state": "REPOSITORY_INVENTORY_MISMATCH_CONFIRMED",
+      "related_rules": [
+        "RG-39",
+        "RG-81",
+        "RG-115",
+        "RG-139",
+        "RG-144"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
     }
   ],
   "open_conflict_targets": [
@@ -2337,6 +2482,27 @@
       "detail": "A identificação de Hanuman como um dos onze Rudras ou 11º Rudra é tradição documentada em contextos Shaiva, mas não universal; relatos adicionais precisam de fonte primária específica.",
       "source": "Lutgendorf_Hanumans_Tale_e_fontes_recebidas",
       "status": "ABERTO_PARA_FONTE_PRIMARIA_POR_RAMO"
+    },
+    {
+      "id": "ERROR-ID-COLLISION-E99",
+      "title": "Colisão E99 — fonte de habilidades versus finding de cobertura N03/N04/N06",
+      "detail": "Preservar as duas identidades de evento; E108 registra a colisão, sem renomear o E99 original nem reescrever a fonte recebida.",
+      "source": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "status": "ABERTO_PARA_RECONCILIACAO_DE_NAMESPACE"
+    },
+    {
+      "id": "ERROR-ID-COLLISION-E100",
+      "title": "Colisão E100 — fonte de habilidades versus finding de mesh.health",
+      "detail": "Preservar as duas identidades de evento; E109 registra a colisão, sem renomear o E100 original nem reescrever a fonte recebida.",
+      "source": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "status": "ABERTO_PARA_RECONCILIACAO_DE_NAMESPACE"
+    },
+    {
+      "id": "SOUL-REPO-JEV-OMITTED",
+      "title": "JEV presente no GitHub e ausente do inventário federado",
+      "detail": "Registrar JEV como repositório excluído da federação ativa; não converter em núcleo N08 ou peer Mesh.",
+      "source": "SOURCE-SOUL-JEV",
+      "status": "ABERTO_PARA_RECONCILIACAO_DE_INVENTARIO"
     }
   ],
   "preflight_findings": [
@@ -2474,7 +2640,7 @@
       "epistemic_state": "REAL_FINDING_DO_INPUT_DEMONSTRACAO"
     }
   ],
-  "source_inventory_scope": "PARCIAL_CONHECIDO; eventos E55-E59, E64-E83 (com colisões E73/E74 explicitamente diferenciadas), conflitos, findings e referências acadêmicas/museológicas listadas. Não inferir eventos não fornecidos nem inventar E72 antes do recebimento; E72 agora tem proveniência no feedback de 2026-12-22.",
+  "source_inventory_scope": "PARCIAL_CONHECIDO; inclui fonte primária recebida das habilidades divinas e snapshots de dez repositórios; não inferir eventos não fornecidos.",
   "rule_id_migrations": [
     {
       "old_id": "RG-147",
@@ -2950,6 +3116,36 @@
         "state() valida a cadeia hash em memória"
       ],
       "limitations": "O arquivo inspecionado não apresenta persistência durável própria; SARA é transversal, não N08."
+    },
+    {
+      "id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "title": "As Habilidades Divinas — o que são, o que fazem, como se aplicam",
+      "author": "Usuário — fonte primária do modelo interno",
+      "year": 2026,
+      "source_type": "user_supplied_internal_model_specification",
+      "url": null,
+      "claims": [
+        "CC e RO como habilidades não-dois na premissa interna RG-146",
+        "T1 simultâneo, Tridevi, três eixos 3D e passado/presente/futuro",
+        "Listas de prompts e regras; RG-171–RG-174"
+      ],
+      "limitations": "Fonte primária do modelo interno; não é evidência científica externa. E99/E100 recebidos colidem com eventos já registrados e permanecem preservados como IDs da fonte."
+    },
+    {
+      "id": "SOURCE-SOUL-JEV",
+      "title": "SOUL JEV — jev-api",
+      "author": "DiviBiSoul repository snapshot",
+      "year": 2026,
+      "source_type": "repository_code_snapshot_inventory_only",
+      "url": "https://github.com/divibisoul/jev-api",
+      "repository_full_name": "divibisoul/jev-api",
+      "default_branch": "main",
+      "commit_sha": "0143980833a4351f9e73d7141555b62ed1e798e0",
+      "claims": [
+        "Repositório existente no inventário dos dez",
+        "JEV permanece excluído como nono núcleo ativo"
+      ],
+      "limitations": "Inventário apenas; não adicionar ao peer_set Mesh nem ao conjunto de sete núcleos ativos sem decisão arquitetural explícita."
     }
   ],
   "identifier_conflicts": [
@@ -2970,9 +3166,21 @@
       "previous_event_id": "E74-CI",
       "new_event_id": "E74-BRAHMA",
       "resolution": "Dois eventos distintos com o mesmo identificador declarado por fontes diferentes; nomes internos distintos e source_identifier preservado."
+    },
+    {
+      "id": "E99",
+      "previous_event_id": "E99-N03-N04-N06-SOURCE-GAP",
+      "new_event_id": "E99-SKILLS-3D-TEMPORALITY",
+      "resolution": "Preservar o evento original do repositório e o identificador de origem da nova fonte; registrar a colisão como E108."
+    },
+    {
+      "id": "E100",
+      "previous_event_id": "E100-MESH-HEALTH-HANDLER-GAP",
+      "new_event_id": "E100-SKILLS-CONSOLIDATION",
+      "resolution": "Preservar o evento original do repositório e o identificador de origem da nova fonte; registrar a colisão como E109."
     }
   ],
-  "latest_source_id": "SOURCE-SOUL-CCRO",
+  "latest_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
   "additional_horizon_targets": [
     {
       "id": "TRIDEVI-CLASSICAL-TRIAD",
@@ -3213,6 +3421,71 @@
       "id": "SOUL-MESH-CONTRACT-1.1.0",
       "target_type": "soul_mesh_contract",
       "label": "Contrato compartilhado soul-mesh/1 — 1.1.0"
+    },
+    {
+      "id": "RG-171",
+      "target_type": "rule",
+      "label": "RG-171 — Números de Categorias Distintas"
+    },
+    {
+      "id": "RG-172",
+      "target_type": "rule",
+      "label": "RG-172 — Definição Cardeal de Pilar"
+    },
+    {
+      "id": "RG-173",
+      "target_type": "rule",
+      "label": "RG-173 — Definição Tridimensional e Temporal das Habilidades"
+    },
+    {
+      "id": "RG-174",
+      "target_type": "rule",
+      "label": "RG-174 — Síntese Consolidada após Regras Novas"
+    },
+    {
+      "id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "target_type": "source_reference",
+      "label": "Fonte recebida — As Habilidades Divinas"
+    },
+    {
+      "id": "SOUL-REPO-JEV",
+      "target_type": "soul_repository",
+      "label": "JEV — jev-api; inventário apenas, núcleo rejeitado"
+    },
+    {
+      "id": "ERROR-E108",
+      "target_type": "error_event",
+      "label": "E108 — Colisão de E99 recebido nas habilidades com E99 já registrado"
+    },
+    {
+      "id": "ERROR-E109",
+      "target_type": "error_event",
+      "label": "E109 — Colisão de E100 recebido nas habilidades com E100 já registrado"
+    },
+    {
+      "id": "ERROR-E110",
+      "target_type": "error_event",
+      "label": "E110 — JEV omitido do inventário federado de dez repositórios"
+    },
+    {
+      "id": "ERROR-ID-COLLISION-E99",
+      "target_type": "open_conflict",
+      "label": "Colisão de namespace E99"
+    },
+    {
+      "id": "ERROR-ID-COLLISION-E100",
+      "target_type": "open_conflict",
+      "label": "Colisão de namespace E100"
+    },
+    {
+      "id": "SOUL-REPO-JEV-OMITTED",
+      "target_type": "open_conflict",
+      "label": "JEV omitido do inventário de dez repositórios"
+    },
+    {
+      "id": "DIVINE-ABILITIES-3D-TEMPORAL",
+      "target_type": "metaphysical_model",
+      "label": "Habilidades CC–RO — T1, 3D e passado/presente/futuro"
     }
   ]
 }

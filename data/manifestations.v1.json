@@ -1699,24 +1699,17 @@
     },
     {
       "id": "SOUL-REPO-JEV",
-      "role": "REJECTED_NINTH_NUCLEUS_INVENTORY_ONLY",
-      "repository": "divibisoul/SARA",
+      "name": "JEV API",
+      "repository": "divibisoul/jev-api",
+      "repository_url": "https://github.com/divibisoul/jev-api",
       "main_commit": "0143980833a4351f9e73d7141555b62ed1e798e0",
       "source_id": "SOURCE-SOUL-JEV",
-      "status": "AUDITED_PARTIALLY",
-      "rgo_engine": {
-        "storage": "IN_MEMORY_LISTS",
-        "evidence": "RGOEngine holds _records/_chain/_stage_records/_stage_chain; state() checks in-memory chain integrity."
-      },
+      "role": "REJECTED_NINTH_NUCLEUS_INVENTORY_ONLY",
       "mesh_peer": false,
-      "durability": "DURABLE_PERSISTENCE_NOT_DEMONSTRATED",
-      "name": "jev-api",
-      "repo": "divibisoul/jev-api",
-      "repository_url": "https://github.com/divibisoul/jev-api",
       "active_nucleus": false,
+      "status": "INVENTORY_ONLY_NOT_ACTIVE_NUCLEUS",
       "candidate_pr": null,
-      "decision": "REJECTED_AS_NINTH_ACTIVE_NUCLEUS; RETAINED_IN_TEN_REPOSITORY_AUDIT_INVENTORY",
-      "inclusion_scope": "INVENTORY_ONLY"
+      "decision": "REJECTED_AS_NINTH_ACTIVE_NUCLEUS; RETAINED_IN_TEN_REPOSITORY_AUDIT_INVENTORY"
     }
   ],
   "soul_mesh_contract": {

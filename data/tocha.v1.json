@@ -42,7 +42,17 @@
     "COUNT-005: Manual Volume I declara 134 RG; RG-00..RG-134 inclusive contém 135 identificadores.",
     "E55: dimensões fenomenal/acesso/autoconsciência/meta são mencionadas como origem externa; preservar como quatro modos analíticos, sem convertê-los em compartimentos."
   ],
-  "last_touch": "Manual Volume I — O Início (Brahma), E55–E59 e RG-130–RG-134 recebidos e registrados",
-  "next_touch": "integrar Volume I ao ciclo global, auditar claims/estados/contagens e preparar Volume II sem interromper a fila anterior",
-  "cycle_executed": false
+  "last_touch": "Volume I integrado; engine v0.4.0 CI aprovada; 270 alvos globais enfileirados em CYC-07856d1e7c5d427995d1d19d505af855",
+  "next_touch": "consumir os 270 alvos com evidências por alvo; resolver TRIDEVI-002; recuperar formulações históricas e definições canônicas pendentes",
+  "cycle_executed": false,
+  "global_reapplication": {
+    "id": "REAPPLY-CYC-07856d1e7c5d427995d1d19d505af855",
+    "cycle_id": "CYC-07856d1e7c5d427995d1d19d505af855",
+    "target_count": 270,
+    "state": "ENQUEUED_NOT_EXECUTED",
+    "cycle_executed": false,
+    "workflow_run": 51136339592,
+    "artifact_id": 17579781825,
+    "artifact_sha256": "804900e203ba2e0f1c10a100019c3a1510bc62b9ffa9d61038e22ba6be58476c"
+  }
 }

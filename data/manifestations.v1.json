@@ -225,6 +225,51 @@
       "status": "RECEIVED_AND_PRESERVED",
       "cycle_executed": false,
       "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170"
+    },
+    {
+      "source": "SOURCE-SOUL-CCRO",
+      "status": "REPOSITORY_SNAPSHOT_REGISTERED; CC_RO_REAPPLICATION_PENDING",
+      "cycle_executed": false
+    },
+    {
+      "source": "SOURCE-SOUL-N01",
+      "status": "REPOSITORY_SNAPSHOT_REGISTERED; CC_RO_REAPPLICATION_PENDING",
+      "cycle_executed": false
+    },
+    {
+      "source": "SOURCE-SOUL-N02",
+      "status": "REPOSITORY_SNAPSHOT_REGISTERED; CC_RO_REAPPLICATION_PENDING",
+      "cycle_executed": false
+    },
+    {
+      "source": "SOURCE-SOUL-N03",
+      "status": "REPOSITORY_SNAPSHOT_REGISTERED; CC_RO_REAPPLICATION_PENDING",
+      "cycle_executed": false
+    },
+    {
+      "source": "SOURCE-SOUL-N04",
+      "status": "REPOSITORY_SNAPSHOT_REGISTERED; CC_RO_REAPPLICATION_PENDING",
+      "cycle_executed": false
+    },
+    {
+      "source": "SOURCE-SOUL-N05",
+      "status": "REPOSITORY_SNAPSHOT_REGISTERED; CC_RO_REAPPLICATION_PENDING",
+      "cycle_executed": false
+    },
+    {
+      "source": "SOURCE-SOUL-N06",
+      "status": "REPOSITORY_SNAPSHOT_REGISTERED; CC_RO_REAPPLICATION_PENDING",
+      "cycle_executed": false
+    },
+    {
+      "source": "SOURCE-SOUL-N07",
+      "status": "REPOSITORY_SNAPSHOT_REGISTERED; CC_RO_REAPPLICATION_PENDING",
+      "cycle_executed": false
+    },
+    {
+      "source": "SOURCE-SOUL-SARA",
+      "status": "REPOSITORY_SNAPSHOT_REGISTERED; CC_RO_REAPPLICATION_PENDING",
+      "cycle_executed": false
     }
   ],
   "consciousness_modes": [
@@ -1492,5 +1537,233 @@
     "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
     "canonical_original_formulation": "NOT_RECOVERED_IN_CURRENT_MANIFEST",
     "cycle_executed": false
+  },
+  "soul_repositories": [
+    {
+      "id": "SOUL-REPO-CCRO",
+      "role": "GOVERNANCE_AUDITOR",
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "main_commit": "a7d59b549a706e859b3aa666a0bd3099d9211064",
+      "audit_branch": "audit/rg159-170-soul-360-2026-12-22",
+      "audit_branch_snapshot": "29bdc8cb231d7c25bef60c3adfe4fc9e09c0c76f",
+      "source_id": "SOURCE-SOUL-CCRO",
+      "status": "PR4_DRAFT_NOT_MERGED",
+      "scope": "Applies CC+RO to the federated SOUL; not an eighth/ninth execution nucleus.",
+      "mesh_peer": false,
+      "durability": "Git-backed source files; semantic cycle execution remains pending."
+    },
+    {
+      "id": "SOUL-REPO-N01",
+      "role": "N01",
+      "repository": "divibisoul/aeternum-core-29",
+      "main_commit": "da36c41e080c7662b9c2db903c26795053df20eb",
+      "source_id": "SOURCE-SOUL-N01",
+      "status": "AUDITED_PARTIALLY",
+      "mesh_health": {
+        "advertised": true,
+        "handler": "PRESENT",
+        "evidence": "N01 Mesh Runtime registers N01-mesh-agent and returns healthy:true for mesh.health."
+      },
+      "durability": {
+        "horta_core": "IN_MEMORY_ONLY",
+        "evidence": "hortaCore.ts explicitly says not disk persistence; RgoHortaCore writes to hortaCore.set."
+      }
+    },
+    {
+      "id": "SOUL-REPO-N02",
+      "role": "N02",
+      "repository": "divibisoul/Eternium-",
+      "main_commit": "1fec2ee2682fa962afb746d0cdc8fbcf398abf35",
+      "source_id": "SOURCE-SOUL-N02",
+      "status": "AUDITED_PARTIALLY",
+      "mesh_health": {
+        "advertised": true,
+        "handler": "PRESENT",
+        "evidence": "api/soul-mesh.ts includes mesh.health handler."
+      },
+      "authentication": {
+        "request_hmac": "PRESENT_IN_ROUTE",
+        "response_hmac": "PRESENT_IN_ROUTE"
+      },
+      "durability": "NOT_AUDITED_FOR_ALL_STORES"
+    },
+    {
+      "id": "SOUL-REPO-N03",
+      "role": "N03",
+      "repository": "divibisoul/nexus-aeternum-fusion",
+      "main_commit": "3325cfa8960f4624a5e00d691edb6e0e92f4b3ef",
+      "source_id": "SOURCE-SOUL-N03",
+      "status": "CONTRACT_GAP_FOUND",
+      "mesh_health": {
+        "advertised": true,
+        "handler": "NOT_FOUND_IN_PRIMARY_RUNTIME",
+        "evidence": "N03ResidentAgent advertises mesh.health; N03MeshRuntime has no mesh.health; separate helper registers soul.mesh.health under a different capability name."
+      },
+      "durability": "NOT_AUDITED"
+    },
+    {
+      "id": "SOUL-REPO-N04",
+      "role": "N04",
+      "repository": "divibisoul/nextjs-ai-chatbots",
+      "main_commit": "34bf30c707d7e384fe4bfd4efc60533cadb0a007",
+      "source_id": "SOURCE-SOUL-N04",
+      "status": "AUDITED_PARTIALLY",
+      "mesh_health": {
+        "advertised": true,
+        "handler": "PRESENT",
+        "evidence": "app/api/soul-mesh/route.ts contains mesh.health handling."
+      },
+      "authentication": {
+        "hmac": "VERIFICATION_AND_RESPONSE_SIGNING_IMPORTS_PRESENT"
+      },
+      "durability": "NOT_AUDITED"
+    },
+    {
+      "id": "SOUL-REPO-N05",
+      "role": "N05",
+      "repository": "divibisoul/nextjs-ai-chatbot",
+      "main_commit": "b631a010f70663958b93fd9bb265f53493e7f971",
+      "source_id": "SOURCE-SOUL-N05",
+      "status": "CONTRACT_GAP_FOUND",
+      "mesh_health": {
+        "advertised": true,
+        "handler": "NOT_FOUND_IN_PRIMARY_ROUTE",
+        "evidence": "N05ResidentAgent advertises mesh.health; app/api/soul-mesh/route.ts has no mesh.health handler in the inspected path."
+      },
+      "authentication": {
+        "bearer_precheck": "PRESENT_WHEN_SOUL_MESH_TOKEN_CONFIGURED",
+        "hmac": "VERIFICATION_PRESENT",
+        "note": "Contract must specify whether Bearer and HMAC are both required."
+      },
+      "durability": "NOT_AUDITED"
+    },
+    {
+      "id": "SOUL-REPO-N06",
+      "role": "N06",
+      "repository": "divibisoul/nextjs-ai-chatbot-2000",
+      "main_commit": "8ea114ba19607347b12c7aa2adf8e1c51c8d79d2",
+      "source_id": "SOURCE-SOUL-N06",
+      "status": "CONTRACT_GAP_FOUND",
+      "mesh_health": {
+        "advertised": true,
+        "handler": "NOT_FOUND_IN_PRIMARY_ROUTE",
+        "evidence": "N06ResidentAgent advertises mesh.health; app/api/soul-mesh/route.ts has no mesh.health handler in the inspected path."
+      },
+      "health_client": {
+        "risk": "FALSE_POSITIVE",
+        "evidence": "N06PeerMeshBridge.health returns healthy:true after request success without checking semantic health payload."
+      },
+      "authentication": {
+        "hmac": "OUTBOUND_SIGNING_AND_RESPONSE_VALIDATION_PATH_PRESENT"
+      },
+      "durability": "NOT_AUDITED"
+    },
+    {
+      "id": "SOUL-REPO-N07",
+      "role": "N07_ORCHESTRATOR",
+      "repository": "divibisoul/Orquestrador-",
+      "main_commit": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d",
+      "source_id": "SOURCE-SOUL-N07",
+      "status": "AUDITED_PARTIALLY",
+      "mesh_health": {
+        "topology_declares": "mesh.health",
+        "http_gateway": "NO_LITERAL_HANDLER_FOUND_IN_MESH_HTTP_GO",
+        "integrity_script": "PROBES_N01_TO_N06"
+      },
+      "rgo_horta": {
+        "sink_required": true,
+        "evidence": "RegisterTrinityOperation rejects nil HortaStageSink."
+      },
+      "candidate_pr": {
+        "number": 166,
+        "branch": "fix/n07-versioned-local-capability-routing-2026-12-22",
+        "head_sha": "a130b487b73ca42da2e3a03579edaabac4eceaaf",
+        "state": "OPEN_NOT_MERGED",
+        "url": "https://github.com/divibisoul/Orquestrador-/pull/166",
+        "note": "Six-peer staging and publish guard changes are in candidate branch, not main."
+      }
+    },
+    {
+      "id": "SOUL-REPO-SARA",
+      "role": "TRANSVERSAL_NOT_N08",
+      "repository": "divibisoul/SARA",
+      "main_commit": "bad23bf1a3d7585d91573a584454f1683e5d2cfe",
+      "source_id": "SOURCE-SOUL-SARA",
+      "status": "AUDITED_PARTIALLY",
+      "rgo_engine": {
+        "storage": "IN_MEMORY_LISTS",
+        "evidence": "RGOEngine holds _records/_chain/_stage_records/_stage_chain; state() checks in-memory chain integrity."
+      },
+      "mesh_peer": false,
+      "durability": "DURABLE_PERSISTENCE_NOT_DEMONSTRATED"
+    }
+  ],
+  "soul_mesh_contract": {
+    "id": "SOUL-MESH-CONTRACT-1.1.0",
+    "protocol": "soul-mesh/1",
+    "contract_version": "1.1.0",
+    "peer_set": [
+      "N01",
+      "N02",
+      "N03",
+      "N04",
+      "N05",
+      "N06"
+    ],
+    "required_health_capability": "mesh.health",
+    "authentication": "HMAC request/response; node-specific bearer requirements must be declared and tested rather than assumed uniform.",
+    "health_matrix": {
+      "N01": "PRESENT",
+      "N02": "PRESENT",
+      "N03": "ADVERTISED_BUT_PRIMARY_HANDLER_MISSING_OR_NAME_MISMATCH",
+      "N04": "PRESENT",
+      "N05": "ADVERTISED_BUT_PRIMARY_HANDLER_MISSING",
+      "N06": "ADVERTISED_BUT_PRIMARY_HANDLER_MISSING_AND_CLIENT_FALSE_POSITIVE_RISK"
+    },
+    "simultaneous_six_peer_staging": {
+      "status": "PENDING_REAL_STAGING",
+      "compiled_test": true,
+      "ci_static_validation": true,
+      "real_execution": false
+    },
+    "n07_candidate": {
+      "pr": 166,
+      "state": "OPEN_NOT_MERGED",
+      "branch": "fix/n07-versioned-local-capability-routing-2026-12-22",
+      "head_sha": "a130b487b73ca42da2e3a03579edaabac4eceaaf"
+    },
+    "cycle_executed": false
+  },
+  "soul_federation_audit": {
+    "repository_count": 9,
+    "repository_roles": [
+      "N01",
+      "N02",
+      "N03",
+      "N04",
+      "N05",
+      "N06",
+      "N07_ORCHESTRATOR",
+      "SARA_TRANSVERSAL",
+      "CCRO_GOVERNANCE_AUDITOR"
+    ],
+    "nucleus_count": 7,
+    "transversal_count": 1,
+    "governance_repository_count": 1,
+    "source_ids": [
+      "SOURCE-SOUL-CCRO",
+      "SOURCE-SOUL-N01",
+      "SOURCE-SOUL-N02",
+      "SOURCE-SOUL-N03",
+      "SOURCE-SOUL-N04",
+      "SOURCE-SOUL-N05",
+      "SOURCE-SOUL-N06",
+      "SOURCE-SOUL-N07",
+      "SOURCE-SOUL-SARA"
+    ],
+    "audit_state": "PARTIAL; CONTRACT_GAPS_FOUND; SEMANTIC_CC_RO_REAPPLICATION_PENDING",
+    "global_leveling_360": "NOT_VERIFIED",
+    "cycle_executed": false,
+    "note": "CCRO is the governance/audit repository, not N08. SARA remains transversal, not N08."
   }
 }

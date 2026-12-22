@@ -1,0 +1,1 @@
+# campo-da-compreensao-regra-de-ouro

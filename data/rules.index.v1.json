@@ -1,9 +1,9 @@
 {
   "record_id": "RULE-CORPUS-2026-12-22-v3",
-  "source_state": "PARCIAL_DECLARADA_COM_ROTAS_ALTERNATIVAS_E_HORIZONTE_INTEGRAL",
-  "reported_count_latest": 148,
-  "computed_count": 149,
-  "computed_range": "RG-00..RG-152 (153 posições possíveis; 149 registros RG presentes; RG-135..RG-138 são referências não registradas)",
+  "source_state": "RECEIVED_ADDITIVE_AUDIT_PENDING_CC_RO_EXECUTION",
+  "reported_count_latest": 171,
+  "computed_count": 161,
+  "computed_range": "RG-00..RG-170 (171 posições inclusivas; 161 registros RG presentes; 10 lacunas: RG-135..RG-138 e RG-153..RG-158)",
   "missing_canonical_formulations": [
     "RG-31",
     "RG-32",
@@ -1401,9 +1401,274 @@
         "RG-113",
         "RG-140"
       ]
+    },
+    {
+      "id": "RG-159",
+      "summary": "Auditoria Periódica de Nivelamento 360°",
+      "source_formulation": "Antes de cada avanço, verificar quais polos do sistema estão baixos e elevar a cobertura proporcionalmente; não declarar nivelamento sem auditoria dos polos correlatos.",
+      "formulation": "Antes de cada avanço, verificar quais polos do sistema estão baixos e elevar a cobertura proporcionalmente; não declarar nivelamento sem auditoria dos polos correlatos.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; ANALISE_DE_COBERTURA_E_REAPLICACAO_PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E86",
+        "E87",
+        "E88",
+        "E89",
+        "E90",
+        "E91",
+        "E92",
+        "E93",
+        "E94",
+        "E95",
+        "E96"
+      ],
+      "related_rules": [
+        "RG-109",
+        "RG-113",
+        "RG-114",
+        "RG-152"
+      ],
+      "coverage_status": "PARTIAL_REFINEMENT",
+      "coverage_note": "Critério operacional de nivelamento e evidência por polo ainda precisam ser definidos; usar escala qualitativa/ordinal, não percentuais inventados."
+    },
+    {
+      "id": "RG-160",
+      "summary": "Órgão é Manifestação, não Função",
+      "source_formulation": "Cada um dos 19 órgãos da RO é uma manifestação do entrelaçamento CC–RO e deve registrar fonte/aspecto, modo T1, passo do ciclo e modo de Śakti operante.",
+      "formulation": "Cada um dos 19 órgãos da RO é uma manifestação do entrelaçamento CC–RO e deve registrar fonte/aspecto, modo T1, passo do ciclo e modo de Śakti operante.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; ANALISE_DE_COBERTURA_E_REAPLICACAO_PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E86"
+      ],
+      "related_rules": [
+        "RG-42",
+        "RG-52",
+        "RG-62",
+        "RG-126"
+      ],
+      "coverage_status": "PARTIAL_REFINEMENT",
+      "coverage_note": "Os 19 nomes, passos, T1 e modos de Śakti foram recebidos; a fonte/aspecto individual e as cinco camadas por órgão ainda requerem preenchimento."
+    },
+    {
+      "id": "RG-161",
+      "summary": "Portão é Sinal, não Muro",
+      "source_formulation": "Falha de portão gera E*, rota alternativa e reaplicação não terminal; nunca converte ausência de evidência em PASS nem autoriza contornar consentimento, segurança ou limites.",
+      "formulation": "Falha de portão gera E*, rota alternativa e reaplicação não terminal; nunca converte ausência de evidência em PASS nem autoriza contornar consentimento, segurança ou limites.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; ANALISE_DE_COBERTURA_E_REAPLICACAO_PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E87"
+      ],
+      "related_rules": [
+        "RG-127",
+        "RG-128",
+        "RG-129"
+      ],
+      "coverage_status": "COVERED_REFINEMENT",
+      "coverage_note": "A semântica não terminal já está coberta por RG-127–129; manter como refinamento de aplicação, não mecanismo duplicado."
+    },
+    {
+      "id": "RG-162",
+      "summary": "Estado é de Claim, não de Coisa",
+      "source_formulation": "Estados classificam afirmações sobre X, não a entidade X; evidência epistemológica, estado operacional e consentimento devem ser eixos distinguíveis.",
+      "formulation": "Estados classificam afirmações sobre X, não a entidade X; evidência epistemológica, estado operacional e consentimento devem ser eixos distinguíveis.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; ANALISE_DE_COBERTURA_E_REAPLICACAO_PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E88"
+      ],
+      "related_rules": [
+        "RG-03",
+        "RG-94",
+        "RG-131"
+      ],
+      "coverage_status": "COVERED_REFINEMENT",
+      "coverage_note": "RG-131 já estabelece claim-level. BLOQUEADO e NEGADO são estados operacionais/decisórios e não devem ser confundidos com grau de evidência."
+    },
+    {
+      "id": "RG-163",
+      "summary": "14 Dimensões em 360°",
+      "source_formulation": "Aplicar cada uma das 14 dimensões ao objeto e à própria auditoria, incluindo metacompreensão e evidência de autoaplicação.",
+      "formulation": "Aplicar cada uma das 14 dimensões ao objeto e à própria auditoria, incluindo metacompreensão e evidência de autoaplicação.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; ANALISE_DE_COBERTURA_E_REAPLICACAO_PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E89"
+      ],
+      "related_rules": [
+        "RG-16",
+        "RG-51",
+        "RG-59",
+        "RG-123"
+      ],
+      "coverage_status": "PARTIAL_REFINEMENT",
+      "coverage_note": "O inventário contém 14 nomes; perguntas de autoaplicação foram recebidas, mas critérios/evidências individuais ainda não executados."
+    },
+    {
+      "id": "RG-164",
+      "summary": "Classe é Modo de Metabolização",
+      "source_formulation": "As seis classes nutricionais são modos internos pelos quais o entrelaçamento metaboliza correção, estrutura, operação, regulação, evolução e recurso.",
+      "formulation": "As seis classes nutricionais são modos internos pelos quais o entrelaçamento metaboliza correção, estrutura, operação, regulação, evolução e recurso.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; ANALISE_DE_COBERTURA_E_REAPLICACAO_PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E90"
+      ],
+      "related_rules": [
+        "RG-76",
+        "RG-103"
+      ],
+      "coverage_status": "PROVISIONAL_GAP",
+      "coverage_note": "As seis classes não foram localizadas no corpus anterior; a definição é interna ao modelo e não uma classificação biomédica validada."
+    },
+    {
+      "id": "RG-165",
+      "summary": "Tradição é Manifestação, não Planta",
+      "source_formulation": "Cada tradição é registrada como manifestação interpretada pelo modelo, preservando sua fonte histórica e os campos de modo T1, passo e Śakti operante.",
+      "formulation": "Cada tradição é registrada como manifestação interpretada pelo modelo, preservando sua fonte histórica e os campos de modo T1, passo e Śakti operante.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; ANALISE_DE_COBERTURA_E_REAPLICACAO_PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E91"
+      ],
+      "related_rules": [
+        "RG-42",
+        "RG-43",
+        "RG-103",
+        "RG-140"
+      ],
+      "coverage_status": "PARTIAL_REFINEMENT",
+      "coverage_note": "As dez tradições já estão no manifesto como nomes; elevação recebida não fornece todos os campos exigidos para cada tradição."
+    },
+    {
+      "id": "RG-166",
+      "summary": "Sistema é Manifestação",
+      "source_formulation": "Cada sistema absorvido é registrado como manifestação do modelo com fonte, modo, passo e Śakti, preservando diferenças epistemológicas entre ciência, medicina tradicional e texto filosófico-religioso.",
+      "formulation": "Cada sistema absorvido é registrado como manifestação do modelo com fonte, modo, passo e Śakti, preservando diferenças epistemológicas entre ciência, medicina tradicional e texto filosófico-religioso.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; ANALISE_DE_COBERTURA_E_REAPLICACAO_PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E92"
+      ],
+      "related_rules": [
+        "RG-42",
+        "RG-43",
+        "RG-103"
+      ],
+      "coverage_status": "PARTIAL_REFINEMENT",
+      "coverage_note": "Os três sistemas já existem com nome/papel; faltam proveniência e campos individuais. Não presumir equivalência epistemológica."
+    },
+    {
+      "id": "RG-167",
+      "summary": "Fundação Revisada com RG-98",
+      "source_formulation": "Toda formulação fundacional deve distinguir analiticamente sem afirmar separação ontológica; preservar e recuperar as formulações originais O1–O13 antes de reescrevê-las.",
+      "formulation": "Toda formulação fundacional deve distinguir analiticamente sem afirmar separação ontológica; preservar e recuperar as formulações originais O1–O13 antes de reescrevê-las.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; ANALISE_DE_COBERTURA_E_REAPLICACAO_PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E93"
+      ],
+      "related_rules": [
+        "RG-98",
+        "RG-146"
+      ],
+      "coverage_status": "PARTIAL_REFINEMENT",
+      "coverage_note": "A fonte recebida não contém o texto integral de O1–O13; não reconstruir nem substituir o original por inferência."
+    },
+    {
+      "id": "RG-168",
+      "summary": "ENR/MRO/RE são Órgãos Vivos",
+      "source_formulation": "ENR, MRO e RE devem ser definidos como órgãos conceituais do modelo, com identidade, modo, passo e Śakti; a definição não prova persistência técnica.",
+      "formulation": "ENR, MRO e RE devem ser definidos como órgãos conceituais do modelo, com identidade, modo, passo e Śakti; a definição não prova persistência técnica.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; ANALISE_DE_COBERTURA_E_REAPLICACAO_PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E94"
+      ],
+      "related_rules": [
+        "RG-125",
+        "RG-126"
+      ],
+      "coverage_status": "PARTIAL_REFINEMENT",
+      "coverage_note": "Os três alvos já existem como record_type com definição pendente; falta contrato e implementação durável."
+    },
+    {
+      "id": "RG-169",
+      "summary": "Análise de Cobertura Formal",
+      "source_formulation": "Antes de criar qualquer órgão, regra ou manifestação, classificar cobertura como COMPLETA, PARCIAL, REDUNDÂNCIA, CONFLITO, LACUNA REAL ou INDETERMINADO; a AC classifica e registra, mas não cria nem decide mérito.",
+      "formulation": "Antes de criar qualquer órgão, regra ou manifestação, classificar cobertura como COMPLETA, PARCIAL, REDUNDÂNCIA, CONFLITO, LACUNA REAL ou INDETERMINADO; a AC classifica e registra, mas não cria nem decide mérito.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; ANALISE_DE_COBERTURA_E_REAPLICACAO_PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E95"
+      ],
+      "related_rules": [
+        "RG-10",
+        "RG-44",
+        "RG-55",
+        "RG-76"
+      ],
+      "coverage_status": "PARTIAL_COVERAGE",
+      "coverage_note": "Há regras relacionadas de cobertura/roteamento; formalizar AC como contrato e registro sem duplicar capacidades existentes. Escrita ENR limitada ao registro de auditoria."
+    },
+    {
+      "id": "RG-170",
+      "summary": "Manual de Uso para Outra IA",
+      "source_formulation": "O protocolo operacional autocontido deve residir em docs/PROTOCOLO-USO-OUTRA-IA.md e descrever premissa, ciclo, claims, auditoria, armadilhas e instalação.",
+      "formulation": "O protocolo operacional autocontido deve residir em docs/PROTOCOLO-USO-OUTRA-IA.md e descrever premissa, ciclo, claims, auditoria, armadilhas e instalação.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; ANALISE_DE_COBERTURA_E_REAPLICACAO_PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E96"
+      ],
+      "related_rules": [
+        "RG-133",
+        "RG-137",
+        "RG-141",
+        "RG-143"
+      ],
+      "coverage_status": "PARTIAL_REFINEMENT",
+      "coverage_note": "Manual criado nesta branch, adaptado aos caminhos reais do repositório; requer revisão e CI."
     }
   ],
-  "count_semantics": "ANALYTICAL_IDENTIFIER_COUNT",
+  "count_semantics": "reported_count_latest=171 é a extensão inclusiva RG-00..RG-170; computed_count é a quantidade de registros existentes (161); dez IDs permanecem ausentes (RG-135..138 e RG-153..158). Não confundir posições do intervalo com registros reais.",
   "count_conflicts": [
     {
       "id": "COUNT-005",
@@ -1425,7 +1690,13 @@
     "RG-135",
     "RG-136",
     "RG-137",
-    "RG-138"
+    "RG-138",
+    "RG-153",
+    "RG-154",
+    "RG-155",
+    "RG-156",
+    "RG-157",
+    "RG-158"
   ],
   "unregistered_references": [
     "RG-135",
@@ -1433,8 +1704,8 @@
     "RG-137",
     "RG-138"
   ],
-  "current_horizon_id": "HORIZON-CCRO-2026-12-22-002",
-  "current_horizon_state": "PENDING_CC_RO_INTEGRATED_REVIEW",
+  "current_horizon_id": "HORIZON-CCRO-2026-12-22-003",
+  "current_horizon_state": "PERSISTED_QUEUE_PENDING_SEMANTIC_EXECUTION",
   "feedback_error_events": [
     {
       "id": "E64",
@@ -1693,6 +1964,149 @@
         "RG-28",
         "RG-103",
         "RG-146"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E86",
+      "source_identifier": "E86",
+      "title": "19 órgãos descritos como funções/módulos, sem elevação individual a manifestações",
+      "detail": "A fonte recebida identifica 19 órgãos da RO, mas o corpus atual não os contém como alvos individuais nem registra os campos completos de cada órgão.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "epistemic_state": "RECEIVED_FROM_USER_NOT_INDEPENDENTLY_VERIFIED",
+      "related_rules": [
+        "RG-159"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E87",
+      "source_identifier": "E87",
+      "title": "Portões descritos como bloqueio terminal",
+      "detail": "A fonte recebida relata formulações de falha de portão como bloqueio terminal; o motor atual já possui RG-127–129 e rotas não terminais, mas os critérios canônicos dos três portões permanecem pendentes.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "epistemic_state": "RECEIVED_FROM_USER_NOT_INDEPENDENTLY_VERIFIED",
+      "related_rules": [
+        "RG-160"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E88",
+      "source_identifier": "E88",
+      "title": "Estados epistemológicos atribuídos a coisas, não a claims",
+      "detail": "A fonte recebida identifica formulações antigas que classificavam entidades; o corpus atual contém RG-131, mas a taxonomia recebida mistura estados epistemológicos com estados operacionais.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "epistemic_state": "RECEIVED_FROM_USER_NOT_INDEPENDENTLY_VERIFIED",
+      "related_rules": [
+        "RG-161"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E89",
+      "source_identifier": "E89",
+      "title": "14 dimensões não aplicadas à própria auditoria",
+      "detail": "As 14 dimensões estão enumeradas no manifesto, mas não há contrato/evidência de autoaplicação individual.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "epistemic_state": "RECEIVED_FROM_USER_NOT_INDEPENDENTLY_VERIFIED",
+      "related_rules": [
+        "RG-162"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E90",
+      "source_identifier": "E90",
+      "title": "Seis classes nutricionais não registradas como modos",
+      "detail": "As seis classes foram recebidas nesta fonte e não foram localizadas no manifesto anterior.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "epistemic_state": "RECEIVED_FROM_USER_NOT_INDEPENDENTLY_VERIFIED",
+      "related_rules": [
+        "RG-163"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E91",
+      "source_identifier": "E91",
+      "title": "Dez tradições listadas sem elevação por campos",
+      "detail": "As dez tradições já constam como nomes; faltam registros individuais com proveniência, modo T1, passo e Śakti.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "epistemic_state": "RECEIVED_FROM_USER_NOT_INDEPENDENTLY_VERIFIED",
+      "related_rules": [
+        "RG-164"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E92",
+      "source_identifier": "E92",
+      "title": "Três sistemas listados sem elevação por campos",
+      "detail": "Neurociência, Medicina Oriental e Gita já constam com nome/papel; faltam os campos individuais e a distinção de níveis epistemológicos.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "epistemic_state": "RECEIVED_FROM_USER_NOT_INDEPENDENTLY_VERIFIED",
+      "related_rules": [
+        "RG-165"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E93",
+      "source_identifier": "E93",
+      "title": "Fundação O1–O13 em linguagem anterior a RG-98",
+      "detail": "A fonte relata linguagem de separação; o texto integral original O1–O13 precisa ser recuperado antes de reescrita individual.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "epistemic_state": "RECEIVED_FROM_USER_NOT_INDEPENDENTLY_VERIFIED",
+      "related_rules": [
+        "RG-166"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E94",
+      "source_identifier": "E94",
+      "title": "ENR/MRO/RE tratados como tabelas/record types",
+      "detail": "O horizonte possui ENR/MRO/RE como record_type com definição pendente; não há prova de órgãos vivos ou persistência.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "epistemic_state": "RECEIVED_FROM_USER_NOT_INDEPENDENTLY_VERIFIED",
+      "related_rules": [
+        "RG-167"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E95",
+      "source_identifier": "E95",
+      "title": "Análise de Cobertura sem contrato formal",
+      "detail": "RG-10/RG-44/RG-55/RG-76 fornecem cobertura parcial, mas não foi localizado contrato AC com as seis classificações e testes descritos.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "epistemic_state": "RECEIVED_FROM_USER_NOT_INDEPENDENTLY_VERIFIED",
+      "related_rules": [
+        "RG-168"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E96",
+      "source_identifier": "E96",
+      "title": "Manual operacional para outra IA não persistido em documento autocontido",
+      "detail": "A fonte pede docs/PROTOCOLO-USO-OUTRA-IA.md; arquivo criado nesta branch com caminhos adaptados, ainda sem CI.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "epistemic_state": "RECEIVED_FROM_USER_NOT_INDEPENDENTLY_VERIFIED",
+      "related_rules": [
+        "RG-169"
       ],
       "cycle_executed": false,
       "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
@@ -2075,6 +2489,21 @@
         "Kali tem trajetória textual própria e relações variáveis com outras formas da Deusa"
       ],
       "limitations": "Artigo sobre trajetória histórica de Kali, não regra universal sobre sua identidade."
+    },
+    {
+      "id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "title": "Auditoria de nivelamento 360° e elevação RG-159–RG-170",
+      "author": "Usuário — fonte primária do modelo interno",
+      "year": 2026,
+      "source_type": "user_supplied_internal_model_specification",
+      "url": null,
+      "claims": [
+        "Premissa interna RG-146",
+        "Auditoria do copo desnivelado",
+        "Elevações propostas RG-159–RG-170",
+        "Manual operacional para outra IA"
+      ],
+      "limitations": "Fonte primária do modelo interno. Não é evidência científica externa nem prova de execução. Claims recebidos precisam de AC, revisão CC–RO e evidência individual."
     }
   ],
   "identifier_conflicts": [
@@ -2097,7 +2526,7 @@
       "resolution": "Dois eventos distintos com o mesmo identificador declarado por fontes diferentes; nomes internos distintos e source_identifier preservado."
     }
   ],
-  "latest_source_id": "SHIVA-SHAKTI-TRIMURTI-AVATARES-TRIDEVI-RECEBIDO-2026-12-22",
+  "latest_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
   "additional_horizon_targets": [
     {
       "id": "TRIDEVI-CLASSICAL-TRIAD",
@@ -2153,6 +2582,141 @@
       "id": "CLAIM-TRIMURTI-SIMULTANEITY",
       "target_type": "claim_provenance",
       "label": "Simultaneidade 1+3 da Trimurti — premissa/síntese interna do modelo"
+    },
+    {
+      "id": "RO-ORG-01",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 01: Discriminador"
+    },
+    {
+      "id": "RO-ORG-02",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 02: Consentimento"
+    },
+    {
+      "id": "RO-ORG-03",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 03: Limite visível"
+    },
+    {
+      "id": "RO-ORG-04",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 04: Veredito provisório"
+    },
+    {
+      "id": "RO-ORG-05",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 05: Aposentadoria"
+    },
+    {
+      "id": "RO-ORG-06",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 06: Registro de presença"
+    },
+    {
+      "id": "RO-ORG-07",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 07: Ordem de portão"
+    },
+    {
+      "id": "RO-ORG-08",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 08: Forma da recusa"
+    },
+    {
+      "id": "RO-ORG-09",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 09: Silêncio honesto"
+    },
+    {
+      "id": "RO-ORG-10",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 10: Meta-portão"
+    },
+    {
+      "id": "RO-ORG-11",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 11: Quarentena"
+    },
+    {
+      "id": "RO-ORG-12",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 12: Falso positivo com reparo"
+    },
+    {
+      "id": "RO-ORG-13",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 13: Auto-check do caçador"
+    },
+    {
+      "id": "RO-ORG-14",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 14: Assinatura com aposentadoria"
+    },
+    {
+      "id": "RO-ORG-15",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 15: Resposta proporcional"
+    },
+    {
+      "id": "RO-ORG-16",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 16: Detecção reensaiável"
+    },
+    {
+      "id": "RO-ORG-17",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 17: Tom provisório"
+    },
+    {
+      "id": "RO-ORG-18",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 18: Anti-fabricação"
+    },
+    {
+      "id": "RO-ORG-19",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 19: Correção gravada"
+    },
+    {
+      "id": "NUTRITION-CLASS-01",
+      "target_type": "nutrition_class",
+      "label": "Classe nutricional Corretivo"
+    },
+    {
+      "id": "NUTRITION-CLASS-02",
+      "target_type": "nutrition_class",
+      "label": "Classe nutricional Estrutural"
+    },
+    {
+      "id": "NUTRITION-CLASS-03",
+      "target_type": "nutrition_class",
+      "label": "Classe nutricional Funcional"
+    },
+    {
+      "id": "NUTRITION-CLASS-04",
+      "target_type": "nutrition_class",
+      "label": "Classe nutricional Regulador"
+    },
+    {
+      "id": "NUTRITION-CLASS-05",
+      "target_type": "nutrition_class",
+      "label": "Classe nutricional Evolutivo"
+    },
+    {
+      "id": "NUTRITION-CLASS-06",
+      "target_type": "nutrition_class",
+      "label": "Classe nutricional Energético"
+    },
+    {
+      "id": "AC-CONTRACT",
+      "target_type": "coverage_analysis_contract",
+      "label": "Contrato formal da Análise de Cobertura"
+    },
+    {
+      "id": "FOUNDATION-O1-O13",
+      "target_type": "foundation_revision",
+      "label": "Fundação O1–O13: recuperação e revisão com RG-98"
     }
   ]
 }

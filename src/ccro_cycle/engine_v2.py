@@ -99,8 +99,13 @@ def validate_external_target_manifest(manifest: dict[str, Any]) -> dict[str, Any
             required = ("repository", "path", "repository_main_sha", "blob_sha", "url")
             if any(not isinstance(source.get(key), str) or not source[key].strip() for key in required):
                 raise ValueError(f"EXTERNAL_SOURCE_FIELDS_REQUIRED:{source_id}")
-            if not source["url"].startswith("https://github.com/"):
-                raise ValueError(f"EXTERNAL_SOURCE_URL_INVALID:{source_id}")
+            if not re.fullmatch(r"[0-9a-f]{40}", source["repository_main_sha"].lower()):
+                raise ValueError(f"EXTERNAL_SOURCE_COMMIT_SHA_INVALID:{source_id}")
+            if not re.fullmatch(r"[0-9a-f]{40}", source["blob_sha"].lower()):
+                raise ValueError(f"EXTERNAL_SOURCE_BLOB_SHA_INVALID:{source_id}")
+            expected_url = f"https://github.com/{source['repository']}/blob/{source['repository_main_sha']}/{source['path']}"
+            if source["url"] != expected_url:
+                raise ValueError(f"EXTERNAL_SOURCE_URL_MISMATCH:{source_id}")
         elif source_type == "USER_SUPPLIED_PROJECT_SPECIFICATION":
             required = ("origin", "recorded_at", "content_summary")
             if any(not isinstance(source.get(key), str) or not source[key].strip() for key in required):
@@ -146,6 +151,15 @@ def validate_external_target_manifest(manifest: dict[str, Any]) -> dict[str, Any
             "initial_observation": observation,
             "source_manifest_id": manifest_id,
         })
+
+    declared_count = manifest.get("target_count")
+    if declared_count is not None and declared_count != len(normalized_targets):
+        raise ValueError("EXTERNAL_MANIFEST_TARGET_COUNT_MISMATCH")
+    declared_unique = manifest.get("unique_target_count")
+    if declared_unique is not None and declared_unique != len(seen):
+        raise ValueError("EXTERNAL_MANIFEST_UNIQUE_COUNT_MISMATCH")
+    if manifest.get("duplicate_target_ids", []) not in ([], None):
+        raise ValueError("EXTERNAL_MANIFEST_DECLARES_DUPLICATE_TARGETS")
 
     return {
         "schema_version": "1.0.0",

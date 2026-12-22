@@ -27,251 +27,251 @@
       "source_id": "SRC-CCRO-ENGINE",
       "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
       "path": "src/ccro_cycle/engine_v2.py",
-      "repository_main_sha": "a7d59b549a706e859b3aa666a0bd3099d9211064",
       "blob_sha": "024e71b5a5fa772d30896d0f3f0fc95bd11f9f8e",
       "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/a7d59b549a706e859b3aa666a0bd3099d9211064/src/ccro_cycle/engine_v2.py",
       "inspection_state": "CODE_INSPECTED",
-      "note": "Motor CC–RO v0.6.0 e composição atual do escopo."
+      "note": "Motor CC–RO v0.6.0 e composição atual do escopo.",
+      "repository_revision_sha": "a7d59b549a706e859b3aa666a0bd3099d9211064"
     },
     {
       "source_id": "SRC-CCRO-HORIZON",
       "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
       "path": "src/ccro_cycle/horizon.py",
-      "repository_main_sha": "a7d59b549a706e859b3aa666a0bd3099d9211064",
       "blob_sha": "28374ffcf00098dac856fae38dd4be88e42f25a6",
       "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/a7d59b549a706e859b3aa666a0bd3099d9211064/src/ccro_cycle/horizon.py",
       "inspection_state": "CODE_INSPECTED",
-      "note": "Fila integrada, revisão temporal e validação de alvo."
+      "note": "Fila integrada, revisão temporal e validação de alvo.",
+      "repository_revision_sha": "a7d59b549a706e859b3aa666a0bd3099d9211064"
     },
     {
       "source_id": "SRC-CCRO-HORIZON-V2",
       "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
       "path": "data/horizon-cycle.v2.json",
-      "repository_main_sha": "a7d59b549a706e859b3aa666a0bd3099d9211064",
       "blob_sha": "d06ed2ab8f674fd5595ce237d56bac37425d878f",
       "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/a7d59b549a706e859b3aa666a0bd3099d9211064/data/horizon-cycle.v2.json",
       "inspection_state": "CODE_INSPECTED",
-      "note": "Horizonte 002: 364 alvos, execução semântica pendente."
+      "note": "Horizonte 002: 364 alvos, execução semântica pendente.",
+      "repository_revision_sha": "a7d59b549a706e859b3aa666a0bd3099d9211064"
     },
     {
       "source_id": "SRC-CCRO-INIT",
       "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
       "path": "src/ccro_cycle/__init__.py",
-      "repository_main_sha": "a7d59b549a706e859b3aa666a0bd3099d9211064",
       "blob_sha": "85d0cc581068e41a78decd6ea12dafdc7023ad23",
       "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/a7d59b549a706e859b3aa666a0bd3099d9211064/src/ccro_cycle/__init__.py",
       "inspection_state": "CODE_INSPECTED",
-      "note": "Versão importável declarada como 0.1.0."
+      "note": "Versão importável declarada como 0.1.0.",
+      "repository_revision_sha": "a7d59b549a706e859b3aa666a0bd3099d9211064"
     },
     {
       "source_id": "SRC-CCRO-MANUAL",
       "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
       "path": "docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md",
-      "repository_main_sha": "a7d59b549a706e859b3aa666a0bd3099d9211064",
       "blob_sha": "258ac73583695a4340408692fd2e79e76b0f106c",
       "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/a7d59b549a706e859b3aa666a0bd3099d9211064/docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md",
       "inspection_state": "CODE_INSPECTED",
-      "note": "Fundamento CC–RO, Habilidade Divina e simultaneidade temporal."
+      "note": "Fundamento CC–RO, Habilidade Divina e simultaneidade temporal.",
+      "repository_revision_sha": "a7d59b549a706e859b3aa666a0bd3099d9211064"
     },
     {
       "source_id": "SRC-CCRO-PROJECT",
       "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
       "path": "README_PROJECT.md",
-      "repository_main_sha": "a7d59b549a706e859b3aa666a0bd3099d9211064",
       "blob_sha": "38bc189a5d0f4eea968fed1ffda36c8387de641a",
       "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/a7d59b549a706e859b3aa666a0bd3099d9211064/README_PROJECT.md",
       "inspection_state": "CODE_INSPECTED",
-      "note": "Estado declarado do projeto CC–RO."
+      "note": "Estado declarado do projeto CC–RO.",
+      "repository_revision_sha": "a7d59b549a706e859b3aa666a0bd3099d9211064"
     },
     {
       "source_id": "SRC-CCRO-PYPROJECT",
       "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
       "path": "pyproject.toml",
-      "repository_main_sha": "a7d59b549a706e859b3aa666a0bd3099d9211064",
       "blob_sha": "98b5b3052158ec7615470dbd752ceed827caff97",
       "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/a7d59b549a706e859b3aa666a0bd3099d9211064/pyproject.toml",
       "inspection_state": "CODE_INSPECTED",
-      "note": "Versão do pacote declarada como 0.6.0."
+      "note": "Versão do pacote declarada como 0.6.0.",
+      "repository_revision_sha": "a7d59b549a706e859b3aa666a0bd3099d9211064"
     },
     {
       "source_id": "SRC-CCRO-REVIEW-CONTRACT",
       "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
       "path": "src/ccro_cycle/contracts.py",
-      "repository_main_sha": "b017651f7a4f8c848da3892da6ec3ceb5a27fe54",
       "blob_sha": "2a4bb82daffe240406868874d0d593e7e7f5cabc",
       "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/b017651f7a4f8c848da3892da6ec3ceb5a27fe54/src/ccro_cycle/contracts.py",
       "inspection_state": "CODE_INSPECTED",
-      "note": "CCROReviewRecord typed contract and validator; requires injected trusted authority verifier."
+      "note": "CCROReviewRecord typed contract and validator; requires injected trusted authority verifier.",
+      "repository_revision_sha": "b017651f7a4f8c848da3892da6ec3ceb5a27fe54"
     },
     {
       "source_id": "SRC-CCRO-REVIEW-TESTS",
       "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
       "path": "tests/test_contracts.py",
-      "repository_main_sha": "b017651f7a4f8c848da3892da6ec3ceb5a27fe54",
       "blob_sha": "1e572f18022b603a4c37a35cfee2a4e7b6859e45",
       "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/b017651f7a4f8c848da3892da6ec3ceb5a27fe54/tests/test_contracts.py",
       "inspection_state": "CODE_INSPECTED",
-      "note": "Tests for non-failure semantic review and RGO escalation boundary."
+      "note": "Tests for non-failure semantic review and RGO escalation boundary.",
+      "repository_revision_sha": "b017651f7a4f8c848da3892da6ec3ceb5a27fe54"
     },
     {
       "source_id": "SRC-N01-ACTIVE",
       "repository": "divibisoul/aeternum-core-29",
       "path": "scripts/soul-mesh-server.mjs",
-      "repository_main_sha": "da36c41e080c7662b9c2db903c26795053df20eb",
       "blob_sha": "af87208d4a539b0658ade3dc627e8131dcfad378",
       "url": "https://github.com/divibisoul/aeternum-core-29/blob/da36c41e080c7662b9c2db903c26795053df20eb/scripts/soul-mesh-server.mjs",
       "inspection_state": "CODE_INSPECTED",
-      "note": "Entrada HTTP ativa consultada; lista e despacho de capabilities."
+      "note": "Entrada HTTP ativa consultada; lista e despacho de capabilities.",
+      "repository_revision_sha": "da36c41e080c7662b9c2db903c26795053df20eb"
     },
     {
       "source_id": "SRC-N01-ENTRY",
       "repository": "divibisoul/aeternum-core-29",
       "path": "scripts/soul-mesh-server-entry.mjs",
-      "repository_main_sha": "da36c41e080c7662b9c2db903c26795053df20eb",
       "blob_sha": "169e7724bae5fede81b7463eada2cc81ef729df3",
       "url": "https://github.com/divibisoul/aeternum-core-29/blob/da36c41e080c7662b9c2db903c26795053df20eb/scripts/soul-mesh-server-entry.mjs",
       "inspection_state": "CODE_INSPECTED",
-      "note": "Entrada que inicia o servidor Mesh ativo."
+      "note": "Entrada que inicia o servidor Mesh ativo.",
+      "repository_revision_sha": "da36c41e080c7662b9c2db903c26795053df20eb"
     },
     {
       "source_id": "SRC-N01-FUSION",
       "repository": "divibisoul/aeternum-core-29",
       "path": "docs/SOUL-FUSION-CONTRACT-V1.md",
-      "repository_main_sha": "da36c41e080c7662b9c2db903c26795053df20eb",
       "blob_sha": "f26311aa5c943c9d96222e8b36ad828d2b682891",
       "url": "https://github.com/divibisoul/aeternum-core-29/blob/da36c41e080c7662b9c2db903c26795053df20eb/docs/SOUL-FUSION-CONTRACT-V1.md",
       "inspection_state": "CODE_INSPECTED",
-      "note": "Contrato de fusão aditiva e seis núcleos-base."
+      "note": "Contrato de fusão aditiva e seis núcleos-base.",
+      "repository_revision_sha": "da36c41e080c7662b9c2db903c26795053df20eb"
     },
     {
       "source_id": "SRC-N01-HORTA",
       "repository": "divibisoul/aeternum-core-29",
       "path": "src/core/hortaCore.ts",
-      "repository_main_sha": "da36c41e080c7662b9c2db903c26795053df20eb",
       "blob_sha": "eb52dfedf5e6e851f17d136efdbd47a001ed5024",
       "url": "https://github.com/divibisoul/aeternum-core-29/blob/da36c41e080c7662b9c2db903c26795053df20eb/src/core/hortaCore.ts",
       "inspection_state": "CODE_INSPECTED",
-      "note": "HortaCore declara memória em processo, não disco."
+      "note": "HortaCore declara memória em processo, não disco.",
+      "repository_revision_sha": "da36c41e080c7662b9c2db903c26795053df20eb"
     },
     {
       "source_id": "SRC-N01-RGO-HORTA",
       "repository": "divibisoul/aeternum-core-29",
       "path": "src/core/rgo/RgoHortaCore.ts",
-      "repository_main_sha": "da36c41e080c7662b9c2db903c26795053df20eb",
       "blob_sha": "d226919b2bc5048f093e6adb5043b1bf27011d8e",
       "url": "https://github.com/divibisoul/aeternum-core-29/blob/da36c41e080c7662b9c2db903c26795053df20eb/src/core/rgo/RgoHortaCore.ts",
       "inspection_state": "CODE_INSPECTED",
-      "note": "Adaptador que grava estágio em hortaCore."
+      "note": "Adaptador que grava estágio em hortaCore.",
+      "repository_revision_sha": "da36c41e080c7662b9c2db903c26795053df20eb"
     },
     {
       "source_id": "SRC-N01-RUNTIME",
       "repository": "divibisoul/aeternum-core-29",
       "path": "src/core/mesh/SoulMeshRuntime.ts",
-      "repository_main_sha": "da36c41e080c7662b9c2db903c26795053df20eb",
       "blob_sha": "d05953cff468c30185682d734abb20aa178dea4f",
       "url": "https://github.com/divibisoul/aeternum-core-29/blob/da36c41e080c7662b9c2db903c26795053df20eb/src/core/mesh/SoulMeshRuntime.ts",
       "inspection_state": "CODE_INSPECTED",
-      "note": "Runtime TypeScript declara handler RGO/HortaCore."
+      "note": "Runtime TypeScript declara handler RGO/HortaCore.",
+      "repository_revision_sha": "da36c41e080c7662b9c2db903c26795053df20eb"
     },
     {
       "source_id": "SRC-N02-RGO",
       "repository": "divibisoul/Eternium-",
       "path": "src/rgo/RgoFinding.ts",
-      "repository_main_sha": "1fec2ee2682fa962afb746d0cdc8fbcf398abf35",
       "blob_sha": "b020ee3cfd68becae1cf404db545d52e0dc591d5",
       "url": "https://github.com/divibisoul/Eternium-/blob/1fec2ee2682fa962afb746d0cdc8fbcf398abf35/src/rgo/RgoFinding.ts",
       "inspection_state": "CODE_INSPECTED",
-      "note": "Helper N02 emite rgo.finding.ingest."
+      "note": "Helper N02 emite rgo.finding.ingest.",
+      "repository_revision_sha": "1fec2ee2682fa962afb746d0cdc8fbcf398abf35"
     },
     {
       "source_id": "SRC-N05-RGO",
       "repository": "divibisoul/nextjs-ai-chatbot",
       "path": "lib/rgo/RgoFinding.ts",
-      "repository_main_sha": "b631a010f70663958b93fd9bb265f53493e7f971",
       "blob_sha": "0c0360c7dea52686542f0098b3120185c6bf95f3",
       "url": "https://github.com/divibisoul/nextjs-ai-chatbot/blob/b631a010f70663958b93fd9bb265f53493e7f971/lib/rgo/RgoFinding.ts",
       "inspection_state": "CODE_INSPECTED",
-      "note": "Helper N05 emite rgo.finding.ingest."
+      "note": "Helper N05 emite rgo.finding.ingest.",
+      "repository_revision_sha": "b631a010f70663958b93fd9bb265f53493e7f971"
     },
     {
       "source_id": "SRC-N07-ARCH",
       "repository": "divibisoul/Orquestrador-",
       "path": "ARCHITECTURE.md",
-      "repository_main_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d",
       "blob_sha": "5f3d30e196edeca508bf2ec7f4f85093bf00085b",
       "url": "https://github.com/divibisoul/Orquestrador-/blob/c4582f178a6bc82ad7a7a2ebbe4332cd7982439d/ARCHITECTURE.md",
       "inspection_state": "CODE_INSPECTED",
-      "note": "Topologia, planos lógicos, pares N01–N06, N07 e SARA."
+      "note": "Topologia, planos lógicos, pares N01–N06, N07 e SARA.",
+      "repository_revision_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d"
     },
     {
       "source_id": "SRC-N07-AUTHORITY",
       "repository": "divibisoul/Orquestrador-",
       "path": "soul-capability-authority.json",
-      "repository_main_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d",
       "blob_sha": "9a809fc7bf19a7c43814176e5d099758a54a160f",
       "url": "https://github.com/divibisoul/Orquestrador-/blob/c4582f178a6bc82ad7a7a2ebbe4332cd7982439d/soul-capability-authority.json",
       "inspection_state": "CODE_INSPECTED",
-      "note": "Manifesto atual de propriedade de capabilities."
+      "note": "Manifesto atual de propriedade de capabilities.",
+      "repository_revision_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d"
     },
     {
       "source_id": "SRC-N07-MAIN",
       "repository": "divibisoul/Orquestrador-",
       "path": "cmd/nexus/main.go",
-      "repository_main_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d",
       "blob_sha": "5b10295afa3e54ed32e24a2b8cec316e2100e280",
       "url": "https://github.com/divibisoul/Orquestrador-/blob/c4582f178a6bc82ad7a7a2ebbe4332cd7982439d/cmd/nexus/main.go",
       "inspection_state": "CODE_INSPECTED",
-      "note": "Registro das operações RGO no processo N07."
+      "note": "Registro das operações RGO no processo N07.",
+      "repository_revision_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d"
     },
     {
       "source_id": "SRC-N07-RGO-REGISTER",
       "repository": "divibisoul/Orquestrador-",
       "path": "rgo/register.go",
-      "repository_main_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d",
       "blob_sha": "eadd2c2b0ee4cdcc963cd03f5f7c3018551c7b84",
       "url": "https://github.com/divibisoul/Orquestrador-/blob/c4582f178a6bc82ad7a7a2ebbe4332cd7982439d/rgo/register.go",
       "inspection_state": "CODE_INSPECTED",
-      "note": "Operação rgo.ingest@1.0.0 e envelope em metadata."
+      "note": "Operação rgo.ingest@1.0.0 e envelope em metadata.",
+      "repository_revision_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d"
     },
     {
       "source_id": "SRC-N07-RGO-TRINITY",
       "repository": "divibisoul/Orquestrador-",
       "path": "rgo/trinity_operation.go",
-      "repository_main_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d",
       "blob_sha": "064d27b527bb0eb757e552c6df762bf78d27de96",
       "url": "https://github.com/divibisoul/Orquestrador-/blob/c4582f178a6bc82ad7a7a2ebbe4332cd7982439d/rgo/trinity_operation.go",
       "inspection_state": "CODE_INSPECTED",
-      "note": "Encaminhamento Trinity para SARA e HortaCore N01."
+      "note": "Encaminhamento Trinity para SARA e HortaCore N01.",
+      "repository_revision_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d"
     },
     {
       "source_id": "SRC-SARA-FEDERATION",
       "repository": "divibisoul/SARA",
       "path": "src/sara/meta/soul_federation.py",
-      "repository_main_sha": "bad23bf1a3d7585d91573a584454f1683e5d2cfe",
       "blob_sha": "a063f7c27322132e90c0fd4b1779980fbf3ba54c",
       "url": "https://github.com/divibisoul/SARA/blob/bad23bf1a3d7585d91573a584454f1683e5d2cfe/src/sara/meta/soul_federation.py",
       "inspection_state": "CODE_INSPECTED",
-      "note": "Operações SARA e afinidades com os núcleos."
+      "note": "Operações SARA e afinidades com os núcleos.",
+      "repository_revision_sha": "bad23bf1a3d7585d91573a584454f1683e5d2cfe"
     },
     {
       "source_id": "SRC-SARA-PROVENANCE",
       "repository": "divibisoul/SARA",
       "path": "src/sara/core/provenance.py",
-      "repository_main_sha": "bad23bf1a3d7585d91573a584454f1683e5d2cfe",
       "blob_sha": "047b9df76ae3625d5895ec4dc5cb1d8357839a54",
       "url": "https://github.com/divibisoul/SARA/blob/bad23bf1a3d7585d91573a584454f1683e5d2cfe/src/sara/core/provenance.py",
       "inspection_state": "CODE_INSPECTED",
-      "note": "ProvenanceTracker com listas em memória."
+      "note": "ProvenanceTracker com listas em memória.",
+      "repository_revision_sha": "bad23bf1a3d7585d91573a584454f1683e5d2cfe"
     },
     {
       "source_id": "SRC-SARA-RGO",
       "repository": "divibisoul/SARA",
       "path": "src/sara/rgo/engine.py",
-      "repository_main_sha": "bad23bf1a3d7585d91573a584454f1683e5d2cfe",
       "blob_sha": "1c5e5abf0b61b9bb1bbc8b18b9edbcb8c05a352b",
       "url": "https://github.com/divibisoul/SARA/blob/bad23bf1a3d7585d91573a584454f1683e5d2cfe/src/sara/rgo/engine.py",
       "inspection_state": "CODE_INSPECTED",
-      "note": "Ledger RGO e cadeia em memória."
+      "note": "Ledger RGO e cadeia em memória.",
+      "repository_revision_sha": "bad23bf1a3d7585d91573a584454f1683e5d2cfe"
     },
     {
       "source_id": "SRC-USER-ONTOLOGICAL-CLARIFICATION-2026-12-22",
@@ -279,10 +279,30 @@
       "origin": "Diretriz conceitual do projeto CC–RO fornecida em 2026-12-22",
       "recorded_at": "2026-12-22",
       "content_summary": "CC e RO são Habilidades Divinas; cada uma está simultaneamente no passado, presente e futuro; o ciclo é uma manifestação dessas Habilidades, não sua totalidade."
+    },
+    {
+      "source_id": "SRC-CCRO-WORKFLOW-BROKEN",
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "path": ".github/workflows/ccro-engine-tests.yml",
+      "repository_revision_sha": "288145a9ea2836afaad3b20facd37ccd1b754a03",
+      "blob_sha": "34fbb7da86f19edb991a05d8ee00d1ded4e02a3b",
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/288145a9ea2836afaad3b20facd37ccd1b754a03/.github/workflows/ccro-engine-tests.yml",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Workflow revision with literal escaped newline sequences in YAML block; Actions run 98 failed before jobs."
+    },
+    {
+      "source_id": "SRC-CCRO-WORKFLOW-FIXED",
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "path": ".github/workflows/ccro-engine-tests.yml",
+      "repository_revision_sha": "e6518cf5c1903398cdd242cbc84fa00832b62fea",
+      "blob_sha": "54c1061fce8e3f0d17c0f7eef59836f3f5b066be",
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/e6518cf5c1903398cdd242cbc84fa00832b62fea/.github/workflows/ccro-engine-tests.yml",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Corrected YAML block newlines; Actions run 99 completed successfully."
     }
   ],
-  "target_count": 69,
-  "unique_target_count": 69,
+  "target_count": 70,
+  "unique_target_count": 70,
   "duplicate_target_ids": [],
   "targets": [
     {
@@ -1994,12 +2014,37 @@
       },
       "cycle_executed": false,
       "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "CCRO-CI-WORKFLOW-SYNTAX",
+      "target_type": "ci_contract",
+      "label": "Integridade sintática do workflow CCRO e execução dos jobs de validação",
+      "source_refs": [
+        "SRC-CCRO-WORKFLOW-BROKEN",
+        "SRC-CCRO-WORKFLOW-FIXED"
+      ],
+      "initial_observation": "RUNS_97_98_FAILED_WITH_ZERO_JOBS_AFTER_INVALID_LITERAL_NEWLINE_BLOCK;_FIXED_AND_RUN_99_PASSED",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
     }
   ],
   "resolution_log": [
     {
       "finding_id": "FUS-009",
-      "status": "IMPLEMENTED_IN_BRANCH_TESTS_ADDED_NOT_EXECUTED",
+      "status": "IMPLEMENTED_AND_CI_TESTED_PASS",
       "commits": [
         "527cced47d3fd54d8c634fdd53575a366b49bc47",
         "9b044e32feac938b9b76dfdeffdb7d9fdd8a46e4",
@@ -2011,11 +2056,16 @@
         "tests/test_engine_v2.py",
         "tests/test_horizon.py"
       ],
-      "note": "Optional external manifest, source registry validation, collision/count/hash checks and provenance retention added; no test run recorded."
+      "note": "Optional external manifest, source registry validation, collision/count/hash checks and provenance retention added; no test run recorded.",
+      "ci_run_id": 51189810743,
+      "ci_run_number": 99,
+      "ci_commit": "e6518cf5c1903398cdd242cbc84fa00832b62fea",
+      "ci_conclusion": "success",
+      "unit_tests_passed": 33
     },
     {
       "finding_id": "FUS-011",
-      "status": "IMPLEMENTED_IN_BRANCH_TEST_ADDED_NOT_EXECUTED",
+      "status": "IMPLEMENTED_AND_CI_TESTED_PASS",
       "commits": [
         "a8e36050a8bd481842bd569a73aec2727a1e21e1",
         "5e1e3a22727f35627e2e17e21d34b1b8beba4aad"
@@ -2024,11 +2074,16 @@
         "src/ccro_cycle/__init__.py",
         "tests/test_engine_v2.py"
       ],
-      "note": "Package __version__ aligned to 0.6.0; parity test added, not executed."
+      "note": "Package __version__ aligned to 0.6.0; parity test added, not executed.",
+      "ci_run_id": 51189810743,
+      "ci_run_number": 99,
+      "ci_commit": "e6518cf5c1903398cdd242cbc84fa00832b62fea",
+      "ci_conclusion": "success",
+      "unit_tests_passed": 33
     },
     {
       "finding_id": "FUS-012",
-      "status": "IMPLEMENTED_IN_BRANCH_TEST_ADDED_NOT_EXECUTED",
+      "status": "IMPLEMENTED_AND_CI_TESTED_PASS",
       "commits": [
         "787bc4dbb5c1c307fa3d7fbcca681466c17876f5",
         "6f0b6de297827982e08da97920fbc4115d1b486f",
@@ -2038,11 +2093,16 @@
         "src/ccro_cycle/horizon.py",
         "tests/test_horizon.py"
       ],
-      "note": "Completion validation accepts top-level or nested temporal/3D axes; applied record synchronizes both locations; regression test added, not executed."
+      "note": "Completion validation accepts top-level or nested temporal/3D axes; applied record synchronizes both locations; regression test added, not executed.",
+      "ci_run_id": 51189810743,
+      "ci_run_number": 99,
+      "ci_commit": "e6518cf5c1903398cdd242cbc84fa00832b62fea",
+      "ci_conclusion": "success",
+      "unit_tests_passed": 33
     },
     {
       "finding_id": "FUS-013",
-      "status": "IMPLEMENTED_IN_BRANCH_TESTS_ADDED_NOT_EXECUTED",
+      "status": "IMPLEMENTED_AND_CI_TESTED_PASS",
       "commits": [
         "270e90204a1013cd84e0593831706161eb7bcb92",
         "9f930e8485c6a68e6095ed33ea5c87efcd799f93",
@@ -2054,7 +2114,47 @@
         "src/ccro_cycle/contracts.py",
         "tests/test_contracts.py"
       ],
-      "note": "Introduced CCROReviewRecord distinct from RgoFinding; non-actionable reviews do not require failure or RGO record; RGO escalation requires explicit actionable disposition and finding reference; completion requires injected trusted authority verifier. Tests added, not executed."
+      "note": "Introduced CCROReviewRecord distinct from RgoFinding; non-actionable reviews do not require failure or RGO record; RGO escalation requires explicit actionable disposition and finding reference; completion requires injected trusted authority verifier. Tests added, not executed.",
+      "ci_run_id": 51189810743,
+      "ci_run_number": 99,
+      "ci_commit": "e6518cf5c1903398cdd242cbc84fa00832b62fea",
+      "ci_conclusion": "success",
+      "unit_tests_passed": 33
+    },
+    {
+      "finding_id": "FUS-014",
+      "status": "WORKFLOW_SYNTAX_FIXED_CI_TESTED_PASS",
+      "commits": [
+        "288145a9ea2836afaad3b20facd37ccd1b754a03",
+        "e6518cf5c1903398cdd242cbc84fa00832b62fea"
+      ],
+      "failed_runs": [
+        51189554735,
+        51189594751
+      ],
+      "successful_run": 51189810743,
+      "paths": [
+        ".github/workflows/ccro-engine-tests.yml"
+      ],
+      "note": "Two earlier runs failed before creating jobs because literal escaped newline sequences corrupted the YAML block. The corrected workflow ran 33 tests and completed baseline 364-target and SOUL 433-target queue steps successfully."
+    }
+  ],
+  "validation_runs": [
+    {
+      "run_id": 51189810743,
+      "run_number": 99,
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "commit_sha": "e6518cf5c1903398cdd242cbc84fa00832b62fea",
+      "unit_tests_passed": 33,
+      "baseline_horizon_target_count": 364,
+      "external_soul_target_count": 69,
+      "external_source_count": 26,
+      "combined_reapplication_target_count": 433,
+      "semantic_execution": false,
+      "artifact_id": 17601514139,
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51189810743"
     }
   ]
 }

@@ -170,5 +170,30 @@
     "role": "Śakti de Vishnu; ramo paralelo",
     "associated_with": "Vishnu",
     "status": "MANTER_PARALELO"
-  }
+  },
+  "audit_dimensions": [
+    "Identidade",
+    "Semântica",
+    "Proveniência",
+    "Contexto",
+    "Estrutura",
+    "Função",
+    "Interfaces",
+    "Causalidade",
+    "Tempo/escala",
+    "Evidência",
+    "Incerteza",
+    "Consequências",
+    "Ética",
+    "Metacompreensão"
+  ],
+  "dimension_semantics": "DIMENSOES_DE_AUDITORIA_DO_CAPITULO_7_3; nao confundir com os quatro modos fenomenal/acesso/autoconsciencia/meta citados em E55.",
+  "count_semantics": "Analytical categories; counts do not imply ontological separation (RG-132).",
+  "source_updates": [
+    {
+      "source": "manual_volume_i_brahma_recebido_2026-12-22",
+      "status": "RECEIVED",
+      "cycle_executed": false
+    }
+  ]
 }

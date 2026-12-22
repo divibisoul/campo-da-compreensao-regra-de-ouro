@@ -1973,5 +1973,50 @@
       "cycle_executed": false,
       "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
     }
+  ],
+  "resolution_log": [
+    {
+      "finding_id": "FUS-009",
+      "status": "IMPLEMENTED_IN_BRANCH_TESTS_ADDED_NOT_EXECUTED",
+      "commits": [
+        "527cced47d3fd54d8c634fdd53575a366b49bc47",
+        "9b044e32feac938b9b76dfdeffdb7d9fdd8a46e4",
+        "cedf7cfd113d5d8b888e32151543cd6324fb60c5"
+      ],
+      "paths": [
+        "src/ccro_cycle/engine_v2.py",
+        "src/ccro_cycle/horizon.py",
+        "tests/test_engine_v2.py",
+        "tests/test_horizon.py"
+      ],
+      "note": "Optional external manifest, source registry validation, collision/count/hash checks and provenance retention added; no test run recorded."
+    },
+    {
+      "finding_id": "FUS-011",
+      "status": "IMPLEMENTED_IN_BRANCH_TEST_ADDED_NOT_EXECUTED",
+      "commits": [
+        "a8e36050a8bd481842bd569a73aec2727a1e21e1",
+        "5e1e3a22727f35627e2e17e21d34b1b8beba4aad"
+      ],
+      "paths": [
+        "src/ccro_cycle/__init__.py",
+        "tests/test_engine_v2.py"
+      ],
+      "note": "Package __version__ aligned to 0.6.0; parity test added, not executed."
+    },
+    {
+      "finding_id": "FUS-012",
+      "status": "IMPLEMENTED_IN_BRANCH_TEST_ADDED_NOT_EXECUTED",
+      "commits": [
+        "787bc4dbb5c1c307fa3d7fbcca681466c17876f5",
+        "6f0b6de297827982e08da97920fbc4115d1b486f",
+        "40753810d2ddc846c1eb1f9d353385f26ba2f509"
+      ],
+      "paths": [
+        "src/ccro_cycle/horizon.py",
+        "tests/test_horizon.py"
+      ],
+      "note": "Completion validation accepts top-level or nested temporal/3D axes; applied record synchronizes both locations; regression test added, not executed."
+    }
   ]
 }

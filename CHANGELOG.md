@@ -1,14 +1,27 @@
 # Changelog — CC–RO Cycle Engine
 
-## v0.4.0 — 2026-12-22 — Em validação
+## v0.5.0 — 2026-12-22 — Em validação
+- Reabertura do ciclo sob o contrato de operação integrada CC–RO.
+- RG-139–RG-146 recebidas e auditadas; formulações recebidas preservadas e revisões explicitadas.
+- RG-140 reformulada para atribuição multidimensional; TRIDEVI-002 não foi resolvido por inferência.
+- RG-147 registra elevação integral do horizonte como contrato deste ciclo.
+- Referências RG-135–RG-138 registradas como não localizadas, sem inventar formulações.
+- Escopo global ampliado para alvos de lacunas de referência e o alvo CCRO-HORIZON-360.
+- Novo módulo src/ccro_cycle/horizon.py cria um registro por alvo dentro do mesmo horizonte compartilhado.
+- Validador exige investigação CC, metabolização RO, retorno recíproco, releveling 3D, revisão temporal e evidência verificável.
+- CI passa a gerar arquivo de fila de horizonte com status pendente e a preservar a distinção entre fila e execução.
+- Novo horizonte: 284 alvos previstos, cada um com cycle_executed=false até comprovação individual.
+
+Limite: a fila e os registros pendentes não demonstram a execução semântica dos 284 alvos. A CI v0.5.0 ainda precisa confirmar os novos testes e a geração do manifesto.
+
+## v0.4.0 — 2026-12-22 — CI aprovada
 - Preservação integral do Manual Volume I — O Início (Brahma).
-- Inclusão documental de RG-130..RG-134 e eventos E55..E59.
+- Inclusão documental de RG-130–RG-134 e eventos E55–E59.
 - 14 dimensões de auditoria com alvos individualizados.
 - Quatro modos de consciência representados como modos analíticos, não compartimentos.
 - Alvos globais explícitos para manual, eventos de erro e modelo de classificação de claims.
-- Slots de estados renomeados semanticamente como estados de claims.
-- Reconciliação de contagem: declaração da fonte 134 versus 135 IDs inclusivos.
-- Conflito de associação Tridevi registrado sem resolução inferida.
-- Reaplicação global esperada: 270 alvos no preflight RG-109.
-
-Status: aguardando CI da versão v0.4.0. A atualização documental e os commits não significam execução dos 270 alvos.
+- Reconciliação histórica: declaração da fonte 134 versus 135 posições inclusivas RG-00..RG-134.
+- Conflito TRIDEVI-002 preservado sem resolução inferida.
+- Preflight RG-109: 19 findings, 19 rotas, 19 cartões RGA.
+- 270 alvos enfileirados; execução semântica individual não demonstrada.
+- CI aprovada no run #51136339592 e confirmada na sequência documental #51136529025.

@@ -50,3 +50,9 @@ jobs:
             "alternative_routes": len(routes)
           })
           PY
+      - name: Upload runtime evidence artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: ccro-cycle-runtime-evidence
+          path: runtime-ci/
+          retention-days: 90

@@ -25,13 +25,13 @@
       "RG-102"
     ],
     "cycle_executed_rule_count": 0,
-    "current_horizon_target_count": 426,
+    "current_horizon_target_count": 427,
     "current_horizon_base_target_count": 407,
-    "current_horizon_alternative_route_count": 19,
-    "current_horizon_alternative_route_target_count": 19,
+    "current_horizon_alternative_route_count": 20,
+    "current_horizon_alternative_route_target_count": 20,
     "current_horizon_category_count": 42,
     "current_horizon_source_count": 15,
-    "current_horizon_new_target_count": 62
+    "current_horizon_new_target_count": 63
   },
   "feedback_audit": {
     "E64": "CONFIRMED",
@@ -88,10 +88,10 @@
   "current_horizon": {
     "horizon_id": "HORIZON-CCRO-2026-12-22-003",
     "parent_horizon_id": "HORIZON-CCRO-2026-12-22-002",
-    "engine_version": "0.6.0",
-    "target_count": 426,
+    "engine_version": "0.7.0",
+    "target_count": 427,
     "base_target_count": 407,
-    "alternative_route_target_count": 19,
+    "alternative_route_target_count": 20,
     "category_count": 42,
     "state": "PERSISTED_QUEUE_PENDING_SEMANTIC_EXECUTION",
     "cycle_executed": false
@@ -120,7 +120,7 @@
     "Recover six missing historical RG formulations and four unregistered rule references without fabricating text.",
     "Run CI for branch integration, manifest equality, no duplicates and per-item contracts.",
     "Aplicar AC a RG-159..RG-170 e aos achados E86..E106.",
-    "Executar CC+RO, retorno recíproco e nivelamento em cada um dos 426 alvos do horizonte v3.",
+    "Executar CC+RO, retorno recíproco e nivelamento em cada um dos 427 alvos do horizonte v3.",
     "Completar cinco camadas dos 19 órgãos e recuperar O1–O13 originais.",
     "Completar fontes/modos/passos/Śakti por tradição e sistema.",
     "Corrigir o default da Tocha e validar CI no novo HEAD.",
@@ -179,8 +179,8 @@
     "semantic_execution": false,
     "notes": "Testes validam o código, os contratos e a igualdade do manifesto; não provam investigação semântica individual de nenhum dos 364 alvos."
   },
-  "last_touch": "Recebidos RG-159..RG-170 e E86..E96; auditoria CCRO/SOUL gerou E97..E106; horizonte v3 com 426 alvos pendentes.",
-  "next_touch": "Aplicar AC e CC–RO individualmente; corrigir gaps de caminho, proveniência, saúde e persistência; executar CI no HEAD atual.",
+  "last_touch": "Engine v0.7.0 agora exige RG-159: 15 polos 360°, 19 órgãos, seis classes, 14 autoauditorias, estados, tradições, sistemas, ENR/MRO/RE, AC e P9. Horizon v3: 427 alvos, 20 rotas/candidatos; ciclo semântico 0.",
+  "next_touch": "Preencher AC e evidências de cada polo; executar CC+RO individualmente; validar CI no HEAD desta branch.",
   "prior_horizon": {
     "horizon_id": "HORIZON-CCRO-2026-12-22-001",
     "engine_version": "0.5.0",

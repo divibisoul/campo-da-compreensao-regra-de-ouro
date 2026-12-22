@@ -1,0 +1,487 @@
+{
+  "schema_version": "1.0.0",
+  "record_id": "SHIVA-SHAKTI-TRIMURTI-AVATARES-TRIDEVI-v1",
+  "source_document": "docs/SHIVA-SHAKTI-TRIMURTI-AVATARES-TRIDEVI-RECEBIDO.md",
+  "source_state": "RECEIVED_AND_PRESERVED",
+  "epistemic_contract": {
+    "model_premise": "Shiva é o Todo; CC–RO são não-dois.",
+    "premise_status": "PREMISSA_INTERNA_DO_MODELO",
+    "science_boundary": "Nenhuma premissa teológica ou interpretação de tradição é apresentada como resultado científico.",
+    "claim_statuses": [
+      "TRADITION_SOURCE_SUPPORTED",
+      "MODEL_PREMISE",
+      "MODEL_INTERPRETATION",
+      "SOURCE_VARIANT",
+      "UNVERIFIED_IN_SOURCE_SCOPE",
+      "OPEN_CONFLICT",
+      "RECEIVED_NOT_EXECUTED"
+    ]
+  },
+  "opening_protocol": [
+    "Discriminador (01)",
+    "Consentimento (02)",
+    "Limite visível (03)",
+    "Portão 1: fontes e tradições verificáveis",
+    "Portão 2: evolução sem abuso, preservando distinções",
+    "Portão 3: completude de fonte, modo, função e sequência",
+    "SDTAN",
+    "P1: cinco camadas",
+    "T1: modos 1 e 3 simultâneos",
+    "Tridevi",
+    "Colunas",
+    "14 dimensões",
+    "Erros e conflitos",
+    "Novas regras"
+  ],
+  "p1_layers": [
+    "Contexto",
+    "Forma",
+    "Ação",
+    "Significado",
+    "Aplicação"
+  ],
+  "t1_modes": [
+    {
+      "mode": "Brahma",
+      "traditional_function": "Criação (sṛṣṭi)",
+      "model_mode": "Início/dar forma",
+      "associated_shakti": "Saraswati",
+      "epistemic_state": "TRADITION_SOURCE_SUPPORTED_WITHIN_REFERENCED_TRIMURTI_SYNTHESIS"
+    },
+    {
+      "mode": "Vishnu",
+      "traditional_function": "Preservação (sthiti)",
+      "model_mode": "Meio/preservar",
+      "associated_shakti": "Lakshmi",
+      "epistemic_state": "TRADITION_SOURCE_SUPPORTED_WITHIN_REFERENCED_TRIMURTI_SYNTHESIS"
+    },
+    {
+      "mode": "Shiva",
+      "traditional_function": "Dissolução/renovação (laya)",
+      "model_mode": "Fim que reabre/transmutar",
+      "associated_shakti": [
+        "Parvati",
+        "Kali"
+      ],
+      "epistemic_state": "TRADITION_SOURCE_SUPPORTED_FOR_SPECIFIC_SHAIVA_CONTEXTS"
+    }
+  ],
+  "simultaneity_claim": {
+    "text": "Brahma cria enquanto Vishnu sustenta enquanto Shiva transmuta; 1 e 3 simultâneos.",
+    "status": "MODEL_INTERPRETATION_AND_INTERNAL_PREMISE",
+    "not_a_claim_of": "Consensus across every Hindu school or scientific conclusion."
+  },
+  "deity_profiles": [
+    {
+      "id": "SHIVA-ULTIMATE-REALITY",
+      "name": "Shiva",
+      "category": "Deity / ultimate reality in Pratyabhijñā",
+      "tradition_scope": "Kashmir Shaivism, Pratyabhijñā/Trika",
+      "p1": {
+        "context": "In this nondual Kashmir Shaiva tradition, Shiva is not one deity among others but the ultimate reality.",
+        "form": "Prakāśa (self-luminous manifestation) and Vimarśa (reflexive self-awareness/recognition).",
+        "action": "The tradition describes manifestation through Śakti; detailed causal interpretations are tradition-specific.",
+        "meaning": "Nondual ultimate consciousness, not a universal claim for every Hindu school.",
+        "application": "Internal CC–RO model mapping O1/O2/O3/O4; identify as model premise."
+      },
+      "claims": [
+        "SHAIVA-001",
+        "SHAIVA-002",
+        "SHAKTI-002"
+      ],
+      "status": "TRADITION_SOURCE_SUPPORTED_IN_SPECIFIC_SCOPE; INTERNAL_MODEL_PREMISE_FOR_CCRO"
+    },
+    {
+      "id": "SHAKTI-DYNAMIC-POWER",
+      "name": "Śakti",
+      "category": "Power / dynamic mode",
+      "tradition_scope": "Trika/Kashmir Shaivism and related Shaiva-Shakta discourse",
+      "p1": {
+        "context": "Not merely a decorative consort; the dynamic power of Shiva in the selected nondual framework.",
+        "form": "Icchā (will), Jñāna (knowledge), Kriyā (action) as a triad of powers in the referenced tradition glossary.",
+        "action": "Enables/expresses manifestation and activity.",
+        "meaning": "Śakti and Shiva are not independent substances in the selected nondual view.",
+        "application": "P6/P11/P14 and the Tridevi/extended Śakti modes in CC–RO."
+      },
+      "claims": [
+        "SHAKTI-001",
+        "SHAKTI-002"
+      ],
+      "status": "SOURCE_SUPPORTED_IN_SPECIFIC_TRADITION; MODEL_INTERPRETATION"
+    },
+    {
+      "id": "BRAHMA",
+      "name": "Brahma",
+      "category": "Trimurti deity",
+      "p1": {
+        "context": "Creator in the Trimurti synthesis.",
+        "form": "Creation/formation of what is in potency in the CC–RO model.",
+        "action": "Creates; associated with Saraswati in the classical Tridevi correspondence.",
+        "meaning": "Creation is one mode of the triadic pattern, not a standalone autonomous cycle.",
+        "application": "CC–RO beginning/form-making mode, P1/P3/P4."
+      },
+      "claims": [
+        "TRIMURTI-001",
+        "TRIMURTI-002"
+      ],
+      "associated_shakti": "Saraswati",
+      "creation_categories": [
+        "Prajapati",
+        "mind-born sons / manasa-putra",
+        "Manu",
+        "other source-specific categories"
+      ],
+      "status": "TRADITIONAL_TRIMURTI_ASSOCIATION_PLUS_INTERNAL_MODEL_MAPPING"
+    },
+    {
+      "id": "VISHNU",
+      "name": "Vishnu",
+      "category": "Trimurti deity",
+      "p1": {
+        "context": "Preserver in the Trimurti synthesis.",
+        "form": "Sattva is used as the model's interpretive description; source scope must be stated.",
+        "action": "Preserves and, in Avatar traditions, descends/manifests in forms in response to dharma decline.",
+        "meaning": "Preservation is one mode of the triadic pattern.",
+        "application": "CC–RO continuity, identity preservation and integrity."
+      },
+      "claims": [
+        "TRIMURTI-001",
+        "AVATARA-001",
+        "AVATAR-002"
+      ],
+      "associated_shakti": "Lakshmi",
+      "status": "TRADITIONAL_TRIMURTI_ASSOCIATION_PLUS_INTERNAL_MODEL_MAPPING"
+    },
+    {
+      "id": "PARVATI",
+      "name": "Parvati",
+      "category": "Goddess / Śakti",
+      "traditional_association": "Śakti and wife of Shiva in the sources consulted.",
+      "model_role": "Integration, union and gradual evolution.",
+      "claims": [
+        "TRIDEVI-001",
+        "TRIDEVI-002",
+        "PARVATI-001"
+      ],
+      "open_conflict": "TRIDEVI-002",
+      "status": "TRADITION_SOURCE_SUPPORTED_FOR_ASSOCIATION_WITH_SHIVA; PRIOR_VISHNU_INTEGRATION_RETAINED_AS_MODEL_ANALOGY_PENDING_SOURCE"
+    },
+    {
+      "id": "SARASWATI",
+      "name": "Saraswati",
+      "category": "Goddess / Śakti",
+      "traditional_association": "Classical Tridevi member, associated with Brahma in the synthesis consulted.",
+      "model_role": "Knowledge, speech and structuring.",
+      "claims": [
+        "TRIDEVI-001"
+      ],
+      "status": "TRADITION_SOURCE_SUPPORTED_WITHIN_REFERENCED_SYNTHESIS"
+    },
+    {
+      "id": "LAKSHMI",
+      "name": "Lakshmi",
+      "category": "Goddess / Śakti",
+      "traditional_association": "Classical Tridevi member, associated with Vishnu in the synthesis consulted.",
+      "model_role": "Prosperity, abundance and nourishment/preservation.",
+      "claims": [
+        "TRIDEVI-001"
+      ],
+      "status": "TRADITION_SOURCE_SUPPORTED_WITHIN_REFERENCED_SYNTHESIS; RESTORED_FROM_PARALLEL_ONLY_RECORD"
+    },
+    {
+      "id": "KALI",
+      "name": "Kali",
+      "category": "Goddess / Śakti",
+      "traditional_association": "Forms and associations vary across Shaiva-Shakta traditions; not a substitute for Lakshmi in the classical Tridevi triad.",
+      "model_role": "Radical dissolution and transformation as an extended CC–RO Śakti mode.",
+      "claims": [
+        "KALI-001",
+        "TRIDEVI-003"
+      ],
+      "status": "EXTENDED_MODEL_CONFIGURATION; TRADITION_SPECIFIC_SOURCE_SCOPE"
+    }
+  ],
+  "tridevi": {
+    "classical": {
+      "members": [
+        "Saraswati",
+        "Lakshmi",
+        "Parvati"
+      ],
+      "source_refs": [
+        "SOURCE-S05-UWA-TRIDEVI",
+        "SOURCE-S04-OXFORD-PARVATI"
+      ],
+      "status": "TRADITION_SOURCE_SUPPORTED_IN_REFERENCED_SYNTHESIS; DO_NOT_UNIVERSALIZE"
+    },
+    "extended_ccro_shakti_modes": {
+      "members": [
+        "Saraswati",
+        "Lakshmi",
+        "Parvati",
+        "Kali"
+      ],
+      "label": "Configuração ampliada de quatro modos de Śakti do CC–RO",
+      "status": "MODEL_EXTENSION_NOT_CLASSICAL_TRIDEVI",
+      "rule_refs": [
+        "RG-147",
+        "RG-151"
+      ]
+    },
+    "prior_configuration": {
+      "members": [
+        "Saraswati",
+        "Parvati",
+        "Kali"
+      ],
+      "status": "LEGACY_SNAPSHOT_PRESERVED",
+      "reason": "Earlier model array omitted Lakshmi from the Tridevi field even though a parallel Lakshmi record existed."
+    },
+    "parvati_conflict": {
+      "id": "TRIDEVI-002",
+      "source_supported_association": "Parvati—Śakti/wife of Shiva.",
+      "prior_model_relation": "Parvati associated with Vishnu-preservation/integration as a model overlay.",
+      "status": "OPEN_FOR_SOURCE_RECONCILIATION",
+      "rule_refs": [
+        "RG-148",
+        "RG-140"
+      ]
+    }
+  },
+  "avatar_sequences": [
+    {
+      "id": "AVATAR-SEQUENCE-VAMANA-PURANA-4-2",
+      "source": "Vāmana Purāṇa 4.2",
+      "source_ref": "SOURCE-S08-PURANA-AVATAR-LISTS",
+      "members": [
+        "Matsya",
+        "Kurma",
+        "Varaha",
+        "Narasimha",
+        "Vamana",
+        "Parashurama",
+        "Rama",
+        "Krishna",
+        "Buddha",
+        "Kalki"
+      ],
+      "status": "SOURCE_SPECIFIC_SEQUENCE"
+    },
+    {
+      "id": "AVATAR-SEQUENCE-NARASIMHA-PURANA-54",
+      "source": "Narasiṃha Purāṇa 54.1.36–54",
+      "source_ref": "SOURCE-S08-PURANA-AVATAR-LISTS",
+      "members": [
+        "Matsya",
+        "Kurma",
+        "Varaha",
+        "Narasimha",
+        "Vamana",
+        "Parashurama",
+        "Rama",
+        "Balarama",
+        "Krishna",
+        "Kalki"
+      ],
+      "status": "SOURCE_SPECIFIC_SEQUENCE"
+    },
+    {
+      "id": "AVATAR-SEQUENCE-CCRO-RECEIVED-BRANCH",
+      "source": "User's received CC–RO table",
+      "members": [
+        "Matsya",
+        "Kurma",
+        "Varaha",
+        "Narasimha",
+        "Vamana",
+        "Parashurama",
+        "Rama",
+        "Krishna",
+        "Balarama-or-Buddha",
+        "Kalki"
+      ],
+      "status": "MODEL_BRANCH_PRESERVED; NOT_ASSERTED_AS_ONE_PURANA_SEQUENCE"
+    }
+  ],
+  "manifestations": [
+    {
+      "name": "Virabhadra",
+      "category": "Shiva-associated manifestation/form",
+      "source_scope": "Shaiva traditions; source-specific"
+    },
+    {
+      "name": "Sharabha",
+      "category": "Shaiva-associated manifestation/form",
+      "source_scope": "Specific Shaiva narrative/iconographic contexts",
+      "source_refs": [
+        "SOURCE-S11-DAI-SHARABHA"
+      ]
+    },
+    {
+      "name": "Hanuman",
+      "category": "Male devotional figure; Rudra/Shiva-linked in specific traditions",
+      "source_scope": "11th Rudra identity is later/specific and not universal",
+      "source_refs": [
+        "SOURCE-S10-LUTGENDORF-HANUMAN"
+      ]
+    }
+  ],
+  "brahma_creation_taxonomy": [
+    {
+      "name": "Prajapati",
+      "category": "progenitor/lord of creatures",
+      "note": "Lists vary by textual tradition."
+    },
+    {
+      "name": "Mind-born sons / manasa-putra",
+      "category": "sons/Ṛṣis described as mind-born in specific texts",
+      "note": "Composition/count vary."
+    },
+    {
+      "name": "Manu",
+      "category": "Manu tradition / progenitor or epochal lawgiver",
+      "note": "Not interchangeable with all Prajapatis or mind-born sons."
+    },
+    {
+      "name": "Emanation",
+      "category": "internal model label",
+      "note": "Use only when it accurately maps a source category; not a universal substitute."
+    }
+  ],
+  "columns": [
+    {
+      "name": "Hanuman",
+      "tradition": "Hindu",
+      "function": "service/sustaining without ego",
+      "classification": "Male Rudra-linked figure; not a goddess nor Tridevi member"
+    },
+    {
+      "name": "Sun Wukong",
+      "tradition": "Chinese",
+      "function": "breaks stagnant form",
+      "classification": "Separate cultural tradition; not Trimurti or Tridevi"
+    }
+  ],
+  "errors": [
+    {
+      "id": "E72",
+      "description": "Lakshmi missing from canonical Tridevi array, though present in prior parallel record.",
+      "rule": "RG-147",
+      "status": "PARTIALLY_CONFIRMED"
+    },
+    {
+      "id": "E73-TRIDEVI",
+      "source_identifier": "E73",
+      "description": "Parvati's source identity and model analogy were not sufficiently distinguished.",
+      "rule": "RG-148",
+      "status": "AUDITED"
+    },
+    {
+      "id": "E74-BRAHMA",
+      "source_identifier": "E74",
+      "description": "Brahma-associated categories were flattened into emanations vs Avatara; require source-specific distinctions.",
+      "rule": "RG-149",
+      "status": "REFINED"
+    },
+    {
+      "id": "E75",
+      "description": "Shiva-Shakti nonduality needed explicit wording in the relevant tradition scope.",
+      "rule": "RG-150",
+      "status": "AUDITED"
+    },
+    {
+      "id": "E76",
+      "description": "360° coverage of expanded fourfold Śakti was incomplete.",
+      "rule": "RG-151",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "E77",
+      "description": "Hanuman incorrectly appeared inside a table titled five Goddesses.",
+      "rule": "RG-151",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "E78",
+      "description": "Parvati as wife/consort and Śakti had been framed as mutually exclusive.",
+      "rule": "RG-150",
+      "status": "REFINED"
+    },
+    {
+      "id": "E79",
+      "description": "Dashavatara source variants were not identified separately.",
+      "rule": "RG-05/RG-43/RG-44/RG-140",
+      "status": "AUDITED"
+    },
+    {
+      "id": "E80",
+      "description": "Classical Tridevi (3) and extended CC–RO Śakti set (4) were conflated.",
+      "rule": "RG-147/RG-151",
+      "status": "CONFIRMED"
+    },
+    {
+      "id": "E81",
+      "description": "Hanuman's Shiva/Rudra and Vishnu/Shiva associations lacked branch provenance.",
+      "rule": "RG-44/RG-140",
+      "status": "AUDITED"
+    },
+    {
+      "id": "E82",
+      "description": "Sat-Chit-Ananda and Shiva-as-Kāla-static attributions lack specific Pratyabhijñā evidence in this source set.",
+      "rule": "RG-03/RG-21/RG-146",
+      "status": "UNVERIFIED_IN_THIS_SOURCE_SCOPE"
+    },
+    {
+      "id": "E83",
+      "description": "Traditional avatāra definition and internal CC–RO RG-103 definition were not explicitly separated.",
+      "rule": "RG-28/RG-103/RG-146",
+      "status": "CONFIRMED"
+    }
+  ],
+  "rule_identifier_migration": {
+    "old": "RG-147",
+    "new": "RG-152",
+    "reason": "The old RG-147 horizon-elevation rule is preserved under RG-152. The user-provided Lakshmi omission rule now occupies RG-147. Both lineages remain auditable."
+  },
+  "source_reference_ids": [
+    "SOURCE-S01-IEP-KASHMIRI",
+    "SOURCE-S02-CAMBRIDGE-KARMA-REBIRTH",
+    "SOURCE-S03-NATHAS-TRIKA",
+    "SOURCE-S04-OXFORD-PARVATI",
+    "SOURCE-S05-UWA-TRIDEVI",
+    "SOURCE-S06-OXFORD-TRIMURTI",
+    "SOURCE-S07-UCLA-VISHNU-AVATARS",
+    "SOURCE-S08-PURANA-AVATAR-LISTS",
+    "SOURCE-S09-SOAS-SAPTARSI",
+    "SOURCE-S10-LUTGENDORF-HANUMAN",
+    "SOURCE-S11-DAI-SHARABHA",
+    "SOURCE-S12-OXFORD-KALI-PARVATI",
+    "SOURCE-S13-KINSLEY-KALI"
+  ],
+  "audit_dimensions": [
+    "Identidade",
+    "Semântica",
+    "Proveniência",
+    "Contexto",
+    "Estrutura",
+    "Função",
+    "Interfaces",
+    "Causalidade",
+    "Tempo/escala",
+    "Evidência",
+    "Incerteza",
+    "Consequências",
+    "Ética",
+    "Metacompreensão"
+  ],
+  "execution_state": {
+    "source_persisted": true,
+    "structured_data_persisted": false,
+    "engine_target_integration_pending": true,
+    "horizon_id": "HORIZON-CCRO-2026-12-22-002",
+    "horizon_target_count": 364,
+    "horizon_category_count": 38,
+    "semantic_item_execution_count": 0,
+    "operational_incorporation_count": 0
+  }
+}

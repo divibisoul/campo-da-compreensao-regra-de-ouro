@@ -49,7 +49,8 @@ jobs:
           assert reapp["cycle_executed"] is False
           assert len(routes) > 0
           assert len(rules) == len(routes), "every recovery route must persist a rule card"
-          for candidate in rules:
+          for candidate_path in rules:
+            candidate = json.loads(candidate_path.read_text(encoding="utf-8"))
             assert candidate["activation_state"] == "PENDING_AC"
             assert candidate["official_rule_created"] is False
           print({

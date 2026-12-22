@@ -11,9 +11,9 @@ Este repositório é o núcleo independente do **Campo da Compreensão (CC) + Re
 - Um bloqueio não é estado terminal: gera transmutação e reaplicação global (RG-127–RG-129).
 
 ## Situação atual
-- Engine padrão: **v0.3.0**, com Evidence Binding por arquivo real e SHA-256.
+- Engine padrão: **v0.3.0** (corpus atualizado para RG-134; reaplicação global ampliada), com Evidence Binding por arquivo real e SHA-256.
 - CI mais recente aprovado: [run #51133177584](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51133177584), com 12 testes aprovados.
-- Preflight RG-109: 19 findings, 19 rotas alternativas, 19 cartões RGA e 254 alvos na fila global.
+- Preflight RG-109: 19 findings, 19 rotas alternativas, 19 cartões RGA e 259 alvos na fila global após RG-130–RG-134.
 - Resultado do ciclo: `TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE`.
 - Execução integral dos 254 alvos: ainda não demonstrada.
 
@@ -26,6 +26,6 @@ Este repositório é o núcleo independente do **Campo da Compreensão (CC) + Re
 - [Rotas alternativas](docs/ROTAS-ALTERNATIVAS-RG127-129.md)
 - [Engine v1 — semântica não terminal](docs/ENGINE-V1-SEMANTICA-NAO-TERMINAL.md)
 - [Evidence Binding v0.3](docs/EVIDENCE-BINDING-v0.3.md)
-- [Estado atual da implementação v0.3](docs/ESTADO-IMPLEMENTACAO-CICLO360-v0.3.md)
+- [Estado atual da implementação v0.3](docs/ESTADO-IMPLEMENTACAO-CICLO360-v0.3.md)\n- [Manual Volume I — O Início (Brahma), texto recebido](docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md)\n- [Dados estruturados do Volume I](data/manual-volume-i-brahma.v1.json)\n- [Auditoria de claims, estados e contagens — Volume I](docs/AUDITORIA-VOLUME-I-E55-E59.md)
 
 A transcrição literal integral dos prompts históricos e a recuperação das formulações originais ausentes continuam em andamento.

@@ -198,3 +198,16 @@ O novo manifesto substitui o escopo planejado anterior de 284 por **316 registro
 O manifesto está em data/horizon-cycle.v1.json e a ampliação é gerada pelo engine para reproduzir os mesmos IDs/tipos. O ciclo anterior de 284 permanece como histórico e não é apagado.
 
 Estado: REAL documental e estrutural; execução semântica de cada alvo continua PENDENTE. Todos os 316 permanecem cycle_executed=false.
+
+
+## 13. E74 — defasagem transitória entre commits parciais
+
+Durante a inclusão de E64–E73, os arquivos relacionados foram atualizados em commits separados. Alguns runs foram disparados antes de todos os arquivos convergirem:
+- Run 51141782431: falha em testes que ainda esperavam 265 alvos-base e 284 totais.
+- Runs 51141789520, 51141803895 e 51141812821: testes do engine passaram em parte dos runs, mas o passo de workflow ainda comparava o manifesto com 284.
+
+Classificação CC–RO: evento real de integração transitória, não falha semântica do modelo. A causa imediata foi sincronização incompleta entre o código, os testes, o manifesto e o workflow em commits intermediários. Correção: as expectativas foram atualizadas para validar o conjunto ampliado e comparar os IDs/tipos persistidos com o runtime.
+
+E74 é registrado como alvo próprio. É coberto normativamente por RG-115 (reconciliação de contagens), RG-141 (testes com escopo explícito), RG-142 (manifesto de alvos) e RG-144 (evidência verificável). Não foi criada RG adicional, pois não surgiu princípio normativo novo.
+
+O horizonte passa de 316 para **317 alvos**: 298 alvos-base + 19 regras alternativas; 31 categorias. E74 é o décimo evento novo (E64–E71, E73, E74); E72 continua sem registro e não é inventado. Todos os 317 permanecem pendentes de execução semântica.

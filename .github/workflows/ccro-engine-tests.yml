@@ -33,6 +33,7 @@ jobs:
           cycles = list((root / "cycles").glob("*.json"))
           reapps = list((root / "reapplications").glob("*.json"))
           routes = list((root / "recovery_routes").glob("*.json"))
+          rules = list((root / "recovery_rules").glob("*.json"))
           assert len(cycles) == 1, f"expected 1 cycle record, got {len(cycles)}"
           assert len(reapps) == 1, f"expected 1 global reapplication, got {len(reapps)}"
           cycle = json.loads(cycles[0].read_text(encoding="utf-8"))
@@ -43,6 +44,7 @@ jobs:
           assert reapp["scope_type"] == "FULL_GLOBAL_SCOPE"
           assert reapp["cycle_executed"] is False
           assert len(routes) > 0
+          assert len(rules) == len(routes), "every recovery route must persist a rule card"
           print({
             "cycle_status": cycle["status"],
             "cycle_executed": cycle["cycle_executed"],

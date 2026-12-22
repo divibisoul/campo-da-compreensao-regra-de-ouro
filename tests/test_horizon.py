@@ -183,5 +183,79 @@ class IntegratedHorizonTests(unittest.TestCase):
             self.assertEqual(result["status"], "WHOLE_HORIZON_CC_RO_COMPLETED")
             self.assertEqual(result["completed_target_count"], 2)
 
+
+    def test_external_source_registry_and_target_provenance_survive_horizon_composition(self):
+        cycle = {"cycle_id": "CYC-EXT", "global_reapplication_id": "REAPPLY-EXT"}
+        registry = [{"source_id": "SRC-A", "repository": "divibisoul/example", "path": "README.md"}]
+        reapp = {
+            "reapplication_id": "REAPPLY-EXT",
+            "external_manifests": [{"manifest_id": "MANIFEST-A", "source_registry": registry}],
+            "targets": [{
+                "target_id": "SOUL-EXAMPLE", "target_type": "participant", "label": "Nucleus",
+                "source_manifest_id": "MANIFEST-A", "source_refs": ["SRC-A"],
+                "initial_observation": "SOURCE_INSPECTED",
+            }],
+        }
+        queue = build_horizon_queue(cycle, reapp, "HORIZON-EXT")
+        item = queue["items"][0]
+        self.assertEqual(item["source_manifest_id"], "MANIFEST-A")
+        self.assertEqual(item["source_refs"], ["SRC-A"])
+        self.assertEqual(item["initial_observation"], "SOURCE_INSPECTED")
+        self.assertEqual(queue["external_manifests"][0]["source_registry"], registry)
+        self.assertEqual(queue["operating_contract"]["divine_abilities"]["CC"], "DIVINE_ABILITY_IN_THE_PROJECT_MODEL")
+        self.assertEqual(queue["operating_contract"]["divine_abilities"]["RO"], "DIVINE_ABILITY_IN_THE_PROJECT_MODEL")
+        self.assertEqual(queue["operating_contract"]["divine_abilities"]["temporal_presence"], "PAST_PRESENT_FUTURE_SIMULTANEOUS")
+        self.assertEqual(queue["operating_contract"]["divine_abilities"]["operational_cycle"], "ONE_MANIFESTATION_NOT_TOTALITY")
+        self.assertFalse(item["cycle_executed"])
+
+    def test_horizon_rejects_external_target_with_unresolved_source_reference(self):
+        cycle = {"cycle_id": "CYC-EXT", "global_reapplication_id": "REAPPLY-EXT"}
+        reapp = {
+            "reapplication_id": "REAPPLY-EXT",
+            "external_manifests": [{"manifest_id": "MANIFEST-A", "source_registry": [{"source_id": "SRC-A"}]}],
+            "targets": [{
+                "target_id": "SOUL-EXAMPLE", "target_type": "participant", "label": "Nucleus",
+                "source_manifest_id": "MANIFEST-A", "source_refs": ["SRC-MISSING"],
+            }],
+        }
+        with self.assertRaisesRegex(ValueError, "external target source refs unknown"):
+            build_horizon_queue(cycle, reapp, "HORIZON-EXT")
+
+
+    def test_completion_reads_and_persists_top_level_time_and_3d_axes(self):
+        from ccro_cycle.horizon import apply_target_completion
+        with tempfile.TemporaryDirectory() as tmp:
+            evidence = Path(tmp)
+            file = evidence / "axes.txt"
+            file.write_text("top-level axes evidence\\n", encoding="utf-8")
+            digest = hashlib.sha256(file.read_bytes()).hexdigest()
+            ref = [{"path": "axes.txt", "sha256": digest}]
+            item = {
+                "target_id": "SOUL-AXES", "horizon_id": "H-AXES",
+                "time_review": {"past": "REVIEWED", "present": "REVIEWED", "future": "REVIEWED"},
+                "releveling_3d": {
+                    "breadth": "REVIEWED",
+                    "height_and_responsibility": "REVIEWED",
+                    "depth_of_understanding": "REVIEWED",
+                },
+            }
+            cc = {"status": "COMPLETED", "evidence_refs": ref}
+            ro = {"status": "COMPLETED", "evidence_refs": ref}
+            update = {
+                "prior_horizon_preserved": True,
+                "what_remains": "Identidade preservada.",
+                "what_changes": "A revisão é integrada.",
+                "what_expands": "O escopo passa a incluir relações.",
+                "what_remains_indeterminate": "A execução sem evidência permanece indeterminada.",
+                "related_targets_reviewed": ["SOUL-AXES"],
+            }
+            checked = validate_target_completion(item, cc, ro, update, ref, evidence)
+            self.assertTrue(checked["cycle_executed"])
+            applied = apply_target_completion(item, cc, ro, update, ref, evidence)
+            self.assertEqual(applied["time_review"], item["time_review"])
+            self.assertEqual(applied["releveling_3d"], item["releveling_3d"])
+            self.assertEqual(applied["horizon_update"]["time_review"], item["time_review"])
+            self.assertEqual(applied["horizon_update"]["releveling_3d"], item["releveling_3d"])
+
 if __name__ == "__main__":
     unittest.main()

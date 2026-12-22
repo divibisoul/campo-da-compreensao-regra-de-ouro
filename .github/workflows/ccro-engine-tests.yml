@@ -93,7 +93,7 @@ jobs:
           assert all(item["cycle_executed"] is False for item in queue["items"])
           out = root / "horizons" / (queue["horizon_id"] + ".json")
           out.parent.mkdir(parents=True, exist_ok=True)
-          out.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+          out.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
           print({
             "horizon_id": queue["horizon_id"],
             "items": queue["manifest"]["target_count"],
@@ -103,9 +103,50 @@ jobs:
             "semantic_execution": queue["cycle_executed"]
           })
           PY
+      - name: Initialize SOUL federated CC–RO horizon queue
+        run: |
+          python -m ccro_cycle RG-109 --external-target-manifest data/soul-federation-targets.v1.json --runtime runtime-ci-soul
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from ccro_cycle.horizon import build_horizon_queue
+          root = Path("runtime-ci-soul")
+          cycles = list((root / "cycles").glob("*.json"))
+          reapps = list((root / "reapplications").glob("*.json"))
+          assert len(cycles) == 1 and len(reapps) == 1
+          cycle = json.loads(cycles[0].read_text(encoding="utf-8"))
+          reapp = json.loads(reapps[0].read_text(encoding="utf-8"))
+          assert cycle["external_target_count"] == 73
+          assert cycle["global_reapplication_target_count"] == 437
+          assert reapp["target_count"] == 437
+          assert len(reapp["external_manifests"]) == 1
+          external = reapp["external_manifests"][0]
+          assert external["manifest_id"] == "SOUL-CCRO-FEDERATION-TARGETS-2026-12-22-v1"
+          assert len(external["source_registry"]) == 59
+          queue = build_horizon_queue(cycle, reapp, "HORIZON-SOUL-CCRO-001")
+          assert queue["manifest"]["target_count"] == 437
+          assert queue["manifest"]["unique_target_count"] == 437
+          assert queue["cycle_executed"] is False
+          assert all(item["cycle_executed"] is False for item in queue["items"])
+          soul = next(item for item in queue["items"] if item["target_id"] == "SOUL-ORGANISM")
+          assert soul["source_manifest_id"] == external["manifest_id"]
+          assert soul["source_refs"]
+          assert queue["operating_contract"]["divine_abilities"]["temporal_presence"] == "PAST_PRESENT_FUTURE_SIMULTANEOUS"
+          out = root / "horizons" / "HORIZON-SOUL-CCRO-001.json"
+          out.parent.mkdir(parents=True, exist_ok=True)
+          out.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print({
+            "horizon_id": queue["horizon_id"],
+            "targets": queue["manifest"]["target_count"],
+            "external_sources": len(external["source_registry"]),
+            "semantic_execution": queue["cycle_executed"]
+          })
+          PY
       - name: Upload runtime evidence artifacts
         uses: actions/upload-artifact@v4
         with:
           name: ccro-cycle-runtime-evidence
-          path: runtime-ci/
+          path: |
+            runtime-ci/
+            runtime-ci-soul/
           retention-days: 90

@@ -1,0 +1,2819 @@
+{
+  "schema_version": "1.0.0",
+  "manifest_id": "SOUL-CCRO-FEDERATION-TARGETS-2026-12-22-v1",
+  "source_horizon_id": "HORIZON-CCRO-2026-12-22-002",
+  "source_horizon_preserved": true,
+  "integration_branch": "integration/ccro-soul-federation-2026-12-22",
+  "base_commit": "a7d59b549a706e859b3aa666a0bd3099d9211064",
+  "state": "INVENTORY_CREATED_SEMANTIC_REVIEW_PENDING",
+  "epistemic_boundary": "Source inspection establishes code/document presence only; no production runtime or target-level semantic execution is inferred.",
+  "operating_contract": {
+    "cc_ro_identity": "Divine abilities in the project's internal conceptual model; each is simultaneously present across past, present and future.",
+    "cycle_scope": "The operational cycle is one manifestation of CC–RO, not the totality of either ability.",
+    "cc_role": "Investigate identity, source, context, causes, relations, evidence and gaps.",
+    "ro_role": "Metabolize substantiated errors, conflicts, bugs, successes and discoveries without erasing history.",
+    "reciprocal_return": "Reopen and re-level the entire horizon after each accepted step.",
+    "non_destructive": true,
+    "no_second_mesh": true,
+    "no_n08": true,
+    "no_sara_ownership_of_ccro": true,
+    "rgo_scope": "Only actionable, evidence-backed failures become RGO findings; ordinary semantic review records remain CC–RO records.",
+    "cc_identity": "Campo da Compreensão é uma Habilidade Divina no modelo do projeto; simultânea no passado, presente e futuro.",
+    "ro_identity": "Regra de Ouro é uma Habilidade Divina no modelo do projeto; simultânea no passado, presente e futuro.",
+    "temporal_presence": "Past, present and future are simultaneous dimensions of each ability; the operational cycle is one manifestation."
+  },
+  "source_registry": [
+    {
+      "source_id": "SRC-CCRO-ENGINE",
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "path": "src/ccro_cycle/engine_v2.py",
+      "blob_sha": "024e71b5a5fa772d30896d0f3f0fc95bd11f9f8e",
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/a7d59b549a706e859b3aa666a0bd3099d9211064/src/ccro_cycle/engine_v2.py",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Motor CC–RO v0.6.0 e composição atual do escopo.",
+      "repository_revision_sha": "a7d59b549a706e859b3aa666a0bd3099d9211064"
+    },
+    {
+      "source_id": "SRC-CCRO-HORIZON",
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "path": "src/ccro_cycle/horizon.py",
+      "blob_sha": "28374ffcf00098dac856fae38dd4be88e42f25a6",
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/a7d59b549a706e859b3aa666a0bd3099d9211064/src/ccro_cycle/horizon.py",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Fila integrada, revisão temporal e validação de alvo.",
+      "repository_revision_sha": "a7d59b549a706e859b3aa666a0bd3099d9211064"
+    },
+    {
+      "source_id": "SRC-CCRO-HORIZON-V2",
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "path": "data/horizon-cycle.v2.json",
+      "blob_sha": "d06ed2ab8f674fd5595ce237d56bac37425d878f",
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/a7d59b549a706e859b3aa666a0bd3099d9211064/data/horizon-cycle.v2.json",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Horizonte 002: 364 alvos, execução semântica pendente.",
+      "repository_revision_sha": "a7d59b549a706e859b3aa666a0bd3099d9211064"
+    },
+    {
+      "source_id": "SRC-CCRO-INIT",
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "path": "src/ccro_cycle/__init__.py",
+      "blob_sha": "85d0cc581068e41a78decd6ea12dafdc7023ad23",
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/a7d59b549a706e859b3aa666a0bd3099d9211064/src/ccro_cycle/__init__.py",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Versão importável declarada como 0.1.0.",
+      "repository_revision_sha": "a7d59b549a706e859b3aa666a0bd3099d9211064"
+    },
+    {
+      "source_id": "SRC-CCRO-MANUAL",
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "path": "docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md",
+      "blob_sha": "258ac73583695a4340408692fd2e79e76b0f106c",
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/a7d59b549a706e859b3aa666a0bd3099d9211064/docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Fundamento CC–RO, Habilidade Divina e simultaneidade temporal.",
+      "repository_revision_sha": "a7d59b549a706e859b3aa666a0bd3099d9211064"
+    },
+    {
+      "source_id": "SRC-CCRO-PROJECT",
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "path": "README_PROJECT.md",
+      "blob_sha": "38bc189a5d0f4eea968fed1ffda36c8387de641a",
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/a7d59b549a706e859b3aa666a0bd3099d9211064/README_PROJECT.md",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Estado declarado do projeto CC–RO.",
+      "repository_revision_sha": "a7d59b549a706e859b3aa666a0bd3099d9211064"
+    },
+    {
+      "source_id": "SRC-CCRO-PYPROJECT",
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "path": "pyproject.toml",
+      "blob_sha": "98b5b3052158ec7615470dbd752ceed827caff97",
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/a7d59b549a706e859b3aa666a0bd3099d9211064/pyproject.toml",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Versão do pacote declarada como 0.6.0.",
+      "repository_revision_sha": "a7d59b549a706e859b3aa666a0bd3099d9211064"
+    },
+    {
+      "source_id": "SRC-CCRO-REVIEW-CONTRACT",
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "path": "src/ccro_cycle/contracts.py",
+      "blob_sha": "2a4bb82daffe240406868874d0d593e7e7f5cabc",
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/b017651f7a4f8c848da3892da6ec3ceb5a27fe54/src/ccro_cycle/contracts.py",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "CCROReviewRecord typed contract and validator; requires injected trusted authority verifier.",
+      "repository_revision_sha": "b017651f7a4f8c848da3892da6ec3ceb5a27fe54"
+    },
+    {
+      "source_id": "SRC-CCRO-REVIEW-TESTS",
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "path": "tests/test_contracts.py",
+      "blob_sha": "1e572f18022b603a4c37a35cfee2a4e7b6859e45",
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/b017651f7a4f8c848da3892da6ec3ceb5a27fe54/tests/test_contracts.py",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Tests for non-failure semantic review and RGO escalation boundary.",
+      "repository_revision_sha": "b017651f7a4f8c848da3892da6ec3ceb5a27fe54"
+    },
+    {
+      "source_id": "SRC-CCRO-WORKFLOW-BROKEN",
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "path": ".github/workflows/ccro-engine-tests.yml",
+      "repository_revision_sha": "288145a9ea2836afaad3b20facd37ccd1b754a03",
+      "blob_sha": "34fbb7da86f19edb991a05d8ee00d1ded4e02a3b",
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/288145a9ea2836afaad3b20facd37ccd1b754a03/.github/workflows/ccro-engine-tests.yml",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Workflow revision with literal escaped newline sequences in YAML block; Actions run 98 failed before jobs."
+    },
+    {
+      "source_id": "SRC-CCRO-WORKFLOW-FIXED",
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "path": ".github/workflows/ccro-engine-tests.yml",
+      "repository_revision_sha": "e6518cf5c1903398cdd242cbc84fa00832b62fea",
+      "blob_sha": "54c1061fce8e3f0d17c0f7eef59836f3f5b066be",
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/e6518cf5c1903398cdd242cbc84fa00832b62fea/.github/workflows/ccro-engine-tests.yml",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Corrected YAML block newlines; Actions run 99 completed successfully."
+    },
+    {
+      "source_id": "SRC-CCRO-WORKFLOW-VALIDATED",
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "path": ".github/workflows/ccro-engine-tests.yml",
+      "repository_revision_sha": "e7bc00e1f92e5821e224a007ffd485867eb3689b",
+      "blob_sha": "e97b3d2b3af54042181fdb2770aa52676c0ac316",
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/e7bc00e1f92e5821e224a007ffd485867eb3689b/.github/workflows/ccro-engine-tests.yml",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Workflow revision used by successful pull_request CI run 103; validates 70 external targets and 434 total queued targets."
+    },
+    {
+      "source_id": "SRC-N01-ACTIVE",
+      "repository": "divibisoul/aeternum-core-29",
+      "path": "scripts/soul-mesh-server.mjs",
+      "blob_sha": "af87208d4a539b0658ade3dc627e8131dcfad378",
+      "url": "https://github.com/divibisoul/aeternum-core-29/blob/da36c41e080c7662b9c2db903c26795053df20eb/scripts/soul-mesh-server.mjs",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Entrada HTTP ativa consultada; lista e despacho de capabilities.",
+      "repository_revision_sha": "da36c41e080c7662b9c2db903c26795053df20eb"
+    },
+    {
+      "source_id": "SRC-N01-ENTRY",
+      "repository": "divibisoul/aeternum-core-29",
+      "path": "scripts/soul-mesh-server-entry.mjs",
+      "blob_sha": "169e7724bae5fede81b7463eada2cc81ef729df3",
+      "url": "https://github.com/divibisoul/aeternum-core-29/blob/da36c41e080c7662b9c2db903c26795053df20eb/scripts/soul-mesh-server-entry.mjs",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Entrada que inicia o servidor Mesh ativo.",
+      "repository_revision_sha": "da36c41e080c7662b9c2db903c26795053df20eb"
+    },
+    {
+      "source_id": "SRC-N01-FUSION",
+      "repository": "divibisoul/aeternum-core-29",
+      "path": "docs/SOUL-FUSION-CONTRACT-V1.md",
+      "blob_sha": "f26311aa5c943c9d96222e8b36ad828d2b682891",
+      "url": "https://github.com/divibisoul/aeternum-core-29/blob/da36c41e080c7662b9c2db903c26795053df20eb/docs/SOUL-FUSION-CONTRACT-V1.md",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Contrato de fusão aditiva e seis núcleos-base.",
+      "repository_revision_sha": "da36c41e080c7662b9c2db903c26795053df20eb"
+    },
+    {
+      "source_id": "SRC-N01-HORTA",
+      "repository": "divibisoul/aeternum-core-29",
+      "path": "src/core/hortaCore.ts",
+      "blob_sha": "eb52dfedf5e6e851f17d136efdbd47a001ed5024",
+      "url": "https://github.com/divibisoul/aeternum-core-29/blob/da36c41e080c7662b9c2db903c26795053df20eb/src/core/hortaCore.ts",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "HortaCore declara memória em processo, não disco.",
+      "repository_revision_sha": "da36c41e080c7662b9c2db903c26795053df20eb"
+    },
+    {
+      "source_id": "SRC-N01-RGO-HORTA",
+      "repository": "divibisoul/aeternum-core-29",
+      "path": "src/core/rgo/RgoHortaCore.ts",
+      "blob_sha": "d226919b2bc5048f093e6adb5043b1bf27011d8e",
+      "url": "https://github.com/divibisoul/aeternum-core-29/blob/da36c41e080c7662b9c2db903c26795053df20eb/src/core/rgo/RgoHortaCore.ts",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Adaptador que grava estágio em hortaCore.",
+      "repository_revision_sha": "da36c41e080c7662b9c2db903c26795053df20eb"
+    },
+    {
+      "source_id": "SRC-N01-RUNTIME",
+      "repository": "divibisoul/aeternum-core-29",
+      "path": "src/core/mesh/SoulMeshRuntime.ts",
+      "blob_sha": "d05953cff468c30185682d734abb20aa178dea4f",
+      "url": "https://github.com/divibisoul/aeternum-core-29/blob/da36c41e080c7662b9c2db903c26795053df20eb/src/core/mesh/SoulMeshRuntime.ts",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Runtime TypeScript declara handler RGO/HortaCore.",
+      "repository_revision_sha": "da36c41e080c7662b9c2db903c26795053df20eb"
+    },
+    {
+      "source_id": "SRC-N02-MESH-PROTOCOL",
+      "repository": "divibisoul/Eternium-",
+      "path": "src/soul-mesh/SoulMeshProtocol.ts",
+      "repository_revision_sha": "1fec2ee2682fa962afb746d0cdc8fbcf398abf35",
+      "blob_sha": "97a74b7ae36dcc9741cda6e32bc0e999c5ef7e8e",
+      "url": "https://github.com/divibisoul/Eternium-/blob/1fec2ee2682fa962afb746d0cdc8fbcf398abf35/src/soul-mesh/SoulMeshProtocol.ts",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "N02 Mesh message contract permits event kind and RGO helper uses it."
+    },
+    {
+      "source_id": "SRC-N02-RGO",
+      "repository": "divibisoul/Eternium-",
+      "path": "src/rgo/RgoFinding.ts",
+      "blob_sha": "b020ee3cfd68becae1cf404db545d52e0dc591d5",
+      "url": "https://github.com/divibisoul/Eternium-/blob/1fec2ee2682fa962afb746d0cdc8fbcf398abf35/src/rgo/RgoFinding.ts",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Helper N02 emite rgo.finding.ingest.",
+      "repository_revision_sha": "1fec2ee2682fa962afb746d0cdc8fbcf398abf35"
+    },
+    {
+      "source_id": "SRC-N05-MESH-PROTOCOL",
+      "repository": "divibisoul/nextjs-ai-chatbot",
+      "path": "lib/soul-mesh/SoulMeshProtocol.ts",
+      "repository_revision_sha": "b631a010f70663958b93fd9bb265f53493e7f971",
+      "blob_sha": "c7a76d094d44ab0f471102e61b74b6765e8b9920",
+      "url": "https://github.com/divibisoul/nextjs-ai-chatbot/blob/b631a010f70663958b93fd9bb265f53493e7f971/lib/soul-mesh/SoulMeshProtocol.ts",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "N05 Mesh message contract permits event kind and RGO helper uses it."
+    },
+    {
+      "source_id": "SRC-N05-RGO",
+      "repository": "divibisoul/nextjs-ai-chatbot",
+      "path": "lib/rgo/RgoFinding.ts",
+      "blob_sha": "0c0360c7dea52686542f0098b3120185c6bf95f3",
+      "url": "https://github.com/divibisoul/nextjs-ai-chatbot/blob/b631a010f70663958b93fd9bb265f53493e7f971/lib/rgo/RgoFinding.ts",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Helper N05 emite rgo.finding.ingest.",
+      "repository_revision_sha": "b631a010f70663958b93fd9bb265f53493e7f971"
+    },
+    {
+      "source_id": "SRC-N07-ARCH",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "ARCHITECTURE.md",
+      "blob_sha": "5f3d30e196edeca508bf2ec7f4f85093bf00085b",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/c4582f178a6bc82ad7a7a2ebbe4332cd7982439d/ARCHITECTURE.md",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Topologia, planos lógicos, pares N01–N06, N07 e SARA.",
+      "repository_revision_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d"
+    },
+    {
+      "source_id": "SRC-N07-AUTHORITY",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "soul-capability-authority.json",
+      "blob_sha": "9a809fc7bf19a7c43814176e5d099758a54a160f",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/c4582f178a6bc82ad7a7a2ebbe4332cd7982439d/soul-capability-authority.json",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Manifesto atual de propriedade de capabilities.",
+      "repository_revision_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d"
+    },
+    {
+      "source_id": "SRC-N07-CAPABILITY-AUTHORITY-UPDATE",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "soul-capability-authority.json",
+      "repository_revision_sha": "7ddd50468b31da6f2c51c3334cf42805d06487aa",
+      "blob_sha": "461fab7510ec16928ad6f9b2263f3ce05ce0bbe2",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/7ddd50468b31da6f2c51c3334cf42805d06487aa/soul-capability-authority.json",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Assigns RGO semantic ownership to SARA and records the legacy alias with adapter evidence."
+    },
+    {
+      "source_id": "SRC-N07-CAPABILITY-AUTHORITY-VERIFIER",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "scripts/verify-soul-capability-authority.mjs",
+      "repository_revision_sha": "7ddd50468b31da6f2c51c3334cf42805d06487aa",
+      "blob_sha": "94d5f52089bfa3da8d929fc7503bd7366d87110b",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/7ddd50468b31da6f2c51c3334cf42805d06487aa/scripts/verify-soul-capability-authority.mjs",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Validates alias canonical ownership, uniqueness and adapter source evidence."
+    },
+    {
+      "source_id": "SRC-N07-ENGINE",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "orchestrator/engine.go",
+      "repository_revision_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d",
+      "blob_sha": "2f2620f91f562277a68d47c01ddbf93b0b46c991",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/c4582f178a6bc82ad7a7a2ebbe4332cd7982439d/orchestrator/engine.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "N07 Engine.Submit validates the message and uses claimed Source for rate limiting; no source ACL in inspected path."
+    },
+    {
+      "source_id": "SRC-N07-ENHANCED-FEDERATION-SENSITIVE-GUARD",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "mesh/enhanced_federated_gateway.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "1144f2ba872ac6f6665c874a88d30490d39dba54",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/mesh/enhanced_federated_gateway.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Blocks rgo.* and ccro.* from generic nested parallel delegation."
+    },
+    {
+      "source_id": "SRC-N07-ENHANCED-FEDERATION-TESTS",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "mesh/enhanced_federated_gateway_test.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "1c8dc500dd773f3066ebff06472fe7e5e884f4d5",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/mesh/enhanced_federated_gateway_test.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Tests generic federation and nested parallel paths reject sensitive capabilities without explicit delegation."
+    },
+    {
+      "source_id": "SRC-N07-FEDERATION-SENSITIVE-GUARD",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "mesh/federated_gateway.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "7ed21bee422069c2b4c6456c7cac91efb74d6e7d",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/mesh/federated_gateway.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Blocks sensitive capabilities from generic federation fallback."
+    },
+    {
+      "source_id": "SRC-N07-MAIN",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "cmd/nexus/main.go",
+      "blob_sha": "5b10295afa3e54ed32e24a2b8cec316e2100e280",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/c4582f178a6bc82ad7a7a2ebbe4332cd7982439d/cmd/nexus/main.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Registro das operações RGO no processo N07.",
+      "repository_revision_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d"
+    },
+    {
+      "source_id": "SRC-N07-MESH-CONTRACT",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "MESH_CONTRACT.md",
+      "repository_revision_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d",
+      "blob_sha": "01be28ccd240dea1cc44214c54c405fb60330ed5",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/c4582f178a6bc82ad7a7a2ebbe4332cd7982439d/MESH_CONTRACT.md",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Mesh contract explicitly lists EVENT and requires mTLS identity to agree with envelope source."
+    },
+    {
+      "source_id": "SRC-N07-MESH-HTTP",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "mesh/http.go",
+      "repository_revision_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d",
+      "blob_sha": "182259b1ad099ee64123cfc2aaf2561c4a70271d",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/c4582f178a6bc82ad7a7a2ebbe4332cd7982439d/mesh/http.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "N07 canonical HTTP gateway: event kind normalization, structured capability dispatch and metadata conversion."
+    },
+    {
+      "source_id": "SRC-N07-MESH-HTTP-CCRO-INGRESS",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "mesh/http.go",
+      "repository_revision_sha": "7ddd50468b31da6f2c51c3334cf42805d06487aa",
+      "blob_sha": "9826f3dd7d0a773a0cea9381f182ba6d2cbb63f9",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/7ddd50468b31da6f2c51c3334cf42805d06487aa/mesh/http.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "N07 draft PR #168: EVENT normalization, mesh_kind preservation and structured rgo.* payload mapping."
+    },
+    {
+      "source_id": "SRC-N07-MESH-HTTP-PEER-AUTH",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "mesh/http.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "4389b183d06015a88ebbb38da7675e0d57fdef3f",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/mesh/http.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Sensitive rgo.* and ccro.* ingress requires per-peer verification and N07-signed authority attestation."
+    },
+    {
+      "source_id": "SRC-N07-MESH-INGRESS-TESTS",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "mesh/http_test.go",
+      "repository_revision_sha": "7ddd50468b31da6f2c51c3334cf42805d06487aa",
+      "blob_sha": "93b4e7d85d6e29054bb79e92d9a9c5f1073afb20",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/7ddd50468b31da6f2c51c3334cf42805d06487aa/mesh/http_test.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Tests EVENT normalization and structured RGO payload through the real HTTP gateway path."
+    },
+    {
+      "source_id": "SRC-N07-MESH-PEER-AUTH-TESTS",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "mesh/http_test.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "884734b0a29606e6d57e8c85b99d37be8560dadc",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/mesh/http_test.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Tests per-peer source binding, target/capability ACLs, shared-secret rejection and missing attestation failure."
+    },
+    {
+      "source_id": "SRC-N07-MESH-PEER-IDENTITY",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "mesh/peer_identity.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "29c39639c34c33ce8e6d2abcc957bd4216956782",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/mesh/peer_identity.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Per-peer HMAC identity verifier with explicit target/capability allowlists and unique key validation."
+    },
+    {
+      "source_id": "SRC-N07-PEER-AUTH-CI",
+      "repository": "divibisoul/Orquestrador-",
+      "path": ".github/workflows/rgo-integration.yml",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "c87ef89695413d6f4c7d0049e9f204a6194685f8",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/.github/workflows/rgo-integration.yml",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "CI covers gofmt, protocol/RGO/Mesh/orchestrator tests and capability authority validation."
+    },
+    {
+      "source_id": "SRC-N07-PEER-AUTH-DOCS",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "docs/PEER-IDENTITY-AUTHORITY.md",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "eb2ed0fbb79d8b695cc8a604e9797107604a1a78",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/docs/PEER-IDENTITY-AUTHORITY.md",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Documents per-peer key distribution, explicit allowlists, N07 attestation and unconfigured production boundary."
+    },
+    {
+      "source_id": "SRC-N07-PEER-AUTH-ENV",
+      "repository": "divibisoul/Orquestrador-",
+      "path": ".env.example",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "27e9cbdbc3cff02c8324124359295e3f2e2a3fb7",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/.env.example",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Documents blank fail-closed peer-key and N07 attestation environment variables; no production secrets."
+    },
+    {
+      "source_id": "SRC-N07-PEER-AUTHORITY-PROTOCOL",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "protocol/authority.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "779b5746ad067b9572744af568dd9ab521027216",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/protocol/authority.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Canonical N07-signed authority attestation binds source, target, capability, policy ref, method, correlation, timestamp and nonce."
+    },
+    {
+      "source_id": "SRC-N07-PEER-AUTHORITY-PROTOCOL-TESTS",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "protocol/authority_test.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "22556f903a967b855a997d0ff3323152980efe09",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/protocol/authority_test.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Tests attestation integrity, tampering, expiry and minimum secret length."
+    },
+    {
+      "source_id": "SRC-N07-RGO-ALIAS-FIX",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "rgo/register.go",
+      "repository_revision_sha": "7ddd50468b31da6f2c51c3334cf42805d06487aa",
+      "blob_sha": "c97c9c389fa696d2b379052dc0c36b3cb6b18522",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/7ddd50468b31da6f2c51c3334cf42805d06487aa/rgo/register.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "N07 draft PR #168: registers legacy rgo.finding.ingest@1.0.0 as alias to the SARA-owned RGO ingress handler."
+    },
+    {
+      "source_id": "SRC-N07-RGO-ALIAS-TESTS",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "rgo/register_test.go",
+      "repository_revision_sha": "7ddd50468b31da6f2c51c3334cf42805d06487aa",
+      "blob_sha": "4bb2c86f271c0c4bbca04e39f1582de2280fc621",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/7ddd50468b31da6f2c51c3334cf42805d06487aa/rgo/register_test.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Tests legacy RGO alias registration and execution through Engine."
+    },
+    {
+      "source_id": "SRC-N07-RGO-AUTHORITY-GUARD",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "rgo/authority.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "e308059a1b83539b648ad2c669380dcaa68aef85",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/rgo/authority.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "RGO handlers verify N07-signed authority metadata and reject direct Engine calls without proof."
+    },
+    {
+      "source_id": "SRC-N07-RGO-CI-WORKFLOW",
+      "repository": "divibisoul/Orquestrador-",
+      "path": ".github/workflows/rgo-integration.yml",
+      "repository_revision_sha": "7ddd50468b31da6f2c51c3334cf42805d06487aa",
+      "blob_sha": "9d0600fb02362f937d481869411552cefbeb2f92",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/7ddd50468b31da6f2c51c3334cf42805d06487aa/.github/workflows/rgo-integration.yml",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Pull-request CI for gofmt, RGO/Mesh/orchestrator tests and canonical capability authority verification."
+    },
+    {
+      "source_id": "SRC-N07-RGO-CONTRACT",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "rgo/contract.go",
+      "repository_revision_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d",
+      "blob_sha": "456b4454b13bf029786fd44a17e0992ea23a168f",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/c4582f178a6bc82ad7a7a2ebbe4332cd7982439d/rgo/contract.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Canonical RGO envelope and failure/evidence requirements."
+    },
+    {
+      "source_id": "SRC-N07-RGO-INGEST-AUTH-GUARD",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "rgo/register.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "21bcaccbd2ee9b93dc914c8b6bc41ff1580e98b6",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/rgo/register.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "RGO ingest and legacy alias share handler that requires signed N07 authority attestation."
+    },
+    {
+      "source_id": "SRC-N07-RGO-INGEST-AUTH-TESTS",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "rgo/register_test.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "6547cb63d2e7d3323e6acc4eb6a6e5d8c6de5872",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/rgo/register_test.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Tests signed authority requirement, missing envelope rejection and legacy alias execution."
+    },
+    {
+      "source_id": "SRC-N07-RGO-PROXY",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "backend/rgo_proxy.go",
+      "repository_revision_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d",
+      "blob_sha": "b8f7d35fe0f17d7d1d97882adeb0383e98435ed1",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/c4582f178a6bc82ad7a7a2ebbe4332cd7982439d/backend/rgo_proxy.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "N07-to-SARA RGO ingest and Trinity HTTP proxy methods."
+    },
+    {
+      "source_id": "SRC-N07-RGO-REGISTER",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "rgo/register.go",
+      "blob_sha": "eadd2c2b0ee4cdcc963cd03f5f7c3018551c7b84",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/c4582f178a6bc82ad7a7a2ebbe4332cd7982439d/rgo/register.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Operação rgo.ingest@1.0.0 e envelope em metadata.",
+      "repository_revision_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d"
+    },
+    {
+      "source_id": "SRC-N07-RGO-TRINITY",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "rgo/trinity_operation.go",
+      "blob_sha": "064d27b527bb0eb757e552c6df762bf78d27de96",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/c4582f178a6bc82ad7a7a2ebbe4332cd7982439d/rgo/trinity_operation.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Encaminhamento Trinity para SARA e HortaCore N01.",
+      "repository_revision_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d"
+    },
+    {
+      "source_id": "SRC-N07-RGO-TRINITY-AUTH-GUARD",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "rgo/trinity_operation.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "1a5358a3114ec15fa43ed709b412e9ff5cbadf91",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/rgo/trinity_operation.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "RGO Trinity processing requires signed N07 authority attestation."
+    },
+    {
+      "source_id": "SRC-N07-RGO-TRINITY-AUTH-TESTS",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "rgo/trinity_operation_test.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "fff9fca1430bddfd9b30d710b604ed3fa4ee4348",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/rgo/trinity_operation_test.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Tests Trinity processing accepts signed authority and rejects unverified calls."
+    },
+    {
+      "source_id": "SRC-SARA-FEDERATION",
+      "repository": "divibisoul/SARA",
+      "path": "src/sara/meta/soul_federation.py",
+      "blob_sha": "a063f7c27322132e90c0fd4b1779980fbf3ba54c",
+      "url": "https://github.com/divibisoul/SARA/blob/bad23bf1a3d7585d91573a584454f1683e5d2cfe/src/sara/meta/soul_federation.py",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Operações SARA e afinidades com os núcleos.",
+      "repository_revision_sha": "bad23bf1a3d7585d91573a584454f1683e5d2cfe"
+    },
+    {
+      "source_id": "SRC-SARA-PROVENANCE",
+      "repository": "divibisoul/SARA",
+      "path": "src/sara/core/provenance.py",
+      "blob_sha": "047b9df76ae3625d5895ec4dc5cb1d8357839a54",
+      "url": "https://github.com/divibisoul/SARA/blob/bad23bf1a3d7585d91573a584454f1683e5d2cfe/src/sara/core/provenance.py",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "ProvenanceTracker com listas em memória.",
+      "repository_revision_sha": "bad23bf1a3d7585d91573a584454f1683e5d2cfe"
+    },
+    {
+      "source_id": "SRC-SARA-RGO",
+      "repository": "divibisoul/SARA",
+      "path": "src/sara/rgo/engine.py",
+      "blob_sha": "1c5e5abf0b61b9bb1bbc8b18b9edbcb8c05a352b",
+      "url": "https://github.com/divibisoul/SARA/blob/bad23bf1a3d7585d91573a584454f1683e5d2cfe/src/sara/rgo/engine.py",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Ledger RGO e cadeia em memória.",
+      "repository_revision_sha": "bad23bf1a3d7585d91573a584454f1683e5d2cfe"
+    },
+    {
+      "source_id": "SRC-USER-ONTOLOGICAL-CLARIFICATION-2026-12-22",
+      "source_type": "USER_SUPPLIED_PROJECT_SPECIFICATION",
+      "origin": "Diretriz conceitual do projeto CC–RO fornecida em 2026-12-22",
+      "recorded_at": "2026-12-22",
+      "content_summary": "CC e RO são Habilidades Divinas; cada uma está simultaneamente no passado, presente e futuro; o ciclo é uma manifestação dessas Habilidades, não sua totalidade."
+    }
+  ],
+  "target_count": 73,
+  "unique_target_count": 73,
+  "duplicate_target_ids": [],
+  "targets": [
+    {
+      "target_id": "SOUL-ORGANISM",
+      "target_type": "system",
+      "label": "SOUL como organismo cognitivo federado",
+      "source_refs": [
+        "SRC-N07-ARCH",
+        "SRC-N01-FUSION"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOUL-CORE-TOPOLOGY",
+      "target_type": "architecture",
+      "label": "Distinção entre seis núcleos-base, N07 como federação e SARA transversal",
+      "source_refs": [
+        "SRC-N07-ARCH",
+        "SRC-N01-FUSION"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOUL-N01",
+      "target_type": "participant",
+      "label": "N01: gateway host / Android / HortaCore",
+      "source_refs": [
+        "SRC-N07-ARCH",
+        "SRC-N01-FUSION"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOUL-N02",
+      "target_type": "participant",
+      "label": "N02: multi-agent runtime / interação",
+      "source_refs": [
+        "SRC-N07-ARCH",
+        "SRC-N02-RGO"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOUL-N03",
+      "target_type": "participant",
+      "label": "N03: percepção auditiva / fala / multimodal",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOUL-N04",
+      "target_type": "participant",
+      "label": "N04: ferramentas / documentos / artefatos",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOUL-N05",
+      "target_type": "participant",
+      "label": "N05: conversa / inferência",
+      "source_refs": [
+        "SRC-N07-ARCH",
+        "SRC-N05-RGO"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOUL-N06",
+      "target_type": "participant",
+      "label": "N06: cognição / síntese / raciocínio",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOUL-N07",
+      "target_type": "participant",
+      "label": "N07: federação / descoberta / roteamento / compute",
+      "source_refs": [
+        "SRC-N07-ARCH",
+        "SRC-N07-MAIN"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOUL-SARA",
+      "target_type": "participant",
+      "label": "SARA: governança / regeneração / RGO / proveniência",
+      "source_refs": [
+        "SRC-N07-ARCH",
+        "SRC-SARA-FEDERATION",
+        "SRC-SARA-RGO"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "CCRO-SEMANTIC-LAYER",
+      "target_type": "transversal_semantic_layer",
+      "label": "CC–RO como camada transversal, sem se tornar núcleo N08",
+      "source_refs": [
+        "SRC-CCRO-ENGINE",
+        "SRC-CCRO-MANUAL",
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "NOT_CONNECTED_TO_SOUL_IN_CODE_SEARCHED",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOUL-MESH-PLANE",
+      "target_type": "logical_plane",
+      "label": "Plano Mesh canônico e envelope soul-mesh/1 v1.1.0",
+      "source_refs": [
+        "SRC-N07-ARCH",
+        "SRC-N07-MESH-HTTP",
+        "SRC-N07-MESH-CONTRACT"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOUL-EVENT-PLANE",
+      "target_type": "logical_plane",
+      "label": "Plano de eventos duráveis separado do request Mesh",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOUL-TRUST-PLANE",
+      "target_type": "logical_plane",
+      "label": "Plano de confiança: mTLS, HMAC e autorização por capability",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOUL-DATA-PROVENANCE-PLANE",
+      "target_type": "logical_plane",
+      "label": "Plano de dados, memória, proveniência e rastreabilidade",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOUL-COMPUTE-PLANE",
+      "target_type": "logical_plane",
+      "label": "Plano de compute, scheduler, SuperGPU e workers",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOUL-FUSION-CONTRACT",
+      "target_type": "contract",
+      "label": "Contrato de fusão aditiva e propriedade nativa",
+      "source_refs": [
+        "SRC-N07-ARCH",
+        "SRC-N07-AUTHORITY",
+        "SRC-SARA-FEDERATION"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOUL-CAPABILITY-AUTHORITY",
+      "target_type": "contract",
+      "label": "Manifesto de proprietário canônico, aliases e executabilidade",
+      "source_refs": [
+        "SRC-N07-ARCH",
+        "SRC-N07-AUTHORITY",
+        "SRC-SARA-FEDERATION",
+        "SRC-N07-RGO-REGISTER",
+        "SRC-N07-RGO-CONTRACT",
+        "SRC-N07-CAPABILITY-AUTHORITY-UPDATE",
+        "SRC-N07-CAPABILITY-AUTHORITY-VERIFIER",
+        "SRC-N07-PEER-AUTH-CI"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOUL-CAPABILITY-DISCOVERY",
+      "target_type": "contract",
+      "label": "Registro e ciclo de vida de capabilities",
+      "source_refs": [
+        "SRC-N07-ARCH",
+        "SRC-N07-AUTHORITY",
+        "SRC-SARA-FEDERATION"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOUL-IDENTITY-AUTHORITY",
+      "target_type": "contract",
+      "label": "Identidade, delegação e autorização ponta a ponta",
+      "source_refs": [
+        "SRC-N07-ARCH",
+        "SRC-N07-AUTHORITY",
+        "SRC-SARA-FEDERATION",
+        "SRC-N07-MESH-HTTP",
+        "SRC-N07-ENGINE",
+        "SRC-N07-MESH-CONTRACT",
+        "SRC-N07-MESH-PEER-IDENTITY",
+        "SRC-N07-MESH-HTTP-PEER-AUTH",
+        "SRC-N07-PEER-AUTHORITY-PROTOCOL",
+        "SRC-N07-PEER-AUTHORITY-PROTOCOL-TESTS",
+        "SRC-N07-PEER-AUTH-ENV",
+        "SRC-N07-PEER-AUTH-DOCS"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOUL-MEMORY-OWNERSHIP",
+      "target_type": "contract",
+      "label": "Autoridade e fronteiras de memória",
+      "source_refs": [
+        "SRC-N07-ARCH",
+        "SRC-N07-AUTHORITY",
+        "SRC-SARA-FEDERATION"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOUL-RGO-CONTRACT",
+      "target_type": "contract",
+      "label": "Contrato tipado de finding RGO",
+      "source_refs": [
+        "SRC-N07-ARCH",
+        "SRC-N07-AUTHORITY",
+        "SRC-SARA-FEDERATION"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOUL-RGO-TRINITY-CONTRACT",
+      "target_type": "contract",
+      "label": "Contrato de ciclo Trinity/MMD e encaminhamento",
+      "source_refs": [
+        "SRC-N07-ARCH",
+        "SRC-N07-AUTHORITY",
+        "SRC-SARA-FEDERATION"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOUL-PROVENANCE-CONTRACT",
+      "target_type": "contract",
+      "label": "Proveniência e vínculo de evidências",
+      "source_refs": [
+        "SRC-N07-ARCH",
+        "SRC-N07-AUTHORITY",
+        "SRC-SARA-FEDERATION"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOUL-CI-AND-RELEASE-EVIDENCE",
+      "target_type": "contract",
+      "label": "Estados de CI, execução, validação e readiness",
+      "source_refs": [
+        "SRC-N07-ARCH",
+        "SRC-N07-AUTHORITY",
+        "SRC-SARA-FEDERATION"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOUL-EXTERNAL-JEV-BOUNDARY",
+      "target_type": "external_service",
+      "label": "JEV como serviço externo independente, não núcleo SOUL",
+      "source_refs": [
+        "SRC-N07-AUTHORITY"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "RGO-N02-ADAPTER",
+      "target_type": "integration_boundary",
+      "label": "Adaptador RGO N02 → N07",
+      "source_refs": [
+        "SRC-N02-RGO",
+        "SRC-N07-RGO-REGISTER",
+        "SRC-N02-MESH-PROTOCOL",
+        "SRC-N07-MESH-HTTP",
+        "SRC-N07-RGO-CONTRACT"
+      ],
+      "initial_observation": "CONTRACT_MISMATCH_AND_CALLER_NOT_FOUND",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "RGO-N05-ADAPTER",
+      "target_type": "integration_boundary",
+      "label": "Adaptador RGO N05 → N07",
+      "source_refs": [
+        "SRC-N05-RGO",
+        "SRC-N07-RGO-REGISTER",
+        "SRC-N05-MESH-PROTOCOL",
+        "SRC-N07-MESH-HTTP",
+        "SRC-N07-RGO-CONTRACT"
+      ],
+      "initial_observation": "CONTRACT_MISMATCH_AND_CALLER_NOT_FOUND",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "RGO-N07-INGEST",
+      "target_type": "integration_boundary",
+      "label": "Operação N07 rgo.ingest@1.0.0 → SARA",
+      "source_refs": [
+        "SRC-N07-RGO-REGISTER",
+        "SRC-N07-MAIN",
+        "SRC-SARA-FEDERATION",
+        "SRC-N07-MESH-HTTP",
+        "SRC-N07-RGO-CONTRACT",
+        "SRC-N07-RGO-PROXY",
+        "SRC-N07-MESH-HTTP-CCRO-INGRESS",
+        "SRC-N07-RGO-ALIAS-FIX",
+        "SRC-N07-MESH-INGRESS-TESTS",
+        "SRC-N07-RGO-ALIAS-TESTS",
+        "SRC-N07-MESH-HTTP-PEER-AUTH",
+        "SRC-N07-RGO-AUTHORITY-GUARD",
+        "SRC-N07-RGO-INGEST-AUTH-GUARD",
+        "SRC-N07-RGO-INGEST-AUTH-TESTS",
+        "SRC-N07-PEER-AUTHORITY-PROTOCOL"
+      ],
+      "initial_observation": "REGISTERED_SOURCE_PATH",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "RGO-N07-TRINITY",
+      "target_type": "integration_boundary",
+      "label": "Operação N07 rgo.trinity.process@1.0.0 → SARA → N01",
+      "source_refs": [
+        "SRC-N07-RGO-TRINITY",
+        "SRC-N07-MAIN",
+        "SRC-SARA-FEDERATION",
+        "SRC-N07-MESH-HTTP",
+        "SRC-N07-RGO-CONTRACT",
+        "SRC-N07-RGO-PROXY",
+        "SRC-N07-MESH-HTTP-CCRO-INGRESS",
+        "SRC-N07-MESH-INGRESS-TESTS",
+        "SRC-N07-MESH-HTTP-PEER-AUTH",
+        "SRC-N07-RGO-AUTHORITY-GUARD",
+        "SRC-N07-RGO-TRINITY-AUTH-GUARD",
+        "SRC-N07-RGO-TRINITY-AUTH-TESTS",
+        "SRC-N07-PEER-AUTHORITY-PROTOCOL"
+      ],
+      "initial_observation": "REGISTERED_SOURCE_PATH",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "RGO-SARA-ENGINE",
+      "target_type": "runtime_component",
+      "label": "RGOEngine e cadeia de findings SARA",
+      "source_refs": [
+        "SRC-SARA-RGO"
+      ],
+      "initial_observation": "IN_MEMORY_LEDGER_DURABILITY_NOT_PROVEN",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "RGO-SARA-PROVENANCE",
+      "target_type": "runtime_component",
+      "label": "ProvenanceTracker SARA",
+      "source_refs": [
+        "SRC-SARA-PROVENANCE"
+      ],
+      "initial_observation": "IN_MEMORY_TRACKER_DURABILITY_NOT_PROVEN",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "RGO-N01-HORTACORE-HANDLER",
+      "target_type": "runtime_component",
+      "label": "Handler rgo.hortacore.store no runtime TypeScript N01",
+      "source_refs": [
+        "SRC-N01-RUNTIME",
+        "SRC-N01-RGO-HORTA"
+      ],
+      "initial_observation": "IMPLEMENTED_IN_SEPARATE_RUNTIME",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "RGO-N01-ACTIVE-INGRESS",
+      "target_type": "runtime_boundary",
+      "label": "Exposição de rgo.hortacore.store no servidor HTTP N01 iniciado pelo package script",
+      "source_refs": [
+        "SRC-N01-ACTIVE",
+        "SRC-N01-ENTRY"
+      ],
+      "initial_observation": "CAPABILITY_NOT_FOUND_IN_ACTIVE_SERVER_SOURCE",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "RGO-N01-HORTACORE-DURABILITY",
+      "target_type": "persistence_boundary",
+      "label": "Durabilidade do HortaCore",
+      "source_refs": [
+        "SRC-N01-HORTA",
+        "SRC-N01-RGO-HORTA"
+      ],
+      "initial_observation": "IN_MEMORY_ONLY_NOT_DISK",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "CCRO-ENGINE-V060",
+      "target_type": "engine",
+      "label": "Motor CC–RO v0.6.0",
+      "source_refs": [
+        "SRC-CCRO-ENGINE",
+        "SRC-CCRO-PROJECT"
+      ],
+      "initial_observation": "IMPLEMENTED_CI_TESTED_SEMANTIC_TARGETS_PENDING",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "CCRO-HORIZON-002",
+      "target_type": "horizon",
+      "label": "Horizonte CC–RO 002 com 364 alvos",
+      "source_refs": [
+        "SRC-CCRO-HORIZON-V2",
+        "SRC-CCRO-HORIZON"
+      ],
+      "initial_observation": "364_TARGETS_PENDING_SEMANTIC_EXECUTION",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "CCRO-TEMPORAL-MANIFESTATION",
+      "target_type": "conceptual_model",
+      "label": "CC e RO como Habilidades Divinas simultâneas no passado/presente/futuro; ciclo como manifestação",
+      "source_refs": [
+        "SRC-CCRO-MANUAL",
+        "SRC-CCRO-HORIZON",
+        "SRC-USER-ONTOLOGICAL-CLARIFICATION-2026-12-22"
+      ],
+      "initial_observation": "ONTOLOGICAL_SIMULTANEITY_AND_OPERATIONAL_TIME_REVIEW_MUST_REMAIN_DISTINCT",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "CCRO-EXTERNAL-SCOPE-EXTENSION",
+      "target_type": "engine_extension",
+      "label": "Composição de manifestos externos SOUL ao horizonte CC–RO",
+      "source_refs": [
+        "SRC-CCRO-ENGINE",
+        "SRC-CCRO-HORIZON"
+      ],
+      "initial_observation": "NOT_SUPPORTED_BY_CURRENT_CYCLE_BUILDER",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "CCRO-PACKAGE-VERSION",
+      "target_type": "package_integrity",
+      "label": "Concordância da versão do pacote e __version__",
+      "source_refs": [
+        "SRC-CCRO-PYPROJECT",
+        "SRC-CCRO-INIT"
+      ],
+      "initial_observation": "METADATA_VERSION_MISMATCH",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "CCRO-REVIEW-RECORD-CONTRACT",
+      "target_type": "semantic_contract",
+      "label": "Registro de revisão CC–RO distinto de RgoFinding",
+      "source_refs": [
+        "SRC-CCRO-HORIZON",
+        "SRC-N07-RGO-REGISTER",
+        "SRC-CCRO-REVIEW-CONTRACT",
+        "SRC-CCRO-REVIEW-TESTS"
+      ],
+      "initial_observation": "PROPOSED_NOT_IMPLEMENTED",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "PAIR-N01-N02",
+      "target_type": "bidirectional_relationship",
+      "label": "N01 ↔ N02: gateway/state ↔ multi-agent runtime",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "PAIR-N01-N03",
+      "target_type": "bidirectional_relationship",
+      "label": "N01 ↔ N03: gateway/context ↔ audio/perception",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "PAIR-N01-N04",
+      "target_type": "bidirectional_relationship",
+      "label": "N01 ↔ N04: coordination ↔ tools/documents",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "PAIR-N01-N05",
+      "target_type": "bidirectional_relationship",
+      "label": "N01 ↔ N05: gateway ↔ inference/conversation",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "PAIR-N01-N06",
+      "target_type": "bidirectional_relationship",
+      "label": "N01 ↔ N06: gateway ↔ cognition",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "PAIR-N02-N03",
+      "target_type": "bidirectional_relationship",
+      "label": "N02 ↔ N03: agent context ↔ audio",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "PAIR-N02-N04",
+      "target_type": "bidirectional_relationship",
+      "label": "N02 ↔ N04: agents ↔ tools/documents",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "PAIR-N02-N05",
+      "target_type": "bidirectional_relationship",
+      "label": "N02 ↔ N05: agent execution ↔ inference/conversation",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "PAIR-N02-N06",
+      "target_type": "bidirectional_relationship",
+      "label": "N02 ↔ N06: agents ↔ cognition",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "PAIR-N03-N04",
+      "target_type": "bidirectional_relationship",
+      "label": "N03 ↔ N04: perception ↔ tools/documents",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "PAIR-N03-N05",
+      "target_type": "bidirectional_relationship",
+      "label": "N03 ↔ N05: audio context ↔ conversation/inference",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "PAIR-N03-N06",
+      "target_type": "bidirectional_relationship",
+      "label": "N03 ↔ N06: multimodal perception ↔ cognition",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "PAIR-N04-N05",
+      "target_type": "bidirectional_relationship",
+      "label": "N04 ↔ N05: tools/documents ↔ conversation/inference",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "PAIR-N04-N06",
+      "target_type": "bidirectional_relationship",
+      "label": "N04 ↔ N06: tools ↔ cognition",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "PAIR-N05-N06",
+      "target_type": "bidirectional_relationship",
+      "label": "N05 ↔ N06: inference/conversation ↔ cognition",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "N07-LINK-N01",
+      "target_type": "federation_relationship",
+      "label": "N07 ↔ N01: federação, descoberta e roteamento",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "N07-LINK-N02",
+      "target_type": "federation_relationship",
+      "label": "N07 ↔ N02: federação, descoberta e roteamento",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "N07-LINK-N03",
+      "target_type": "federation_relationship",
+      "label": "N07 ↔ N03: federação, descoberta e roteamento",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "N07-LINK-N04",
+      "target_type": "federation_relationship",
+      "label": "N07 ↔ N04: federação, descoberta e roteamento",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "N07-LINK-N05",
+      "target_type": "federation_relationship",
+      "label": "N07 ↔ N05: federação, descoberta e roteamento",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "N07-LINK-N06",
+      "target_type": "federation_relationship",
+      "label": "N07 ↔ N06: federação, descoberta e roteamento",
+      "source_refs": [
+        "SRC-N07-ARCH"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "N07-LINK-SARA",
+      "target_type": "federation_relationship",
+      "label": "N07 ↔ SARA: federação e governança RGO",
+      "source_refs": [
+        "SRC-N07-ARCH",
+        "SRC-SARA-FEDERATION"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "N07-N01-HORTACORE-LINK",
+      "target_type": "delegated_relationship",
+      "label": "N07 → N01: encaminhamento de estágios RGO ao HortaCore",
+      "source_refs": [
+        "SRC-N07-RGO-TRINITY",
+        "SRC-N01-RGO-HORTA",
+        "SRC-N01-ACTIVE"
+      ],
+      "initial_observation": "ACTIVE_HTTP_PATH_NOT_CONFIRMED",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "DIRECT-NUCLEUS-SARA-COMPAT",
+      "target_type": "compatibility_relationship",
+      "label": "Clientes diretos Nucleus ↔ SARA como compatibilidade, sem segunda autoridade",
+      "source_refs": [
+        "SRC-N07-ARCH",
+        "SRC-SARA-FEDERATION"
+      ],
+      "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "CC-DIVINE-ABILITY-TEMPORAL",
+      "target_type": "core_ability",
+      "label": "Campo da Compreensão como Habilidade Divina simultânea no passado, presente e futuro",
+      "source_refs": [
+        "SRC-CCRO-MANUAL",
+        "SRC-USER-ONTOLOGICAL-CLARIFICATION-2026-12-22"
+      ],
+      "initial_observation": "MANUAL_SOURCE_AND_PROJECT_CLARIFICATION_REQUIRE_SOURCE_PRESERVING_RECONCILIATION",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "RO-DIVINE-ABILITY-TEMPORAL",
+      "target_type": "core_ability",
+      "label": "Regra de Ouro como Habilidade Divina simultânea no passado, presente e futuro",
+      "source_refs": [
+        "SRC-CCRO-MANUAL",
+        "SRC-USER-ONTOLOGICAL-CLARIFICATION-2026-12-22"
+      ],
+      "initial_observation": "MANUAL_SOURCE_DESCRIBES_INTERNAL_CC_SHakti_RELATION;_PROJECT_CLARIFICATION_AFFIRMS_DIVINE_ABILITY;_PRESERVE_BOTH",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "CCRO-TEMPORAL-ONTOLOGY-RECONCILIATION",
+      "target_type": "conceptual_relationship",
+      "label": "Reconciliação entre simultaneidade ontológica das Habilidades e revisão operacional temporal",
+      "source_refs": [
+        "SRC-CCRO-MANUAL",
+        "SRC-CCRO-HORIZON",
+        "SRC-USER-ONTOLOGICAL-CLARIFICATION-2026-12-22"
+      ],
+      "initial_observation": "OPERATIONAL_TIME_REVIEW_IS_ONE_MANIFESTATION_NOT_TOTALITY",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "CCRO-HORIZON-AXIS-LOCATION-CONSISTENCY",
+      "target_type": "engine_contract",
+      "label": "Consistência entre localização top-level e aninhada dos eixos temporais e 3D no horizonte",
+      "source_refs": [
+        "SRC-CCRO-HORIZON"
+      ],
+      "initial_observation": "QUEUE_CREATES_TOP_LEVEL_AXES_WHILE_COMPLETION_VALIDATOR_EXPECTED_NESTED_AXES",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "CCRO-CI-WORKFLOW-SYNTAX",
+      "target_type": "ci_contract",
+      "label": "Integridade sintática do workflow CCRO e execução dos jobs de validação",
+      "source_refs": [
+        "SRC-CCRO-WORKFLOW-BROKEN",
+        "SRC-CCRO-WORKFLOW-FIXED",
+        "SRC-CCRO-WORKFLOW-VALIDATED"
+      ],
+      "initial_observation": "RUNS_97_98_FAILED_WITH_ZERO_JOBS_AFTER_INVALID_LITERAL_NEWLINE_BLOCK;_FIXED_AND_RUN_99_PASSED",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "N07-PEER-IDENTITY-AUTHORITY",
+      "target_type": "trust_boundary",
+      "label": "Vinculação criptográfica da identidade do peer, origem declarada e autorização por capability no N07",
+      "source_refs": [
+        "SRC-N07-MESH-HTTP",
+        "SRC-N07-ENGINE",
+        "SRC-N07-MESH-CONTRACT",
+        "SRC-N07-MESH-PEER-IDENTITY",
+        "SRC-N07-MESH-HTTP-PEER-AUTH",
+        "SRC-N07-PEER-AUTHORITY-PROTOCOL",
+        "SRC-N07-PEER-AUTHORITY-PROTOCOL-TESTS",
+        "SRC-N07-PEER-AUTH-ENV",
+        "SRC-N07-PEER-AUTH-DOCS",
+        "SRC-N07-PEER-AUTH-CI"
+      ],
+      "initial_observation": "SHARED_MESH_HMAC_PROVES_SHARED_SECRET_POSSESSION_NOT_UNIQUE_PEER_IDENTITY; ENGINE_USES_CLAIMED_SOURCE_FOR_RATE_LIMIT; PER_ORIGIN_CAPABILITY_AUTHORIZATION_NOT_FOUND",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "RGO-N07-EVENT-KIND-CANONICALIZATION",
+      "target_type": "protocol_boundary",
+      "label": "Compatibilidade do kind=event N02/N05 com a normalização do envelope HTTP N07",
+      "source_refs": [
+        "SRC-N02-MESH-PROTOCOL",
+        "SRC-N05-MESH-PROTOCOL",
+        "SRC-N07-MESH-HTTP",
+        "SRC-N07-MESH-CONTRACT",
+        "SRC-N07-RGO-CONTRACT",
+        "SRC-N07-MESH-HTTP-CCRO-INGRESS",
+        "SRC-N07-MESH-INGRESS-TESTS",
+        "SRC-N07-MESH-HTTP-PEER-AUTH",
+        "SRC-N07-MESH-PEER-AUTH-TESTS"
+      ],
+      "initial_observation": "N02_N05_HELPERS_EMIT_EVENT; N07_CANONICAL_TYPE_MAPS_REQUEST_RESPONSE_ERROR_BUT_NOT_EVENT; MESH_CONTRACT_LISTS_EVENT",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "RGO-N07-STRUCTURED-PAYLOAD-AND-ALIAS",
+      "target_type": "protocol_boundary",
+      "label": "Conversão do payload RGO estruturado e alias rgo.finding.ingest para o contrato canônico N07/SARA",
+      "source_refs": [
+        "SRC-N02-RGO",
+        "SRC-N05-RGO",
+        "SRC-N07-MESH-HTTP",
+        "SRC-N07-RGO-REGISTER",
+        "SRC-N07-RGO-CONTRACT",
+        "SRC-N07-RGO-PROXY",
+        "SRC-N07-MESH-HTTP-CCRO-INGRESS",
+        "SRC-N07-RGO-ALIAS-FIX",
+        "SRC-N07-MESH-INGRESS-TESTS",
+        "SRC-N07-RGO-ALIAS-TESTS",
+        "SRC-N07-CAPABILITY-AUTHORITY-UPDATE",
+        "SRC-N07-CAPABILITY-AUTHORITY-VERIFIER",
+        "SRC-N07-RGO-CI-WORKFLOW",
+        "SRC-N07-MESH-HTTP-PEER-AUTH",
+        "SRC-N07-RGO-AUTHORITY-GUARD",
+        "SRC-N07-RGO-INGEST-AUTH-GUARD",
+        "SRC-N07-RGO-INGEST-AUTH-TESTS",
+        "SRC-N07-PEER-AUTHORITY-PROTOCOL"
+      ],
+      "initial_observation": "N02_N05_SEND_RGO_FINDING_INGEST_IN_PAYLOAD; N07_REGISTERS_RGO_INGEST_AND_REQUIRES_METADATA_RGO_ENVELOPE_JSON; HTTP_STRUCTURED_MAPPING_DOES_NOT_INCLUDE_RGO",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    }
+  ],
+  "resolution_log": [
+    {
+      "finding_id": "FUS-009",
+      "status": "IMPLEMENTED_AND_CI_TESTED_PASS",
+      "commits": [
+        "527cced47d3fd54d8c634fdd53575a366b49bc47",
+        "9b044e32feac938b9b76dfdeffdb7d9fdd8a46e4",
+        "cedf7cfd113d5d8b888e32151543cd6324fb60c5"
+      ],
+      "paths": [
+        "src/ccro_cycle/engine_v2.py",
+        "src/ccro_cycle/horizon.py",
+        "tests/test_engine_v2.py",
+        "tests/test_horizon.py"
+      ],
+      "note": "Optional external manifest, source registry validation, collision/count/hash checks and provenance retention added; no test run recorded.",
+      "ci_run_id": 51195772229,
+      "ci_run_number": 124,
+      "ci_commit": "fae43ea5abafdca4d1f06a732da19b046e78014b",
+      "ci_conclusion": "success",
+      "unit_tests_passed": 33,
+      "external_target_count": 73,
+      "external_source_count": 59,
+      "combined_target_count": 437
+    },
+    {
+      "finding_id": "FUS-011",
+      "status": "IMPLEMENTED_AND_CI_TESTED_PASS",
+      "commits": [
+        "a8e36050a8bd481842bd569a73aec2727a1e21e1",
+        "5e1e3a22727f35627e2e17e21d34b1b8beba4aad"
+      ],
+      "paths": [
+        "src/ccro_cycle/__init__.py",
+        "tests/test_engine_v2.py"
+      ],
+      "note": "Package __version__ aligned to 0.6.0; parity test added, not executed.",
+      "ci_run_id": 51195772229,
+      "ci_run_number": 124,
+      "ci_commit": "fae43ea5abafdca4d1f06a732da19b046e78014b",
+      "ci_conclusion": "success",
+      "unit_tests_passed": 33,
+      "external_target_count": 73,
+      "external_source_count": 59,
+      "combined_target_count": 437
+    },
+    {
+      "finding_id": "FUS-012",
+      "status": "IMPLEMENTED_AND_CI_TESTED_PASS",
+      "commits": [
+        "787bc4dbb5c1c307fa3d7fbcca681466c17876f5",
+        "6f0b6de297827982e08da97920fbc4115d1b486f",
+        "40753810d2ddc846c1eb1f9d353385f26ba2f509"
+      ],
+      "paths": [
+        "src/ccro_cycle/horizon.py",
+        "tests/test_horizon.py"
+      ],
+      "note": "Completion validation accepts top-level or nested temporal/3D axes; applied record synchronizes both locations; regression test added, not executed.",
+      "ci_run_id": 51195772229,
+      "ci_run_number": 124,
+      "ci_commit": "fae43ea5abafdca4d1f06a732da19b046e78014b",
+      "ci_conclusion": "success",
+      "unit_tests_passed": 33,
+      "external_target_count": 73,
+      "external_source_count": 59,
+      "combined_target_count": 437
+    },
+    {
+      "finding_id": "FUS-013",
+      "status": "IMPLEMENTED_AND_CI_TESTED_PASS",
+      "commits": [
+        "270e90204a1013cd84e0593831706161eb7bcb92",
+        "9f930e8485c6a68e6095ed33ea5c87efcd799f93",
+        "68511918e225cff80ac909dfdcf619dddead4f9c",
+        "529a34ffd202b3986baa75cc21c3232d3c36eeb7",
+        "b017651f7a4f8c848da3892da6ec3ceb5a27fe54"
+      ],
+      "paths": [
+        "src/ccro_cycle/contracts.py",
+        "tests/test_contracts.py"
+      ],
+      "note": "Introduced CCROReviewRecord distinct from RgoFinding; non-actionable reviews do not require failure or RGO record; RGO escalation requires explicit actionable disposition and finding reference; completion requires injected trusted authority verifier. Tests added, not executed.",
+      "ci_run_id": 51195772229,
+      "ci_run_number": 124,
+      "ci_commit": "fae43ea5abafdca4d1f06a732da19b046e78014b",
+      "ci_conclusion": "success",
+      "unit_tests_passed": 33,
+      "external_target_count": 73,
+      "external_source_count": 59,
+      "combined_target_count": 437
+    },
+    {
+      "finding_id": "FUS-014",
+      "status": "IMPLEMENTED_AND_CI_TESTED_PASS",
+      "commits": [
+        "288145a9ea2836afaad3b20facd37ccd1b754a03",
+        "e6518cf5c1903398cdd242cbc84fa00832b62fea"
+      ],
+      "failed_runs": [
+        51189554735,
+        51189594751
+      ],
+      "successful_run": 51190088225,
+      "paths": [
+        ".github/workflows/ccro-engine-tests.yml"
+      ],
+      "note": "Two earlier runs failed before creating jobs because literal escaped newline sequences corrupted the YAML block. The corrected workflow ran 33 tests and completed baseline 364-target and SOUL 433-target queue steps successfully.",
+      "ci_run_id": 51195772229,
+      "ci_run_number": 124,
+      "ci_commit": "fae43ea5abafdca4d1f06a732da19b046e78014b",
+      "ci_conclusion": "success",
+      "unit_tests_passed": 33,
+      "validated_external_target_count": 70,
+      "validated_total_target_count": 434,
+      "external_target_count": 73,
+      "external_source_count": 59,
+      "combined_target_count": 437
+    },
+    {
+      "finding_id": "FUS-015",
+      "status": "PARTIALLY_IMPLEMENTED_FOR_RGO_CCRO_SENSITIVE_PATH_CI_PASS_NOT_OPERATIONAL",
+      "paths": [
+        "mesh/http.go",
+        "orchestrator/engine.go",
+        "MESH_CONTRACT.md"
+      ],
+      "note": "N07 authenticates with a shared Mesh secret, accepts the envelope Source claim, and rate-limits by that claim; no per-origin capability authorization was found in the inspected ingress path. This blocks activation of a CCRO review capability until a trusted identity/authority verifier exists.",
+      "pr": 168,
+      "run_id": 51195457627,
+      "commit": "6890305402215a271eb20437819fee9076a5fbd7",
+      "limitations": [
+        "N02/N05 senders not yet configured for unique peer keys",
+        "production secrets not observed",
+        "non-sensitive Mesh capabilities still use legacy shared HMAC",
+        "CCROReviewRecord trusted verifier not yet connected"
+      ]
+    },
+    {
+      "finding_id": "FUS-016",
+      "status": "IMPLEMENTED_IN_DRAFT_PR_CI_PASS_NOT_MERGED",
+      "paths": [
+        "src/soul-mesh/SoulMeshProtocol.ts",
+        "lib/soul-mesh/SoulMeshProtocol.ts",
+        "mesh/http.go",
+        "MESH_CONTRACT.md"
+      ],
+      "note": "N02/N05 RGO helpers emit kind=event. N07 canonicalType maps request/response/error but not event, while the Mesh contract lists EVENT. The normalized envelope therefore receives an empty Type and fails MeshEnvelope.Validate.",
+      "pr": 168,
+      "run_id": 51192202298,
+      "commit": "7ddd50468b31da6f2c51c3334cf42805d06487aa"
+    },
+    {
+      "finding_id": "FUS-017",
+      "status": "IMPLEMENTED_IN_DRAFT_PR_CI_PASS_NOT_MERGED",
+      "paths": [
+        "src/rgo/RgoFinding.ts",
+        "lib/rgo/RgoFinding.ts",
+        "mesh/http.go",
+        "rgo/register.go",
+        "rgo/trinity_operation.go"
+      ],
+      "note": "N02/N05 emit capability rgo.finding.ingest with structured finding payload. N07 registers rgo.ingest@1.0.0, requires metadata.rgo_envelope_json, and the HTTP structured capability mapping omits rgo.*. No alias or production caller was found.",
+      "pr": 168,
+      "run_id": 51192202298,
+      "commit": "7ddd50468b31da6f2c51c3334cf42805d06487aa"
+    }
+  ],
+  "validation_runs": [
+    {
+      "run_id": 51189810743,
+      "run_number": 99,
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "commit_sha": "e6518cf5c1903398cdd242cbc84fa00832b62fea",
+      "unit_tests_passed": 33,
+      "baseline_horizon_target_count": 364,
+      "external_soul_target_count": 69,
+      "external_source_count": 26,
+      "combined_reapplication_target_count": 433,
+      "semantic_execution": false,
+      "artifact_id": 17601514139,
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51189810743"
+    },
+    {
+      "run_id": 51190088225,
+      "run_number": 103,
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "commit_sha": "e7bc00e1f92e5821e224a007ffd485867eb3689b",
+      "unit_tests_passed": 33,
+      "baseline_horizon_target_count": 364,
+      "external_soul_target_count": 70,
+      "external_source_count": 28,
+      "combined_reapplication_target_count": 434,
+      "semantic_execution": false,
+      "artifact_id": 17602352319,
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51190088225"
+    },
+    {
+      "run_id": 51191092884,
+      "run_number": 110,
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "commit_sha": "964efd0ee61690bb4238f35af952b5e6a44856b9",
+      "unit_tests_passed": 33,
+      "baseline_horizon_target_count": 364,
+      "external_soul_target_count": 73,
+      "external_source_count": 36,
+      "combined_reapplication_target_count": 437,
+      "semantic_execution": false,
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51191092884",
+      "artifact_id": 17604185227
+    },
+    {
+      "run_id": 51192492251,
+      "run_number": 114,
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "commit_sha": "357c661dd63b13dc17df1dd907f2bf37023c194e",
+      "unit_tests_passed": 33,
+      "baseline_horizon_target_count": 364,
+      "external_soul_target_count": 73,
+      "external_source_count": 43,
+      "combined_reapplication_target_count": 437,
+      "semantic_execution": false,
+      "artifact_id": 17603727487,
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51192492251"
+    },
+    {
+      "run_id": 51195772229,
+      "run_number": 124,
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "commit_sha": "fae43ea5abafdca4d1f06a732da19b046e78014b",
+      "unit_tests_passed": 33,
+      "baseline_horizon_target_count": 364,
+      "external_soul_target_count": 73,
+      "external_source_count": 59,
+      "combined_reapplication_target_count": 437,
+      "semantic_execution": false,
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51195772229",
+      "artifact_id": 17605326604
+    }
+  ],
+  "cross_repo_validation_runs": [
+    {
+      "repository": "divibisoul/Orquestrador-",
+      "pull_request": 168,
+      "run_id": 51192202298,
+      "run_number": 870,
+      "commit_sha": "7ddd50468b31da6f2c51c3334cf42805d06487aa",
+      "status": "completed",
+      "conclusion": "success",
+      "go_test_command": "go test ./rgo ./mesh ./orchestrator -count=1",
+      "go_test_packages": [
+        "rgo",
+        "mesh",
+        "orchestrator"
+      ],
+      "gofmt": "PASS",
+      "capability_authority_verifier": "PASS",
+      "canonical_capabilities": 87,
+      "evidence_entries": 80,
+      "declared_not_executable": 7,
+      "verification_failures": 0,
+      "merge_status": "DRAFT_NOT_MERGED",
+      "peer_identity_authority_resolved": false,
+      "ccro_semantic_execution": false,
+      "url": "https://github.com/divibisoul/Orquestrador-/actions/runs/51192202298"
+    },
+    {
+      "repository": "divibisoul/Orquestrador-",
+      "pull_request": 168,
+      "run_id": 51195457627,
+      "run_number": 923,
+      "commit_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "status": "completed",
+      "conclusion": "success",
+      "go_test_command": "go test ./protocol ./rgo ./mesh ./orchestrator -count=1",
+      "go_test_packages": [
+        "protocol",
+        "rgo",
+        "mesh",
+        "orchestrator"
+      ],
+      "gofmt": "PASS",
+      "capability_authority_verifier": "PASS",
+      "canonical_capabilities": 87,
+      "evidence_entries": 80,
+      "declared_not_executable": 7,
+      "verification_failures": 0,
+      "security_checks": [
+        "per-peer HMAC source binding",
+        "target/capability allowlist",
+        "N07-signed authority attestation",
+        "direct RGO Engine bypass rejected",
+        "shared HMAC cannot authorize rgo/ccro",
+        "generic federation fallback blocked",
+        "nested sensitive delegation blocked"
+      ],
+      "merge_status": "DRAFT_NOT_MERGED",
+      "production_peer_keys_configured": false,
+      "n02_n05_sender_support_updated": false,
+      "ccro_authority_verifier_connected": false,
+      "ccro_semantic_execution": false,
+      "url": "https://github.com/divibisoul/Orquestrador-/actions/runs/51195457627"
+    }
+  ]
+}

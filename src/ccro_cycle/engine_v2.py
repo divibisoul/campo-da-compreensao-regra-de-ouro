@@ -143,7 +143,7 @@ def build_global_reapplication_targets(rules_doc: dict[str, Any], manifestations
     for error_id in ["E55","E56","E57","E58","E59"]:
         add("ERROR-"+error_id,"error_event",error_id)
     add("CLAIM-STATUS-MODEL","epistemic_model","Classificação epistemológica aplicada a afirmações (claims), não a entidades")
-    for i in range(1,9): add(f"STATE-SLOT-{i:02d}","state_slot","Definição canônica pendente")
+    for i in range(1,9): add(f"STATE-SLOT-{i:02d}","claim_state_slot","Estado epistemológico de claim; definição canônica pendente")
     for i in range(1,4): add(f"GATE-{i}","gate","Critérios canônicos pendentes")
     for i in range(1,10): add(f"SDTAN-PHASE-{i:02d}","sdtan_phase","Definição canônica pendente")
     return targets

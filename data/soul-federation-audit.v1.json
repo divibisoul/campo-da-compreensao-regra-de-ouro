@@ -284,13 +284,23 @@
     }
   ],
   "execution_state": {
-    "source_registry_records": 9,
+    "source_registry_records": 24,
     "repository_targets": 9,
     "shared_mesh_contract_target": 1,
     "global_cc_ro_cycle_executed": false,
     "global_leveling_360": "NOT_VERIFIED",
     "semantic_cc_ro_reapplication": "PENDING",
-    "no_merge_or_deploy": true
+    "no_merge_or_deploy": true,
+    "horizon_id": "HORIZON-CCRO-2026-12-22-004",
+    "horizon_target_count": 447,
+    "horizon_category_count": 44,
+    "current_branch_ci": "NOT_RUN_FOR_CURRENT_HEAD",
+    "previous_ci": {
+      "run_id": 51195292552,
+      "head_sha": "b1d09525c2c0b0d82fc2f929786b64a79e6dcd5d",
+      "target_count": 427,
+      "semantic_execution": false
+    }
   },
   "limitations": [
     "This is a repository/source audit of identified primary files, not proof that all submodules, branches, or runtime environments were exhaustively tested.",

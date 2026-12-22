@@ -17,8 +17,8 @@
     "source_variants": "PRESERVE_BRANCHES_AND_DO_NOT_MIX_SOURCE_SEQUENCES"
   },
   "manifest": {
-    "target_count": 461,
-    "unique_target_count": 461,
+    "target_count": 463,
+    "unique_target_count": 463,
     "duplicate_target_ids": [],
     "category_count": 44,
     "by_category": {
@@ -159,7 +159,7 @@
         ]
       },
       "error_event": {
-        "count": 53,
+        "count": 54,
         "target_ids": [
           "ERROR-E100",
           "ERROR-E101",
@@ -173,6 +173,7 @@
           "ERROR-E109",
           "ERROR-E110",
           "ERROR-E111",
+          "ERROR-E112",
           "ERROR-E55",
           "ERROR-E56",
           "ERROR-E57",
@@ -619,7 +620,7 @@
         ]
       },
       "source_reference": {
-        "count": 25,
+        "count": 26,
         "target_ids": [
           "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
           "SOURCE-S01-IEP-KASHMIRI",
@@ -636,6 +637,7 @@
           "SOURCE-S12-OXFORD-KALI-PARVATI",
           "SOURCE-S13-KINSLEY-KALI",
           "SOURCE-SOUL-CCRO",
+          "SOURCE-SOUL-JEV",
           "SOURCE-SOUL-N01",
           "SOURCE-SOUL-N02",
           "SOURCE-SOUL-N03",
@@ -20530,10 +20532,96 @@
       "evidence_refs": [],
       "cycle_executed": false,
       "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOURCE-SOUL-JEV",
+      "target_type": "source_reference",
+      "label": "Fonte do repositório JEV — snapshot main 0143980833a4351f9e73d7141555b62ed1e798e0",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-005",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "ERROR-E112",
+      "target_type": "error_event",
+      "label": "E112 — SOURCE-SOUL-JEV ausente do horizonte v5",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-005",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
     }
   ],
   "completed_target_count": 0,
   "cycle_executed": false,
-  "note": "Horizonte v5: inclui RG-171–RG-174, E108–E111, fonte das habilidades e JEV como repositório inventariado/excluído da federação ativa. Todos os alvos permanecem pendentes de ciclo semântico CC–RO individual.",
-  "source_audit": "RG-159–RG-174; E86–E111; dez repositórios inventariados; JEV excluído do conjunto de núcleos ativos; E111 registra e corrige duplicação de alvos; nenhum ciclo semântico executado."
+  "note": "Horizonte v5 reconciliado: 463 alvos, incluindo RG-171–RG-174, E108–E112, fonte de habilidades, fonte do JEV e JEV inventariado. Todos os alvos permanecem pendentes de ciclo semântico individual.",
+  "source_audit": "RG-159–RG-174; E86–E112; dez repositórios; JEV inventariado e excluído da federação ativa; E111 corrige duplicações; E112 corrige a ausência de SOURCE-SOUL-JEV no horizonte; nenhum ciclo semântico executado."
 }

@@ -36,3 +36,8 @@ A fila não é a execução. A especificação não é a execução. O teste do 
 - src/ccro_cycle/horizon.py
 - tests/test_horizon.py
 - docs/AUDITORIA-CCRO-INTEGRAL-FEEDBACK-E64-E73-2026-12-22.md
+
+
+## Atualização do inventário — E74
+
+E74 foi identificado em runs intermediários de CI que detectaram commits parciais com asserções em 265/284 enquanto o motor já emitia 297/316. O evento foi incluído como alvo próprio ERROR-E74. O horizonte corrente passou para 317 alvos (298 base +19 alternativas), em 31 categorias. Todos continuam pendentes; os ciclos intermediários com falha permanecem preservados como histórico.

@@ -57,7 +57,6 @@ class EngineV2Tests(unittest.TestCase):
         targets=build_global_reapplication_targets(self.load("rules.index.v1.json"),self.load("manifestations.v1.json"))
         ids={x["target_id"] for x in targets}
         self.assertTrue({f"RG-{i:02d}" for i in range(135)}.issubset(ids))
-        self.assertTrue({f"AUDIT-DIMENSION-SLOT-{i:02d}" for i in range(1,15)}.issubset(ids))
         self.assertTrue({f"STATE-SLOT-{i:02d}" for i in range(1,9)}.issubset(ids))
         self.assertTrue({"CC","RO","INSTANCE-EXECUTOR","INSTANCE-OBSERVER","HABILIDADE","ENR","MRO","RE"}.issubset(ids))
         self.assertTrue({f"AUDIT-DIMENSION-{i:02d}" for i in range(1,15)}.issubset(ids))

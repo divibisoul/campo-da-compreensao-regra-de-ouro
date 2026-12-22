@@ -1,0 +1,15 @@
+{
+  "config_id": "ENGINE-CONFIG-v0",
+  "state": "INCOMPLETO_POR_FONTE",
+  "gate_criteria": null,
+  "sdtan_phases": null,
+  "audit_dimensions": null,
+  "expected_audit_dimensions": 14,
+  "notes": [
+    "As três portas são citadas mas seus critérios de aprovação não foram fornecidos.",
+    "SDTAN tem nove fases, mas apenas o início e o fim foram nomeados; não inferir as sete fases intermediárias.",
+    "As 14 dimensões foram exigidas, mas seus nomes, critérios, métodos e evidências não foram enumerados.",
+    "ENR/MRO/RE precisam de contratos canônicos recuperados antes de serem usados como estados de fechamento."
+  ],
+  "cycle_executed": false
+}

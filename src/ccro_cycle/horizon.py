@@ -85,8 +85,14 @@ def build_horizon_queue(
             known_sources = source_ids_by_manifest.get(source_manifest_id)
             if known_sources is None:
                 raise ValueError(f"external target manifest not attached: {target.get('target_id')}")
-            if not isinstance(source_refs, list) or not source_refs:
-                raise ValueError(f"external target source refs missing: {target.get('target_id')}")
+            if (
+                not isinstance(source_refs, list)
+                or not source_refs
+                or any(not isinstance(ref, str) or not ref.strip() for ref in source_refs)
+            ):
+                raise ValueError(f"external target source refs missing or invalid: {target.get('target_id')}")
+            if len(set(source_refs)) != len(source_refs):
+                raise ValueError(f"external target source refs duplicated: {target.get('target_id')}")
             unknown = sorted(set(source_refs) - known_sources)
             if unknown:
                 raise ValueError(f"external target source refs unknown: {target.get('target_id')}: {unknown}")

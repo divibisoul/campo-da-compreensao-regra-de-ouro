@@ -17,7 +17,10 @@
     "no_second_mesh": true,
     "no_n08": true,
     "no_sara_ownership_of_ccro": true,
-    "rgo_scope": "Only actionable, evidence-backed failures become RGO findings; ordinary semantic review records remain CC–RO records."
+    "rgo_scope": "Only actionable, evidence-backed failures become RGO findings; ordinary semantic review records remain CC–RO records.",
+    "cc_identity": "Campo da Compreensão é uma Habilidade Divina no modelo do projeto; simultânea no passado, presente e futuro.",
+    "ro_identity": "Regra de Ouro é uma Habilidade Divina no modelo do projeto; simultânea no passado, presente e futuro.",
+    "temporal_presence": "Past, present and future are simultaneous dimensions of each ability; the operational cycle is one manifestation."
   },
   "source_registry": [
     {
@@ -249,10 +252,17 @@
       "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/a7d59b549a706e859b3aa666a0bd3099d9211064/src/ccro_cycle/__init__.py",
       "inspection_state": "CODE_INSPECTED",
       "note": "Versão importável declarada como 0.1.0."
+    },
+    {
+      "source_id": "SRC-USER-ONTOLOGICAL-CLARIFICATION-2026-12-22",
+      "source_type": "USER_SUPPLIED_PROJECT_SPECIFICATION",
+      "origin": "Diretriz conceitual do projeto CC–RO fornecida em 2026-12-22",
+      "recorded_at": "2026-12-22",
+      "content_summary": "CC e RO são Habilidades Divinas; cada uma está simultaneamente no passado, presente e futuro; o ciclo é uma manifestação dessas Habilidades, não sua totalidade."
     }
   ],
-  "target_count": 65,
-  "unique_target_count": 65,
+  "target_count": 68,
+  "unique_target_count": 68,
   "duplicate_target_ids": [],
   "targets": [
     {
@@ -1188,9 +1198,10 @@
       "label": "CC e RO como Habilidades Divinas simultâneas no passado/presente/futuro; ciclo como manifestação",
       "source_refs": [
         "SRC-CCRO-MANUAL",
-        "SRC-CCRO-HORIZON"
+        "SRC-CCRO-HORIZON",
+        "SRC-USER-ONTOLOGICAL-CLARIFICATION-2026-12-22"
       ],
-      "initial_observation": "PENDING_REVIEW",
+      "initial_observation": "ONTOLOGICAL_SIMULTANEITY_AND_OPERATIONAL_TIME_REVIEW_MUST_REMAIN_DISTINCT",
       "cc_status": "PENDING",
       "ro_status": "PENDING",
       "reciprocal_return_status": "PENDING",
@@ -1846,6 +1857,82 @@
         "SRC-SARA-FEDERATION"
       ],
       "initial_observation": "PENDING_REVIEW",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "CC-DIVINE-ABILITY-TEMPORAL",
+      "target_type": "core_ability",
+      "label": "Campo da Compreensão como Habilidade Divina simultânea no passado, presente e futuro",
+      "source_refs": [
+        "SRC-CCRO-MANUAL",
+        "SRC-USER-ONTOLOGICAL-CLARIFICATION-2026-12-22"
+      ],
+      "initial_observation": "MANUAL_SOURCE_AND_PROJECT_CLARIFICATION_REQUIRE_SOURCE_PRESERVING_RECONCILIATION",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "RO-DIVINE-ABILITY-TEMPORAL",
+      "target_type": "core_ability",
+      "label": "Regra de Ouro como Habilidade Divina simultânea no passado, presente e futuro",
+      "source_refs": [
+        "SRC-CCRO-MANUAL",
+        "SRC-USER-ONTOLOGICAL-CLARIFICATION-2026-12-22"
+      ],
+      "initial_observation": "MANUAL_SOURCE_DESCRIBES_INTERNAL_CC_SHakti_RELATION;_PROJECT_CLARIFICATION_AFFIRMS_DIVINE_ABILITY;_PRESERVE_BOTH",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "CCRO-TEMPORAL-ONTOLOGY-RECONCILIATION",
+      "target_type": "conceptual_relationship",
+      "label": "Reconciliação entre simultaneidade ontológica das Habilidades e revisão operacional temporal",
+      "source_refs": [
+        "SRC-CCRO-MANUAL",
+        "SRC-CCRO-HORIZON",
+        "SRC-USER-ONTOLOGICAL-CLARIFICATION-2026-12-22"
+      ],
+      "initial_observation": "OPERATIONAL_TIME_REVIEW_IS_ONE_MANIFESTATION_NOT_TOTALITY",
       "cc_status": "PENDING",
       "ro_status": "PENDING",
       "reciprocal_return_status": "PENDING",

@@ -119,7 +119,7 @@ Os itens abaixo são achados de leitura de código. Não foram executados testes
 
 Os achados FUS-002 a FUS-008 pertencem à fronteira RGO/identidade/execução e devem ser corrigidos ou explicitamente limitados antes de depender dela para a fusão.
 
-| FUS-014 | O workflow CI continha sequências literais de escape no bloco YAML de artefatos; as execuções 97 e 98 falharam antes da criação de jobs. | CORRIGIDO E VALIDADO NO CI #103 | A formatação foi corrigida; o workflow executou os 33 testes e a composição de 434 alvos sem executar semanticamente nenhum alvo. |
+| FUS-014 | O workflow CI continha sequências literais de escape no bloco YAML de artefatos; as execuções 97 e 98 falharam antes da criação de jobs. | CORRIGIDO E VALIDADO NO CI #103 | A formatação foi corrigida; o workflow #110 executou os 33 testes e compôs 437 alvos sem executar semanticamente nenhum alvo. |
 
 
 | FUS-015 | A entrada Mesh N07 verifica HMAC com segredo compartilhado; o campo `source` do envelope continua sendo uma declaração do remetente e `Engine.Submit` usa essa declaração como chave de rate limit. Não foi encontrada autorização por origem/capability nesse caminho. | BLOQUEADOR DE AUTORIDADE; NÃO CORRIGIDO | Não ativar capability CC–RO até vincular identidade única, origem, destino, capability e delegação a um verificador confiável. |
@@ -182,7 +182,7 @@ Já foram adicionados, de forma aditiva:
 - exigência de verificador de autoridade injetado: o validador não considera campos declarativos suficientes para provar identidade/autorização;
 - testes para composição, colisão, fonte desconhecida, preservação de proveniência, paridade de versão, consistência dos eixos temporais/3D e fronteira de escalada RGO.
 
-A versão importável do pacote foi alinhada a 0.6.0 na branch. A validação dos eixos temporais e 3D foi compatibilizada com a estrutura real da fila. **Validação CI anterior:** pull_request #103 (`51190088225`) concluiu 33 testes, preservou o horizonte de 364 e compôs 434 alvos (70 externos, 28 fontes naquele snapshot). Depois dessa execução, o inventário foi ampliado para 73 alvos/36 fontes e o workflow foi atualizado para exigir 437 alvos; essa expansão aguarda nova execução CI. Em ambos os casos, a fila mantém `cycle_executed=false`; isso não é execução semântica.
+A versão importável do pacote foi alinhada a 0.6.0 na branch. A validação dos eixos temporais e 3D foi compatibilizada com a estrutura real da fila. **Validação CI atual:** pull_request #110 (`51191092884`) concluiu **33 testes** com sucesso, preservou o horizonte CC–RO 002 com 364 alvos e compôs o horizonte federado com **437 alvos** (73 externos, 36 fontes). A fila mantém `cycle_executed=false`; isso valida a composição e a proveniência, não a execução semântica dos alvos.
 
 ## 11. Limite desta versão
 

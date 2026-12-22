@@ -264,6 +264,26 @@
       "repository_revision_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d"
     },
     {
+      "source_id": "SRC-N07-CAPABILITY-AUTHORITY-UPDATE",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "soul-capability-authority.json",
+      "repository_revision_sha": "7ddd50468b31da6f2c51c3334cf42805d06487aa",
+      "blob_sha": "461fab7510ec16928ad6f9b2263f3ce05ce0bbe2",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/7ddd50468b31da6f2c51c3334cf42805d06487aa/soul-capability-authority.json",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Assigns RGO semantic ownership to SARA and records the legacy alias with adapter evidence."
+    },
+    {
+      "source_id": "SRC-N07-CAPABILITY-AUTHORITY-VERIFIER",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "scripts/verify-soul-capability-authority.mjs",
+      "repository_revision_sha": "7ddd50468b31da6f2c51c3334cf42805d06487aa",
+      "blob_sha": "94d5f52089bfa3da8d929fc7503bd7366d87110b",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/7ddd50468b31da6f2c51c3334cf42805d06487aa/scripts/verify-soul-capability-authority.mjs",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Validates alias canonical ownership, uniqueness and adapter source evidence."
+    },
+    {
       "source_id": "SRC-N07-ENGINE",
       "repository": "divibisoul/Orquestrador-",
       "path": "orchestrator/engine.go",
@@ -302,6 +322,56 @@
       "url": "https://github.com/divibisoul/Orquestrador-/blob/c4582f178a6bc82ad7a7a2ebbe4332cd7982439d/mesh/http.go",
       "inspection_state": "CODE_INSPECTED",
       "note": "N07 canonical HTTP gateway: event kind normalization, structured capability dispatch and metadata conversion."
+    },
+    {
+      "source_id": "SRC-N07-MESH-HTTP-CCRO-INGRESS",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "mesh/http.go",
+      "repository_revision_sha": "7ddd50468b31da6f2c51c3334cf42805d06487aa",
+      "blob_sha": "9826f3dd7d0a773a0cea9381f182ba6d2cbb63f9",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/7ddd50468b31da6f2c51c3334cf42805d06487aa/mesh/http.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "N07 draft PR #168: EVENT normalization, mesh_kind preservation and structured rgo.* payload mapping."
+    },
+    {
+      "source_id": "SRC-N07-MESH-INGRESS-TESTS",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "mesh/http_test.go",
+      "repository_revision_sha": "7ddd50468b31da6f2c51c3334cf42805d06487aa",
+      "blob_sha": "93b4e7d85d6e29054bb79e92d9a9c5f1073afb20",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/7ddd50468b31da6f2c51c3334cf42805d06487aa/mesh/http_test.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Tests EVENT normalization and structured RGO payload through the real HTTP gateway path."
+    },
+    {
+      "source_id": "SRC-N07-RGO-ALIAS-FIX",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "rgo/register.go",
+      "repository_revision_sha": "7ddd50468b31da6f2c51c3334cf42805d06487aa",
+      "blob_sha": "c97c9c389fa696d2b379052dc0c36b3cb6b18522",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/7ddd50468b31da6f2c51c3334cf42805d06487aa/rgo/register.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "N07 draft PR #168: registers legacy rgo.finding.ingest@1.0.0 as alias to the SARA-owned RGO ingress handler."
+    },
+    {
+      "source_id": "SRC-N07-RGO-ALIAS-TESTS",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "rgo/register_test.go",
+      "repository_revision_sha": "7ddd50468b31da6f2c51c3334cf42805d06487aa",
+      "blob_sha": "4bb2c86f271c0c4bbca04e39f1582de2280fc621",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/7ddd50468b31da6f2c51c3334cf42805d06487aa/rgo/register_test.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Tests legacy RGO alias registration and execution through Engine."
+    },
+    {
+      "source_id": "SRC-N07-RGO-CI-WORKFLOW",
+      "repository": "divibisoul/Orquestrador-",
+      "path": ".github/workflows/rgo-integration.yml",
+      "repository_revision_sha": "7ddd50468b31da6f2c51c3334cf42805d06487aa",
+      "blob_sha": "9d0600fb02362f937d481869411552cefbeb2f92",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/7ddd50468b31da6f2c51c3334cf42805d06487aa/.github/workflows/rgo-integration.yml",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Pull-request CI for gofmt, RGO/Mesh/orchestrator tests and canonical capability authority verification."
     },
     {
       "source_id": "SRC-N07-RGO-CONTRACT",
@@ -816,7 +886,9 @@
         "SRC-N07-AUTHORITY",
         "SRC-SARA-FEDERATION",
         "SRC-N07-RGO-REGISTER",
-        "SRC-N07-RGO-CONTRACT"
+        "SRC-N07-RGO-CONTRACT",
+        "SRC-N07-CAPABILITY-AUTHORITY-UPDATE",
+        "SRC-N07-CAPABILITY-AUTHORITY-VERIFIER"
       ],
       "initial_observation": "PENDING_REVIEW",
       "cc_status": "PENDING",
@@ -1110,7 +1182,11 @@
         "SRC-SARA-FEDERATION",
         "SRC-N07-MESH-HTTP",
         "SRC-N07-RGO-CONTRACT",
-        "SRC-N07-RGO-PROXY"
+        "SRC-N07-RGO-PROXY",
+        "SRC-N07-MESH-HTTP-CCRO-INGRESS",
+        "SRC-N07-RGO-ALIAS-FIX",
+        "SRC-N07-MESH-INGRESS-TESTS",
+        "SRC-N07-RGO-ALIAS-TESTS"
       ],
       "initial_observation": "REGISTERED_SOURCE_PATH",
       "cc_status": "PENDING",
@@ -1139,7 +1215,9 @@
         "SRC-SARA-FEDERATION",
         "SRC-N07-MESH-HTTP",
         "SRC-N07-RGO-CONTRACT",
-        "SRC-N07-RGO-PROXY"
+        "SRC-N07-RGO-PROXY",
+        "SRC-N07-MESH-HTTP-CCRO-INGRESS",
+        "SRC-N07-MESH-INGRESS-TESTS"
       ],
       "initial_observation": "REGISTERED_SOURCE_PATH",
       "cc_status": "PENDING",
@@ -2175,7 +2253,9 @@
         "SRC-N05-MESH-PROTOCOL",
         "SRC-N07-MESH-HTTP",
         "SRC-N07-MESH-CONTRACT",
-        "SRC-N07-RGO-CONTRACT"
+        "SRC-N07-RGO-CONTRACT",
+        "SRC-N07-MESH-HTTP-CCRO-INGRESS",
+        "SRC-N07-MESH-INGRESS-TESTS"
       ],
       "initial_observation": "N02_N05_HELPERS_EMIT_EVENT; N07_CANONICAL_TYPE_MAPS_REQUEST_RESPONSE_ERROR_BUT_NOT_EVENT; MESH_CONTRACT_LISTS_EVENT",
       "cc_status": "PENDING",
@@ -2204,7 +2284,14 @@
         "SRC-N07-MESH-HTTP",
         "SRC-N07-RGO-REGISTER",
         "SRC-N07-RGO-CONTRACT",
-        "SRC-N07-RGO-PROXY"
+        "SRC-N07-RGO-PROXY",
+        "SRC-N07-MESH-HTTP-CCRO-INGRESS",
+        "SRC-N07-RGO-ALIAS-FIX",
+        "SRC-N07-MESH-INGRESS-TESTS",
+        "SRC-N07-RGO-ALIAS-TESTS",
+        "SRC-N07-CAPABILITY-AUTHORITY-UPDATE",
+        "SRC-N07-CAPABILITY-AUTHORITY-VERIFIER",
+        "SRC-N07-RGO-CI-WORKFLOW"
       ],
       "initial_observation": "N02_N05_SEND_RGO_FINDING_INGEST_IN_PAYLOAD; N07_REGISTERS_RGO_INGEST_AND_REQUIRES_METADATA_RGO_ENVELOPE_JSON; HTTP_STRUCTURED_MAPPING_DOES_NOT_INCLUDE_RGO",
       "cc_status": "PENDING",
@@ -2340,18 +2427,21 @@
     },
     {
       "finding_id": "FUS-016",
-      "status": "BLOCKED_SOURCE_LEVEL_PROTOCOL_MISMATCH_NOT_FIXED",
+      "status": "IMPLEMENTED_IN_DRAFT_PR_CI_PASS_NOT_MERGED",
       "paths": [
         "src/soul-mesh/SoulMeshProtocol.ts",
         "lib/soul-mesh/SoulMeshProtocol.ts",
         "mesh/http.go",
         "MESH_CONTRACT.md"
       ],
-      "note": "N02/N05 RGO helpers emit kind=event. N07 canonicalType maps request/response/error but not event, while the Mesh contract lists EVENT. The normalized envelope therefore receives an empty Type and fails MeshEnvelope.Validate."
+      "note": "N02/N05 RGO helpers emit kind=event. N07 canonicalType maps request/response/error but not event, while the Mesh contract lists EVENT. The normalized envelope therefore receives an empty Type and fails MeshEnvelope.Validate.",
+      "pr": 168,
+      "run_id": 51192202298,
+      "commit": "7ddd50468b31da6f2c51c3334cf42805d06487aa"
     },
     {
       "finding_id": "FUS-017",
-      "status": "BLOCKED_SOURCE_LEVEL_RGO_INGRESS_MISMATCH_NOT_FIXED",
+      "status": "IMPLEMENTED_IN_DRAFT_PR_CI_PASS_NOT_MERGED",
       "paths": [
         "src/rgo/RgoFinding.ts",
         "lib/rgo/RgoFinding.ts",
@@ -2359,7 +2449,10 @@
         "rgo/register.go",
         "rgo/trinity_operation.go"
       ],
-      "note": "N02/N05 emit capability rgo.finding.ingest with structured finding payload. N07 registers rgo.ingest@1.0.0, requires metadata.rgo_envelope_json, and the HTTP structured capability mapping omits rgo.*. No alias or production caller was found."
+      "note": "N02/N05 emit capability rgo.finding.ingest with structured finding payload. N07 registers rgo.ingest@1.0.0, requires metadata.rgo_envelope_json, and the HTTP structured capability mapping omits rgo.*. No alias or production caller was found.",
+      "pr": 168,
+      "run_id": 51192202298,
+      "commit": "7ddd50468b31da6f2c51c3334cf42805d06487aa"
     }
   ],
   "validation_runs": [
@@ -2409,6 +2502,33 @@
       "combined_reapplication_target_count": 437,
       "semantic_execution": false,
       "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51191092884"
+    }
+  ],
+  "cross_repo_validation_runs": [
+    {
+      "repository": "divibisoul/Orquestrador-",
+      "pull_request": 168,
+      "run_id": 51192202298,
+      "run_number": 870,
+      "commit_sha": "7ddd50468b31da6f2c51c3334cf42805d06487aa",
+      "status": "completed",
+      "conclusion": "success",
+      "go_test_command": "go test ./rgo ./mesh ./orchestrator -count=1",
+      "go_test_packages": [
+        "rgo",
+        "mesh",
+        "orchestrator"
+      ],
+      "gofmt": "PASS",
+      "capability_authority_verifier": "PASS",
+      "canonical_capabilities": 87,
+      "evidence_entries": 80,
+      "declared_not_executable": 7,
+      "verification_failures": 0,
+      "merge_status": "DRAFT_NOT_MERGED",
+      "peer_identity_authority_resolved": false,
+      "ccro_semantic_execution": false,
+      "url": "https://github.com/divibisoul/Orquestrador-/actions/runs/51192202298"
     }
   ]
 }

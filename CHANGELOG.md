@@ -19,3 +19,13 @@ Limite: a fonte e o horizonte estão persistidos, mas os 364 alvos não foram ex
 - Operação integrada CC–RO com fila por alvo, retorno recíproco, revisão temporal e releveling 3D.
 - 18/18 testes aprovados no run #51142190713.
 - Horizonte anterior: 317 alvos em 31 categorias, todos pendentes de execução semântica.
+
+## 2026-12-22 — CC–RO 360 / RG-159–RG-170 (branch de auditoria)
+
+- Preservada a auditoria recebida como fonte primária do modelo interno.
+- Registrados RG-159–RG-170 e E86–E106 como recebidos/findings, sem declarar execução semântica.
+- Adicionados os 19 órgãos, seis classes nutricionais, autoaplicação das 14 dimensões, estados de claim por eixos, elevação de tradições/sistemas, fundação, ENR/MRO/RE, AC e P9.
+- Criado docs/PROTOCOLO-USO-OUTRA-IA.md, adaptado aos caminhos reais do repositório.
+- Tocha v5 e horizonte v3: 161 registros RG, 10 lacunas, 427 alvos, 42 categorias; zero ciclos semânticos concluídos.
+- Engine v0.7.0: RG-159 passa a exigir evidência dos 15 polos 360°; cards de regra alternativa ficam pendentes de AC; autoaplicação semântica não é declarada sem evidência.
+- Criados contrato AC e testes T-AC-1..4.

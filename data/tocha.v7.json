@@ -25,16 +25,16 @@
       "RG-102"
     ],
     "cycle_executed_rule_count": 0,
-    "current_horizon_target_count": 461,
-    "current_horizon_base_target_count": 441,
+    "current_horizon_target_count": 463,
+    "current_horizon_base_target_count": 443,
     "current_horizon_alternative_route_count": 20,
     "current_horizon_alternative_route_target_count": 20,
     "current_horizon_category_count": 44,
     "current_horizon_source_count": 26,
-    "current_horizon_new_target_count": 97,
-    "current_horizon_error_event_target_count": 53,
+    "current_horizon_new_target_count": 99,
+    "current_horizon_error_event_target_count": 54,
     "current_horizon_repository_count": 10,
-    "current_horizon_error_event_count": 48
+    "current_horizon_error_event_count": 49
   },
   "feedback_audit": {
     "E64": "CONFIRMED",
@@ -84,7 +84,8 @@
     "E108": "CONFIRMED: incoming E99 collides with repository E99; both preserved",
     "E109": "CONFIRMED: incoming E100 collides with repository E100; both preserved",
     "E110": "CONFIRMED: jev-api exists among ten repositories but was omitted from nine-repository federation inventory",
-    "E111": "CONFIRMED: duplicated targets across primary registries and additional_horizon_targets; duplicate extras removed; retest pending"
+    "E111": "CONFIRMED: duplicated targets across primary registries and additional_horizon_targets; duplicate extras removed; retest pending",
+    "E112": "CONFIRMED: SOURCE-SOUL-JEV was in source_registry but missing from horizon v5; added durable source_reference target; retest pending"
   },
   "prior_cycle": {
     "cycle_id": "CYC-07856d1e7c5d427995d1d19d505af855",
@@ -96,8 +97,8 @@
     "horizon_id": "HORIZON-CCRO-2026-12-22-005",
     "parent_horizon_id": "HORIZON-CCRO-2026-12-22-004",
     "engine_version": "0.7.0",
-    "target_count": 461,
-    "base_target_count": 441,
+    "target_count": 463,
+    "base_target_count": 443,
     "alternative_route_target_count": 20,
     "category_count": 44,
     "state": "PERSISTED_QUEUE_PENDING_SEMANTIC_EXECUTION",
@@ -192,7 +193,7 @@
     "semantic_execution": false,
     "notes": "Testes validam o código, os contratos e a igualdade do manifesto; não provam investigação semântica individual de nenhum dos 364 alvos."
   },
-  "last_touch": "Horizon v5 reconciliado após E111; 461 alvos, 44 categorias, 165 RG, dez repositórios; ciclos semânticos permanecem false.",
+  "last_touch": "Horizonte v5 atualizado após E112; 463 alvos, 44 categorias, 165 RG, dez repositórios; execução semântica continua false.",
   "next_touch": "Revalidar motor/Tocha v7/horizonte v5 em CI; completar JEV no audit federado e manual; reconciliar PR #3/#4.",
   "prior_horizon": {
     "horizon_id": "HORIZON-CCRO-2026-12-22-001",

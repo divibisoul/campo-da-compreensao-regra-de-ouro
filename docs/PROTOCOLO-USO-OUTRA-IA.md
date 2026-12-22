@@ -1,3 +1,13 @@
+# Protocolo de Uso para Outra IA
+
+## 0. Pré-condição federada — antes de qualquer tarefa
+
+1. Ler `data/soul-federation-audit.v1.json` e conferir `data/rules.index.v1.json`, `data/manifestations.v1.json`, `data/tocha.v6.json` e `data/horizon-cycle.v4.json`.
+2. Tratar os nove repositórios como escopo: N01–N07, SARA transversal e CC–RO como governança/auditoria. SARA não é N08; CC–RO não é um peer Mesh.
+3. Aplicar Campo da Compreensão e Regra de Ouro ao SOUL inteiro antes de iniciar qualquer alteração: proveniência, consentimento, limite, AC, evidência, risco, 14 dimensões e nivelamento 360°.
+4. Distinguir `main` de branches/PRs candidatos. PR #166 do N07 e PR #4 do CC–RO estão abertos; não atribuir estado do candidato à `main`.
+5. Se um polo estiver baixo, registrar E*, criar/usar rota não terminal e manter a lacuna visível. Não iniciar mutação de código sem AC; não ativar regra candidata antes da AC.
+6. O estado global atual é `PENDING`: 447 alvos, 44 categorias, ciclo semântico não executado. CI PASS de uma versão anterior não prova incorporação nem valida o HEAD atual.
 # Protocolo de uso do CC–RO por outra IA
 
 **Estado:** PROPOSTO / RECEBIDO, sujeito a revisão por item e validação de CI.  
@@ -18,7 +28,7 @@ Nenhuma regra recebida se torna operacional apenas por ser escrita. Usar os esta
 
 ## 2. Abrir a Tocha sem criar uma segunda memória
 
-O repositório atual mantém a Tocha em `data/tocha.v5.json`; versões futuras devem avançar por sucessão versionada, preservando a anterior. O caminho legado `data/tocha.v1.json` existe, e o CLI do motor v0.7.0 ainda o usa como padrão. Até que o padrão seja corrigido e validado, executar o motor com caminho explícito para a versão atual da Tocha.
+O repositório atual mantém a Tocha em `data/tocha.v6.json`; versões futuras devem avançar por sucessão versionada, preservando a anterior. O caminho legado `data/tocha.v1.json` existe, e o CLI do motor v0.7.0 ainda o usa como padrão. Até que o padrão seja corrigido e validado, executar o motor com caminho explícito para a versão atual da Tocha.
 
 Não criar `records/TOCHA.json` em paralelo. A Tocha canônica deve ter:
 - versão e Tocha-pai;
@@ -154,7 +164,7 @@ A IA não deve parar apenas porque encontrou uma lacuna: registra E*, avalia cob
 ## 12. Estado atual conhecido do repositório
 
 No baseline auditado:
-- Tocha v4 declara 149 registros de regras e horizonte de 427 alvos.
+- Tocha v4 declara 149 registros de regras e horizonte de 447 alvos.
 - A fila contém 19 regras alternativas e 38 categorias.
 - O ciclo semântico global permanece não executado.
 - Os três critérios de portão, as nove fases SDTAN e as definições operacionais completas das dimensões ainda têm lacunas registradas.

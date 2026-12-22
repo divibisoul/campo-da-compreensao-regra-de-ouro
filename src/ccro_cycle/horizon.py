@@ -194,11 +194,11 @@ def validate_target_completion(
     related = horizon_update.get("related_targets_reviewed")
     if not isinstance(related, list) or item_record.get("target_id") not in related:
         findings.append("RECIPROCAL_SCOPE_REVIEW_MISSING")
-    time_review = horizon_update.get("time_review", {})
+    time_review = horizon_update.get("time_review", item_record.get("time_review", {}))
     for key in ("past", "present", "future"):
         if time_review.get(key) != "REVIEWED":
             findings.append(f"TIME_REVIEW_INCOMPLETE:{key}")
-    axes = horizon_update.get("releveling_3d", {})
+    axes = horizon_update.get("releveling_3d", item_record.get("releveling_3d", {}))
     for key in ("breadth", "height_and_responsibility", "depth_of_understanding"):
         if axes.get(key) != "REVIEWED":
             findings.append(f"THREE_D_RELEVELING_INCOMPLETE:{key}")
@@ -297,11 +297,18 @@ def apply_target_completion(
         item_record, cc_result, ro_result, horizon_update, evidence_refs, evidence_dir
     )
     result = dict(item_record)
+    normalized_update = dict(horizon_update)
+    time_review = normalized_update.get("time_review", item_record.get("time_review", {}))
+    releveling_3d = normalized_update.get("releveling_3d", item_record.get("releveling_3d", {}))
+    normalized_update.setdefault("time_review", time_review)
+    normalized_update.setdefault("releveling_3d", releveling_3d)
     result.update({
         "cc": cc_result,
         "ro": ro_result,
         "reciprocal_return": {"required": True, "status": "COMPLETED" if validation["cycle_executed"] else "PENDING"},
-        "horizon_update": horizon_update,
+        "time_review": time_review,
+        "releveling_3d": releveling_3d,
+        "horizon_update": normalized_update,
         "evidence_refs": evidence_refs if isinstance(evidence_refs, list) else [],
         "cycle_executed": validation["cycle_executed"],
         "status": validation["status"],

@@ -74,7 +74,7 @@ jobs:
           reapp = json.loads(reapps[0].read_text(encoding="utf-8"))
           rules = json.loads(Path("data/rules.index.v1.json").read_text(encoding="utf-8"))
           queue = build_horizon_queue(cycle, reapp, rules["current_horizon_id"])
-          durable = json.loads(Path("data/horizon-cycle.v3.json").read_text(encoding="utf-8"))
+          durable = json.loads(Path("data/horizon-cycle.v4.json").read_text(encoding="utf-8"))
           durable_ids = {item["target_id"] for item in durable["items"]}
           runtime_ids = {item["target_id"] for item in queue["items"]}
           assert durable["manifest"]["target_count"] == len(durable_ids)
@@ -92,11 +92,14 @@ jobs:
           assert {f"CONFLICT-{key}" for key in ["COUNT-003","COUNT-004","COUNT-005","TRIDEVI-002","RG-ID-COLLISION-147","ERROR-ID-COLLISION-E73","ERROR-ID-COLLISION-E74","DASHAVATARA-SEQUENCE-VARIANTS","HANUMAN-SOURCE-VARIANTS"]}.issubset(runtime_ids)
           assert {"RG-147","RG-148","RG-149","RG-150","RG-151","RG-152"}.issubset(runtime_ids)
           assert {f"RG-{i}" for i in range(159,171)}.issubset(runtime_ids)
-          assert {f"ERROR-E{i}" for i in range(86,107)}.issubset(runtime_ids)
+          assert {f"ERROR-E{i}" for i in range(86,108)}.issubset(runtime_ids)
           assert {f"RO-ORG-{i:02d}" for i in range(1,20)}.issubset(runtime_ids)
           assert {f"NUTRITION-CLASS-{i:02d}" for i in range(1,7)}.issubset(runtime_ids)
           assert {"AC-CONTRACT","FOUNDATION-O1-O13","SOURCE-USER-AUDITORIA-360-RG159-170","SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22"}.issubset(runtime_ids)
           assert "RGA-RG-109-LEVELING-360-NOT-VERIFIED" in runtime_ids
+          assert {f"SOUL-REPO-{n}" for n in ["CCRO","N01","N02","N03","N04","N05","N06","N07","SARA"]}.issubset(runtime_ids)
+          assert {f"SOURCE-SOUL-{n}" for n in ["CCRO","N01","N02","N03","N04","N05","N06","N07","SARA"]}.issubset(runtime_ids)
+          assert "SOUL-MESH-CONTRACT-1.1.0" in runtime_ids
           assert {"TRIDEVI-LAKSHMI","SHAKTI-EXTENSION-KALI","RUDRA-LINKED-MANIFESTATION-01"}.issubset(runtime_ids)
           assert queue["manifest"]["target_count"] == durable["manifest"]["target_count"]
           assert queue["manifest"]["unique_target_count"] == len(runtime_ids)

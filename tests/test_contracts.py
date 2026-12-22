@@ -90,7 +90,7 @@ class CCROReviewRecordTests(unittest.TestCase):
     def test_non_actionable_review_completes_without_failure_or_rgo_finding(self):
         record = self.complete_record()
         self.assertNotIn("failure", record)
-        result = validate_ccro_review_record(record, self.registry, self.evidence)
+        result = validate_ccro_review_record(record, self.registry, self.evidence, authority_verifier=lambda _: True)
         self.assertTrue(result["cycle_executed"])
         self.assertEqual(result["status"], "CC_RO_INTEGRATED_CYCLE_COMPLETED")
         self.assertIsNone(result["rgo_finding_ref"])
@@ -102,7 +102,7 @@ class CCROReviewRecordTests(unittest.TestCase):
             "rationale": "Uma falha foi demonstrada por evidência.",
         }
         record["ro"]["disposition"] = "ESCALATE_TO_RGO"
-        missing = validate_ccro_review_record(record, self.registry, self.evidence)
+        missing = validate_ccro_review_record(record, self.registry, self.evidence, authority_verifier=lambda _: True)
         self.assertFalse(missing["cycle_executed"])
         self.assertIn("RGO_FINDING_REFERENCE_REQUIRED", missing["findings"])
 
@@ -110,14 +110,14 @@ class CCROReviewRecordTests(unittest.TestCase):
             "finding_id": "RGO-001",
             "contract_version": "rgo.finding@1.0.0",
         }
-        complete = validate_ccro_review_record(record, self.registry, self.evidence)
+        complete = validate_ccro_review_record(record, self.registry, self.evidence, authority_verifier=lambda _: True)
         self.assertTrue(complete["cycle_executed"])
         self.assertEqual(complete["rgo_finding_ref"]["finding_id"], "RGO-001")
 
     def test_review_rejects_unknown_source_reference(self):
         record = self.complete_record()
         record["source_refs"] = ["SRC-MISSING"]
-        result = validate_ccro_review_record(record, self.registry, self.evidence)
+        result = validate_ccro_review_record(record, self.registry, self.evidence, authority_verifier=lambda _: True)
         self.assertFalse(result["cycle_executed"])
         self.assertTrue(any(x.startswith("REVIEW_SOURCE_REF_UNKNOWN") for x in result["findings"]))
 
@@ -125,7 +125,7 @@ class CCROReviewRecordTests(unittest.TestCase):
         record = self.complete_record()
         del record["authority"]["authorization_ref"]
         record["provenance"]["input_hash"] = "not-a-sha256"
-        result = validate_ccro_review_record(record, self.registry, self.evidence)
+        result = validate_ccro_review_record(record, self.registry, self.evidence, authority_verifier=lambda _: True)
         self.assertFalse(result["cycle_executed"])
         self.assertIn("REVIEW_AUTHORITY_FIELD_MISSING:authorization_ref", result["findings"])
         self.assertIn("REVIEW_INPUT_HASH_INVALID", result["findings"])
@@ -133,7 +133,7 @@ class CCROReviewRecordTests(unittest.TestCase):
     def test_review_cannot_self_assert_completion(self):
         record = self.complete_record()
         record["cycle_executed"] = True
-        result = validate_ccro_review_record(record, self.registry, self.evidence)
+        result = validate_ccro_review_record(record, self.registry, self.evidence, authority_verifier=lambda _: True)
         self.assertFalse(result["cycle_executed"])
         self.assertIn("REVIEW_COMPLETION_FIELDS_MUST_BE_DERIVED", result["findings"])
 
@@ -143,10 +143,17 @@ class CCROReviewRecordTests(unittest.TestCase):
             "finding_id": "RGO-001",
             "contract_version": "rgo.finding@1.0.0",
         }
-        result = validate_ccro_review_record(record, self.registry, self.evidence)
+        result = validate_ccro_review_record(record, self.registry, self.evidence, authority_verifier=lambda _: True)
         self.assertFalse(result["cycle_executed"])
         self.assertIn("RGO_REFERENCE_WITHOUT_ESCALATION_DISPOSITION", result["findings"])
 
+
+
+    def test_review_cannot_complete_without_trusted_authority_verifier(self):
+        record = self.complete_record()
+        result = validate_ccro_review_record(record, self.registry, self.evidence)
+        self.assertFalse(result["cycle_executed"])
+        self.assertIn("AUTHORITY_VERIFIER_NOT_CONNECTED", result["findings"])
 
 if __name__ == "__main__":
     unittest.main()

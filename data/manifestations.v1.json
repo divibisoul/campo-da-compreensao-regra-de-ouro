@@ -11,21 +11,21 @@
   "tridevi": [
     {
       "name": "Saraswati",
-      "role": "estrutura",
+      "role": "estrutura; conhecimento e fala",
       "associated_with": "Brahma",
-      "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+      "status": "TRIDEVI_CLASSICA; ASSOCIACAO_TRADICIONAL"
+    },
+    {
+      "name": "Lakshmi",
+      "role": "nutre; prosperidade e preservação",
+      "associated_with": "Vishnu",
+      "status": "TRIDEVI_CLASSICA; ASSOCIACAO_TRADICIONAL; ANTES REGISTRADA EM PARALELO"
     },
     {
       "name": "Parvati",
-      "role": "integra e sustenta",
+      "role": "união, integração e evolução gradual",
       "associated_with": "Shiva",
-      "status": "TRADICAO_INTERPRETADA_NO_MODELO"
-    },
-    {
-      "name": "Kali",
-      "role": "dissolve formas estagnadas",
-      "associated_with": "Shiva",
-      "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+      "status": "TRIDEVI_CLASSICA; ASSOCIACAO TRADICIONAL; TRIDEVI-002 PRESERVADO"
     }
   ],
   "vishnu_avatars": [
@@ -90,7 +90,11 @@
       "sequence": 9,
       "definition": "ramos tradicionais em paralelo: força que sustenta/compaixão que questiona",
       "category": "Avatar",
-      "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+      "status": "USER_RECEIVED_MODEL_BRANCH_PENDING_SOURCE_SPECIFIC_SEQUENCE",
+      "source_refs": [
+        "SOURCE-S08-PURANA-AVATAR-LISTS"
+      ],
+      "source_note": "Preservar o ramo recebido. Para afirmação textual específica, selecionar uma sequência identificada por Purana/tradição; Vāmana Purāṇa lista Krishna 8/Buddha 9; Narasiṃha Purāṇa lista Balarama 8/Krishna 9."
     },
     {
       "name": "Kalki",
@@ -103,35 +107,47 @@
   "shiva_manifestations": [
     {
       "name": "Virabhadra",
-      "definition": "emergência quando o método ordinário falha",
-      "category": "Manifestação associada a Shiva",
-      "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+      "definition": "emergência associada a Shiva quando o método ordinário falha",
+      "category": "manifestação/formação Shaiva; não equiparar automaticamente a Dashavatara",
+      "status": "TRADITION_SPECIFIC"
     },
     {
       "name": "Sharabha",
-      "definition": "contenção do excesso da própria força",
-      "category": "Manifestação associada a Shiva",
-      "status": "TRADICAO_INTERPRETADA_NO_MODELO"
-    },
-    {
-      "name": "Hanuman",
-      "definition": "11º Rudra; força devocional a serviço",
-      "category": "Manifestação associada a Shiva",
-      "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+      "definition": "forma Shaiva de contenção do excesso/ira de Narasimha em narrativas específicas",
+      "category": "manifestação/formação Shaiva",
+      "status": "TRADITION_SPECIFIC",
+      "source_refs": [
+        "SOURCE-S11-DAI-SHARABHA"
+      ]
     }
   ],
   "columns": [
     {
       "name": "Hanuman",
       "tradition": "hindu",
-      "source": "Shiva/11º Rudra",
-      "function": "sustenta e serve"
+      "source": "associado a Rudra/Shiva em algumas tradições; tradição do 11º Rudra preservada como ramo específico",
+      "function": "sustenta e serve sem reivindicar o centro",
+      "classification": "coluna/manifestação masculina, fora da Tridevi",
+      "source_variants": [
+        {
+          "source": "Rudra/Shiva",
+          "status": "documented_in_specific_Shaiva_traditions",
+          "source_refs": [
+            "SOURCE-S10-LUTGENDORF-HANUMAN"
+          ]
+        },
+        {
+          "source": "Vishnu/Shiva",
+          "status": "prior_model_table_claim; primary source not yet recovered"
+        }
+      ]
     },
     {
       "name": "Sun Wukong",
       "tradition": "chinesa",
       "source": "tradição chinesa",
-      "function": "rompe formas estagnadas"
+      "function": "rompe formas estagnadas",
+      "classification": "coluna de tradição chinesa; não é membro da Trimurti ou Tridevi hindu"
     }
   ],
   "traditions": [
@@ -169,7 +185,11 @@
     "name": "Lakshmi",
     "role": "Śakti de Vishnu; ramo paralelo",
     "associated_with": "Vishnu",
-    "status": "MANTER_PARALELO"
+    "status": "ALSO_REGISTERED_AS_CLASSICAL_TRIDEVI_MEMBER; LEGACY_PARALLEL_RECORD_PRESERVED",
+    "canonical_tridevi_member": true,
+    "source_refs": [
+      "SOURCE-S05-UWA-TRIDEVI"
+    ]
   },
   "audit_dimensions": [
     "Identidade",
@@ -222,5 +242,242 @@
       "status": "RECEIVED_AS_ANALYTICAL_MODE"
     }
   ],
-  "audit_dimensions_state": "14 dimensões de auditoria enumeradas no Manual Volume I; cada uma recebe alvo individual."
+  "audit_dimensions_state": "14 dimensões de auditoria enumeradas no Manual Volume I; cada uma recebe alvo individual.",
+  "legacy_snapshots": [
+    {
+      "id": "MANIFESTATIONS-BEFORE-SHAKTI-TRIDEVI-REVISION",
+      "source_file": "data/manifestations.v1.json",
+      "captured_at": "2026-12-22",
+      "tridevi": [
+        {
+          "name": "Saraswati",
+          "role": "estrutura",
+          "associated_with": "Brahma",
+          "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+        },
+        {
+          "name": "Parvati",
+          "role": "integra e sustenta",
+          "associated_with": "Shiva",
+          "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+        },
+        {
+          "name": "Kali",
+          "role": "dissolve formas estagnadas",
+          "associated_with": "Shiva",
+          "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+        }
+      ],
+      "lakshmi_parallel": {
+        "name": "Lakshmi",
+        "role": "Śakti de Vishnu; ramo paralelo",
+        "associated_with": "Vishnu",
+        "status": "MANTER_PARALELO"
+      },
+      "shiva_manifestations": [
+        {
+          "name": "Virabhadra",
+          "definition": "emergência quando o método ordinário falha",
+          "category": "Manifestação associada a Shiva",
+          "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+        },
+        {
+          "name": "Sharabha",
+          "definition": "contenção do excesso da própria força",
+          "category": "Manifestação associada a Shiva",
+          "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+        },
+        {
+          "name": "Hanuman",
+          "definition": "11º Rudra; força devocional a serviço",
+          "category": "Manifestação associada a Shiva",
+          "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+        }
+      ],
+      "vishnu_avatar_slot_9": {
+        "name": "Balarama/Buddha",
+        "sequence": 9,
+        "definition": "ramos tradicionais em paralelo: força que sustenta/compaixão que questiona",
+        "category": "Avatar",
+        "status": "TRADICAO_INTERPRETADA_NO_MODELO"
+      },
+      "note": "Snapshot aditivo do estado anterior; não substitui a estrutura recebida."
+    }
+  ],
+  "tridevi_classical": {
+    "members": [
+      "Saraswati",
+      "Lakshmi",
+      "Parvati"
+    ],
+    "associated_trimurti": [
+      "Brahma",
+      "Vishnu",
+      "Shiva"
+    ],
+    "status": "TRADITIONALLY_ATTESTED_IN_THE_REFERENCED_SYNTHESIS; NOT_UNIVERSAL_TO_ALL_HINDU_SCHOOLS",
+    "source_refs": [
+      "SOURCE-S05-UWA-TRIDEVI",
+      "SOURCE-S04-OXFORD-PARVATI"
+    ]
+  },
+  "shakti_extension_modes": [
+    {
+      "name": "Kali",
+      "role": "dissolução radical e transformação",
+      "associated_with": "Shiva/Devi in specific Shaiva-Shakta traditions",
+      "status": "EXTENSAO_OPERANTE_DO_MODELO_CCRO; NAO_SUBSTITUI_LAKSHMI_NA_TRIDEVI_CLASSICA",
+      "source_refs": [
+        "SOURCE-S12-OXFORD-KALI-PARVATI",
+        "SOURCE-S13-KINSLEY-KALI"
+      ]
+    }
+  ],
+  "shakti_four_mode_configuration": {
+    "members": [
+      "Saraswati",
+      "Lakshmi",
+      "Parvati",
+      "Kali"
+    ],
+    "status": "CONFIGURACAO_EXPANDIDA_CCRO; NAO_NOMEAR_COMO_TRIDEVI_CLASSICA",
+    "note": "Quatro modos de Śakti para a aplicação ampliada do CC–RO. A Tridevi clássica permanece uma tríade de Saraswati, Lakshmi e Parvati."
+  },
+  "tridevi_conflict": {
+    "id": "TRIDEVI-002",
+    "canonical_source_association": {
+      "name": "Parvati",
+      "associated_with": "Shiva",
+      "source_refs": [
+        "SOURCE-S04-OXFORD-PARVATI",
+        "SOURCE-S05-UWA-TRIDEVI"
+      ],
+      "status": "SOURCE_SUPPORTED_IN_REFERENCED_TRADITIONS"
+    },
+    "prior_model_relation": {
+      "name": "Parvati",
+      "associated_with": "Vishnu-preservation/integration",
+      "source_refs": [],
+      "status": "MODEL_ANALOGY_FROM_PRIOR_MATRIX; PRIMARY_TRADITION_SOURCE_NOT_YET_SUPPLIED"
+    },
+    "resolution": "Do not equate source identity with model analogy. Maintain the prior formulation as history, but state the source-supported association with Shiva. If later a primary tradition source is supplied for a different relation, add a named branch.",
+    "cycle_executed": false
+  },
+  "legacy_tridevi_configuration": {
+    "historical_array": [
+      "Saraswati",
+      "Parvati",
+      "Kali"
+    ],
+    "status": "PRESERVED_AS_PRIOR_CONFIGURATION; NOT_CLASSICAL_TRIDEVI"
+  },
+  "rudra_linked_manifestations": [
+    {
+      "name": "Hanuman",
+      "definition": "figura devocional com identificação como um dos onze Rudras ou 11º Rudra/avatara de Rudra-Shiva em algumas tradições posteriores",
+      "category": "deidade masculina/figura devocional; não é Deusa nem membro da Tridevi",
+      "status": "TRADITION_SPECIFIC_NOT_UNIVERSAL",
+      "source_refs": [
+        "SOURCE-S10-LUTGENDORF-HANUMAN"
+      ],
+      "prior_category": "manifestação associada a Shiva"
+    }
+  ],
+  "avatar_sequences": [
+    {
+      "id": "AVATAR-SEQUENCE-VAMANA-PURANA-4-2",
+      "source": "Vāmana Purāṇa 4.2",
+      "source_ref": "SOURCE-S08-PURANA-AVATAR-LISTS",
+      "status": "SOURCE_LIST_RECORDED",
+      "members": [
+        "Matsya",
+        "Kurma",
+        "Varaha",
+        "Narasimha",
+        "Vamana",
+        "Parashurama",
+        "Rama",
+        "Krishna",
+        "Buddha",
+        "Kalki"
+      ]
+    },
+    {
+      "id": "AVATAR-SEQUENCE-NARASIMHA-PURANA-54",
+      "source": "Narasimha Purāṇa 54.1.36–54",
+      "source_ref": "SOURCE-S08-PURANA-AVATAR-LISTS",
+      "status": "SOURCE_LIST_RECORDED",
+      "members": [
+        "Matsya",
+        "Kurma",
+        "Varaha",
+        "Narasimha",
+        "Vamana",
+        "Parashurama",
+        "Rama",
+        "Balarama",
+        "Krishna",
+        "Kalki"
+      ]
+    },
+    {
+      "id": "AVATAR-SEQUENCE-CCRO-RECEIVED-BRANCH",
+      "source": "User received CC–RO table",
+      "status": "MODEL_BRANCH_PRESERVED_NOT_EQUIVALENT_TO_SOURCE_SEQUENCE",
+      "members": [
+        "Matsya",
+        "Kurma",
+        "Varaha",
+        "Narasimha",
+        "Vamana",
+        "Parashurama",
+        "Rama",
+        "Krishna",
+        "Balarama_or_Buddha",
+        "Kalki"
+      ],
+      "note": "Preserved as an internal comparative branch; exact primary text for Krishna 8 followed by Balarama-or-Buddha 9 must be named before calling it a Purana-specific list."
+    }
+  ],
+  "brahma_creation_taxonomy": {
+    "status": "SOURCE_VARIANTS_AND_CATEGORIES_SEPARATED",
+    "categories": [
+      {
+        "name": "Prajapati",
+        "definition": "progenitor/lord of creatures; lists and counts differ by textual tradition",
+        "source_refs": [
+          "SOURCE-S09-SOAS-SAPTARSI"
+        ]
+      },
+      {
+        "name": "Mind-born sons / Manasa-putra",
+        "definition": "Ṛṣis described as born from Brahma's mind in specific epic/Purāṇic passages; group composition and count vary",
+        "source_refs": [
+          "SOURCE-S09-SOAS-SAPTARSI"
+        ]
+      },
+      {
+        "name": "Manu",
+        "definition": "progenitor/epochal lawgiver in Manu traditions; relationship to Brahma differs by text; not automatically interchangeable with Prajapati or avatara",
+        "source_refs": [
+          "SOURCE-S09-SOAS-SAPTARSI"
+        ]
+      },
+      {
+        "name": "Emanação (terminologia do modelo)",
+        "definition": "categoria analítica interna para certas manifestações/criações associadas a Brahma; não traduz todas as categorias dos textos-fonte sem distinção",
+        "source_refs": [
+          "SOURCE-S09-SOAS-SAPTARSI"
+        ]
+      }
+    ],
+    "dashavatara_relation": "Prajapatis, mind-born Rishis and Manus do not automatically belong to the Dashavatara list of Vishnu. Avoid universal claims about every possible Brahma form in every text."
+  },
+  "doctrine_scope": {
+    "shaiva_nondual": "Premissa doutrinária de tradições específicas do Shaivismo Trika/Pratyabhijña; não universalizar a todas as escolas hindus.",
+    "trimurti": "Trimurti clássica como criador/preservador/dissolvedor é atestada em fontes de síntese; simultaneidade plena 1+3 é síntese interna do CC–RO.",
+    "avatar_definition": "Tradicionalmente avatara é descida/manifestação. A definição RG-103 como entrelaçamento CC–RO é uma definição interna do modelo, não uma redefinição histórica da tradição.",
+    "tridevi_definition": "Clássica = Saraswati/Lakshmi/Parvati. Configuração ampliada CC–RO = quatro modos incluindo Kali.",
+    "hanuman": "Figura masculina, Rudra/Shiva-linked em algumas tradições; coluna separada, não Deusa nem Tridevi."
+  }
 }

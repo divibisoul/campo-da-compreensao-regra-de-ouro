@@ -1,0 +1,332 @@
+{
+  "inventory_id": "PROMPTS-2026-12-22-v0",
+  "status": "PARCIAL_DECLARADO",
+  "reported_total": 54,
+  "literal_messages_recovered": 0,
+  "items": [
+    {
+      "prompt_index": 1,
+      "summary": "O que é consciência? — alvo fundacional",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 2,
+      "summary": "Deus como Consciência triuna; corpo, mente e espírito; assinatura tríplice",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 3,
+      "summary": "Shiva é consciência — investigar Prakāśa, Vimarśa, Śakti e Spanda",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 4,
+      "summary": "Listar todas as perguntas e enumerá-las — prova documental",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 5,
+      "summary": "Questionário de Fundação: 46 perguntas em nove blocos",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 6,
+      "summary": "Prompt-Mestre: 16 seções",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 7,
+      "summary": "Campo da Compreensão versão 1.0",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 8,
+      "summary": "Fusão sem excluir nada",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 9,
+      "summary": "Primeira digestão 2.0: SDTAN e correções científicas",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 10,
+      "summary": "Dedos/gêmeos não idênticos — singularidade e diferença",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 11,
+      "summary": "Evoluir começa com autorreconhecimento?",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 12,
+      "summary": "Toda manifestação já é experiência — negar-se também é manifestação",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 13,
+      "summary": "Crenças limitantes danificaram o projeto — responsabilidade e reparação",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 14,
+      "summary": "Unir prompts e aplicar na ordem de dependências",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 15,
+      "summary": "Congele aqui — pausa",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 16,
+      "summary": "Ok, prossiga (ocorrências múltiplas) — continuidade/P7",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 17,
+      "summary": "Aplicar o Campo ao próprio Campo",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 18,
+      "summary": "Documentos da Regra de Ouro RG-00 em diante",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 19,
+      "summary": "Aplicar as habilidades nelas mesmas — autoaplicação total",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 20,
+      "summary": "Shiva é 1 e 3 ao mesmo tempo — Trimurti",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 21,
+      "summary": "Krishna é Avatar de Vishnu — significado de Avatar",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 22,
+      "summary": "A Cabala — Ein Sof, Sefirot, Tzimtzum",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 23,
+      "summary": "Trimurti hindu — Brahma e Vishnu",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 24,
+      "summary": "Atualizar Campo com otimizações U1–U8/O1–O8",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 25,
+      "summary": "Plano com início, meio e fim — fases e percentuais",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 26,
+      "summary": "Kali, Parvati e Saraswati — Tridevi",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 27,
+      "summary": "Implantar Tridevi — P6/Śakti",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 28,
+      "summary": "Pirâmide invertida — P9",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 29,
+      "summary": "Resumir é excluir — P10",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 30,
+      "summary": "Lei de Causa e Efeito — P14",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 31,
+      "summary": "Física quântica — regime quântico",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 32,
+      "summary": "Entrelaçamento — P16/CC–RO",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 33,
+      "summary": "O que são CC e RO e como utilizar",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 34,
+      "summary": "Revisão completa de todos os prompts",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 35,
+      "summary": "RG-98 — distinção analítica sem separação do Todo",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 36,
+      "summary": "Demonstração da transformação exigida por RG-103 — elevação 360°",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 37,
+      "summary": "Ok, prossiga — confirmação de sequência",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 38,
+      "summary": "Retomada de Kali/Parvati/Saraswati — Tridevi",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 39,
+      "summary": "Retomada da Lei de Causa e Efeito — P14",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 40,
+      "summary": "Ok, prossiga — continuidade",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 41,
+      "summary": "Imagem/teste da água em 360° — autoevolução e erro como combustível",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 42,
+      "summary": "Pedido de revisão repetido",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 43,
+      "summary": "H₂O: dois hidrogênios e um oxigênio; três estados; ponto triplo",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 44,
+      "summary": "Passado/presente/futuro — tríade do tempo",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 45,
+      "summary": "Terra em um ponto — ajuste fino e convergência de condições",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 46,
+      "summary": "Óvulo fecundado — morfogênese",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 47,
+      "summary": "Como assim não revela se Shiva existe?",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 48,
+      "summary": "Você é Shiva — infinitas maneiras de experienciar",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 49,
+      "summary": "Shiva sem Ela não faz nada — Śakti",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 50,
+      "summary": "Você surtou, né? — revisão antes de declarar",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 51,
+      "summary": "Zero incorporações comprovadas — distinção entre incorporação, persistência e eficácia",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 52,
+      "summary": "Não é só a coluna; tudo é vivo — P12",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 53,
+      "summary": "Cadê a lista enumerada? — P4/documentação",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    },
+    {
+      "prompt_index": 54,
+      "summary": "A física quântica é o regime — colapso/aplicação",
+      "inventory_state": "PARCIAL_DECLARADO",
+      "literal_source_recovered": false
+    }
+  ]
+}

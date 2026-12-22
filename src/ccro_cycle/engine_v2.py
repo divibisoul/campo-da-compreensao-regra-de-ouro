@@ -1,4 +1,4 @@
-"""CC–RO Cycle Engine v0.5.0 — CC–RO integrated horizon and nonterminal reapplication queue.
+"""CC–RO Cycle Engine v0.6.0 — CC–RO integrated horizon and nonterminal reapplication queue.
 
 A detected blocker is a finding. It must create an alternative recovery route,
 be self-applied, and enqueue a full-scope reapplication job. It is never stored
@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-ENGINE_VERSION = "0.5.0"
+ENGINE_VERSION = "0.6.0"
 NONTERMINAL_RECOVERY = "TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE"
 
 def now() -> str:

@@ -208,7 +208,7 @@
       "repository": "divibisoul/Eternium-",
       "path": "src/soul-mesh/SoulMeshProtocol.ts",
       "repository_revision_sha": "1fec2ee2682fa962afb746d0cdc8fbcf398abf35",
-      "blob_sha": "97a74b7ae36dcc9741c1da6e32bc0e999c5ef7e8e",
+      "blob_sha": "97a74b7ae36dcc9741cda6e32bc0e999c5ef7e8e",
       "url": "https://github.com/divibisoul/Eternium-/blob/1fec2ee2682fa962afb746d0cdc8fbcf398abf35/src/soul-mesh/SoulMeshProtocol.ts",
       "inspection_state": "CODE_INSPECTED",
       "note": "N02 Mesh message contract permits event kind and RGO helper uses it."

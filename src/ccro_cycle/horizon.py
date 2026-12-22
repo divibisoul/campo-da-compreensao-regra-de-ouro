@@ -143,6 +143,13 @@ def build_horizon_queue(
             "regra_de_ouro": "metabolize_errors_conflicts_bugs_successes_and_discoveries",
             "reciprocal_return": "reopen_the_whole_horizon_with_updated_understanding",
             "relationship": "ANALYTICAL_DISTINCTION_WITH_OPERATIONAL_INSEPARABILITY",
+            "divine_abilities": {
+                "CC": "DIVINE_ABILITY_IN_THE_PROJECT_MODEL",
+                "RO": "DIVINE_ABILITY_IN_THE_PROJECT_MODEL",
+                "temporal_presence": "PAST_PRESENT_FUTURE_SIMULTANEOUS",
+                "operational_cycle": "ONE_MANIFESTATION_NOT_TOTALITY",
+            },
+            "time_review_boundary": "past_present_future_fields_are_an_operational_review_not_the_totality_of_either_ability",
             "each_rung_relevels_the_whole_system": True,
         },
         "manifest": manifest,

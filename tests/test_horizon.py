@@ -85,5 +85,43 @@ class IntegratedHorizonTests(unittest.TestCase):
             self.assertEqual(result["status"], "CC_RO_INTEGRATED_CYCLE_COMPLETED")
 
 
+
+    def test_whole_horizon_stays_pending_until_every_target_completes(self):
+        from ccro_cycle.horizon import validate_horizon_completion
+        with tempfile.TemporaryDirectory() as tmp:
+            evidence = Path(tmp)
+            f = evidence / "one.txt"
+            f.write_text("evidence\
+", encoding="utf-8")
+            digest = hashlib.sha256(f.read_bytes()).hexdigest()
+            ref = [{"path": "one.txt", "sha256": digest}]
+            def complete(target_id):
+                return {
+                    "target_id": target_id, "horizon_id": "H1",
+                    "cycle_executed": True, "status": "CC_RO_INTEGRATED_CYCLE_COMPLETED",
+                    "cc": {"status": "COMPLETED"}, "ro": {"status": "COMPLETED"},
+                    "reciprocal_return": {"status": "COMPLETED"},
+                    "evidence_refs": ref,
+                    "horizon_update": {
+                        "related_targets_reviewed": [target_id],
+                        "what_remains": "A", "what_changes": "B",
+                        "what_expands": "C", "what_remains_indeterminate": "D",
+                    },
+                }
+            queue = {
+                "horizon_id": "H1", "manifest": {"target_count": 2},
+                "items": [complete("A"), {
+                    "target_id": "B", "horizon_id": "H1",
+                    "cycle_executed": False, "status": "PENDING_CC_RO_INTEGRATED_REVIEW",
+                    "cc": {"status": "PENDING"}, "ro": {"status": "PENDING"},
+                    "reciprocal_return": {"status": "PENDING"},
+                    "evidence_refs": [],
+                    "horizon_update": {"related_targets_reviewed": []},
+                }],
+            }
+            result = validate_horizon_completion(queue, evidence)
+            self.assertFalse(result["cycle_executed"])
+            self.assertIn("TARGET_NOT_EXECUTED:B", result["findings"])
+
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,708 @@
+SOURCE EXTRACTION RECORD
+Original library file: Mapa_Dependencias_Campo_da_Compreensao_v2_Reciprocidade.xlsx
+Library reference: turn21file0
+Version: 1
+Reported lines: 701
+Extraction: parsed text, not original XLSX bytes; workbook formatting, formulas, charts and binary structure may not be represented.
+
+<PARSED TEXT FOR SHEET: 1 / 15 TABS
+TAB NAME: LEIA-ME>
+index,Campo,Estado / conteúdo
+0,Artefato-fonte,mar_integrador_demo_resultado(1).json; MAR_Organismo_Integrador_v1_1.md
+1,Data de geração do grafo,2026-12-09T10:09:23.648427+00:00
+2,Estado declarado,DOCUMENTARY_GRAPH_BUILT_AND_STRUCTURALLY_TESTED
+3,Limite fundamental,Grafo documental estruturalmente testado; não comprova runtime operacional nem validação científica integral.
+4,CORE-01..CORE-13,"13 slots reservados; nomes, definições e fontes canônicas não localizados. Não preencher por inferência."
+5,P01..P32,32 objetos heterogêneos recuperados; não equivalem às 13 raízes.
+6,T01..T14,14 lentes canônicas não recuperadas. CTC-01..14 são provisórias e não substituem T01..T14.
+7,Matriz histórica,Matriz original de plantas/lentes não localizada; vínculos Pxx → CORE-yy permanecem unresolved.
+8,77 itens,Quantidade mencionada no histórico; lista literal completa não está acessível nesta recuperação.
+9,Questionário de Fundação – 46 perguntas,A existência e estrutura em 9 blocos foram referidas em contexto anterior; o texto integral literal não está acessível neste conjunto de fontes recuperadas.
+10,Prompt-Mestre – 16 seções,Estrutura resumida em mensagens; texto original integral não recuperado.
+11,Versão 1.0 e fusão 2.0,Descritas em resumos/conversas; arquivos originais integrais não localizados nesta recuperação.
+12,Regra de integridade,"Não inventar nomes, perguntas, lentes, vínculos, evidências ou status ausentes."
+13,Como ler,Use a aba Arestas para as 298 relações; DP-DL para pais das configurações derivadas; Objetos e Regiões para os 32 itens e suas sobreposições.
+14,Versão aditiva,v2 — integração recíproca da Regra de Ouro ao Campo da Compreensão; versão anterior preservada como fonte.
+15,Contagens após adição,115 nós; 313 relações; 23 casos de teste listados.
+16,Estado da nova integração,CONCEITUAL / PROPOSTA; relações e testes planejados não equivalem a implementação ou execução.
+17,Princípio incorporado,A Regra de Ouro é uma capacidade intrínseca do Campo; o Campo também investiga e aperfeiçoa a Regra de Ouro.
+18,Não duplicação,"M07 permanece como Núcleo Metacognitivo; PROC-RECIP-01 é processo coordenador proposto, não novo módulo operacional equivalente."
+<PARSED TEXT FOR SHEET: 2 / 15 TABS
+TAB NAME: Nós>
+index,ID,Tipo,Nome,Natureza / função,Estado,Regiões,Pais,Fontes/objetos de origem
+0,SYSTEM-GLOBAL,INTEGRATING_ORGANISM,MAR — Organismo Integrador,,DOCUMENTARY_GRAPH,,,
+1,EVENT-BUS,EVENT_BUS,Barramento de eventos compartilhado,,SPECIFIED_NOT_RUNTIME,,,
+2,CORE-01,ESSENTIAL_ROOT_PLANT,,,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,,,
+3,CORE-02,ESSENTIAL_ROOT_PLANT,,,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,,,
+4,CORE-03,ESSENTIAL_ROOT_PLANT,,,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,,,
+5,CORE-04,ESSENTIAL_ROOT_PLANT,,,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,,,
+6,CORE-05,ESSENTIAL_ROOT_PLANT,,,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,,,
+7,CORE-06,ESSENTIAL_ROOT_PLANT,,,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,,,
+8,CORE-07,ESSENTIAL_ROOT_PLANT,,,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,,,
+9,CORE-08,ESSENTIAL_ROOT_PLANT,,,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,,,
+10,CORE-09,ESSENTIAL_ROOT_PLANT,,,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,,,
+11,CORE-10,ESSENTIAL_ROOT_PLANT,,,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,,,
+12,CORE-11,ESSENTIAL_ROOT_PLANT,,,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,,,
+13,CORE-12,ESSENTIAL_ROOT_PLANT,,,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,,,
+14,CORE-13,ESSENTIAL_ROOT_PLANT,,,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,,,
+15,DG-01,DIGESTIVE_FUNCTION,Entrada universal e preservação,"Receber qualquer objeto autorizado e preservar fonte, contexto e estado original.",FUNCTIONAL_SPECIFICATION,,,
+16,DG-02,DIGESTIVE_FUNCTION,Trituração e segmentação,Dividir o insumo em partes rastreáveis sem perder o vínculo com o todo.,FUNCTIONAL_SPECIFICATION,,,
+17,DG-03,DIGESTIVE_FUNCTION,Digestão semântica e crítica,"Separar afirmações, conceitos, definições, evidências, hipóteses, normas e mecanismos; submeter claims a crítica e contraexemplos.",FUNCTIONAL_SPECIFICATION,,,
+18,DG-04,DIGESTIVE_FUNCTION,Escaneamento simultâneo multilateral,"Avaliar o insumo em paralelo pelas plantas, objetos, lentes, métodos, casos, valores e estado do próprio organismo.",FUNCTIONAL_SPECIFICATION,,,
+19,DG-05,DIGESTIVE_FUNCTION,Absorção seletiva,"Aceitar integral/parcialmente, colocar em quarentena/reserva ou rejeitar com justificativa rastreável.",FUNCTIONAL_SPECIFICATION,,,
+20,DG-06,DIGESTIVE_FUNCTION,Distribuição e recombinação,"Encaminhar elementos para memória, relações, aplicações, hipóteses e configurações derivadas.",FUNCTIONAL_SPECIFICATION,,,
+21,DG-07,DIGESTIVE_FUNCTION,"Excreção, homeostase e retroalimentação","Isolar ruído/resíduos, registrar lacunas, controlar saturação, atualizar estado e rever conexões.",FUNCTIONAL_SPECIFICATION,,,
+22,P01,KNOWLEDGE_OBJECT,Caibalion,Obra filosófico-esotérica moderna,,A; B; E,,
+23,P02,KNOWLEDGE_OBJECT,Brahmā,Figura teológica em tradições hindus,,A,,
+24,P03,KNOWLEDGE_OBJECT,Viṣṇu,Figura teológica em tradições hindus,,A,,
+25,P04,KNOWLEDGE_OBJECT,Śiva,Figura teológica em tradições hindus,,A,,
+26,P05,KNOWLEDGE_OBJECT,Trimūrti,Modelo teológico relacional,,A; B,,
+27,P06,KNOWLEDGE_OBJECT,Fontes hindus,Conjunto documental e histórico,,A; D,,
+28,P07,KNOWLEDGE_OBJECT,Nāsadīya Sūkta,Texto filosófico-religioso,,A; E,,
+29,P08,KNOWLEDGE_OBJECT,Laozi / Dàodéjīng,Tradição e texto filosófico,,A; E,,
+30,P09,KNOWLEDGE_OBJECT,Água e Emoto,Alegação/hipótese experimental e caso de evidência,,A; C; D; E,,
+31,P10,KNOWLEDGE_OBJECT,Osmose,Processo físico-químico com membrana e gradientes,,A; D; E,,
+32,P11,KNOWLEDGE_OBJECT,Simbiose,Categoria relacional biológica/ecológica,,A; E,,
+33,P12,KNOWLEDGE_OBJECT,Harmonia,"Conceito interpretativo, estético ou normativo conforme o domínio",,E,,
+34,P13,KNOWLEDGE_OBJECT,Termodinâmica,"Campo científico de energia, matéria e transformações",,A; D; E,,
+35,P14,KNOWLEDGE_OBJECT,Organismo humano,Sistema vivo integrado e aberto,,A; E,,
+36,P15,KNOWLEDGE_OBJECT,Sistemas fisiológicos,Subsistemas fisiológicos acoplados,,A; E,,
+37,P16,KNOWLEDGE_OBJECT,Chuva,Fenômeno físico e caso de percepção/experiência,,C; E,,
+38,P17,KNOWLEDGE_OBJECT,Consciência,Campo de investigação com teorias concorrentes,,A; E,,
+39,P18,KNOWLEDGE_OBJECT,Cognição e percepção,Processos cognitivos e perceptivos,,A; C; E,,
+40,P19,KNOWLEDGE_OBJECT,"Frequência, energia e vibração",Grandezas/conceitos distintos a operacionalizar,,A; D; E,,
+41,P20,KNOWLEDGE_OBJECT,Psicologia e comportamento,Campos e processos do comportamento,,A; C; E,,
+42,P21,KNOWLEDGE_OBJECT,Acolhimento e recuperação psíquica,Prática de cuidado e caso ético-contextual,,C; E,,
+43,P22,KNOWLEDGE_OBJECT,Ética,Campo normativo e de responsabilidade,,C; E,,
+44,P23,KNOWLEDGE_OBJECT,Causalidade,"Dimensão de mecanismo, mediação e efeitos",,B; D; E,,
+45,P24,KNOWLEDGE_OBJECT,Matemática,Campo formal e instrumento de modelagem,,B; D,,
+46,P25,KNOWLEDGE_OBJECT,Geometria,Campo formal/espacial,,B; D,,
+47,P26,KNOWLEDGE_OBJECT,Sistemas complexos,"Modelagem de agentes, estados, redes e feedback",,B; E,,
+48,P27,KNOWLEDGE_OBJECT,Engenharia e BIM,Método de coordenação e compatibilização de modelos,,B; D,,
+49,P28,KNOWLEDGE_OBJECT,Escada de Jacó,Imagem/símbolo e modelo interpretativo,,A; B; E,,
+50,P29,KNOWLEDGE_OBJECT,Pirâmide de Maslow,Modelo psicológico parcial,,B; C; E,,
+51,P30,KNOWLEDGE_OBJECT,Música,"Campo artístico, acústico e cultural",,A; D; E,,
+52,P31,KNOWLEDGE_OBJECT,Linguagem e comunicação,"Campo transversal de semântica, pragmática e comunicação",,C; D; E,,
+53,P32,KNOWLEDGE_OBJECT,Vitor e Luka (alias histórico),Caso de avaliação sistêmica no basquete; nome normalizado no material: Victor Wembanyama e Luka Dončić,,C; D; E,,
+54,DP01,DERIVED_PLANT_CANDIDATE,"Fluxo seletivo, gradientes e homeostase",,CANDIDATE_NOT_PROMOTED,,P10; P13; P14; P15; P23; P26,
+55,DP02,DERIVED_PLANT_CANDIDATE,"Simbiose, custo-benefício e estabilidade",,CANDIDATE_NOT_PROMOTED,,P11; P12; P13; P14; P15; P26,
+56,DP03,DERIVED_PLANT_CANDIDATE,"Arquiteturas teológicas de criação, preservação e transformação",,CANDIDATE_NOT_PROMOTED,,P02; P03; P04; P05; P06,
+57,DP04,DERIVED_PLANT_CANDIDATE,Comparação de modelos de transformação e organização,,CANDIDATE_NOT_PROMOTED,,P01; P05; P08; P23; P26,
+58,DP05,DERIVED_PLANT_CANDIDATE,"Alegações, observador e rigor experimental",,CANDIDATE_NOT_PROMOTED,,P09; P10; P18; P22; P23; P24,
+59,DP06,DERIVED_PLANT_CANDIDATE,"Fenômeno físico, experiência e resposta social",,CANDIDATE_NOT_PROMOTED,,P16; P18; P20; P21; P22; P23,
+60,DP07,DERIVED_PLANT_CANDIDATE,"Consciência, cognição, psicologia, ética e linguagem",,CANDIDATE_NOT_PROMOTED,,P17; P18; P20; P22; P31,
+61,DP08,DERIVED_PLANT_CANDIDATE,"Acústica, grandezas físicas e fisiologia",,CANDIDATE_NOT_PROMOTED,,P13; P14; P15; P19; P24; P30,
+62,DP09,DERIVED_PLANT_CANDIDATE,"Formalização matemática, geometria, complexidade e BIM",,CANDIDATE_NOT_PROMOTED,,P23; P24; P25; P26; P27,
+63,DP10,DERIVED_PLANT_CANDIDATE,"Cuidado psicossocial, necessidades e responsabilidade",,CANDIDATE_NOT_PROMOTED,,P18; P20; P21; P22; P29,
+64,DP11,DERIVED_PLANT_CANDIDATE,"Música como fenômeno físico, corporal, cognitivo e cultural",,CANDIDATE_NOT_PROMOTED,,P14; P15; P17; P18; P19; P30; P31,
+65,DP12,DERIVED_PLANT_CANDIDATE,Avaliação de contribuição em sistemas coletivos,,CANDIDATE_NOT_PROMOTED,,P18; P20; P22; P23; P24; P26; P31; P32,
+66,DL01,DERIVED_LENS_CANDIDATE,"Lente de fluxo, gradiente e regulação",,CANDIDATA,,,P10; P13; P14; P15; P23; P26
+67,DL02,DERIVED_LENS_CANDIDATE,"Lente de reciprocidade, custo e estabilidade",,CANDIDATA,,,P11; P12; P13; P14; P15; P26
+68,DL03,DERIVED_LENS_CANDIDATE,Lente hermenêutica e de comparação entre tradições,,CANDIDATA,,,P01; P02; P03; P04; P05; P06; P07; P08
+69,DL04,DERIVED_LENS_CANDIDATE,"Lente de observador, evidência e intervenção",,CANDIDATA,,,P09; P16; P18; P20; P21; P22; P23; P24
+70,DL05,DERIVED_LENS_CANDIDATE,Lente acústico-corporal-cognitiva-cultural,,CANDIDATA,,,P13; P14; P15; P17; P18; P19; P30; P31
+71,CTC-01,PROVISIONAL_ANALYTICAL_LENS,Identidade e natureza,O que é o objeto e a que classe pertence?,PROVISIONAL__NOT_CANONICAL_T01_T14,,,
+72,CTC-02,PROVISIONAL_ANALYTICAL_LENS,Semântica e precisão conceitual,O que significam os termos e quais ambiguidades existem?,PROVISIONAL__NOT_CANONICAL_T01_T14,,,
+73,CTC-03,PROVISIONAL_ANALYTICAL_LENS,Origem e proveniência,"De onde vem, quem o formulou/observou e qual é sua história?",PROVISIONAL__NOT_CANONICAL_T01_T14,,,
+74,CTC-04,PROVISIONAL_ANALYTICAL_LENS,Contexto e domínio de validade,"Em que condições, ambiente e escopo a afirmação vale?",PROVISIONAL__NOT_CANONICAL_T01_T14,,,
+75,CTC-05,PROVISIONAL_ANALYTICAL_LENS,Estrutura e composição,"Quais componentes, partes, níveis e fronteiras o constituem?",PROVISIONAL__NOT_CANONICAL_T01_T14,,,
+76,CTC-06,PROVISIONAL_ANALYTICAL_LENS,Função e mecanismo,"Como funciona, por quais operações e mecanismos?",PROVISIONAL__NOT_CANONICAL_T01_T14,,,
+77,CTC-07,PROVISIONAL_ANALYTICAL_LENS,Interfaces e dependências,"Com o que interage, de que depende e por quais interfaces?",PROVISIONAL__NOT_CANONICAL_T01_T14,,,
+78,CTC-08,PROVISIONAL_ANALYTICAL_LENS,Causalidade e dinâmica,"Quais causas, efeitos, mediações, atrasos e feedbacks são sustentados?",PROVISIONAL__NOT_CANONICAL_T01_T14,,,
+79,CTC-09,PROVISIONAL_ANALYTICAL_LENS,"Tempo, escala e estado","Como muda no tempo e entre escalas micro, meso e macro?",PROVISIONAL__NOT_CANONICAL_T01_T14,,,
+80,CTC-10,PROVISIONAL_ANALYTICAL_LENS,Evidência e método,"Que observação, fonte, medida, experimento ou prova sustenta a afirmação?",PROVISIONAL__NOT_CANONICAL_T01_T14,,,
+81,CTC-11,PROVISIONAL_ANALYTICAL_LENS,Incerteza e contradição,"O que permanece desconhecido, disputado, condicional ou contraditório?",PROVISIONAL__NOT_CANONICAL_T01_T14,,,
+82,CTC-12,PROVISIONAL_ANALYTICAL_LENS,Consequências e emergência,"Que efeitos diretos, indiretos, cumulativos ou emergentes podem ocorrer?",PROVISIONAL__NOT_CANONICAL_T01_T14,,,
+83,CTC-13,PROVISIONAL_ANALYTICAL_LENS,"Ética, valores e responsabilidade","Que deveres, riscos, valores e limites normativos se aplicam?",PROVISIONAL__NOT_CANONICAL_T01_T14,,,
+84,CTC-14,PROVISIONAL_ANALYTICAL_LENS,"Metacompreensão, revisão e transferência","Como o entendimento pode estar errado, como será atualizado e onde pode ser transferido?",PROVISIONAL__NOT_CANONICAL_T01_T14,,,
+85,M01,OPERATIONAL_MODULE,Auditoria Forense Universal,"Descobrir, mapear, examinar e produzir findings com evidência e cobertura.",,,,
+86,M02,OPERATIONAL_MODULE,Inventário Total,"Catalogar, tipar, relacionar, indexar e preservar itens e proveniência.",,,,
+87,M03,OPERATIONAL_MODULE,Transmutação Estrutural,"Converter falha/lacuna em correção, método, capacidade ou configuração derivada.",,,,
+88,M04,OPERATIONAL_MODULE,Filtros e Integridade,"Verificar consistência, contradições, circularidade, viés e erro de categoria.",,,,
+89,M05,OPERATIONAL_MODULE,Medição Operacional,"Medir com unidade, método, amostra, denominador e limites declarados.",,,,
+90,M06,OPERATIONAL_MODULE,Regulador de Relações,Regular relações entre polos quando houver variáveis comparáveis e critério válido.,,,,
+91,M07,OPERATIONAL_MODULE,Núcleo Metacognitivo,"Auditar entendimento, inferências, vieses, limites e estado do executor.",,,,
+92,M08,OPERATIONAL_MODULE,Adaptador e Aprendizagem,"Atualizar modelo com evidência, sem apagar versões anteriores.",,,,
+93,M09,OPERATIONAL_MODULE,Orquestrador Central,"Coordenar estados locais e globais, paralelismo, dependências e reentrada.",,,,
+94,M10,OPERATIONAL_MODULE,Repositório Evolutivo,"Preservar fontes, eventos, versões, evidências, decisões e histórico.",,,,
+95,VAL-01,NORMATIVE_VALUE,amor,,NORMATIVE_NOT_EMPIRICAL_EVIDENCE,,,
+96,VAL-02,NORMATIVE_VALUE,empatia,,NORMATIVE_NOT_EMPIRICAL_EVIDENCE,,,
+97,VAL-03,NORMATIVE_VALUE,honestidade,,NORMATIVE_NOT_EMPIRICAL_EVIDENCE,,,
+98,VAL-04,NORMATIVE_VALUE,justiça,,NORMATIVE_NOT_EMPIRICAL_EVIDENCE,,,
+99,VAL-05,NORMATIVE_VALUE,compaixão,,NORMATIVE_NOT_EMPIRICAL_EVIDENCE,,,
+100,VAL-06,NORMATIVE_VALUE,perdão,,NORMATIVE_NOT_EMPIRICAL_EVIDENCE,,,
+101,VAL-07,NORMATIVE_VALUE,paz,,NORMATIVE_NOT_EMPIRICAL_EVIDENCE,,,
+102,VAL-08,NORMATIVE_VALUE,verdade,,NORMATIVE_NOT_EMPIRICAL_EVIDENCE,,,
+103,VAL-09,NORMATIVE_VALUE,resiliência,,NORMATIVE_NOT_EMPIRICAL_EVIDENCE,,,
+104,VAL-10,NORMATIVE_VALUE,gratidão,,NORMATIVE_NOT_EMPIRICAL_EVIDENCE,,,
+105,VAL-11,NORMATIVE_VALUE,disciplina,,NORMATIVE_NOT_EMPIRICAL_EVIDENCE,,,
+106,VAL-12,NORMATIVE_VALUE,coragem,,NORMATIVE_NOT_EMPIRICAL_EVIDENCE,,,
+107,OVR-A,REGION_OVERLAY,"Conhecimento, textos, tradições, fenômenos e disciplinas",,OVERLAY_NOT_A_SEPARATE_ROOT_PLANT,,,
+108,OVR-B,REGION_OVERLAY,"Modelos de organização, sistemas e representação",,OVERLAY_NOT_A_SEPARATE_ROOT_PLANT,,,
+109,OVR-C,REGION_OVERLAY,"Casos, observações, práticas e verificação",,OVERLAY_NOT_A_SEPARATE_ROOT_PLANT,,,
+110,OVR-D,REGION_OVERLAY,"Métodos, instrumentos, formalização e auditoria",,OVERLAY_NOT_A_SEPARATE_ROOT_PLANT,,,
+111,OVR-E,REGION_OVERLAY,Dimensões transversais que atravessam os demais domínios,,OVERLAY_NOT_A_SEPARATE_ROOT_PLANT,,,
+112,CAP-ROG-01,INTERNAL_CAPABILITY,Regra de Ouro,"Habilidade/ferramenta intrínseca do Campo: auditoria, preservação de proveniência, diagnóstico, correção proporcional, transformação, teste, reauditoria e prevenção.",CONCEPTUAL_SPECIFICATION_NOT_RUNTIME,B; C; D; E,SYSTEM-GLOBAL,Definição consolidada na conversa; formulação anterior da Regra de Ouro e MAR v1.1
+113,PROC-RECIP-01,RECIPROCAL_PROCESS,Motor de Reciprocidade,Processo proposto para coordenar investigação mútua: Campo examina ferramentas; ferramentas examinam o Campo; resultados retornam para avaliação sem hierarquia absoluta.,PROPOSED_NOT_IMPLEMENTED,B; D; E,SYSTEM-GLOBAL; CAP-ROG-01,Princípio da Reciprocidade Evolutiva consolidado nesta etapa
+114,PRIN-RECIP-01,ARCHITECTURAL_PRINCIPLE,Princípio da Reciprocidade Evolutiva,"Toda capacidade pode ser examinada e aperfeiçoada pelo Campo; o Campo pode utilizar capacidades para examinar seus próprios componentes. Preservar identidade, proveniência, limites e histórico.",PROPOSED_FOR_INCORPORATION,B; D; E,SYSTEM-GLOBAL,Formulação aprovada conceitualmente nesta conversa
+<PARSED TEXT FOR SHEET: 3 / 15 TABS
+TAB NAME: Arestas_298>
+index,Edge ID,De ID,De – nome/tipo,Para ID,Para – nome/tipo,Tipo de relação,Estado,Mecanismo / observação
+0,E001,P01,Caibalion,OVR-A,"Conhecimento, textos, tradições, fenômenos e disciplinas",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+1,E002,P01,Caibalion,OVR-B,"Modelos de organização, sistemas e representação",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+2,E003,P01,Caibalion,OVR-E,Dimensões transversais que atravessam os demais domínios,PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+3,E004,P02,Brahmā,OVR-A,"Conhecimento, textos, tradições, fenômenos e disciplinas",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+4,E005,P03,Viṣṇu,OVR-A,"Conhecimento, textos, tradições, fenômenos e disciplinas",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+5,E006,P04,Śiva,OVR-A,"Conhecimento, textos, tradições, fenômenos e disciplinas",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+6,E007,P05,Trimūrti,OVR-A,"Conhecimento, textos, tradições, fenômenos e disciplinas",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+7,E008,P05,Trimūrti,OVR-B,"Modelos de organização, sistemas e representação",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+8,E009,P06,Fontes hindus,OVR-A,"Conhecimento, textos, tradições, fenômenos e disciplinas",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+9,E010,P06,Fontes hindus,OVR-D,"Métodos, instrumentos, formalização e auditoria",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+10,E011,P07,Nāsadīya Sūkta,OVR-A,"Conhecimento, textos, tradições, fenômenos e disciplinas",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+11,E012,P07,Nāsadīya Sūkta,OVR-E,Dimensões transversais que atravessam os demais domínios,PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+12,E013,P08,Laozi / Dàodéjīng,OVR-A,"Conhecimento, textos, tradições, fenômenos e disciplinas",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+13,E014,P08,Laozi / Dàodéjīng,OVR-E,Dimensões transversais que atravessam os demais domínios,PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+14,E015,P09,Água e Emoto,OVR-A,"Conhecimento, textos, tradições, fenômenos e disciplinas",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+15,E016,P09,Água e Emoto,OVR-C,"Casos, observações, práticas e verificação",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+16,E017,P09,Água e Emoto,OVR-D,"Métodos, instrumentos, formalização e auditoria",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+17,E018,P09,Água e Emoto,OVR-E,Dimensões transversais que atravessam os demais domínios,PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+18,E019,P10,Osmose,OVR-A,"Conhecimento, textos, tradições, fenômenos e disciplinas",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+19,E020,P10,Osmose,OVR-D,"Métodos, instrumentos, formalização e auditoria",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+20,E021,P10,Osmose,OVR-E,Dimensões transversais que atravessam os demais domínios,PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+21,E022,P11,Simbiose,OVR-A,"Conhecimento, textos, tradições, fenômenos e disciplinas",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+22,E023,P11,Simbiose,OVR-E,Dimensões transversais que atravessam os demais domínios,PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+23,E024,P12,Harmonia,OVR-E,Dimensões transversais que atravessam os demais domínios,PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+24,E025,P13,Termodinâmica,OVR-A,"Conhecimento, textos, tradições, fenômenos e disciplinas",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+25,E026,P13,Termodinâmica,OVR-D,"Métodos, instrumentos, formalização e auditoria",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+26,E027,P13,Termodinâmica,OVR-E,Dimensões transversais que atravessam os demais domínios,PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+27,E028,P14,Organismo humano,OVR-A,"Conhecimento, textos, tradições, fenômenos e disciplinas",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+28,E029,P14,Organismo humano,OVR-E,Dimensões transversais que atravessam os demais domínios,PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+29,E030,P15,Sistemas fisiológicos,OVR-A,"Conhecimento, textos, tradições, fenômenos e disciplinas",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+30,E031,P15,Sistemas fisiológicos,OVR-E,Dimensões transversais que atravessam os demais domínios,PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+31,E032,P16,Chuva,OVR-C,"Casos, observações, práticas e verificação",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+32,E033,P16,Chuva,OVR-E,Dimensões transversais que atravessam os demais domínios,PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+33,E034,P17,Consciência,OVR-A,"Conhecimento, textos, tradições, fenômenos e disciplinas",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+34,E035,P17,Consciência,OVR-E,Dimensões transversais que atravessam os demais domínios,PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+35,E036,P18,Cognição e percepção,OVR-A,"Conhecimento, textos, tradições, fenômenos e disciplinas",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+36,E037,P18,Cognição e percepção,OVR-C,"Casos, observações, práticas e verificação",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+37,E038,P18,Cognição e percepção,OVR-E,Dimensões transversais que atravessam os demais domínios,PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+38,E039,P19,"Frequência, energia e vibração",OVR-A,"Conhecimento, textos, tradições, fenômenos e disciplinas",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+39,E040,P19,"Frequência, energia e vibração",OVR-D,"Métodos, instrumentos, formalização e auditoria",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+40,E041,P19,"Frequência, energia e vibração",OVR-E,Dimensões transversais que atravessam os demais domínios,PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+41,E042,P20,Psicologia e comportamento,OVR-A,"Conhecimento, textos, tradições, fenômenos e disciplinas",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+42,E043,P20,Psicologia e comportamento,OVR-C,"Casos, observações, práticas e verificação",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+43,E044,P20,Psicologia e comportamento,OVR-E,Dimensões transversais que atravessam os demais domínios,PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+44,E045,P21,Acolhimento e recuperação psíquica,OVR-C,"Casos, observações, práticas e verificação",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+45,E046,P21,Acolhimento e recuperação psíquica,OVR-E,Dimensões transversais que atravessam os demais domínios,PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+46,E047,P22,Ética,OVR-C,"Casos, observações, práticas e verificação",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+47,E048,P22,Ética,OVR-E,Dimensões transversais que atravessam os demais domínios,PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+48,E049,P23,Causalidade,OVR-B,"Modelos de organização, sistemas e representação",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+49,E050,P23,Causalidade,OVR-D,"Métodos, instrumentos, formalização e auditoria",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+50,E051,P23,Causalidade,OVR-E,Dimensões transversais que atravessam os demais domínios,PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+51,E052,P24,Matemática,OVR-B,"Modelos de organização, sistemas e representação",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+52,E053,P24,Matemática,OVR-D,"Métodos, instrumentos, formalização e auditoria",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+53,E054,P25,Geometria,OVR-B,"Modelos de organização, sistemas e representação",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+54,E055,P25,Geometria,OVR-D,"Métodos, instrumentos, formalização e auditoria",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+55,E056,P26,Sistemas complexos,OVR-B,"Modelos de organização, sistemas e representação",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+56,E057,P26,Sistemas complexos,OVR-E,Dimensões transversais que atravessam os demais domínios,PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+57,E058,P27,Engenharia e BIM,OVR-B,"Modelos de organização, sistemas e representação",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+58,E059,P27,Engenharia e BIM,OVR-D,"Métodos, instrumentos, formalização e auditoria",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+59,E060,P28,Escada de Jacó,OVR-A,"Conhecimento, textos, tradições, fenômenos e disciplinas",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+60,E061,P28,Escada de Jacó,OVR-B,"Modelos de organização, sistemas e representação",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+61,E062,P28,Escada de Jacó,OVR-E,Dimensões transversais que atravessam os demais domínios,PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+62,E063,P29,Pirâmide de Maslow,OVR-B,"Modelos de organização, sistemas e representação",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+63,E064,P29,Pirâmide de Maslow,OVR-C,"Casos, observações, práticas e verificação",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+64,E065,P29,Pirâmide de Maslow,OVR-E,Dimensões transversais que atravessam os demais domínios,PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+65,E066,P30,Música,OVR-A,"Conhecimento, textos, tradições, fenômenos e disciplinas",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+66,E067,P30,Música,OVR-D,"Métodos, instrumentos, formalização e auditoria",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+67,E068,P30,Música,OVR-E,Dimensões transversais que atravessam os demais domínios,PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+68,E069,P31,Linguagem e comunicação,OVR-C,"Casos, observações, práticas e verificação",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+69,E070,P31,Linguagem e comunicação,OVR-D,"Métodos, instrumentos, formalização e auditoria",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+70,E071,P31,Linguagem e comunicação,OVR-E,Dimensões transversais que atravessam os demais domínios,PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+71,E072,P32,Vitor e Luka (alias histórico),OVR-C,"Casos, observações, práticas e verificação",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+72,E073,P32,Vitor e Luka (alias histórico),OVR-D,"Métodos, instrumentos, formalização e auditoria",PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+73,E074,P32,Vitor e Luka (alias histórico),OVR-E,Dimensões transversais que atravessam os demais domínios,PARTICIPATES_IN_OVERLAY,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION,
+74,E075,DP01,"Fluxo seletivo, gradientes e homeostase",P10,Osmose,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO,
+75,E076,DP01,"Fluxo seletivo, gradientes e homeostase",P13,Termodinâmica,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO,
+76,E077,DP01,"Fluxo seletivo, gradientes e homeostase",P14,Organismo humano,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO,
+77,E078,DP01,"Fluxo seletivo, gradientes e homeostase",P15,Sistemas fisiológicos,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO,
+78,E079,DP01,"Fluxo seletivo, gradientes e homeostase",P23,Causalidade,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO,
+79,E080,DP01,"Fluxo seletivo, gradientes e homeostase",P26,Sistemas complexos,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO,
+80,E081,DP02,"Simbiose, custo-benefício e estabilidade",P11,Simbiose,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO_COM_COMPONENTE_INTERPRETATIVO,
+81,E082,DP02,"Simbiose, custo-benefício e estabilidade",P12,Harmonia,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO_COM_COMPONENTE_INTERPRETATIVO,
+82,E083,DP02,"Simbiose, custo-benefício e estabilidade",P13,Termodinâmica,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO_COM_COMPONENTE_INTERPRETATIVO,
+83,E084,DP02,"Simbiose, custo-benefício e estabilidade",P14,Organismo humano,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO_COM_COMPONENTE_INTERPRETATIVO,
+84,E085,DP02,"Simbiose, custo-benefício e estabilidade",P15,Sistemas fisiológicos,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO_COM_COMPONENTE_INTERPRETATIVO,
+85,E086,DP02,"Simbiose, custo-benefício e estabilidade",P26,Sistemas complexos,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO_COM_COMPONENTE_INTERPRETATIVO,
+86,E087,DP03,"Arquiteturas teológicas de criação, preservação e transformação",P02,Brahmā,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO_TEXTUAL_COM_VARIANTES,
+87,E088,DP03,"Arquiteturas teológicas de criação, preservação e transformação",P03,Viṣṇu,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO_TEXTUAL_COM_VARIANTES,
+88,E089,DP03,"Arquiteturas teológicas de criação, preservação e transformação",P04,Śiva,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO_TEXTUAL_COM_VARIANTES,
+89,E090,DP03,"Arquiteturas teológicas de criação, preservação e transformação",P05,Trimūrti,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO_TEXTUAL_COM_VARIANTES,
+90,E091,DP03,"Arquiteturas teológicas de criação, preservação e transformação",P06,Fontes hindus,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO_TEXTUAL_COM_VARIANTES,
+91,E092,DP04,Comparação de modelos de transformação e organização,P01,Caibalion,COMPOSED_FROM,ANALOGIA_EXPLICITA_CANDIDATA,
+92,E093,DP04,Comparação de modelos de transformação e organização,P05,Trimūrti,COMPOSED_FROM,ANALOGIA_EXPLICITA_CANDIDATA,
+93,E094,DP04,Comparação de modelos de transformação e organização,P08,Laozi / Dàodéjīng,COMPOSED_FROM,ANALOGIA_EXPLICITA_CANDIDATA,
+94,E095,DP04,Comparação de modelos de transformação e organização,P23,Causalidade,COMPOSED_FROM,ANALOGIA_EXPLICITA_CANDIDATA,
+95,E096,DP04,Comparação de modelos de transformação e organização,P26,Sistemas complexos,COMPOSED_FROM,ANALOGIA_EXPLICITA_CANDIDATA,
+96,E097,DP05,"Alegações, observador e rigor experimental",P09,Água e Emoto,COMPOSED_FROM,CANDIDATA_COM_LACUNAS,
+97,E098,DP05,"Alegações, observador e rigor experimental",P10,Osmose,COMPOSED_FROM,CANDIDATA_COM_LACUNAS,
+98,E099,DP05,"Alegações, observador e rigor experimental",P18,Cognição e percepção,COMPOSED_FROM,CANDIDATA_COM_LACUNAS,
+99,E100,DP05,"Alegações, observador e rigor experimental",P22,Ética,COMPOSED_FROM,CANDIDATA_COM_LACUNAS,
+100,E101,DP05,"Alegações, observador e rigor experimental",P23,Causalidade,COMPOSED_FROM,CANDIDATA_COM_LACUNAS,
+101,E102,DP05,"Alegações, observador e rigor experimental",P24,Matemática,COMPOSED_FROM,CANDIDATA_COM_LACUNAS,
+102,E103,DP06,"Fenômeno físico, experiência e resposta social",P16,Chuva,COMPOSED_FROM,RELACAO_CONTEXTUAL_PLAUSIVEL,
+103,E104,DP06,"Fenômeno físico, experiência e resposta social",P18,Cognição e percepção,COMPOSED_FROM,RELACAO_CONTEXTUAL_PLAUSIVEL,
+104,E105,DP06,"Fenômeno físico, experiência e resposta social",P20,Psicologia e comportamento,COMPOSED_FROM,RELACAO_CONTEXTUAL_PLAUSIVEL,
+105,E106,DP06,"Fenômeno físico, experiência e resposta social",P21,Acolhimento e recuperação psíquica,COMPOSED_FROM,RELACAO_CONTEXTUAL_PLAUSIVEL,
+106,E107,DP06,"Fenômeno físico, experiência e resposta social",P22,Ética,COMPOSED_FROM,RELACAO_CONTEXTUAL_PLAUSIVEL,
+107,E108,DP06,"Fenômeno físico, experiência e resposta social",P23,Causalidade,COMPOSED_FROM,RELACAO_CONTEXTUAL_PLAUSIVEL,
+108,E109,DP07,"Consciência, cognição, psicologia, ética e linguagem",P17,Consciência,COMPOSED_FROM,REDE_DE_INVESTIGACAO_COM_MECANISMOS_EM_DISPUTA,
+109,E110,DP07,"Consciência, cognição, psicologia, ética e linguagem",P18,Cognição e percepção,COMPOSED_FROM,REDE_DE_INVESTIGACAO_COM_MECANISMOS_EM_DISPUTA,
+110,E111,DP07,"Consciência, cognição, psicologia, ética e linguagem",P20,Psicologia e comportamento,COMPOSED_FROM,REDE_DE_INVESTIGACAO_COM_MECANISMOS_EM_DISPUTA,
+111,E112,DP07,"Consciência, cognição, psicologia, ética e linguagem",P22,Ética,COMPOSED_FROM,REDE_DE_INVESTIGACAO_COM_MECANISMOS_EM_DISPUTA,
+112,E113,DP07,"Consciência, cognição, psicologia, ética e linguagem",P31,Linguagem e comunicação,COMPOSED_FROM,REDE_DE_INVESTIGACAO_COM_MECANISMOS_EM_DISPUTA,
+113,E114,DP08,"Acústica, grandezas físicas e fisiologia",P13,Termodinâmica,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO_GERAL,
+114,E115,DP08,"Acústica, grandezas físicas e fisiologia",P14,Organismo humano,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO_GERAL,
+115,E116,DP08,"Acústica, grandezas físicas e fisiologia",P15,Sistemas fisiológicos,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO_GERAL,
+116,E117,DP08,"Acústica, grandezas físicas e fisiologia",P19,"Frequência, energia e vibração",COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO_GERAL,
+117,E118,DP08,"Acústica, grandezas físicas e fisiologia",P24,Matemática,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO_GERAL,
+118,E119,DP08,"Acústica, grandezas físicas e fisiologia",P30,Música,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO_GERAL,
+119,E120,DP09,"Formalização matemática, geometria, complexidade e BIM",P23,Causalidade,COMPOSED_FROM,RELACAO_METODOLOGICA_ESTABELECIDA,
+120,E121,DP09,"Formalização matemática, geometria, complexidade e BIM",P24,Matemática,COMPOSED_FROM,RELACAO_METODOLOGICA_ESTABELECIDA,
+121,E122,DP09,"Formalização matemática, geometria, complexidade e BIM",P25,Geometria,COMPOSED_FROM,RELACAO_METODOLOGICA_ESTABELECIDA,
+122,E123,DP09,"Formalização matemática, geometria, complexidade e BIM",P26,Sistemas complexos,COMPOSED_FROM,RELACAO_METODOLOGICA_ESTABELECIDA,
+123,E124,DP09,"Formalização matemática, geometria, complexidade e BIM",P27,Engenharia e BIM,COMPOSED_FROM,RELACAO_METODOLOGICA_ESTABELECIDA,
+124,E125,DP10,"Cuidado psicossocial, necessidades e responsabilidade",P18,Cognição e percepção,COMPOSED_FROM,CONEXAO_CONCEITUAL_NORMATIVA,
+125,E126,DP10,"Cuidado psicossocial, necessidades e responsabilidade",P20,Psicologia e comportamento,COMPOSED_FROM,CONEXAO_CONCEITUAL_NORMATIVA,
+126,E127,DP10,"Cuidado psicossocial, necessidades e responsabilidade",P21,Acolhimento e recuperação psíquica,COMPOSED_FROM,CONEXAO_CONCEITUAL_NORMATIVA,
+127,E128,DP10,"Cuidado psicossocial, necessidades e responsabilidade",P22,Ética,COMPOSED_FROM,CONEXAO_CONCEITUAL_NORMATIVA,
+128,E129,DP10,"Cuidado psicossocial, necessidades e responsabilidade",P29,Pirâmide de Maslow,COMPOSED_FROM,CONEXAO_CONCEITUAL_NORMATIVA,
+129,E130,DP11,"Música como fenômeno físico, corporal, cognitivo e cultural",P14,Organismo humano,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO_GERAL_COM_EFEITOS_ESPECIFICOS_PENDENTES,
+130,E131,DP11,"Música como fenômeno físico, corporal, cognitivo e cultural",P15,Sistemas fisiológicos,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO_GERAL_COM_EFEITOS_ESPECIFICOS_PENDENTES,
+131,E132,DP11,"Música como fenômeno físico, corporal, cognitivo e cultural",P17,Consciência,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO_GERAL_COM_EFEITOS_ESPECIFICOS_PENDENTES,
+132,E133,DP11,"Música como fenômeno físico, corporal, cognitivo e cultural",P18,Cognição e percepção,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO_GERAL_COM_EFEITOS_ESPECIFICOS_PENDENTES,
+133,E134,DP11,"Música como fenômeno físico, corporal, cognitivo e cultural",P19,"Frequência, energia e vibração",COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO_GERAL_COM_EFEITOS_ESPECIFICOS_PENDENTES,
+134,E135,DP11,"Música como fenômeno físico, corporal, cognitivo e cultural",P30,Música,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO_GERAL_COM_EFEITOS_ESPECIFICOS_PENDENTES,
+135,E136,DP11,"Música como fenômeno físico, corporal, cognitivo e cultural",P31,Linguagem e comunicação,COMPOSED_FROM,ESTABELECIDA_NO_DOMINIO_GERAL_COM_EFEITOS_ESPECIFICOS_PENDENTES,
+136,E137,DP12,Avaliação de contribuição em sistemas coletivos,P18,Cognição e percepção,COMPOSED_FROM,KNOWLEDGE_GAP_NO_CASO,
+137,E138,DP12,Avaliação de contribuição em sistemas coletivos,P20,Psicologia e comportamento,COMPOSED_FROM,KNOWLEDGE_GAP_NO_CASO,
+138,E139,DP12,Avaliação de contribuição em sistemas coletivos,P22,Ética,COMPOSED_FROM,KNOWLEDGE_GAP_NO_CASO,
+139,E140,DP12,Avaliação de contribuição em sistemas coletivos,P23,Causalidade,COMPOSED_FROM,KNOWLEDGE_GAP_NO_CASO,
+140,E141,DP12,Avaliação de contribuição em sistemas coletivos,P24,Matemática,COMPOSED_FROM,KNOWLEDGE_GAP_NO_CASO,
+141,E142,DP12,Avaliação de contribuição em sistemas coletivos,P26,Sistemas complexos,COMPOSED_FROM,KNOWLEDGE_GAP_NO_CASO,
+142,E143,DP12,Avaliação de contribuição em sistemas coletivos,P31,Linguagem e comunicação,COMPOSED_FROM,KNOWLEDGE_GAP_NO_CASO,
+143,E144,DP12,Avaliação de contribuição em sistemas coletivos,P32,Vitor e Luka (alias histórico),COMPOSED_FROM,KNOWLEDGE_GAP_NO_CASO,
+144,E145,DL01,"Lente de fluxo, gradiente e regulação",P10,Osmose,DERIVED_FROM_OBJECTS,CANDIDATE,
+145,E146,DL01,"Lente de fluxo, gradiente e regulação",P13,Termodinâmica,DERIVED_FROM_OBJECTS,CANDIDATE,
+146,E147,DL01,"Lente de fluxo, gradiente e regulação",P14,Organismo humano,DERIVED_FROM_OBJECTS,CANDIDATE,
+147,E148,DL01,"Lente de fluxo, gradiente e regulação",P15,Sistemas fisiológicos,DERIVED_FROM_OBJECTS,CANDIDATE,
+148,E149,DL01,"Lente de fluxo, gradiente e regulação",P23,Causalidade,DERIVED_FROM_OBJECTS,CANDIDATE,
+149,E150,DL01,"Lente de fluxo, gradiente e regulação",P26,Sistemas complexos,DERIVED_FROM_OBJECTS,CANDIDATE,
+150,E151,DL01,"Lente de fluxo, gradiente e regulação",CTC-05,Estrutura e composição,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+151,E152,DL01,"Lente de fluxo, gradiente e regulação",CTC-06,Função e mecanismo,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+152,E153,DL01,"Lente de fluxo, gradiente e regulação",CTC-07,Interfaces e dependências,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+153,E154,DL01,"Lente de fluxo, gradiente e regulação",CTC-08,Causalidade e dinâmica,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+154,E155,DL01,"Lente de fluxo, gradiente e regulação",CTC-09,"Tempo, escala e estado",USES_ANALYTICAL_DIMENSION,CANDIDATE,
+155,E156,DL01,"Lente de fluxo, gradiente e regulação",CTC-10,Evidência e método,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+156,E157,DL01,"Lente de fluxo, gradiente e regulação",CTC-12,Consequências e emergência,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+157,E158,DL02,"Lente de reciprocidade, custo e estabilidade",P11,Simbiose,DERIVED_FROM_OBJECTS,CANDIDATE,
+158,E159,DL02,"Lente de reciprocidade, custo e estabilidade",P12,Harmonia,DERIVED_FROM_OBJECTS,CANDIDATE,
+159,E160,DL02,"Lente de reciprocidade, custo e estabilidade",P13,Termodinâmica,DERIVED_FROM_OBJECTS,CANDIDATE,
+160,E161,DL02,"Lente de reciprocidade, custo e estabilidade",P14,Organismo humano,DERIVED_FROM_OBJECTS,CANDIDATE,
+161,E162,DL02,"Lente de reciprocidade, custo e estabilidade",P15,Sistemas fisiológicos,DERIVED_FROM_OBJECTS,CANDIDATE,
+162,E163,DL02,"Lente de reciprocidade, custo e estabilidade",P26,Sistemas complexos,DERIVED_FROM_OBJECTS,CANDIDATE,
+163,E164,DL02,"Lente de reciprocidade, custo e estabilidade",CTC-04,Contexto e domínio de validade,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+164,E165,DL02,"Lente de reciprocidade, custo e estabilidade",CTC-06,Função e mecanismo,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+165,E166,DL02,"Lente de reciprocidade, custo e estabilidade",CTC-07,Interfaces e dependências,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+166,E167,DL02,"Lente de reciprocidade, custo e estabilidade",CTC-08,Causalidade e dinâmica,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+167,E168,DL02,"Lente de reciprocidade, custo e estabilidade",CTC-09,"Tempo, escala e estado",USES_ANALYTICAL_DIMENSION,CANDIDATE,
+168,E169,DL02,"Lente de reciprocidade, custo e estabilidade",CTC-12,Consequências e emergência,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+169,E170,DL02,"Lente de reciprocidade, custo e estabilidade",CTC-13,"Ética, valores e responsabilidade",USES_ANALYTICAL_DIMENSION,CANDIDATE,
+170,E171,DL03,Lente hermenêutica e de comparação entre tradições,P01,Caibalion,DERIVED_FROM_OBJECTS,CANDIDATE,
+171,E172,DL03,Lente hermenêutica e de comparação entre tradições,P02,Brahmā,DERIVED_FROM_OBJECTS,CANDIDATE,
+172,E173,DL03,Lente hermenêutica e de comparação entre tradições,P03,Viṣṇu,DERIVED_FROM_OBJECTS,CANDIDATE,
+173,E174,DL03,Lente hermenêutica e de comparação entre tradições,P04,Śiva,DERIVED_FROM_OBJECTS,CANDIDATE,
+174,E175,DL03,Lente hermenêutica e de comparação entre tradições,P05,Trimūrti,DERIVED_FROM_OBJECTS,CANDIDATE,
+175,E176,DL03,Lente hermenêutica e de comparação entre tradições,P06,Fontes hindus,DERIVED_FROM_OBJECTS,CANDIDATE,
+176,E177,DL03,Lente hermenêutica e de comparação entre tradições,P07,Nāsadīya Sūkta,DERIVED_FROM_OBJECTS,CANDIDATE,
+177,E178,DL03,Lente hermenêutica e de comparação entre tradições,P08,Laozi / Dàodéjīng,DERIVED_FROM_OBJECTS,CANDIDATE,
+178,E179,DL03,Lente hermenêutica e de comparação entre tradições,CTC-01,Identidade e natureza,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+179,E180,DL03,Lente hermenêutica e de comparação entre tradições,CTC-02,Semântica e precisão conceitual,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+180,E181,DL03,Lente hermenêutica e de comparação entre tradições,CTC-03,Origem e proveniência,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+181,E182,DL03,Lente hermenêutica e de comparação entre tradições,CTC-04,Contexto e domínio de validade,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+182,E183,DL03,Lente hermenêutica e de comparação entre tradições,CTC-10,Evidência e método,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+183,E184,DL03,Lente hermenêutica e de comparação entre tradições,CTC-11,Incerteza e contradição,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+184,E185,DL03,Lente hermenêutica e de comparação entre tradições,CTC-14,"Metacompreensão, revisão e transferência",USES_ANALYTICAL_DIMENSION,CANDIDATE,
+185,E186,DL04,"Lente de observador, evidência e intervenção",P09,Água e Emoto,DERIVED_FROM_OBJECTS,CANDIDATE,
+186,E187,DL04,"Lente de observador, evidência e intervenção",P16,Chuva,DERIVED_FROM_OBJECTS,CANDIDATE,
+187,E188,DL04,"Lente de observador, evidência e intervenção",P18,Cognição e percepção,DERIVED_FROM_OBJECTS,CANDIDATE,
+188,E189,DL04,"Lente de observador, evidência e intervenção",P20,Psicologia e comportamento,DERIVED_FROM_OBJECTS,CANDIDATE,
+189,E190,DL04,"Lente de observador, evidência e intervenção",P21,Acolhimento e recuperação psíquica,DERIVED_FROM_OBJECTS,CANDIDATE,
+190,E191,DL04,"Lente de observador, evidência e intervenção",P22,Ética,DERIVED_FROM_OBJECTS,CANDIDATE,
+191,E192,DL04,"Lente de observador, evidência e intervenção",P23,Causalidade,DERIVED_FROM_OBJECTS,CANDIDATE,
+192,E193,DL04,"Lente de observador, evidência e intervenção",P24,Matemática,DERIVED_FROM_OBJECTS,CANDIDATE,
+193,E194,DL04,"Lente de observador, evidência e intervenção",CTC-04,Contexto e domínio de validade,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+194,E195,DL04,"Lente de observador, evidência e intervenção",CTC-08,Causalidade e dinâmica,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+195,E196,DL04,"Lente de observador, evidência e intervenção",CTC-10,Evidência e método,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+196,E197,DL04,"Lente de observador, evidência e intervenção",CTC-11,Incerteza e contradição,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+197,E198,DL04,"Lente de observador, evidência e intervenção",CTC-12,Consequências e emergência,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+198,E199,DL04,"Lente de observador, evidência e intervenção",CTC-13,"Ética, valores e responsabilidade",USES_ANALYTICAL_DIMENSION,CANDIDATE,
+199,E200,DL04,"Lente de observador, evidência e intervenção",CTC-14,"Metacompreensão, revisão e transferência",USES_ANALYTICAL_DIMENSION,CANDIDATE,
+200,E201,DL05,Lente acústico-corporal-cognitiva-cultural,P13,Termodinâmica,DERIVED_FROM_OBJECTS,CANDIDATE,
+201,E202,DL05,Lente acústico-corporal-cognitiva-cultural,P14,Organismo humano,DERIVED_FROM_OBJECTS,CANDIDATE,
+202,E203,DL05,Lente acústico-corporal-cognitiva-cultural,P15,Sistemas fisiológicos,DERIVED_FROM_OBJECTS,CANDIDATE,
+203,E204,DL05,Lente acústico-corporal-cognitiva-cultural,P17,Consciência,DERIVED_FROM_OBJECTS,CANDIDATE,
+204,E205,DL05,Lente acústico-corporal-cognitiva-cultural,P18,Cognição e percepção,DERIVED_FROM_OBJECTS,CANDIDATE,
+205,E206,DL05,Lente acústico-corporal-cognitiva-cultural,P19,"Frequência, energia e vibração",DERIVED_FROM_OBJECTS,CANDIDATE,
+206,E207,DL05,Lente acústico-corporal-cognitiva-cultural,P30,Música,DERIVED_FROM_OBJECTS,CANDIDATE,
+207,E208,DL05,Lente acústico-corporal-cognitiva-cultural,P31,Linguagem e comunicação,DERIVED_FROM_OBJECTS,CANDIDATE,
+208,E209,DL05,Lente acústico-corporal-cognitiva-cultural,CTC-05,Estrutura e composição,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+209,E210,DL05,Lente acústico-corporal-cognitiva-cultural,CTC-06,Função e mecanismo,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+210,E211,DL05,Lente acústico-corporal-cognitiva-cultural,CTC-07,Interfaces e dependências,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+211,E212,DL05,Lente acústico-corporal-cognitiva-cultural,CTC-08,Causalidade e dinâmica,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+212,E213,DL05,Lente acústico-corporal-cognitiva-cultural,CTC-09,"Tempo, escala e estado",USES_ANALYTICAL_DIMENSION,CANDIDATE,
+213,E214,DL05,Lente acústico-corporal-cognitiva-cultural,CTC-10,Evidência e método,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+214,E215,DL05,Lente acústico-corporal-cognitiva-cultural,CTC-12,Consequências e emergência,USES_ANALYTICAL_DIMENSION,CANDIDATE,
+215,E216,CORE-01,ESSENTIAL_ROOT_PLANT,SYSTEM-GLOBAL,MAR — Organismo Integrador,ROOTS_IN_GLOBAL_CORE,STRUCTURAL_ONLY__IDENTITY_PENDING,
+216,E217,CORE-02,ESSENTIAL_ROOT_PLANT,SYSTEM-GLOBAL,MAR — Organismo Integrador,ROOTS_IN_GLOBAL_CORE,STRUCTURAL_ONLY__IDENTITY_PENDING,
+217,E218,CORE-03,ESSENTIAL_ROOT_PLANT,SYSTEM-GLOBAL,MAR — Organismo Integrador,ROOTS_IN_GLOBAL_CORE,STRUCTURAL_ONLY__IDENTITY_PENDING,
+218,E219,CORE-04,ESSENTIAL_ROOT_PLANT,SYSTEM-GLOBAL,MAR — Organismo Integrador,ROOTS_IN_GLOBAL_CORE,STRUCTURAL_ONLY__IDENTITY_PENDING,
+219,E220,CORE-05,ESSENTIAL_ROOT_PLANT,SYSTEM-GLOBAL,MAR — Organismo Integrador,ROOTS_IN_GLOBAL_CORE,STRUCTURAL_ONLY__IDENTITY_PENDING,
+220,E221,CORE-06,ESSENTIAL_ROOT_PLANT,SYSTEM-GLOBAL,MAR — Organismo Integrador,ROOTS_IN_GLOBAL_CORE,STRUCTURAL_ONLY__IDENTITY_PENDING,
+221,E222,CORE-07,ESSENTIAL_ROOT_PLANT,SYSTEM-GLOBAL,MAR — Organismo Integrador,ROOTS_IN_GLOBAL_CORE,STRUCTURAL_ONLY__IDENTITY_PENDING,
+222,E223,CORE-08,ESSENTIAL_ROOT_PLANT,SYSTEM-GLOBAL,MAR — Organismo Integrador,ROOTS_IN_GLOBAL_CORE,STRUCTURAL_ONLY__IDENTITY_PENDING,
+223,E224,CORE-09,ESSENTIAL_ROOT_PLANT,SYSTEM-GLOBAL,MAR — Organismo Integrador,ROOTS_IN_GLOBAL_CORE,STRUCTURAL_ONLY__IDENTITY_PENDING,
+224,E225,CORE-10,ESSENTIAL_ROOT_PLANT,SYSTEM-GLOBAL,MAR — Organismo Integrador,ROOTS_IN_GLOBAL_CORE,STRUCTURAL_ONLY__IDENTITY_PENDING,
+225,E226,CORE-11,ESSENTIAL_ROOT_PLANT,SYSTEM-GLOBAL,MAR — Organismo Integrador,ROOTS_IN_GLOBAL_CORE,STRUCTURAL_ONLY__IDENTITY_PENDING,
+226,E227,CORE-12,ESSENTIAL_ROOT_PLANT,SYSTEM-GLOBAL,MAR — Organismo Integrador,ROOTS_IN_GLOBAL_CORE,STRUCTURAL_ONLY__IDENTITY_PENDING,
+227,E228,CORE-13,ESSENTIAL_ROOT_PLANT,SYSTEM-GLOBAL,MAR — Organismo Integrador,ROOTS_IN_GLOBAL_CORE,STRUCTURAL_ONLY__IDENTITY_PENDING,
+228,E229,P01,Caibalion,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+229,E230,P02,Brahmā,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+230,E231,P03,Viṣṇu,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+231,E232,P04,Śiva,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+232,E233,P05,Trimūrti,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+233,E234,P06,Fontes hindus,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+234,E235,P07,Nāsadīya Sūkta,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+235,E236,P08,Laozi / Dàodéjīng,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+236,E237,P09,Água e Emoto,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+237,E238,P10,Osmose,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+238,E239,P11,Simbiose,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+239,E240,P12,Harmonia,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+240,E241,P13,Termodinâmica,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+241,E242,P14,Organismo humano,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+242,E243,P15,Sistemas fisiológicos,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+243,E244,P16,Chuva,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+244,E245,P17,Consciência,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+245,E246,P18,Cognição e percepção,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+246,E247,P19,"Frequência, energia e vibração",SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+247,E248,P20,Psicologia e comportamento,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+248,E249,P21,Acolhimento e recuperação psíquica,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+249,E250,P22,Ética,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+250,E251,P23,Causalidade,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+251,E252,P24,Matemática,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+252,E253,P25,Geometria,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+253,E254,P26,Sistemas complexos,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+254,E255,P27,Engenharia e BIM,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+255,E256,P28,Escada de Jacó,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+256,E257,P29,Pirâmide de Maslow,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+257,E258,P30,Música,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+258,E259,P31,Linguagem e comunicação,SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+259,E260,P32,Vitor e Luka (alias histórico),SYSTEM-GLOBAL,MAR — Organismo Integrador,MEMBER_OF_SHARED_GRAPH,IDENTITY_PRESERVED_ROOT_LINK_PENDING,
+260,E261,DP01,"Fluxo seletivo, gradientes e homeostase",SYSTEM-GLOBAL,MAR — Organismo Integrador,DERIVED_CONFIGURATION_IN_GLOBAL_GRAPH,CANDIDATE,
+261,E262,DP02,"Simbiose, custo-benefício e estabilidade",SYSTEM-GLOBAL,MAR — Organismo Integrador,DERIVED_CONFIGURATION_IN_GLOBAL_GRAPH,CANDIDATE,
+262,E263,DP03,"Arquiteturas teológicas de criação, preservação e transformação",SYSTEM-GLOBAL,MAR — Organismo Integrador,DERIVED_CONFIGURATION_IN_GLOBAL_GRAPH,CANDIDATE,
+263,E264,DP04,Comparação de modelos de transformação e organização,SYSTEM-GLOBAL,MAR — Organismo Integrador,DERIVED_CONFIGURATION_IN_GLOBAL_GRAPH,CANDIDATE,
+264,E265,DP05,"Alegações, observador e rigor experimental",SYSTEM-GLOBAL,MAR — Organismo Integrador,DERIVED_CONFIGURATION_IN_GLOBAL_GRAPH,CANDIDATE,
+265,E266,DP06,"Fenômeno físico, experiência e resposta social",SYSTEM-GLOBAL,MAR — Organismo Integrador,DERIVED_CONFIGURATION_IN_GLOBAL_GRAPH,CANDIDATE,
+266,E267,DP07,"Consciência, cognição, psicologia, ética e linguagem",SYSTEM-GLOBAL,MAR — Organismo Integrador,DERIVED_CONFIGURATION_IN_GLOBAL_GRAPH,CANDIDATE,
+267,E268,DP08,"Acústica, grandezas físicas e fisiologia",SYSTEM-GLOBAL,MAR — Organismo Integrador,DERIVED_CONFIGURATION_IN_GLOBAL_GRAPH,CANDIDATE,
+268,E269,DP09,"Formalização matemática, geometria, complexidade e BIM",SYSTEM-GLOBAL,MAR — Organismo Integrador,DERIVED_CONFIGURATION_IN_GLOBAL_GRAPH,CANDIDATE,
+269,E270,DP10,"Cuidado psicossocial, necessidades e responsabilidade",SYSTEM-GLOBAL,MAR — Organismo Integrador,DERIVED_CONFIGURATION_IN_GLOBAL_GRAPH,CANDIDATE,
+270,E271,DP11,"Música como fenômeno físico, corporal, cognitivo e cultural",SYSTEM-GLOBAL,MAR — Organismo Integrador,DERIVED_CONFIGURATION_IN_GLOBAL_GRAPH,CANDIDATE,
+271,E272,DP12,Avaliação de contribuição em sistemas coletivos,SYSTEM-GLOBAL,MAR — Organismo Integrador,DERIVED_CONFIGURATION_IN_GLOBAL_GRAPH,CANDIDATE,
+272,E273,M01,Auditoria Forense Universal,EVENT-BUS,Barramento de eventos compartilhado,PUBLISHES_OR_CONSUMES_EVENTS,SPECIFIED_NOT_RUNTIME,
+273,E274,M02,Inventário Total,EVENT-BUS,Barramento de eventos compartilhado,PUBLISHES_OR_CONSUMES_EVENTS,SPECIFIED_NOT_RUNTIME,
+274,E275,M03,Transmutação Estrutural,EVENT-BUS,Barramento de eventos compartilhado,PUBLISHES_OR_CONSUMES_EVENTS,SPECIFIED_NOT_RUNTIME,
+275,E276,M04,Filtros e Integridade,EVENT-BUS,Barramento de eventos compartilhado,PUBLISHES_OR_CONSUMES_EVENTS,SPECIFIED_NOT_RUNTIME,
+276,E277,M05,Medição Operacional,EVENT-BUS,Barramento de eventos compartilhado,PUBLISHES_OR_CONSUMES_EVENTS,SPECIFIED_NOT_RUNTIME,
+277,E278,M06,Regulador de Relações,EVENT-BUS,Barramento de eventos compartilhado,PUBLISHES_OR_CONSUMES_EVENTS,SPECIFIED_NOT_RUNTIME,
+278,E279,M07,Núcleo Metacognitivo,EVENT-BUS,Barramento de eventos compartilhado,PUBLISHES_OR_CONSUMES_EVENTS,SPECIFIED_NOT_RUNTIME,
+279,E280,M08,Adaptador e Aprendizagem,EVENT-BUS,Barramento de eventos compartilhado,PUBLISHES_OR_CONSUMES_EVENTS,SPECIFIED_NOT_RUNTIME,
+280,E281,M09,Orquestrador Central,EVENT-BUS,Barramento de eventos compartilhado,PUBLISHES_OR_CONSUMES_EVENTS,SPECIFIED_NOT_RUNTIME,
+281,E282,M10,Repositório Evolutivo,EVENT-BUS,Barramento de eventos compartilhado,PUBLISHES_OR_CONSUMES_EVENTS,SPECIFIED_NOT_RUNTIME,
+282,E283,EVENT-BUS,Barramento de eventos compartilhado,SYSTEM-GLOBAL,MAR — Organismo Integrador,SHARED_STATE_PROPAGATION,SPECIFIED_NOT_RUNTIME,
+283,E284,P02,Brahmā,P03,Viṣṇu,THEOLOGICAL_RELATION,ESTABLISHED_WITHIN_RELEVANT_TRADITIONS,
+284,E285,P03,Viṣṇu,P04,Śiva,THEOLOGICAL_RELATION,ESTABLISHED_WITHIN_RELEVANT_TRADITIONS,
+285,E286,P02,Brahmā,P05,Trimūrti,MODEL_MEMBERSHIP,ESTABLISHED_WITH_VARIANTS,
+286,E287,P10,Osmose,P13,Termodinâmica,PHYSICAL_CHEMICAL_MECHANISM,ESTABLISHED_IN_DOMAIN,
+287,E288,P10,Osmose,P14,Organismo humano,PHYSIOLOGICAL_APPLICATION,ESTABLISHED_IN_DOMAIN_WITH_CONDITIONS,
+288,E289,P14,Organismo humano,P15,Sistemas fisiológicos,SYSTEM_SUBSYSTEM_RELATION,ESTABLISHED_IN_DOMAIN,
+289,E290,P11,Simbiose,P14,Organismo humano,BIOLOGICAL_RELATION,CONTEXT_DEPENDENT,
+290,E291,P19,"Frequência, energia e vibração",P30,Música,ACOUSTIC_MUSIC_RELATION,ESTABLISHED_IN_DOMAIN_GENERAL,
+291,E292,P16,Chuva,P18,Cognição e percepção,EVENT_EXPERIENCE_RELATION,CONTEXTUAL,
+292,E293,P21,Acolhimento e recuperação psíquica,P22,Ética,NORMATIVE_PRACTICE_RELATION,NORMATIVE_CONTEXT_DEPENDENT,
+293,E294,P24,Matemática,P25,Geometria,FORMAL_METHOD_RELATION,ESTABLISHED_MATHEMATICAL_DOMAIN,
+294,E295,P26,Sistemas complexos,P27,Engenharia e BIM,MODELLING_METHOD_RELATION,METHODOLOGICAL_NOT_IDENTITY,
+295,E296,P09,Água e Emoto,P10,Osmose,DISTINCT_PHYSICAL_CLAIMS,NOT_A_CAUSAL_LINK,
+296,E297,P17,Consciência,P18,Cognição e percepção,INVESTIGATION_RELATION,INTERDISCIPLINARY_MECHANISMS_DISPUTED,
+297,E298,P32,Vitor e Luka (alias histórico),P23,Causalidade,CASE_CAUSAL_ANALYSIS,DATA_GAP,
+298,E299,SYSTEM-GLOBAL,MAR — Organismo Integrador,CAP-ROG-01,Regra de Ouro,HAS_INTERNAL_CAPABILITY,CONCEPTUAL_SPECIFICATION_NOT_RUNTIME,"A Regra de Ouro pertence ao Campo como capacidade interna, não como autoridade externa."
+299,E300,CAP-ROG-01,Regra de Ouro,M01,Auditoria Forense Universal,USES_MODULE,FUNCTIONAL_DEPENDENCY_SPECIFIED,Utiliza auditoria forense para localizar e documentar findings.
+300,E301,CAP-ROG-01,Regra de Ouro,M02,Inventário Total,USES_MODULE,FUNCTIONAL_DEPENDENCY_SPECIFIED,Utiliza inventário e proveniência para preservar o objeto auditado.
+301,E302,CAP-ROG-01,Regra de Ouro,M03,Transmutação Estrutural,USES_MODULE,FUNCTIONAL_DEPENDENCY_SPECIFIED,"Converte findings acionáveis em correções ou capacidades, sem garantir que toda falha exija criação."
+302,E303,CAP-ROG-01,Regra de Ouro,M04,Filtros e Integridade,USES_MODULE,FUNCTIONAL_DEPENDENCY_SPECIFIED,"Verifica consistência, contradições, circularidade, vieses e erros de categoria."
+303,E304,CAP-ROG-01,Regra de Ouro,M05,Medição Operacional,USES_MODULE,FUNCTIONAL_DEPENDENCY_SPECIFIED,Exige critérios e medidas proporcionais quando o resultado for mensurável.
+304,E305,CAP-ROG-01,Regra de Ouro,M08,Adaptador e Aprendizagem,USES_MODULE,FUNCTIONAL_DEPENDENCY_SPECIFIED,"Converte aprendizado validado em atualização versionada, sem apagar histórico."
+305,E306,CAP-ROG-01,Regra de Ouro,M10,Repositório Evolutivo,USES_MODULE,FUNCTIONAL_DEPENDENCY_SPECIFIED,"Registra fontes, decisões, evidências, versões e resultados da auditoria."
+306,E307,M07,Núcleo Metacognitivo,CAP-ROG-01,Regra de Ouro,AUDITS_CAPABILITY,RECIPROCAL_REVIEW_SPECIFIED_NOT_EXECUTED,"M07 examina pressupostos, inferências, vieses, limites e possíveis efeitos indesejados da própria Regra de Ouro."
+307,E308,CAP-ROG-01,Regra de Ouro,SYSTEM-GLOBAL,MAR — Organismo Integrador,AUDITS_INTEGRATING_SYSTEM,RECIPROCAL_REVIEW_SPECIFIED_NOT_EXECUTED,A Regra de Ouro examina o Campo sem substituir suas demais capacidades ou determinar sozinha os resultados.
+308,E309,SYSTEM-GLOBAL,MAR — Organismo Integrador,CAP-ROG-01,Regra de Ouro,EVALUATES_AND_REFINES_CAPABILITY,RECIPROCAL_REVIEW_SPECIFIED_NOT_EXECUTED,"O Campo investiga os fundamentos, escopo, utilidade, limites e efeitos da Regra de Ouro."
+309,E310,PROC-RECIP-01,Motor de Reciprocidade,CAP-ROG-01,Regra de Ouro,COORDINATES_RECIPROCAL_REVIEW,PROPOSED_NOT_IMPLEMENTED,Coordena a revisão mútua entre Campo e ferramenta; não é módulo operacional implementado.
+310,E311,PROC-RECIP-01,Motor de Reciprocidade,SYSTEM-GLOBAL,MAR — Organismo Integrador,COORDINATES_RECIPROCAL_REVIEW,PROPOSED_NOT_IMPLEMENTED,"Encaminha resultados da revisão ao Campo para decisão, preservação e eventual atualização."
+311,E312,PRIN-RECIP-01,Princípio da Reciprocidade Evolutiva,CAP-ROG-01,Regra de Ouro,GOVERNS_RELATIONSHIP_NOT_HIERARCHY,PROPOSED_FOR_INCORPORATION,Define reciprocidade sem transformar a Regra de Ouro em princípio absoluto.
+312,E313,PRIN-RECIP-01,Princípio da Reciprocidade Evolutiva,SYSTEM-GLOBAL,MAR — Organismo Integrador,GOVERNS_RELATIONSHIP_NOT_HIERARCHY,PROPOSED_FOR_INCORPORATION,Define a relação evolutiva entre a arquitetura e suas capacidades internas.
+<PARSED TEXT FOR SHEET: 4 / 15 TABS
+TAB NAME: Resumo_Arestas>
+index,Tipo de relação,Quantidade,Estados encontrados
+0,PARTICIPATES_IN_OVERLAY,74,DEMONSTRATIVE_FUNCTIONAL_CLASSIFICATION: 74
+1,COMPOSED_FROM,70,ESTABELECIDA_NO_DOMINIO: 6; ESTABELECIDA_NO_DOMINIO_COM_COMPONENTE_INTERPRETATIVO: 6; ESTABELECIDA_NO_DOMINIO_TEXTUAL_COM_VARIANTES: 5; ANALOGIA_EXPLICITA_CANDIDATA: 5; CANDIDATA_COM_LACUNAS: 6; RELACAO_CONTEXTUAL_PLAUSIVEL: 6; REDE_DE_INVESTIGACAO_COM_MECANISMOS_EM_DISPUTA: 5; ESTABELECIDA_NO_DOMINIO_GERAL: 6; RELACAO_METODOLOGICA_ESTABELECIDA: 5; CONEXAO_CONCEITUAL_NORMATIVA: 5; ESTABELECIDA_NO_DOMINIO_GERAL_COM_EFEITOS_ESPECIFICOS_PENDENTES: 7; KNOWLEDGE_GAP_NO_CASO: 8
+2,DERIVED_FROM_OBJECTS,36,CANDIDATE: 36
+3,USES_ANALYTICAL_DIMENSION,35,CANDIDATE: 35
+4,MEMBER_OF_SHARED_GRAPH,32,IDENTITY_PRESERVED_ROOT_LINK_PENDING: 32
+5,ROOTS_IN_GLOBAL_CORE,13,STRUCTURAL_ONLY__IDENTITY_PENDING: 13
+6,DERIVED_CONFIGURATION_IN_GLOBAL_GRAPH,12,CANDIDATE: 12
+7,PUBLISHES_OR_CONSUMES_EVENTS,10,SPECIFIED_NOT_RUNTIME: 10
+8,THEOLOGICAL_RELATION,2,ESTABLISHED_WITHIN_RELEVANT_TRADITIONS: 2
+9,SHARED_STATE_PROPAGATION,1,SPECIFIED_NOT_RUNTIME: 1
+10,MODEL_MEMBERSHIP,1,ESTABLISHED_WITH_VARIANTS: 1
+11,PHYSICAL_CHEMICAL_MECHANISM,1,ESTABLISHED_IN_DOMAIN: 1
+12,PHYSIOLOGICAL_APPLICATION,1,ESTABLISHED_IN_DOMAIN_WITH_CONDITIONS: 1
+13,SYSTEM_SUBSYSTEM_RELATION,1,ESTABLISHED_IN_DOMAIN: 1
+14,BIOLOGICAL_RELATION,1,CONTEXT_DEPENDENT: 1
+15,ACOUSTIC_MUSIC_RELATION,1,ESTABLISHED_IN_DOMAIN_GENERAL: 1
+16,EVENT_EXPERIENCE_RELATION,1,CONTEXTUAL: 1
+17,NORMATIVE_PRACTICE_RELATION,1,NORMATIVE_CONTEXT_DEPENDENT: 1
+18,FORMAL_METHOD_RELATION,1,ESTABLISHED_MATHEMATICAL_DOMAIN: 1
+19,MODELLING_METHOD_RELATION,1,METHODOLOGICAL_NOT_IDENTITY: 1
+20,DISTINCT_PHYSICAL_CLAIMS,1,NOT_A_CAUSAL_LINK: 1
+21,INVESTIGATION_RELATION,1,INTERDISCIPLINARY_MECHANISMS_DISPUTED: 1
+22,CASE_CAUSAL_ANALYSIS,1,DATA_GAP: 1
+23,HAS_INTERNAL_CAPABILITY,1,ADDITIVE_RELATIONS_V2
+24,USES_MODULE,7,ADDITIVE_RELATIONS_V2
+25,AUDITS_CAPABILITY,1,ADDITIVE_RELATIONS_V2
+26,AUDITS_INTEGRATING_SYSTEM,1,ADDITIVE_RELATIONS_V2
+27,EVALUATES_AND_REFINES_CAPABILITY,1,ADDITIVE_RELATIONS_V2
+28,COORDINATES_RECIPROCAL_REVIEW,2,ADDITIVE_RELATIONS_V2
+29,GOVERNS_RELATIONSHIP_NOT_HIERARCHY,2,ADDITIVE_RELATIONS_V2
+<PARSED TEXT FOR SHEET: 5 / 15 TABS
+TAB NAME: 13_Raízes>
+index,ID,Nome canônico,Tipo,Estado de identidade,Estado de vínculo
+0,CORE-01,,ESSENTIAL_ROOT_PLANT,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,ACTIVE_SLOT_RESERVED__SEMANTIC_MAPPING_BLOCKED
+1,CORE-02,,ESSENTIAL_ROOT_PLANT,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,ACTIVE_SLOT_RESERVED__SEMANTIC_MAPPING_BLOCKED
+2,CORE-03,,ESSENTIAL_ROOT_PLANT,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,ACTIVE_SLOT_RESERVED__SEMANTIC_MAPPING_BLOCKED
+3,CORE-04,,ESSENTIAL_ROOT_PLANT,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,ACTIVE_SLOT_RESERVED__SEMANTIC_MAPPING_BLOCKED
+4,CORE-05,,ESSENTIAL_ROOT_PLANT,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,ACTIVE_SLOT_RESERVED__SEMANTIC_MAPPING_BLOCKED
+5,CORE-06,,ESSENTIAL_ROOT_PLANT,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,ACTIVE_SLOT_RESERVED__SEMANTIC_MAPPING_BLOCKED
+6,CORE-07,,ESSENTIAL_ROOT_PLANT,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,ACTIVE_SLOT_RESERVED__SEMANTIC_MAPPING_BLOCKED
+7,CORE-08,,ESSENTIAL_ROOT_PLANT,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,ACTIVE_SLOT_RESERVED__SEMANTIC_MAPPING_BLOCKED
+8,CORE-09,,ESSENTIAL_ROOT_PLANT,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,ACTIVE_SLOT_RESERVED__SEMANTIC_MAPPING_BLOCKED
+9,CORE-10,,ESSENTIAL_ROOT_PLANT,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,ACTIVE_SLOT_RESERVED__SEMANTIC_MAPPING_BLOCKED
+10,CORE-11,,ESSENTIAL_ROOT_PLANT,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,ACTIVE_SLOT_RESERVED__SEMANTIC_MAPPING_BLOCKED
+11,CORE-12,,ESSENTIAL_ROOT_PLANT,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,ACTIVE_SLOT_RESERVED__SEMANTIC_MAPPING_BLOCKED
+12,CORE-13,,ESSENTIAL_ROOT_PLANT,CANONICAL_NAME_NOT_FOUND_IN_ACCESSIBLE_SOURCE,ACTIVE_SLOT_RESERVED__SEMANTIC_MAPPING_BLOCKED
+<PARSED TEXT FOR SHEET: 6 / 15 TABS
+TAB NAME: P01_P32>
+index,ID,Objeto,Papel primário,Natureza,Regiões A–E,Vínculo com CORE
+0,P01,Caibalion,FONTE_TEXTO,Obra filosófico-esotérica moderna,"A, B, E",UNRESOLVED__DO_NOT_GUESS
+1,P02,Brahmā,ENTIDADE_TEOLOGICA,Figura teológica em tradições hindus,A,UNRESOLVED__DO_NOT_GUESS
+2,P03,Viṣṇu,ENTIDADE_TEOLOGICA,Figura teológica em tradições hindus,A,UNRESOLVED__DO_NOT_GUESS
+3,P04,Śiva,ENTIDADE_TEOLOGICA,Figura teológica em tradições hindus,A,UNRESOLVED__DO_NOT_GUESS
+4,P05,Trimūrti,MODELO_TEOLOGICO,Modelo teológico relacional,"A, B",UNRESOLVED__DO_NOT_GUESS
+5,P06,Fontes hindus,CORPUS_HISTORICO,Conjunto documental e histórico,"A, D",UNRESOLVED__DO_NOT_GUESS
+6,P07,Nāsadīya Sūkta,FONTE_TEXTO,Texto filosófico-religioso,"A, E",UNRESOLVED__DO_NOT_GUESS
+7,P08,Laozi / Dàodéjīng,TRADICAO_FONTE,Tradição e texto filosófico,"A, E",UNRESOLVED__DO_NOT_GUESS
+8,P09,Água e Emoto,ALEGACAO_CASO,Alegação/hipótese experimental e caso de evidência,"A, C, D, E",UNRESOLVED__DO_NOT_GUESS
+9,P10,Osmose,PROCESSO_FISICOQUIMICO,Processo físico-químico com membrana e gradientes,"A, D, E",UNRESOLVED__DO_NOT_GUESS
+10,P11,Simbiose,CONCEITO_BIOLOGICO,Categoria relacional biológica/ecológica,"A, E",UNRESOLVED__DO_NOT_GUESS
+11,P12,Harmonia,CONCEITO_TRANSVERSAL,"Conceito interpretativo, estético ou normativo conforme o domínio",E,UNRESOLVED__DO_NOT_GUESS
+12,P13,Termodinâmica,DISCIPLINA,"Campo científico de energia, matéria e transformações","A, D, E",UNRESOLVED__DO_NOT_GUESS
+13,P14,Organismo humano,SISTEMA_BIOLOGICO,Sistema vivo integrado e aberto,"A, E",UNRESOLVED__DO_NOT_GUESS
+14,P15,Sistemas fisiológicos,SISTEMA_BIOLOGICO,Subsistemas fisiológicos acoplados,"A, E",UNRESOLVED__DO_NOT_GUESS
+15,P16,Chuva,FENOMENO_CASO,Fenômeno físico e caso de percepção/experiência,"C, E",UNRESOLVED__DO_NOT_GUESS
+16,P17,Consciência,CAMPO_INVESTIGACAO,Campo de investigação com teorias concorrentes,"A, E",UNRESOLVED__DO_NOT_GUESS
+17,P18,Cognição e percepção,PROCESSO_COGNITIVO,Processos cognitivos e perceptivos,"A, C, E",UNRESOLVED__DO_NOT_GUESS
+18,P19,"Frequência, energia e vibração",GRANDEZAS_CONCEITOS,Grandezas/conceitos distintos a operacionalizar,"A, D, E",UNRESOLVED__DO_NOT_GUESS
+19,P20,Psicologia e comportamento,DISCIPLINA_PROCESSOS,Campos e processos do comportamento,"A, C, E",UNRESOLVED__DO_NOT_GUESS
+20,P21,Acolhimento e recuperação psíquica,PRATICA_CASO,Prática de cuidado e caso ético-contextual,"C, E",UNRESOLVED__DO_NOT_GUESS
+21,P22,Ética,CAMPO_NORMATIVO,Campo normativo e de responsabilidade,"C, E",UNRESOLVED__DO_NOT_GUESS
+22,P23,Causalidade,DIMENSAO_EXPLICATIVA,"Dimensão de mecanismo, mediação e efeitos","B, D, E",UNRESOLVED__DO_NOT_GUESS
+23,P24,Matemática,DISCIPLINA_METODO,Campo formal e instrumento de modelagem,"B, D",UNRESOLVED__DO_NOT_GUESS
+24,P25,Geometria,DISCIPLINA_METODO,Campo formal/espacial,"B, D",UNRESOLVED__DO_NOT_GUESS
+25,P26,Sistemas complexos,CAMPO_MODELAGEM,"Modelagem de agentes, estados, redes e feedback","B, E",UNRESOLVED__DO_NOT_GUESS
+26,P27,Engenharia e BIM,METODO_COORDENACAO,Método de coordenação e compatibilização de modelos,"B, D",UNRESOLVED__DO_NOT_GUESS
+27,P28,Escada de Jacó,MODELO_SIMBOLICO,Imagem/símbolo e modelo interpretativo,"A, B, E",UNRESOLVED__DO_NOT_GUESS
+28,P29,Pirâmide de Maslow,MODELO_PSICOLOGICO,Modelo psicológico parcial,"B, C, E",UNRESOLVED__DO_NOT_GUESS
+29,P30,Música,DOMINIO_ARTISTICO_ACUSTICO,"Campo artístico, acústico e cultural","A, D, E",UNRESOLVED__DO_NOT_GUESS
+30,P31,Linguagem e comunicação,CAMPO_TRANSVERSAL,"Campo transversal de semântica, pragmática e comunicação","C, D, E",UNRESOLVED__DO_NOT_GUESS
+31,P32,Vitor e Luka (alias histórico),CASO_AVALIACAO,Caso de avaliação sistêmica no basquete; nome normalizado no material: Victor Wembanyama e Luka Dončić,"C, D, E",UNRESOLVED__DO_NOT_GUESS
+<PARSED TEXT FOR SHEET: 7 / 15 TABS
+TAB NAME: DP_DL_Pais>
+index,ID,Categoria,Nome,Pais / objetos de origem,Estado da relação,Maturidade,Limites / dimensões
+0,DP01,Planta derivada candidata,"Fluxo seletivo, gradientes e homeostase",P10; P13; P14; P15; P23; P26,ESTABELECIDA_NO_DOMINIO,CANDIDATE_NOT_PROMOTED,Mecanismos físico-químicos/fisiológicos gerais; aplicação concreta depende de condições e fonte.
+1,DP02,Planta derivada candidata,"Simbiose, custo-benefício e estabilidade",P11; P12; P13; P14; P15; P26,ESTABELECIDA_NO_DOMINIO_COM_COMPONENTE_INTERPRETATIVO,CANDIDATE_NOT_PROMOTED,"Diversidade de relações biológicas é estabelecida; harmonia é interpretação, não sinônimo de mutualismo."
+2,DP03,Planta derivada candidata,"Arquiteturas teológicas de criação, preservação e transformação",P02; P03; P04; P05; P06,ESTABELECIDA_NO_DOMINIO_TEXTUAL_COM_VARIANTES,CANDIDATE_NOT_PROMOTED,A relação é teológica/histórico-textual; transferência para biologia é analogia explícita.
+3,DP04,Planta derivada candidata,Comparação de modelos de transformação e organização,P01; P05; P08; P23; P26,ANALOGIA_EXPLICITA_CANDIDATA,CANDIDATE_NOT_PROMOTED,Comparação hermenêutica; não igualar vocabulários nem converter doutrina em lei física.
+4,DP05,Planta derivada candidata,"Alegações, observador e rigor experimental",P09; P10; P18; P22; P23; P24,CANDIDATA_COM_LACUNAS,CANDIDATE_NOT_PROMOTED,"Exige controles, cegamento, desfechos, replicabilidade e alternativas; osmose não prova alegações de Emoto."
+5,DP06,Planta derivada candidata,"Fenômeno físico, experiência e resposta social",P16; P18; P20; P21; P22; P23,RELACAO_CONTEXTUAL_PLAUSIVEL,CANDIDATE_NOT_PROMOTED,A experiência depende de contexto e observador; não altera automaticamente a física do evento.
+6,DP07,Planta derivada candidata,"Consciência, cognição, psicologia, ética e linguagem",P17; P18; P20; P22; P31,REDE_DE_INVESTIGACAO_COM_MECANISMOS_EM_DISPUTA,CANDIDATE_NOT_PROMOTED,Interdisciplinaridade não significa teoria única ou mecanismo já resolvido.
+7,DP08,Planta derivada candidata,"Acústica, grandezas físicas e fisiologia",P13; P14; P15; P19; P24; P30,ESTABELECIDA_NO_DOMINIO_GERAL,CANDIDATE_NOT_PROMOTED,"Separar frequência, energia e vibração; efeitos específicos dependem de dose, contexto e estudo."
+8,DP09,Planta derivada candidata,"Formalização matemática, geometria, complexidade e BIM",P23; P24; P25; P26; P27,RELACAO_METODOLOGICA_ESTABELECIDA,CANDIDATE_NOT_PROMOTED,"Analogia com BIM exige contratos, coordenadas, versões, interfaces e validação; não basta desenho."
+9,DP10,Planta derivada candidata,"Cuidado psicossocial, necessidades e responsabilidade",P18; P20; P21; P22; P29,CONEXAO_CONCEITUAL_NORMATIVA,CANDIDATE_NOT_PROMOTED,Maslow é parcial; não é diagnóstico nem sequência universal rígida.
+10,DP11,Planta derivada candidata,"Música como fenômeno físico, corporal, cognitivo e cultural",P14; P15; P17; P18; P19; P30; P31,ESTABELECIDA_NO_DOMINIO_GERAL_COM_EFEITOS_ESPECIFICOS_PENDENTES,CANDIDATE_NOT_PROMOTED,Música não se reduz a frequência; cada efeito terapêutico/psicológico requer evidência própria.
+11,DP12,Planta derivada candidata,Avaliação de contribuição em sistemas coletivos,P18; P20; P22; P23; P24; P26; P31; P32,KNOWLEDGE_GAP_NO_CASO,CANDIDATE_NOT_PROMOTED,"Faltam dados, contexto, critérios e amostra; não concluir superioridade sem medidas suficientes."
+12,DL01,Lente derivada candidata,"Lente de fluxo, gradiente e regulação",P10; P13; P14; P15; P23; P26,CANDIDATA,CANDIDATA,CTC-05; CTC-06; CTC-07; CTC-08; CTC-09; CTC-10; CTC-12
+13,DL02,Lente derivada candidata,"Lente de reciprocidade, custo e estabilidade",P11; P12; P13; P14; P15; P26,CANDIDATA,CANDIDATA,CTC-04; CTC-06; CTC-07; CTC-08; CTC-09; CTC-12; CTC-13
+14,DL03,Lente derivada candidata,Lente hermenêutica e de comparação entre tradições,P01; P02; P03; P04; P05; P06; P07; P08,CANDIDATA,CANDIDATA,CTC-01; CTC-02; CTC-03; CTC-04; CTC-10; CTC-11; CTC-14
+15,DL04,Lente derivada candidata,"Lente de observador, evidência e intervenção",P09; P16; P18; P20; P21; P22; P23; P24,CANDIDATA,CANDIDATA,CTC-04; CTC-08; CTC-10; CTC-11; CTC-12; CTC-13; CTC-14
+16,DL05,Lente derivada candidata,Lente acústico-corporal-cognitiva-cultural,P13; P14; P15; P17; P18; P19; P30; P31,CANDIDATA,CANDIDATA,CTC-05; CTC-06; CTC-07; CTC-08; CTC-09; CTC-10; CTC-12
+<PARSED TEXT FOR SHEET: 8 / 15 TABS
+TAB NAME: CTC_Provisório>
+index,ID,Lente,Pergunta de auditoria,Estado
+0,CTC-01,Identidade e natureza,O que é o objeto e a que classe pertence?,PROVISIONAL__NOT_CANONICAL_T01_T14
+1,CTC-02,Semântica e precisão conceitual,O que significam os termos e quais ambiguidades existem?,PROVISIONAL__NOT_CANONICAL_T01_T14
+2,CTC-03,Origem e proveniência,"De onde vem, quem o formulou/observou e qual é sua história?",PROVISIONAL__NOT_CANONICAL_T01_T14
+3,CTC-04,Contexto e domínio de validade,"Em que condições, ambiente e escopo a afirmação vale?",PROVISIONAL__NOT_CANONICAL_T01_T14
+4,CTC-05,Estrutura e composição,"Quais componentes, partes, níveis e fronteiras o constituem?",PROVISIONAL__NOT_CANONICAL_T01_T14
+5,CTC-06,Função e mecanismo,"Como funciona, por quais operações e mecanismos?",PROVISIONAL__NOT_CANONICAL_T01_T14
+6,CTC-07,Interfaces e dependências,"Com o que interage, de que depende e por quais interfaces?",PROVISIONAL__NOT_CANONICAL_T01_T14
+7,CTC-08,Causalidade e dinâmica,"Quais causas, efeitos, mediações, atrasos e feedbacks são sustentados?",PROVISIONAL__NOT_CANONICAL_T01_T14
+8,CTC-09,"Tempo, escala e estado","Como muda no tempo e entre escalas micro, meso e macro?",PROVISIONAL__NOT_CANONICAL_T01_T14
+9,CTC-10,Evidência e método,"Que observação, fonte, medida, experimento ou prova sustenta a afirmação?",PROVISIONAL__NOT_CANONICAL_T01_T14
+10,CTC-11,Incerteza e contradição,"O que permanece desconhecido, disputado, condicional ou contraditório?",PROVISIONAL__NOT_CANONICAL_T01_T14
+11,CTC-12,Consequências e emergência,"Que efeitos diretos, indiretos, cumulativos ou emergentes podem ocorrer?",PROVISIONAL__NOT_CANONICAL_T01_T14
+12,CTC-13,"Ética, valores e responsabilidade","Que deveres, riscos, valores e limites normativos se aplicam?",PROVISIONAL__NOT_CANONICAL_T01_T14
+13,CTC-14,"Metacompreensão, revisão e transferência","Como o entendimento pode estar errado, como será atualizado e onde pode ser transferido?",PROVISIONAL__NOT_CANONICAL_T01_T14
+<PARSED TEXT FOR SHEET: 9 / 15 TABS
+TAB NAME: Regiões_A_E>
+index,Região,Escopo funcional
+0,A,"Conhecimento, textos, tradições, fenômenos e disciplinas"
+1,B,"Modelos de organização, sistemas e representação"
+2,C,"Casos, observações, práticas e verificação"
+3,D,"Métodos, instrumentos, formalização e auditoria"
+4,E,Dimensões transversais que atravessam os demais domínios
+<PARSED TEXT FOR SHEET: 10 / 15 TABS
+TAB NAME: Digestão_DG>
+index,ID,Função,Operação
+0,DG-01,Entrada universal e preservação,"Receber qualquer objeto autorizado e preservar fonte, contexto e estado original."
+1,DG-02,Trituração e segmentação,Dividir o insumo em partes rastreáveis sem perder o vínculo com o todo.
+2,DG-03,Digestão semântica e crítica,"Separar afirmações, conceitos, definições, evidências, hipóteses, normas e mecanismos; submeter claims a crítica e contraexemplos."
+3,DG-04,Escaneamento simultâneo multilateral,"Avaliar o insumo em paralelo pelas plantas, objetos, lentes, métodos, casos, valores e estado do próprio organismo."
+4,DG-05,Absorção seletiva,"Aceitar integral/parcialmente, colocar em quarentena/reserva ou rejeitar com justificativa rastreável."
+5,DG-06,Distribuição e recombinação,"Encaminhar elementos para memória, relações, aplicações, hipóteses e configurações derivadas."
+6,DG-07,"Excreção, homeostase e retroalimentação","Isolar ruído/resíduos, registrar lacunas, controlar saturação, atualizar estado e rever conexões."
+<PARSED TEXT FOR SHEET: 11 / 15 TABS
+TAB NAME: Módulos_M01_M10>
+index,ID,Módulo,Função
+0,M01,Auditoria Forense Universal,"Descobrir, mapear, examinar e produzir findings com evidência e cobertura."
+1,M02,Inventário Total,"Catalogar, tipar, relacionar, indexar e preservar itens e proveniência."
+2,M03,Transmutação Estrutural,"Converter falha/lacuna em correção, método, capacidade ou configuração derivada."
+3,M04,Filtros e Integridade,"Verificar consistência, contradições, circularidade, viés e erro de categoria."
+4,M05,Medição Operacional,"Medir com unidade, método, amostra, denominador e limites declarados."
+5,M06,Regulador de Relações,Regular relações entre polos quando houver variáveis comparáveis e critério válido.
+6,M07,Núcleo Metacognitivo,"Auditar entendimento, inferências, vieses, limites e estado do executor."
+7,M08,Adaptador e Aprendizagem,"Atualizar modelo com evidência, sem apagar versões anteriores."
+8,M09,Orquestrador Central,"Coordenar estados locais e globais, paralelismo, dependências e reentrada."
+9,M10,Repositório Evolutivo,"Preservar fontes, eventos, versões, evidências, decisões e histórico."
+<PARSED TEXT FOR SHEET: 12 / 15 TABS
+TAB NAME: Metacognição_Valores>
+index,Categoria,Item
+0,Capacidade metacognitiva,Descentralização
+1,Capacidade metacognitiva,Mudança de escala
+2,Capacidade metacognitiva,Simultaneidade
+3,Capacidade metacognitiva,Interdependência
+4,Capacidade metacognitiva,Sobreposição
+5,Capacidade metacognitiva,Causalidade contextual
+6,Capacidade metacognitiva,Reflexividade
+7,Capacidade metacognitiva,Revisabilidade
+8,Capacidade metacognitiva,Preservação da identidade
+9,Capacidade metacognitiva,Abertura epistemológica
+10,Valor normativo,amor
+11,Valor normativo,empatia
+12,Valor normativo,honestidade
+13,Valor normativo,justiça
+14,Valor normativo,compaixão
+15,Valor normativo,perdão
+16,Valor normativo,paz
+17,Valor normativo,verdade
+18,Valor normativo,resiliência
+19,Valor normativo,gratidão
+20,Valor normativo,disciplina
+21,Valor normativo,coragem
+22,Capacidade metacognitiva,Auditoria recíproca entre arquitetura e ferramentas
+23,Capacidade metacognitiva,"Critérios de parada, proporcionalidade e revisão de pressupostos"
+24,Princípio normativo,Preservar proveniência sem perpetuar erro como verdade
+<PARSED TEXT FOR SHEET: 13 / 15 TABS
+TAB NAME: 18_Testes>
+index,ID,Caso de teste,Objetos relacionados,Dimensões de aceitação
+0,TST01,Caibalion,P01,Hermenêutica; história; analogia explícita
+1,TST02,Brahmā,P02,Identidade teológica; variantes tradicionais
+2,TST03,Viṣṇu,P03,Identidade; manifestações; contexto vaiṣṇava
+3,TST04,Śiva,P04,Transformação simbólica; diversidade de tradições
+4,TST05,Trimūrti,P02; P03; P04; P05; P06,Relação triádica; fontes; variantes
+5,TST06,Água e Emoto,P09,Controles; cegamento; replicabilidade; alternativas
+6,TST07,Osmose,P10,Gradiente; membrana; potencial químico/atividade da água
+7,TST08,Simbiose,P11,Custos; benefícios; estabilidade; contexto ecológico
+8,TST09,Harmonia,P12,Definição contextual; não equivalência
+9,TST10,Ser humano e sistemas,P14; P15,Acoplamento; escala; ritmo; feedback
+10,TST11,Chuva e observadores,P16; P18; P20; P21; P23,Fenômeno; exposição; experiência; resposta
+11,TST12,"Consciência, cognição e frequência",P17; P18; P19; P13; P24; P30,Grandezas distintas; operacionalização
+12,TST13,Acolhimento e recuperação psíquica,P21; P20; P22; P18,Estado; autonomia; segurança; responsabilidade
+13,TST14,Engenharia e plantas de construção,P27; P24; P25; P26; P31,BIM; IDs; coordenadas; versões; conflitos
+14,TST15,"Sistemas complexos, geometria e matemática",P26; P24; P25; P27; P23,Variáveis; unidades; dinâmica; validação
+15,TST16,Escada de Jacó,P28,Fonte; símbolo; contexto; não universalização
+16,TST17,Pirâmide de Maslow,P29; P20; P21; P22; P18,Modelo parcial; limites; não diagnóstico
+17,TST18,Victor Wembanyama e Luka Dončić (alias P32: Vitor e Luka),P32; P18; P20; P22; P23; P24; P26; P31,Contexto coletivo; métrica; contribuição marginal; dados
+18,TST19,Regra de Ouro como capacidade interna,CAP-ROG-01; SYSTEM-GLOBAL,"Verificar se a Regra de Ouro está modelada dentro do Campo, sem hierarquia externa. STATUS: SPECIFIED_NOT_EXECUTED"
+19,TST20,Auditoria recíproca Campo ↔ Regra de Ouro,CAP-ROG-01; SYSTEM-GLOBAL; M07,Verificar as duas direções de exame e a preservação das identidades. STATUS: SPECIFIED_NOT_EXECUTED
+20,TST21,Não duplicação da metacognição,M07; PROC-RECIP-01,Verificar que o motor proposto não duplica o papel já atribuído a M07. STATUS: SPECIFIED_NOT_EXECUTED
+21,TST22,Preservação sem perpetuação de erro,CAP-ROG-01; M02; M04; M10,Preservar registro e proveniência sem preservar erro como verdade. STATUS: SPECIFIED_NOT_EXECUTED
+22,TST23,Proporcionalidade e critério de parada,CAP-ROG-01; M05; M09,"Evitar auditoria infinita, complexidade sem ganho e mudanças sem critério de encerramento. STATUS: SPECIFIED_NOT_EXECUTED"
+<PARSED TEXT FOR SHEET: 14 / 15 TABS
+TAB NAME: Relações_Domínio_15>
+index,Nº,De,Para,Tipo,Estado
+0,1,P02,P03,THEOLOGICAL_RELATION,ESTABLISHED_WITHIN_RELEVANT_TRADITIONS
+1,2,P03,P04,THEOLOGICAL_RELATION,ESTABLISHED_WITHIN_RELEVANT_TRADITIONS
+2,3,P02,P05,MODEL_MEMBERSHIP,ESTABLISHED_WITH_VARIANTS
+3,4,P10,P13,PHYSICAL_CHEMICAL_MECHANISM,ESTABLISHED_IN_DOMAIN
+4,5,P10,P14,PHYSIOLOGICAL_APPLICATION,ESTABLISHED_IN_DOMAIN_WITH_CONDITIONS
+5,6,P14,P15,SYSTEM_SUBSYSTEM_RELATION,ESTABLISHED_IN_DOMAIN
+6,7,P11,P14,BIOLOGICAL_RELATION,CONTEXT_DEPENDENT
+7,8,P19,P30,ACOUSTIC_MUSIC_RELATION,ESTABLISHED_IN_DOMAIN_GENERAL
+8,9,P16,P18,EVENT_EXPERIENCE_RELATION,CONTEXTUAL
+9,10,P21,P22,NORMATIVE_PRACTICE_RELATION,NORMATIVE_CONTEXT_DEPENDENT
+10,11,P24,P25,FORMAL_METHOD_RELATION,ESTABLISHED_MATHEMATICAL_DOMAIN
+11,12,P26,P27,MODELLING_METHOD_RELATION,METHODOLOGICAL_NOT_IDENTITY
+12,13,P09,P10,DISTINCT_PHYSICAL_CLAIMS,NOT_A_CAUSAL_LINK
+13,14,P17,P18,INVESTIGATION_RELATION,INTERDISCIPLINARY_MECHANISMS_DISPUTED
+14,15,P32,P23,CASE_CAUSAL_ANALYSIS,DATA_GAP
+<PARSED TEXT FOR SHEET: 15 / 15 TABS
+TAB NAME: Reciprocidade_v1>
+index,CAMPO DA COMPREENSÃO — INTEGRAÇÃO RECÍPROCA v1.0,Unnamed: 1
+0,Estado,PROPOSTA CONCEITUAL ADITIVA; não implementada em runtime e não validada empiricamente como arquitetura completa.
+1,Regra de Ouro,CAP-ROG-01 — capacidade interna do Campo; não é o Campo inteiro nem uma autoridade externa.
+2,Motor de Reciprocidade,PROC-RECIP-01 — processo proposto para coordenar revisão mútua; não duplica M07.
+3,Princípio,PRIN-RECIP-01 — reciprocidade evolutiva sem hierarquia absoluta e sem fusão forçada.
+4,Direção A: ferramenta → Campo,"A Regra de Ouro audita identidade, fundamentos, plantas, relações, integração, operação, resultados, proveniência e evolução do Campo."
+5,Direção B: Campo → ferramenta,"O Campo investiga a definição, origem, finalidade, mecanismos, limites, riscos, utilidade e efeitos da Regra de Ouro."
+6,Direção C: ferramenta ↔ ferramenta,Capacidades podem cooperar ou examinar-se quando houver pertinência; não presumir que todas as ferramentas se aplicam a todas as outras.
+7,Direção D: Campo → si mesmo,"M07 — Núcleo Metacognitivo — examina pressupostos, inferências, vieses, limites e estado do processo de compreensão."
+8,Módulos associados,M01 auditoria; M02 inventário/proveniência; M03 transmutação; M04 integridade; M05 medição; M07 metacognição; M08 aprendizagem; M09 orquestração; M10 repositório.
+9,Salvaguarda 1,"Preservar registro, histórico e proveniência não significa perpetuar uma afirmação errada como verdadeira."
+10,Salvaguarda 2,"Diferença, divergência ou incompatibilidade não é automaticamente falha; pode ser legítima e deve permanecer tipada."
+11,Salvaguarda 3,"Nem toda falha exige nova ferramenta; preferir reutilizar, corrigir, melhorar, integrar e só então criar quando justificado."
+12,Salvaguarda 4,"Complexidade não equivale a evolução; exigir ganho funcional, explicativo, preditivo ou prático."
+13,Salvaguarda 5,"Toda auditoria precisa de escopo, prioridade, proporcionalidade e critério de parada."
+14,Fluxo proposto,Fenômeno/objeto → proveniência → auditoria → inventário → investigação multilateral pelo Campo → diagnóstico → decisão proporcional → aplicação → teste → reauditoria → registro versionado.
+15,Critério de promoção,"Promover uma alteração apenas quando houver justificativa, compatibilidade, proveniência, teste adequado e evidência do ganho; manter como HIPÓTESE/PROPOSTA quando não testada."
+16,Limite atual,"O mapa documental foi atualizado com nós, relações e testes planejados. Nenhum runtime, integração automática ou teste de execução foi realizado."
+17,Contagens após adição,"115 nós; 313 relações; 23 casos de teste listados (os 5 novos estão especificados, não executados)."

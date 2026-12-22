@@ -66,6 +66,17 @@ jobs:
           reapp = json.loads(reapps[0].read_text(encoding="utf-8"))
           rules = json.loads(Path("data/rules.index.v1.json").read_text(encoding="utf-8"))
           queue = build_horizon_queue(cycle, reapp, rules["current_horizon_id"])
+          durable = json.loads(Path("data/horizon-cycle.v1.json").read_text(encoding="utf-8"))
+          durable_ids = {item["target_id"] for item in durable["items"]}
+          runtime_ids = {item["target_id"] for item in queue["items"]}
+          assert durable["manifest"]["target_count"] == 284
+          assert durable_ids == runtime_ids
+          assert {
+            item["target_id"]: item["target_type"] for item in durable["items"]
+          } == {
+            item["target_id"]: item["target_type"] for item in queue["items"]
+          }
+          assert all(item["cycle_executed"] is False for item in durable["items"])
           assert queue["manifest"]["target_count"] == 284
           assert queue["manifest"]["unique_target_count"] == 284
           assert len(queue["items"]) == 284

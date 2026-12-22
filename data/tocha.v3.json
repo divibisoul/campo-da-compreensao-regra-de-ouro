@@ -24,7 +24,10 @@
       "RG-101",
       "RG-102"
     ],
-    "cycle_executed_rule_count": 0
+    "cycle_executed_rule_count": 0,
+    "current_horizon_target_count": 316,
+    "current_horizon_base_target_count": 297,
+    "current_horizon_alternative_route_count": 19
   },
   "feedback_audit": {
     "E64": "CONFIRMED",
@@ -45,12 +48,13 @@
   "current_horizon": {
     "horizon_id": "HORIZON-CCRO-2026-12-22-001",
     "engine_version": "0.5.0",
-    "target_count": 284,
-    "base_target_count": 265,
+    "target_count": 316,
+    "base_target_count": 297,
     "alternative_route_target_count": 19,
     "state": "PERSISTED_QUEUE_PENDING_SEMANTIC_EXECUTION",
     "cycle_executed": false,
-    "queue_file": "data/horizon-cycle.v1.json"
+    "queue_file": "data/horizon-cycle.v1.json",
+    "category_count": 31
   },
   "open_conflicts": [
     "TRIDEVI-002: relation between Parvati, Vishnu/preservation and Lakshmi remains unresolved.",
@@ -65,7 +69,8 @@
     "Review past, present, future and all three 3D qualitative axes per target.",
     "Reconcile TRIDEVI-002 from primary context, not analogy.",
     "Recover source references RG-135..RG-138 and six missing historical formulations without inventing text.",
-    "Persist individual execution evidence in Git as it is produced."
+    "Persist individual execution evidence in Git as it is produced.",
+    "Executar individualmente eventos E64-E71 e E73, conflitos COUNT-003/004/005 e TRIDEVI-002, e os 19 findings do preflight."
   ],
   "cycle_executed": false,
   "ci_validation": {

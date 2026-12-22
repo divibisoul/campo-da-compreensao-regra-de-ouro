@@ -65,7 +65,7 @@
   "current_horizon": {
     "horizon_id": "HORIZON-CCRO-2026-12-22-002",
     "parent_horizon_id": "HORIZON-CCRO-2026-12-22-001",
-    "engine_version": "0.5.0",
+    "engine_version": "0.6.0",
     "target_count": 364,
     "base_target_count": 345,
     "alternative_route_target_count": 19,
@@ -94,8 +94,8 @@
   ],
   "cycle_executed": false,
   "ci_validation": null,
-  "last_touch": "Horizonte integral HORIZON-CCRO-2026-12-22-001 persistido e validado estruturalmente pela CI v0.5.0; 284 alvos continuam pendentes de execução semântica",
-  "next_touch": "Executar CC+RO integrados item a item, documentar mudança de horizonte e só marcar operação global após os 284 ciclos com evidência.",
+  "last_touch": "Fonte divina recebida preservada; taxonomias e variantes separadas; RG-147 antiga migrada para RG-152; horizonte v2 enfileirado com 364 alvos.",
+  "next_touch": "Executar ciclos semânticos CC+RO, item a item, sobre os 364 alvos do horizonte v2, com retorno e evidência verificável.",
   "prior_horizon": {
     "horizon_id": "HORIZON-CCRO-2026-12-22-001",
     "engine_version": "0.5.0",

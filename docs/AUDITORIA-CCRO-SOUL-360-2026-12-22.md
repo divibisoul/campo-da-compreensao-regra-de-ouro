@@ -169,6 +169,28 @@ A execução #51195292552, job #158124388843, no HEAD `b1d09525c2c0b0d82fc2f9297
 - O artefato `ccro-cycle-runtime-evidence` foi produzido e está disponível.
 - O ciclo semântico continua `cycle_executed=false`; PASS de CI não é PASS de incorporação semântica.
 
+## 5.2. Inventário federado dos nove repositórios
+
+O inventário agora inclui os sete núcleos N01–N07, SARA como sistema transversal (não N08) e Campo da Compreensão–Regra de Ouro como repositório de governança/auditoria (não peer Mesh). O registro por commit/blob está em `data/rules.index.v1.json`, `data/manifestations.v1.json` e `data/soul-federation-audit.v1.json`.
+
+| Repositório | `mesh.health` no caminho primário auditado | Achado adicional |
+|---|---|---|
+| N01 | Presente | HortaCore é memória em processo; não prova persistência em disco. |
+| N02 | Presente | Rota contém HMAC. |
+| N03 | Ausente/mismatch | Resident anuncia `mesh.health`; runtime não registra essa capability; helper separado usa `soul.mesh.health`. |
+| N04 | Presente | Rota API contém handler de health e integração de assinatura. |
+| N05 | Ausente | Resident anuncia `mesh.health`; rota principal inspecionada não possui handler; Bearer pode ser pré-requisito além do HMAC quando configurado. |
+| N06 | Ausente | Resident anuncia `mesh.health`; rota principal não possui handler; cliente pode marcar healthy após resposta sem validar payload. |
+| N07 | Orquestrador | Topologia lista `mesh.health`; script de integridade consulta os seis peers. Sink Horta é obrigatório, mas depende da durabilidade do N01. |
+| SARA | Não é peer | RGOEngine mantém registros/cadeias em listas em memória; persistência durável não demonstrada. |
+| CC–RO | Não é peer | Repositório de governança/auditoria; PR #4 draft, não mesclado. |
+
+**N07 — distinção obrigatória entre main e candidato:** main foi auditada no commit `c4582f178a6bc82ad7a7a2ebbe4332cd7982439d`. O PR #166 contém as mudanças de staging/publicação, mas está aberto e não mesclado. E107 registra essa diferença. Não declarar `confirm_publish`, smoke de imagem ou staging de seis peers como capacidade já presente na main.
+
+O contrato comum permanece `soul-mesh/1` v1.1.0. A matriz atual encontra handlers de health em N01/N02/N04 e lacunas em N03/N05/N06. O teste simultâneo dos seis peers ainda não foi executado em staging real.
+
+O horizonte v4 contém **447 alvos / 44 categorias**. A fila está persistida e comparável em CI anterior, mas o HEAD atual ainda precisa de nova execução CI. Nenhum ciclo semântico global foi executado; o nivelamento 360° permanece NÃO VERIFICADO.
+ 
 ## 6. Estado final desta auditoria
 
 - CCRO auditado em nível de código, inventário, motor, Tocha, manifestações, PRs e CI.

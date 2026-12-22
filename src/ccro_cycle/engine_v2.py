@@ -132,9 +132,14 @@ def build_global_reapplication_targets(rules_doc: dict[str, Any], manifestations
     for deity in manifestations.get("tridevi", []):
         add("TRIDEVI-"+re.sub(r"[^A-Z0-9]+","-",deity["name"].upper()).strip("-"),"tridevi",deity["name"])
     lakshmi=manifestations.get("lakshmi_parallel")
-    if lakshmi: add("SHAKTI-LAKSHMI","parallel_shakti",lakshmi.get("name","Lakshmi"))
+    if lakshmi: add("SHAKTI-LAKSHMI","parallel_shakti_alias",lakshmi.get("name","Lakshmi"))
+    for shakti in manifestations.get("shakti_extension_modes", []):
+        add("SHAKTI-EXTENSION-"+re.sub(r"[^A-Z0-9]+","-",shakti["name"].upper()).strip("-"),
+            "shakti_extension",shakti["name"])
     for avatar in manifestations.get("vishnu_avatars", []): add(f"AVATAR-VISHNU-{avatar['sequence']:02d}","avatar",avatar["name"])
     for i,item in enumerate(manifestations.get("shiva_manifestations", []),1): add(f"SHIVA-MANIFESTATION-{i:02d}","manifestation",item["name"])
+    for i,item in enumerate(manifestations.get("rudra_linked_manifestations", []),1):
+        add(f"RUDRA-LINKED-MANIFESTATION-{i:02d}","rudra_linked_manifestation",item["name"])
     for i,item in enumerate(manifestations.get("columns", []),1): add(f"COLUMN-{i:02d}","column",item["name"])
     for i,item in enumerate(manifestations.get("traditions", []),1): add(f"TRADITION-{i:02d}","tradition",item)
     for i,item in enumerate(manifestations.get("systems", []),1): add(f"SYSTEM-{i:02d}","system",item.get("name",str(item)))
@@ -155,6 +160,10 @@ def build_global_reapplication_targets(rules_doc: dict[str, Any], manifestations
     for finding in rules_doc.get("preflight_findings", []):
         slug=re.sub(r"[^A-Z0-9]+","-",finding["code"].upper()).strip("-")
         add("FINDING-RG109-"+slug,"preflight_finding",finding["code"])
+    for source in rules_doc.get("source_registry", []):
+        add(source["id"],"source_reference",source.get("title",source["id"]))
+    for extra in rules_doc.get("additional_horizon_targets", []):
+        add(extra["id"],extra.get("target_type","additional_horizon_target"),extra.get("label",extra["id"]))
     add("CLAIM-STATUS-MODEL","epistemic_model","Classificação epistemológica aplicada a afirmações (claims), não a entidades")
     for i in range(1,9): add(f"STATE-SLOT-{i:02d}","claim_state_slot","Estado epistemológico de claim; definição canônica pendente")
     for i in range(1,4): add(f"GATE-{i}","gate","Critérios canônicos pendentes")

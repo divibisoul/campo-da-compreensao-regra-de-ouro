@@ -1,6 +1,6 @@
 {
   "record_id": "RULE-CORPUS-2026-12-22-v3",
-  "source_state": "RECEIVED_ADDITIVE_AUDIT_PENDING_CC_RO_EXECUTION",
+  "source_state": "ADDITIVE_AUDIT_RECORDED_CC_RO_REAPPLICATION_PENDING",
   "reported_count_latest": 171,
   "computed_count": 161,
   "computed_range": "RG-00..RG-170 (171 posições inclusivas; 161 registros RG presentes; 10 lacunas: RG-135..RG-138 e RG-153..RG-158)",
@@ -2110,6 +2110,157 @@
       ],
       "cycle_executed": false,
       "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E97",
+      "source_identifier": "E97",
+      "title": "Default da Tocha aponta para versão legada",
+      "detail": "O CLI do engine v0.6.0 usa data/tocha.v1.json como default, enquanto a Tocha corrente registrada é v4; executar sem argumento explícito pode carregar estado antigo.",
+      "source": "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
+      "epistemic_state": "REPOSITORY_INSPECTION_FINDING_REQUIRES_RETEST",
+      "related_rules": [
+        "RG-113",
+        "RG-125",
+        "RG-139",
+        "RG-144"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E98",
+      "source_identifier": "E98",
+      "title": "CI de federação não valida o HEAD atual e contagem de fontes diverge",
+      "detail": "A execução aprovada #51190088225 ocorreu no HEAD anterior e7bc; o PR avançou para b5ca, o manifesto passou a 29 fontes e o workflow ainda exige 28.",
+      "source": "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
+      "epistemic_state": "REPOSITORY_INSPECTION_FINDING_REQUIRES_RETEST",
+      "related_rules": [
+        "RG-139",
+        "RG-144"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E99",
+      "source_identifier": "E99",
+      "title": "Manifesto federado não cobre fontes de código de N03, N04 e N06",
+      "detail": "O manifesto consultado registra código de N01, N02, N05, N07 e SARA; N03, N04 e N06 não aparecem como fontes de código na lista auditada.",
+      "source": "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
+      "epistemic_state": "REPOSITORY_INSPECTION_FINDING_REQUIRES_RETEST",
+      "related_rules": [
+        "RG-39",
+        "RG-43",
+        "RG-81",
+        "RG-144"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E100",
+      "source_identifier": "E100",
+      "title": "Contrato mesh.health inconsistente em N03/N05/N06",
+      "detail": "Os caminhos principais consultados não demonstram handler inbound consistente para mesh.health nos três núcleos; há divergência entre declaração e registro efetivo.",
+      "source": "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
+      "epistemic_state": "REPOSITORY_INSPECTION_FINDING_REQUIRES_RETEST",
+      "related_rules": [
+        "RG-69",
+        "RG-80",
+        "RG-87"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E101",
+      "source_identifier": "E101",
+      "title": "N06 marca saúde sem validar conteúdo semântico",
+      "detail": "N06PeerMeshBridge.health retorna healthy=true após resposta recebida sem validar o estado semântico do payload.",
+      "source": "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
+      "epistemic_state": "REPOSITORY_INSPECTION_FINDING_REQUIRES_RETEST",
+      "related_rules": [
+        "RG-69",
+        "RG-80",
+        "RG-87"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E102",
+      "source_identifier": "E102",
+      "title": "N01 declara persistência após gravação apenas em memória",
+      "detail": "HortaCore usa Map em memória e o adaptador RGO reporta persisted=true após set, sem prova de recuperação após reinício.",
+      "source": "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
+      "epistemic_state": "REPOSITORY_INSPECTION_FINDING_REQUIRES_RETEST",
+      "related_rules": [
+        "RG-69",
+        "RG-125",
+        "RG-144"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E103",
+      "source_identifier": "E103",
+      "title": "SARA RGOEngine mantém registros em memória e sink durável opcional",
+      "detail": "O RGOEngine guarda records/stages em listas internas e a gravação Horta é opcional; não há evidência de persistência durável por padrão.",
+      "source": "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
+      "epistemic_state": "REPOSITORY_INSPECTION_FINDING_REQUIRES_RETEST",
+      "related_rules": [
+        "RG-125",
+        "RG-143",
+        "RG-144"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E104",
+      "source_identifier": "E104",
+      "title": "Manual recebido aponta caminhos divergentes do repositório",
+      "detail": "A fonte recebida usa records/TOCHA.json, data/regras e data/manifestacoes, enquanto o repositório atual usa data/tocha.v4.json, data/rules.index.v1.json, data/manifestations.v1.json e src/ccro_cycle.",
+      "source": "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
+      "epistemic_state": "REPOSITORY_INSPECTION_FINDING_REQUIRES_RETEST",
+      "related_rules": [
+        "RG-113",
+        "RG-125",
+        "RG-139"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E105",
+      "source_identifier": "E105",
+      "title": "Claim de nivelamento 360° contradiz os estados projetados e zero incorporações",
+      "detail": "A fonte recebida declara o copo nivelado, mas classifica elevações como PROJETADO e declara zero incorporações operacionais.",
+      "source": "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
+      "epistemic_state": "REPOSITORY_INSPECTION_FINDING_REQUIRES_RETEST",
+      "related_rules": [
+        "RG-69",
+        "RG-139",
+        "RG-146"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E106",
+      "source_identifier": "E106",
+      "title": "Taxonomia de estados mistura epistemologia com estado operacional/decisório",
+      "detail": "BLOQUEADO e NEGADO não são graus de evidência; devem ser eixos operacionais/decisórios separados dos estados epistemológicos.",
+      "source": "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
+      "epistemic_state": "REPOSITORY_INSPECTION_FINDING_REQUIRES_RETEST",
+      "related_rules": [
+        "RG-03",
+        "RG-17",
+        "RG-131"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
     }
   ],
   "open_conflict_targets": [
@@ -2504,6 +2655,21 @@
         "Manual operacional para outra IA"
       ],
       "limitations": "Fonte primária do modelo interno. Não é evidência científica externa nem prova de execução. Claims recebidos precisam de AC, revisão CC–RO e evidência individual."
+    },
+    {
+      "id": "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
+      "title": "Auditoria CC–RO aplicada ao próprio CC–RO e ao SOUL",
+      "author": "Revisão técnica CC–RO assistida por IA",
+      "year": 2026,
+      "source_type": "repository_code_and_ci_audit",
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/tree/audit/rg159-170-soul-360-2026-12-22/docs",
+      "claims": [
+        "Inventário CCRO main e PRs",
+        "Motor/Tocha/horizonte/manifesto",
+        "Inspeção dos caminhos principais N01–N07 e SARA",
+        "CI e proveniência da federação"
+      ],
+      "limitations": "Auditoria de caminhos e arquivos identificados, não substitui execução de todos os testes ou auditoria integral de todos os submódulos/branches. Achados devem ser reensaiados após correção."
     }
   ],
   "identifier_conflicts": [
@@ -2526,7 +2692,7 @@
       "resolution": "Dois eventos distintos com o mesmo identificador declarado por fontes diferentes; nomes internos distintos e source_identifier preservado."
     }
   ],
-  "latest_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+  "latest_source_id": "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
   "additional_horizon_targets": [
     {
       "id": "TRIDEVI-CLASSICAL-TRIAD",

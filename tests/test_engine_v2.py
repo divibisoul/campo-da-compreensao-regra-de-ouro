@@ -27,13 +27,13 @@ class EngineV2Tests(unittest.TestCase):
         self.assertFalse(verify_evidence_refs([{"path":"../escape.txt","sha256":digest}],self.evidence)[0])
         self.assertFalse(verify_evidence_refs(["just-a-label"],self.evidence)[0])
     def test_rg_inventory_and_alternative_routes(self):
-        result=audit_inventory(self.load("tocha.v1.json"),self.load("rules.index.v1.json"))
-        self.assertEqual(result["rg_total"],149)
+        result=audit_inventory(self.load("tocha.v5.json"),self.load("rules.index.v1.json"))
+        self.assertEqual(result["rg_total"],161)
         self.assertEqual(result["unregistered_rule_references"],["RG-135","RG-136","RG-137","RG-138"])
         self.assertEqual(len(result["missing_canonical_formulations"]),6)
         self.assertEqual(len(result["alternative_paths_active"]),6)
     def test_rg109_finding_creates_nonterminal_global_reapplication(self):
-        result=cycle("RG-109",DATA/"tocha.v1.json",DATA/"rules.index.v1.json",
+        result=cycle("RG-109",DATA/"tocha.v5.json",DATA/"rules.index.v1.json",
             DATA/"engine-config.v1.json",DATA/"manifestations.v1.json",
             self.runtime,DATA/"rg109-demo.received.json",self.evidence)
         self.assertEqual(result["status"],"TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE")
@@ -41,12 +41,12 @@ class EngineV2Tests(unittest.TestCase):
         self.assertFalse(result["terminal_blocked"])
         self.assertEqual(result["finding_count"],19)
         reapp=json.loads((self.runtime/"reapplications"/(result["global_reapplication_id"]+".json")).read_text(encoding="utf-8"))
-        self.assertEqual(reapp["target_count"],364)
+        self.assertEqual(reapp["target_count"],426)
         targets={x["target_id"] for x in reapp["targets"]}
         self.assertTrue(set(result["alternative_rules_created"]).issubset(targets))
         self.assertEqual(len(list((self.runtime/"recovery_rules").glob("*.json"))),19)
     def test_missing_original_rule_uses_contextual_alternative_without_claiming_source_recovery(self):
-        result=cycle("RG-31",DATA/"tocha.v1.json",DATA/"rules.index.v1.json",
+        result=cycle("RG-31",DATA/"tocha.v5.json",DATA/"rules.index.v1.json",
             DATA/"engine-config.v1.json",DATA/"manifestations.v1.json",
             self.runtime,DATA/"rg109-demo.received.json",self.evidence)
         self.assertEqual(result["status"],"TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE")
@@ -62,7 +62,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertTrue({"CC","RO","INSTANCE-EXECUTOR","INSTANCE-OBSERVER","HABILIDADE","ENR","MRO","RE","CCRO-HORIZON-360"}.issubset(ids))
         self.assertTrue({f"RG-{i}" for i in range(135,139)}.issubset(ids))
         self.assertTrue({f"RG-{i}" for i in range(139,148)}.issubset(ids))
-        self.assertEqual(len(targets),345)
+        self.assertEqual(len(targets),407)
         self.assertTrue({f"AUDIT-DIMENSION-{i:02d}" for i in range(1,15)}.issubset(ids))
         self.assertTrue({"CONSCIOUSNESS-MODE-PHENOMENAL","CONSCIOUSNESS-MODE-ACCESS","CONSCIOUSNESS-MODE-SELF-AWARENESS","CONSCIOUSNESS-MODE-META","MANUAL-VOLUME-I-BRAHMA","CLAIM-STATUS-MODEL"}.issubset(ids))
         self.assertTrue({f"ERROR-E{i}" for i in range(55,60)}.issubset(ids))
@@ -72,6 +72,11 @@ class EngineV2Tests(unittest.TestCase):
         self.assertTrue({"TRIDEVI-LAKSHMI","SHAKTI-EXTENSION-KALI","RUDRA-LINKED-MANIFESTATION-01"}.issubset(ids))
         self.assertTrue({"SOURCE-S01-IEP-KASHMIRI","SOURCE-S04-OXFORD-PARVATI","SOURCE-S08-PURANA-AVATAR-LISTS"}.issubset(ids))
         self.assertTrue({"TRIDEVI-CLASSICAL-TRIAD","AVATAR-SEQUENCE-VAMANA-PURANA","BRAHMA-CREATION-TAXONOMY"}.issubset(ids))
+        self.assertTrue({f"RG-{i}" for i in range(159,171)}.issubset(ids))
+        self.assertTrue({f"ERROR-E{i}" for i in range(86,107)}.issubset(ids))
+        self.assertTrue({f"RO-ORG-{i:02d}" for i in range(1,20)}.issubset(ids))
+        self.assertTrue({f"NUTRITION-CLASS-{i:02d}" for i in range(1,7)}.issubset(ids))
+        self.assertTrue({"AC-CONTRACT","FOUNDATION-O1-O13","SOURCE-USER-AUDITORIA-360-RG159-170","SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22"}.issubset(ids))
         self.assertTrue({"CONFLICT-RG-ID-COLLISION-147","CONFLICT-ERROR-ID-COLLISION-E73","CONFLICT-ERROR-ID-COLLISION-E74"}.issubset(ids))
         self.assertTrue({"CONFLICT-COUNT-003","CONFLICT-COUNT-004","CONFLICT-COUNT-005","CONFLICT-TRIDEVI-002"}.issubset(ids))
         self.assertEqual(sum(1 for x in targets if x["target_type"]=="preflight_finding"),19)

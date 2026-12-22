@@ -1,27 +1,21 @@
 # Changelog — CC–RO Cycle Engine
 
+## v0.6.0 — 2026-12-22 — Em validação no PR
+- Fonte integral Shiva–Shakti, Trimurti, Avatares e Tridevi preservada.
+- Tridevi clássica modelada como Saraswati–Lakshmi–Parvati; Kali separada como extensão de quatro modos de Śakti do CC–RO.
+- Hanuman removido da categoria “Deusas” e modelado como figura masculina/Rudra-linked em tradição específica.
+- Dashavatara organizado em sequências nomeadas por fonte (Vāmana Purāṇa e Narasiṃha Purāṇa), mantendo o ramo recebido pelo CC–RO.
+- Categorias associadas a Brahma separadas por proveniência: Prajapati, filhos mentais, Manus e emanações como termo do modelo.
+- TRIDEVI-002 preservado com distinção entre identidade tradicional de Parvati e analogia anterior do modelo.
+- RG-147 antiga migrada para RG-152, sem perda; novas RG-147–RG-151 registradas com formulações recebidas e versões auditadas.
+- Colisões E73/E74 desambiguadas em eventos distintos.
+- Registro de 13 fontes vinculadas a claims e limitações.
+- Motor v0.6.0 inclui fontes, ramos de tradição e limites de categoria nos alvos.
+- Horizonte v2: 364 alvos únicos, 38 categorias; todos pendentes de ciclo semântico individual.
+
+Limite: a fonte e o horizonte estão persistidos, mas os 364 alvos não foram executados semanticamente. A CI v0.6.0 deverá confirmar os testes e a igualdade entre manifesto durável e alvos gerados.
+
 ## v0.5.0 — 2026-12-22 — CI aprovada
-- Reabertura do ciclo sob o contrato de operação integrada CC–RO.
-- RG-139–RG-146 recebidas e auditadas; formulações recebidas preservadas e revisões explicitadas.
-- RG-140 reformulada para atribuição multidimensional; TRIDEVI-002 não foi resolvido por inferência.
-- RG-147 registra elevação integral do horizonte como contrato deste ciclo.
-- Referências RG-135–RG-138 registradas como não localizadas, sem inventar formulações.
-- Escopo global ampliado para alvos de lacunas de referência e o alvo CCRO-HORIZON-360.
-- Novo módulo src/ccro_cycle/horizon.py cria um registro por alvo dentro do mesmo horizonte compartilhado.
-- Validador exige investigação CC, metabolização RO, retorno recíproco, releveling 3D, revisão temporal e evidência verificável.
-- CI passa a gerar arquivo de fila de horizonte com status pendente e a preservar a distinção entre fila e execução.
-- Novo horizonte: 317 alvos previstos, cada um com cycle_executed=false até comprovação individual. Inclui E64–E71/E73, quatro conflitos e os 19 findings do preflight como alvos próprios.
-
-Validação CI: run #51141376760, commit e30edb26894c128632844948525ef726df45e78c, 18/18 testes aprovados. O manifesto persistido e a fila gerada coincidem em 317 IDs/tipos e 31 categorias. Limite: a fila e os registros pendentes não demonstram a execução semântica dos 284 alvos.
-
-## v0.4.0 — 2026-12-22 — CI aprovada
-- Preservação integral do Manual Volume I — O Início (Brahma).
-- Inclusão documental de RG-130–RG-134 e eventos E55–E59.
-- 14 dimensões de auditoria com alvos individualizados.
-- Quatro modos de consciência representados como modos analíticos, não compartimentos.
-- Alvos globais explícitos para manual, eventos de erro e modelo de classificação de claims.
-- Reconciliação histórica: declaração da fonte 134 versus 135 posições inclusivas RG-00..RG-134.
-- Conflito TRIDEVI-002 preservado sem resolução inferida.
-- Preflight RG-109: 19 findings, 19 rotas, 19 cartões RGA.
-- 270 alvos enfileirados; execução semântica individual não demonstrada.
-- CI aprovada no run #51136339592 e confirmada na sequência documental #51136529025.
+- Operação integrada CC–RO com fila por alvo, retorno recíproco, revisão temporal e releveling 3D.
+- 18/18 testes aprovados no run #51142190713.
+- Horizonte anterior: 317 alvos em 31 categorias, todos pendentes de execução semântica.

@@ -23,7 +23,7 @@ Cada degrau aceito eleva o horizonte do conjunto inteiro. As versões histórica
 - Ciclo v0.4: 270 alvos enfileirados, não executados.
 - Novo horizonte HORIZON-CCRO-2026-12-22-001: **284 registros individuais previstos**, todos pendentes de ciclo semântico CC–RO.
 - Operação semântica global: **PENDENTE**. Nenhuma das 284 execuções foi declarada concluída.
-- CI v0.4 anterior: [run #51136529025 — success](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51136529025). A CI da revisão v0.5.0 deve validar os novos contratos e testes.
+- CI v0.5.0: [run #51141376760 — success](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51141376760), 18/18 testes aprovados; comparou os 284 IDs e tipos do manifesto durável com a fila recriada pelo motor.
 
 ## Documentação
 - [Estado inicial](docs/ESTADO-INICIAL.md)

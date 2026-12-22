@@ -25,8 +25,8 @@
       "RG-102"
     ],
     "cycle_executed_rule_count": 0,
-    "current_horizon_target_count": 316,
-    "current_horizon_base_target_count": 297,
+    "current_horizon_target_count": 317,
+    "current_horizon_base_target_count": 298,
     "current_horizon_alternative_route_count": 19
   },
   "feedback_audit": {
@@ -37,7 +37,8 @@
     "E68": "PARTIALLY_REFUTED; all 19 findings recovered from CI job log and copied durably",
     "E69": "REFUTED_AFTER_REPOSITORY_AND_ARTIFACT_CHECK; run, commit, artifact ID and digest existed",
     "E70": "REFUTED; enqueued is not executed, cycle_executed=false was correct",
-    "E71": "PARTIAL; premise already marked in source docs, requires claim-context tagging"
+    "E71": "PARTIAL; premise already marked in source docs, requires claim-context tagging",
+    "E74": "CONFIRMADO; runs intermediários falharam por commits parciais com contagens desatualizadas; correção consolidada submetida à nova CI"
   },
   "prior_cycle": {
     "cycle_id": "CYC-07856d1e7c5d427995d1d19d505af855",
@@ -48,8 +49,8 @@
   "current_horizon": {
     "horizon_id": "HORIZON-CCRO-2026-12-22-001",
     "engine_version": "0.5.0",
-    "target_count": 316,
-    "base_target_count": 297,
+    "target_count": 317,
+    "base_target_count": 298,
     "alternative_route_target_count": 19,
     "state": "PERSISTED_QUEUE_PENDING_SEMANTIC_EXECUTION",
     "cycle_executed": false,
@@ -70,7 +71,8 @@
     "Reconcile TRIDEVI-002 from primary context, not analogy.",
     "Recover source references RG-135..RG-138 and six missing historical formulations without inventing text.",
     "Persist individual execution evidence in Git as it is produced.",
-    "Executar individualmente eventos E64-E71 e E73, conflitos COUNT-003/004/005 e TRIDEVI-002, e os 19 findings do preflight."
+    "Executar individualmente eventos E64-E71 e E73, conflitos COUNT-003/004/005 e TRIDEVI-002, e os 19 findings do preflight.",
+    "Investigar E74: defasagem entre commits parciais, testes e asserts do workflow."
   ],
   "cycle_executed": false,
   "ci_validation": {

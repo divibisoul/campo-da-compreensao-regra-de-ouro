@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import re
 from pathlib import Path
-from typing import Any, NotRequired, TypedDict
+from typing import Any, Callable, NotRequired, TypedDict
 
 from .horizon import validate_target_completion
 
@@ -85,6 +85,7 @@ def validate_ccro_review_record(
     record: dict[str, Any],
     source_registry: list[dict[str, Any]],
     evidence_dir: Path,
+    authority_verifier: Callable[[dict[str, Any]], bool] | None = None,
 ) -> dict[str, Any]:
     """Validate identity, authority, provenance, CC/RO completion and escalation boundary.
 
@@ -163,6 +164,14 @@ def validate_ccro_review_record(
     delegation = authority.get("delegation_chain", [])
     if not isinstance(delegation, list) or any(not _nonempty(item) for item in delegation):
         findings.append("REVIEW_DELEGATION_CHAIN_INVALID")
+    if authority_verifier is None:
+        findings.append("AUTHORITY_VERIFIER_NOT_CONNECTED")
+    else:
+        try:
+            if authority_verifier(record) is not True:
+                findings.append("AUTHORITY_VERIFICATION_FAILED")
+        except Exception:
+            findings.append("AUTHORITY_VERIFIER_ERROR")
 
     provenance = record.get("provenance")
     if not isinstance(provenance, dict):

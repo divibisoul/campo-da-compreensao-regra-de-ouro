@@ -93,7 +93,7 @@ jobs:
           assert all(item["cycle_executed"] is False for item in queue["items"])
           out = root / "horizons" / (queue["horizon_id"] + ".json")
           out.parent.mkdir(parents=True, exist_ok=True)
-          out.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+          out.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
           print({
             "horizon_id": queue["horizon_id"],
             "items": queue["manifest"]["target_count"],

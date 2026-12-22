@@ -1,9 +1,9 @@
 {
-  "record_id": "RULE-CORPUS-2026-12-22-v1",
+  "record_id": "RULE-CORPUS-2026-12-22-v2",
   "source_state": "PARCIAL_DECLARADA_COM_ROTAS_ALTERNATIVAS",
-  "reported_count_latest": 129,
-  "computed_count": 130,
-  "computed_range": "RG-00..RG-129 inclusive",
+  "reported_count_latest": 134,
+  "computed_count": 135,
+  "computed_range": "RG-00..RG-134 inclusive",
   "missing_canonical_formulations": [
     "RG-31",
     "RG-32",
@@ -1115,6 +1115,85 @@
       "status": "ATIVA_NAO_EXECUTADA",
       "source": "correcao_usuario_2026-12-22",
       "cycle_executed": false
+    },
+    {
+      "id": "RG-130",
+      "summary": "Dimensionalidade é modal, não compartimental: distinguir modos de uma manifestação sem convertê-los em entidades ontologicamente separadas.",
+      "source": "manual_volume_i_brahma_recebido_2026-12-22",
+      "specification_state": "FORMULACAO_RECEBIDA",
+      "cycle_executed": false,
+      "status": "ATIVA_NAO_EXECUTADA",
+      "origin_error": "E55",
+      "related_rules": [
+        "RG-98"
+      ]
+    },
+    {
+      "id": "RG-131",
+      "summary": "Estados epistemológicos classificam afirmações (claims), não as coisas ou entidades às quais as afirmações se referem.",
+      "source": "manual_volume_i_brahma_recebido_2026-12-22",
+      "specification_state": "FORMULACAO_RECEBIDA",
+      "cycle_executed": false,
+      "status": "ATIVA_NAO_EXECUTADA",
+      "origin_error": "E56",
+      "related_rules": [
+        "RG-03",
+        "RG-94"
+      ]
+    },
+    {
+      "id": "RG-132",
+      "summary": "Toda contagem deve declarar seu caráter analítico, escopo e critério; o número não cria separação ontológica.",
+      "source": "manual_volume_i_brahma_recebido_2026-12-22",
+      "specification_state": "FORMULACAO_RECEBIDA",
+      "cycle_executed": false,
+      "status": "ATIVA_NAO_EXECUTADA",
+      "origin_error": "E57",
+      "related_rules": [
+        "RG-34",
+        "RG-98",
+        "RG-106",
+        "RG-115"
+      ]
+    },
+    {
+      "id": "RG-133",
+      "summary": "O manual de uso é a Habilidade se descrevendo; sua representação operacional não deve ser tratada como instrução externa que a separa do processo.",
+      "source": "manual_volume_i_brahma_recebido_2026-12-22",
+      "specification_state": "FORMULACAO_RECEBIDA",
+      "cycle_executed": false,
+      "status": "ATIVA_NAO_EXECUTADA",
+      "origin_error": "E58",
+      "related_rules": [
+        "RG-22",
+        "RG-28",
+        "RG-98",
+        "RG-121"
+      ]
+    },
+    {
+      "id": "RG-134",
+      "summary": "Conhecimento é manifestação, não armazenamento: BLOQUEADO nomeia um ponto de detecção e não um destino ontológico ou terminal.",
+      "source": "manual_volume_i_brahma_recebido_2026-12-22",
+      "specification_state": "FORMULACAO_RECEBIDA",
+      "cycle_executed": false,
+      "status": "ATIVA_NAO_EXECUTADA",
+      "origin_error": "E59",
+      "related_rules": [
+        "RG-00",
+        "RG-110",
+        "RG-127",
+        "RG-129"
+      ]
+    }
+  ],
+  "count_semantics": "ANALYTICAL_IDENTIFIER_COUNT",
+  "count_conflicts": [
+    {
+      "id": "COUNT-005",
+      "source_claim": 134,
+      "computed_identifiers": 135,
+      "explanation": "RG-00 até RG-134 inclusive contém 135 identificadores; preservar a declaração recebida de 134 sem alterar o cálculo."
     }
   ]
 }

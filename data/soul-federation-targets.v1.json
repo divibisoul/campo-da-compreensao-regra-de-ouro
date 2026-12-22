@@ -294,6 +294,36 @@
       "note": "N07 Engine.Submit validates the message and uses claimed Source for rate limiting; no source ACL in inspected path."
     },
     {
+      "source_id": "SRC-N07-ENHANCED-FEDERATION-SENSITIVE-GUARD",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "mesh/enhanced_federated_gateway.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "1144f2ba872ac6f6665c874a88d30490d39dba54",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/mesh/enhanced_federated_gateway.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Blocks rgo.* and ccro.* from generic nested parallel delegation."
+    },
+    {
+      "source_id": "SRC-N07-ENHANCED-FEDERATION-TESTS",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "mesh/enhanced_federated_gateway_test.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "1c8dc500dd773f3066ebff06472fe7e5e884f4d5",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/mesh/enhanced_federated_gateway_test.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Tests generic federation and nested parallel paths reject sensitive capabilities without explicit delegation."
+    },
+    {
+      "source_id": "SRC-N07-FEDERATION-SENSITIVE-GUARD",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "mesh/federated_gateway.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "7ed21bee422069c2b4c6456c7cac91efb74d6e7d",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/mesh/federated_gateway.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Blocks sensitive capabilities from generic federation fallback."
+    },
+    {
       "source_id": "SRC-N07-MAIN",
       "repository": "divibisoul/Orquestrador-",
       "path": "cmd/nexus/main.go",
@@ -334,6 +364,16 @@
       "note": "N07 draft PR #168: EVENT normalization, mesh_kind preservation and structured rgo.* payload mapping."
     },
     {
+      "source_id": "SRC-N07-MESH-HTTP-PEER-AUTH",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "mesh/http.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "4389b183d06015a88ebbb38da7675e0d57fdef3f",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/mesh/http.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Sensitive rgo.* and ccro.* ingress requires per-peer verification and N07-signed authority attestation."
+    },
+    {
       "source_id": "SRC-N07-MESH-INGRESS-TESTS",
       "repository": "divibisoul/Orquestrador-",
       "path": "mesh/http_test.go",
@@ -342,6 +382,76 @@
       "url": "https://github.com/divibisoul/Orquestrador-/blob/7ddd50468b31da6f2c51c3334cf42805d06487aa/mesh/http_test.go",
       "inspection_state": "CODE_INSPECTED",
       "note": "Tests EVENT normalization and structured RGO payload through the real HTTP gateway path."
+    },
+    {
+      "source_id": "SRC-N07-MESH-PEER-AUTH-TESTS",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "mesh/http_test.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "884734b0a29606e6d57e8c85b99d37be8560dadc",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/mesh/http_test.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Tests per-peer source binding, target/capability ACLs, shared-secret rejection and missing attestation failure."
+    },
+    {
+      "source_id": "SRC-N07-MESH-PEER-IDENTITY",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "mesh/peer_identity.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "29c39639c34c33ce8e6d2abcc957bd4216956782",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/mesh/peer_identity.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Per-peer HMAC identity verifier with explicit target/capability allowlists and unique key validation."
+    },
+    {
+      "source_id": "SRC-N07-PEER-AUTH-CI",
+      "repository": "divibisoul/Orquestrador-",
+      "path": ".github/workflows/rgo-integration.yml",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "c87ef89695413d6f4c7d0049e9f204a6194685f8",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/.github/workflows/rgo-integration.yml",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "CI covers gofmt, protocol/RGO/Mesh/orchestrator tests and capability authority validation."
+    },
+    {
+      "source_id": "SRC-N07-PEER-AUTH-DOCS",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "docs/PEER-IDENTITY-AUTHORITY.md",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "eb2ed0fbb79d8b695cc8a604e9797107604a1a78",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/docs/PEER-IDENTITY-AUTHORITY.md",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Documents per-peer key distribution, explicit allowlists, N07 attestation and unconfigured production boundary."
+    },
+    {
+      "source_id": "SRC-N07-PEER-AUTH-ENV",
+      "repository": "divibisoul/Orquestrador-",
+      "path": ".env.example",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "27e9cbdbc3cff02c8324124359295e3f2e2a3fb7",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/.env.example",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Documents blank fail-closed peer-key and N07 attestation environment variables; no production secrets."
+    },
+    {
+      "source_id": "SRC-N07-PEER-AUTHORITY-PROTOCOL",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "protocol/authority.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "779b5746ad067b9572744af568dd9ab521027216",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/protocol/authority.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Canonical N07-signed authority attestation binds source, target, capability, policy ref, method, correlation, timestamp and nonce."
+    },
+    {
+      "source_id": "SRC-N07-PEER-AUTHORITY-PROTOCOL-TESTS",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "protocol/authority_test.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "22556f903a967b855a997d0ff3323152980efe09",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/protocol/authority_test.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Tests attestation integrity, tampering, expiry and minimum secret length."
     },
     {
       "source_id": "SRC-N07-RGO-ALIAS-FIX",
@@ -364,6 +474,16 @@
       "note": "Tests legacy RGO alias registration and execution through Engine."
     },
     {
+      "source_id": "SRC-N07-RGO-AUTHORITY-GUARD",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "rgo/authority.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "e308059a1b83539b648ad2c669380dcaa68aef85",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/rgo/authority.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "RGO handlers verify N07-signed authority metadata and reject direct Engine calls without proof."
+    },
+    {
       "source_id": "SRC-N07-RGO-CI-WORKFLOW",
       "repository": "divibisoul/Orquestrador-",
       "path": ".github/workflows/rgo-integration.yml",
@@ -382,6 +502,26 @@
       "url": "https://github.com/divibisoul/Orquestrador-/blob/c4582f178a6bc82ad7a7a2ebbe4332cd7982439d/rgo/contract.go",
       "inspection_state": "CODE_INSPECTED",
       "note": "Canonical RGO envelope and failure/evidence requirements."
+    },
+    {
+      "source_id": "SRC-N07-RGO-INGEST-AUTH-GUARD",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "rgo/register.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "21bcaccbd2ee9b93dc914c8b6bc41ff1580e98b6",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/rgo/register.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "RGO ingest and legacy alias share handler that requires signed N07 authority attestation."
+    },
+    {
+      "source_id": "SRC-N07-RGO-INGEST-AUTH-TESTS",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "rgo/register_test.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "6547cb63d2e7d3323e6acc4eb6a6e5d8c6de5872",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/rgo/register_test.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Tests signed authority requirement, missing envelope rejection and legacy alias execution."
     },
     {
       "source_id": "SRC-N07-RGO-PROXY",
@@ -412,6 +552,26 @@
       "inspection_state": "CODE_INSPECTED",
       "note": "Encaminhamento Trinity para SARA e HortaCore N01.",
       "repository_revision_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d"
+    },
+    {
+      "source_id": "SRC-N07-RGO-TRINITY-AUTH-GUARD",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "rgo/trinity_operation.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "1a5358a3114ec15fa43ed709b412e9ff5cbadf91",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/rgo/trinity_operation.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "RGO Trinity processing requires signed N07 authority attestation."
+    },
+    {
+      "source_id": "SRC-N07-RGO-TRINITY-AUTH-TESTS",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "rgo/trinity_operation_test.go",
+      "repository_revision_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "blob_sha": "fff9fca1430bddfd9b30d710b604ed3fa4ee4348",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/6890305402215a271eb20437819fee9076a5fbd7/rgo/trinity_operation_test.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Tests Trinity processing accepts signed authority and rejects unverified calls."
     },
     {
       "source_id": "SRC-SARA-FEDERATION",
@@ -888,7 +1048,8 @@
         "SRC-N07-RGO-REGISTER",
         "SRC-N07-RGO-CONTRACT",
         "SRC-N07-CAPABILITY-AUTHORITY-UPDATE",
-        "SRC-N07-CAPABILITY-AUTHORITY-VERIFIER"
+        "SRC-N07-CAPABILITY-AUTHORITY-VERIFIER",
+        "SRC-N07-PEER-AUTH-CI"
       ],
       "initial_observation": "PENDING_REVIEW",
       "cc_status": "PENDING",
@@ -943,7 +1104,13 @@
         "SRC-SARA-FEDERATION",
         "SRC-N07-MESH-HTTP",
         "SRC-N07-ENGINE",
-        "SRC-N07-MESH-CONTRACT"
+        "SRC-N07-MESH-CONTRACT",
+        "SRC-N07-MESH-PEER-IDENTITY",
+        "SRC-N07-MESH-HTTP-PEER-AUTH",
+        "SRC-N07-PEER-AUTHORITY-PROTOCOL",
+        "SRC-N07-PEER-AUTHORITY-PROTOCOL-TESTS",
+        "SRC-N07-PEER-AUTH-ENV",
+        "SRC-N07-PEER-AUTH-DOCS"
       ],
       "initial_observation": "PENDING_REVIEW",
       "cc_status": "PENDING",
@@ -1186,7 +1353,12 @@
         "SRC-N07-MESH-HTTP-CCRO-INGRESS",
         "SRC-N07-RGO-ALIAS-FIX",
         "SRC-N07-MESH-INGRESS-TESTS",
-        "SRC-N07-RGO-ALIAS-TESTS"
+        "SRC-N07-RGO-ALIAS-TESTS",
+        "SRC-N07-MESH-HTTP-PEER-AUTH",
+        "SRC-N07-RGO-AUTHORITY-GUARD",
+        "SRC-N07-RGO-INGEST-AUTH-GUARD",
+        "SRC-N07-RGO-INGEST-AUTH-TESTS",
+        "SRC-N07-PEER-AUTHORITY-PROTOCOL"
       ],
       "initial_observation": "REGISTERED_SOURCE_PATH",
       "cc_status": "PENDING",
@@ -1217,7 +1389,12 @@
         "SRC-N07-RGO-CONTRACT",
         "SRC-N07-RGO-PROXY",
         "SRC-N07-MESH-HTTP-CCRO-INGRESS",
-        "SRC-N07-MESH-INGRESS-TESTS"
+        "SRC-N07-MESH-INGRESS-TESTS",
+        "SRC-N07-MESH-HTTP-PEER-AUTH",
+        "SRC-N07-RGO-AUTHORITY-GUARD",
+        "SRC-N07-RGO-TRINITY-AUTH-GUARD",
+        "SRC-N07-RGO-TRINITY-AUTH-TESTS",
+        "SRC-N07-PEER-AUTHORITY-PROTOCOL"
       ],
       "initial_observation": "REGISTERED_SOURCE_PATH",
       "cc_status": "PENDING",
@@ -2225,7 +2402,14 @@
       "source_refs": [
         "SRC-N07-MESH-HTTP",
         "SRC-N07-ENGINE",
-        "SRC-N07-MESH-CONTRACT"
+        "SRC-N07-MESH-CONTRACT",
+        "SRC-N07-MESH-PEER-IDENTITY",
+        "SRC-N07-MESH-HTTP-PEER-AUTH",
+        "SRC-N07-PEER-AUTHORITY-PROTOCOL",
+        "SRC-N07-PEER-AUTHORITY-PROTOCOL-TESTS",
+        "SRC-N07-PEER-AUTH-ENV",
+        "SRC-N07-PEER-AUTH-DOCS",
+        "SRC-N07-PEER-AUTH-CI"
       ],
       "initial_observation": "SHARED_MESH_HMAC_PROVES_SHARED_SECRET_POSSESSION_NOT_UNIQUE_PEER_IDENTITY; ENGINE_USES_CLAIMED_SOURCE_FOR_RATE_LIMIT; PER_ORIGIN_CAPABILITY_AUTHORIZATION_NOT_FOUND",
       "cc_status": "PENDING",
@@ -2255,7 +2439,9 @@
         "SRC-N07-MESH-CONTRACT",
         "SRC-N07-RGO-CONTRACT",
         "SRC-N07-MESH-HTTP-CCRO-INGRESS",
-        "SRC-N07-MESH-INGRESS-TESTS"
+        "SRC-N07-MESH-INGRESS-TESTS",
+        "SRC-N07-MESH-HTTP-PEER-AUTH",
+        "SRC-N07-MESH-PEER-AUTH-TESTS"
       ],
       "initial_observation": "N02_N05_HELPERS_EMIT_EVENT; N07_CANONICAL_TYPE_MAPS_REQUEST_RESPONSE_ERROR_BUT_NOT_EVENT; MESH_CONTRACT_LISTS_EVENT",
       "cc_status": "PENDING",
@@ -2291,7 +2477,12 @@
         "SRC-N07-RGO-ALIAS-TESTS",
         "SRC-N07-CAPABILITY-AUTHORITY-UPDATE",
         "SRC-N07-CAPABILITY-AUTHORITY-VERIFIER",
-        "SRC-N07-RGO-CI-WORKFLOW"
+        "SRC-N07-RGO-CI-WORKFLOW",
+        "SRC-N07-MESH-HTTP-PEER-AUTH",
+        "SRC-N07-RGO-AUTHORITY-GUARD",
+        "SRC-N07-RGO-INGEST-AUTH-GUARD",
+        "SRC-N07-RGO-INGEST-AUTH-TESTS",
+        "SRC-N07-PEER-AUTHORITY-PROTOCOL"
       ],
       "initial_observation": "N02_N05_SEND_RGO_FINDING_INGEST_IN_PAYLOAD; N07_REGISTERS_RGO_INGEST_AND_REQUIRES_METADATA_RGO_ENVELOPE_JSON; HTTP_STRUCTURED_MAPPING_DOES_NOT_INCLUDE_RGO",
       "cc_status": "PENDING",
@@ -2432,13 +2623,22 @@
     },
     {
       "finding_id": "FUS-015",
-      "status": "BLOCKED_SOURCE_LEVEL_AUTHORITY_GAP_NOT_FIXED",
+      "status": "PARTIALLY_IMPLEMENTED_FOR_RGO_CCRO_SENSITIVE_PATH_CI_PASS_NOT_OPERATIONAL",
       "paths": [
         "mesh/http.go",
         "orchestrator/engine.go",
         "MESH_CONTRACT.md"
       ],
-      "note": "N07 authenticates with a shared Mesh secret, accepts the envelope Source claim, and rate-limits by that claim; no per-origin capability authorization was found in the inspected ingress path. This blocks activation of a CCRO review capability until a trusted identity/authority verifier exists."
+      "note": "N07 authenticates with a shared Mesh secret, accepts the envelope Source claim, and rate-limits by that claim; no per-origin capability authorization was found in the inspected ingress path. This blocks activation of a CCRO review capability until a trusted identity/authority verifier exists.",
+      "pr": 168,
+      "run_id": 51195457627,
+      "commit": "6890305402215a271eb20437819fee9076a5fbd7",
+      "limitations": [
+        "N02/N05 senders not yet configured for unique peer keys",
+        "production secrets not observed",
+        "non-sensitive Mesh capabilities still use legacy shared HMAC",
+        "CCROReviewRecord trusted verifier not yet connected"
+      ]
     },
     {
       "finding_id": "FUS-016",
@@ -2561,6 +2761,43 @@
       "peer_identity_authority_resolved": false,
       "ccro_semantic_execution": false,
       "url": "https://github.com/divibisoul/Orquestrador-/actions/runs/51192202298"
+    },
+    {
+      "repository": "divibisoul/Orquestrador-",
+      "pull_request": 168,
+      "run_id": 51195457627,
+      "run_number": 923,
+      "commit_sha": "6890305402215a271eb20437819fee9076a5fbd7",
+      "status": "completed",
+      "conclusion": "success",
+      "go_test_command": "go test ./protocol ./rgo ./mesh ./orchestrator -count=1",
+      "go_test_packages": [
+        "protocol",
+        "rgo",
+        "mesh",
+        "orchestrator"
+      ],
+      "gofmt": "PASS",
+      "capability_authority_verifier": "PASS",
+      "canonical_capabilities": 87,
+      "evidence_entries": 80,
+      "declared_not_executable": 7,
+      "verification_failures": 0,
+      "security_checks": [
+        "per-peer HMAC source binding",
+        "target/capability allowlist",
+        "N07-signed authority attestation",
+        "direct RGO Engine bypass rejected",
+        "shared HMAC cannot authorize rgo/ccro",
+        "generic federation fallback blocked",
+        "nested sensitive delegation blocked"
+      ],
+      "merge_status": "DRAFT_NOT_MERGED",
+      "production_peer_keys_configured": false,
+      "n02_n05_sender_support_updated": false,
+      "ccro_authority_verifier_connected": false,
+      "ccro_semantic_execution": false,
+      "url": "https://github.com/divibisoul/Orquestrador-/actions/runs/51195457627"
     }
   ]
 }

@@ -57,9 +57,40 @@ def build_horizon_queue(
         raise ValueError("A non-empty global target manifest is required")
 
     manifest = build_category_manifest(raw_targets)
+    external_manifests = reapplication.get("external_manifests", [])
+    if not isinstance(external_manifests, list):
+        raise ValueError("external_manifests must be a list")
+    source_ids_by_manifest: dict[str, set[str]] = {}
+    for external in external_manifests:
+        if not isinstance(external, dict) or not isinstance(external.get("manifest_id"), str):
+            raise ValueError("external manifest identity is invalid")
+        manifest_id = external["manifest_id"]
+        if manifest_id in source_ids_by_manifest:
+            raise ValueError(f"duplicate external manifest: {manifest_id}")
+        registry = external.get("source_registry")
+        if not isinstance(registry, list) or not registry:
+            raise ValueError(f"external source registry missing: {manifest_id}")
+        source_ids = [item.get("source_id") for item in registry if isinstance(item, dict)]
+        if len(source_ids) != len(registry) or any(not isinstance(value, str) or not value for value in source_ids):
+            raise ValueError(f"external source identity invalid: {manifest_id}")
+        if len(set(source_ids)) != len(source_ids):
+            raise ValueError(f"duplicate external source IDs: {manifest_id}")
+        source_ids_by_manifest[manifest_id] = set(source_ids)
+
     items = []
     for target in raw_targets:
-        items.append({
+        source_manifest_id = target.get("source_manifest_id")
+        source_refs = target.get("source_refs")
+        if source_manifest_id is not None:
+            known_sources = source_ids_by_manifest.get(source_manifest_id)
+            if known_sources is None:
+                raise ValueError(f"external target manifest not attached: {target.get('target_id')}")
+            if not isinstance(source_refs, list) or not source_refs:
+                raise ValueError(f"external target source refs missing: {target.get('target_id')}")
+            unknown = sorted(set(source_refs) - known_sources)
+            if unknown:
+                raise ValueError(f"external target source refs unknown: {target.get('target_id')}: {unknown}")
+        item = {
             "target_id": target["target_id"],
             "target_type": target.get("target_type", "UNCLASSIFIED"),
             "label": target.get("label", ""),
@@ -90,7 +121,11 @@ def build_horizon_queue(
             "evidence_refs": [],
             "cycle_executed": False,
             "status": PENDING,
-        })
+        }
+        for key in ("source_refs", "source_manifest_id", "initial_observation"):
+            if key in target:
+                item[key] = target[key]
+        items.append(item)
     return {
         "schema_version": "1.0.0",
         "horizon_id": horizon_id,
@@ -105,6 +140,7 @@ def build_horizon_queue(
             "each_rung_relevels_the_whole_system": True,
         },
         "manifest": manifest,
+        "external_manifests": external_manifests,
         "items": items,
         "completed_target_count": 0,
         "cycle_executed": False,

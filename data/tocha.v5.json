@@ -31,7 +31,8 @@
     "current_horizon_alternative_route_target_count": 20,
     "current_horizon_category_count": 42,
     "current_horizon_source_count": 15,
-    "current_horizon_new_target_count": 63
+    "current_horizon_new_target_count": 63,
+    "current_horizon_error_event_target_count": 48
   },
   "feedback_audit": {
     "E64": "CONFIRMED",
@@ -179,7 +180,7 @@
     "semantic_execution": false,
     "notes": "Testes validam o código, os contratos e a igualdade do manifesto; não provam investigação semântica individual de nenhum dos 364 alvos."
   },
-  "last_touch": "Engine v0.7.0 agora exige RG-159: 15 polos 360°, 19 órgãos, seis classes, 14 autoauditorias, estados, tradições, sistemas, ENR/MRO/RE, AC e P9. Horizon v3: 427 alvos, 20 rotas/candidatos; ciclo semântico 0.",
+  "last_touch": "CI da branch PASS: run #51195292552, 24 testes, fila global 427 alvos, 20 rotas alternativas, horizonte v3; ciclo semântico permanece false.",
   "next_touch": "Preencher AC e evidências de cada polo; executar CC+RO individualmente; validar CI no HEAD desta branch.",
   "prior_horizon": {
     "horizon_id": "HORIZON-CCRO-2026-12-22-001",
@@ -193,8 +194,19 @@
     "category_count": 31
   },
   "current_branch_ci_validation": {
-    "status": "NOT_RUN_YET",
+    "status": "PASS",
+    "workflow_run_id": 51195292552,
+    "job_id": 158124388843,
+    "head_sha": "b1d09525c2c0b0d82fc2f929786b64a79e6dcd5d",
+    "unit_tests": 24,
     "cycle_executed": false,
-    "required": "CI for branch audit/rg159-170-soul-360-2026-12-22"
+    "runtime_artifact": "ccro-cycle-runtime-evidence",
+    "runtime_artifact_expired": false,
+    "verified": {
+      "target_count": 427,
+      "alternative_routes": 20,
+      "horizon_id": "HORIZON-CCRO-2026-12-22-003",
+      "semantic_execution": false
+    }
   }
 }

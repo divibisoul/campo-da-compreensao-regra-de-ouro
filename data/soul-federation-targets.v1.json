@@ -2240,9 +2240,9 @@
         "tests/test_horizon.py"
       ],
       "note": "Optional external manifest, source registry validation, collision/count/hash checks and provenance retention added; no test run recorded.",
-      "ci_run_id": 51190088225,
-      "ci_run_number": 103,
-      "ci_commit": "e7bc00e1f92e5821e224a007ffd485867eb3689b",
+      "ci_run_id": 51191092884,
+      "ci_run_number": 110,
+      "ci_commit": "964efd0ee61690bb4238f35af952b5e6a44856b9",
       "ci_conclusion": "success",
       "unit_tests_passed": 33
     },
@@ -2258,9 +2258,9 @@
         "tests/test_engine_v2.py"
       ],
       "note": "Package __version__ aligned to 0.6.0; parity test added, not executed.",
-      "ci_run_id": 51190088225,
-      "ci_run_number": 103,
-      "ci_commit": "e7bc00e1f92e5821e224a007ffd485867eb3689b",
+      "ci_run_id": 51191092884,
+      "ci_run_number": 110,
+      "ci_commit": "964efd0ee61690bb4238f35af952b5e6a44856b9",
       "ci_conclusion": "success",
       "unit_tests_passed": 33
     },
@@ -2277,9 +2277,9 @@
         "tests/test_horizon.py"
       ],
       "note": "Completion validation accepts top-level or nested temporal/3D axes; applied record synchronizes both locations; regression test added, not executed.",
-      "ci_run_id": 51190088225,
-      "ci_run_number": 103,
-      "ci_commit": "e7bc00e1f92e5821e224a007ffd485867eb3689b",
+      "ci_run_id": 51191092884,
+      "ci_run_number": 110,
+      "ci_commit": "964efd0ee61690bb4238f35af952b5e6a44856b9",
       "ci_conclusion": "success",
       "unit_tests_passed": 33
     },
@@ -2298,9 +2298,9 @@
         "tests/test_contracts.py"
       ],
       "note": "Introduced CCROReviewRecord distinct from RgoFinding; non-actionable reviews do not require failure or RGO record; RGO escalation requires explicit actionable disposition and finding reference; completion requires injected trusted authority verifier. Tests added, not executed.",
-      "ci_run_id": 51190088225,
-      "ci_run_number": 103,
-      "ci_commit": "e7bc00e1f92e5821e224a007ffd485867eb3689b",
+      "ci_run_id": 51191092884,
+      "ci_run_number": 110,
+      "ci_commit": "964efd0ee61690bb4238f35af952b5e6a44856b9",
       "ci_conclusion": "success",
       "unit_tests_passed": 33
     },
@@ -2320,9 +2320,9 @@
         ".github/workflows/ccro-engine-tests.yml"
       ],
       "note": "Two earlier runs failed before creating jobs because literal escaped newline sequences corrupted the YAML block. The corrected workflow ran 33 tests and completed baseline 364-target and SOUL 433-target queue steps successfully.",
-      "ci_run_id": 51190088225,
-      "ci_run_number": 103,
-      "ci_commit": "e7bc00e1f92e5821e224a007ffd485867eb3689b",
+      "ci_run_id": 51191092884,
+      "ci_run_number": 110,
+      "ci_commit": "964efd0ee61690bb4238f35af952b5e6a44856b9",
       "ci_conclusion": "success",
       "unit_tests_passed": 33,
       "validated_external_target_count": 70,
@@ -2330,7 +2330,7 @@
     },
     {
       "finding_id": "FUS-015",
-      "status": "SOURCE_LEVEL_AUTHORITY_GAP_NOT_FIXED",
+      "status": "BLOCKED_SOURCE_LEVEL_AUTHORITY_GAP_NOT_FIXED",
       "paths": [
         "mesh/http.go",
         "orchestrator/engine.go",
@@ -2340,7 +2340,7 @@
     },
     {
       "finding_id": "FUS-016",
-      "status": "SOURCE_LEVEL_PROTOCOL_MISMATCH_NOT_FIXED",
+      "status": "BLOCKED_SOURCE_LEVEL_PROTOCOL_MISMATCH_NOT_FIXED",
       "paths": [
         "src/soul-mesh/SoulMeshProtocol.ts",
         "lib/soul-mesh/SoulMeshProtocol.ts",
@@ -2351,7 +2351,7 @@
     },
     {
       "finding_id": "FUS-017",
-      "status": "SOURCE_LEVEL_RGO_INGRESS_MISMATCH_NOT_FIXED",
+      "status": "BLOCKED_SOURCE_LEVEL_RGO_INGRESS_MISMATCH_NOT_FIXED",
       "paths": [
         "src/rgo/RgoFinding.ts",
         "lib/rgo/RgoFinding.ts",
@@ -2394,6 +2394,21 @@
       "semantic_execution": false,
       "artifact_id": 17601514139,
       "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51190088225"
+    },
+    {
+      "run_id": 51191092884,
+      "run_number": 110,
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "commit_sha": "964efd0ee61690bb4238f35af952b5e6a44856b9",
+      "unit_tests_passed": 33,
+      "baseline_horizon_target_count": 364,
+      "external_soul_target_count": 73,
+      "external_source_count": 36,
+      "combined_reapplication_target_count": 437,
+      "semantic_execution": false,
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51191092884"
     }
   ]
 }

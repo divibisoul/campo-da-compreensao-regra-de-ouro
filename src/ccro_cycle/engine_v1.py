@@ -240,6 +240,15 @@ def cycle(item_id: str, tocha_path: Path, rules_path: Path, config_path: Path,
                                      "finding":finding,"timestamp":now()})
         routes.append(route)
 
+    # RG-128 also applies to the alternative rules generated in this very cycle.
+    existing_target_ids={target["target_id"] for target in targets}
+    for route in routes:
+        alt_id=route["alternative_rule_id"]
+        if alt_id not in existing_target_ids:
+            targets.append({"target_id":alt_id,"target_type":"alternative_rule",
+                            "label":route["rule_card"]["name"]})
+            existing_target_ids.add(alt_id)
+
     reapply_id="REAPPLY-"+cycle_id
     reapplication={"reapplication_id":reapply_id,"created_by_cycle":cycle_id,
         "governed_by":["RG-128","RG-129"],"status":"FILA_GLOBAL_ATIVA",

@@ -183,5 +183,39 @@ class IntegratedHorizonTests(unittest.TestCase):
             self.assertEqual(result["status"], "WHOLE_HORIZON_CC_RO_COMPLETED")
             self.assertEqual(result["completed_target_count"], 2)
 
+
+    def test_external_source_registry_and_target_provenance_survive_horizon_composition(self):
+        cycle = {"cycle_id": "CYC-EXT", "global_reapplication_id": "REAPPLY-EXT"}
+        registry = [{"source_id": "SRC-A", "repository": "divibisoul/example", "path": "README.md"}]
+        reapp = {
+            "reapplication_id": "REAPPLY-EXT",
+            "external_manifests": [{"manifest_id": "MANIFEST-A", "source_registry": registry}],
+            "targets": [{
+                "target_id": "SOUL-EXAMPLE", "target_type": "participant", "label": "Nucleus",
+                "source_manifest_id": "MANIFEST-A", "source_refs": ["SRC-A"],
+                "initial_observation": "SOURCE_INSPECTED",
+            }],
+        }
+        queue = build_horizon_queue(cycle, reapp, "HORIZON-EXT")
+        item = queue["items"][0]
+        self.assertEqual(item["source_manifest_id"], "MANIFEST-A")
+        self.assertEqual(item["source_refs"], ["SRC-A"])
+        self.assertEqual(item["initial_observation"], "SOURCE_INSPECTED")
+        self.assertEqual(queue["external_manifests"][0]["source_registry"], registry)
+        self.assertFalse(item["cycle_executed"])
+
+    def test_horizon_rejects_external_target_with_unresolved_source_reference(self):
+        cycle = {"cycle_id": "CYC-EXT", "global_reapplication_id": "REAPPLY-EXT"}
+        reapp = {
+            "reapplication_id": "REAPPLY-EXT",
+            "external_manifests": [{"manifest_id": "MANIFEST-A", "source_registry": [{"source_id": "SRC-A"}]}],
+            "targets": [{
+                "target_id": "SOUL-EXAMPLE", "target_type": "participant", "label": "Nucleus",
+                "source_manifest_id": "MANIFEST-A", "source_refs": ["SRC-MISSING"],
+            }],
+        }
+        with self.assertRaisesRegex(ValueError, "external target source refs unknown"):
+            build_horizon_queue(cycle, reapp, "HORIZON-EXT")
+
 if __name__ == "__main__":
     unittest.main()

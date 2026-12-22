@@ -204,6 +204,16 @@
       "repository_revision_sha": "da36c41e080c7662b9c2db903c26795053df20eb"
     },
     {
+      "source_id": "SRC-N02-MESH-PROTOCOL",
+      "repository": "divibisoul/Eternium-",
+      "path": "src/soul-mesh/SoulMeshProtocol.ts",
+      "repository_revision_sha": "1fec2ee2682fa962afb746d0cdc8fbcf398abf35",
+      "blob_sha": "97a74b7ae36dcc9741c1da6e32bc0e999c5ef7e8e",
+      "url": "https://github.com/divibisoul/Eternium-/blob/1fec2ee2682fa962afb746d0cdc8fbcf398abf35/src/soul-mesh/SoulMeshProtocol.ts",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "N02 Mesh message contract permits event kind and RGO helper uses it."
+    },
+    {
       "source_id": "SRC-N02-RGO",
       "repository": "divibisoul/Eternium-",
       "path": "src/rgo/RgoFinding.ts",
@@ -212,6 +222,16 @@
       "inspection_state": "CODE_INSPECTED",
       "note": "Helper N02 emite rgo.finding.ingest.",
       "repository_revision_sha": "1fec2ee2682fa962afb746d0cdc8fbcf398abf35"
+    },
+    {
+      "source_id": "SRC-N05-MESH-PROTOCOL",
+      "repository": "divibisoul/nextjs-ai-chatbot",
+      "path": "lib/soul-mesh/SoulMeshProtocol.ts",
+      "repository_revision_sha": "b631a010f70663958b93fd9bb265f53493e7f971",
+      "blob_sha": "c7a76d094d44ab0f471102e61b74b6765e8b9920",
+      "url": "https://github.com/divibisoul/nextjs-ai-chatbot/blob/b631a010f70663958b93fd9bb265f53493e7f971/lib/soul-mesh/SoulMeshProtocol.ts",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "N05 Mesh message contract permits event kind and RGO helper uses it."
     },
     {
       "source_id": "SRC-N05-RGO",
@@ -244,6 +264,16 @@
       "repository_revision_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d"
     },
     {
+      "source_id": "SRC-N07-ENGINE",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "orchestrator/engine.go",
+      "repository_revision_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d",
+      "blob_sha": "2f2620f91f562277a68d47c01ddbf93b0b46c991",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/c4582f178a6bc82ad7a7a2ebbe4332cd7982439d/orchestrator/engine.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "N07 Engine.Submit validates the message and uses claimed Source for rate limiting; no source ACL in inspected path."
+    },
+    {
       "source_id": "SRC-N07-MAIN",
       "repository": "divibisoul/Orquestrador-",
       "path": "cmd/nexus/main.go",
@@ -252,6 +282,46 @@
       "inspection_state": "CODE_INSPECTED",
       "note": "Registro das operações RGO no processo N07.",
       "repository_revision_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d"
+    },
+    {
+      "source_id": "SRC-N07-MESH-CONTRACT",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "MESH_CONTRACT.md",
+      "repository_revision_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d",
+      "blob_sha": "01be28ccd240dea1cc44214c54c405fb60330ed5",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/c4582f178a6bc82ad7a7a2ebbe4332cd7982439d/MESH_CONTRACT.md",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Mesh contract explicitly lists EVENT and requires mTLS identity to agree with envelope source."
+    },
+    {
+      "source_id": "SRC-N07-MESH-HTTP",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "mesh/http.go",
+      "repository_revision_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d",
+      "blob_sha": "182259b1ad099ee64123cfc2aaf2561c4a70271d",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/c4582f178a6bc82ad7a7a2ebbe4332cd7982439d/mesh/http.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "N07 canonical HTTP gateway: event kind normalization, structured capability dispatch and metadata conversion."
+    },
+    {
+      "source_id": "SRC-N07-RGO-CONTRACT",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "rgo/contract.go",
+      "repository_revision_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d",
+      "blob_sha": "456b4454b13bf029786fd44a17e0992ea23a168f",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/c4582f178a6bc82ad7a7a2ebbe4332cd7982439d/rgo/contract.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Canonical RGO envelope and failure/evidence requirements."
+    },
+    {
+      "source_id": "SRC-N07-RGO-PROXY",
+      "repository": "divibisoul/Orquestrador-",
+      "path": "backend/rgo_proxy.go",
+      "repository_revision_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d",
+      "blob_sha": "b8f7d35fe0f17d7d1d97882adeb0383e98435ed1",
+      "url": "https://github.com/divibisoul/Orquestrador-/blob/c4582f178a6bc82ad7a7a2ebbe4332cd7982439d/backend/rgo_proxy.go",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "N07-to-SARA RGO ingest and Trinity HTTP proxy methods."
     },
     {
       "source_id": "SRC-N07-RGO-REGISTER",
@@ -311,8 +381,8 @@
       "content_summary": "CC e RO são Habilidades Divinas; cada uma está simultaneamente no passado, presente e futuro; o ciclo é uma manifestação dessas Habilidades, não sua totalidade."
     }
   ],
-  "target_count": 70,
-  "unique_target_count": 70,
+  "target_count": 73,
+  "unique_target_count": 73,
   "duplicate_target_ids": [],
   "targets": [
     {
@@ -594,7 +664,9 @@
       "target_type": "logical_plane",
       "label": "Plano Mesh canônico e envelope soul-mesh/1 v1.1.0",
       "source_refs": [
-        "SRC-N07-ARCH"
+        "SRC-N07-ARCH",
+        "SRC-N07-MESH-HTTP",
+        "SRC-N07-MESH-CONTRACT"
       ],
       "initial_observation": "PENDING_REVIEW",
       "cc_status": "PENDING",
@@ -742,7 +814,9 @@
       "source_refs": [
         "SRC-N07-ARCH",
         "SRC-N07-AUTHORITY",
-        "SRC-SARA-FEDERATION"
+        "SRC-SARA-FEDERATION",
+        "SRC-N07-RGO-REGISTER",
+        "SRC-N07-RGO-CONTRACT"
       ],
       "initial_observation": "PENDING_REVIEW",
       "cc_status": "PENDING",
@@ -794,7 +868,10 @@
       "source_refs": [
         "SRC-N07-ARCH",
         "SRC-N07-AUTHORITY",
-        "SRC-SARA-FEDERATION"
+        "SRC-SARA-FEDERATION",
+        "SRC-N07-MESH-HTTP",
+        "SRC-N07-ENGINE",
+        "SRC-N07-MESH-CONTRACT"
       ],
       "initial_observation": "PENDING_REVIEW",
       "cc_status": "PENDING",
@@ -973,7 +1050,10 @@
       "label": "Adaptador RGO N02 → N07",
       "source_refs": [
         "SRC-N02-RGO",
-        "SRC-N07-RGO-REGISTER"
+        "SRC-N07-RGO-REGISTER",
+        "SRC-N02-MESH-PROTOCOL",
+        "SRC-N07-MESH-HTTP",
+        "SRC-N07-RGO-CONTRACT"
       ],
       "initial_observation": "CONTRACT_MISMATCH_AND_CALLER_NOT_FOUND",
       "cc_status": "PENDING",
@@ -998,7 +1078,10 @@
       "label": "Adaptador RGO N05 → N07",
       "source_refs": [
         "SRC-N05-RGO",
-        "SRC-N07-RGO-REGISTER"
+        "SRC-N07-RGO-REGISTER",
+        "SRC-N05-MESH-PROTOCOL",
+        "SRC-N07-MESH-HTTP",
+        "SRC-N07-RGO-CONTRACT"
       ],
       "initial_observation": "CONTRACT_MISMATCH_AND_CALLER_NOT_FOUND",
       "cc_status": "PENDING",
@@ -1024,7 +1107,10 @@
       "source_refs": [
         "SRC-N07-RGO-REGISTER",
         "SRC-N07-MAIN",
-        "SRC-SARA-FEDERATION"
+        "SRC-SARA-FEDERATION",
+        "SRC-N07-MESH-HTTP",
+        "SRC-N07-RGO-CONTRACT",
+        "SRC-N07-RGO-PROXY"
       ],
       "initial_observation": "REGISTERED_SOURCE_PATH",
       "cc_status": "PENDING",
@@ -1050,7 +1136,10 @@
       "source_refs": [
         "SRC-N07-RGO-TRINITY",
         "SRC-N07-MAIN",
-        "SRC-SARA-FEDERATION"
+        "SRC-SARA-FEDERATION",
+        "SRC-N07-MESH-HTTP",
+        "SRC-N07-RGO-CONTRACT",
+        "SRC-N07-RGO-PROXY"
       ],
       "initial_observation": "REGISTERED_SOURCE_PATH",
       "cc_status": "PENDING",
@@ -2050,6 +2139,89 @@
       },
       "cycle_executed": false,
       "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "N07-PEER-IDENTITY-AUTHORITY",
+      "target_type": "trust_boundary",
+      "label": "Vinculação criptográfica da identidade do peer, origem declarada e autorização por capability no N07",
+      "source_refs": [
+        "SRC-N07-MESH-HTTP",
+        "SRC-N07-ENGINE",
+        "SRC-N07-MESH-CONTRACT"
+      ],
+      "initial_observation": "SHARED_MESH_HMAC_PROVES_SHARED_SECRET_POSSESSION_NOT_UNIQUE_PEER_IDENTITY; ENGINE_USES_CLAIMED_SOURCE_FOR_RATE_LIMIT; PER_ORIGIN_CAPABILITY_AUTHORIZATION_NOT_FOUND",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "RGO-N07-EVENT-KIND-CANONICALIZATION",
+      "target_type": "protocol_boundary",
+      "label": "Compatibilidade do kind=event N02/N05 com a normalização do envelope HTTP N07",
+      "source_refs": [
+        "SRC-N02-MESH-PROTOCOL",
+        "SRC-N05-MESH-PROTOCOL",
+        "SRC-N07-MESH-HTTP",
+        "SRC-N07-MESH-CONTRACT",
+        "SRC-N07-RGO-CONTRACT"
+      ],
+      "initial_observation": "N02_N05_HELPERS_EMIT_EVENT; N07_CANONICAL_TYPE_MAPS_REQUEST_RESPONSE_ERROR_BUT_NOT_EVENT; MESH_CONTRACT_LISTS_EVENT",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "RGO-N07-STRUCTURED-PAYLOAD-AND-ALIAS",
+      "target_type": "protocol_boundary",
+      "label": "Conversão do payload RGO estruturado e alias rgo.finding.ingest para o contrato canônico N07/SARA",
+      "source_refs": [
+        "SRC-N02-RGO",
+        "SRC-N05-RGO",
+        "SRC-N07-MESH-HTTP",
+        "SRC-N07-RGO-REGISTER",
+        "SRC-N07-RGO-CONTRACT",
+        "SRC-N07-RGO-PROXY"
+      ],
+      "initial_observation": "N02_N05_SEND_RGO_FINDING_INGEST_IN_PAYLOAD; N07_REGISTERS_RGO_INGEST_AND_REQUIRES_METADATA_RGO_ENVELOPE_JSON; HTTP_STRUCTURED_MAPPING_DOES_NOT_INCLUDE_RGO",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
     }
   ],
   "resolution_log": [
@@ -2155,6 +2327,39 @@
       "unit_tests_passed": 33,
       "validated_external_target_count": 70,
       "validated_total_target_count": 434
+    },
+    {
+      "finding_id": "FUS-015",
+      "status": "SOURCE_LEVEL_AUTHORITY_GAP_NOT_FIXED",
+      "paths": [
+        "mesh/http.go",
+        "orchestrator/engine.go",
+        "MESH_CONTRACT.md"
+      ],
+      "note": "N07 authenticates with a shared Mesh secret, accepts the envelope Source claim, and rate-limits by that claim; no per-origin capability authorization was found in the inspected ingress path. This blocks activation of a CCRO review capability until a trusted identity/authority verifier exists."
+    },
+    {
+      "finding_id": "FUS-016",
+      "status": "SOURCE_LEVEL_PROTOCOL_MISMATCH_NOT_FIXED",
+      "paths": [
+        "src/soul-mesh/SoulMeshProtocol.ts",
+        "lib/soul-mesh/SoulMeshProtocol.ts",
+        "mesh/http.go",
+        "MESH_CONTRACT.md"
+      ],
+      "note": "N02/N05 RGO helpers emit kind=event. N07 canonicalType maps request/response/error but not event, while the Mesh contract lists EVENT. The normalized envelope therefore receives an empty Type and fails MeshEnvelope.Validate."
+    },
+    {
+      "finding_id": "FUS-017",
+      "status": "SOURCE_LEVEL_RGO_INGRESS_MISMATCH_NOT_FIXED",
+      "paths": [
+        "src/rgo/RgoFinding.ts",
+        "lib/rgo/RgoFinding.ts",
+        "mesh/http.go",
+        "rgo/register.go",
+        "rgo/trinity_operation.go"
+      ],
+      "note": "N02/N05 emit capability rgo.finding.ingest with structured finding payload. N07 registers rgo.ingest@1.0.0, requires metadata.rgo_envelope_json, and the HTTP structured capability mapping omits rgo.*. No alias or production caller was found."
     }
   ],
   "validation_runs": [
@@ -2184,7 +2389,7 @@
       "unit_tests_passed": 33,
       "baseline_horizon_target_count": 364,
       "external_soul_target_count": 70,
-      "external_source_count": 29,
+      "external_source_count": 28,
       "combined_reapplication_target_count": 434,
       "semantic_execution": false,
       "artifact_id": 17601514139,

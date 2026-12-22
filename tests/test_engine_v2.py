@@ -3,7 +3,7 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
-from ccro_cycle.engine_v2 import audit_inventory, build_global_reapplication_targets, cycle, verify_evidence_refs
+from ccro_cycle.engine_v2 import audit_inventory, build_global_reapplication_targets, cycle, validate_leveling_360, verify_evidence_refs
 
 ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/"data"
@@ -58,6 +58,13 @@ class EngineV2Tests(unittest.TestCase):
         route=json.loads(route_path.read_text(encoding="utf-8"))
         self.assertFalse(route["canonical_source_recovered"])
         self.assertTrue(route["rule_card"]["not_equivalent_to_missing_historical_source"])
+    def test_rg159_requires_full_360_pole_evidence_before_leveling_pass(self):
+        targets=build_global_reapplication_targets(self.load("rules.index.v1.json"),self.load("manifestations.v1.json"))
+        finding=validate_leveling_360({},targets,self.evidence)
+        self.assertEqual(finding["code"],"LEVELING_360_NOT_VERIFIED")
+        self.assertIn("leveling_360:status_not_PASS",finding["missing_components"])
+        self.assertIn("organ_results:expected_19",finding["missing_components"])
+
     def test_global_scope_contains_full_known_manifest_and_placeholder_slots(self):
         targets=build_global_reapplication_targets(self.load("rules.index.v1.json"),self.load("manifestations.v1.json"))
         ids={x["target_id"] for x in targets}

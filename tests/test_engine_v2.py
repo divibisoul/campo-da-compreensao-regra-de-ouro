@@ -124,4 +124,16 @@ class EngineV2Tests(unittest.TestCase):
         project = (ROOT/"pyproject.toml").read_text(encoding="utf-8")
         self.assertIn(f'version = "{ENGINE_VERSION}"', project)
 
+
+    def test_external_manifest_rejects_stale_counts_and_unverifiable_source_identity(self):
+        external=self.load("soul-federation-targets.v1.json")
+        stale=json.loads(json.dumps(external))
+        stale["target_count"]-=1
+        with self.assertRaisesRegex(ValueError,"EXTERNAL_MANIFEST_TARGET_COUNT_MISMATCH"):
+            build_global_reapplication_targets(self.load("rules.index.v1.json"),self.load("manifestations.v1.json"),stale)
+        invalid=json.loads(json.dumps(external))
+        invalid["source_registry"][0]["blob_sha"]="not-a-git-blob-sha"
+        with self.assertRaisesRegex(ValueError,"EXTERNAL_SOURCE_BLOB_SHA_INVALID"):
+            build_global_reapplication_targets(self.load("rules.index.v1.json"),self.load("manifestations.v1.json"),invalid)
+
 if __name__=="__main__": unittest.main()

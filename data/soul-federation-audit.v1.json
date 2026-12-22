@@ -1,0 +1,302 @@
+{
+  "schema_version": "1.0.0",
+  "audit_id": "SOUL-FEDERATION-AUDIT-2026-12-22",
+  "source_repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+  "governance_branch": "audit/rg159-170-soul-360-2026-12-22",
+  "governance_branch_snapshot": "29bdc8cb231d7c25bef60c3adfe4fc9e09c0c76f",
+  "governance_pr": {
+    "number": 4,
+    "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/pull/4",
+    "state": "OPEN_DRAFT_NOT_MERGED"
+  },
+  "premise": {
+    "id": "RG-146",
+    "statement": "Shiva é o Todo; CC–RO são não-dois.",
+    "epistemic_scope": "PREMISSA_INTERNA_DO_MODELO_NAO_CONCLUSAO_CIENTIFICA"
+  },
+  "federation": {
+    "repository_count": 9,
+    "repositories": [
+      {
+        "id": "SOUL-REPO-CCRO",
+        "role": "GOVERNANCE_AUDITOR",
+        "source_id": "SOURCE-SOUL-CCRO",
+        "repo": "divibisoul/campo-da-compreensao-regra-de-ouro",
+        "main_commit": "a7d59b549a706e859b3aa666a0bd3099d9211064",
+        "branch_snapshot": "29bdc8cb231d7c25bef60c3adfe4fc9e09c0c76f",
+        "pr": 4,
+        "state": "DRAFT_NOT_MERGED"
+      },
+      {
+        "id": "SOUL-REPO-N01",
+        "role": "N01",
+        "source_id": "SOURCE-SOUL-N01",
+        "repo": "divibisoul/aeternum-core-29",
+        "commit": "da36c41e080c7662b9c2db903c26795053df20eb"
+      },
+      {
+        "id": "SOUL-REPO-N02",
+        "role": "N02",
+        "source_id": "SOURCE-SOUL-N02",
+        "repo": "divibisoul/Eternium-",
+        "commit": "1fec2ee2682fa962afb746d0cdc8fbcf398abf35"
+      },
+      {
+        "id": "SOUL-REPO-N03",
+        "role": "N03",
+        "source_id": "SOURCE-SOUL-N03",
+        "repo": "divibisoul/nexus-aeternum-fusion",
+        "commit": "3325cfa8960f4624a5e00d691edb6e0e92f4b3ef"
+      },
+      {
+        "id": "SOUL-REPO-N04",
+        "role": "N04",
+        "source_id": "SOURCE-SOUL-N04",
+        "repo": "divibisoul/nextjs-ai-chatbots",
+        "commit": "34bf30c707d7e384fe4bfd4efc60533cadb0a007"
+      },
+      {
+        "id": "SOUL-REPO-N05",
+        "role": "N05",
+        "source_id": "SOURCE-SOUL-N05",
+        "repo": "divibisoul/nextjs-ai-chatbot",
+        "commit": "b631a010f70663958b93fd9bb265f53493e7f971"
+      },
+      {
+        "id": "SOUL-REPO-N06",
+        "role": "N06",
+        "source_id": "SOURCE-SOUL-N06",
+        "repo": "divibisoul/nextjs-ai-chatbot-2000",
+        "commit": "8ea114ba19607347b12c7aa2adf8e1c51c8d79d2"
+      },
+      {
+        "id": "SOUL-REPO-N07",
+        "role": "N07_ORCHESTRATOR",
+        "source_id": "SOURCE-SOUL-N07",
+        "repo": "divibisoul/Orquestrador-",
+        "main_commit": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d",
+        "candidate_pr": {
+          "number": 166,
+          "url": "https://github.com/divibisoul/Orquestrador-/pull/166",
+          "branch": "fix/n07-versioned-local-capability-routing-2026-12-22",
+          "head": "a130b487b73ca42da2e3a03579edaabac4eceaaf",
+          "state": "OPEN_NOT_MERGED"
+        }
+      },
+      {
+        "id": "SOUL-REPO-SARA",
+        "role": "TRANSVERSAL_NOT_N08",
+        "source_id": "SOURCE-SOUL-SARA",
+        "repo": "divibisoul/SARA",
+        "commit": "bad23bf1a3d7585d91573a584454f1683e5d2cfe"
+      }
+    ],
+    "source_count": 9,
+    "nucleus_count": 7,
+    "transversal_count": 1,
+    "governance_repository_count": 1
+  },
+  "mesh_contract": {
+    "protocol": "soul-mesh/1",
+    "contract_version": "1.1.0",
+    "peer_set": [
+      "N01",
+      "N02",
+      "N03",
+      "N04",
+      "N05",
+      "N06"
+    ],
+    "required_health_capability": "mesh.health",
+    "authentication": "HMAC request/response; node-specific Bearer gates must be explicit and consistent.",
+    "health_matrix": [
+      {
+        "node": "N01",
+        "resident_advertises": true,
+        "primary_handler": "PRESENT",
+        "evidence": "SoulMeshRuntime registers N01-mesh-agent and returns healthy:true."
+      },
+      {
+        "node": "N02",
+        "resident_advertises": true,
+        "primary_handler": "PRESENT",
+        "evidence": "api/soul-mesh.ts contains mesh.health handling."
+      },
+      {
+        "node": "N03",
+        "resident_advertises": true,
+        "primary_handler": "MISSING_OR_NAME_MISMATCH",
+        "evidence": "N03MeshRuntime lacks mesh.health; separate helper registers soul.mesh.health."
+      },
+      {
+        "node": "N04",
+        "resident_advertises": true,
+        "primary_handler": "PRESENT",
+        "evidence": "app/api/soul-mesh/route.ts contains mesh.health."
+      },
+      {
+        "node": "N05",
+        "resident_advertises": true,
+        "primary_handler": "MISSING_IN_INSPECTED_ROUTE",
+        "evidence": "N05ResidentAgent advertises mesh.health; app/api/soul-mesh/route.ts has no mesh.health branch."
+      },
+      {
+        "node": "N06",
+        "resident_advertises": true,
+        "primary_handler": "MISSING_IN_INSPECTED_ROUTE",
+        "evidence": "N06ResidentAgent advertises mesh.health; app/api/soul-mesh/route.ts has no mesh.health branch."
+      }
+    ],
+    "six_peer_staging": {
+      "status": "PENDING_REAL_STAGING",
+      "test_compiled": true,
+      "static_workflow_validation": true,
+      "real_simultaneous_run": false
+    },
+    "n07_candidate": {
+      "pr": 166,
+      "state": "OPEN_NOT_MERGED",
+      "main_and_candidate_must_not_be_conflated": true
+    }
+  },
+  "persistence_and_truthfulness": [
+    {
+      "component": "N01 HortaCore",
+      "finding": "IN_MEMORY_ONLY",
+      "evidence": "src/core/hortaCore.ts explicitly says it is not disk persistence; RgoHortaCore writes via hortaCore.set."
+    },
+    {
+      "component": "N07 Trinity operation",
+      "finding": "HortaStageSink is required and nil sink is rejected; durability still depends on N01 HortaCore.",
+      "evidence": "rgo/trinity_operation.go"
+    },
+    {
+      "component": "SARA RGOEngine",
+      "finding": "records/chains/stages stored in in-memory lists; durable persistence not demonstrated.",
+      "evidence": "src/sara/rgo/engine.py"
+    },
+    {
+      "component": "N06 peer health",
+      "finding": "health() returns healthy:true after request success without validating semantic health payload.",
+      "evidence": "lib/soul-mesh/N06PeerMeshBridge.ts"
+    }
+  ],
+  "findings": [
+    {
+      "id": "E97",
+      "summary": "CCRO CLI Tocha default points to legacy v1 rather than current versioned Tocha.",
+      "related_rules": [
+        "RG-113",
+        "RG-125",
+        "RG-139",
+        "RG-144"
+      ]
+    },
+    {
+      "id": "E98",
+      "summary": "Federation PR CI was run on an earlier head; manifest source count differs from workflow assertion.",
+      "related_rules": [
+        "RG-139",
+        "RG-144"
+      ]
+    },
+    {
+      "id": "E99",
+      "summary": "Previous federation manifest lacked code source snapshots for N03, N04 and N06; this audit adds repository-level source records.",
+      "related_rules": [
+        "RG-39",
+        "RG-43",
+        "RG-81",
+        "RG-144"
+      ]
+    },
+    {
+      "id": "E100",
+      "summary": "N03/N05/N06 resident agents advertise mesh.health, but primary runtime/route handlers are absent or mismatched.",
+      "related_rules": [
+        "RG-69",
+        "RG-80",
+        "RG-87"
+      ]
+    },
+    {
+      "id": "E101",
+      "summary": "N06 peer health client can produce a false-positive health state.",
+      "related_rules": [
+        "RG-69",
+        "RG-80",
+        "RG-87"
+      ]
+    },
+    {
+      "id": "E102",
+      "summary": "N01 HortaCore is in-memory, not disk persistence.",
+      "related_rules": [
+        "RG-69",
+        "RG-125",
+        "RG-144"
+      ]
+    },
+    {
+      "id": "E103",
+      "summary": "SARA RGOEngine uses in-memory records/chains; durable persistence not demonstrated.",
+      "related_rules": [
+        "RG-125",
+        "RG-143",
+        "RG-144"
+      ]
+    },
+    {
+      "id": "E104",
+      "summary": "Received manual paths differ from the repository layout; manual adapted to actual paths.",
+      "related_rules": [
+        "RG-113",
+        "RG-125",
+        "RG-139"
+      ]
+    },
+    {
+      "id": "E105",
+      "summary": "Claim of 360° leveling conflicts with PROJETADO states and zero semantic executions.",
+      "related_rules": [
+        "RG-69",
+        "RG-139",
+        "RG-146"
+      ]
+    },
+    {
+      "id": "E106",
+      "summary": "Claim epistemic states were mixed with operational/decision states.",
+      "related_rules": [
+        "RG-03",
+        "RG-17",
+        "RG-131"
+      ]
+    },
+    {
+      "id": "E107",
+      "summary": "N07 staging/publish improvements exist in open PR #166, not in main; candidate state must not be represented as main.",
+      "related_rules": [
+        "RG-69",
+        "RG-139",
+        "RG-144"
+      ]
+    }
+  ],
+  "execution_state": {
+    "source_registry_records": 9,
+    "repository_targets": 9,
+    "shared_mesh_contract_target": 1,
+    "global_cc_ro_cycle_executed": false,
+    "global_leveling_360": "NOT_VERIFIED",
+    "semantic_cc_ro_reapplication": "PENDING",
+    "no_merge_or_deploy": true
+  },
+  "limitations": [
+    "This is a repository/source audit of identified primary files, not proof that all submodules, branches, or runtime environments were exhaustively tested.",
+    "N05 Bearer/HMAC ordering requires a dedicated integration test with SOUL_MESH_TOKEN both set and unset.",
+    "N03 helper wiring and N03/N05/N06 mesh.health handlers need runtime tests after repair.",
+    "N01 and SARA durability need a process-restart/recovery test against durable storage.",
+    "N07 candidate PR #166 is not main; no staging or production publish was executed."
+  ]
+}

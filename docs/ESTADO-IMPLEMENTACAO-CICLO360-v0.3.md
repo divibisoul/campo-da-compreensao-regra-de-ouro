@@ -29,3 +29,15 @@
 
 ## Regra de interpretação
 O que passou foi o mecanismo de transmutação de bloqueios, persistência de rotas e enfileiramento da reaplicação integral. Isso não é a mesma coisa que a execução integral dos 254 alvos.
+
+
+## Atualização pelo Manual Volume I — 2026-12-22
+- Texto integral recebido preservado em `docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md`.
+- Dados estruturados em `data/manual-volume-i-brahma.v1.json`.
+- RG-130..RG-134 adicionadas ao índice do corpus; ciclo_executed=false.
+- Contagem analítica recalculada: RG-00..RG-134 = 135 identificadores.
+- Declaração original "RG totais 134" preservada como claim; conflito COUNT-005 registrado.
+- 14 dimensões de auditoria do capítulo 7.3 adicionadas ao manifesto.
+- Escopo de reaplicação previsto: 259 alvos (254 anteriores + 5 novas RG).
+- Nenhum ciclo semântico individual foi declarado executado por esta atualização.
+- E55–E59 e RG-130–RG-134 estão recebidas/documentadas, não validadas operacionalmente.

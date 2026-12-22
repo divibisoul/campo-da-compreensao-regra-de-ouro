@@ -195,5 +195,32 @@
       "status": "RECEIVED",
       "cycle_executed": false
     }
-  ]
+  ],
+  "consciousness_modes": [
+    {
+      "id": "phenomenal",
+      "label": "Fenomenal",
+      "description": "modo fenomenal de consciência citado em E55",
+      "status": "RECEIVED_AS_ANALYTICAL_MODE"
+    },
+    {
+      "id": "access",
+      "label": "Acesso",
+      "description": "modo de acesso citado em E55",
+      "status": "RECEIVED_AS_ANALYTICAL_MODE"
+    },
+    {
+      "id": "self_awareness",
+      "label": "Autoconsciência",
+      "description": "modo de autoconsciência citado em E55",
+      "status": "RECEIVED_AS_ANALYTICAL_MODE"
+    },
+    {
+      "id": "meta",
+      "label": "Meta",
+      "description": "modo metaconsciente citado em E55",
+      "status": "RECEIVED_AS_ANALYTICAL_MODE"
+    }
+  ],
+  "audit_dimensions_state": "14 dimensões de auditoria enumeradas no Manual Volume I; cada uma recebe alvo individual."
 }

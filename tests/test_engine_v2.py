@@ -76,4 +76,44 @@ class EngineV2Tests(unittest.TestCase):
         self.assertTrue({"CONFLICT-COUNT-003","CONFLICT-COUNT-004","CONFLICT-COUNT-005","CONFLICT-TRIDEVI-002"}.issubset(ids))
         self.assertEqual(sum(1 for x in targets if x["target_type"]=="preflight_finding"),19)
 
+
+    def test_external_manifest_adds_source_backed_targets_without_changing_internal_scope(self):
+        external=self.load("soul-federation-targets.v1.json")
+        internal=build_global_reapplication_targets(self.load("rules.index.v1.json"),self.load("manifestations.v1.json"))
+        combined=build_global_reapplication_targets(self.load("rules.index.v1.json"),self.load("manifestations.v1.json"),external)
+        self.assertEqual(len(internal),345)
+        self.assertEqual(len(external["targets"]),65)
+        self.assertEqual(len(combined),410)
+        self.assertEqual(len({x["target_id"] for x in combined}),410)
+        soul=next(x for x in combined if x["target_id"]=="SOUL-ORGANISM")
+        self.assertEqual(soul["source_manifest_id"],external["manifest_id"])
+        self.assertTrue(soul["source_refs"])
+
+    def test_external_manifest_rejects_collisions_and_unknown_sources(self):
+        external=self.load("soul-federation-targets.v1.json")
+        collision=json.loads(json.dumps(external))
+        collision["targets"][0]["target_id"]="CC"
+        with self.assertRaisesRegex(ValueError,"EXTERNAL_TARGET_COLLIDES_WITH_GLOBAL_SCOPE"):
+            build_global_reapplication_targets(self.load("rules.index.v1.json"),self.load("manifestations.v1.json"),collision)
+        unknown=json.loads(json.dumps(external))
+        unknown["targets"][0]["source_refs"]=["SOURCE-DOES-NOT-EXIST"]
+        with self.assertRaisesRegex(ValueError,"EXTERNAL_TARGET_SOURCE_REF_UNKNOWN"):
+            build_global_reapplication_targets(self.load("rules.index.v1.json"),self.load("manifestations.v1.json"),unknown)
+
+    def test_cycle_enqueues_external_scope_without_claiming_execution(self):
+        result=cycle("RG-109",DATA/"tocha.v1.json",DATA/"rules.index.v1.json",
+            DATA/"engine-config.v1.json",DATA/"manifestations.v1.json",
+            self.runtime,DATA/"rg109-demo.received.json",self.evidence,
+            DATA/"soul-federation-targets.v1.json")
+        self.assertFalse(result["cycle_executed"])
+        self.assertEqual(result["external_target_count"],65)
+        self.assertEqual(result["global_reapplication_target_count"],429)
+        reapp=json.loads((self.runtime/"reapplications"/(result["global_reapplication_id"]+".json")).read_text(encoding="utf-8"))
+        self.assertEqual(reapp["target_count"],429)
+        self.assertEqual(reapp["external_manifests"][0]["manifest_id"],"SOUL-CCRO-FEDERATION-TARGETS-2026-12-22-v1")
+        soul=next(x for x in reapp["targets"] if x["target_id"]=="SOUL-ORGANISM")
+        self.assertTrue(soul["source_refs"])
+        self.assertFalse(soul["cycle_executed"])
+        self.assertEqual(soul["status"],"PENDENTE_DE_ENTRADA")
+
 if __name__=="__main__": unittest.main()

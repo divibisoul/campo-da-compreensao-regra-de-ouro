@@ -214,6 +214,11 @@
       "source": "manual_volume_i_brahma_recebido_2026-12-22",
       "status": "RECEIVED",
       "cycle_executed": false
+    },
+    {
+      "source": "SHIVA-SHAKTI-TRIMURTI-AVATARES-TRIDEVI-RECEBIDO-2026-12-22",
+      "status": "RECEIVED_AND_PRESERVED",
+      "cycle_executed": false
     }
   ],
   "consciousness_modes": [
@@ -479,5 +484,6 @@
     "avatar_definition": "Tradicionalmente avatara é descida/manifestação. A definição RG-103 como entrelaçamento CC–RO é uma definição interna do modelo, não uma redefinição histórica da tradição.",
     "tridevi_definition": "Clássica = Saraswati/Lakshmi/Parvati. Configuração ampliada CC–RO = quatro modos incluindo Kali.",
     "hanuman": "Figura masculina, Rudra/Shiva-linked em algumas tradições; coluna separada, não Deusa nem Tridevi."
-  }
+  },
+  "engine_version": "0.6.0"
 }

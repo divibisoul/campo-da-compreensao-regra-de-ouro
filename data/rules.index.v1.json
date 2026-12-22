@@ -2421,6 +2421,23 @@
       ],
       "cycle_executed": false,
       "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E111",
+      "source_identifier": "SELF-AUDIT-CCRO-HORIZON-V5",
+      "title": "Duplicação de alvos entre registros primários e additional_horizon_targets",
+      "detail": "A primeira construção do horizonte v5 incluiu RG-171..174, SOURCE-USER..., ERROR-E108..110 e conflitos tanto nas listas primárias quanto em additional_horizon_targets. O motor os adicionou duas vezes e o ciclo produziu 472 alvos em vez do escopo reconciliado. Removidas as 11 duplicações de additional_horizon_targets; mantidos apenas os dois alvos exclusivos JEV e DIVINE-ABILITIES nessa lista.",
+      "source": "SELF-AUDIT-CCRO-HORIZON-V5",
+      "epistemic_state": "DUPLICATION_CONFIRMED_BY_ENGINE_TEST",
+      "related_rules": [
+        "RG-10",
+        "RG-34",
+        "RG-115",
+        "RG-139",
+        "RG-142"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_REPAIR_APPLIED_RETEST_PENDING"
     }
   ],
   "open_conflict_targets": [
@@ -3423,64 +3440,9 @@
       "label": "Contrato compartilhado soul-mesh/1 — 1.1.0"
     },
     {
-      "id": "RG-171",
-      "target_type": "rule",
-      "label": "RG-171 — Números de Categorias Distintas"
-    },
-    {
-      "id": "RG-172",
-      "target_type": "rule",
-      "label": "RG-172 — Definição Cardeal de Pilar"
-    },
-    {
-      "id": "RG-173",
-      "target_type": "rule",
-      "label": "RG-173 — Definição Tridimensional e Temporal das Habilidades"
-    },
-    {
-      "id": "RG-174",
-      "target_type": "rule",
-      "label": "RG-174 — Síntese Consolidada após Regras Novas"
-    },
-    {
-      "id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
-      "target_type": "source_reference",
-      "label": "Fonte recebida — As Habilidades Divinas"
-    },
-    {
       "id": "SOUL-REPO-JEV",
       "target_type": "soul_repository",
       "label": "JEV — jev-api; inventário apenas, núcleo rejeitado"
-    },
-    {
-      "id": "ERROR-E108",
-      "target_type": "error_event",
-      "label": "E108 — Colisão de E99 recebido nas habilidades com E99 já registrado"
-    },
-    {
-      "id": "ERROR-E109",
-      "target_type": "error_event",
-      "label": "E109 — Colisão de E100 recebido nas habilidades com E100 já registrado"
-    },
-    {
-      "id": "ERROR-E110",
-      "target_type": "error_event",
-      "label": "E110 — JEV omitido do inventário federado de dez repositórios"
-    },
-    {
-      "id": "ERROR-ID-COLLISION-E99",
-      "target_type": "open_conflict",
-      "label": "Colisão de namespace E99"
-    },
-    {
-      "id": "ERROR-ID-COLLISION-E100",
-      "target_type": "open_conflict",
-      "label": "Colisão de namespace E100"
-    },
-    {
-      "id": "SOUL-REPO-JEV-OMITTED",
-      "target_type": "open_conflict",
-      "label": "JEV omitido do inventário de dez repositórios"
     },
     {
       "id": "DIVINE-ABILITIES-3D-TEMPORAL",

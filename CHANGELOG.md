@@ -1,6 +1,6 @@
 # Changelog — CC–RO Cycle Engine
 
-## v0.5.0 — 2026-12-22 — Em validação
+## v0.5.0 — 2026-12-22 — CI aprovada
 - Reabertura do ciclo sob o contrato de operação integrada CC–RO.
 - RG-139–RG-146 recebidas e auditadas; formulações recebidas preservadas e revisões explicitadas.
 - RG-140 reformulada para atribuição multidimensional; TRIDEVI-002 não foi resolvido por inferência.
@@ -12,7 +12,7 @@
 - CI passa a gerar arquivo de fila de horizonte com status pendente e a preservar a distinção entre fila e execução.
 - Novo horizonte: 284 alvos previstos, cada um com cycle_executed=false até comprovação individual.
 
-Limite: a fila e os registros pendentes não demonstram a execução semântica dos 284 alvos. A CI v0.5.0 ainda precisa confirmar os novos testes e a geração do manifesto.
+Validação CI: run #51141376760, commit e30edb26894c128632844948525ef726df45e78c, 18/18 testes aprovados. O manifesto persistido e a fila gerada coincidem em 284 IDs/tipos e 29 categorias. Limite: a fila e os registros pendentes não demonstram a execução semântica dos 284 alvos.
 
 ## v0.4.0 — 2026-12-22 — CI aprovada
 - Preservação integral do Manual Volume I — O Início (Brahma).

@@ -27,8 +27,8 @@ Cada degrau aceito eleva o horizonte do conjunto inteiro. As versões histórica
 - Tridevi clássica: Saraswati, Lakshmi e Parvati. Kali permanece na configuração ampliada de quatro modos de Śakti do CC–RO, não como substituta de Lakshmi.
 - Hanuman é tratado como figura masculina/Rudra-linked em tradições específicas, e não como Deusa ou membro da Tridevi.
 - Sequências Dashavatara do Vāmana Purāṇa e do Narasiṃha Purāṇa estão separadas por fonte.
-- Novo horizonte: **364 registros individuais em 42 categorias** (345 alvos-base + 19 regras alternativas). Todos permanecem pendentes de execução semântica.
-- CI v0.5.0 anterior: [run #51142190713 — 18/18 testes aprovados para o horizonte anterior de 317 alvos](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51142190713). CI v0.6.0: [run #51145027117 — 18/18 testes aprovados](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51145027117); manifesto durável e fila do motor reconciliados em 364 IDs únicos/42 categorias.
+- Novo horizonte: **364 registros individuais em 44 categorias** (345 alvos-base + 19 regras alternativas). Todos permanecem pendentes de execução semântica.
+- CI v0.5.0 anterior: [run #51142190713 — 18/18 testes aprovados para o horizonte anterior de 317 alvos](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51142190713). CI v0.6.0: [run #51145027117 — 18/18 testes aprovados](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51145027117); manifesto durável e fila do motor reconciliados em 364 IDs únicos/44 categorias.
 
 ## Documentação
 
@@ -43,7 +43,7 @@ Cada degrau aceito eleva o horizonte do conjunto inteiro. As versões histórica
 - [Auditoria Shiva–Shakti, Trimurti, Avatares e Tridevi](docs/AUDITORIA-SHIVA-SHAKTI-TRIMURTI-AVATARES-TRIDEVI-2026-12-22.md)
 - [Dados estruturados Shiva–Shakti, Trimurti, Avatares e Tridevi](data/shiva-shakti-trimurti-tridevi.v1.json)
 - [Manifesto do horizonte v2](data/horizon-cycle.v2.json)
-- [Tocha v5](data/tocha.v4.json)
+- [Tocha v6](data/tocha.v4.json)
 - [Registro de abertura do horizonte v2](records/CICLO-HORIZONTE-360-002-REABERTO-2026-12-22.md)
 
 A transcrição integral dos prompts históricos e a recuperação das formulações originais ausentes continuam em andamento.
@@ -51,4 +51,7 @@ A transcrição integral dos prompts históricos e a recuperação das formulaç
 - [Evidência durável da CI v0.6.0](records/CI-51145027117-EVIDENCIA-DURAVEL.md)
 ## Auditoria 360° e RG-159–RG-170
 
-A branch de auditoria registra a fonte recebida, RG-159–RG-170, E86–E106, os 19 órgãos, seis classes nutricionais, autoaplicação das 14 dimensões, contrato AC, manual para outra IA e horizonte v3. A Tocha v5 registra 161 regras existentes no intervalo RG-00..RG-170 (dez lacunas) e 427 alvos pendentes. Nenhum desses registros declara execução semântica: o ciclo global permanece não executado até que cada alvo tenha CC, RO, evidências, retorno e nivelamento.
+A branch de auditoria registra a fonte recebida, RG-159–RG-170, E86–E106, os 19 órgãos, seis classes nutricionais, autoaplicação das 14 dimensões, contrato AC, manual para outra IA e horizonte v4. A Tocha v6 registra 161 regras existentes no intervalo RG-00..RG-170 (dez lacunas) e 447 alvos pendentes. Nenhum desses registros declara execução semântica: o ciclo global permanece não executado até que cada alvo tenha CC, RO, evidências, retorno e nivelamento.
+## Federação SOUL — nove repositórios
+
+O inventário federado registra N01–N07, SARA (transversal, não N08) e CC–RO (repositório de governança/auditoria). O contrato compartilhado é `soul-mesh/1` v1.1.0. A auditoria encontrou gaps de `mesh.health` em N03/N05/N06, risco de falso positivo no health client N06 e persistência em memória em N01/SARA. Consulte `data/soul-federation-audit.v1.json`. A fila v4 tem 447 alvos/44 categorias e permanece pendente de execução semântica.

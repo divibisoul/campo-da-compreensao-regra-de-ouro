@@ -120,16 +120,21 @@ Na branch da PR #4:
 - REAL: os dez repositórios estão acessíveis e foram identificados; os commits de main acima foram retornados pelo GitHub; PRs e resultados de CI citados foram consultados.
 - REAL: PR #4 CI run 51197237585 concluiu success; PR #3 CI run 51195972496 concluiu success; ambos mantêm cycle_executed=false.
 - REAL: PR #168 run 51197039960 falhou no passo gofmt por alinhamento de campos em mesh/peer_identity.go; o commit corretivo foi criado e um novo run 51198080044 foi enfileirado.
-- PROJETADO/PENDENTE: incorporar RG-171–RG-174 ao índice e ao horizonte; registrar E108–E110; adicionar JEV ao inventário; atualizar Tocha sucessora e documentação; reconciliar PR #3/#4.
+- PROJETADO/PENDENTE: incorporar RG-171–RG-174 ao índice e ao horizonte; registrar E108–E111; adicionar JEV ao inventário; atualizar Tocha sucessora e documentação; reconciliar PR #3/#4.
 - NÃO DEMONSTRADO: execução semântica CC+RO dos 447 alvos; nivelamento global 360°; staging simultâneo dos seis peers; persistência durável de N01/SARA; operação de produção RGO/CCRO.
 - Nenhuma PR foi mesclada, nenhum deploy foi executado e nenhuma main foi alterada nesta auditoria.
 
 ## 8. Próximo toque obrigatório
 
 1. Confirmar o resultado do run 51198080044 e corrigir qualquer nova falha com evidência do log.
-2. Aplicar AC às RG-171–RG-174 e aos conflitos E108–E110; preservar os IDs de origem e as colisões.
+2. Aplicar AC às RG-171–RG-174 e aos conflitos E108–E111; preservar os IDs de origem e as colisões.
 3. Atualizar o inventário federado de nove para dez repositórios, mantendo JEV fora do conjunto de núcleos ativos e dos peers Mesh.
 4. Atualizar a Tocha sucessora e o horizonte sem sobrescrever versões anteriores; reconciliar os contadores e as fontes.
 5. Reconciliar PR #3 e #4 em branch candidata não destrutiva, mantendo seus estados e evidências de origem.
 6. Reaplicar CC e RO ao próprio relatório, ao motor, à Tocha, à federação e a cada um dos dez repositórios; só então avançar para a integração de runtime.
 7. Manter cycle_executed=false até existir evidência individual de CC, RO, retorno, nivelamento 3D/temporal e persistência para cada alvo.
+
+
+## 9. E111 — autorreconhecimento de duplicação no horizonte v5
+
+A primeira construção do horizonte v5 duplicou 11 alvos ao registrar RG-171–RG-174, SOURCE-USER-AS-HABILIDADES-DIVINAS, ERROR-E108–E110 e conflitos simultaneamente nos registros primários e em additional_horizon_targets. O teste do motor mostrou 472 alvos globais, em vez do total reconciliado. A RO registrou E111; as 11 duplicações foram removidas da lista adicional. Permanecem nela apenas SOUL-REPO-JEV e DIVINE-ABILITIES-3D-TEMPORAL, que não são representados por registros primários equivalentes. O resultado esperado após a correção é 441 alvos globais e 461 alvos no horizonte completo, com 20 rotas alternativas. Estado: correção persistida; reteste CI pendente. Não declarar PASS.

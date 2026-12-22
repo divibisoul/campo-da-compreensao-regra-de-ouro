@@ -28,7 +28,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertFalse(verify_evidence_refs(["just-a-label"],self.evidence)[0])
     def test_rg_inventory_and_alternative_routes(self):
         result=audit_inventory(self.load("tocha.v1.json"),self.load("rules.index.v1.json"))
-        self.assertEqual(result["rg_total"],130)
+        self.assertEqual(result["rg_total"],135)
         self.assertEqual(len(result["missing_canonical_formulations"]),6)
         self.assertEqual(len(result["alternative_paths_active"]),6)
     def test_rg109_finding_creates_nonterminal_global_reapplication(self):
@@ -40,7 +40,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertFalse(result["terminal_blocked"])
         self.assertEqual(result["finding_count"],19)
         reapp=json.loads((self.runtime/"reapplications"/(result["global_reapplication_id"]+".json")).read_text(encoding="utf-8"))
-        self.assertEqual(reapp["target_count"],254)
+        self.assertEqual(reapp["target_count"],259)
         targets={x["target_id"] for x in reapp["targets"]}
         self.assertTrue(set(result["alternative_rules_created"]).issubset(targets))
         self.assertEqual(len(list((self.runtime/"recovery_rules").glob("*.json"))),19)
@@ -56,7 +56,7 @@ class EngineV2Tests(unittest.TestCase):
     def test_global_scope_contains_full_known_manifest_and_placeholder_slots(self):
         targets=build_global_reapplication_targets(self.load("rules.index.v1.json"),self.load("manifestations.v1.json"))
         ids={x["target_id"] for x in targets}
-        self.assertTrue({f"RG-{i:02d}" for i in range(130)}.issubset(ids))
+        self.assertTrue({f"RG-{i:02d}" for i in range(135)}.issubset(ids))
         self.assertTrue({f"AUDIT-DIMENSION-SLOT-{i:02d}" for i in range(1,15)}.issubset(ids))
         self.assertTrue({f"STATE-SLOT-{i:02d}" for i in range(1,9)}.issubset(ids))
         self.assertTrue({"CC","RO","INSTANCE-EXECUTOR","INSTANCE-OBSERVER","HABILIDADE","ENR","MRO","RE"}.issubset(ids))

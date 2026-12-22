@@ -1,0 +1,64 @@
+import hashlib
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from ccro_cycle.engine_v2 import audit_inventory, build_global_reapplication_targets, cycle, verify_evidence_refs
+
+ROOT=Path(__file__).resolve().parents[1]
+DATA=ROOT/"data"
+
+class EngineV2Tests(unittest.TestCase):
+    def setUp(self):
+        self.tmp=tempfile.TemporaryDirectory()
+        self.root=Path(self.tmp.name)
+        self.runtime=self.root/"runtime"
+        self.evidence=self.root/"evidence"
+        self.evidence.mkdir()
+    def tearDown(self): self.tmp.cleanup()
+    def load(self,name): return json.loads((DATA/name).read_text(encoding="utf-8"))
+    def test_evidence_requires_real_file_and_matching_sha256(self):
+        path=self.evidence/"source.txt"
+        path.write_text("evidence from an inspectable source\n",encoding="utf-8")
+        digest=hashlib.sha256(path.read_bytes()).hexdigest()
+        self.assertTrue(verify_evidence_refs([{"path":"source.txt","sha256":digest}],self.evidence)[0])
+        self.assertFalse(verify_evidence_refs([{"path":"source.txt","sha256":"0"*64}],self.evidence)[0])
+        self.assertFalse(verify_evidence_refs([{"path":"missing.txt","sha256":digest}],self.evidence)[0])
+        self.assertFalse(verify_evidence_refs([{"path":"../escape.txt","sha256":digest}],self.evidence)[0])
+        self.assertFalse(verify_evidence_refs(["just-a-label"],self.evidence)[0])
+    def test_rg_inventory_and_alternative_routes(self):
+        result=audit_inventory(self.load("tocha.v1.json"),self.load("rules.index.v1.json"))
+        self.assertEqual(result["rg_total"],130)
+        self.assertEqual(len(result["missing_canonical_formulations"]),6)
+        self.assertEqual(len(result["alternative_paths_active"]),6)
+    def test_rg109_finding_creates_nonterminal_global_reapplication(self):
+        result=cycle("RG-109",DATA/"tocha.v1.json",DATA/"rules.index.v1.json",
+            DATA/"engine-config.v1.json",DATA/"manifestations.v1.json",
+            self.runtime,DATA/"rg109-demo.received.json",self.evidence)
+        self.assertEqual(result["status"],"TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE")
+        self.assertFalse(result["cycle_executed"])
+        self.assertFalse(result["terminal_blocked"])
+        self.assertEqual(result["finding_count"],19)
+        reapp=json.loads((self.runtime/"reapplications"/(result["global_reapplication_id"]+".json")).read_text(encoding="utf-8"))
+        self.assertEqual(reapp["target_count"],254)
+        targets={x["target_id"] for x in reapp["targets"]}
+        self.assertTrue(set(result["alternative_rules_created"]).issubset(targets))
+        self.assertEqual(len(list((self.runtime/"recovery_rules").glob("*.json"))),19)
+    def test_missing_original_rule_uses_contextual_alternative_without_claiming_source_recovery(self):
+        result=cycle("RG-31",DATA/"tocha.v1.json",DATA/"rules.index.v1.json",
+            DATA/"engine-config.v1.json",DATA/"manifestations.v1.json",
+            self.runtime,DATA/"rg109-demo.received.json",self.evidence)
+        self.assertEqual(result["status"],"TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE")
+        route_path=next((self.runtime/"recovery_routes").glob("*ITEM_SOURCE_FORMULATION_MISSING.json"))
+        route=json.loads(route_path.read_text(encoding="utf-8"))
+        self.assertFalse(route["canonical_source_recovered"])
+        self.assertTrue(route["rule_card"]["not_equivalent_to_missing_historical_source"])
+    def test_global_scope_contains_full_known_manifest_and_placeholder_slots(self):
+        targets=build_global_reapplication_targets(self.load("rules.index.v1.json"),self.load("manifestations.v1.json"))
+        ids={x["target_id"] for x in targets}
+        self.assertTrue({f"RG-{i:02d}" for i in range(130)}.issubset(ids))
+        self.assertTrue({f"AUDIT-DIMENSION-SLOT-{i:02d}" for i in range(1,15)}.issubset(ids))
+        self.assertTrue({f"STATE-SLOT-{i:02d}" for i in range(1,9)}.issubset(ids))
+        self.assertTrue({"CC","RO","INSTANCE-EXECUTOR","INSTANCE-OBSERVER","HABILIDADE","ENR","MRO","RE"}.issubset(ids))
+
+if __name__=="__main__": unittest.main()

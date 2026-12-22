@@ -361,7 +361,7 @@ def cycle(item_id: str, tocha_path: Path, rules_path: Path, config_path: Path,
 def main() -> int:
     p=argparse.ArgumentParser(description="CC–RO Cycle 360 engine with nonterminal blockage transmutation")
     p.add_argument("item_id")
-    p.add_argument("--tocha",type=Path,default=Path("data/tocha.v1.json"))
+    p.add_argument("--tocha",type=Path,default=Path("data/tocha.v5.json"))
     p.add_argument("--rules",type=Path,default=Path("data/rules.index.v1.json"))
     p.add_argument("--config",type=Path,default=Path("data/engine-config.v1.json"))
     p.add_argument("--manifestations",type=Path,default=Path("data/manifestations.v1.json"))

@@ -43,10 +43,15 @@ jobs:
           assert cycle["status"] == "TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE"
           assert cycle["cycle_executed"] is False
           assert cycle["terminal_blocked"] is False
+          assert cycle["finding_count"] == 20
+          assert cycle["alternative_rules_state"] == "CANDIDATE_PENDING_AC"
           assert reapp["scope_type"] == "FULL_GLOBAL_SCOPE"
           assert reapp["cycle_executed"] is False
           assert len(routes) > 0
           assert len(rules) == len(routes), "every recovery route must persist a rule card"
+          for candidate in rules:
+            assert candidate["activation_state"] == "PENDING_AC"
+            assert candidate["official_rule_created"] is False
           print({
             "cycle_status": cycle["status"],
             "cycle_executed": cycle["cycle_executed"],
@@ -90,6 +95,7 @@ jobs:
           assert {f"RO-ORG-{i:02d}" for i in range(1,20)}.issubset(runtime_ids)
           assert {f"NUTRITION-CLASS-{i:02d}" for i in range(1,7)}.issubset(runtime_ids)
           assert {"AC-CONTRACT","FOUNDATION-O1-O13","SOURCE-USER-AUDITORIA-360-RG159-170","SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22"}.issubset(runtime_ids)
+          assert "RGA-RG-109-LEVELING-360-NOT-VERIFIED" in runtime_ids
           assert {"TRIDEVI-LAKSHMI","SHAKTI-EXTENSION-KALI","RUDRA-LINKED-MANIFESTATION-01"}.issubset(runtime_ids)
           assert queue["manifest"]["target_count"] == durable["manifest"]["target_count"]
           assert queue["manifest"]["unique_target_count"] == len(runtime_ids)

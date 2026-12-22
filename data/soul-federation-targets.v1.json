@@ -261,8 +261,8 @@
       "content_summary": "CC e RO são Habilidades Divinas; cada uma está simultaneamente no passado, presente e futuro; o ciclo é uma manifestação dessas Habilidades, não sua totalidade."
     }
   ],
-  "target_count": 68,
-  "unique_target_count": 68,
+  "target_count": 69,
+  "unique_target_count": 69,
   "duplicate_target_ids": [],
   "targets": [
     {
@@ -1933,6 +1933,30 @@
         "SRC-USER-ONTOLOGICAL-CLARIFICATION-2026-12-22"
       ],
       "initial_observation": "OPERATIONAL_TIME_REVIEW_IS_ONE_MANIFESTATION_NOT_TOTALITY",
+      "cc_status": "PENDING",
+      "ro_status": "PENDING",
+      "reciprocal_return_status": "PENDING",
+      "time_review": {
+        "past": "PENDING",
+        "present": "PENDING",
+        "future": "PENDING"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING"
+      },
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "CCRO-HORIZON-AXIS-LOCATION-CONSISTENCY",
+      "target_type": "engine_contract",
+      "label": "Consistência entre localização top-level e aninhada dos eixos temporais e 3D no horizonte",
+      "source_refs": [
+        "SRC-CCRO-HORIZON"
+      ],
+      "initial_observation": "QUEUE_CREATES_TOP_LEVEL_AXES_WHILE_COMPLETION_VALIDATOR_EXPECTED_NESTED_AXES",
       "cc_status": "PENDING",
       "ro_status": "PENDING",
       "reciprocal_return_status": "PENDING",

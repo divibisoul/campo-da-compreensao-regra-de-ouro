@@ -21,7 +21,7 @@ Cada degrau aceito eleva o horizonte do conjunto inteiro. As versões histórica
 - Seis formulações históricas seguem ausentes: RG-31, RG-32 e RG-99–RG-102.
 - O preflight anterior identificou 19 findings; a lista foi copiada para registro durável.
 - Ciclo v0.4: 270 alvos enfileirados, não executados.
-- Novo horizonte HORIZON-CCRO-2026-12-22-001: **316 registros individuais previstos**, todos pendentes de ciclo semântico CC–RO.
+- Novo horizonte HORIZON-CCRO-2026-12-22-001: **317 registros individuais previstos**, todos pendentes de ciclo semântico CC–RO.
 - Operação semântica global: **PENDENTE**. Nenhuma das 284 execuções foi declarada concluída.
 - CI v0.5.0: [run #51141376760 — success](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51141376760), 18/18 testes aprovados; comparou os 284 IDs e tipos do manifesto durável com a fila recriada pelo motor.
 

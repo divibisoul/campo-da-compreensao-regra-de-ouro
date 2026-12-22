@@ -165,6 +165,63 @@ def validate_target_completion(
     }
 
 
+
+def validate_horizon_completion(
+    queue: dict[str, Any],
+    evidence_dir: Path,
+) -> dict[str, Any]:
+    """A whole horizon completes only when every declared target completes CC+RO."""
+    items = queue.get("items")
+    if not isinstance(items, list):
+        return {
+            "cycle_executed": False,
+            "status": "HORIZON_INCOMPLETE",
+            "completed_target_count": 0,
+            "target_count": 0,
+            "findings": ["HORIZON_ITEMS_MISSING"],
+        }
+    target_ids = [item.get("target_id") for item in items if isinstance(item, dict)]
+    expected = queue.get("manifest", {}).get("target_count")
+    findings = []
+    if len(target_ids) != len(items) or len(set(target_ids)) != len(target_ids):
+        findings.append("HORIZON_TARGET_IDENTITIES_INVALID")
+    if expected != len(items):
+        findings.append("HORIZON_MANIFEST_COUNT_MISMATCH")
+    horizon_id = queue.get("horizon_id")
+    for item in items:
+        if item.get("horizon_id") != horizon_id:
+            findings.append(f"HORIZON_ID_MISMATCH:{item.get('target_id')}")
+        if item.get("cycle_executed") is not True:
+            findings.append(f"TARGET_NOT_EXECUTED:{item.get('target_id')}")
+        if item.get("status") != "CC_RO_INTEGRATED_CYCLE_COMPLETED":
+            findings.append(f"TARGET_NOT_COMPLETE:{item.get('target_id')}")
+        if item.get("cc", {}).get("status") != "COMPLETED":
+            findings.append(f"CC_NOT_COMPLETE:{item.get('target_id')}")
+        if item.get("ro", {}).get("status") != "COMPLETED":
+            findings.append(f"RO_NOT_COMPLETE:{item.get('target_id')}")
+        if item.get("reciprocal_return", {}).get("status") != "COMPLETED":
+            findings.append(f"RETURN_NOT_COMPLETE:{item.get('target_id')}")
+        ok, reason = verify_evidence_refs(item.get("evidence_refs"), evidence_dir)
+        if not ok:
+            findings.append(f"TARGET_EVIDENCE_INVALID:{item.get('target_id')}:{reason}")
+        update = item.get("horizon_update", {})
+        related = update.get("related_targets_reviewed")
+        if not isinstance(related, list) or item.get("target_id") not in related:
+            findings.append(f"RELATED_SCOPE_NOT_REVIEWED:{item.get('target_id')}")
+        for key in ("what_remains", "what_changes", "what_expands", "what_remains_indeterminate"):
+            if not isinstance(update.get(key), str) or not update[key].strip():
+                findings.append(f"HORIZON_DELTA_INCOMPLETE:{item.get('target_id')}:{key}")
+    passed = not findings and len(items) == expected and bool(items)
+    return {
+        "horizon_id": horizon_id,
+        "cycle_executed": passed,
+        "status": "WHOLE_HORIZON_CC_RO_COMPLETED" if passed else "HORIZON_INCOMPLETE",
+        "target_count": len(items),
+        "completed_target_count": sum(1 for item in items if item.get("cycle_executed") is True),
+        "findings": findings,
+    }
+
+
 def apply_target_completion(
     item_record: dict[str, Any],
     cc_result: dict[str, Any],

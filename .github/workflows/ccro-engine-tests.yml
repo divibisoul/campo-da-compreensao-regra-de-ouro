@@ -1,0 +1,52 @@
+name: CCRO Cycle Engine Tests
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-engine:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install package
+        run: python -m pip install -e .
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Run RG-109 recovery cycle
+        run: python -m ccro_cycle RG-109 --runtime runtime-ci
+      - name: Verify persisted recovery artifacts
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          root = Path("runtime-ci")
+          cycles = list((root / "cycles").glob("*.json"))
+          reapps = list((root / "reapplications").glob("*.json"))
+          routes = list((root / "recovery_routes").glob("*.json"))
+          assert len(cycles) == 1, f"expected 1 cycle record, got {len(cycles)}"
+          assert len(reapps) == 1, f"expected 1 global reapplication, got {len(reapps)}"
+          cycle = json.loads(cycles[0].read_text(encoding="utf-8"))
+          reapp = json.loads(reapps[0].read_text(encoding="utf-8"))
+          assert cycle["status"] == "TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE"
+          assert cycle["cycle_executed"] is False
+          assert cycle["terminal_blocked"] is False
+          assert reapp["scope_type"] == "FULL_GLOBAL_SCOPE"
+          assert reapp["cycle_executed"] is False
+          assert len(routes) > 0
+          print({
+            "cycle_status": cycle["status"],
+            "cycle_executed": cycle["cycle_executed"],
+            "global_targets": reapp["target_count"],
+            "alternative_routes": len(routes)
+          })
+          PY

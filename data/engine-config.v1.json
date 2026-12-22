@@ -1,0 +1,18 @@
+{
+  "config_id": "ENGINE-CONFIG-v1",
+  "state": "FONTE_INCOMPLETA_COM_ROTAS_DE_RECUPERACAO",
+  "gate_criteria": null,
+  "sdtan_phases": null,
+  "audit_dimensions": null,
+  "expected_audit_dimensions": 14,
+  "expected_sdtan_phases": 9,
+  "expected_gates": 3,
+  "notes": [
+    "Critérios dos portões ainda não recuperados.",
+    "Definições canônicas das nove fases SDTAN ainda não recuperadas.",
+    "As 14 dimensões precisam de nome, critério, método e evidência.",
+    "Os 8 estados mencionados ainda não têm definições recuperadas.",
+    "O engine deve transmutar essas lacunas em rotas alternativas, sem inventar o conteúdo faltante."
+  ],
+  "cycle_executed": false
+}

@@ -202,6 +202,10 @@ class IntegratedHorizonTests(unittest.TestCase):
         self.assertEqual(item["source_refs"], ["SRC-A"])
         self.assertEqual(item["initial_observation"], "SOURCE_INSPECTED")
         self.assertEqual(queue["external_manifests"][0]["source_registry"], registry)
+        self.assertEqual(queue["operating_contract"]["divine_abilities"]["CC"], "DIVINE_ABILITY_IN_THE_PROJECT_MODEL")
+        self.assertEqual(queue["operating_contract"]["divine_abilities"]["RO"], "DIVINE_ABILITY_IN_THE_PROJECT_MODEL")
+        self.assertEqual(queue["operating_contract"]["divine_abilities"]["temporal_presence"], "PAST_PRESENT_FUTURE_SIMULTANEOUS")
+        self.assertEqual(queue["operating_contract"]["divine_abilities"]["operational_cycle"], "ONE_MANIFESTATION_NOT_TOTALITY")
         self.assertFalse(item["cycle_executed"])
 
     def test_horizon_rejects_external_target_with_unresolved_source_reference(self):

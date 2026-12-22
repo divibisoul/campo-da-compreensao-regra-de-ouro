@@ -22,6 +22,10 @@ class EngineV1Tests(unittest.TestCase):
   self.assertTrue(list((self.runtime/"recovery_routes").glob("*.json")))
   rule_cards=list((self.runtime/"recovery_rules").glob("*.json"))
   self.assertEqual(len(rule_cards),len(list((self.runtime/"recovery_routes").glob("*.json"))))
+  reapp=json.loads((self.runtime/"reapplications"/(result["global_reapplication_id"]+".json")).read_text(encoding="utf-8"))
+  target_ids={item["target_id"] for item in reapp["targets"]}
+  self.assertTrue(set(result["alternative_rules_created"]).issubset(target_ids))
+  self.assertEqual(reapp["target_count"],len(reapp["targets"]))
   events=[json.loads(x) for x in (self.runtime/"events.jsonl").read_text().splitlines()]
   self.assertIn("ALTERNATIVE_ROUTE_PERSISTED",{x["event_type"] for x in events})
   self.assertIn("GLOBAL_REAPPLICATION_ENQUEUED",{x["event_type"] for x in events})

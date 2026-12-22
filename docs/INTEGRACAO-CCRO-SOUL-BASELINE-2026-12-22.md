@@ -182,13 +182,13 @@ Já foram adicionados, de forma aditiva:
 - exigência de verificador de autoridade injetado: o validador não considera campos declarativos suficientes para provar identidade/autorização;
 - testes para composição, colisão, fonte desconhecida, preservação de proveniência, paridade de versão, consistência dos eixos temporais/3D e fronteira de escalada RGO.
 
-A versão importável do pacote foi alinhada a 0.6.0 na branch. A validação dos eixos temporais e 3D foi compatibilizada com a estrutura real da fila. **Validação CI atual:** pull_request #110 (`51191092884`) concluiu **33 testes** com sucesso, preservou o horizonte CC–RO 002 com 364 alvos e compôs o horizonte federado com **437 alvos** (73 externos, 36 fontes). A fila mantém `cycle_executed=false`; isso valida a composição e a proveniência, não a execução semântica dos alvos.
+A versão importável do pacote foi alinhada a 0.6.0 na branch. A validação dos eixos temporais e 3D foi compatibilizada com a estrutura real da fila. **Validação CI atual:** pull_request #114 (`51192492251`) concluiu **33 testes** com sucesso, preservou o horizonte CC–RO 002 com 364 alvos e compôs o horizonte federado com **437 alvos** (73 externos, 43 fontes). A fila mantém `cycle_executed=false`; isso valida a composição e a proveniência, não a execução semântica dos alvos.
 
 ### Validação cruzada N07
 
 A PR draft [#168](https://github.com/divibisoul/Orquestrador-/pull/168) passou no CI #870: `go test ./rgo ./mesh ./orchestrator -count=1`, `gofmt` e verificação de autoridade (87 capabilities canônicas, 80 evidências, zero falhas). FUS-016 e FUS-017 estão implementados nessa branch, mas ainda não foram mesclados. FUS-015 — identidade única e autorização por origem/capability — permanece bloqueador.
 
-O manifesto desta branch agora registra 73 alvos e 43 fontes. O último CI CC–RO (#110) validou 73 alvos/36 fontes; a atualização para 43 fontes aguarda uma nova execução do workflow CC–RO.
+O manifesto desta branch registra 73 alvos e 43 fontes; o CI CC–RO #114 validou exatamente essa versão.
 
 ## 11. Limite desta versão
 

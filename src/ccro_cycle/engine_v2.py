@@ -254,7 +254,16 @@ def validate_leveling_360(cycle_input: dict[str, Any], targets: list[dict[str, A
 
     from .coverage import validate_coverage_assessment
     coverage_record = cycle_input.get("coverage_analysis_result")
-    known_ids = {item["target_id"] for item in targets}
+    capability_types = {
+        "core", "metaphysical_model", "instance", "engine", "record_type", "deity",
+        "rule", "rule_reference_gap", "integrated_horizon", "principle", "p1_layer",
+        "t1_mode", "tridevi", "parallel_shakti_alias", "shakti_extension", "avatar",
+        "manifestation", "rudra_linked_manifestation", "column", "tradition", "system",
+        "family", "audit_dimension", "consciousness_mode", "foundational_manual",
+        "claim_state_slot", "gate", "sdtan_phase", "rule_of_gold_organ",
+        "nutrition_class", "coverage_analysis_contract", "foundation_revision",
+    }
+    known_ids = {item["target_id"] for item in targets if item.get("target_type") in capability_types}
     coverage = validate_coverage_assessment(coverage_record, known_ids, evidence_dir)
     if not coverage["valid"]:
         missing.append("coverage_analysis_result:AC_INVALID:" + ",".join(coverage["findings"]))

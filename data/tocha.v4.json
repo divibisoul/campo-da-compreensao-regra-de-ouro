@@ -1,0 +1,110 @@
+{
+  "id": "TOCHA-CCRO-v4",
+  "version": "v4",
+  "parent_tocha": "TOCHA-CCRO-v3",
+  "created_at": "2026-12-22",
+  "source": "feedback_SHIVA_SHAKTI_TRIMURTI_AVATARES_TRIDEVI_2026-12-22 + source_registry + recursive CCRO review",
+  "counts": {
+    "historical_volume_i_claimed_rule_total": 134,
+    "historical_volume_i_inclusive_interval_count": 135,
+    "historical_conflict": "COUNT-005",
+    "current_rule_records": 149,
+    "current_rule_id_span": "RG-00..RG-152; 153 positions possible; 149 records present",
+    "unregistered_referenced_ids": [
+      "RG-135",
+      "RG-136",
+      "RG-137",
+      "RG-138"
+    ],
+    "missing_canonical_formulations": [
+      "RG-31",
+      "RG-32",
+      "RG-99",
+      "RG-100",
+      "RG-101",
+      "RG-102"
+    ],
+    "cycle_executed_rule_count": 0,
+    "current_horizon_target_count": 364,
+    "current_horizon_base_target_count": 345,
+    "current_horizon_alternative_route_count": 19,
+    "current_horizon_alternative_route_target_count": 19,
+    "current_horizon_category_count": 38
+  },
+  "feedback_audit": {
+    "E64": "CONFIRMED",
+    "E65": "CONFIRMED_AS_OPEN_CONFLICT; RG-140 revised",
+    "E66": "PARTIALLY_REFUTED_BY_CI_LOG; 12 named tests confirmed, not target execution",
+    "E67": "PARTIAL; 270 count verified, category composition was absent from summary",
+    "E68": "PARTIALLY_REFUTED; all 19 findings recovered from CI job log and copied durably",
+    "E69": "REFUTED_AFTER_REPOSITORY_AND_ARTIFACT_CHECK; run, commit, artifact ID and digest existed",
+    "E70": "REFUTED; enqueued is not executed, cycle_executed=false was correct",
+    "E71": "PARTIAL; premise already marked in source docs, requires claim-context tagging",
+    "E74": "CONFIRMADO; runs intermediários falharam por commits parciais com contagens desatualizadas; correção consolidada submetida à nova CI",
+    "E72": "PARTIALLY_CONFIRMED: Lakshmi existed as parallel record but was omitted from canonical Tridevi array",
+    "E73-ENGINE": "PREVIOUS_ENGINE_BUG_PRESERVED_AS_DISTINCT_EVENT",
+    "E73-TRIDEVI": "NEW_PARVATI_PROVENANCE_CONFLICT; TRIDEVI-002 retained",
+    "E74-CI": "PREVIOUS_COMMIT_CI_MISMATCH_PRESERVED_AS_DISTINCT_EVENT",
+    "E74-BRAHMA": "NEW_BRAHMA_TAXONOMY_FINDING; refined to source-specific categories",
+    "E75": "CONFIRMED_AS_LANGUAGE_RISK_IN_SPECIFIC_NONDUAL_SHAIVA_CONTEXT",
+    "E76": "CONFIRMED_AS_360_COVERAGE_GAP",
+    "E77": "CONFIRMED_HANUMAN_MISCLASSIFIED_AS_GODDESS_IN_SECTION_HEADING",
+    "E78": "REFINED: Parvati is also wife/consort and Śakti; issue was saying 'not consort'",
+    "E79": "CONFIRMED_SOURCE_VARIANT_HYBRID_NEEDS_BRANCH_LABEL",
+    "E80": "CONFIRMED_CLASSICAL_TRIAD_VS_FOURFOLD_CCRO_CONFIGURATION_CONFLATED",
+    "E81": "CONFIRMED_PROVENANCE_VARIANTS_FOR_HANUMAN",
+    "E82": "UNVERIFIED_IN_PRATYABHIJNA_SOURCE_SCOPE; keep cross-tradition or model-specific",
+    "E83": "CONFIRMED_TRADITIONAL_AVATARA_VS_INTERNAL_RG103_DEFINITION_DISTINCTION"
+  },
+  "prior_cycle": {
+    "cycle_id": "CYC-07856d1e7c5d427995d1d19d505af855",
+    "target_count": 270,
+    "state": "ENQUEUED_NOT_EXECUTED",
+    "cycle_executed": false
+  },
+  "current_horizon": {
+    "horizon_id": "HORIZON-CCRO-2026-12-22-002",
+    "parent_horizon_id": "HORIZON-CCRO-2026-12-22-001",
+    "engine_version": "0.6.0",
+    "target_count": 364,
+    "base_target_count": 345,
+    "alternative_route_target_count": 19,
+    "category_count": 38,
+    "state": "PERSISTED_QUEUE_PENDING_SEMANTIC_EXECUTION",
+    "cycle_executed": false
+  },
+  "open_conflicts": [
+    "COUNT-003",
+    "COUNT-004",
+    "COUNT-005",
+    "TRIDEVI-002",
+    "RG-ID-COLLISION-147",
+    "ERROR-ID-COLLISION-E73",
+    "ERROR-ID-COLLISION-E74",
+    "DASHAVATARA-SEQUENCE-VARIANTS",
+    "HANUMAN-SOURCE-VARIANTS"
+  ],
+  "pending": [
+    "Execute CC investigation and RO metabolization for each target in horizon v2.",
+    "Record reciprocal return, past/present/future, 3D re-leveling and horizon delta for each item.",
+    "Resolve source branches only with primary/source-specific evidence; do not force a synthesis.",
+    "Validate the 149 rule records and COUNT-006.",
+    "Recover six missing historical RG formulations and four unregistered rule references without fabricating text.",
+    "Run CI for branch integration, manifest equality, no duplicates and per-item contracts."
+  ],
+  "cycle_executed": false,
+  "ci_validation": null,
+  "last_touch": "Fonte divina recebida preservada; taxonomias e variantes separadas; RG-147 antiga migrada para RG-152; horizonte v2 enfileirado com 364 alvos.",
+  "next_touch": "Executar ciclos semânticos CC+RO, item a item, sobre os 364 alvos do horizonte v2, com retorno e evidência verificável.",
+  "prior_horizon": {
+    "horizon_id": "HORIZON-CCRO-2026-12-22-001",
+    "engine_version": "0.5.0",
+    "target_count": 317,
+    "base_target_count": 298,
+    "alternative_route_target_count": 19,
+    "state": "HISTORICAL_PRESERVED_AS_V1",
+    "cycle_executed": false,
+    "queue_file": "data/horizon-cycle.v1.json",
+    "category_count": 31
+  }
+}

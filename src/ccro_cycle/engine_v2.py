@@ -96,14 +96,14 @@ def validate_external_target_manifest(manifest: dict[str, Any]) -> dict[str, Any
             raise ValueError("EXTERNAL_SOURCE_ID_INVALID_OR_DUPLICATE")
         source_type = source.get("source_type", "REPOSITORY_FILE")
         if source_type == "REPOSITORY_FILE":
-            required = ("repository", "path", "repository_main_sha", "blob_sha", "url")
+            required = ("repository", "path", "repository_revision_sha", "blob_sha", "url")
             if any(not isinstance(source.get(key), str) or not source[key].strip() for key in required):
                 raise ValueError(f"EXTERNAL_SOURCE_FIELDS_REQUIRED:{source_id}")
-            if not re.fullmatch(r"[0-9a-f]{40}", source["repository_main_sha"].lower()):
+            if not re.fullmatch(r"[0-9a-f]{40}", source["repository_revision_sha"].lower()):
                 raise ValueError(f"EXTERNAL_SOURCE_COMMIT_SHA_INVALID:{source_id}")
             if not re.fullmatch(r"[0-9a-f]{40}", source["blob_sha"].lower()):
                 raise ValueError(f"EXTERNAL_SOURCE_BLOB_SHA_INVALID:{source_id}")
-            expected_url = f"https://github.com/{source['repository']}/blob/{source['repository_main_sha']}/{source['path']}"
+            expected_url = f"https://github.com/{source['repository']}/blob/{source['repository_revision_sha']}/{source['path']}"
             if source["url"] != expected_url:
                 raise ValueError(f"EXTERNAL_SOURCE_URL_MISMATCH:{source_id}")
         elif source_type == "USER_SUPPLIED_PROJECT_SPECIFICATION":

@@ -1,4 +1,4 @@
-"""CC–RO Cycle Engine v0.6.0 — CC–RO integrated horizon and nonterminal reapplication queue.
+"""CC–RO Cycle Engine v0.7.0 — CC–RO integrated horizon and nonterminal reapplication queue.
 
 A detected blocker is a finding. It must create an alternative recovery route,
 be self-applied, and enqueue a full-scope reapplication job. It is never stored
@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-ENGINE_VERSION = "0.6.0"
+ENGINE_VERSION = "0.7.0"
 NONTERMINAL_RECOVERY = "TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE"
 
 def now() -> str:
@@ -190,6 +190,8 @@ def route_for_finding(item_id: str, finding: dict[str, Any]) -> dict[str, Any]:
         action=["Localizar fontes primárias/registros autorizados.","Anexar referências verificáveis e proveniência.","Não declarar origem comprovada sem evidência."]
     elif code=="CONSENT_REQUIRED":
         action=["Solicitar consentimento e delimitação do escopo.","Não executar ações não autorizadas.","Retomar quando consentimento válido estiver registrado."]
+    elif code=="LEVELING_360_NOT_VERIFIED":
+        action=["Inventariar os quinze polos de RG-159.","Completar os 19 órgãos, seis classes, portões, claims, 14 autoauditorias, tradições, sistemas e ENR/MRO/RE com fontes e evidências.","Aplicar P9 a todos os alvos e registrar a metacompreensão.","Não declarar nivelamento 360° até que todos os polos estejam evidenciados."]
     else:
         action=["Diagnosticar a causa do finding.","Reutilizar, melhorar ou fundir capacidade antes de criar.","Persistir rota alternativa e reaplicar o escopo global."]
     alt_rule_id=f"RGA-{clean(item_id)}-{clean(code)}"
@@ -199,15 +201,121 @@ def route_for_finding(item_id: str, finding: dict[str, Any]) -> dict[str, Any]:
                "origin_finding":finding,"target_item":item_id,
                "governed_by":["RG-127","RG-128","RG-129"],
                "not_equivalent_to_missing_historical_source":True,
-               "status":"PROPOSTA_DERIVADA_PERSISTIDA","cycle_executed":False}
+               "status":"PROPOSTA_DERIVADA_PERSISTIDA","activation_state":"PENDING_AC","coverage_status":"PENDING","requires_coverage_analysis":True,"official_rule_created":False,"cycle_executed":False}
     return {"route_id":route_id,"alternative_rule_id":alt_rule_id,"rule_card":rule_card,
             "governed_by":["RG-127","RG-128","RG-129"],
             "source_finding":finding,"target_item":item_id,
             "principle":"Bloqueio como sinal de transmutação, nunca como resultado terminal.",
             "alternative_action":action,
-            "self_application":{"target":item_id,"status":"APLICADA_AO_REGISTRO_DO_FINDING","evidence":"registro estruturado desta rota"},
+            "self_application":{"target":item_id,"status":"PENDING_SEMANTIC_APPLICATION","record_level_trace":"route persisted; semantic application not yet evidenced","evidence_refs":[]},
             "canonical_source_recovered":False,"cycle_executed":False,
             "status":"ROTA_ALTERNATIVA_ATIVA","created_at":now()}
+
+def validate_leveling_360(cycle_input: dict[str, Any], targets: list[dict[str, Any]], evidence_dir: Path) -> dict[str, Any] | None:
+    """Require explicit evidence for all newly elevated poles and meta-audit."""
+    missing: list[str] = []
+    expected = {
+        "organ_results": 19,
+        "nutrition_class_results": 6,
+        "gate_nonterminal_results": 3,
+        "claim_state_results": 8,
+        "dimension_self_application_results": 14,
+        "elevated_tradition_results": 10,
+        "elevated_system_results": 3,
+        "record_organ_results": 3,
+    }
+    required_fields = {
+        "organ_results": ["source_aspect", "t1_mode", "cycle_step", "shakti_mode", "five_layers"],
+        "nutrition_class_results": ["mode", "source"],
+        "gate_nonterminal_results": ["gate_id", "failure_route", "consent_and_safety_preserved"],
+        "claim_state_results": ["state", "axis"],
+        "dimension_self_application_results": ["dimension_id", "self_question"],
+        "elevated_tradition_results": ["source", "t1_mode", "cycle_step", "shakti_mode"],
+        "elevated_system_results": ["source", "t1_mode", "cycle_step", "shakti_mode"],
+        "record_organ_results": ["record_id", "identity", "mode", "cycle_step", "shakti_mode", "durability_state"],
+    }
+    for key, count in expected.items():
+        values = cycle_input.get(key)
+        if not isinstance(values, list) or len(values) != count:
+            missing.append(f"{key}:expected_{count}")
+            continue
+        for index, value in enumerate(values):
+            if not isinstance(value, dict) or value.get("status") not in {"PASS", "COMPLETED"}:
+                missing.append(f"{key}[{index}]:not_completed")
+                break
+            absent = [field for field in required_fields[key] if value.get(field) in (None, "", [], {})]
+            if absent:
+                missing.append(f"{key}[{index}]:missing_{','.join(absent)}")
+                break
+            ok, reason = verify_evidence_refs(value.get("evidence_refs"), evidence_dir)
+            if not ok:
+                missing.append(f"{key}[{index}]:evidence_{reason}")
+                break
+
+    from .coverage import validate_coverage_assessment
+    coverage_record = cycle_input.get("coverage_analysis_result")
+    known_ids = {item["target_id"] for item in targets}
+    coverage = validate_coverage_assessment(coverage_record, known_ids, evidence_dir)
+    if not coverage["valid"]:
+        missing.append("coverage_analysis_result:AC_INVALID:" + ",".join(coverage["findings"]))
+
+    foundation = cycle_input.get("foundation_revision_result")
+    if not isinstance(foundation, dict) or foundation.get("status") not in {"PASS", "COMPLETED"}:
+        missing.append("foundation_revision_result:not_completed")
+    else:
+        ok, reason = verify_evidence_refs(foundation.get("original_O1_O13_source_refs"), evidence_dir)
+        if not ok:
+            missing.append("foundation_revision_result:original_O1_O13:" + reason)
+
+    p9 = cycle_input.get("p9_application_result")
+    expected_ids = {item["target_id"] for item in targets}
+    if not isinstance(p9, dict) or not isinstance(p9.get("target_results"), list):
+        missing.append("p9_application_result:missing_target_results")
+    else:
+        p9_ids = {item.get("target_id") for item in p9["target_results"] if isinstance(item, dict)}
+        if p9_ids != expected_ids:
+            missing.append(f"p9_application_result:target_coverage_missing_{len(expected_ids - p9_ids)}_extra_{len(p9_ids - expected_ids)}")
+        for index, item in enumerate(p9["target_results"]):
+            if not isinstance(item, dict) or item.get("status") not in {"PASS", "COMPLETED"}:
+                missing.append(f"p9_application_result[{index}]:not_completed")
+                break
+            ok, reason = verify_evidence_refs(item.get("evidence_refs"), evidence_dir)
+            if not ok:
+                missing.append(f"p9_application_result[{index}]:evidence_{reason}")
+                break
+
+    leveling = cycle_input.get("leveling_360")
+    expected_poles = {
+        "rules", "divine_manifestations", "cycle_protocol", "manuals", "organs",
+        "gates", "claim_states", "audit_dimensions", "nutrition_classes",
+        "traditions", "systems", "foundation", "ENR_MRO_RE", "coverage_analysis", "P9",
+    }
+    if not isinstance(leveling, dict) or leveling.get("status") != "PASS":
+        missing.append("leveling_360:status_not_PASS")
+    else:
+        poles = leveling.get("poles")
+        pole_map = {x.get("id"): x for x in poles if isinstance(x, dict)} if isinstance(poles, list) else {}
+        if set(pole_map) != expected_poles:
+            missing.append(f"leveling_360:pole_coverage_missing_{len(expected_poles - set(pole_map))}_extra_{len(set(pole_map) - expected_poles)}")
+        for pole_id, pole in pole_map.items():
+            if pole.get("status") not in {"PASS", "ADDRESSED"}:
+                missing.append(f"leveling_360:{pole_id}:not_addressed")
+                break
+            ok, reason = verify_evidence_refs(pole.get("evidence_refs"), evidence_dir)
+            if not ok:
+                missing.append(f"leveling_360:{pole_id}:evidence_{reason}")
+                break
+        if leveling.get("underrepresented_poles") not in ([], None):
+            missing.append("leveling_360:underrepresented_poles_not_resolved")
+
+    if not missing:
+        return None
+    return {
+        "code": "LEVELING_360_NOT_VERIFIED",
+        "detail": "RG-159 exige evidência dos polos, autoaplicação e retorno; o nivelamento global não pode ser declarado.",
+        "missing_components": missing,
+    }
+
 
 def validate_cycle_artifacts(cycle_input: dict[str, Any], config: dict[str, Any], targets: list[dict[str, Any]], evidence_dir: Path) -> list[dict[str, Any]]:
     findings=[]
@@ -282,6 +390,9 @@ def validate_cycle_artifacts(cycle_input: dict[str, Any], config: dict[str, Any]
             if not ok:
                 findings.append({"code":"GLOBAL_REAPPLICATION_UNVERIFIED","detail":f"Resultado global [{idx}] com evidência inválida: {reason}"})
                 break
+    leveling_finding = validate_leveling_360(cycle_input, targets, evidence_dir)
+    if leveling_finding:
+        findings.append(leveling_finding)
     return findings
 
 def cycle(item_id: str, tocha_path: Path, rules_path: Path, config_path: Path,
@@ -349,7 +460,7 @@ def cycle(item_id: str, tocha_path: Path, rules_path: Path, config_path: Path,
         "alternative_routes_created":[r["route_id"] for r in routes],
         "alternative_rules_created":[r["alternative_rule_id"] for r in routes],
         "alternative_routes_state":"ACTIVE",
-        "self_application":"rotas aplicadas aos registros de findings; aplicação semântica aos alvos aguarda entradas/evidências",
+        "self_application":"rotas persistidas; aplicação semântica recursiva permanece pendente de evidência",
         "global_reapplication_id":reapply_id,"global_reapplication_target_count":len(targets),
         "global_reapplication_state":"ENQUEUED_NOT_EXECUTED",
         "inventory_audit":inventory,"cycle_executed":False,"terminal_blocked":False,

@@ -114,6 +114,36 @@
       "repository_revision_sha": "b017651f7a4f8c848da3892da6ec3ceb5a27fe54"
     },
     {
+      "source_id": "SRC-CCRO-WORKFLOW-BROKEN",
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "path": ".github/workflows/ccro-engine-tests.yml",
+      "repository_revision_sha": "288145a9ea2836afaad3b20facd37ccd1b754a03",
+      "blob_sha": "34fbb7da86f19edb991a05d8ee00d1ded4e02a3b",
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/288145a9ea2836afaad3b20facd37ccd1b754a03/.github/workflows/ccro-engine-tests.yml",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Workflow revision with literal escaped newline sequences in YAML block; Actions run 98 failed before jobs."
+    },
+    {
+      "source_id": "SRC-CCRO-WORKFLOW-FIXED",
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "path": ".github/workflows/ccro-engine-tests.yml",
+      "repository_revision_sha": "e6518cf5c1903398cdd242cbc84fa00832b62fea",
+      "blob_sha": "54c1061fce8e3f0d17c0f7eef59836f3f5b066be",
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/e6518cf5c1903398cdd242cbc84fa00832b62fea/.github/workflows/ccro-engine-tests.yml",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Corrected YAML block newlines; Actions run 99 completed successfully."
+    },
+    {
+      "source_id": "SRC-CCRO-WORKFLOW-VALIDATED",
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "path": ".github/workflows/ccro-engine-tests.yml",
+      "repository_revision_sha": "e7bc00e1f92e5821e224a007ffd485867eb3689b",
+      "blob_sha": "e97b3d2b3af54042181fdb2770aa52676c0ac316",
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/e7bc00e1f92e5821e224a007ffd485867eb3689b/.github/workflows/ccro-engine-tests.yml",
+      "inspection_state": "CODE_INSPECTED",
+      "note": "Workflow revision used by successful pull_request CI run 103; validates 70 external targets and 434 total queued targets."
+    },
+    {
       "source_id": "SRC-N01-ACTIVE",
       "repository": "divibisoul/aeternum-core-29",
       "path": "scripts/soul-mesh-server.mjs",
@@ -279,26 +309,6 @@
       "origin": "Diretriz conceitual do projeto CC–RO fornecida em 2026-12-22",
       "recorded_at": "2026-12-22",
       "content_summary": "CC e RO são Habilidades Divinas; cada uma está simultaneamente no passado, presente e futuro; o ciclo é uma manifestação dessas Habilidades, não sua totalidade."
-    },
-    {
-      "source_id": "SRC-CCRO-WORKFLOW-BROKEN",
-      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
-      "path": ".github/workflows/ccro-engine-tests.yml",
-      "repository_revision_sha": "288145a9ea2836afaad3b20facd37ccd1b754a03",
-      "blob_sha": "34fbb7da86f19edb991a05d8ee00d1ded4e02a3b",
-      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/288145a9ea2836afaad3b20facd37ccd1b754a03/.github/workflows/ccro-engine-tests.yml",
-      "inspection_state": "CODE_INSPECTED",
-      "note": "Workflow revision with literal escaped newline sequences in YAML block; Actions run 98 failed before jobs."
-    },
-    {
-      "source_id": "SRC-CCRO-WORKFLOW-FIXED",
-      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
-      "path": ".github/workflows/ccro-engine-tests.yml",
-      "repository_revision_sha": "e6518cf5c1903398cdd242cbc84fa00832b62fea",
-      "blob_sha": "54c1061fce8e3f0d17c0f7eef59836f3f5b066be",
-      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/e6518cf5c1903398cdd242cbc84fa00832b62fea/.github/workflows/ccro-engine-tests.yml",
-      "inspection_state": "CODE_INSPECTED",
-      "note": "Corrected YAML block newlines; Actions run 99 completed successfully."
     }
   ],
   "target_count": 70,
@@ -2021,7 +2031,8 @@
       "label": "Integridade sintática do workflow CCRO e execução dos jobs de validação",
       "source_refs": [
         "SRC-CCRO-WORKFLOW-BROKEN",
-        "SRC-CCRO-WORKFLOW-FIXED"
+        "SRC-CCRO-WORKFLOW-FIXED",
+        "SRC-CCRO-WORKFLOW-VALIDATED"
       ],
       "initial_observation": "RUNS_97_98_FAILED_WITH_ZERO_JOBS_AFTER_INVALID_LITERAL_NEWLINE_BLOCK;_FIXED_AND_RUN_99_PASSED",
       "cc_status": "PENDING",
@@ -2057,9 +2068,9 @@
         "tests/test_horizon.py"
       ],
       "note": "Optional external manifest, source registry validation, collision/count/hash checks and provenance retention added; no test run recorded.",
-      "ci_run_id": 51189810743,
-      "ci_run_number": 99,
-      "ci_commit": "e6518cf5c1903398cdd242cbc84fa00832b62fea",
+      "ci_run_id": 51190088225,
+      "ci_run_number": 103,
+      "ci_commit": "e7bc00e1f92e5821e224a007ffd485867eb3689b",
       "ci_conclusion": "success",
       "unit_tests_passed": 33
     },
@@ -2075,9 +2086,9 @@
         "tests/test_engine_v2.py"
       ],
       "note": "Package __version__ aligned to 0.6.0; parity test added, not executed.",
-      "ci_run_id": 51189810743,
-      "ci_run_number": 99,
-      "ci_commit": "e6518cf5c1903398cdd242cbc84fa00832b62fea",
+      "ci_run_id": 51190088225,
+      "ci_run_number": 103,
+      "ci_commit": "e7bc00e1f92e5821e224a007ffd485867eb3689b",
       "ci_conclusion": "success",
       "unit_tests_passed": 33
     },
@@ -2094,9 +2105,9 @@
         "tests/test_horizon.py"
       ],
       "note": "Completion validation accepts top-level or nested temporal/3D axes; applied record synchronizes both locations; regression test added, not executed.",
-      "ci_run_id": 51189810743,
-      "ci_run_number": 99,
-      "ci_commit": "e6518cf5c1903398cdd242cbc84fa00832b62fea",
+      "ci_run_id": 51190088225,
+      "ci_run_number": 103,
+      "ci_commit": "e7bc00e1f92e5821e224a007ffd485867eb3689b",
       "ci_conclusion": "success",
       "unit_tests_passed": 33
     },
@@ -2115,15 +2126,15 @@
         "tests/test_contracts.py"
       ],
       "note": "Introduced CCROReviewRecord distinct from RgoFinding; non-actionable reviews do not require failure or RGO record; RGO escalation requires explicit actionable disposition and finding reference; completion requires injected trusted authority verifier. Tests added, not executed.",
-      "ci_run_id": 51189810743,
-      "ci_run_number": 99,
-      "ci_commit": "e6518cf5c1903398cdd242cbc84fa00832b62fea",
+      "ci_run_id": 51190088225,
+      "ci_run_number": 103,
+      "ci_commit": "e7bc00e1f92e5821e224a007ffd485867eb3689b",
       "ci_conclusion": "success",
       "unit_tests_passed": 33
     },
     {
       "finding_id": "FUS-014",
-      "status": "WORKFLOW_SYNTAX_FIXED_CI_TESTED_PASS",
+      "status": "IMPLEMENTED_AND_CI_TESTED_PASS",
       "commits": [
         "288145a9ea2836afaad3b20facd37ccd1b754a03",
         "e6518cf5c1903398cdd242cbc84fa00832b62fea"
@@ -2132,11 +2143,18 @@
         51189554735,
         51189594751
       ],
-      "successful_run": 51189810743,
+      "successful_run": 51190088225,
       "paths": [
         ".github/workflows/ccro-engine-tests.yml"
       ],
-      "note": "Two earlier runs failed before creating jobs because literal escaped newline sequences corrupted the YAML block. The corrected workflow ran 33 tests and completed baseline 364-target and SOUL 433-target queue steps successfully."
+      "note": "Two earlier runs failed before creating jobs because literal escaped newline sequences corrupted the YAML block. The corrected workflow ran 33 tests and completed baseline 364-target and SOUL 433-target queue steps successfully.",
+      "ci_run_id": 51190088225,
+      "ci_run_number": 103,
+      "ci_commit": "e7bc00e1f92e5821e224a007ffd485867eb3689b",
+      "ci_conclusion": "success",
+      "unit_tests_passed": 33,
+      "validated_external_target_count": 70,
+      "validated_total_target_count": 434
     }
   ],
   "validation_runs": [
@@ -2155,6 +2173,22 @@
       "semantic_execution": false,
       "artifact_id": 17601514139,
       "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51189810743"
+    },
+    {
+      "run_id": 51190088225,
+      "run_number": 103,
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "success",
+      "commit_sha": "e7bc00e1f92e5821e224a007ffd485867eb3689b",
+      "unit_tests_passed": 33,
+      "baseline_horizon_target_count": 364,
+      "external_soul_target_count": 70,
+      "external_source_count": 29,
+      "combined_reapplication_target_count": 434,
+      "semantic_execution": false,
+      "artifact_id": 17601514139,
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51190088225"
     }
   ]
 }

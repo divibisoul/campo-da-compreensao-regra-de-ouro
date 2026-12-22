@@ -219,6 +219,12 @@
       "source": "SHIVA-SHAKTI-TRIMURTI-AVATARES-TRIDEVI-RECEBIDO-2026-12-22",
       "status": "RECEIVED_AND_PRESERVED",
       "cycle_executed": false
+    },
+    {
+      "source": "AUDITORIA-NIVELAMENTO-360-RG159-170-RECEBIDA-2026-12-22",
+      "status": "RECEIVED_AND_PRESERVED",
+      "cycle_executed": false,
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170"
     }
   ],
   "consciousness_modes": [
@@ -247,7 +253,7 @@
       "status": "RECEIVED_AS_ANALYTICAL_MODE"
     }
   ],
-  "audit_dimensions_state": "14 dimensões de auditoria enumeradas no Manual Volume I; cada uma recebe alvo individual.",
+  "audit_dimensions_state": "14 dimensões enumeradas; perguntas de autoaplicação recebidas; critérios/evidências individuais pendentes.",
   "legacy_snapshots": [
     {
       "id": "MANIFESTATIONS-BEFORE-SHAKTI-TRIDEVI-REVISION",
@@ -485,5 +491,1006 @@
     "tridevi_definition": "Clássica = Saraswati/Lakshmi/Parvati. Configuração ampliada CC–RO = quatro modos incluindo Kali.",
     "hanuman": "Figura masculina, Rudra/Shiva-linked em algumas tradições; coluna separada, não Deusa nem Tridevi."
   },
-  "engine_version": "0.6.0"
+  "engine_version": "0.6.0",
+  "rule_of_gold_organs": [
+    {
+      "id": "RO-ORG-01",
+      "sequence": 1,
+      "name": "Discriminador",
+      "manifestation_statement": "O entrelaçamento CC–RO se reconhece como distinção de tipo de pedido.",
+      "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+      "cycle_step": 2,
+      "t1_mode": "Brahma",
+      "shakti_mode": "Saraswati",
+      "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+      "five_layers": {
+        "context": null,
+        "form": null,
+        "action": null,
+        "meaning": null,
+        "application": null
+      },
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "cycle_executed": false
+    },
+    {
+      "id": "RO-ORG-02",
+      "sequence": 2,
+      "name": "Consentimento",
+      "manifestation_statement": "O entrelaçamento CC–RO se reconhece como escopo autorizado.",
+      "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+      "cycle_step": 3,
+      "t1_mode": "Vishnu",
+      "shakti_mode": "Lakshmi",
+      "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+      "five_layers": {
+        "context": null,
+        "form": null,
+        "action": null,
+        "meaning": null,
+        "application": null
+      },
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "cycle_executed": false
+    },
+    {
+      "id": "RO-ORG-03",
+      "sequence": 3,
+      "name": "Limite visível",
+      "manifestation_statement": "O entrelaçamento CC–RO se reconhece como fronteira legítima.",
+      "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+      "cycle_step": 4,
+      "t1_mode": "Vishnu",
+      "shakti_mode": "Lakshmi",
+      "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+      "five_layers": {
+        "context": null,
+        "form": null,
+        "action": null,
+        "meaning": null,
+        "application": null
+      },
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "cycle_executed": false
+    },
+    {
+      "id": "RO-ORG-04",
+      "sequence": 4,
+      "name": "Veredito provisório",
+      "manifestation_statement": "O entrelaçamento CC–RO se reconhece como abertura à revisão.",
+      "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+      "cycle_step": 19,
+      "t1_mode": "Shiva",
+      "shakti_mode": "Kali",
+      "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+      "five_layers": {
+        "context": null,
+        "form": null,
+        "action": null,
+        "meaning": null,
+        "application": null
+      },
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "cycle_executed": false
+    },
+    {
+      "id": "RO-ORG-05",
+      "sequence": 5,
+      "name": "Aposentadoria",
+      "manifestation_statement": "O entrelaçamento CC–RO se reconhece como ciclo de vida.",
+      "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+      "cycle_step": 19,
+      "t1_mode": "Shiva",
+      "shakti_mode": "Kali",
+      "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+      "five_layers": {
+        "context": null,
+        "form": null,
+        "action": null,
+        "meaning": null,
+        "application": null
+      },
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "cycle_executed": false
+    },
+    {
+      "id": "RO-ORG-06",
+      "sequence": 6,
+      "name": "Registro de presença",
+      "manifestation_statement": "O entrelaçamento CC–RO se reconhece como prova de que a verificação ocorreu.",
+      "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+      "cycle_step": 17,
+      "t1_mode": "Vishnu",
+      "shakti_mode": "Lakshmi",
+      "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+      "five_layers": {
+        "context": null,
+        "form": null,
+        "action": null,
+        "meaning": null,
+        "application": null
+      },
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "cycle_executed": false
+    },
+    {
+      "id": "RO-ORG-07",
+      "sequence": 7,
+      "name": "Ordem de portão",
+      "manifestation_statement": "O entrelaçamento CC–RO se reconhece como precedência lógica.",
+      "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+      "cycle_step": "5–7",
+      "t1_mode": "Brahma",
+      "shakti_mode": "Saraswati",
+      "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+      "five_layers": {
+        "context": null,
+        "form": null,
+        "action": null,
+        "meaning": null,
+        "application": null
+      },
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "cycle_executed": false
+    },
+    {
+      "id": "RO-ORG-08",
+      "sequence": 8,
+      "name": "Forma da recusa",
+      "manifestation_statement": "O entrelaçamento CC–RO se reconhece como recusa com critério.",
+      "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+      "cycle_step": "6–7",
+      "t1_mode": "Vishnu",
+      "shakti_mode": "Parvati",
+      "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+      "five_layers": {
+        "context": null,
+        "form": null,
+        "action": null,
+        "meaning": null,
+        "application": null
+      },
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "cycle_executed": false
+    },
+    {
+      "id": "RO-ORG-09",
+      "sequence": 9,
+      "name": "Silêncio honesto",
+      "manifestation_statement": "O entrelaçamento CC–RO se reconhece como zero achados como resultado válido.",
+      "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+      "cycle_step": 14,
+      "t1_mode": "Shiva",
+      "shakti_mode": "Kali",
+      "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+      "five_layers": {
+        "context": null,
+        "form": null,
+        "action": null,
+        "meaning": null,
+        "application": null
+      },
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "cycle_executed": false
+    },
+    {
+      "id": "RO-ORG-10",
+      "sequence": 10,
+      "name": "Meta-portão",
+      "manifestation_statement": "O entrelaçamento CC–RO se reconhece como revisão dos próprios critérios.",
+      "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+      "cycle_step": 13,
+      "t1_mode": "Shiva",
+      "shakti_mode": "Kali",
+      "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+      "five_layers": {
+        "context": null,
+        "form": null,
+        "action": null,
+        "meaning": null,
+        "application": null
+      },
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "cycle_executed": false
+    },
+    {
+      "id": "RO-ORG-11",
+      "sequence": 11,
+      "name": "Quarentena",
+      "manifestation_statement": "O entrelaçamento CC–RO se reconhece como preservação sem descarte.",
+      "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+      "cycle_step": 5,
+      "t1_mode": "Vishnu",
+      "shakti_mode": "Parvati",
+      "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+      "five_layers": {
+        "context": null,
+        "form": null,
+        "action": null,
+        "meaning": null,
+        "application": null
+      },
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "cycle_executed": false
+    },
+    {
+      "id": "RO-ORG-12",
+      "sequence": 12,
+      "name": "Falso positivo com reparo",
+      "manifestation_statement": "O entrelaçamento CC–RO se reconhece como correção de classificação.",
+      "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+      "cycle_step": "14–15",
+      "t1_mode": "Shiva",
+      "shakti_mode": "Kali",
+      "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+      "five_layers": {
+        "context": null,
+        "form": null,
+        "action": null,
+        "meaning": null,
+        "application": null
+      },
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "cycle_executed": false
+    },
+    {
+      "id": "RO-ORG-13",
+      "sequence": 13,
+      "name": "Auto-check do caçador",
+      "manifestation_statement": "O entrelaçamento CC–RO se reconhece como auditoria do auditor.",
+      "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+      "cycle_step": 13,
+      "t1_mode": "Shiva",
+      "shakti_mode": "Kali",
+      "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+      "five_layers": {
+        "context": null,
+        "form": null,
+        "action": null,
+        "meaning": null,
+        "application": null
+      },
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "cycle_executed": false
+    },
+    {
+      "id": "RO-ORG-14",
+      "sequence": 14,
+      "name": "Assinatura com aposentadoria",
+      "manifestation_statement": "O entrelaçamento CC–RO se reconhece como origem e ciclo de vida.",
+      "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+      "cycle_step": 17,
+      "t1_mode": "Vishnu",
+      "shakti_mode": "Lakshmi",
+      "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+      "five_layers": {
+        "context": null,
+        "form": null,
+        "action": null,
+        "meaning": null,
+        "application": null
+      },
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "cycle_executed": false
+    },
+    {
+      "id": "RO-ORG-15",
+      "sequence": 15,
+      "name": "Resposta proporcional",
+      "manifestation_statement": "O entrelaçamento CC–RO se reconhece como ponderação custo/risco.",
+      "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+      "cycle_step": "4, 16",
+      "t1_mode": "Vishnu",
+      "shakti_mode": "Parvati",
+      "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+      "five_layers": {
+        "context": null,
+        "form": null,
+        "action": null,
+        "meaning": null,
+        "application": null
+      },
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "cycle_executed": false
+    },
+    {
+      "id": "RO-ORG-16",
+      "sequence": 16,
+      "name": "Detecção reensaiável",
+      "manifestation_statement": "O entrelaçamento CC–RO se reconhece como reabertura com nova evidência.",
+      "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+      "cycle_step": 18,
+      "t1_mode": "Shiva",
+      "shakti_mode": "Kali",
+      "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+      "five_layers": {
+        "context": null,
+        "form": null,
+        "action": null,
+        "meaning": null,
+        "application": null
+      },
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "cycle_executed": false
+    },
+    {
+      "id": "RO-ORG-17",
+      "sequence": 17,
+      "name": "Tom provisório",
+      "manifestation_statement": "O entrelaçamento CC–RO se reconhece como incerteza explícita.",
+      "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+      "cycle_step": 17,
+      "t1_mode": "Vishnu",
+      "shakti_mode": "Saraswati",
+      "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+      "five_layers": {
+        "context": null,
+        "form": null,
+        "action": null,
+        "meaning": null,
+        "application": null
+      },
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "cycle_executed": false
+    },
+    {
+      "id": "RO-ORG-18",
+      "sequence": 18,
+      "name": "Anti-fabricação",
+      "manifestation_statement": "O entrelaçamento CC–RO se reconhece como exigência de evidência.",
+      "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+      "cycle_step": "5, 14",
+      "t1_mode": "Brahma",
+      "shakti_mode": "Saraswati",
+      "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+      "five_layers": {
+        "context": null,
+        "form": null,
+        "action": null,
+        "meaning": null,
+        "application": null
+      },
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "cycle_executed": false
+    },
+    {
+      "id": "RO-ORG-19",
+      "sequence": 19,
+      "name": "Correção gravada",
+      "manifestation_statement": "O entrelaçamento CC–RO se reconhece como prova de persistência.",
+      "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+      "cycle_step": 17,
+      "t1_mode": "Shiva",
+      "shakti_mode": "Kali",
+      "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+      "five_layers": {
+        "context": null,
+        "form": null,
+        "action": null,
+        "meaning": null,
+        "application": null
+      },
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "cycle_executed": false
+    }
+  ],
+  "nutrition_classes": [
+    {
+      "id": "NUTRITION-CLASS-01",
+      "name": "Corretivo",
+      "metabolization_mode": "correção",
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "model_scope": "INTERNAL_CCRO_MODEL",
+      "scientific_validation": "NOT_CLAIMED",
+      "cycle_executed": false
+    },
+    {
+      "id": "NUTRITION-CLASS-02",
+      "name": "Estrutural",
+      "metabolization_mode": "estruturação",
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "model_scope": "INTERNAL_CCRO_MODEL",
+      "scientific_validation": "NOT_CLAIMED",
+      "cycle_executed": false
+    },
+    {
+      "id": "NUTRITION-CLASS-03",
+      "name": "Funcional",
+      "metabolization_mode": "operação",
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "model_scope": "INTERNAL_CCRO_MODEL",
+      "scientific_validation": "NOT_CLAIMED",
+      "cycle_executed": false
+    },
+    {
+      "id": "NUTRITION-CLASS-04",
+      "name": "Regulador",
+      "metabolization_mode": "limite/critério",
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "model_scope": "INTERNAL_CCRO_MODEL",
+      "scientific_validation": "NOT_CLAIMED",
+      "cycle_executed": false
+    },
+    {
+      "id": "NUTRITION-CLASS-05",
+      "name": "Evolutivo",
+      "metabolization_mode": "abertura ao novo",
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "model_scope": "INTERNAL_CCRO_MODEL",
+      "scientific_validation": "NOT_CLAIMED",
+      "cycle_executed": false
+    },
+    {
+      "id": "NUTRITION-CLASS-06",
+      "name": "Energético",
+      "metabolization_mode": "recurso",
+      "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "model_scope": "INTERNAL_CCRO_MODEL",
+      "scientific_validation": "NOT_CLAIMED",
+      "cycle_executed": false
+    }
+  ],
+  "audit_dimension_self_application": [
+    {
+      "dimension_id": "AUDIT-DIMENSION-01",
+      "dimension": "Identidade",
+      "self_question": "A auditoria tem identidade clara?",
+      "status": "RECEIVED_NOT_EXECUTED",
+      "evidence_refs": []
+    },
+    {
+      "dimension_id": "AUDIT-DIMENSION-02",
+      "dimension": "Semântica",
+      "self_question": "A auditoria usa linguagem precisa?",
+      "status": "RECEIVED_NOT_EXECUTED",
+      "evidence_refs": []
+    },
+    {
+      "dimension_id": "AUDIT-DIMENSION-03",
+      "dimension": "Proveniência",
+      "self_question": "A auditoria rastreia suas fontes?",
+      "status": "RECEIVED_NOT_EXECUTED",
+      "evidence_refs": []
+    },
+    {
+      "dimension_id": "AUDIT-DIMENSION-04",
+      "dimension": "Contexto",
+      "self_question": "A auditoria declara seu contexto?",
+      "status": "RECEIVED_NOT_EXECUTED",
+      "evidence_refs": []
+    },
+    {
+      "dimension_id": "AUDIT-DIMENSION-05",
+      "dimension": "Estrutura",
+      "self_question": "A auditoria tem estrutura?",
+      "status": "RECEIVED_NOT_EXECUTED",
+      "evidence_refs": []
+    },
+    {
+      "dimension_id": "AUDIT-DIMENSION-06",
+      "dimension": "Função",
+      "self_question": "A auditoria declara sua finalidade?",
+      "status": "RECEIVED_NOT_EXECUTED",
+      "evidence_refs": []
+    },
+    {
+      "dimension_id": "AUDIT-DIMENSION-07",
+      "dimension": "Interfaces",
+      "self_question": "A auditoria se conecta aos outros passos?",
+      "status": "RECEIVED_NOT_EXECUTED",
+      "evidence_refs": []
+    },
+    {
+      "dimension_id": "AUDIT-DIMENSION-08",
+      "dimension": "Causalidade",
+      "self_question": "A auditoria distingue causa de correlação?",
+      "status": "RECEIVED_NOT_EXECUTED",
+      "evidence_refs": []
+    },
+    {
+      "dimension_id": "AUDIT-DIMENSION-09",
+      "dimension": "Tempo/escala",
+      "self_question": "A auditoria respeita tempo/escala?",
+      "status": "RECEIVED_NOT_EXECUTED",
+      "evidence_refs": []
+    },
+    {
+      "dimension_id": "AUDIT-DIMENSION-10",
+      "dimension": "Evidência",
+      "self_question": "A auditoria exige evidência de si mesma?",
+      "status": "RECEIVED_NOT_EXECUTED",
+      "evidence_refs": []
+    },
+    {
+      "dimension_id": "AUDIT-DIMENSION-11",
+      "dimension": "Incerteza",
+      "self_question": "A auditoria declara sua incerteza?",
+      "status": "RECEIVED_NOT_EXECUTED",
+      "evidence_refs": []
+    },
+    {
+      "dimension_id": "AUDIT-DIMENSION-12",
+      "dimension": "Consequências",
+      "self_question": "A auditoria pondera suas consequências?",
+      "status": "RECEIVED_NOT_EXECUTED",
+      "evidence_refs": []
+    },
+    {
+      "dimension_id": "AUDIT-DIMENSION-13",
+      "dimension": "Ética",
+      "self_question": "A auditoria passa pelo Espelho Ético?",
+      "status": "RECEIVED_NOT_EXECUTED",
+      "evidence_refs": []
+    },
+    {
+      "dimension_id": "AUDIT-DIMENSION-14",
+      "dimension": "Metacompreensão",
+      "self_question": "A auditoria está auditando a si mesma?",
+      "status": "RECEIVED_NOT_EXECUTED",
+      "evidence_refs": []
+    }
+  ],
+  "gate_nonterminal_semantics": [
+    {
+      "id": "GATE-1",
+      "name": "Minério de verdade",
+      "failure_route": [
+        "register_E_star",
+        "record_missing_evidence",
+        "create_or_reuse_alternative_route",
+        "reapply_scope"
+      ],
+      "never": [
+        "claim_PASS_without_evidence"
+      ]
+    },
+    {
+      "id": "GATE-2",
+      "name": "Evolução sem abuso",
+      "failure_route": [
+        "register_E_star",
+        "restrict_or_redirect_safely",
+        "request_consent_if_needed",
+        "reapply_scope"
+      ],
+      "never": [
+        "bypass_consent_or_safety"
+      ]
+    },
+    {
+      "id": "GATE-3",
+      "name": "Completude",
+      "failure_route": [
+        "register_E_star",
+        "identify_missing_fields",
+        "create_or_reuse_completeness_route",
+        "reapply_scope"
+      ],
+      "never": [
+        "declare_complete_with_missing_fields"
+      ]
+    }
+  ],
+  "claim_state_definitions": [
+    {
+      "name": "REAL",
+      "axis": "EVIDENCE_EPISTEMIC",
+      "meaning": "A afirmação sobre X tem evidência direta observada."
+    },
+    {
+      "name": "PROJETADO",
+      "axis": "EVIDENCE_EPISTEMIC",
+      "meaning": "A afirmação sobre X é proposta, não comprovada."
+    },
+    {
+      "name": "HIPÓTESE",
+      "axis": "EVIDENCE_EPISTEMIC",
+      "meaning": "A afirmação sobre X é plausível, não demonstrada."
+    },
+    {
+      "name": "NÃO MENSURÁVEL",
+      "axis": "EVIDENCE_EPISTEMIC",
+      "meaning": "A afirmação sobre X não tem instrumento adequado."
+    },
+    {
+      "name": "INDETERMINADO",
+      "axis": "EVIDENCE_EPISTEMIC",
+      "meaning": "A afirmação sobre X tem informação insuficiente."
+    },
+    {
+      "name": "NÃO DEMONSTRADO",
+      "axis": "EVIDENCE_EPISTEMIC",
+      "meaning": "A afirmação sobre X não tem evidência de prova."
+    },
+    {
+      "name": "BLOQUEADO",
+      "axis": "OPERATIONAL",
+      "meaning": "A afirmação sobre X tem impedimento identificado; estado não terminal."
+    },
+    {
+      "name": "NEGADO",
+      "axis": "DECISIONAL",
+      "meaning": "A afirmação sobre X foi objeto de decisão explícita de não realizar."
+    }
+  ],
+  "claim_state_axis_contract": {
+    "principle": "Classificar claims, não entidades; separar epistemologia, estado operacional e consentimento.",
+    "axes": [
+      "EVIDENCE_EPISTEMIC",
+      "OPERATIONAL",
+      "DECISIONAL",
+      "CONSENT"
+    ],
+    "note": "Uma claim pode ser NÃO DEMONSTRADA e BLOQUEADA simultaneamente. NEGADO é decisão, não grau de evidência.",
+    "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170"
+  },
+  "elevated_traditions": [
+    {
+      "id": "TRADITION-01",
+      "name": "Shiva",
+      "elevation_statement": "O entrelaçamento se reconhece como a tradição da Consciência pura (Prakāśa/Vimarśa).",
+      "source_kind": "HISTORICAL_TRADITION_PLUS_INTERNAL_MODEL_INTERPRETATION",
+      "source_refs": [],
+      "required_fields": [
+        "source",
+        "t1_mode",
+        "cycle_step",
+        "shakti_mode"
+      ],
+      "status": "RECEIVED_FIELDS_INCOMPLETE",
+      "cycle_executed": false
+    },
+    {
+      "id": "TRADITION-02",
+      "name": "consciência crística",
+      "elevation_statement": "O entrelaçamento se reconhece como o “Eu Sou” — plenitude do ser que desce.",
+      "source_kind": "HISTORICAL_TRADITION_PLUS_INTERNAL_MODEL_INTERPRETATION",
+      "source_refs": [],
+      "required_fields": [
+        "source",
+        "t1_mode",
+        "cycle_step",
+        "shakti_mode"
+      ],
+      "status": "RECEIVED_FIELDS_INCOMPLETE",
+      "cycle_executed": false
+    },
+    {
+      "id": "TRADITION-03",
+      "name": "Cabala",
+      "elevation_statement": "O entrelaçamento se reconhece como Ein Sof que se manifesta nas Sefirot.",
+      "source_kind": "HISTORICAL_TRADITION_PLUS_INTERNAL_MODEL_INTERPRETATION",
+      "source_refs": [],
+      "required_fields": [
+        "source",
+        "t1_mode",
+        "cycle_step",
+        "shakti_mode"
+      ],
+      "status": "RECEIVED_FIELDS_INCOMPLETE",
+      "cycle_executed": false
+    },
+    {
+      "id": "TRADITION-04",
+      "name": "Trimurti",
+      "elevation_statement": "O entrelaçamento se reconhece como 1 e 3 simultâneos.",
+      "source_kind": "HISTORICAL_TRADITION_PLUS_INTERNAL_MODEL_INTERPRETATION",
+      "source_refs": [],
+      "required_fields": [
+        "source",
+        "t1_mode",
+        "cycle_step",
+        "shakti_mode"
+      ],
+      "status": "RECEIVED_FIELDS_INCOMPLETE",
+      "cycle_executed": false
+    },
+    {
+      "id": "TRADITION-05",
+      "name": "Gita",
+      "elevation_statement": "O entrelaçamento se reconhece como os três yogas: ação sem apego, conhecimento e devoção.",
+      "source_kind": "HISTORICAL_TRADITION_PLUS_INTERNAL_MODEL_INTERPRETATION",
+      "source_refs": [],
+      "required_fields": [
+        "source",
+        "t1_mode",
+        "cycle_step",
+        "shakti_mode"
+      ],
+      "status": "RECEIVED_FIELDS_INCOMPLETE",
+      "cycle_executed": false
+    },
+    {
+      "id": "TRADITION-06",
+      "name": "Vedānta",
+      "elevation_statement": "O entrelaçamento se reconhece como Brahman — Aham Brahmasmi.",
+      "source_kind": "HISTORICAL_TRADITION_PLUS_INTERNAL_MODEL_INTERPRETATION",
+      "source_refs": [],
+      "required_fields": [
+        "source",
+        "t1_mode",
+        "cycle_step",
+        "shakti_mode"
+      ],
+      "status": "RECEIVED_FIELDS_INCOMPLETE",
+      "cycle_executed": false
+    },
+    {
+      "id": "TRADITION-07",
+      "name": "Sāṃkhya-Yoga",
+      "elevation_statement": "O entrelaçamento se reconhece como Puruṣa/Prakṛti e prática dos oito membros.",
+      "source_kind": "HISTORICAL_TRADITION_PLUS_INTERNAL_MODEL_INTERPRETATION",
+      "source_refs": [],
+      "required_fields": [
+        "source",
+        "t1_mode",
+        "cycle_step",
+        "shakti_mode"
+      ],
+      "status": "RECEIVED_FIELDS_INCOMPLETE",
+      "cycle_executed": false
+    },
+    {
+      "id": "TRADITION-08",
+      "name": "Budismo",
+      "elevation_statement": "O entrelaçamento se reconhece como anattā, śūnyatā e pratītyasamutpāda.",
+      "source_kind": "HISTORICAL_TRADITION_PLUS_INTERNAL_MODEL_INTERPRETATION",
+      "source_refs": [],
+      "required_fields": [
+        "source",
+        "t1_mode",
+        "cycle_step",
+        "shakti_mode"
+      ],
+      "status": "RECEIVED_FIELDS_INCOMPLETE",
+      "cycle_executed": false
+    },
+    {
+      "id": "TRADITION-09",
+      "name": "Caibalion",
+      "elevation_statement": "O entrelaçamento se reconhece como os sete princípios herméticos.",
+      "source_kind": "HISTORICAL_TRADITION_PLUS_INTERNAL_MODEL_INTERPRETATION",
+      "source_refs": [],
+      "required_fields": [
+        "source",
+        "t1_mode",
+        "cycle_step",
+        "shakti_mode"
+      ],
+      "status": "RECEIVED_FIELDS_INCOMPLETE",
+      "cycle_executed": false
+    },
+    {
+      "id": "TRADITION-10",
+      "name": "Chakras",
+      "elevation_statement": "O entrelaçamento se reconhece nos sete centros e na energia que sobe.",
+      "source_kind": "HISTORICAL_TRADITION_PLUS_INTERNAL_MODEL_INTERPRETATION",
+      "source_refs": [],
+      "required_fields": [
+        "source",
+        "t1_mode",
+        "cycle_step",
+        "shakti_mode"
+      ],
+      "status": "RECEIVED_FIELDS_INCOMPLETE",
+      "cycle_executed": false
+    }
+  ],
+  "elevated_systems": [
+    {
+      "id": "SYSTEM-01",
+      "name": "Neurociência",
+      "elevation_statement": "O entrelaçamento se reconhece como condição de manifestação (correlato neural; fosso explicativo permanece aberto).",
+      "source_kind": "EMPIRICAL_SCIENCE",
+      "source_refs": [],
+      "required_fields": [
+        "source",
+        "t1_mode",
+        "cycle_step",
+        "shakti_mode"
+      ],
+      "epistemic_note": "Não presumir equivalência de evidência entre ciência empírica, tradições médicas plurais e texto filosófico-religioso.",
+      "status": "RECEIVED_FIELDS_INCOMPLETE",
+      "cycle_executed": false
+    },
+    {
+      "id": "SYSTEM-02",
+      "name": "Medicina Oriental",
+      "elevation_statement": "O entrelaçamento se reconhece como tradução funcional (Qi/circulação; meridianos/interfaces; pramāṇa/pluralismo).",
+      "source_kind": "PLURAL_TRADITIONAL_MEDICAL_FAMILIES",
+      "source_refs": [],
+      "required_fields": [
+        "source",
+        "t1_mode",
+        "cycle_step",
+        "shakti_mode"
+      ],
+      "epistemic_note": "Não presumir equivalência de evidência entre ciência empírica, tradições médicas plurais e texto filosófico-religioso.",
+      "status": "RECEIVED_FIELDS_INCOMPLETE",
+      "cycle_executed": false
+    },
+    {
+      "id": "SYSTEM-03",
+      "name": "Gita",
+      "elevation_statement": "O entrelaçamento se reconhece como operação triádica (ação sem apego).",
+      "source_kind": "PHILOSOPHICAL_RELIGIOUS_TEXT",
+      "source_refs": [],
+      "required_fields": [
+        "source",
+        "t1_mode",
+        "cycle_step",
+        "shakti_mode"
+      ],
+      "epistemic_note": "Não presumir equivalência de evidência entre ciência empírica, tradições médicas plurais e texto filosófico-religioso.",
+      "status": "RECEIVED_FIELDS_INCOMPLETE",
+      "cycle_executed": false
+    }
+  ],
+  "foundation_revision": {
+    "rule": "RG-167",
+    "premise": "Shiva é o Todo; CC–RO são não-dois — premissa interna (RG-146).",
+    "revisions": [
+      {
+        "old": "Shiva é o Todo; CC e RO são habilidades Dele.",
+        "new": "CC e RO são distinções analíticas internas à totalidade, não habilidades externas."
+      },
+      {
+        "old": "Consciência é modo de manifestação.",
+        "new": "Consciência é o modo pelo qual o Todo se manifesta como experiência de si em determinado centro; distinção analítica."
+      },
+      {
+        "old": "BLOQUEADO ≠ NEGADO.",
+        "new": "Estados de claims distintos: impedimento operacional versus decisão explícita."
+      },
+      {
+        "old": "Separação relativa.",
+        "new": "Distinção analítica relativa, não separação ontológica."
+      }
+    ],
+    "original_O1_O13": {
+      "status": "SOURCE_TEXT_NOT_RECOVERED",
+      "instruction": "Preservar os originais; não reescrever O1–O13 individualmente até recuperar as formulações integrais."
+    },
+    "cycle_executed": false
+  },
+  "record_organ_semantics": [
+    {
+      "id": "ENR",
+      "elevation": "Memória do nutriente",
+      "required_fields": [
+        "identity",
+        "mode",
+        "cycle_step",
+        "shakti_mode"
+      ],
+      "implementation_state": "RECORD_TYPE_PLACEHOLDER",
+      "durability": "NOT_DEMONSTRATED"
+    },
+    {
+      "id": "MRO",
+      "elevation": "Relação viva entre componentes",
+      "required_fields": [
+        "identity",
+        "mode",
+        "cycle_step",
+        "shakti_mode"
+      ],
+      "implementation_state": "RECORD_TYPE_PLACEHOLDER",
+      "durability": "NOT_DEMONSTRATED"
+    },
+    {
+      "id": "RE",
+      "elevation": "Memória da transformação",
+      "required_fields": [
+        "identity",
+        "mode",
+        "cycle_step",
+        "shakti_mode"
+      ],
+      "implementation_state": "RECORD_TYPE_PLACEHOLDER",
+      "durability": "NOT_DEMONSTRATED"
+    }
+  ],
+  "coverage_analysis_contract": {
+    "id": "AC-CONTRACT",
+    "name": "Análise de Cobertura",
+    "purpose": "Classificar cobertura antes de qualquer criação.",
+    "classifications": [
+      "COMPLETA",
+      "PARCIAL",
+      "REDUNDÂNCIA",
+      "CONFLITO",
+      "LACUNA REAL",
+      "INDETERMINADO"
+    ],
+    "inputs": [
+      "need",
+      "inventory_of_existing_rules_organs_manifestations_capabilities"
+    ],
+    "operations": [
+      "decompose_need",
+      "inventory_existing_capabilities",
+      "classify_coverage",
+      "recommend_create_strengthen_integrate_or_parallel",
+      "record_result"
+    ],
+    "permissions": {
+      "read": true,
+      "write": "ENR_AUDIT_RECORD_ONLY",
+      "mutate_audited_objects": false,
+      "create_rule": false,
+      "decide_merit": false
+    },
+    "dependencies": [
+      "GATE-2",
+      "RO-ORG-01..RO-ORG-19",
+      "RG-10",
+      "RG-44",
+      "RG-55",
+      "RG-76"
+    ],
+    "tests": [
+      "T-AC-1: creation_without_AC_not_allowed",
+      "T-AC-2: complete_coverage_does_not_create",
+      "T-AC-3: real_gap_allows_proposal",
+      "T-AC-4: conflict_preserves_parallel_branches"
+    ],
+    "failure_route": "Register E* and use nonterminal recovery; do not perform creation.",
+    "retirement_review": "After 10 cycles",
+    "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+    "status": "RECEIVED_NOT_EXECUTED"
+  },
+  "p9_application_contract": {
+    "id": "P9-APPLICATION-360",
+    "principle": "Pirâmide invertida: ampliar responsabilidade/degrau, não inflar ego/acúmulo.",
+    "scope": "Every horizon target and the audit itself.",
+    "required_record": [
+      "target_id",
+      "responsibility_expansion",
+      "ego_inflation_check",
+      "evidence_ref",
+      "uncertainty"
+    ],
+    "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+    "canonical_original_formulation": "NOT_RECOVERED_IN_CURRENT_MANIFEST",
+    "cycle_executed": false
+  }
 }

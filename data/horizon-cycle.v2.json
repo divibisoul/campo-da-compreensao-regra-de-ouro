@@ -4,7 +4,7 @@
   "parent_horizon_id": "HORIZON-CCRO-2026-12-22-001",
   "parent_cycle_id": "CYC-07856d1e7c5d427995d1d19d505af855",
   "parent_reapplication_id": "REAPPLY-CYC-07856d1e7c5d427995d1d19d505af855",
-  "engine_version": "0.5.0",
+  "engine_version": "0.6.0",
   "state": "PERSISTED_QUEUE_PENDING_SEMANTIC_EXECUTION",
   "source_document": "SHIVA-SHAKTI-TRIMURTI-AVATARES-TRIDEVI-RECEBIDO-2026-12-22",
   "operating_contract": {

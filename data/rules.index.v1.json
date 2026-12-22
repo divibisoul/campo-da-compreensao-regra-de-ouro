@@ -1,6 +1,6 @@
 {
   "record_id": "RULE-CORPUS-2026-12-22-v3",
-  "source_state": "ADDITIVE_AUDIT_RECORDED_CC_RO_REAPPLICATION_PENDING",
+  "source_state": "NINE_REPOSITORIES_INVENTORIED; SOUL_FEDERATION_AUDIT_PARTIAL; CC_RO_REAPPLICATION_PENDING",
   "reported_count_latest": 171,
   "computed_count": 161,
   "computed_range": "RG-00..RG-170 (171 posições inclusivas; 161 registros RG presentes; 10 lacunas: RG-135..RG-138 e RG-153..RG-158)",
@@ -1704,7 +1704,7 @@
     "RG-137",
     "RG-138"
   ],
-  "current_horizon_id": "HORIZON-CCRO-2026-12-22-003",
+  "current_horizon_id": "HORIZON-CCRO-2026-12-22-004",
   "current_horizon_state": "PERSISTED_QUEUE_PENDING_SEMANTIC_EXECUTION",
   "feedback_error_events": [
     {
@@ -2261,6 +2261,21 @@
       ],
       "cycle_executed": false,
       "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E107",
+      "source_identifier": "E107",
+      "title": "Mudanças de staging/publicação N07 existem em PR, não na main",
+      "detail": "O snapshot main c4582f mantém workflows manuais sem o confirm_publish e smoke guard do candidato; PR #166 contém as mudanças, mas permanece aberto e não mesclado. Não atribuir estado do candidato à main.",
+      "source": "SOURCE-SOUL-N07",
+      "epistemic_state": "REPOSITORY_MAIN_VS_CANDIDATE_COMPARISON",
+      "related_rules": [
+        "RG-69",
+        "RG-139",
+        "RG-144"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
     }
   ],
   "open_conflict_targets": [
@@ -2670,6 +2685,271 @@
         "CI e proveniência da federação"
       ],
       "limitations": "Auditoria de caminhos e arquivos identificados, não substitui execução de todos os testes ou auditoria integral de todos os submódulos/branches. Achados devem ser reensaiados após correção."
+    },
+    {
+      "id": "SOURCE-SOUL-CCRO",
+      "title": "Campo da Compreensão e Regra de Ouro — repositório auditor",
+      "author": "DiviBiSoul repository snapshot",
+      "year": 2026,
+      "source_type": "repository_code_snapshot",
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro",
+      "repository_full_name": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "default_branch": "main",
+      "commit_sha": "a7d59b549a706e859b3aa666a0bd3099d9211064",
+      "file_refs": [
+        {
+          "path": "data/rules.index.v1.json",
+          "blob_sha": "047357b4c76403ce46b98947df4b59294c4e841f"
+        },
+        {
+          "path": "data/manifestations.v1.json",
+          "blob_sha": "f1a030e3844c57e0007e3e665658920a5e4de1f7"
+        }
+      ],
+      "claims": [
+        "Governança CC–RO e auditoria recursiva do sistema SOUL",
+        "Engine v0.7.0, Tocha v5 e horizonte v3 no snapshot da branch"
+      ],
+      "limitations": "PR #4 draft; branch não incorporada à main; CI PASS comprovado somente em HEAD anterior b1d09525."
+    },
+    {
+      "id": "SOURCE-SOUL-N01",
+      "title": "SOUL N01 — aeternum-core-29",
+      "author": "DiviBiSoul repository snapshot",
+      "year": 2026,
+      "source_type": "repository_code_snapshot",
+      "url": "https://github.com/divibisoul/aeternum-core-29",
+      "repository_full_name": "divibisoul/aeternum-core-29",
+      "default_branch": "main",
+      "commit_sha": "da36c41e080c7662b9c2db903c26795053df20eb",
+      "file_refs": [
+        {
+          "path": "src/core/hortaCore.ts",
+          "blob_sha": "eb52dfedf5e6e851f17d136efdbd47a001ed5024"
+        },
+        {
+          "path": "src/core/rgo/RgoHortaCore.ts",
+          "blob_sha": "d226919b2bc5048f093e6adb5043b1bf27011d8e"
+        },
+        {
+          "path": "src/core/mesh/SoulMeshRuntime.ts",
+          "blob_sha": "d05953cff468c30185682d734abb20aa178dea4f"
+        }
+      ],
+      "claims": [
+        "N01 anuncia e atende mesh.health",
+        "RgoHortaCore grava estágios no hortaCore"
+      ],
+      "limitations": "hortaCore.ts declara explicitamente memória em processo, não persistência em disco; recuperação após reinício não demonstrada."
+    },
+    {
+      "id": "SOURCE-SOUL-N02",
+      "title": "SOUL N02 — Eternium-",
+      "author": "DiviBiSoul repository snapshot",
+      "year": 2026,
+      "source_type": "repository_code_snapshot",
+      "url": "https://github.com/divibisoul/Eternium-",
+      "repository_full_name": "divibisoul/Eternium-",
+      "default_branch": "main",
+      "commit_sha": "1fec2ee2682fa962afb746d0cdc8fbcf398abf35",
+      "file_refs": [
+        {
+          "path": "api/soul-mesh.ts",
+          "blob_sha": "92fa28ee0f94c7910252fb8d1faca38a0d498e52"
+        }
+      ],
+      "claims": [
+        "Rota API contém tratamento mesh.health",
+        "Rota implementa verificação HMAC"
+      ],
+      "limitations": "Snapshot de um arquivo principal; não equivale a auditoria de todos os módulos N02 nem prova de staging."
+    },
+    {
+      "id": "SOURCE-SOUL-N03",
+      "title": "SOUL N03 — nexus-aeternum-fusion",
+      "author": "DiviBiSoul repository snapshot",
+      "year": 2026,
+      "source_type": "repository_code_snapshot",
+      "url": "https://github.com/divibisoul/nexus-aeternum-fusion",
+      "repository_full_name": "divibisoul/nexus-aeternum-fusion",
+      "default_branch": "main",
+      "commit_sha": "3325cfa8960f4624a5e00d691edb6e0e92f4b3ef",
+      "file_refs": [
+        {
+          "path": "src/mesh/N03ResidentAgent.ts",
+          "blob_sha": "6fb0bc7178839512ec7b995e27394803c9b692cc"
+        },
+        {
+          "path": "src/mesh/N03MeshRuntime.ts",
+          "blob_sha": "41ebb400fb784284713231337c77c12be5a6d098"
+        },
+        {
+          "path": "src/soul-mesh/registerSoulMeshHealth.ts",
+          "blob_sha": "a0bb8e42342a0ddd0df64a5154a40651f3d87fc7"
+        }
+      ],
+      "claims": [
+        "Resident anuncia mesh.health",
+        "Runtime principal não registra mesh.health no caminho inspecionado",
+        "Helper separado registra soul.mesh.health, nome diferente"
+      ],
+      "limitations": "Não foi demonstrado que o helper separado esteja conectado ao router/runtime ativo."
+    },
+    {
+      "id": "SOURCE-SOUL-N04",
+      "title": "SOUL N04 — nextjs-ai-chatbots",
+      "author": "DiviBiSoul repository snapshot",
+      "year": 2026,
+      "source_type": "repository_code_snapshot",
+      "url": "https://github.com/divibisoul/nextjs-ai-chatbots",
+      "repository_full_name": "divibisoul/nextjs-ai-chatbots",
+      "default_branch": "main",
+      "commit_sha": "34bf30c707d7e384fe4bfd4efc60533cadb0a007",
+      "file_refs": [
+        {
+          "path": "app/api/soul-mesh/route.ts",
+          "blob_sha": "9b3a07595f7eabc326ec1a353c193d52c1d9c669"
+        }
+      ],
+      "claims": [
+        "Rota API contém tratamento mesh.health",
+        "Rota importa verificadores/assinatura Soul Mesh"
+      ],
+      "limitations": "Snapshot da rota principal; testes de integração/staging precisam ser consultados separadamente."
+    },
+    {
+      "id": "SOURCE-SOUL-N05",
+      "title": "SOUL N05 — nextjs-ai-chatbot",
+      "author": "DiviBiSoul repository snapshot",
+      "year": 2026,
+      "source_type": "repository_code_snapshot",
+      "url": "https://github.com/divibisoul/nextjs-ai-chatbot",
+      "repository_full_name": "divibisoul/nextjs-ai-chatbot",
+      "default_branch": "main",
+      "commit_sha": "b631a010f70663958b93fd9bb265f53493e7f971",
+      "file_refs": [
+        {
+          "path": "lib/soul-mesh/N05ResidentAgent.ts",
+          "blob_sha": "932c98f32a3cae49615c2cf7a8afadecb3eb0bf2"
+        },
+        {
+          "path": "app/api/soul-mesh/route.ts",
+          "blob_sha": "efe68d3ac6fe3ed5e5d9627461586930f6837460"
+        },
+        {
+          "path": "src/mesh/N05Capabilities.ts",
+          "blob_sha": "a0dce4b4b8b8fa1cfb9c79b3bc359a22c24b6e0c"
+        }
+      ],
+      "claims": [
+        "Resident anuncia mesh.health",
+        "Rota principal inspecionada não trata mesh.health",
+        "Rota possui pré-checagem Bearer e verificação HMAC"
+      ],
+      "limitations": "O requisito de autenticação dupla depende da configuração SOUL_MESH_TOKEN; deve ser explicitado no contrato e testado."
+    },
+    {
+      "id": "SOURCE-SOUL-N06",
+      "title": "SOUL N06 — nextjs-ai-chatbot-2000",
+      "author": "DiviBiSoul repository snapshot",
+      "year": 2026,
+      "source_type": "repository_code_snapshot",
+      "url": "https://github.com/divibisoul/nextjs-ai-chatbot-2000",
+      "repository_full_name": "divibisoul/nextjs-ai-chatbot-2000",
+      "default_branch": "main",
+      "commit_sha": "8ea114ba19607347b12c7aa2adf8e1c51c8d79d2",
+      "file_refs": [
+        {
+          "path": "lib/soul-mesh/N06ResidentAgent.ts",
+          "blob_sha": "57600ed9007cf2666ef68f738f5a58c3791889cc"
+        },
+        {
+          "path": "app/api/soul-mesh/route.ts",
+          "blob_sha": "b39cdc9c955c6af19e00dcd0dbbe7bb9e294e267"
+        },
+        {
+          "path": "lib/soul-mesh/N06PeerMeshBridge.ts",
+          "blob_sha": "83d77ef30754bd5a4bcf82ab0ccb4dcc2c6c025f"
+        }
+      ],
+      "claims": [
+        "Resident anuncia mesh.health",
+        "Rota inbound inspecionada não trata mesh.health",
+        "Bridge health retorna healthy=true após resposta de request sem validar conteúdo semântico"
+      ],
+      "limitations": "A disponibilidade de outros handlers pode existir em caminhos não inspecionados; o contrato de saúde atual é insuficiente no caminho consultado."
+    },
+    {
+      "id": "SOURCE-SOUL-N07",
+      "title": "SOUL N07 — Orquestrador-",
+      "author": "DiviBiSoul repository snapshot",
+      "year": 2026,
+      "source_type": "repository_code_snapshot",
+      "url": "https://github.com/divibisoul/Orquestrador-",
+      "repository_full_name": "divibisoul/Orquestrador-",
+      "default_branch": "main",
+      "commit_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d",
+      "file_refs": [
+        {
+          "path": "mesh/http.go",
+          "blob_sha": "182259b1ad099ee64123cfc2aaf2561c4a70271d"
+        },
+        {
+          "path": "orchestrator/topology.go",
+          "blob_sha": "8fdae4ff06aa9d55068432ff7a62a23901176a40"
+        },
+        {
+          "path": "scripts/soul-mesh-integrity-check.go",
+          "blob_sha": "9fc73ab85f531630f2f1a8a905c8e62d77fa5d7f"
+        },
+        {
+          "path": "rgo/trinity_operation.go",
+          "blob_sha": "064d27b527bb0eb757e552c6df762bf78d27de96"
+        },
+        {
+          "path": ".github/workflows/n07-e2e-commissioning.yml",
+          "blob_sha": "8cb3a9b68598a4f2f44c48e8b0df7b6510c9903f"
+        },
+        {
+          "path": ".github/workflows/n07-container-publish.yml",
+          "blob_sha": "de1f7b8c1bc72aa81c4e0c97b2ac7d30976fb73b"
+        }
+      ],
+      "claims": [
+        "Topologia registra operações mesh.health",
+        "Script de integridade consulta mesh.health em N01..N06",
+        "RegisterTrinityOperation exige HortaStageSink não nulo"
+      ],
+      "limitations": "Main é snapshot c4582f; PR #166 contém mudanças de staging/publicação ainda não mescladas. mesh/http.go não contém handler literal mesh.health.",
+      "candidate_pr": {
+        "number": 166,
+        "branch": "fix/n07-versioned-local-capability-routing-2026-12-22",
+        "head_sha": "a130b487b73ca42da2e3a03579edaabac4eceaaf",
+        "state": "OPEN_NOT_MERGED",
+        "url": "https://github.com/divibisoul/Orquestrador-/pull/166"
+      }
+    },
+    {
+      "id": "SOURCE-SOUL-SARA",
+      "title": "SOUL SARA — repositório transversal",
+      "author": "DiviBiSoul repository snapshot",
+      "year": 2026,
+      "source_type": "repository_code_snapshot",
+      "url": "https://github.com/divibisoul/SARA",
+      "repository_full_name": "divibisoul/SARA",
+      "default_branch": "main",
+      "commit_sha": "bad23bf1a3d7585d91573a584454f1683e5d2cfe",
+      "file_refs": [
+        {
+          "path": "src/sara/rgo/engine.py",
+          "blob_sha": "1c5e5abf0b61b9bb1bbc8b18b9edbcb8c05a352b"
+        }
+      ],
+      "claims": [
+        "RGOEngine mantém records, chain e counters em estruturas de memória",
+        "state() valida a cadeia hash em memória"
+      ],
+      "limitations": "O arquivo inspecionado não apresenta persistência durável própria; SARA é transversal, não N08."
     }
   ],
   "identifier_conflicts": [
@@ -2692,7 +2972,7 @@
       "resolution": "Dois eventos distintos com o mesmo identificador declarado por fontes diferentes; nomes internos distintos e source_identifier preservado."
     }
   ],
-  "latest_source_id": "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
+  "latest_source_id": "SOURCE-SOUL-CCRO",
   "additional_horizon_targets": [
     {
       "id": "TRIDEVI-CLASSICAL-TRIAD",
@@ -2883,6 +3163,56 @@
       "id": "FOUNDATION-O1-O13",
       "target_type": "foundation_revision",
       "label": "Fundação O1–O13: recuperação e revisão com RG-98"
+    },
+    {
+      "id": "SOUL-REPO-CCRO",
+      "target_type": "soul_repository",
+      "label": "Repositório CC–RO — governança/auditoria"
+    },
+    {
+      "id": "SOUL-REPO-N01",
+      "target_type": "soul_repository",
+      "label": "N01 — aeternum-core-29"
+    },
+    {
+      "id": "SOUL-REPO-N02",
+      "target_type": "soul_repository",
+      "label": "N02 — Eternium-"
+    },
+    {
+      "id": "SOUL-REPO-N03",
+      "target_type": "soul_repository",
+      "label": "N03 — nexus-aeternum-fusion"
+    },
+    {
+      "id": "SOUL-REPO-N04",
+      "target_type": "soul_repository",
+      "label": "N04 — nextjs-ai-chatbots"
+    },
+    {
+      "id": "SOUL-REPO-N05",
+      "target_type": "soul_repository",
+      "label": "N05 — nextjs-ai-chatbot"
+    },
+    {
+      "id": "SOUL-REPO-N06",
+      "target_type": "soul_repository",
+      "label": "N06 — nextjs-ai-chatbot-2000"
+    },
+    {
+      "id": "SOUL-REPO-N07",
+      "target_type": "soul_repository",
+      "label": "N07 — Orquestrador-"
+    },
+    {
+      "id": "SOUL-REPO-SARA",
+      "target_type": "soul_repository",
+      "label": "SARA — transversal, não N08"
+    },
+    {
+      "id": "SOUL-MESH-CONTRACT-1.1.0",
+      "target_type": "soul_mesh_contract",
+      "label": "Contrato compartilhado soul-mesh/1 — 1.1.0"
     }
   ]
 }

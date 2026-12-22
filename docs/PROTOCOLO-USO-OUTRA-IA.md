@@ -18,7 +18,7 @@ Nenhuma regra recebida se torna operacional apenas por ser escrita. Usar os esta
 
 ## 2. Abrir a Tocha sem criar uma segunda memória
 
-O repositório atual mantém a Tocha em `data/tocha.v4.json`; versões futuras devem avançar por sucessão versionada, preservando a anterior. O caminho legado `data/tocha.v1.json` existe, e o CLI do motor v0.6.0 ainda o usa como padrão. Até que o padrão seja corrigido e validado, executar o motor com caminho explícito para a versão atual da Tocha.
+O repositório atual mantém a Tocha em `data/tocha.v5.json`; versões futuras devem avançar por sucessão versionada, preservando a anterior. O caminho legado `data/tocha.v1.json` existe, e o CLI do motor v0.7.0 ainda o usa como padrão. Até que o padrão seja corrigido e validado, executar o motor com caminho explícito para a versão atual da Tocha.
 
 Não criar `records/TOCHA.json` em paralelo. A Tocha canônica deve ter:
 - versão e Tocha-pai;
@@ -154,11 +154,11 @@ A IA não deve parar apenas porque encontrou uma lacuna: registra E*, avalia cob
 ## 12. Estado atual conhecido do repositório
 
 No baseline auditado:
-- Tocha v4 declara 149 registros de regras e horizonte de 364 alvos.
+- Tocha v4 declara 149 registros de regras e horizonte de 427 alvos.
 - A fila contém 19 regras alternativas e 38 categorias.
 - O ciclo semântico global permanece não executado.
 - Os três critérios de portão, as nove fases SDTAN e as definições operacionais completas das dimensões ainda têm lacunas registradas.
-- O CLI de engine v0.6.0 usa Tocha v1 como default, apesar de existir Tocha v4.
+- O CLI de engine v0.7.0 usa Tocha v1 como default, apesar de existir Tocha v4.
 - O PR de federação SOUL tem manifesto e CI próprios, mas a CI validada não corresponde ao HEAD atual do PR.
 
 Este protocolo é uma especificação de uso; a existência deste documento não prova que o motor executa autonomamente todas as etapas.

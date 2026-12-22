@@ -3,7 +3,7 @@
   "audit_id": "SOUL-FEDERATION-AUDIT-2026-12-22",
   "source_repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
   "governance_branch": "audit/rg159-170-soul-360-2026-12-22",
-  "governance_branch_snapshot": "29bdc8cb231d7c25bef60c3adfe4fc9e09c0c76f",
+  "governance_branch_snapshot": "02d6669905dcea08bf8e4dfb36ece883788d5c65",
   "governance_pr": {
     "number": 4,
     "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/pull/4",
@@ -15,7 +15,7 @@
     "epistemic_scope": "PREMISSA_INTERNA_DO_MODELO_NAO_CONCLUSAO_CIENTIFICA"
   },
   "federation": {
-    "repository_count": 9,
+    "repository_count": 10,
     "repositories": [
       {
         "id": "SOUL-REPO-CCRO",
@@ -89,12 +89,21 @@
         "source_id": "SOURCE-SOUL-SARA",
         "repo": "divibisoul/SARA",
         "commit": "bad23bf1a3d7585d91573a584454f1683e5d2cfe"
+      },
+      {
+        "id": "SOUL-REPO-JEV",
+        "role": "REJECTED_NINTH_NUCLEUS_INVENTORY_ONLY",
+        "source_id": "SOURCE-SOUL-JEV",
+        "repo": "divibisoul/jev-api",
+        "commit": "0143980833a4351f9e73d7141555b62ed1e798e0",
+        "state": "EXCLUDED_FROM_ACTIVE_FEDERATION_NOT_OMITTED_FROM_INVENTORY"
       }
     ],
-    "source_count": 9,
+    "source_count": 10,
     "nucleus_count": 7,
     "transversal_count": 1,
-    "governance_repository_count": 1
+    "governance_repository_count": 1,
+    "excluded_repository_count": 1
   },
   "mesh_contract": {
     "protocol": "soul-mesh/1",
@@ -281,24 +290,42 @@
         "RG-139",
         "RG-144"
       ]
+    },
+    {
+      "id": "E108",
+      "summary": "Incoming E99 for missing 3D/temporal definition collides with existing repository E99 for N03/N04/N06 source coverage gap.",
+      "source_identifier": "E99",
+      "resolution": "Both claims preserved; collision tracked as E108; no overwrite."
+    },
+    {
+      "id": "E109",
+      "summary": "Incoming E100 for missing consolidated synthesis collides with existing repository E100 for mesh.health handler mismatch.",
+      "source_identifier": "E100",
+      "resolution": "Both claims preserved; collision tracked as E109; no overwrite."
+    },
+    {
+      "id": "E110",
+      "summary": "The GitHub organization exposes jev-api as a tenth repository, but the federated audit listed nine.",
+      "source_identifier": "SOURCE-SOUL-JEV",
+      "resolution": "Add JEV to the ten-repository audit inventory only; do not add it to the seven active nuclei or six Mesh peers."
     }
   ],
   "execution_state": {
-    "source_registry_records": 24,
-    "repository_targets": 9,
+    "source_registry_records": 26,
+    "repository_targets": 10,
     "shared_mesh_contract_target": 1,
     "global_cc_ro_cycle_executed": false,
     "global_leveling_360": "NOT_VERIFIED",
     "semantic_cc_ro_reapplication": "PENDING",
     "no_merge_or_deploy": true,
-    "horizon_id": "HORIZON-CCRO-2026-12-22-004",
-    "horizon_target_count": 447,
+    "horizon_id": "HORIZON-CCRO-2026-12-22-005",
+    "horizon_target_count": 460,
     "horizon_category_count": 44,
-    "current_branch_ci": "NOT_RUN_FOR_CURRENT_HEAD",
+    "current_branch_ci": "PENDING_AFTER_V5_DATA_AND_MANUAL_UPDATES",
     "previous_ci": {
-      "run_id": 51195292552,
-      "head_sha": "b1d09525c2c0b0d82fc2f929786b64a79e6dcd5d",
-      "target_count": 427,
+      "run_id": 51197237585,
+      "head_sha": "f2cb4dc4129fa66d9266e7255eb0cf8ffc16778d",
+      "target_count": 447,
       "semantic_execution": false
     }
   },
@@ -307,6 +334,8 @@
     "N05 Bearer/HMAC ordering requires a dedicated integration test with SOUL_MESH_TOKEN both set and unset.",
     "N03 helper wiring and N03/N05/N06 mesh.health handlers need runtime tests after repair.",
     "N01 and SARA durability need a process-restart/recovery test against durable storage.",
-    "N07 candidate PR #166 is not main; no staging or production publish was executed."
+    "N07 candidate PR #166 is not main; no staging or production publish was executed.",
+    "JEV is counted as an existing repository for audit completeness but remains excluded from active nucleus/peer topology.",
+    "Incoming source identifiers E99/E100 collide with prior repository findings; the source identifiers are preserved and the new collision findings are E108/E109."
   ]
 }

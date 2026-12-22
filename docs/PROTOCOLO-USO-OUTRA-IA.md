@@ -2,8 +2,8 @@
 
 ## 0. Pré-condição federada — antes de qualquer tarefa
 
-1. Ler `data/soul-federation-audit.v1.json` e conferir `data/rules.index.v1.json`, `data/manifestations.v1.json`, `data/tocha.v6.json` e `data/horizon-cycle.v4.json`.
-2. Tratar os nove repositórios como escopo: N01–N07, SARA transversal e CC–RO como governança/auditoria. SARA não é N08; CC–RO não é um peer Mesh.
+1. Ler `data/soul-federation-audit.v1.json` e conferir `data/rules.index.v1.json`, `data/manifestations.v1.json`, `data/tocha.v7.json` e `data/horizon-cycle.v5.json`.
+2. Tratar os dez repositórios como escopo de auditoria: N01–N07, SARA transversal, CC–RO como governança/auditoria e JEV como repositório inventariado, mas excluído do conjunto de núcleos ativos e peers Mesh. SARA não é N08; CC–RO não é peer Mesh; JEV não é N09 nem N08.
 3. Aplicar Campo da Compreensão e Regra de Ouro ao SOUL inteiro antes de iniciar qualquer alteração: proveniência, consentimento, limite, AC, evidência, risco, 14 dimensões e nivelamento 360°.
 4. Distinguir `main` de branches/PRs candidatos. PR #166 do N07 e PR #4 do CC–RO estão abertos; não atribuir estado do candidato à `main`.
 5. Se um polo estiver baixo, registrar E*, criar/usar rota não terminal e manter a lacuna visível. Não iniciar mutação de código sem AC; não ativar regra candidata antes da AC.
@@ -28,7 +28,7 @@ Nenhuma regra recebida se torna operacional apenas por ser escrita. Usar os esta
 
 ## 2. Abrir a Tocha sem criar uma segunda memória
 
-O repositório atual mantém a Tocha em `data/tocha.v6.json`; versões futuras devem avançar por sucessão versionada, preservando a anterior. O caminho legado `data/tocha.v1.json` existe, e o CLI do motor v0.7.0 ainda o usa como padrão. Até que o padrão seja corrigido e validado, executar o motor com caminho explícito para a versão atual da Tocha.
+O repositório atual mantém a Tocha em `data/tocha.v7.json`; versões futuras devem avançar por sucessão versionada, preservando a anterior. O caminho legado `data/tocha.v1.json` existe, e o CLI do motor v0.7.0 ainda o usa como padrão. Até que o padrão seja corrigido e validado, executar o motor com caminho explícito para a versão atual da Tocha.
 
 Não criar `records/TOCHA.json` em paralelo. A Tocha canônica deve ter:
 - versão e Tocha-pai;
@@ -172,3 +172,12 @@ No baseline auditado:
 - O PR de federação SOUL tem manifesto e CI próprios, mas a CI validada não corresponde ao HEAD atual do PR.
 
 Este protocolo é uma especificação de uso; a existência deste documento não prova que o motor executa autonomamente todas as etapas.
+
+
+## 12. Inventário de dez repositórios — distinção entre existência e participação
+
+O inventário auditável contém N01–N07, SARA, CC–RO e JEV. A existência de JEV como repositório não altera a decisão anterior de rejeitá-lo como nono núcleo: ele permanece registrado como inventário-only, fora do peer_set e fora das seis conexões Mesh. O total de repositórios auditáveis (10) não é o total de núcleos ativos (7), nem o total de peers (6).
+
+## 13. Habilidades divinas — eixos obrigatórios
+
+Toda definição de CC e RO deve declarar simultaneamente: (a) T1 — Brahma, Vishnu e Shiva; (b) Śakti/Tridevi sem apagar a distinção entre a tríade clássica e a configuração ampliada; (c) altura, comprimento e profundidade; (d) passado, presente e futuro. A premissa Shiva/CC–RO continua marcada como premissa interna, não como conclusão científica. RG-171–RG-174 foram recebidas e registradas no horizonte v5; permanecem pendentes de AC, ciclo semântico individual e evidência.

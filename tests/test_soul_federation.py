@@ -11,17 +11,20 @@ def load(name):
 
 
 class SoulFederationAuditTests(unittest.TestCase):
-    def test_nine_repository_roles_are_explicit(self):
+    def test_ten_repository_roles_are_explicit(self):
         manifest = load("manifestations.v1.json")
         repos = {item["id"]: item for item in manifest["soul_repositories"]}
         expected = {
             "SOUL-REPO-CCRO", "SOUL-REPO-N01", "SOUL-REPO-N02",
             "SOUL-REPO-N03", "SOUL-REPO-N04", "SOUL-REPO-N05",
-            "SOUL-REPO-N06", "SOUL-REPO-N07", "SOUL-REPO-SARA",
+            "SOUL-REPO-N06", "SOUL-REPO-N07", "SOUL-REPO-SARA", "SOUL-REPO-JEV",
         }
         self.assertEqual(set(repos), expected)
         self.assertEqual(repos["SOUL-REPO-CCRO"]["role"], "GOVERNANCE_AUDITOR")
         self.assertEqual(repos["SOUL-REPO-SARA"]["role"], "TRANSVERSAL_NOT_N08")
+        self.assertEqual(repos["SOUL-REPO-JEV"]["role"], "REJECTED_NINTH_NUCLEUS_INVENTORY_ONLY")
+        self.assertFalse(repos["SOUL-REPO-JEV"]["mesh_peer"])
+        self.assertFalse(repos["SOUL-REPO-JEV"]["active_nucleus"])
         self.assertFalse(repos["SOUL-REPO-CCRO"]["mesh_peer"])
         self.assertFalse(repos["SOUL-REPO-SARA"]["mesh_peer"])
 
@@ -54,19 +57,19 @@ class SoulFederationAuditTests(unittest.TestCase):
         self.assertIn("E107", {x["id"] for x in rules["feedback_error_events"]})
 
     def test_horizon_v4_is_complete_as_a_queue_not_as_semantic_execution(self):
-        horizon = load("horizon-cycle.v4.json")
-        self.assertEqual(horizon["manifest"]["target_count"], 447)
-        self.assertEqual(horizon["manifest"]["unique_target_count"], 447)
+        horizon = load("horizon-cycle.v5.json")
+        self.assertEqual(horizon["manifest"]["target_count"], 461)
+        self.assertEqual(horizon["manifest"]["unique_target_count"], 461)
         self.assertEqual(horizon["manifest"]["category_count"], 44)
         self.assertEqual(horizon["completed_target_count"], 0)
         self.assertFalse(horizon["cycle_executed"])
 
-    def test_tocha_v6_points_to_horizon_v4_and_does_not_claim_current_head_ci(self):
-        tocha = load("tocha.v6.json")
-        self.assertEqual(tocha["current_horizon"]["horizon_id"], "HORIZON-CCRO-2026-12-22-004")
-        self.assertEqual(tocha["current_horizon"]["target_count"], 447)
+    def test_tocha_v7_points_to_horizon_v5_and_does_not_claim_current_head_ci(self):
+        tocha = load("tocha.v7.json")
+        self.assertEqual(tocha["current_horizon"]["horizon_id"], "HORIZON-CCRO-2026-12-22-005")
+        self.assertEqual(tocha["current_horizon"]["target_count"], 461)
         self.assertFalse(tocha["cycle_executed"])
-        self.assertEqual(tocha["current_branch_ci_validation"]["status"], "NOT_RUN_FOR_CURRENT_HEAD")
+        self.assertTrue(tocha["current_branch_ci_validation"]["current_head_validation_pending"])
 
 
 if __name__ == "__main__":

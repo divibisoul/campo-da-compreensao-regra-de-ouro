@@ -1,4 +1,4 @@
-"""CC–RO Cycle Engine v0.2 — nonterminal transmutation and global reapplication queue.
+"""CC–RO Cycle Engine v0.5.0 — CC–RO integrated horizon and nonterminal reapplication queue.
 
 A detected blocker is a finding. It must create an alternative recovery route,
 be self-applied, and enqueue a full-scope reapplication job. It is never stored
@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-ENGINE_VERSION = "0.4.0"
+ENGINE_VERSION = "0.5.0"
 NONTERMINAL_RECOVERY = "TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE"
 
 def now() -> str:
@@ -98,7 +98,8 @@ def audit_inventory(tocha: dict[str, Any], rules_doc: dict[str, Any]) -> dict[st
     legacy = tocha.get("asserted_by_source", {})
     if legacy.get("rg_total") is not None and legacy.get("rg_total") != len(ids):
         issues.append({"id":"COUNT-005","status":"REAL","declared":legacy.get("rg_total"),"computed":len(ids)})
-    return {"rg_total":len(ids),"missing_canonical_formulations":missing_canonical,
+    return {"rg_total":len(ids),"unregistered_rule_references":rules_doc.get("unregistered_references",[]),
+            "missing_canonical_formulations":missing_canonical,
             "alternative_paths_active":[r["id"] for r in rules if r.get("status")=="ALTERNATIVE_PATH_ACTIVE"],
             "all_rule_ids_unique":True,"cycle_executions_confirmed":sum(1 for r in rules if r.get("cycle_executed") is True),
             "issues":issues}
@@ -120,6 +121,11 @@ def build_global_reapplication_targets(rules_doc: dict[str, Any], manifestations
         add("TRIMURTI-"+deity.upper(),"deity",deity)
     for rule in rules_doc.get("rules", []):
         add(rule["id"],"rule",rule.get("summary") or "Formulação original ausente; rota alternativa ativa")
+    for reference_id in rules_doc.get("unregistered_references", []):
+        add(reference_id,"rule_reference_gap",
+            f"{reference_id}: citado em material posterior, mas sem registro/formulação recuperados")
+    add("CCRO-HORIZON-360","integrated_horizon",
+        "Horizon integral: CC e RO em operação inseparável; todo o sistema é reavaliado no novo degrau")
     for i in range(1,17): add(f"P{i}","principle",f"Princípio P{i}")
     for i,label in enumerate(["Contexto","Forma","Ação","Significado","Aplicação"],1): add(f"P1-LAYER-{i}","p1_layer",label)
     for mode in ["Brahma","Vishnu","Shiva"]: add(f"T1-{mode.upper()}","t1_mode",mode)

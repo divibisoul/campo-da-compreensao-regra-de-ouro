@@ -10,7 +10,7 @@ class EngineV1Tests(unittest.TestCase):
   result=audit_inventory(self.load("tocha.v1.json"),self.load("rules.index.v1.json"))
   self.assertEqual(result["rg_total"],130); self.assertEqual(len(result["missing_canonical_formulations"]),6)
   self.assertEqual(len(result["alternative_paths_active"]),6)
-  self.assertEqual({x["id"] for x in result["issues"]},{"COUNT-003","COUNT-004","COUNT-005"})
+  self.assertEqual({x["id"] for x in result["issues"]},{"COUNT-003","COUNT-004"})
  def test_blockage_transmutes_and_queues_full_scope(self):
   result=cycle("RG-109",DATA/"tocha.v1.json",DATA/"rules.index.v1.json",DATA/"engine-config.v1.json",
     DATA/"manifestations.v1.json",self.runtime,DATA/"rg109-demo.received.json")

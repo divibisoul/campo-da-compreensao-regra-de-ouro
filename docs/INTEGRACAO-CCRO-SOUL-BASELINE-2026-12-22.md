@@ -114,12 +114,13 @@ Os itens abaixo são achados de leitura de código. Não foram executados testes
 | FUS-009 | O motor CC–RO constrói o horizonte global a partir do corpus e manifestações CC–RO; a função de ciclo não recebe manifesto externo SOUL. | EXTENSÃO DE ESCOPO NÃO IMPLEMENTADA | Introduzir composição aditiva de manifestos externos e preservar o horizonte 002. |
 | FUS-010 | O horizonte v2 contém 364 alvos e a evidência CI registra 18/18 testes, mas todos os 364 permanecem com execução semântica pendente. | CI DE SOFTWARE APROVADA; EXECUÇÃO SEMÂNTICA PENDENTE | Não declarar o horizonte anterior concluído nem usá-lo como prova de auditoria integral do SOUL. |
 | FUS-011 | `pyproject.toml` declarava versão 0.6.0, enquanto `src/ccro_cycle/__init__.py` declarava `__version__ = 0.1.0`. | CORRIGIDO NA BRANCH; TESTE DE PARIDADE ADICIONADO, NÃO EXECUTADO | `__version__` foi alinhado a 0.6.0; a confirmação automatizada ainda depende da execução dos testes. |
+| FUS-012 | A fila criava `time_review` e `releveling_3d` no nível superior, mas o validador procurava esses campos dentro de `horizon_update`; a aplicação também não sincronizava os dois lugares. | CORRIGIDO NA BRANCH; TESTE DE REGRESSÃO ADICIONADO, NÃO EXECUTADO | O validador aceita os eixos top-level ou aninhados; a aplicação persiste uma representação coerente nos dois lugares. |
 
 Os achados FUS-002 a FUS-008 pertencem à fronteira RGO/identidade/execução e devem ser corrigidos ou explicitamente limitados antes de depender dela para a fusão.
 
 ## 7. Manifesto de escopo
 
-O arquivo `data/soul-federation-targets.v1.json` registra **68 alvos SOUL** identificados por fonte. Ele é aditivo ao horizonte CC–RO 002, não o substitui. O manifesto contém também alvos separados para a identidade temporal do CC e da RO e para reconciliar as formulações de origem sem apagar a diretriz conceitual atual.
+O arquivo `data/soul-federation-targets.v1.json` registra **69 alvos SOUL** identificados por fonte. Ele é aditivo ao horizonte CC–RO 002, não o substitui. O manifesto contém também alvos separados para a identidade temporal do CC e da RO e para reconciliar as formulações de origem sem apagar a diretriz conceitual atual.
 
 O manifesto inclui:
 
@@ -169,9 +170,9 @@ Já foram adicionados, de forma aditiva:
 - validação de versão, identidade, IDs únicos, fontes referenciadas e colisões com o escopo interno;
 - preservação de `source_refs`, `source_manifest_id` e do registro de fontes na fila de reapplication e no horizonte;
 - reinicialização dos estados dos alvos externos como pendentes, sem confiar em estados de conclusão recebidos no manifesto;
-- testes para composição, colisão, fonte desconhecida, preservação de proveniência e paridade de versão.
+- testes para composição, colisão, fonte desconhecida, preservação de proveniência, paridade de versão e consistência dos eixos temporais/3D.
 
-A versão importável do pacote foi alinhada a 0.6.0 na branch. **Os testes ainda não foram executados nesta etapa.**
+A versão importável do pacote foi alinhada a 0.6.0 na branch. A validação dos eixos temporais e 3D foi compatibilizada com a estrutura real da fila. **Os testes ainda não foram executados nesta etapa.**
 
 ## 11. Limite desta versão
 

@@ -29,3 +29,12 @@ Limite: a fonte e o horizonte estão persistidos, mas os 364 alvos não foram ex
 - Tocha v5 e horizonte v3: 161 registros RG, 10 lacunas, 427 alvos, 42 categorias; zero ciclos semânticos concluídos.
 - Engine v0.7.0: RG-159 passa a exigir evidência dos 15 polos 360°; cards de regra alternativa ficam pendentes de AC; autoaplicação semântica não é declarada sem evidência.
 - Criados contrato AC e testes T-AC-1..4.
+
+## 2026-12-22 — Federação SOUL completa no inventário CC–RO (branch de auditoria)
+
+- Inventariados os nove repositórios: N01–N07, SARA transversal e CC–RO como governança/auditoria.
+- Registrados snapshots de código por commit/blob, contrato soul-mesh/1 v1.1.0 e matriz de saúde dos seis peers.
+- Registrado E107 para distinguir main do N07 e PR #166 candidato não mesclado.
+- Criado data/soul-federation-audit.v1.json; Tocha v6 e horizonte v4: 447 alvos, 44 categorias, ciclo semântico ainda não executado.
+- N03/N05/N06: capability mesh.health anunciada, mas handler inbound não localizado no caminho primário; N06 health client apresenta risco de falso positivo.
+- N01 HortaCore e SARA RGOEngine: persistência durável não demonstrada; N07 exige HortaStageSink, mas isso não torna o armazenamento de N01 durável.

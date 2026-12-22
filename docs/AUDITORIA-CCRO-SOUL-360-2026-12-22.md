@@ -158,6 +158,17 @@ A fonte de código do manifesto consultado cobre N01, N02, N05, N07 e SARA, mas 
 9. Executar ciclos CC+RO item a item, com evidência, retorno e releveling; fila não equivale a execução.
 10. Executar staging simultâneo dos seis peers e release smoke apenas quando os endpoints/secrets existirem e houver autorização.
 
+## 5.1. CI da branch de auditoria
+
+A execução #51195292552, job #158124388843, no HEAD `b1d09525c2c0b0d82fc2f929786b64a79e6dcd5d`, terminou em PASS:
+- 24 testes unitários passaram.
+- O ciclo RG-109 gerou 20 rotas alternativas não terminais.
+- A fila global foi reconstruída com 427 alvos e 42 categorias.
+- O horizonte persistido v3 coincidiu com a fila runtime.
+- Os cards de regra ficaram pendentes de AC; nenhum foi ativado como regra oficial.
+- O artefato `ccro-cycle-runtime-evidence` foi produzido e está disponível.
+- O ciclo semântico continua `cycle_executed=false`; PASS de CI não é PASS de incorporação semântica.
+
 ## 6. Estado final desta auditoria
 
 - CCRO auditado em nível de código, inventário, motor, Tocha, manifestações, PRs e CI.

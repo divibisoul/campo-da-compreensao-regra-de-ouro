@@ -11,9 +11,9 @@ Este repositório é o núcleo independente do **Campo da Compreensão (CC) + Re
 - Um bloqueio não é estado terminal: gera transmutação e reaplicação global (RG-127–RG-129).
 
 ## Situação atual
-- Engine padrão: **v0.3.0** (corpus atualizado para RG-134; reaplicação global ampliada), com Evidence Binding por arquivo real e SHA-256.
+- Engine padrão: **v0.4.0** (corpus atualizado para RG-134; reaplicação global ampliada), com Evidence Binding por arquivo real e SHA-256; alvos individuais para as 14 dimensões, quatro modos de consciência e claims.
 - CI mais recente aprovado: [run #51133177584](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51133177584), com 12 testes aprovados.
-- Preflight RG-109: 19 findings, 19 rotas alternativas, 19 cartões RGA e 259 alvos na fila global após RG-130–RG-134.
+- Preflight RG-109: 19 findings, 19 rotas alternativas, 19 cartões RGA e 270 alvos no escopo global após Volume I e RG-130–RG-134.
 - Resultado do ciclo: `TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE`.
 - Execução integral dos 254 alvos: ainda não demonstrada.
 

@@ -123,5 +123,65 @@ class IntegratedHorizonTests(unittest.TestCase):
             self.assertFalse(result["cycle_executed"])
             self.assertIn("TARGET_NOT_EXECUTED:B", result["findings"])
 
+
+    def test_whole_horizon_completes_only_when_every_item_passes_full_ccro_gate(self):
+        from ccro_cycle.horizon import validate_horizon_completion
+        with tempfile.TemporaryDirectory() as tmp:
+            evidence = Path(tmp)
+            f = evidence / "full.txt"
+            f.write_text("whole horizon evidence\
+", encoding="utf-8")
+            digest = hashlib.sha256(f.read_bytes()).hexdigest()
+            ref = [{"path": "full.txt", "sha256": digest}]
+            def complete(target_id):
+                item = {
+                    "target_id": target_id, "horizon_id": "H1",
+                    "cycle_executed": False, "status": "PENDING_CC_RO_INTEGRATED_REVIEW",
+                    "cc": {"status": "COMPLETED", "evidence_refs": ref},
+                    "ro": {"status": "COMPLETED", "evidence_refs": ref},
+                    "reciprocal_return": {"required": True, "status": "PENDING"},
+                    "time_review": {"past": "PENDING", "present": "PENDING", "future": "PENDING"},
+                    "releveling_3d": {
+                        "breadth": "PENDING",
+                        "height_and_responsibility": "PENDING",
+                        "depth_of_understanding": "PENDING",
+                    },
+                    "evidence_refs": ref,
+                }
+                update = {
+                    "prior_horizon_preserved": True,
+                    "what_remains": "Mantido.",
+                    "what_changes": "Reinterpretado.",
+                    "what_expands": "Ampliado.",
+                    "what_remains_indeterminate": "Ainda não mensurado.",
+                    "related_targets_reviewed": [target_id],
+                    "time_review": {"past": "REVIEWED", "present": "REVIEWED", "future": "REVIEWED"},
+                    "releveling_3d": {
+                        "breadth": "REVIEWED",
+                        "height_and_responsibility": "REVIEWED",
+                        "depth_of_understanding": "REVIEWED",
+                    },
+                }
+                result = validate_target_completion(item, item["cc"], item["ro"], update, ref, evidence)
+                item.update({
+                    "horizon_update": update,
+                    "cycle_executed": result["cycle_executed"],
+                    "status": result["status"],
+                    "reciprocal_return": {
+                        "required": True,
+                        "status": "COMPLETED" if result["cycle_executed"] else "PENDING",
+                    },
+                })
+                return item
+            queue = {
+                "horizon_id": "H1",
+                "manifest": {"target_count": 2},
+                "items": [complete("A"), complete("B")],
+            }
+            result = validate_horizon_completion(queue, evidence)
+            self.assertTrue(result["cycle_executed"])
+            self.assertEqual(result["status"], "WHOLE_HORIZON_CC_RO_COMPLETED")
+            self.assertEqual(result["completed_target_count"], 2)
+
 if __name__ == "__main__":
     unittest.main()

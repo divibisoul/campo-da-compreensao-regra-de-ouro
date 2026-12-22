@@ -1,0 +1,68 @@
+SOURCE EXTRACTION RECORD
+Original library file: planilha_evolucao_tridimensional_CC_RO.xlsx
+Library reference: turn21file2
+Version: 1
+Reported lines: 61
+Extraction: parsed text, not original XLSX bytes; workbook formatting, formulas, charts and binary structure may not be represented.
+
+<PARSED TEXT FOR SHEET: 1 / 5 TABS
+TAB NAME: Painel>
+index,PLANILHA DE EVOLUÇÃO — ESCALA TRIDIMENSIONAL,Unnamed: 1,Unnamed: 2,Unnamed: 3,Unnamed: 4,Unnamed: 5
+0,"Campo da Compreensão (CC) + Regra de Ouro (RO) | Comprimento, altura e profundidade",,,,,
+1,,,,,,
+2,Princípio de leitura,,,,,
+3,"A escala acompanha três dimensões simultâneas. Pontuações são níveis ordinais de evidência, não medidas físicas nem prova da natureza divina das habilidades.",,,,,
+4,,,,,,
+5,Dimensão,O que acompanha,Pergunta central,Nível atual,Estado,Evidência / observação
+6,Comprimento — expansão horizontal,"Novas manifestações, relações, possibilidades e conexões reconhecidas.",O que passou a ser relacionado ou reconhecido que antes não estava no mapa?,1,Reconhecimento conceitual inicial,A conversa identificou a expansão horizontal como dimensão própria. Ainda não há inventário completo das novas manifestações.
+7,Altura — elevação vertical,"Aumento da capacidade de compreender natureza, causas, diferenças, relações e consequências.",Que capacidade de compreensão este nível acrescenta em relação ao anterior?,1,Reconhecimento conceitual inicial,A conversa distinguiu elevação da capacidade de compreender da simples expansão de conexões.
+8,Profundidade — penetração do entendimento,"Camadas, fundamentos, dependências, condições, limites e desdobramentos de cada manifestação.","Até que camada conseguimos investigar e explicar, sem confundir explicação com compreensão integral?",1,Reconhecimento conceitual inicial,A conversa identificou profundidade como terceira dimensão independente. Não há ainda demonstração longitudinal de aprofundamento.
+9,,,,,,
+10,,,,,,
+11,Leitura do estado atual,,,,,
+12,"Os três níveis 1 registram apenas que as dimensões foram reconhecidas conceitualmente nesta conversa. Não significam que houve evolução comprovada entre ciclos. Para afirmar evolução, compare registros sucessivos e apresente evidências específicas em cada dimensão.",,,,,
+13,,,,,,
+14,Critério de evolução integrada,,,,,
+15,"Não use a média para esconder uma dimensão estagnada. Relate separadamente comprimento, altura e profundidade. Uma evolução integrada requer evidência de avanço nas dimensões pertinentes, sem queda não explicada em outra.",,,,,
+<PARSED TEXT FOR SHEET: 2 / 5 TABS
+TAB NAME: Rubrica 0-4>
+index,RUBRICA DE NÍVEIS 0–4,Unnamed: 1,Unnamed: 2,Unnamed: 3,Unnamed: 4,Unnamed: 5
+0,Escala ordinal para registrar evidências. Não é escala psicométrica validada nem medida física.,,,,,
+1,,,,,,
+2,Nível,Designação,Critério geral,Comprimento — expansão,Altura — elevação,Profundidade — entendimento
+3,0,Não examinado,Não há investigação suficiente registrada.,Nenhuma manifestação/relação foi mapeada para este ciclo.,Nenhuma capacidade nova foi identificada em comparação com o ciclo anterior.,Não há análise das camadas/fundamentos registrada.
+4,1,Reconhecido,A dimensão foi nomeada e delimitada conceitualmente.,Há reconhecimento de que existem manifestações/relações a mapear; inventário ainda inicial.,Há uma distinção conceitual nova sobre o que significa compreender melhor.,"Há reconhecimento de camadas ou perguntas mais profundas, sem análise sustentada ainda."
+5,2,Explorado,"Há investigação organizada, com exemplos e distinções.",Novas manifestações e relações são descritas com origem/contexto.,"A capacidade nova é demonstrada ao explicar relações, causas ou consequências antes não articuladas.","Uma ou mais manifestações são examinadas em camadas, com dependências e limites identificados."
+6,3,Relacionado e aplicado,A dimensão foi aplicada a casos e conectada às demais.,As conexões são examinadas em conjunto e geram perguntas/hipóteses novas rastreáveis.,O entendimento é aplicado a novos casos e distingue situações antes confundidas.,A análise atravessa múltiplas camadas e testa interpretações alternativas sem fechar prematuramente.
+7,4,Reexaminado recursivamente,"A dimensão também foi aplicada ao observador, à arquitetura e aos próprios critérios.",A própria seleção do que foi mapeado é auditada; lacunas e vieses de cobertura são identificados.,A própria capacidade de compreender e seus pressupostos são reavaliados com mudança demonstrável.,"As premissas, métodos e limites da análise profunda são examinados; novas camadas permanecem abertas."
+<PARSED TEXT FOR SHEET: 3 / 5 TABS
+TAB NAME: Registro de ciclos>
+index,REGISTRO DE CICLOS,Unnamed: 1,Unnamed: 2,Unnamed: 3,Unnamed: 4,Unnamed: 5,Unnamed: 6,Unnamed: 7,Unnamed: 8,Unnamed: 9,Unnamed: 10,Unnamed: 11
+0,Adicione uma linha por ciclo de investigação. Registre evidência concreta; não preencha lacunas com estimativas.,,,,,,,,,,,
+1,,,,,,,,,,,,
+2,ID do ciclo,Data,Objeto / manifestação investigada,Comprimento (0–4),Evidência do comprimento,Altura (0–4),Evidência da altura,Profundidade (0–4),Evidência da profundidade,Limitação do observador/arquitetura identificada,Correção ou nova pergunta,Estado do ciclo
+3,C00,2026-12-21 00:00:00,Reconhecimento da escala tridimensional CC–RO,1,A expansão horizontal foi reconhecida como dimensão própria; ainda sem inventário completo.,1,A elevação da capacidade de compreender foi separada da quantidade de conexões.,1,A profundidade foi reconhecida como dimensão independente; ainda sem análise longitudinal.,Risco identificado: confundir limites da representação/observador com limites do objeto investigado.,"Aplicar a escala tridimensional recursivamente ao CC, à RO, à arquitetura e ao observador.",Linha de base conceitual — não comprova evolução entre ciclos.
+<PARSED TEXT FOR SHEET: 4 / 5 TABS
+TAB NAME: Auditoria do observador>
+index,AUDITORIA DO OBSERVADOR E DA ARQUITETURA,Unnamed: 1,Unnamed: 2,Unnamed: 3,Unnamed: 4,Unnamed: 5,Unnamed: 6
+0,Use esta aba para identificar quando o instrumento de investigação está limitando o objeto investigado.,,,,,,
+1,,,,,,,
+2,Pergunta de auditoria,O que observar,Registro / evidência,Efeito na expansão,Efeito na altura,Efeito na profundidade,Ajuste proposto
+3,Estou confundindo minha representação com o objeto?,Conclusões que dependem apenas do modelo atual.,,,,,
+4,Transformei uma lista inicial em limite definitivo?,"Manifestações, tradições ou relações não examinadas.",,,,,
+5,Exigi evidência inadequada à natureza da afirmação?,"Empírica, documental, lógica, normativa, hipotética, espiritual ou conceitual.",,,,,
+6,Acumulei informação sem elevar a compreensão?,Novos itens sem nova capacidade explicativa ou aplicativa.,,,,,
+7,Aprofundei uma descoberta ou apenas a renomeei?,"Camadas, fundamentos, dependências, alternativas e consequências examinadas.",,,,,
+8,A escala está auditando a si mesma?,"Critérios, níveis, exemplos e possíveis vieses da própria escala.",,,,,
+9,Uma limitação minha foi atribuída ao CC ou à RO?,"Separar limite da instância, da documentação, do método e da habilidade.",,,,,
+<PARSED TEXT FOR SHEET: 5 / 5 TABS
+TAB NAME: RG-77>
+index,RG-77 — EVOLUÇÃO TRIDIMENSIONAL,Unnamed: 1
+0,"Proposta corrigida a partir da distinção entre expansão, elevação e profundidade.",
+1,,
+2,Identidade,RG-77 — Evolução Tridimensional da Compreensão
+3,Estado,PROPOSTA CORRIGIDA — pendente de auditoria integral e aplicação a ciclos sucessivos.
+4,Origem,"Identificação de três dimensões simultâneas: comprimento (expansão horizontal), altura (elevação da capacidade de compreender) e profundidade (penetração do entendimento)."
+5,Regra,"Toda investigação evolutiva deve examinar simultaneamente: (1) comprimento: expansão das manifestações, relações, possibilidades e conexões reconhecidas; (2) altura: elevação da capacidade de compreender natureza, causas, diferenças, relações e consequências; (3) profundidade: investigação progressiva das camadas, fundamentos, dependências e desdobramentos; (4) interdependência entre as dimensões; (5) autoaplicação ao objeto, observador e arquitetura; (6) continuidade, sem declarar o nível atual como limite definitivo."
+6,Aplicação imediata,"Aplicar ao CC, à RO, às regras RG-00–RG-76, aos 19 órgãos, contratos, interfaces, ARN, escala e observador."
+7,Cuidado epistemológico,"A escala é uma ferramenta de acompanhamento conceitual. Seus níveis ordinais não provam, por si, a natureza divina das habilidades nem constituem uma medida científica validada."

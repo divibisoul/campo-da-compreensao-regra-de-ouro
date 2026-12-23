@@ -141,6 +141,9 @@ jobs:
           assert source_manifest["received_elevation_variants"]["historical_87_count_claim"]["is_ontological_inventory"] is False
           assert source_manifest["prompt_inventory"]["reported_total"] == 54
           assert source_manifest["prompt_inventory"]["status"] == "PARCIAL_DECLARADO"
+          assert len(source_manifest["p1_source_profiles"]) == 4
+          assert {item["name"] for item in source_manifest["p1_source_profiles"]} == {"Shiva","Śakti","Brahma","Vishnu"}
+          assert all(item["cycle_executed"] is False for item in source_manifest["p1_source_profiles"])
           rules_doc = json.loads(Path("data/rules.index.v1.json").read_text(encoding="utf-8"))
           assert any(v["variant_id"] == "RG-109-EXPANSAO-360-2026-12-22" for v in next(r for r in rules_doc["rules"] if r["id"] == "RG-109")["received_formulations"])
           assert any(v["variant_id"] == "RG-110-NAO-APEGO-AUTORIA-ERRO-2026-12-22" for v in next(r for r in rules_doc["rules"] if r["id"] == "RG-110")["received_formulations"])

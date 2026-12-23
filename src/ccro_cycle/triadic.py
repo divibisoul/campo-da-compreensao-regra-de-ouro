@@ -102,6 +102,7 @@ def validate_triadic_operation(record: Any, evidence_dir: Path) -> dict[str, Any
         findings.append("SPATIAL_AXES_NOT_SIMULTANEOUS")
     findings.extend(_reviewed_axes(record.get("temporal_review"), TIME_AXES, "TEMPORAL"))
     findings.extend(_reviewed_axes(record.get("spatial_review"), SPACE_AXES, "SPATIAL"))
+    findings.extend(_reviewed_axes(record.get("process_arc_review"), {"beginning", "middle", "end"}, "PROCESS_ARC"))
     findings.extend(validate_state_framing(record.get("state_framing")))
     findings.extend(validate_error_transmutation(record.get("error_transmutation"), evidence_dir))
     passed = not findings

@@ -17,9 +17,9 @@ def complete_triadic_operation(claim_id="RG-147"):
         "temporal_simultaneous": True,
         "spatial_simultaneous": True,
         "temporal_review": {
-            "past": {"status": "REVIEWED", "finding": "Origem e proveniência conferidas."},
-            "present": {"status": "REVIEWED", "finding": "Estado atual e evidências conferidos."},
-            "future": {"status": "REVIEWED", "finding": "Projeções e riscos identificados como projeções."},
+            "past": {"status": "REVIEWED", "finding": "Origem e proveniência conferidas.", "review_kind": "PROVENANCE_REVIEW"},
+            "present": {"status": "REVIEWED", "finding": "Estado atual e evidências conferidos.", "review_kind": "CURRENT_STATE_REVIEW"},
+            "future": {"status": "REVIEWED", "finding": "Projeções e riscos identificados como projeções.", "review_kind": "PROJECTION_REVIEW"},
         },
         "process_arc_review": {
             "beginning": {"status": "REVIEWED", "finding": "Abertura e escopo examinados."},
@@ -27,9 +27,9 @@ def complete_triadic_operation(claim_id="RG-147"):
             "end": {"status": "REVIEWED", "finding": "Auditoria, registro e retorno examinados."},
         },
         "spatial_review": {
-            "height_and_maturity": {"status": "REVIEWED", "finding": "Nível e maturidade examinados sem hierarquia automática."},
-            "length_and_reach": {"status": "REVIEWED", "finding": "Extensão e relações examinadas."},
-            "depth_and_analysis": {"status": "REVIEWED", "finding": "Camadas e dependências examinadas."},
+            "height_and_maturity": {"status": "REVIEWED", "finding": "Nível e maturidade examinados sem hierarquia automática.", "measurement_mode": "QUALITATIVE"},
+            "length_and_reach": {"status": "REVIEWED", "finding": "Extensão e relações examinadas.", "measurement_mode": "QUALITATIVE"},
+            "depth_and_analysis": {"status": "REVIEWED", "finding": "Camadas e dependências examinadas.", "measurement_mode": "QUALITATIVE"},
         },
         "state_framing": {
             "claim_id": claim_id, "selected_state": "PROJETADO",

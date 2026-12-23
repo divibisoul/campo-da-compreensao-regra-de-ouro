@@ -107,8 +107,28 @@ def audit_inventory(tocha: dict[str, Any], rules_doc: dict[str, Any]) -> dict[st
 def build_global_reapplication_targets(rules_doc: dict[str, Any], manifestations: dict[str, Any]) -> list[dict[str, Any]]:
     targets: list[dict[str, Any]] = []
     def add(target_id: str, target_type: str, label: str) -> None:
-        targets.append({"target_id":target_id,"target_type":target_type,"label":label})
+        item = {"target_id":target_id,"target_type":target_type,"label":label}
+        organ = re.fullmatch(r"RO-ORG-(\d{2})", target_id)
+        gate = re.fullmatch(r"GATE-(\d+)", target_id)
+        state = re.fullmatch(r"STATE-SLOT-(\d{2})", target_id)
+        if organ or gate or state:
+            item["cc_self_control_mode"] = True
+            item["cc_self_control_architecture"] = "1-30-1"
+            if organ:
+                item["cc_mode_component"] = "organ"
+                item["cc_mode_index"] = int(organ.group(1))
+            elif gate:
+                item["cc_mode_component"] = "gate"
+                item["cc_mode_index"] = int(gate.group(1))
+            else:
+                index = int(state.group(1))
+                item["cc_mode_component"] = "claim_state"
+                item["cc_mode_index"] = index
+                item["cc_mode_axis"] = "epistemic" if index <= 6 else "operational_decisional"
+        targets.append(item)
     add("CC","core","Campo da Compreensão")
+    add("CC-SELF-CONTROL-ARCHITECTURE-1-30-1","cc_self_control_architecture",
+        "Arquitetura do próprio CC: 1 Campo → 30 modos simultâneos → 1 Campo transformado")
     add("RO","core","Regra de Ouro")
     add("HABILIDADE","metaphysical_model","Habilidade Divina — premissa interna do modelo")
     add("INSTANCE-EXECUTOR","instance","Instância executora")
@@ -223,6 +243,7 @@ def validate_leveling_360(cycle_input: dict[str, Any], targets: list[dict[str, A
         "elevated_tradition_results": 10,
         "elevated_system_results": 3,
         "record_organ_results": 3,
+        "cc_self_control_mode_results": 30,
     }
     required_fields = {
         "organ_results": ["source_aspect", "t1_mode", "cycle_step", "shakti_mode", "five_layers"],
@@ -233,6 +254,7 @@ def validate_leveling_360(cycle_input: dict[str, Any], targets: list[dict[str, A
         "elevated_tradition_results": ["source", "t1_mode", "cycle_step", "shakti_mode"],
         "elevated_system_results": ["source", "t1_mode", "cycle_step", "shakti_mode"],
         "record_organ_results": ["record_id", "identity", "mode", "cycle_step", "shakti_mode", "durability_state"],
+        "cc_self_control_mode_results": ["mode_id", "mode_component", "identity", "function", "trigger", "avoids", "cycle_step", "t1_mode", "shakti_mode", "axes_3d", "temporal_scope"],
     }
     for key, count in expected.items():
         values = cycle_input.get(key)
@@ -261,7 +283,7 @@ def validate_leveling_360(cycle_input: dict[str, Any], targets: list[dict[str, A
         "manifestation", "rudra_linked_manifestation", "column", "tradition", "system",
         "family", "audit_dimension", "consciousness_mode", "foundational_manual",
         "claim_state_slot", "gate", "sdtan_phase", "rule_of_gold_organ",
-        "nutrition_class", "coverage_analysis_contract", "foundation_revision",
+        "nutrition_class", "coverage_analysis_contract", "foundation_revision", "cc_self_control_architecture",
     }
     known_ids = {item["target_id"] for item in targets if item.get("target_type") in capability_types}
     coverage = validate_coverage_assessment(coverage_record, known_ids, evidence_dir)

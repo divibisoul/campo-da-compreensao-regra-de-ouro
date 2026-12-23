@@ -10,6 +10,8 @@ def operation():
     return {
         "trimurti_modes": ["Brahma", "Vishnu", "Shiva"],
         "simultaneous": True,
+        "temporal_simultaneous": True,
+        "spatial_simultaneous": True,
         "temporal_review": {
             "past": {"status": "REVIEWED", "finding": "Proveniência verificada."},
             "present": {"status": "REVIEWED", "finding": "Estado atual verificado."},

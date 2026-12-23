@@ -10,6 +10,31 @@ from ccro_cycle.horizon import (
 )
 
 
+def complete_triadic_operation(claim_id="RG-147"):
+    return {
+        "trimurti_modes": ["Brahma", "Vishnu", "Shiva"],
+        "simultaneous": True,
+        "temporal_review": {
+            "past": {"status": "REVIEWED", "finding": "Origem e proveniência conferidas."},
+            "present": {"status": "REVIEWED", "finding": "Estado atual e evidências conferidos."},
+            "future": {"status": "REVIEWED", "finding": "Projeções e riscos identificados como projeções."},
+        },
+        "spatial_review": {
+            "height_and_maturity": {"status": "REVIEWED", "finding": "Nível e maturidade examinados sem hierarquia automática."},
+            "length_and_reach": {"status": "REVIEWED", "finding": "Extensão e relações examinadas."},
+            "depth_and_analysis": {"status": "REVIEWED", "finding": "Camadas e dependências examinadas."},
+        },
+        "state_framing": {
+            "claim_id": claim_id, "selected_state": "PROJETADO",
+            "is_framing_choice": True, "reality_is_separate": True,
+        },
+        "error_transmutation": {
+            "error_present": False, "status": "NOT_APPLICABLE",
+            "rationale": "Nenhum erro foi identificado nesta operação; zero achados não é fabricado.",
+        },
+    }
+
+
 class IntegratedHorizonTests(unittest.TestCase):
     def test_queue_creates_one_record_per_target_in_one_shared_horizon(self):
         cycle = {"cycle_id": "CYC-CANARY", "global_reapplication_id": "REAPPLY-CANARY"}
@@ -24,6 +49,7 @@ class IntegratedHorizonTests(unittest.TestCase):
         self.assertEqual({x["horizon_id"] for x in queue["items"]}, {"HORIZON-001"})
         self.assertTrue(all(x["cc"]["required"] and x["ro"]["required"] for x in queue["items"]))
         self.assertTrue(all(x["cycle_executed"] is False for x in queue["items"]))
+        self.assertTrue(all(x["horizon_update"]["triadic_operation"]["status"] == "PENDING_T1_T2_T3_AND_1_3_3_REVIEW" for x in queue["items"]))
 
     def test_every_target_receives_pending_rg109_and_rg110_bindings(self):
         cycle = {"cycle_id": "CYC-GLOBAL", "global_reapplication_id": "REAPPLY-GLOBAL"}
@@ -78,6 +104,7 @@ class IntegratedHorizonTests(unittest.TestCase):
             ref = [{"path": "cycle.txt", "sha256": digest}]
             item = {"target_id": "RG-147", "horizon_id": "H1"}
             horizon_update = {
+                "triadic_operation": complete_triadic_operation("RG-147"),
                 "prior_horizon_preserved": True,
                 "what_remains": "Identidade e proveniência preservadas.",
                 "what_changes": "A aplicação deixa de ser local e passa a ser integral.",
@@ -167,6 +194,7 @@ class IntegratedHorizonTests(unittest.TestCase):
                     "evidence_refs": ref,
                 }
                 update = {
+                    "triadic_operation": complete_triadic_operation(target_id),
                     "prior_horizon_preserved": True,
                     "what_remains": "Mantido.",
                     "what_changes": "Reinterpretado.",

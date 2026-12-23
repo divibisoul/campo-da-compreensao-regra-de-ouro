@@ -55,3 +55,10 @@ A branch de auditoria registra a fonte recebida, RG-159–RG-170, E86–E106, os
 ## Federação SOUL — nove repositórios
 
 O inventário federado registra N01–N07, SARA (transversal, não N08) e CC–RO (repositório de governança/auditoria). O contrato compartilhado é `soul-mesh/1` v1.1.0. A auditoria encontrou gaps de `mesh.health` em N03/N05/N06, risco de falso positivo no health client N06 e persistência em memória em N01/SARA. Consulte `data/soul-federation-audit.v1.json`. A fila v4 tem 447 alvos/44 categorias e permanece pendente de execução semântica.
+
+
+## Correção fundacional CC — arquitetura 1–30–1 (RG-175–RG-177)
+
+Os 19 órgãos, 3 portões e 8 estados são trinta modos simultâneos de autocontrole do próprio Campo da Compreensão, não aparato externo ou exclusivo da RO. A arquitetura é 1–30–1: um CC abre, os 30 modos operam e o mesmo CC retorna transformado. RG-176 exige expansão proporcional CC–RO e nivelamento 360°; RG-177 exige que o CC verifique também suas próprias claims, regras e critérios. E101 técnico do N06 permanece intacto; E114 registra a colisão com o E101 conceitual.
+
+Tocha v8 e horizonte v6 são sucessores versionados; v7/v5 permanecem preservados. Horizonte v6: 471 alvos únicos, 45 categorias, execução semântica ainda pendente.

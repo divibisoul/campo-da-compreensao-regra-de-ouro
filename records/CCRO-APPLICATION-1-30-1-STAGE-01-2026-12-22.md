@@ -127,3 +127,6 @@ O CI valida código, contratos e reconciliação da fila; não executa semantica
 - **Energético:** não há medição validada de recurso/energia por modo; classificar como NÃO MENSURÁVEL, sem inventar métrica.
 
 As 14 dimensões e as seis classes permanecem categorias próprias (RG-171); não são somadas aos 30 modos.
+
+
+**Revalidação da matriz v1.2:** workflow run **51207756027** — PASS; job **158166439020**; 36 testes aprovados, incluindo a sequência exata dos 19 mapeamentos T1/Śakti/passos e a preservação dos mapeamentos ausentes para os três portões e oito estados. Horizonte v8 reconciliado em 475 alvos/45 categorias; `semantic_execution=false`. Artefato **17610266594**, SHA-256 `3a2649b67450ffea255f0971ad3bba47119eaf36fd3a9da96fce63a7983749fa`.

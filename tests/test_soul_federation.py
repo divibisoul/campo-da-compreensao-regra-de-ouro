@@ -83,8 +83,8 @@ class SoulFederationAuditTests(unittest.TestCase):
         self.assertIn("E114",{x["id"] for x in rules["feedback_error_events"]})
 
     def test_jev_source_has_durable_horizon_target(self):
-        rules = self.load("rules.index.v1.json")
-        horizon = self.load("horizon-cycle.v5.json")
+        rules = load("rules.index.v1.json")
+        horizon = load("horizon-cycle.v6.json")
         source_ids = {item["id"] for item in rules["source_registry"]}
         horizon_ids = {item["target_id"] for item in horizon["items"]}
         self.assertIn("SOURCE-SOUL-JEV", source_ids)

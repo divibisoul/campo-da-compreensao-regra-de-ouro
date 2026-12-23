@@ -1,3 +1,12 @@
+## v0.7.1 — 2026-12-22 — CC 1–30–1 / RG-175–RG-177
+
+- Fonte fundacional preservada; RG-175, RG-176 e RG-177 registradas como recebidas, não executadas.
+- 19 órgãos + 3 portões + 8 estados identificados como 30 modos do próprio CC; eixos epistemológico e operacional/decisório preservados.
+- Motor marca os 30 modos e exige 30 resultados individualizados com evidências para nivelamento.
+- E101 técnico do N06 preservado; E114 registra a colisão com E101 conceitual.
+- Horizonte v6: 471 alvos únicos, 45 categorias; Tocha v8 aponta para v6; v5/v7 preservados.
+- Nenhuma execução semântica declarada; CI do novo HEAD pendente.
+
 # Changelog — CC–RO Cycle Engine
 
 ## v0.6.0 — 2026-12-22 — CI aprovada — run #51145027117

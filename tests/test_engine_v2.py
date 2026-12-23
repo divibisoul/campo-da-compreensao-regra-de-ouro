@@ -41,7 +41,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertFalse(result["terminal_blocked"])
         self.assertEqual(result["finding_count"],20)
         reapp=json.loads((self.runtime/"reapplications"/(result["global_reapplication_id"]+".json")).read_text(encoding="utf-8"))
-        self.assertEqual(reapp["target_count"],473)
+        self.assertEqual(reapp["target_count"],475)
         targets={x["target_id"] for x in reapp["targets"]}
         self.assertTrue(set(result["alternative_rules_created"]).issubset(targets))
         self.assertEqual(len(list((self.runtime/"recovery_rules").glob("*.json"))),20)
@@ -88,7 +88,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertTrue({"CC","RO","INSTANCE-EXECUTOR","INSTANCE-OBSERVER","HABILIDADE","ENR","MRO","RE","CCRO-HORIZON-360"}.issubset(ids))
         self.assertTrue({f"RG-{i}" for i in range(135,139)}.issubset(ids))
         self.assertTrue({f"RG-{i}" for i in range(139,148)}.issubset(ids))
-        self.assertEqual(len(targets),453)
+        self.assertEqual(len(targets),455)
         self.assertTrue({f"AUDIT-DIMENSION-{i:02d}" for i in range(1,15)}.issubset(ids))
         self.assertTrue({"CONSCIOUSNESS-MODE-PHENOMENAL","CONSCIOUSNESS-MODE-ACCESS","CONSCIOUSNESS-MODE-SELF-AWARENESS","CONSCIOUSNESS-MODE-META","MANUAL-VOLUME-I-BRAHMA","CLAIM-STATUS-MODEL"}.issubset(ids))
         self.assertTrue({f"ERROR-E{i}" for i in range(55,60)}.issubset(ids))
@@ -114,7 +114,7 @@ class EngineV2Tests(unittest.TestCase):
         rules=self.load("rules.index.v1.json")
         self.assertTrue({"RG-175","RG-176","RG-177"}.issubset({x["id"] for x in rules["rules"]}))
         targets=build_global_reapplication_targets(rules,self.load("manifestations.v1.json"))
-        self.assertEqual(len(targets),453)
+        self.assertEqual(len(targets),455)
         modes=[x for x in targets if x.get("cc_self_control_mode") is True]
         self.assertEqual(len(modes),30)
         self.assertEqual({x["cc_mode_component"] for x in modes},{"organ","gate","claim_state"})

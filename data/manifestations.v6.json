@@ -4363,7 +4363,22 @@
     ],
     "semantic_execution": "PENDING_PER_TARGET",
     "temporal_axes_simultaneous": true,
-    "spatial_axes_simultaneous": true
+    "spatial_axes_simultaneous": true,
+    "temporal_review_kinds": {
+      "past": "PROVENANCE_REVIEW",
+      "present": "CURRENT_STATE_REVIEW",
+      "future": "PROJECTION_REVIEW"
+    },
+    "metric_modes": [
+      "QUALITATIVE",
+      "ORDINAL",
+      "METRIC"
+    ],
+    "metric_requires": [
+      "instrument",
+      "unit",
+      "method"
+    ]
   },
   "state_framing_contract": {
     "id": "T2",

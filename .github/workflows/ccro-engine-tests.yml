@@ -78,7 +78,7 @@ jobs:
           durable_ids = {item["target_id"] for item in durable["items"]}
           runtime_ids = {item["target_id"] for item in queue["items"]}
           assert durable["manifest"]["target_count"] == len(durable_ids)
-          assert durable["manifest"]["target_count"] == 461
+          assert durable["manifest"]["target_count"] == 463
           assert durable_ids == runtime_ids
           assert {
             item["target_id"]: item["target_type"] for item in durable["items"]
@@ -95,7 +95,7 @@ jobs:
           assert {f"CONFLICT-{key}" for key in ["COUNT-003","COUNT-004","COUNT-005","TRIDEVI-002","RG-ID-COLLISION-147","ERROR-ID-COLLISION-E73","ERROR-ID-COLLISION-E74","ERROR-ID-COLLISION-E99","ERROR-ID-COLLISION-E100","SOUL-REPO-JEV-OMITTED","DASHAVATARA-SEQUENCE-VARIANTS","HANUMAN-SOURCE-VARIANTS"]}.issubset(runtime_ids)
           assert {"RG-147","RG-148","RG-149","RG-150","RG-151","RG-152","RG-171","RG-172","RG-173","RG-174"}.issubset(runtime_ids)
           assert {f"RG-{i}" for i in range(159,175)}.issubset(runtime_ids)
-          assert {f"ERROR-E{i}" for i in range(86,112)}.issubset(runtime_ids)
+          assert {f"ERROR-E{i}" for i in range(86,113)}.issubset(runtime_ids)
           assert {f"RO-ORG-{i:02d}" for i in range(1,20)}.issubset(runtime_ids)
           assert {f"NUTRITION-CLASS-{i:02d}" for i in range(1,7)}.issubset(runtime_ids)
           assert {"AC-CONTRACT","FOUNDATION-O1-O13","SOURCE-USER-AUDITORIA-360-RG159-170","SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22","SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22"}.issubset(runtime_ids)

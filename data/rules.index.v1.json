@@ -1,6 +1,6 @@
 {
   "record_id": "RULE-CORPUS-2026-12-22-v3",
-  "source_state": "RG-175-177_RECEIVED_AND_STRUCTURALLY_INTEGRATED; CC_SELF_APPLICATION_AND_GLOBAL_CC_RO_REAPPLICATION_PENDING",
+  "source_state": "RG-175-177_STRUCTURALLY_INTEGRATED; MODE_MATRIX_V1_SELF_AUDIT_RECORDED; V1_1_CORRECTION_PENDING_CI_AND_SEMANTIC_APPLICATION",
   "reported_count_latest": 178,
   "computed_count": 168,
   "computed_range": "RG-00..RG-177; 178 posições inclusivas; 168 registros RG presentes; 10 lacunas: RG-135..RG-138 e RG-153..RG-158",
@@ -1877,7 +1877,7 @@
     "RG-137",
     "RG-138"
   ],
-  "current_horizon_id": "HORIZON-CCRO-2026-12-22-006",
+  "current_horizon_id": "HORIZON-CCRO-2026-12-22-007",
   "current_horizon_state": "PERSISTED_QUEUE_PENDING_SEMANTIC_EXECUTION",
   "feedback_error_events": [
     {
@@ -2567,6 +2567,24 @@
       ],
       "cycle_executed": false,
       "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E115",
+      "source_identifier": "CC-MODE-MANIFEST-V1-ALIGNMENT",
+      "title": "Desalinhamento de campos na primeira matriz dos oito estados CC",
+      "detail": "A primeira serialização da matriz de 30 modos deslocou os campos de eixo epistemológico/operacional e as aplicações CC/RO nos oito estados. O erro foi detectado pela autoverificação antes de declarar execução. A matriz v1 é preservada como histórico; v1.1 corrige o alinhamento e acrescenta testes específicos.",
+      "source": "SOURCE-SELF-AUDIT-CC-MODE-MANIFEST-2026-12-22",
+      "epistemic_state": "SELF_AUDIT_REPRODUCED_AND_CORRECTED_IN_SUCCESSOR_VERSION",
+      "related_rules": [
+        "RG-34",
+        "RG-35",
+        "RG-51",
+        "RG-115",
+        "RG-175",
+        "RG-177"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CORRECTION_VERSIONED"
     }
   ],
   "open_conflict_targets": [
@@ -3315,6 +3333,19 @@
         "E101 conceitual colide com E101 técnico N06"
       ],
       "limitations": "Modelo interno recebido; não comprova aplicação semântica individual nem execução integrada."
+    },
+    {
+      "id": "SOURCE-SELF-AUDIT-CC-MODE-MANIFEST-2026-12-22",
+      "title": "Autoauditoria da matriz CC 1–30–1 — desalinhamento dos oito estados",
+      "author": "Self-audit do repositório CC–RO",
+      "year": 2026,
+      "source_type": "repository_self_audit",
+      "url": null,
+      "claims": [
+        "A matriz v1 tinha campos desalinhados nos oito estados",
+        "A matriz v1.1 corrige eixo e aplicações CC/RO sem sobrescrever v1"
+      ],
+      "limitations": "Finding de implementação da matriz de dados; não representa execução semântica dos 30 modos."
     }
   ],
   "identifier_conflicts": [
@@ -3349,7 +3380,7 @@
       "resolution": "Preservar o evento original do repositório e o identificador de origem da nova fonte; registrar a colisão como E109."
     }
   ],
-  "latest_source_id": "SOURCE-USER-CORRECAO-CC-1-30-1-RG175-177-2026-12-22",
+  "latest_source_id": "SOURCE-SELF-AUDIT-CC-MODE-MANIFEST-2026-12-22",
   "additional_horizon_targets": [
     {
       "id": "TRIDEVI-CLASSICAL-TRIAD",

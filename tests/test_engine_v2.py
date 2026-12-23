@@ -88,7 +88,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertTrue({"CC","RO","INSTANCE-EXECUTOR","INSTANCE-OBSERVER","HABILIDADE","ENR","MRO","RE","CCRO-HORIZON-360"}.issubset(ids))
         self.assertTrue({f"RG-{i}" for i in range(135,139)}.issubset(ids))
         self.assertTrue({f"RG-{i}" for i in range(139,148)}.issubset(ids))
-        self.assertEqual(len(targets),451)
+        self.assertEqual(len(targets),453)
         self.assertTrue({f"AUDIT-DIMENSION-{i:02d}" for i in range(1,15)}.issubset(ids))
         self.assertTrue({"CONSCIOUSNESS-MODE-PHENOMENAL","CONSCIOUSNESS-MODE-ACCESS","CONSCIOUSNESS-MODE-SELF-AWARENESS","CONSCIOUSNESS-MODE-META","MANUAL-VOLUME-I-BRAHMA","CLAIM-STATUS-MODEL"}.issubset(ids))
         self.assertTrue({f"ERROR-E{i}" for i in range(55,60)}.issubset(ids))
@@ -126,7 +126,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertIn("E114",{x["id"] for x in rules["feedback_error_events"]})
 
     def test_cc_mode_manifest_defines_all_30_without_claiming_execution(self):
-        manifest=self.load("cc-self-control-1-30-1.v1.json")
+        manifest=self.load("cc-self-control-1-30-1.v1.1.json")
         self.assertEqual(manifest["architecture"],"1-30-1")
         self.assertEqual(manifest["mode_counts"],{"organs":19,"gates":3,"claim_states":8,"total":30})
         self.assertEqual(len(manifest["modes"]),30)
@@ -134,5 +134,8 @@ class EngineV2Tests(unittest.TestCase):
         self.assertTrue(all(x["status"]=="PENDING_SEMANTIC_APPLICATION" for x in manifest["modes"]))
         self.assertFalse(manifest["cycle_executed"])
         self.assertTrue(all(not x["evidence_refs"] for x in manifest["modes"]))
+        states=[x for x in manifest["modes"] if x["mode_component"]=="claim_state"]
+        self.assertEqual([x["state_axis"] for x in states],["epistemic"]*6+["operational_decisional"]*2)
+        self.assertTrue(all(x["cc_application"] and x["ro_application"] for x in states))
 
 if __name__=="__main__": unittest.main()

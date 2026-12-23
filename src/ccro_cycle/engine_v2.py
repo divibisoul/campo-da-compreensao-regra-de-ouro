@@ -285,9 +285,13 @@ def validate_leveling_360(cycle_input: dict[str, Any], targets: list[dict[str, A
                 f"missing_{len(expected_mode_ids - set(actual_mode_ids))}_"
                 f"extra_{len(set(actual_mode_ids) - expected_mode_ids)}"
             )
+        expected_components = {item["target_id"]: item.get("cc_mode_component") for item in targets if item.get("cc_self_control_mode") is True}
         for index, item in enumerate(mode_results):
             if not isinstance(item, dict):
                 continue
+            mode_id = item.get("mode_id")
+            if mode_id in expected_components and item.get("mode_component") != expected_components[mode_id]:
+                missing.append(f"cc_self_control_mode_results[{index}]:component_mismatch")
             axes = item.get("axes_3d")
             temporal = item.get("temporal_scope")
             if not isinstance(axes, dict) or not {
@@ -297,12 +301,13 @@ def validate_leveling_360(cycle_input: dict[str, Any], targets: list[dict[str, A
             if not isinstance(temporal, dict) or not {"past", "present", "future"}.issubset(temporal):
                 missing.append(f"cc_self_control_mode_results[{index}]:temporal_scope_incomplete")
             if item.get("status") in {"PASS", "COMPLETED"}:
-                pending_values = {"PENDING", "PENDING_SOURCE_MAPPING", "PENDING_CANONICAL_SEQUENCE_MAPPING", "PENDING_CANONICAL_MAPPING", "PENDING_SOURCE_REVIEW", "PENDING_CURRENT_APPLICATION", "PENDING_PROJECTION", "UNDEFINED_IN_SOURCE"}
-                if item.get("t1_mode") in pending_values or item.get("shakti_mode") in pending_values or item.get("cycle_step") in pending_values:
+                def unresolved(value: Any) -> bool:
+                    return isinstance(value, str) and (value.startswith("PENDING") or value == "UNDEFINED_IN_SOURCE")
+                if any(unresolved(item.get(key)) for key in ("t1_mode", "shakti_mode", "cycle_step")):
                     missing.append(f"cc_self_control_mode_results[{index}]:unresolved_canonical_mapping")
-                if isinstance(axes, dict) and any(value in pending_values for value in axes.values()):
+                if isinstance(axes, dict) and any(unresolved(value) for value in axes.values()):
                     missing.append(f"cc_self_control_mode_results[{index}]:axes_3d_unresolved")
-                if isinstance(temporal, dict) and any(value in pending_values for value in temporal.values()):
+                if isinstance(temporal, dict) and any(unresolved(value) for value in temporal.values()):
                     missing.append(f"cc_self_control_mode_results[{index}]:temporal_scope_unresolved")
     from .coverage import validate_coverage_assessment
     coverage_record = cycle_input.get("coverage_analysis_result")

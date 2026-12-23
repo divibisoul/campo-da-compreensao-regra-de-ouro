@@ -65,3 +65,6 @@ Tocha v8 e horizonte v6 são sucessores versionados; v7/v5 permanecem preservado
 
 
 A matriz de aplicação dos 30 modos está em `data/cc-self-control-1-30-1.v1.json`. Ela registra função, disparo, prevenção, aplicação CC/RO e lacunas por modo; T1, Śakti, ciclo, 3D e temporalidade permanecem explicitamente pendentes quando a fonte canônica ainda não os define.
+
+
+Autoauditoria da matriz 1–30–1: a primeira versão v1 tinha desalinhamento de campos nos oito estados. O finding E115 foi registrado; v1 permanece preservada e a versão sucessora v1.1 corrige o eixo e as aplicações CC/RO. Nenhum dos 30 modos foi marcado como executado.

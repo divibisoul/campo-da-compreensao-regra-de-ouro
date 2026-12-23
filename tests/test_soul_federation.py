@@ -58,8 +58,8 @@ class SoulFederationAuditTests(unittest.TestCase):
 
     def test_horizon_v7_is_complete_as_a_queue_not_as_semantic_execution(self):
         horizon = load("horizon-cycle.v15.json")
-        self.assertEqual(horizon["manifest"]["target_count"], 490)
-        self.assertEqual(horizon["manifest"]["unique_target_count"], 490)
+        self.assertEqual(horizon["manifest"]["target_count"], 493)
+        self.assertEqual(horizon["manifest"]["unique_target_count"], 493)
         self.assertEqual(horizon["manifest"]["category_count"], 45)
         self.assertEqual(horizon["completed_target_count"], 0)
         self.assertFalse(horizon["cycle_executed"])
@@ -67,7 +67,7 @@ class SoulFederationAuditTests(unittest.TestCase):
     def test_tocha_v8_points_to_horizon_v6_and_does_not_claim_current_head_ci(self):
         tocha = load("tocha.v17.json")
         self.assertEqual(tocha["current_horizon"]["horizon_id"], "HORIZON-CCRO-2026-12-22-015")
-        self.assertEqual(tocha["current_horizon"]["target_count"], 490)
+        self.assertEqual(tocha["current_horizon"]["target_count"], 493)
         self.assertFalse(tocha["cycle_executed"])
         self.assertTrue(tocha["current_branch_ci_validation"]["current_head_validation_pending"])
 
@@ -104,7 +104,7 @@ class SoulFederationAuditTests(unittest.TestCase):
         self.assertIn("SOURCE-SOUL-JEV", source_ids)
         self.assertIn("SOURCE-SOUL-JEV", horizon_ids)
         self.assertIn("SOUL-REPO-JEV", horizon_ids)
-        self.assertEqual(horizon["manifest"]["target_count"], 490)
+        self.assertEqual(horizon["manifest"]["target_count"], 493)
         self.assertFalse(horizon["cycle_executed"])
 
     def test_cc_mode_manifest_preserves_all_components_and_pending_axes(self):

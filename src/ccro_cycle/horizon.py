@@ -119,7 +119,7 @@ def build_horizon_queue(
             "status": PENDING,
         })
     return {
-        "schema_version": "1.0.0",
+        "schema_version": "1.1.0",
         "horizon_id": horizon_id,
         "source_cycle_id": cycle_result.get("cycle_id"),
         "reapplication_id": reapplication.get("reapplication_id"),

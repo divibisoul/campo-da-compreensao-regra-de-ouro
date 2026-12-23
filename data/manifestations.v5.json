@@ -351,6 +351,11 @@
       "source": "SOURCE-USER-RG109-RG110-360-2026-12-22",
       "status": "RECEIVED_AND_STRUCTURALLY_BOUND_TO_30_MODES; SEMANTIC_APPLICATION_PENDING",
       "cycle_executed": false
+    },
+    {
+      "source": "SOURCE-SELF-AUDIT-87-COUNT-RG132-E123",
+      "status": "RECLASSIFICATION_E57_RG132_REGISTERED; PROMPT_INVENTORY_54_DISTINCT; SEMANTIC_REAPPLICATION_PENDING",
+      "cycle_executed": false
     }
   ],
   "consciousness_modes": [
@@ -4199,11 +4204,21 @@
       "epistemic_state": "USER_DECLARED_CLASSIFICATION",
       "note": "Hanuman continua preservado como Rudra-linked/coluna e não é duplicado ontologicamente nem automaticamente reclassificado."
     },
-    "declared_87_element_scope": {
+    "historical_87_count_claim": {
       "count": 87,
-      "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
-      "inventory_state": "PENDING_INDIVIDUAL_IDENTITIES_AND_RECONCILIATION",
-      "note": "A contagem recebida é preservada como claim; não há lista individual suficiente para validar cobertura 87/87."
+      "source_id": "SOURCE-SELF-AUDIT-87-COUNT-RG132-E123",
+      "related_rule": "RG-132",
+      "related_event": "E57",
+      "classification": "ANALYTICAL_COUNT_ONLY",
+      "is_ontological_inventory": false,
+      "state": "REPOSITORY_RECORDED_CLAIM"
     }
+  },
+  "prompt_inventory": {
+    "source_path": "data/prompts.index.json",
+    "reported_total": 54,
+    "status": "PARCIAL_DECLARADO",
+    "literal_messages_recovered": 0,
+    "relationship_to_87": "DISTINCT_COUNT; DO_NOT_MERGE_OR_SUM"
   }
 }

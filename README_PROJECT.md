@@ -86,3 +86,8 @@ E117 preserva o conflito de T1 no órgão 18 Anti-fabricação: fonte RG-159–R
 ## E118 — ponteiro do manifesto no runtime
 
 A autoauditoria encontrou o construtor runtime ainda apontando para `data/cc-self-control-1-30-1.v1.json`, enquanto o horizonte durável apontava para v1.3. E118 registra a divergência; o motor foi atualizado para v1.3 e os testes/workflow agora comparam o caminho do manifesto além de IDs/tipos. Horizonte v10 preserva a sucessão e exige paridade runtime/durável.
+
+
+## E119 — separação dos eixos dos oito estados
+
+A fonte canônica distingue seis estados epistemológicos, BLOQUEADO como operacional e NEGADO como decisional. A representação anterior agrupava os dois últimos em `operational_decisional` e o runtime rotulava os oito estados/gates genericamente. E119 registra a correção: matriz v1.4, manifestações v2 e builder usam seis + um + um e rótulos canônicos.

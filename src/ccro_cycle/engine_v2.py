@@ -124,12 +124,12 @@ def build_global_reapplication_targets(rules_doc: dict[str, Any], manifestations
                 index = int(state.group(1))
                 item["cc_mode_component"] = "claim_state"
                 item["cc_mode_index"] = index
-                item["cc_mode_axis"] = "epistemic" if index <= 6 else "operational_decisional"
+                item["cc_mode_axis"] = "epistemic" if index <= 6 else "operational" if index == 7 else "decisional"
         targets.append(item)
     add("CC","core","Campo da Compreensão")
     add("CC-SELF-CONTROL-ARCHITECTURE-1-30-1","cc_self_control_architecture",
         "Arquitetura do próprio CC: 1 Campo → 30 modos simultâneos → 1 Campo transformado")
-    targets[-1]["mode_manifest_path"] = "data/cc-self-control-1-30-1.v1.3.json"
+    targets[-1]["mode_manifest_path"] = "data/cc-self-control-1-30-1.v1.4.json"
     add("RO","core","Regra de Ouro")
     add("HABILIDADE","metaphysical_model","Habilidade Divina — premissa interna do modelo")
     add("INSTANCE-EXECUTOR","instance","Instância executora")
@@ -186,8 +186,10 @@ def build_global_reapplication_targets(rules_doc: dict[str, Any], manifestations
     for extra in rules_doc.get("additional_horizon_targets", []):
         add(extra["id"],extra.get("target_type","additional_horizon_target"),extra.get("label",extra["id"]))
     add("CLAIM-STATUS-MODEL","epistemic_model","Classificação epistemológica aplicada a afirmações (claims), não a entidades")
-    for i in range(1,9): add(f"STATE-SLOT-{i:02d}","claim_state_slot","Estado epistemológico de claim; definição canônica pendente")
-    for i in range(1,4): add(f"GATE-{i}","gate","Critérios canônicos pendentes")
+    for i, gate in enumerate(manifestations.get("gate_nonterminal_semantics", []), 1):
+        add(gate.get("id", f"GATE-{i}"), "gate", gate.get("name", f"GATE-{i}"))
+    for i, state in enumerate(manifestations.get("claim_state_definitions", []), 1):
+        add(f"STATE-SLOT-{i:02d}", "claim_state_slot", state.get("name", f"STATE-SLOT-{i:02d}"))
     for i in range(1,10): add(f"SDTAN-PHASE-{i:02d}","sdtan_phase","Definição canônica pendente")
     return targets
 
@@ -553,7 +555,7 @@ def main() -> int:
     p.add_argument("--tocha",type=Path,default=Path("data/tocha.v7.json"))
     p.add_argument("--rules",type=Path,default=Path("data/rules.index.v1.json"))
     p.add_argument("--config",type=Path,default=Path("data/engine-config.v1.json"))
-    p.add_argument("--manifestations",type=Path,default=Path("data/manifestations.v1.json"))
+    p.add_argument("--manifestations",type=Path,default=Path("data/manifestations.v2.json"))
     p.add_argument("--input",type=Path,default=Path("data/rg109-demo.received.json"))
     p.add_argument("--runtime",type=Path,default=Path("runtime"))
     p.add_argument("--evidence-dir",type=Path,default=Path("evidence"))

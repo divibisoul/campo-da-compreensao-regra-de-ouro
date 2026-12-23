@@ -163,3 +163,8 @@ A autoauditoria comparou o caminho do manifesto na fila runtime e no horizonte d
 - Horizonte v10: **480 alvos únicos, 45 categorias**; 60 eventos de erro, 31 fontes, 14 conflitos abertos. A fila contém 20 rotas alternativas do ciclo RG-109.
 - Artefato **17611960084**, SHA-256 `bf26f7734b4090d0d851a78ca720e815f04968c519c50bbf9afad3454f35540a`.
 - `semantic_execution=false` e `cycle_executed=false`: paridade e persistência da fila foram comprovadas, não a execução semântica dos 480 alvos ou dos 30 modos.
+
+
+## Etapa 09 — E119: estados com eixos separados
+
+A auditoria da fonte canônica confirmou: seis estados epistemológicos; BLOQUEADO é operacional; NEGADO é decisional. E119 registra o colapso anterior. Matriz v1.4 e manifestações v2 preservam 6+1+1; builder runtime emite os eixos corretos e os nomes canônicos dos oito estados e três portões. Os mapeamentos T1/Śakti/passos dos portões e estados continuam pendentes.

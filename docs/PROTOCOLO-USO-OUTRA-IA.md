@@ -193,3 +193,8 @@ Os eixos 3D são: **altura (elevação/maturidade), comprimento (extensão/alcan
 ## 17. Conflito T1 — órgão 18 Anti-fabricação
 
 E117 registra a divergência: fonte RG-159–RG-170 = Vishnu; `manifestations.v1.json` = Brahma. Preservar ambas; não escolher por inferência. A matriz v1.3 sinaliza `INDETERMINATE_CONFLICT` e o motor não permite PASS nesse modo até fonte canônica de desempate.
+
+
+## 18. Oito estados — três eixos, não dois
+
+Preservar a classificação da fonte: REAL, PROJETADO, HIPÓTESE, NÃO MENSURÁVEL, INDETERMINADO e NÃO DEMONSTRADO são epistemológicos; BLOQUEADO é operacional; NEGADO é decisional. E119 registra a correção da representação que agrupava os dois últimos. Os nomes canônicos dos três portões e oito estados também devem aparecer nos alvos runtime, não rótulos genéricos.

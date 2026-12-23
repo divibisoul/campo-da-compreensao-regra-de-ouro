@@ -1,6 +1,6 @@
 {
   "record_id": "RULE-CORPUS-2026-12-22-v3",
-  "source_state": "E117_CONFLICT_OPEN; E118_RUNTIME_MANIFEST_POINTER_CORRECTED_TO_V1_3; SEMANTIC_APPLICATION_PENDING",
+  "source_state": "E117_CONFLICT_OPEN; E118_POINTER_FIXED; E119_STATE_AXES_SPLIT_6_EPISTEMIC_1_OPERATIONAL_1_DECISIONAL; FULL_SEMANTIC_APPLICATION_PENDING",
   "reported_count_latest": 178,
   "computed_count": 168,
   "computed_range": "RG-00..RG-177; 178 posições inclusivas; 168 registros RG presentes; 10 lacunas: RG-135..RG-138 e RG-153..RG-158",
@@ -1877,7 +1877,7 @@
     "RG-137",
     "RG-138"
   ],
-  "current_horizon_id": "HORIZON-CCRO-2026-12-22-010",
+  "current_horizon_id": "HORIZON-CCRO-2026-12-22-011",
   "current_horizon_state": "PERSISTED_QUEUE_PENDING_SEMANTIC_EXECUTION",
   "feedback_error_events": [
     {
@@ -2634,6 +2634,22 @@
         "RG-06",
         "RG-14",
         "RG-19",
+        "RG-175",
+        "RG-177"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CORRECTION_PENDING_CI"
+    },
+    {
+      "id": "E119",
+      "source_identifier": "CC-STATE-AXIS-OPERATIONAL-DECISIONAL-COLLAPSE",
+      "title": "Os estados BLOQUEADO e NEGADO foram colapsados em um único eixo operacional/decisional",
+      "detail": "A fonte canônica separa BLOQUEADO como estado operacional e NEGADO como estado decisional. A matriz v1.3 e o builder anterior agrupavam ambos como operational_decisional e os rótulos runtime de gates/estados eram genéricos. O sucessor v1.4/manifestações v2 preserva os três eixos (6 epistemológicos, 1 operacional, 1 decisional) e os nomes canônicos dos três portões e oito estados.",
+      "source": "SOURCE-SELF-AUDIT-CC-STATE-AXES-E119-2026-12-22",
+      "epistemic_state": "SOURCE_CONTRADICTION_CONFIRMED_AND_SUCCESSOR_CORRECTION",
+      "related_rules": [
+        "RG-162",
+        "RG-171",
         "RG-175",
         "RG-177"
       ],
@@ -3449,6 +3465,21 @@
         "A correção atualiza o construtor e acrescenta verificação de paridade"
       ],
       "limitations": "Finding de referência estrutural; não representa execução semântica."
+    },
+    {
+      "id": "SOURCE-SELF-AUDIT-CC-STATE-AXES-E119-2026-12-22",
+      "title": "Autoauditoria — separação dos eixos dos oito estados CC",
+      "author": "Self-audit do repositório CC–RO",
+      "year": 2026,
+      "source_type": "repository_self_audit",
+      "url": null,
+      "claims": [
+        "REAL a NÃO DEMONSTRADO são epistemológicos",
+        "BLOQUEADO é operacional",
+        "NEGADO é decisional",
+        "Labels de gates/estados devem preservar nomes canônicos"
+      ],
+      "limitations": "Finding de classificação e rótulo; não representa execução semântica dos estados."
     }
   ],
   "identifier_conflicts": [
@@ -3483,7 +3514,7 @@
       "resolution": "Preservar o evento original do repositório e o identificador de origem da nova fonte; registrar a colisão como E109."
     }
   ],
-  "latest_source_id": "SOURCE-SELF-AUDIT-CC-MANIFEST-PATH-E118-2026-12-22",
+  "latest_source_id": "SOURCE-SELF-AUDIT-CC-STATE-AXES-E119-2026-12-22",
   "additional_horizon_targets": [
     {
       "id": "TRIDEVI-CLASSICAL-TRIAD",

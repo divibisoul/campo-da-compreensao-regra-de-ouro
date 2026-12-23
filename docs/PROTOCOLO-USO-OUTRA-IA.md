@@ -198,3 +198,8 @@ E117 registra a divergência: fonte RG-159–RG-170 = Vishnu; `manifestations.v1
 ## 18. Oito estados — três eixos, não dois
 
 Preservar a classificação da fonte: REAL, PROJETADO, HIPÓTESE, NÃO MENSURÁVEL, INDETERMINADO e NÃO DEMONSTRADO são epistemológicos; BLOQUEADO é operacional; NEGADO é decisional. E119 registra a correção da representação que agrupava os dois últimos. Os nomes canônicos dos três portões e oito estados também devem aparecer nos alvos runtime, não rótulos genéricos.
+
+
+## 19. P1 — cinco camadas em cada modo
+
+Cada um dos 19 órgãos, 3 portões e 8 estados declara Contexto, Forma, Ação, Significado e Aplicação. A aplicação específica de cada modo deve ser comprovada; não preencher por inferência. E120 registra a lacuna anterior. Matriz v1.5/manifestações v3 exigem os cinco campos e bloqueiam PASS enquanto qualquer camada permanecer pendente.

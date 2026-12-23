@@ -179,3 +179,8 @@ A auditoria da fonte canônica confirmou: seis estados epistemológicos; BLOQUEA
 - Workflow run **51209872226** — PASS; commit validado `f689f37f7607494c8f0ed8456a1e299b9c81fae2`; job **158173557770**; 36 testes passaram; horizonte v11 reconciliado em **482 alvos únicos/45 categorias**.
 - Artefato **17610617779**, SHA-256 `ecaae2924c3853283010c7be05a7e58a0314e00f2369be9ee7ddcd9de8f01ba6`.
 - `semantic_execution=false`; o CI validou a fila e os contratos, não a execução semântica dos 30 modos.
+
+
+## Etapa 11 — E120: cinco camadas em todos os modos
+
+A matriz v1.5 e manifestações v3 declaram Contexto, Forma, Ação, Significado e Aplicação para os 30 modos. A aplicação específica permanece `PENDING_PER_MODE`; o motor exige as cinco camadas em cada resultado e bloqueia PASS enquanto houver pendência. Horizonte v12: 484 alvos/45 categorias; execução semântica continua falsa.

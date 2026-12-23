@@ -91,3 +91,8 @@ A autoauditoria encontrou o construtor runtime ainda apontando para `data/cc-sel
 ## E119 — separação dos eixos dos oito estados
 
 A fonte canônica distingue seis estados epistemológicos, BLOQUEADO como operacional e NEGADO como decisional. A representação anterior agrupava os dois últimos em `operational_decisional` e o runtime rotulava os oito estados/gates genericamente. E119 registra a correção: matriz v1.4, manifestações v2 e builder usam seis + um + um e rótulos canônicos.
+
+
+## E120 — P1 nos 30 modos
+
+A matriz v1.5 e manifestações v3 declaram Contexto, Forma, Ação, Significado e Aplicação para cada órgão, portão e estado. A aplicação específica permanece pendente e o motor bloqueia PASS enquanto qualquer camada estiver `PENDING_PER_MODE`. Horizonte v12: 484 alvos únicos, 45 categorias.

@@ -1,6 +1,6 @@
 {
   "record_id": "RULE-CORPUS-2026-12-22-v3",
-  "source_state": "E117_CONFLICT_OPEN; E118_POINTER_FIXED; E119_STATE_AXES_SPLIT_6_EPISTEMIC_1_OPERATIONAL_1_DECISIONAL; FULL_SEMANTIC_APPLICATION_PENDING",
+  "source_state": "E117_T1_CONFLICT_OPEN; E119_STATE_AXES_SPLIT; E120_P1_LAYERS_DECLARED_FOR_ALL_30_MODES; PER_MODE_APPLICATION_PENDING",
   "reported_count_latest": 178,
   "computed_count": 168,
   "computed_range": "RG-00..RG-177; 178 posições inclusivas; 168 registros RG presentes; 10 lacunas: RG-135..RG-138 e RG-153..RG-158",
@@ -1877,7 +1877,7 @@
     "RG-137",
     "RG-138"
   ],
-  "current_horizon_id": "HORIZON-CCRO-2026-12-22-011",
+  "current_horizon_id": "HORIZON-CCRO-2026-12-22-012",
   "current_horizon_state": "PERSISTED_QUEUE_PENDING_SEMANTIC_EXECUTION",
   "feedback_error_events": [
     {
@@ -2650,6 +2650,23 @@
       "related_rules": [
         "RG-162",
         "RG-171",
+        "RG-175",
+        "RG-177"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CORRECTION_PENDING_CI"
+    },
+    {
+      "id": "E120",
+      "source_identifier": "CC-SELF-CONTROL-P1-LAYERS-INCOMPLETE",
+      "title": "As cinco camadas P1 não estavam presentes em todos os 30 modos CC",
+      "detail": "A matriz anterior registrava cinco camadas apenas nos 19 órgãos e não as exigia para os três portões e oito estados. RG-172 exige que cada pilar declare as camadas P1. A sucessão v1.5/manifestações v3 registra as cinco camadas nos 30 modos, preservando as aplicações específicas como pendentes onde a fonte não as discrimina.",
+      "source": "SOURCE-SELF-AUDIT-CC-P1-LAYERS-E120-2026-12-22",
+      "epistemic_state": "COVERAGE_GAP_CONFIRMED_AND_SUCCESSOR_SPECIFIED",
+      "related_rules": [
+        "RG-160",
+        "RG-163",
+        "RG-172",
         "RG-175",
         "RG-177"
       ],
@@ -3480,6 +3497,20 @@
         "Labels de gates/estados devem preservar nomes canônicos"
       ],
       "limitations": "Finding de classificação e rótulo; não representa execução semântica dos estados."
+    },
+    {
+      "id": "SOURCE-SELF-AUDIT-CC-P1-LAYERS-E120-2026-12-22",
+      "title": "Autoauditoria — cobertura das cinco camadas P1 nos 30 modos",
+      "author": "Self-audit do repositório CC–RO",
+      "year": 2026,
+      "source_type": "repository_self_audit",
+      "url": null,
+      "claims": [
+        "P1 contém Contexto, Forma, Ação, Significado e Aplicação",
+        "Os 30 modos devem declarar as cinco camadas",
+        "A aplicação específica por modo continua pendente sem fonte/evidência"
+      ],
+      "limitations": "Registro estrutural das camadas; não demonstra aplicação semântica individual."
     }
   ],
   "identifier_conflicts": [
@@ -3514,7 +3545,7 @@
       "resolution": "Preservar o evento original do repositório e o identificador de origem da nova fonte; registrar a colisão como E109."
     }
   ],
-  "latest_source_id": "SOURCE-SELF-AUDIT-CC-STATE-AXES-E119-2026-12-22",
+  "latest_source_id": "SOURCE-SELF-AUDIT-CC-P1-LAYERS-E120-2026-12-22",
   "additional_horizon_targets": [
     {
       "id": "TRIDEVI-CLASSICAL-TRIAD",

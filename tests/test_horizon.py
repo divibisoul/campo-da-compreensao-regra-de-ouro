@@ -14,6 +14,8 @@ def complete_triadic_operation(claim_id="RG-147"):
     return {
         "trimurti_modes": ["Brahma", "Vishnu", "Shiva"],
         "simultaneous": True,
+        "temporal_simultaneous": True,
+        "spatial_simultaneous": True,
         "temporal_review": {
             "past": {"status": "REVIEWED", "finding": "Origem e proveniência conferidas."},
             "present": {"status": "REVIEWED", "finding": "Estado atual e evidências conferidos."},

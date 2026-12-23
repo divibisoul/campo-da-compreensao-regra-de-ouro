@@ -78,7 +78,7 @@ jobs:
           durable_ids = {item["target_id"] for item in durable["items"]}
           runtime_ids = {item["target_id"] for item in queue["items"]}
           assert durable["manifest"]["target_count"] == len(durable_ids)
-          assert durable["manifest"]["target_count"] == 490
+          assert durable["manifest"]["target_count"] == 493
           if durable_ids != runtime_ids:
             print({"durable_only": sorted(durable_ids - runtime_ids), "runtime_only": sorted(runtime_ids - durable_ids)})
           assert durable_ids == runtime_ids
@@ -132,7 +132,11 @@ jobs:
           assert {f"NUTRITION-CLASS-{i:02d}" for i in range(1,7)}.issubset(runtime_ids)
           assert {"AC-CONTRACT","FOUNDATION-O1-O13","SOURCE-USER-AUDITORIA-360-RG159-170","SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22","SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22","SOURCE-USER-CORRECAO-CC-1-30-1-RG175-177-2026-12-22","CC-SELF-CONTROL-ARCHITECTURE-1-30-1","ERROR-E114","ERROR-E115","ERROR-E116","ERROR-E117","SOURCE-SELF-AUDIT-CC-MODE-MANIFEST-2026-12-22","SOURCE-SELF-AUDIT-CC-3D-AXIS-2026-12-22","SOURCE-SELF-AUDIT-CC-ORGAN-MAPPING-DIFF-2026-12-22","CONFLICT-ERROR-ID-COLLISION-E101","CONFLICT-ORGAN-MAPPING-CONFLICT-RO-ORG-18-T1"}.issubset(runtime_ids)
           assert "RGA-RG-109-LEVELING-360-NOT-VERIFIED" in runtime_ids
-          assert {"SOURCE-USER-RG109-RG110-360-2026-12-22","MANIFESTATION-SET-87-USER-DECLARED","TRIDEVI-CCRO-RECEIVED-ELEVATION","ERROR-E122"}.issubset(runtime_ids)
+          assert {"SOURCE-USER-RG109-RG110-360-2026-12-22","MANIFESTATION-SET-87-USER-DECLARED","TRIDEVI-CCRO-RECEIVED-ELEVATION","ERROR-E122","PROMPT-INVENTORY-54-PARTIAL","SOURCE-SELF-AUDIT-87-COUNT-RG132-E123","ERROR-E123"}.issubset(runtime_ids)
+          assert next(item for item in durable["items"] if item["target_id"] == "MANIFESTATION-SET-87-USER-DECLARED")["target_type"] == "claim_provenance"
+          assert source_manifest["received_elevation_variants"]["historical_87_count_claim"]["is_ontological_inventory"] is False
+          assert source_manifest["prompt_inventory"]["reported_total"] == 54
+          assert source_manifest["prompt_inventory"]["status"] == "PARCIAL_DECLARADO"
           rules_doc = json.loads(Path("data/rules.index.v1.json").read_text(encoding="utf-8"))
           assert any(v["variant_id"] == "RG-109-EXPANSAO-360-2026-12-22" for v in next(r for r in rules_doc["rules"] if r["id"] == "RG-109")["received_formulations"])
           assert any(v["variant_id"] == "RG-110-NAO-APEGO-AUTORIA-ERRO-2026-12-22" for v in next(r for r in rules_doc["rules"] if r["id"] == "RG-110")["received_formulations"])

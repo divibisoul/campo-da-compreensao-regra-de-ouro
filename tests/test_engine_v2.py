@@ -10,7 +10,7 @@ DATA=ROOT/"data"
 
 class EngineV2Tests(unittest.TestCase):
     def test_cli_default_uses_latest_persisted_tocha(self):
-        self.assertEqual(DEFAULT_TOCHA_PATH, Path("data/tocha.v18.json"))
+        self.assertEqual(DEFAULT_TOCHA_PATH, Path("data/tocha.v19.json"))
         from ccro_cycle.engine_v2 import DEFAULT_MANIFESTATIONS_PATH
         self.assertEqual(DEFAULT_MANIFESTATIONS_PATH, Path("data/manifestations.v6.json"))
 

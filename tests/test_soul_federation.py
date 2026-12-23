@@ -92,6 +92,8 @@ class SoulFederationAuditTests(unittest.TestCase):
         self.assertIn("E119",{x["id"] for x in rules["feedback_error_events"]})
         self.assertIn("E120",{x["id"] for x in rules["feedback_error_events"]})
         self.assertIn("E121",{x["id"] for x in rules["feedback_error_events"]})
+        self.assertIn("E122",{x["id"] for x in rules["feedback_error_events"]})
+        self.assertIn("E123",{x["id"] for x in rules["feedback_error_events"]})
         self.assertIn("ORGAN-MAPPING-CONFLICT-RO-ORG-18-T1",{x["id"] for x in rules["open_conflict_targets"]})
 
     def test_jev_source_has_durable_horizon_target(self):

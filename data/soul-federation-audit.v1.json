@@ -318,6 +318,11 @@
       "id": "E112",
       "summary": "SOURCE-SOUL-JEV existed in source_registry and in the ten-repository inventory but had no matching source_reference target in horizon v5, causing a one-target discrepancy between global reapplication and durable horizon.",
       "resolution": "Added SOURCE-SOUL-JEV to horizon v5 as source_reference and E112 as error_event; expected global target count 443 and durable horizon target count 463, pending CI retest."
+    },
+    {
+      "id": "E113",
+      "summary": "Three open-conflict targets in durable horizon used raw conflict IDs while runtime prefixes each target with CONFLICT-.",
+      "resolution": "Renamed durable target IDs to CONFLICT-ERROR-ID-COLLISION-E99, CONFLICT-ERROR-ID-COLLISION-E100, and CONFLICT-SOUL-REPO-JEV-OMITTED; added E113 event; expected global/horizon counts 444/464, pending CI retest."
     }
   ],
   "execution_state": {
@@ -329,19 +334,19 @@
     "semantic_cc_ro_reapplication": "PENDING",
     "no_merge_or_deploy": true,
     "horizon_id": "HORIZON-CCRO-2026-12-22-005",
-    "horizon_target_count": 463,
+    "horizon_target_count": 464,
     "horizon_category_count": 44,
-    "current_branch_ci": "PENDING_AFTER_E112_AND_CURRENT_HEAD",
+    "current_branch_ci": "PENDING_AFTER_E113_AND_CURRENT_HEAD",
     "previous_ci": {
       "run_id": 51197237585,
       "head_sha": "f2cb4dc4129fa66d9266e7255eb0cf8ffc16778d",
       "target_count": 447,
       "semantic_execution": false
     },
-    "global_reapplication_target_count": 443,
+    "global_reapplication_target_count": 444,
     "rule_records": 165,
-    "horizon_error_event_count": 49,
-    "horizon_error_event_target_count": 54
+    "horizon_error_event_count": 50,
+    "horizon_error_event_target_count": 55
   },
   "limitations": [
     "This is a repository/source audit of identified primary files, not proof that all submodules, branches, or runtime environments were exhaustively tested.",
@@ -352,6 +357,7 @@
     "JEV is counted as an existing repository for audit completeness but remains excluded from active nucleus/peer topology.",
     "Incoming source identifiers E99/E100 collide with prior repository findings; the source identifiers are preserved and the new collision findings are E108/E109.",
     "E111 records a self-introduced duplicate-target defect in the first v5 candidate; the corrective data edits are persisted but require a fresh CI run.",
-    "E112 records and repairs the missing JEV source_reference target; CI must validate the reconciled 443/463 counts."
+    "E112 records and repairs the missing JEV source_reference target; CI must validate the reconciled 443/463 counts.",
+    "E113 records the open-conflict target namespace mismatch; the corrected durable IDs and event are persisted but require a fresh CI run."
   ]
 }

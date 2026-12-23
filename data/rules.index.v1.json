@@ -1,9 +1,9 @@
 {
   "record_id": "RULE-CORPUS-2026-12-22-v3",
-  "source_state": "NINE_REPOSITORIES_INVENTORIED; SOUL_FEDERATION_AUDIT_PARTIAL; CC_RO_REAPPLICATION_PENDING",
-  "reported_count_latest": 175,
-  "computed_count": 165,
-  "computed_range": "RG-00..RG-174 (175 posições inclusivas; 165 registros RG presentes; 10 lacunas: RG-135..RG-138 e RG-153..RG-158)",
+  "source_state": "RG-175-177_RECEIVED_AND_STRUCTURALLY_INTEGRATED; CC_SELF_APPLICATION_AND_GLOBAL_CC_RO_REAPPLICATION_PENDING",
+  "reported_count_latest": 178,
+  "computed_count": 168,
+  "computed_range": "RG-00..RG-177; 178 posições inclusivas; 168 registros RG presentes; 10 lacunas: RG-135..RG-138 e RG-153..RG-158",
   "missing_canonical_formulations": [
     "RG-31",
     "RG-32",
@@ -1762,6 +1762,83 @@
       ],
       "coverage_status": "PARTIAL_REFINEMENT",
       "coverage_note": "Cobertura preliminar identificada; exige revisão semântica e execução individual antes de qualquer estado operacional."
+    },
+    {
+      "id": "RG-175",
+      "summary": "Arquitetura 1–30–1 do próprio Campo da Compreensão",
+      "source_formulation": "Os 19 órgãos, 3 portões e 8 estados são trinta modos simultâneos de autocontrole do próprio CC; não são aparato externo ou exclusivo da RO. Arquitetura 1–30–1.",
+      "formulation": "Os 19 órgãos, 3 portões e 8 estados são trinta modos simultâneos de autocontrole do próprio CC; não são aparato externo ou exclusivo da RO. Arquitetura 1–30–1.",
+      "source": "SOURCE-USER-CORRECAO-CC-1-30-1-RG175-177-2026-12-22",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; APLICACAO SEMANTICA PENDENTE",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E114"
+      ],
+      "related_rules": [
+        "RG-98",
+        "RG-109",
+        "RG-113",
+        "RG-159",
+        "RG-160",
+        "RG-162",
+        "RG-163",
+        "RG-176",
+        "RG-177"
+      ],
+      "coverage_status": "STRUCTURAL_INTEGRATION_PENDING_SEMANTIC_APPLICATION",
+      "namespace_counts": {
+        "organs": 19,
+        "gates": 3,
+        "claim_states": 8,
+        "total_modes": 30
+      },
+      "architecture": "1-30-1"
+    },
+    {
+      "id": "RG-176",
+      "summary": "Expansão recíproca CC–RO",
+      "source_formulation": "Toda expansão da RO é também expansão do CC. Toda auditoria verifica a evolução proporcional de ambos e o nivelamento 360° do conjunto CC–RO. RO em expansão com CC estacionado é desequilíbrio arquitetural.",
+      "formulation": "Toda expansão da RO é também expansão do CC. Toda auditoria verifica a evolução proporcional de ambos e o nivelamento 360° do conjunto CC–RO. RO em expansão com CC estacionado é desequilíbrio arquitetural.",
+      "source": "SOURCE-USER-CORRECAO-CC-1-30-1-RG175-177-2026-12-22",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; APLICACAO SEMANTICA PENDENTE",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E114"
+      ],
+      "related_rules": [
+        "RG-98",
+        "RG-109",
+        "RG-113",
+        "RG-159",
+        "RG-175"
+      ],
+      "coverage_status": "STRUCTURAL_INTEGRATION_PENDING_SEMANTIC_APPLICATION"
+    },
+    {
+      "id": "RG-177",
+      "summary": "Autoverificação do Campo da Compreensão",
+      "source_formulation": "Toda verificação é o próprio CC verificando a si mesmo, inclusive suas próprias afirmações, regras, decisões, registros e critérios.",
+      "formulation": "Toda verificação é o próprio CC verificando a si mesmo, inclusive suas próprias afirmações, regras, decisões, registros e critérios.",
+      "source": "SOURCE-USER-CORRECAO-CC-1-30-1-RG175-177-2026-12-22",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; APLICACAO SEMANTICA PENDENTE",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E114"
+      ],
+      "related_rules": [
+        "RG-10",
+        "RG-13",
+        "RG-118",
+        "RG-175",
+        "RG-176"
+      ],
+      "coverage_status": "STRUCTURAL_INTEGRATION_PENDING_SEMANTIC_APPLICATION"
     }
   ],
   "count_semantics": "reported_count_latest=171 é a extensão inclusiva RG-00..RG-170; computed_count é a quantidade de registros existentes (161); dez IDs permanecem ausentes (RG-135..138 e RG-153..158). Não confundir posições do intervalo com registros reais.",
@@ -1800,7 +1877,7 @@
     "RG-137",
     "RG-138"
   ],
-  "current_horizon_id": "HORIZON-CCRO-2026-12-22-005",
+  "current_horizon_id": "HORIZON-CCRO-2026-12-22-006",
   "current_horizon_state": "PERSISTED_QUEUE_PENDING_SEMANTIC_EXECUTION",
   "feedback_error_events": [
     {
@@ -2473,6 +2550,23 @@
       ],
       "cycle_executed": false,
       "status": "FINDING_RECORDED_REPAIR_APPLIED_RETEST_PENDING"
+    },
+    {
+      "id": "E114",
+      "source_identifier": "E101",
+      "title": "Colisão de E101 — erro fundacional CC/RO versus finding técnico N06",
+      "detail": "A formulação recebida usa E101 para o erro de separação entre CC e RO. O repositório já usa E101 para o finding técnico N06 sobre health sem validação semântica. Preservar ambos; E114 registra a colisão sem sobrescrever E101.",
+      "source": "SOURCE-USER-CORRECAO-CC-1-30-1-RG175-177-2026-12-22",
+      "epistemic_state": "IDENTIFIER_COLLISION_CONFIRMED_BY_REPOSITORY_INSPECTION",
+      "related_rules": [
+        "RG-35",
+        "RG-139",
+        "RG-175",
+        "RG-176",
+        "RG-177"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
     }
   ],
   "open_conflict_targets": [
@@ -2555,6 +2649,13 @@
       "detail": "Registrar JEV como repositório excluído da federação ativa; não converter em núcleo N08 ou peer Mesh.",
       "source": "SOURCE-SOUL-JEV",
       "status": "ABERTO_PARA_RECONCILIACAO_DE_INVENTARIO"
+    },
+    {
+      "id": "ERROR-ID-COLLISION-E101",
+      "title": "Colisão E101 — erro fundacional CC/RO versus finding técnico N06",
+      "detail": "Preservar E101 técnico do N06 e a fonte conceitual recebida; E114 registra a colisão. Não renomear nem sobrescrever o evento técnico.",
+      "source": "SOURCE-USER-CORRECAO-CC-1-30-1-RG175-177-2026-12-22",
+      "status": "OPEN_PRESERVE_BOTH_IDENTITIES"
     }
   ],
   "preflight_findings": [
@@ -3198,6 +3299,22 @@
         "JEV permanece excluído como nono núcleo ativo"
       ],
       "limitations": "Inventário apenas; não adicionar ao peer_set Mesh nem ao conjunto de sete núcleos ativos sem decisão arquitetural explícita."
+    },
+    {
+      "id": "SOURCE-USER-CORRECAO-CC-1-30-1-RG175-177-2026-12-22",
+      "title": "Correção fundacional do CC — arquitetura 1–30–1, RG-175–RG-177 e E101",
+      "author": "Usuário — fonte primária do modelo interno",
+      "year": 2026,
+      "source_type": "user_supplied_internal_model_specification",
+      "url": null,
+      "claims": [
+        "19 órgãos + 3 portões + 8 estados = 30 modos do próprio CC",
+        "Arquitetura 1–30–1",
+        "Expansão recíproca CC–RO",
+        "Autoverificação do CC",
+        "E101 conceitual colide com E101 técnico N06"
+      ],
+      "limitations": "Modelo interno recebido; não comprova aplicação semântica individual nem execução integrada."
     }
   ],
   "identifier_conflicts": [
@@ -3232,7 +3349,7 @@
       "resolution": "Preservar o evento original do repositório e o identificador de origem da nova fonte; registrar a colisão como E109."
     }
   ],
-  "latest_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+  "latest_source_id": "SOURCE-USER-CORRECAO-CC-1-30-1-RG175-177-2026-12-22",
   "additional_horizon_targets": [
     {
       "id": "TRIDEVI-CLASSICAL-TRIAD",

@@ -139,3 +139,12 @@ A comparação da matriz v1.2 com `data/manifestations.v1.json` encontrou uma di
 A configuração `CCRO_EXTENDED_FOUR_MODE` é registrada para os 19 órgãos, mantendo a distinção entre Tridevi clássica e configuração ampliada de quatro modos. Os três portões e oito estados seguem sem mapeamento T1/Śakti canônico recuperado; não inventar.
 
 A fila sucessora é o horizonte v9, com 478 alvos únicos e 45 categorias. A execução semântica continua pendente.
+
+
+## Etapa 06 — runtime de fila e reconciliação integral
+
+- Workflow run **51209138956** — PASS; commit validado `4f96fd5b499b72e4d5a36d085d9cc18b10c47af4`; job **158171073263**.
+- **36 testes** passaram. O ciclo RG-109 gerou 20 achados e 20 rotas alternativas persistidas, mantendo `TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE`, `cycle_executed=false` e `terminal_blocked=false`.
+- A fila de runtime e o horizonte durável v9 foram reconciliados: **478 alvos únicos, 45 categorias**, incluindo E117, a fonte e o conflito T1 do órgão 18. A verificação comparou os IDs e tipos da fila integral.
+- Artefato **17609849431**, `ccro-cycle-runtime-evidence`, SHA-256 `2c4bfa8535a020b31aaa15a879dc2d9a2b785f95a3d10609f6f863d955f63722`.
+- O runtime explicitamente registrou `semantic_execution=false`. A fila integral foi construída e validada; os 478 alvos e os 30 modos não foram declarados semanticamente executados.

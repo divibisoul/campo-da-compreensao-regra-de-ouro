@@ -1897,7 +1897,7 @@
     "RG-137",
     "RG-138"
   ],
-  "current_horizon_id": "HORIZON-CCRO-2026-12-22-014",
+  "current_horizon_id": "HORIZON-CCRO-2026-12-22-015",
   "current_horizon_state": "PERSISTED_QUEUE_PENDING_SEMANTIC_EXECUTION",
   "feedback_error_events": [
     {
@@ -2727,6 +2727,25 @@
       ],
       "cycle_executed": false,
       "status": "FINDING_RECORDED_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E123",
+      "source_identifier": "CCRO-87-COUNT-MISCLASSIFIED-AS-MANIFESTATION-SET",
+      "title": "A contagem analítica histórica 87 foi classificada indevidamente como inventário de manifestações",
+      "detail": "O registro E57/RG-132 afirma que 87 é contagem analítica e não inventário ontológico. O índice de prompts é separado: 54 unidades parciais, zero mensagens literais recuperadas. O alvo foi reclassificado como claim_provenance, preservando a versão anterior do horizonte.",
+      "source": "SOURCE-SELF-AUDIT-87-COUNT-RG132-E123",
+      "epistemic_state": "REPOSITORY_SOURCE_CONFIRMED_AND_TARGET_RECLASSIFIED; GLOBAL_REAPPLICATION_PENDING",
+      "related_rules": [
+        "RG-98",
+        "RG-109",
+        "RG-110",
+        "RG-132",
+        "RG-175",
+        "RG-176",
+        "RG-177"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CORRECTION_PENDING_CI"
     }
   ],
   "open_conflict_targets": [
@@ -3595,6 +3614,20 @@
         "Aplicação conceitual à Tridevi/Śakti, Hanuman, Sun Wukong e conjunto declarado de 87 elementos"
       ],
       "limitations": "Formulação recebida; não demonstra aplicação individual, verificação histórica universal, execução semântica, medição 3D ou persistência operacional."
+    },
+    {
+      "id": "SOURCE-SELF-AUDIT-87-COUNT-RG132-E123",
+      "title": "Auditoria E57/RG-132 — contagem analítica 87 e índice parcial de prompts",
+      "author": "Autoauditoria do repositório CC–RO",
+      "year": 2026,
+      "source_type": "repository_self_audit",
+      "url": null,
+      "claims": [
+        "87 elementos é contagem analítica histórica, não inventário ontológico",
+        "RG-132 exige que toda contagem seja declarada analítica",
+        "O índice de prompts declara 54 unidades parciais e zero mensagens literais recuperadas"
+      ],
+      "limitations": "Não recupera 87 itens individuais nem a transcrição literal completa dos prompts."
     }
   ],
   "identifier_conflicts": [
@@ -3883,13 +3916,18 @@
     },
     {
       "id": "MANIFESTATION-SET-87-USER-DECLARED",
-      "target_type": "manifestation",
-      "label": "Conjunto declarado de 87 elementos — inventário individual e reconciliação pendentes"
+      "target_type": "claim_provenance",
+      "label": "87 elementos — contagem analítica histórica (RG-132), não inventário ontológico"
     },
     {
       "id": "TRIDEVI-CCRO-RECEIVED-ELEVATION",
       "target_type": "taxonomy_boundary",
       "label": "Variante interpretativa CC–RO: Saraswati, Parvati e Kali; Lakshmi em paralelo — preservar ao lado da Tridevi clássica"
+    },
+    {
+      "id": "PROMPT-INVENTORY-54-PARTIAL",
+      "target_type": "claim_provenance",
+      "label": "Índice parcial de 54 prompts referidos; 0 mensagens literais recuperadas"
     }
   ]
 }

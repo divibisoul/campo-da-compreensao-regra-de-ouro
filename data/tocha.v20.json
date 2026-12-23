@@ -89,7 +89,7 @@
     "E113": "CONFIRMED: conflict targets lacked required CONFLICT- prefix; three IDs corrected in durable horizon; retest pending",
     "E122": "RECEIVED_AND_REGISTERED; RG-109/110 360-DEGREE REAPPLICATION PENDING",
     "E123": "REPOSITORY_SOURCE_CONFIRMED; 87 IS ANALYTICAL COUNT UNDER RG-132; PROMPT INDEX 54 IS DISTINCT AND PARTIAL",
-    "E124": "CONFIRMED_CI_INTEGRATION_MISMATCH; corrected defaults/tests/workflow; final CI pass #51228872488; candidate RGA-E124 pending full AC and formal T3 evidence"
+    "E124": "CONFIRMED_CI_INTEGRATION_MISMATCH; defaults/workflow reconciled; residual test assertion 475->477 found and corrected; final CI pending; candidate RGA-E124 pending full AC and formal T3 evidence"
   },
   "prior_cycle": {
     "cycle_id": "CYC-07856d1e7c5d427995d1d19d505af855",
@@ -251,7 +251,7 @@
     "category_count": 31
   },
   "current_branch_ci_validation": {
-    "status": "PENDING_CI_AFTER_E124_AND_HORIZON_V18",
+    "status": "PENDING_CI_AFTER_RESIDUAL_ASSERTION_FIX",
     "workflow": "CCRO Cycle Engine Tests",
     "validated_commit_sha": null,
     "workflow_run_id": null,

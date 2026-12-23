@@ -78,7 +78,7 @@ jobs:
           durable_ids = {item["target_id"] for item in durable["items"]}
           runtime_ids = {item["target_id"] for item in queue["items"]}
           assert durable["manifest"]["target_count"] == len(durable_ids)
-          assert durable["manifest"]["target_count"] == 489
+          assert durable["manifest"]["target_count"] == 490
           if durable_ids != runtime_ids:
             print({"durable_only": sorted(durable_ids - runtime_ids), "runtime_only": sorted(runtime_ids - durable_ids)})
           assert durable_ids == runtime_ids

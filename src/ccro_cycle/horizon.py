@@ -103,7 +103,7 @@ def build_horizon_queue(
                     "status": "PENDING_T1_T2_T3_AND_1_3_3_REVIEW",
                     "trimurti_modes": [], "simultaneous": False,
                     "temporal_simultaneous": False, "spatial_simultaneous": False,
-                    "temporal_review": {}, "spatial_review": {},
+                    "temporal_review": {}, "spatial_review": {}, "process_arc_review": {},
                     "state_framing": {},
                     "error_transmutation": {"status": "PENDING"},
                     "cycle_executed": False,

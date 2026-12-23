@@ -74,11 +74,11 @@ jobs:
           reapp = json.loads(reapps[0].read_text(encoding="utf-8"))
           rules = json.loads(Path("data/rules.index.v1.json").read_text(encoding="utf-8"))
           queue = build_horizon_queue(cycle, reapp, rules["current_horizon_id"])
-          durable = json.loads(Path("data/horizon-cycle.v13.json").read_text(encoding="utf-8"))
+          durable = json.loads(Path("data/horizon-cycle.v14.json").read_text(encoding="utf-8"))
           durable_ids = {item["target_id"] for item in durable["items"]}
           runtime_ids = {item["target_id"] for item in queue["items"]}
           assert durable["manifest"]["target_count"] == len(durable_ids)
-          assert durable["manifest"]["target_count"] == 486
+          assert durable["manifest"]["target_count"] == 489
           if durable_ids != runtime_ids:
             print({"durable_only": sorted(durable_ids - runtime_ids), "runtime_only": sorted(runtime_ids - durable_ids)})
           assert durable_ids == runtime_ids
@@ -124,6 +124,10 @@ jobs:
           assert {f"NUTRITION-CLASS-{i:02d}" for i in range(1,7)}.issubset(runtime_ids)
           assert {"AC-CONTRACT","FOUNDATION-O1-O13","SOURCE-USER-AUDITORIA-360-RG159-170","SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22","SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22","SOURCE-USER-CORRECAO-CC-1-30-1-RG175-177-2026-12-22","CC-SELF-CONTROL-ARCHITECTURE-1-30-1","ERROR-E114","ERROR-E115","ERROR-E116","ERROR-E117","SOURCE-SELF-AUDIT-CC-MODE-MANIFEST-2026-12-22","SOURCE-SELF-AUDIT-CC-3D-AXIS-2026-12-22","SOURCE-SELF-AUDIT-CC-ORGAN-MAPPING-DIFF-2026-12-22","CONFLICT-ERROR-ID-COLLISION-E101","CONFLICT-ORGAN-MAPPING-CONFLICT-RO-ORG-18-T1"}.issubset(runtime_ids)
           assert "RGA-RG-109-LEVELING-360-NOT-VERIFIED" in runtime_ids
+          assert {"SOURCE-USER-RG109-RG110-360-2026-12-22","MANIFESTATION-SET-87-USER-DECLARED","TRIDEVI-CCRO-RECEIVED-ELEVATION","ERROR-E122"}.issubset(runtime_ids)
+          rules_doc = json.loads(Path("data/rules.index.v1.json").read_text(encoding="utf-8"))
+          assert any(v["variant_id"] == "RG-109-EXPANSAO-360-2026-12-22" for v in next(r for r in rules_doc["rules"] if r["id"] == "RG-109")["received_formulations"])
+          assert any(v["variant_id"] == "RG-110-NAO-APEGO-AUTORIA-ERRO-2026-12-22" for v in next(r for r in rules_doc["rules"] if r["id"] == "RG-110")["received_formulations"])
           assert {f"SOUL-REPO-{n}" for n in ["CCRO","N01","N02","N03","N04","N05","N06","N07","SARA","JEV"]}.issubset(runtime_ids)
           assert {f"SOURCE-SOUL-{n}" for n in ["CCRO","N01","N02","N03","N04","N05","N06","N07","SARA","JEV"]}.issubset(runtime_ids)
           assert "SOUL-MESH-CONTRACT-1.1.0" in runtime_ids

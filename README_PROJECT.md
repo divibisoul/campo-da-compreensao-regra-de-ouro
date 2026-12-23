@@ -73,3 +73,8 @@ Autoauditoria da matriz 1–30–1: a primeira versão v1 tinha desalinhamento d
 ## E116 — recuperação da fonte 3D e matriz v1.2
 
 A fonte recebida recupera T1, Śakti e passo do ciclo para os 19 órgãos; a matriz v1.2 incorpora esses campos por órgão e preserva proveniência. Os cinco níveis de cada órgão continuam pendentes porque a fonte não os discrimina individualmente. A nomenclatura 3D foi corrigida para altura/maturidade, comprimento/alcance e profundidade/análise. Horizonte v8: 475 alvos únicos, 45 categorias; execução semântica dos 30 modos permanece pendente.
+
+
+## E117 — divergência T1 no órgão 18
+
+A comparação 360° recuperou divergência entre a fonte RG-159–RG-170 (Vishnu para Anti-fabricação) e `data/manifestations.v1.json` (Brahma). Nenhuma variante foi apagada ou escolhida por inferência. E117 e um conflito aberto preservam as duas fontes; a matriz v1.3 marca o T1 do órgão 18 como `INDETERMINATE_CONFLICT` e o motor impede PASS até reconciliação canônica. Horizonte v9 preserva a divergência como alvo auditável.

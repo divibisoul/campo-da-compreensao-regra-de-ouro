@@ -1,6 +1,6 @@
 {
   "record_id": "RULE-CORPUS-2026-12-22-v3",
-  "source_state": "RG175-177_STRUCTURAL; E115_MATRIX_ALIGNMENT_CORRECTED_V1_1; E116_3D_AXIS_SOURCE_ALIGNMENT_CORRECTION_PENDING_CI",
+  "source_state": "RG175-177_STRUCTURAL; 19 ORGAN MAPPINGS RECOVERED; E117 T1 CONFLICT RO-ORG-18 OPEN; GATE/STATE MAPPINGS PENDING",
   "reported_count_latest": 178,
   "computed_count": 168,
   "computed_range": "RG-00..RG-177; 178 posições inclusivas; 168 registros RG presentes; 10 lacunas: RG-135..RG-138 e RG-153..RG-158",
@@ -1877,7 +1877,7 @@
     "RG-137",
     "RG-138"
   ],
-  "current_horizon_id": "HORIZON-CCRO-2026-12-22-008",
+  "current_horizon_id": "HORIZON-CCRO-2026-12-22-009",
   "current_horizon_state": "PERSISTED_QUEUE_PENDING_SEMANTIC_EXECUTION",
   "feedback_error_events": [
     {
@@ -2605,6 +2605,23 @@
       ],
       "cycle_executed": false,
       "status": "FINDING_RECORDED_CORRECTION_VERSIONED"
+    },
+    {
+      "id": "E117",
+      "source_identifier": "RO-ORG-18-T1-MAPPING-CONFLICT",
+      "title": "Divergência de T1 para Anti-fabricação entre fontes do repositório",
+      "detail": "A fonte de auditoria RG-159–RG-170 atribui Vishnu ao órgão 18 Anti-fabricação; data/manifestations.v1.json registra Brahma. Ambos os registros são preservados. A matriz v1.3 mantém o valor da fonte de auditoria como variante recebida, marca o campo INDETERMINADO_CONFLICT e bloqueia PASS até reconciliação explícita.",
+      "source": "SOURCE-SELF-AUDIT-CC-ORGAN-MAPPING-DIFF-2026-12-22",
+      "epistemic_state": "CONFLICT_CONFIRMED_BOTH_VARIANTS_PRESERVED",
+      "related_rules": [
+        "RG-160",
+        "RG-171",
+        "RG-172",
+        "RG-175",
+        "RG-177"
+      ],
+      "cycle_executed": false,
+      "status": "OPEN_CONFLICT_REQUIRES_CANONICAL_RECONCILIATION"
     }
   ],
   "open_conflict_targets": [
@@ -2694,6 +2711,13 @@
       "detail": "Preservar E101 técnico do N06 e a fonte conceitual recebida; E114 registra a colisão. Não renomear nem sobrescrever o evento técnico.",
       "source": "SOURCE-USER-CORRECAO-CC-1-30-1-RG175-177-2026-12-22",
       "status": "OPEN_PRESERVE_BOTH_IDENTITIES"
+    },
+    {
+      "id": "ORGAN-MAPPING-CONFLICT-RO-ORG-18-T1",
+      "title": "Conflito T1 — Anti-fabricação (RO-ORG-18)",
+      "detail": "Fonte RG-159–RG-170: Vishnu; manifestations.v1.json: Brahma. Preservar ambas as variantes; não escolher por inferência.",
+      "source": "SOURCE-SELF-AUDIT-CC-ORGAN-MAPPING-DIFF-2026-12-22",
+      "status": "OPEN_INDETERMINATE_PENDING_CANONICAL_RECONCILIATION"
     }
   ],
   "preflight_findings": [
@@ -3380,6 +3404,20 @@
         "A sucessão v1.2/v8 corrige a nomenclatura sem apagar versões"
       ],
       "limitations": "Finding de alinhamento semântico da representação 3D; não prova nivelamento operacional."
+    },
+    {
+      "id": "SOURCE-SELF-AUDIT-CC-ORGAN-MAPPING-DIFF-2026-12-22",
+      "title": "Autoauditoria — divergência T1 do órgão 18 Anti-fabricação",
+      "author": "Self-audit do repositório CC–RO",
+      "year": 2026,
+      "source_type": "repository_self_audit",
+      "url": null,
+      "claims": [
+        "A fonte de auditoria RG-159–RG-170 registra Vishnu no órgão 18",
+        "manifestations.v1.json registra Brahma no órgão 18",
+        "As duas variantes são preservadas e o campo fica indeterminado até reconciliação"
+      ],
+      "limitations": "Não escolhe uma variante nem autoriza PASS sem fonte canônica de desempate."
     }
   ],
   "identifier_conflicts": [
@@ -3414,7 +3452,7 @@
       "resolution": "Preservar o evento original do repositório e o identificador de origem da nova fonte; registrar a colisão como E109."
     }
   ],
-  "latest_source_id": "SOURCE-SELF-AUDIT-CC-3D-AXIS-2026-12-22",
+  "latest_source_id": "SOURCE-SELF-AUDIT-CC-ORGAN-MAPPING-DIFF-2026-12-22",
   "additional_horizon_targets": [
     {
       "id": "TRIDEVI-CLASSICAL-TRIAD",

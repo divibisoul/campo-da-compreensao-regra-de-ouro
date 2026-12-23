@@ -41,7 +41,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertFalse(result["terminal_blocked"])
         self.assertEqual(result["finding_count"],20)
         reapp=json.loads((self.runtime/"reapplications"/(result["global_reapplication_id"]+".json")).read_text(encoding="utf-8"))
-        self.assertEqual(reapp["target_count"],475)
+        self.assertEqual(reapp["target_count"],478)
         targets={x["target_id"] for x in reapp["targets"]}
         self.assertTrue(set(result["alternative_rules_created"]).issubset(targets))
         self.assertEqual(len(list((self.runtime/"recovery_rules").glob("*.json"))),20)
@@ -88,7 +88,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertTrue({"CC","RO","INSTANCE-EXECUTOR","INSTANCE-OBSERVER","HABILIDADE","ENR","MRO","RE","CCRO-HORIZON-360"}.issubset(ids))
         self.assertTrue({f"RG-{i}" for i in range(135,139)}.issubset(ids))
         self.assertTrue({f"RG-{i}" for i in range(139,148)}.issubset(ids))
-        self.assertEqual(len(targets),455)
+        self.assertEqual(len(targets),458)
         self.assertTrue({f"AUDIT-DIMENSION-{i:02d}" for i in range(1,15)}.issubset(ids))
         self.assertTrue({"CONSCIOUSNESS-MODE-PHENOMENAL","CONSCIOUSNESS-MODE-ACCESS","CONSCIOUSNESS-MODE-SELF-AWARENESS","CONSCIOUSNESS-MODE-META","MANUAL-VOLUME-I-BRAHMA","CLAIM-STATUS-MODEL"}.issubset(ids))
         self.assertTrue({f"ERROR-E{i}" for i in range(55,60)}.issubset(ids))
@@ -114,7 +114,7 @@ class EngineV2Tests(unittest.TestCase):
         rules=self.load("rules.index.v1.json")
         self.assertTrue({"RG-175","RG-176","RG-177"}.issubset({x["id"] for x in rules["rules"]}))
         targets=build_global_reapplication_targets(rules,self.load("manifestations.v1.json"))
-        self.assertEqual(len(targets),455)
+        self.assertEqual(len(targets),458)
         modes=[x for x in targets if x.get("cc_self_control_mode") is True]
         self.assertEqual(len(modes),30)
         self.assertEqual({x["cc_mode_component"] for x in modes},{"organ","gate","claim_state"})
@@ -126,7 +126,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertIn("E114",{x["id"] for x in rules["feedback_error_events"]})
 
     def test_cc_mode_manifest_defines_all_30_without_claiming_execution(self):
-        manifest=self.load("cc-self-control-1-30-1.v1.2.json")
+        manifest=self.load("cc-self-control-1-30-1.v1.3.json")
         self.assertEqual(manifest["architecture"],"1-30-1")
         self.assertEqual(manifest["mode_counts"],{"organs":19,"gates":3,"claim_states":8,"total":30})
         self.assertEqual(len(manifest["modes"]),30)
@@ -154,6 +154,10 @@ class EngineV2Tests(unittest.TestCase):
         actual=[(x["cycle_step"],x["t1_mode"],x["shakti_mode"]) for x in organs]
         self.assertEqual(actual,expected)
         self.assertTrue(all(x["mapping_source_id"]=="SOURCE-USER-AUDITORIA-360-RG159-170" for x in organs))
+        self.assertEqual(organs[17]["t1_mapping_state"],"INDETERMINATE_CONFLICT")
+        self.assertEqual(organs[17]["mapping_conflicts"][0]["existing_manifestation_value"],"Brahma")
+        self.assertEqual(organs[17]["mapping_conflicts"][0]["audit_source_value"],"Vishnu")
+        self.assertTrue(all(x["shakti_configuration"]=="CCRO_EXTENDED_FOUR_MODE" for x in organs))
         self.assertTrue(all(all(v=="PENDING_SOURCE_MAPPING" for v in x["five_layers"].values()) for x in organs))
         unresolved=[x for x in manifest["modes"] if x["mode_component"] in {"gate","claim_state"}]
         self.assertTrue(all(x["t1_mode"]=="PENDING_SOURCE_MAPPING" and x["shakti_mode"]=="PENDING_SOURCE_MAPPING" for x in unresolved))

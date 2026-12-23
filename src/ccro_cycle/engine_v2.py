@@ -255,7 +255,7 @@ def validate_leveling_360(cycle_input: dict[str, Any], targets: list[dict[str, A
         "elevated_tradition_results": ["source", "t1_mode", "cycle_step", "shakti_mode"],
         "elevated_system_results": ["source", "t1_mode", "cycle_step", "shakti_mode"],
         "record_organ_results": ["record_id", "identity", "mode", "cycle_step", "shakti_mode", "durability_state"],
-        "cc_self_control_mode_results": ["mode_id", "mode_component", "identity", "function", "trigger", "avoids", "cc_application", "ro_application", "cycle_step", "t1_mode", "shakti_mode", "axes_3d", "temporal_scope"],
+        "cc_self_control_mode_results": ["mode_id", "mode_component", "identity", "function", "trigger", "avoids", "cc_application", "ro_application", "cycle_step", "t1_mode", "t1_mapping_state", "shakti_mode", "axes_3d", "temporal_scope"],
     }
     for key, count in expected.items():
         values = cycle_input.get(key)
@@ -309,6 +309,8 @@ def validate_leveling_360(cycle_input: dict[str, Any], targets: list[dict[str, A
                     return value is None
                 if any(unresolved(item.get(key)) for key in ("t1_mode", "shakti_mode", "cycle_step")):
                     missing.append(f"cc_self_control_mode_results[{index}]:unresolved_canonical_mapping")
+                if item.get("mode_component") == "organ" and item.get("t1_mapping_state") not in {"SOURCE_MATCH_CONFIRMED", "RESOLVED_WITH_EVIDENCE"}:
+                    missing.append(f"cc_self_control_mode_results[{index}]:t1_mapping_conflict_or_unresolved")
                 if isinstance(axes, dict) and any(unresolved(value) for value in axes.values()):
                     missing.append(f"cc_self_control_mode_results[{index}]:axes_3d_unresolved")
                 if isinstance(temporal, dict) and any(unresolved(value) for value in temporal.values()):

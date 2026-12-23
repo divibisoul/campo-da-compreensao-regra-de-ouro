@@ -17,8 +17,8 @@
     "source_variants": "PRESERVE_BRANCHES_AND_DO_NOT_MIX_SOURCE_SEQUENCES"
   },
   "manifest": {
-    "target_count": 490,
-    "unique_target_count": 490,
+    "target_count": 493,
+    "unique_target_count": 493,
     "duplicate_target_ids": [],
     "category_count": 45,
     "by_category": {
@@ -88,12 +88,14 @@
         ]
       },
       "claim_provenance": {
-        "count": 4,
+        "count": 6,
         "target_ids": [
           "AVATARA-TRADITION-VS-CCRO-DEFINITION",
           "CLAIM-SAT-CHIT-ANANDA-SHIVA",
           "CLAIM-SHIVA-KALA-STATIC",
-          "CLAIM-TRIMURTI-SIMULTANEITY"
+          "CLAIM-TRIMURTI-SIMULTANEITY",
+          "MANIFESTATION-SET-87-USER-DECLARED",
+          "PROMPT-INVENTORY-54-PARTIAL"
         ]
       },
       "claim_state_slot": {
@@ -165,7 +167,7 @@
         ]
       },
       "error_event": {
-        "count": 64,
+        "count": 65,
         "target_ids": [
           "ERROR-E100",
           "ERROR-E101",
@@ -190,6 +192,7 @@
           "ERROR-E120",
           "ERROR-E121",
           "ERROR-E122",
+          "ERROR-E123",
           "ERROR-E55",
           "ERROR-E56",
           "ERROR-E57",
@@ -275,9 +278,8 @@
         ]
       },
       "manifestation": {
-        "count": 3,
+        "count": 2,
         "target_ids": [
-          "MANIFESTATION-SET-87-USER-DECLARED",
           "SHIVA-MANIFESTATION-01",
           "SHIVA-MANIFESTATION-02"
         ]
@@ -642,7 +644,7 @@
         ]
       },
       "source_reference": {
-        "count": 35,
+        "count": 36,
         "target_ids": [
           "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
           "SOURCE-S01-IEP-KASHMIRI",
@@ -658,6 +660,7 @@
           "SOURCE-S11-DAI-SHARABHA",
           "SOURCE-S12-OXFORD-KALI-PARVATI",
           "SOURCE-S13-KINSLEY-KALI",
+          "SOURCE-SELF-AUDIT-87-COUNT-RG132-E123",
           "SOURCE-SELF-AUDIT-CC-3D-AXIS-2026-12-22",
           "SOURCE-SELF-AUDIT-CC-MANIFEST-PATH-E118-2026-12-22",
           "SOURCE-SELF-AUDIT-CC-MODE-MANIFEST-2026-12-22",
@@ -21814,8 +21817,8 @@
     },
     {
       "target_id": "MANIFESTATION-SET-87-USER-DECLARED",
-      "target_type": "manifestation",
-      "label": "Conjunto declarado de 87 elementos — inventário individual e reconciliação pendentes",
+      "target_type": "claim_provenance",
+      "label": "87 elementos — contagem analítica histórica (RG-132), não inventário ontológico",
       "horizon_id": "HORIZON-CCRO-2026-12-22-015",
       "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
       "cc": {
@@ -21902,6 +21905,135 @@
       "target_id": "ERROR-E122",
       "target_type": "error_event",
       "label": "E122 — elevação assimétrica entre regras/auditoria e manifestações",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-015",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "height_and_maturity": "PENDING",
+        "length_and_reach": "PENDING",
+        "depth_and_analysis": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "PROMPT-INVENTORY-54-PARTIAL",
+      "target_type": "claim_provenance",
+      "label": "Índice parcial de 54 prompts referidos; 0 mensagens literais recuperadas",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-015",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "height_and_maturity": "PENDING",
+        "length_and_reach": "PENDING",
+        "depth_and_analysis": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "ERROR-E123",
+      "target_type": "error_event",
+      "label": "E123 — contagem analítica 87 classificada indevidamente como inventário",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-015",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "height_and_maturity": "PENDING",
+        "length_and_reach": "PENDING",
+        "depth_and_analysis": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "SOURCE-SELF-AUDIT-87-COUNT-RG132-E123",
+      "target_type": "source_reference",
+      "label": "Auditoria E57/RG-132 — contagem analítica 87 e índice parcial de prompts",
       "horizon_id": "HORIZON-CCRO-2026-12-22-015",
       "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
       "cc": {

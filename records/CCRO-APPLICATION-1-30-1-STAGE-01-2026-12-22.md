@@ -153,3 +153,13 @@ A fila sucessora é o horizonte v9, com 478 alvos únicos e 45 categorias. A exe
 ## Etapa 07 — E118: paridade do ponteiro do manifesto
 
 A autoauditoria comparou o caminho do manifesto na fila runtime e no horizonte durável. O motor ainda emitia v1 enquanto o horizonte usava v1.3. E118 registra a divergência; o construtor foi atualizado para v1.3 e os testes/workflow agora verificam explicitamente a igualdade dos caminhos, além de IDs e tipos. O horizonte sucessor v10 e Tocha v12 preservam a genealogia. CI do sucessor pendente; não declarar paridade até o workflow confirmar.
+
+
+## Etapa 08 — E118: paridade runtime/durável comprovada
+
+- Workflow run **51209457230** — PASS; commit validado `871122ff24e5ad7e6dd4030c60428bf2c63f3098`; job **158172139819**.
+- **36 testes** passaram; o ciclo RG-109 e a verificação dos artefatos persistidos passaram; a fila runtime foi reconciliada com o horizonte durável v10.
+- O workflow comparou explicitamente `mode_manifest_path` da arquitetura CC 1–30–1 e confirmou que ambos apontam para `data/cc-self-control-1-30-1.v1.3.json`. E118 permanece no histórico como finding corrigido; o contrato agora impede regressão silenciosa do ponteiro.
+- Horizonte v10: **480 alvos únicos, 45 categorias**; 60 eventos de erro, 31 fontes, 14 conflitos abertos. A fila contém 20 rotas alternativas do ciclo RG-109.
+- Artefato **17611960084**, SHA-256 `bf26f7734b4090d0d851a78ca720e815f04968c519c50bbf9afad3454f35540a`.
+- `semantic_execution=false` e `cycle_executed=false`: paridade e persistência da fila foram comprovadas, não a execução semântica dos 480 alvos ou dos 30 modos.

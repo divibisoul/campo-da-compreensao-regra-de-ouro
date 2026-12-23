@@ -3,12 +3,15 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
-from ccro_cycle.engine_v2 import audit_inventory, build_global_reapplication_targets, cycle, validate_leveling_360, verify_evidence_refs
+from ccro_cycle.engine_v2 import DEFAULT_TOCHA_PATH, audit_inventory, build_global_reapplication_targets, cycle, validate_leveling_360, verify_evidence_refs
 
 ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/"data"
 
 class EngineV2Tests(unittest.TestCase):
+    def test_cli_default_uses_latest_persisted_tocha(self):
+        self.assertEqual(DEFAULT_TOCHA_PATH, Path("data/tocha.v18.json"))
+
     def setUp(self):
         self.tmp=tempfile.TemporaryDirectory()
         self.root=Path(self.tmp.name)

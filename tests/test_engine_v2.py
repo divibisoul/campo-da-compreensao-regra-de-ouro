@@ -135,6 +135,11 @@ class EngineV2Tests(unittest.TestCase):
         self.assertEqual(manifest["mode_counts"],{"organs":19,"gates":3,"claim_states":8,"total":30})
         self.assertTrue(all(set(x["five_layers"])=={"context","form","action","meaning","application"} for x in manifest["modes"]))
         self.assertTrue(all(all(v["application_state"]=="PENDING_PER_MODE" for v in x["five_layers"].values()) for x in manifest["modes"]))
+        source_manifest=self.load("manifestations.v3.json")
+        source_modes=source_manifest["rule_of_gold_organs"]+source_manifest["gate_nonterminal_semantics"]+source_manifest["claim_state_definitions"]
+        self.assertEqual(len(source_modes),30)
+        self.assertTrue(all(x["cc_self_control_mode"] is True and x["cc_self_control_architecture"]=="1-30-1" for x in source_modes))
+        self.assertTrue(all(set(x["p1_layers"])=={"context","form","action","meaning","application"} for x in source_modes))
         self.assertEqual(len(manifest["modes"]),30)
         self.assertEqual(len({x["mode_id"] for x in manifest["modes"]}),30)
         self.assertTrue(all(x["status"]=="PENDING_SEMANTIC_APPLICATION" for x in manifest["modes"]))
@@ -164,7 +169,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertEqual(organs[17]["mapping_conflicts"][0]["existing_manifestation_value"],"Brahma")
         self.assertEqual(organs[17]["mapping_conflicts"][0]["audit_source_value"],"Vishnu")
         self.assertTrue(all(x["shakti_configuration"]=="CCRO_EXTENDED_FOUR_MODE" for x in organs))
-        self.assertTrue(all(all(v=="PENDING_SOURCE_MAPPING" for v in x["five_layers"].values()) for x in organs))
+        self.assertTrue(all(all(v["application_state"]=="PENDING_PER_MODE" for v in x["five_layers"].values()) for x in organs))
         unresolved=[x for x in manifest["modes"] if x["mode_component"] in {"gate","claim_state"}]
         self.assertTrue(all(x["t1_mode"]=="PENDING_SOURCE_MAPPING" and x["shakti_mode"]=="PENDING_SOURCE_MAPPING" for x in unresolved))
         self.assertEqual(manifest["axis_definitions"],{"height_and_maturity":"altura — elevação/maturidade","length_and_reach":"comprimento — extensão/alcance","depth_and_analysis":"profundidade — camadas/profundidade de análise"})

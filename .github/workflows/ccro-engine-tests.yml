@@ -74,11 +74,11 @@ jobs:
           reapp = json.loads(reapps[0].read_text(encoding="utf-8"))
           rules = json.loads(Path("data/rules.index.v1.json").read_text(encoding="utf-8"))
           queue = build_horizon_queue(cycle, reapp, rules["current_horizon_id"])
-          durable = json.loads(Path("data/horizon-cycle.v11.json").read_text(encoding="utf-8"))
+          durable = json.loads(Path("data/horizon-cycle.v12.json").read_text(encoding="utf-8"))
           durable_ids = {item["target_id"] for item in durable["items"]}
           runtime_ids = {item["target_id"] for item in queue["items"]}
           assert durable["manifest"]["target_count"] == len(durable_ids)
-          assert durable["manifest"]["target_count"] == 482
+          assert durable["manifest"]["target_count"] == 484
           if durable_ids != runtime_ids:
             print({"durable_only": sorted(durable_ids - runtime_ids), "runtime_only": sorted(runtime_ids - durable_ids)})
           assert durable_ids == runtime_ids
@@ -88,6 +88,15 @@ jobs:
             item["target_id"]: item["target_type"] for item in queue["items"]
           }
           assert all(item["cycle_executed"] is False for item in durable["items"])
+          p1_manifest = json.loads(Path("data/cc-self-control-1-30-1.v1.5.json").read_text(encoding="utf-8"))
+          assert len(p1_manifest["modes"]) == 30
+          assert all(set(item["five_layers"]) == {"context","form","action","meaning","application"} for item in p1_manifest["modes"])
+          assert all(all(layer["application_state"] == "PENDING_PER_MODE" for layer in item["five_layers"].values()) for item in p1_manifest["modes"])
+          source_manifest = json.loads(Path("data/manifestations.v3.json").read_text(encoding="utf-8"))
+          source_modes = source_manifest["rule_of_gold_organs"] + source_manifest["gate_nonterminal_semantics"] + source_manifest["claim_state_definitions"]
+          assert len(source_modes) == 30
+          assert all(item["cc_self_control_mode"] is True for item in source_modes)
+          assert all(set(item["p1_layers"]) == {"context","form","action","meaning","application"} for item in source_modes)
           assert durable["manifest"]["category_count"] == queue["manifest"]["category_count"]
           assert len([item for item in queue["items"] if item["target_type"] == "preflight_finding"]) == 19
           assert len([item for item in queue["items"] if item["target_type"] == "soul_repository"]) == 10
@@ -97,7 +106,7 @@ jobs:
           assert {f"CONFLICT-{key}" for key in ["COUNT-003","COUNT-004","COUNT-005","TRIDEVI-002","RG-ID-COLLISION-147","ERROR-ID-COLLISION-E73","ERROR-ID-COLLISION-E74","ERROR-ID-COLLISION-E99","ERROR-ID-COLLISION-E100","SOUL-REPO-JEV-OMITTED","DASHAVATARA-SEQUENCE-VARIANTS","HANUMAN-SOURCE-VARIANTS"]}.issubset(runtime_ids)
           assert {"RG-147","RG-148","RG-149","RG-150","RG-151","RG-152","RG-171","RG-172","RG-173","RG-174"}.issubset(runtime_ids)
           assert {f"RG-{i}" for i in range(159,178)}.issubset(runtime_ids)
-          assert {f"ERROR-E{i}" for i in range(86,120)}.issubset(runtime_ids)
+          assert {f"ERROR-E{i}" for i in range(86,121)}.issubset(runtime_ids)
           assert {f"RO-ORG-{i:02d}" for i in range(1,20)}.issubset(runtime_ids)
           cc_modes = [item for item in queue["items"] if item.get("cc_self_control_mode") is True]
           assert len(cc_modes) == 30

@@ -32,7 +32,7 @@ CC e RO são distinções analíticas da mesma operação integrada. A Trimurti 
 | Comprimento | Extensão, alcance, relações, continuidade e percurso | Mais conexões não significam mais compreensão |
 | Profundidade | Camadas, dependências, fundamentos, causas e mecanismos | Explicação profunda não prova correção |
 
-A avaliação é qualitativa ou ordinal por padrão. Métricas numéricas exigem instrumento, unidade e método definidos.
+A avaliação é qualitativa ou ordinal por padrão. Métricas numéricas exigem instrumento, unidade e método definidos e registrados no alvo.
 
 ### 2.2. Três eixos temporais
 
@@ -40,7 +40,7 @@ A avaliação é qualitativa ou ordinal por padrão. Métricas numéricas exigem
 - **Presente:** estado atual, comportamento, relações, implementação e evidências observáveis. Especificação, persistência, CI, execução semântica e eficácia são estados diferentes.
 - **Futuro:** consequências, riscos, projeções, cenários e possibilidades. Projeção não pode ser promovida a fato.
 
-Os três tempos são examinados em cada operação; não são três fases que se excluem.
+Os três tempos são examinados em cada operação; não são três fases que se excluem. O passado precisa ser tratado como revisão de proveniência, o presente como revisão do estado atual e o futuro como projeção explicitamente identificada.
 
 ### 2.3. Início, meio e fim
 

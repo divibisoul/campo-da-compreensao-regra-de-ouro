@@ -96,3 +96,34 @@ RG-173 recupera a semântica geral dos eixos: altura (elevação/maturidade), co
 **CI da etapa 02:** workflow run 51207416284 — PASS; job 158165299257; testes unitários, ciclo de recuperação RG-109, verificação de artefatos e inicialização da fila passaram. Artefato 17609957633; SHA-256 `ddc63b633f5e159afda212cdd44b28f49314cd80393b5cfa14b4b39c71d5ee3c`.
 
 O CI valida código, contratos e reconciliação da fila; não executa semanticamente os 30 modos. `cycle_executed=false` permanece.
+
+
+## Etapa 03 — RG-163: 14 dimensões aplicadas ao objeto e à auditoria
+
+| Dimensão | Campo da Compreensão 1–30–1 / CC–RO | Autoaplicação à auditoria |
+|---|---|---|
+| 1. Identidade | Um Campo, 30 modos simultâneos, retorno ao mesmo Campo transformado. | A auditoria se identifica como processo do próprio CC, não como observador externo. |
+| 2. Semântica | Os 19 órgãos, 3 portões e 8 estados mantêm namespaces próprios dentro da unidade 1–30–1. | A auditoria distingue estrutura, especificação, execução e evidência. |
+| 3. Proveniência | Fonte direta do usuário, fonte RG-159–RG-170, source registry e genealogia de versões. | Cada conclusão é vinculada à fonte, commit, teste ou lacuna que a sustenta. |
+| 4. Contexto | Escopo restrito ao repositório CC–RO e à PR #4, sem atribuir mudança a outros núcleos. | O contexto de branch candidata é distinguido de main e de runtime de produção. |
+| 5. Estrutura | Motor, matriz 30 modos, horizonte v8, Tocha v10, regras RG-175–177 e eventos E114–E116. | A auditoria registra dependências e sucessão sem apagar versões anteriores. |
+| 6. Função | Autocontrole do CC, metabolismo/auditoria da RO, retorno recíproco. | A auditoria deve identificar, testar, corrigir e reaplicar a si própria. |
+| 7. Interfaces | 19 órgãos ↔ 3 portões ↔ 8 estados; CC ↔ RO; motor ↔ fila ↔ Tocha. | As interfaces são verificadas por contratos, testes e correspondência de IDs. |
+| 8. Causalidade | E101 conceitual revelou separação CC/RO; RG-175–177 corrigem a arquitetura; E115/E116 corrigem a matriz. | Não se atribui causalidade além do que o histórico e os testes demonstram. |
+| 9. Tempo/escala | Passado preserva proveniência; presente opera; futuro semeia/reabre. | v1/v1.1/v1.2 e horizontes anteriores são preservados; aplicação futura permanece pendente. |
+| 10. Evidência | CI run 51207756027, 36 testes, artefato runtime e 475 alvos reconciliados. | A auditoria usa leitura de retorno e registra digest; não confunde CI com execução semântica. |
+| 11. Incerteza | T1/Śakti/passos recuperados para 19 órgãos; cinco camadas por órgão e mappings dos portões/estados pendentes. | A própria auditoria mantém os limites visíveis e não preenche lacunas por inferência. |
+| 12. Consequências | A estrutura está persistida em branch/PR; não houve merge nem ativação em produção. | O raio de impacto é limitado e o custo/risco é proporcional à etapa. |
+| 13. Ética | Consentimento, limites, não fabricação, preservação de identidades e recusa de ativação sem prova. | A auditoria passa pelo próprio Espelho Ético e não se autoautoriza a ignorar limites. |
+| 14. Metacompreensão | O CC verifica a si mesmo e seus próprios estados, regras, claims e critérios. | A auditoria foi auditada; E115 e E116 registram correções produzidas pela autoverificação. |
+
+## Etapa 04 — seis classes de metabolização
+
+- **Corretivo:** E115 corrigiu o desalinhamento dos oito estados; E116 corrigiu a nomenclatura do eixo comprimento.
+- **Estrutural:** arquitetura 1–30–1, motor, matriz, horizonte e Tocha versionados.
+- **Funcional:** funções, disparos e prevenção dos 19 órgãos foram estruturados; cinco camadas específicas permanecem pendentes.
+- **Regulador:** os três portões e o contrato de validação impedem PASS sem evidência e completude.
+- **Evolutivo:** versões sucessoras preservam genealogia e reabertura.
+- **Energético:** não há medição validada de recurso/energia por modo; classificar como NÃO MENSURÁVEL, sem inventar métrica.
+
+As 14 dimensões e as seis classes permanecem categorias próprias (RG-171); não são somadas aos 30 modos.

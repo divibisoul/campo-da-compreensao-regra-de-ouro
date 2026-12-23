@@ -50,19 +50,49 @@
         "id": "height_and_maturity",
         "label": "Altura",
         "meaning": "Níveis, maturidade, abrangência e organização.",
-        "non_inference": "Altura maior não implica qualidade ou verdade maior."
+        "non_inference": "Altura maior não implica qualidade ou verdade maior.",
+        "measurement_modes": [
+          "QUALITATIVE",
+          "ORDINAL",
+          "METRIC"
+        ],
+        "metric_requires": [
+          "instrument",
+          "unit",
+          "method"
+        ]
       },
       {
         "id": "length_and_reach",
         "label": "Comprimento",
         "meaning": "Extensão, alcance, relações, continuidade e percurso.",
-        "non_inference": "Mais relações não implicam melhor compreensão."
+        "non_inference": "Mais relações não implicam melhor compreensão.",
+        "measurement_modes": [
+          "QUALITATIVE",
+          "ORDINAL",
+          "METRIC"
+        ],
+        "metric_requires": [
+          "instrument",
+          "unit",
+          "method"
+        ]
       },
       {
         "id": "depth_and_analysis",
         "label": "Profundidade",
         "meaning": "Camadas, dependências, fundamentos, causas e mecanismos.",
-        "non_inference": "Maior profundidade explicativa não prova correção."
+        "non_inference": "Maior profundidade explicativa não prova correção.",
+        "measurement_modes": [
+          "QUALITATIVE",
+          "ORDINAL",
+          "METRIC"
+        ],
+        "metric_requires": [
+          "instrument",
+          "unit",
+          "method"
+        ]
       }
     ],
     "measurement": "Qualitativa ou ordinal por padrão; valores métricos exigem instrumento e unidade definidos.",
@@ -73,19 +103,22 @@
       "id": "past",
       "label": "Passado",
       "meaning": "Origem, genealogia, versões, proveniência e evidências históricas.",
-      "guardrail": "Não reconstruir conteúdo ausente como se a fonte tivesse sido recuperada."
+      "guardrail": "Não reconstruir conteúdo ausente como se a fonte tivesse sido recuperada.",
+      "required_review_kind": "PROVENANCE_REVIEW"
     },
     {
       "id": "present",
       "label": "Presente",
       "meaning": "Estado atual, comportamento, relações, implementação e evidências observáveis.",
-      "guardrail": "Não confundir especificação, persistência, teste de software e execução semântica."
+      "guardrail": "Não confundir especificação, persistência, teste de software e execução semântica.",
+      "required_review_kind": "CURRENT_STATE_REVIEW"
     },
     {
       "id": "future",
       "label": "Futuro",
       "meaning": "Consequências, riscos, projeções, cenários e possibilidades de evolução.",
-      "guardrail": "Toda projeção permanece identificada como projeção, não como fato."
+      "guardrail": "Toda projeção permanece identificada como projeção, não como fato.",
+      "required_review_kind": "PROJECTION_REVIEW"
     }
   ],
   "operation_cycle_8": [

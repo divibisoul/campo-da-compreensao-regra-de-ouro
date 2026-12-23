@@ -13,9 +13,9 @@ def operation():
         "temporal_simultaneous": True,
         "spatial_simultaneous": True,
         "temporal_review": {
-            "past": {"status": "REVIEWED", "finding": "Proveniência verificada."},
-            "present": {"status": "REVIEWED", "finding": "Estado atual verificado."},
-            "future": {"status": "REVIEWED", "finding": "Projeções identificadas."},
+            "past": {"status": "REVIEWED", "finding": "Proveniência verificada.", "review_kind": "PROVENANCE_REVIEW"},
+            "present": {"status": "REVIEWED", "finding": "Estado atual verificado.", "review_kind": "CURRENT_STATE_REVIEW"},
+            "future": {"status": "REVIEWED", "finding": "Projeções identificadas.", "review_kind": "PROJECTION_REVIEW"},
         },
         "process_arc_review": {
             "beginning": {"status": "REVIEWED", "finding": "Abertura e escopo examinados."},
@@ -23,9 +23,9 @@ def operation():
             "end": {"status": "REVIEWED", "finding": "Auditoria, registro e retorno examinados."},
         },
         "spatial_review": {
-            "height_and_maturity": {"status": "REVIEWED", "finding": "Maturidade examinada."},
-            "length_and_reach": {"status": "REVIEWED", "finding": "Alcance examinado."},
-            "depth_and_analysis": {"status": "REVIEWED", "finding": "Profundidade examinada."},
+            "height_and_maturity": {"status": "REVIEWED", "finding": "Maturidade examinada.", "measurement_mode": "QUALITATIVE"},
+            "length_and_reach": {"status": "REVIEWED", "finding": "Alcance examinado.", "measurement_mode": "QUALITATIVE"},
+            "depth_and_analysis": {"status": "REVIEWED", "finding": "Profundidade examinada.", "measurement_mode": "QUALITATIVE"},
         },
         "state_framing": {
             "claim_id": "CLAIM-1", "selected_state": "PROJETADO",

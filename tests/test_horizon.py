@@ -21,6 +21,11 @@ def complete_triadic_operation(claim_id="RG-147"):
             "present": {"status": "REVIEWED", "finding": "Estado atual e evidências conferidos."},
             "future": {"status": "REVIEWED", "finding": "Projeções e riscos identificados como projeções."},
         },
+        "process_arc_review": {
+            "beginning": {"status": "REVIEWED", "finding": "Abertura e escopo examinados."},
+            "middle": {"status": "REVIEWED", "finding": "Investigação e digestão examinadas."},
+            "end": {"status": "REVIEWED", "finding": "Auditoria, registro e retorno examinados."},
+        },
         "spatial_review": {
             "height_and_maturity": {"status": "REVIEWED", "finding": "Nível e maturidade examinados sem hierarquia automática."},
             "length_and_reach": {"status": "REVIEWED", "finding": "Extensão e relações examinadas."},

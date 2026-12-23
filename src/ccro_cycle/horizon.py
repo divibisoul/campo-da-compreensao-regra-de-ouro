@@ -63,6 +63,7 @@ def build_horizon_queue(
             "target_id": target["target_id"],
             "target_type": target.get("target_type", "UNCLASSIFIED"),
             "label": target.get("label", ""),
+            **{key: target[key] for key in ("cc_self_control_mode", "cc_self_control_architecture", "cc_mode_component", "cc_mode_index", "cc_mode_axis") if key in target},
             "horizon_id": horizon_id,
             "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
             "cc": {"required": True, "status": "PENDING", "evidence_refs": []},

@@ -53,6 +53,22 @@ class TriadicContractTests(unittest.TestCase):
         self.assertFalse(result["valid"])
         self.assertIn("T1_TRIMURTI_MODES_INCOMPLETE", result["findings"])
 
+    def test_future_axis_must_be_explicitly_marked_as_projection(self):
+        record = operation()
+        record["temporal_review"]["future"]["review_kind"] = "CURRENT_STATE_REVIEW"
+        with tempfile.TemporaryDirectory() as tmp:
+            result = validate_triadic_operation(record, Path(tmp))
+        self.assertFalse(result["valid"])
+        self.assertIn("TEMPORAL_REVIEW_KIND_INVALID:future", result["findings"])
+
+    def test_metric_3d_axis_requires_instrument_unit_and_method(self):
+        record = operation()
+        record["spatial_review"]["height_and_maturity"]["measurement_mode"] = "METRIC"
+        with tempfile.TemporaryDirectory() as tmp:
+            result = validate_triadic_operation(record, Path(tmp))
+        self.assertFalse(result["valid"])
+        self.assertIn("SPATIAL_METRIC_METADATA_MISSING:height_and_maturity:instrument", result["findings"])
+
     def test_t2_requires_blocking_subject_and_keeps_reality_separate(self):
         result = validate_state_framing({
             "claim_id": "CLAIM-BLOCKED", "selected_state": "BLOQUEADO",

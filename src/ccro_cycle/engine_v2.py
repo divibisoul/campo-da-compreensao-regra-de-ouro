@@ -1,4 +1,4 @@
-"""CC–RO Cycle Engine v0.7.0 — CC–RO integrated horizon and nonterminal reapplication queue.
+"""CC–RO Cycle Engine v0.8.0 — CC–RO integrated horizon and nonterminal reapplication queue.
 
 A detected blocker is a finding. It must create an alternative recovery route,
 be self-applied, and enqueue a full-scope reapplication job. It is never stored
@@ -11,8 +11,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-ENGINE_VERSION = "0.7.0"
-DEFAULT_TOCHA_PATH = Path("data/tocha.v18.json")
+ENGINE_VERSION = "0.8.0"
+DEFAULT_TOCHA_PATH = Path("data/tocha.v19.json")
 DEFAULT_MANIFESTATIONS_PATH = Path("data/manifestations.v6.json")
 NONTERMINAL_RECOVERY = "TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE"
 

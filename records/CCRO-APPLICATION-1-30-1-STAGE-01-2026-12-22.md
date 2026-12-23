@@ -198,3 +198,13 @@ A matriz v1.5 e manifestações v3 declaram Contexto, Forma, Ação, Significado
 ## Etapa 13 — E121: T1 simultâneo
 
 T1 = Operação Triádica simultânea: Brahma cria, Vishnu preserva, Shiva transfigura. Os três modos estão presentes em toda operação. A atribuição por órgão é ênfase/faceta. Para O18, Brahma e Vishnu são preservados como variantes; E117 foi reclassificado sem escolha exclusiva. Matriz v1.6/manifestações v4 refletem a tríade. O contexto recuperado não fornece numeração canônica de ciclo de oito passos nem mapeamentos T1/Śakti exclusivos para portões/estados; o ciclo operacional disponível tem 19 passos.
+
+
+## Etapa 14 — T1 simultâneo validado
+
+- T1 foi corrigido para **Operação Triádica simultânea** em todos os 30 modos: Brahma cria, Vishnu preserva, Shiva transfigura. A ênfase por órgão não exclui os demais.
+- E117 foi reclassificado: O18 preserva Brahma/Vishnu como variantes de ênfase, sem seleção exclusiva. E121 registra a correção da interpretação exclusiva.
+- Workflow run **51211821356** — PASS; commit validado `2788b0ad77683b92dd8d4c34898028f84d3c6ad2`; job **158180098899**; 36 testes aprovados.
+- Horizonte v13: **486 alvos únicos, 45 categorias**; artefato **17612875856**, SHA-256 `6d7f8b4cf0b5e00d5e010a92fb6c34a338ffa43ed9c3b2deb73d25f44a1cf5ec`.
+- `semantic_execution=false`. O T1 simultâneo foi estruturalmente incorporado e validado; não significa que os 30 modos foram executados semanticamente.
+- O ciclo operacional disponível tem 19 passos. Não há fonte canônica recuperada para um ciclo de oito passos; os oito estados são uma classificação própria, não uma sequência de ciclo.

@@ -297,14 +297,14 @@ def validate_leveling_360(cycle_input: dict[str, Any], targets: list[dict[str, A
             if not isinstance(temporal, dict) or not {"past", "present", "future"}.issubset(temporal):
                 missing.append(f"cc_self_control_mode_results[{index}]:temporal_scope_incomplete")
             if item.get("status") in {"PASS", "COMPLETED"}:
-                pending_values = {"PENDING", "PENDING_SOURCE_MAPPING", "PENDING_CANONICAL_SEQUENCE_MAPPING", "UNDEFINED_IN_SOURCE"}
+                pending_values = {"PENDING", "PENDING_SOURCE_MAPPING", "PENDING_CANONICAL_SEQUENCE_MAPPING", "PENDING_CANONICAL_MAPPING", "PENDING_SOURCE_REVIEW", "PENDING_CURRENT_APPLICATION", "PENDING_PROJECTION", "UNDEFINED_IN_SOURCE"}
                 if item.get("t1_mode") in pending_values or item.get("shakti_mode") in pending_values or item.get("cycle_step") in pending_values:
                     missing.append(f"cc_self_control_mode_results[{index}]:unresolved_canonical_mapping")
                 if isinstance(axes, dict) and any(value in pending_values for value in axes.values()):
                     missing.append(f"cc_self_control_mode_results[{index}]:axes_3d_unresolved")
                 if isinstance(temporal, dict) and any(value in pending_values for value in temporal.values()):
                     missing.append(f"cc_self_control_mode_results[{index}]:temporal_scope_unresolved")
-        from .coverage import validate_coverage_assessment
+    from .coverage import validate_coverage_assessment
     coverage_record = cycle_input.get("coverage_analysis_result")
     capability_types = {
         "core", "metaphysical_model", "instance", "engine", "record_type", "deity",

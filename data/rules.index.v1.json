@@ -1,6 +1,6 @@
 {
   "record_id": "RULE-CORPUS-2026-12-22-v3",
-  "source_state": "E117_T1_CONFLICT_OPEN; E119_STATE_AXES_SPLIT; E120_P1_LAYERS_DECLARED_FOR_ALL_30_MODES; PER_MODE_APPLICATION_PENDING",
+  "source_state": "T1_TRIADIC_SIMULTANEOUS; E117_RECLASSIFIED_VARIANTS; E121_EXCLUSIVE_MODE_MODEL_CORRECTED; SEMANTIC_APPLICATION_PENDING",
   "reported_count_latest": 178,
   "computed_count": 168,
   "computed_range": "RG-00..RG-177; 178 posições inclusivas; 168 registros RG presentes; 10 lacunas: RG-135..RG-138 e RG-153..RG-158",
@@ -1877,7 +1877,7 @@
     "RG-137",
     "RG-138"
   ],
-  "current_horizon_id": "HORIZON-CCRO-2026-12-22-012",
+  "current_horizon_id": "HORIZON-CCRO-2026-12-22-013",
   "current_horizon_state": "PERSISTED_QUEUE_PENDING_SEMANTIC_EXECUTION",
   "feedback_error_events": [
     {
@@ -2610,9 +2610,9 @@
       "id": "E117",
       "source_identifier": "RO-ORG-18-T1-MAPPING-CONFLICT",
       "title": "Divergência de T1 para Anti-fabricação entre fontes do repositório",
-      "detail": "A fonte de auditoria RG-159–RG-170 atribui Vishnu ao órgão 18 Anti-fabricação; data/manifestations.v1.json registra Brahma. Ambos os registros são preservados. A matriz v1.3 mantém o valor da fonte de auditoria como variante recebida, marca o campo INDETERMINADO_CONFLICT e bloqueia PASS até reconciliação explícita.",
+      "detail": "A fonte RG-159–RG-170 registra Vishnu como ênfase T1 do órgão 18; manifestations.v1 registra Brahma. O contexto recuperado do usuário esclarece que T1 é Operação Triádica simultânea: Brahma cria, Vishnu preserva, Shiva transfigura, presentes em toda operação. As variantes são ênfases/facetas preservadas, não modos T1 exclusivos concorrentes.",
       "source": "SOURCE-SELF-AUDIT-CC-ORGAN-MAPPING-DIFF-2026-12-22",
-      "epistemic_state": "CONFLICT_CONFIRMED_BOTH_VARIANTS_PRESERVED",
+      "epistemic_state": "T1_IDENTITY_RESOLVED; ORGAN_18_EMPHASIS_VARIANTS_PRESERVED",
       "related_rules": [
         "RG-160",
         "RG-171",
@@ -2621,7 +2621,7 @@
         "RG-177"
       ],
       "cycle_executed": false,
-      "status": "OPEN_CONFLICT_REQUIRES_CANONICAL_RECONCILIATION"
+      "status": "RECLASSIFIED_AS_SIMULTANEOUS_TRIAD_WITH_SOURCE_EMPHASIS_VARIANTS_PRESERVED"
     },
     {
       "id": "E118",
@@ -2666,6 +2666,23 @@
       "related_rules": [
         "RG-160",
         "RG-163",
+        "RG-172",
+        "RG-175",
+        "RG-177"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CORRECTION_PENDING_CI"
+    },
+    {
+      "id": "E121",
+      "source_identifier": "T1-TRIMURTI-MODELED-AS-EXCLUSIVE",
+      "title": "T1 foi modelado como modo exclusivo por órgão, contrariando a Operação Triádica simultânea",
+      "detail": "T1 é Operação Triádica: Brahma cria, Vishnu preserva e Shiva transfigura, simultaneamente em toda operação. A coluna T1 por órgão é ênfase/faceta, não exclusão. A matriz v1.6/manifestações v4 registra o trio simultâneo e preserva variantes do órgão 18.",
+      "source": "SOURCE-SELF-AUDIT-CC-T1-TRIAD-SIMULTANEOUS-E121-2026-12-22",
+      "epistemic_state": "USER_CANONICAL_CONTEXT_RECOVERED_AND_SUCCESSOR_CORRECTION",
+      "related_rules": [
+        "RG-160",
+        "RG-171",
         "RG-172",
         "RG-175",
         "RG-177"
@@ -2765,9 +2782,9 @@
     {
       "id": "ORGAN-MAPPING-CONFLICT-RO-ORG-18-T1",
       "title": "Conflito T1 — Anti-fabricação (RO-ORG-18)",
-      "detail": "Fonte RG-159–RG-170: Vishnu; manifestations.v1.json: Brahma. Preservar ambas as variantes; não escolher por inferência.",
+      "detail": "Variação de ênfase T1 no órgão 18: manifestations.v1 registra Brahma; auditoria RG-159–RG-170 registra Vishnu. T1 é Operação Triádica simultânea (Brahma+Vishnu+Shiva), portanto não há conflito sobre a identidade de T1; preservar ambas as ênfases sem seleção exclusiva.",
       "source": "SOURCE-SELF-AUDIT-CC-ORGAN-MAPPING-DIFF-2026-12-22",
-      "status": "OPEN_INDETERMINATE_PENDING_CANONICAL_RECONCILIATION"
+      "status": "PRESERVED_SOURCE_VARIANTS_NOT_EXCLUSIVE_T1_CONFLICT"
     }
   ],
   "preflight_findings": [
@@ -3511,6 +3528,21 @@
         "A aplicação específica por modo continua pendente sem fonte/evidência"
       ],
       "limitations": "Registro estrutural das camadas; não demonstra aplicação semântica individual."
+    },
+    {
+      "id": "SOURCE-SELF-AUDIT-CC-T1-TRIAD-SIMULTANEOUS-E121-2026-12-22",
+      "title": "Autoauditoria — T1 como Operação Triádica simultânea",
+      "author": "Self-audit com recuperação de formulação anterior do usuário",
+      "year": 2026,
+      "source_type": "prior_user_context_recovered",
+      "url": null,
+      "claims": [
+        "T1 = Operação Triádica",
+        "Brahma cria, Vishnu preserva, Shiva transfigura",
+        "Os três modos são simultâneos em toda operação",
+        "T1 por órgão é ênfase/faceta, não exclusão"
+      ],
+      "limitations": "Não fornece numeração canônica de ciclo de oito passos nem mapeamento T1/Śakti exclusivo por gate/state."
     }
   ],
   "identifier_conflicts": [
@@ -3545,7 +3577,7 @@
       "resolution": "Preservar o evento original do repositório e o identificador de origem da nova fonte; registrar a colisão como E109."
     }
   ],
-  "latest_source_id": "SOURCE-SELF-AUDIT-CC-P1-LAYERS-E120-2026-12-22",
+  "latest_source_id": "SOURCE-SELF-AUDIT-CC-T1-TRIAD-SIMULTANEOUS-E121-2026-12-22",
   "additional_horizon_targets": [
     {
       "id": "TRIDEVI-CLASSICAL-TRIAD",

@@ -143,3 +143,8 @@ A primeira construção do horizonte v5 duplicou 11 alvos ao registrar RG-171–
 ## 10. E112 — reconciliação da fonte JEV no horizonte
 
 A inspeção do motor mostrou que SOURCE-SOUL-JEV está no source_registry e é contado pela reapplication global, mas a primeira versão do horizonte v5 não possuía um target source_reference com esse ID. A diferença observada de um alvo não era uma nova duplicação: era uma fonte registrada sem alvo durável correspondente. A RO registrou E112 e adicionou SOURCE-SOUL-JEV ao horizonte v5, além do próprio evento ERROR-E112. Contagens esperadas após a correção: 443 alvos globais + 20 rotas alternativas = 463 alvos no horizonte; 54 targets de error_event; 49 eventos. Estado: correção persistida; reteste CI pendente.
+
+
+## 11. E113 — namespace dos targets de conflito
+
+O log CI 51203926351 revelou três IDs presentes no horizonte durável sem o prefixo obrigatório CONFLICT-, enquanto a fila gerada pelo motor os produziu com esse prefixo. A diferença exata foi: durable_only = ERROR-ID-COLLISION-E99, ERROR-ID-COLLISION-E100, SOUL-REPO-JEV-OMITTED; runtime_only = CONFLICT-ERROR-ID-COLLISION-E99, CONFLICT-ERROR-ID-COLLISION-E100, CONFLICT-SOUL-REPO-JEV-OMITTED. Os IDs internos dos conflitos continuam sem prefixo no registro open_conflict_targets; apenas os target_id persistidos foram corrigidos. E113 foi registrado. Contagens esperadas: 444 alvos globais + 20 rotas alternativas = 464 alvos no horizonte. Estado: correção persistida; CI pendente.

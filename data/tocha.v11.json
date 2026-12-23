@@ -206,8 +206,8 @@
     "semantic_execution": false,
     "notes": "Testes validam o código, os contratos e a igualdade do manifesto; não provam investigação semântica individual de nenhum dos 364 alvos."
   },
-  "last_touch": "RG-175–RG-177 persistidas; arquitetura 1–30–1 marcada no motor e horizonte v6; colisão E101 preservada como E114.",
-  "next_touch": "Executar CI do HEAD atualizado; reconciliar fila e manifesto; então iniciar aplicação semântica individual dos 30 modos.",
+  "last_touch": "RG-175–RG-177; matriz 1–30–1 v1.3; 19 mapeamentos de órgãos recuperados; E114–E117 registrados; horizonte v9 reconciliado (478 alvos/45 categorias); CI 51209138956 PASS para o tree validado.",
+  "next_touch": "Resolver E117 (Vishnu/Brahma no órgão 18) com fonte canônica; recuperar mapeamentos T1/Śakti dos 3 portões e 8 estados; recuperar as cinco camadas por órgão; completar aplicação 3D/temporal e evidências individuais dos 30 modos; só então executar ciclo semântico.",
   "prior_horizon": {
     "horizon_id": "HORIZON-CCRO-2026-12-22-001",
     "engine_version": "0.5.0",
@@ -220,7 +220,15 @@
     "category_count": 31
   },
   "current_branch_ci_validation": {
-    "status": "PENDING_FOR_CURRENT_HEAD",
-    "current_head_validation_pending": true
+    "status": "PASS_FOR_VERIFIED_CODE_AND_HORIZON_TREE",
+    "workflow_run_id": 51209138956,
+    "job_id": 158171073263,
+    "validated_commit_sha": "4f96fd5b499b72e4d5a36d085d9cc18b10c47af4",
+    "branch_head_at_validation": "fb35dfcc6244b2d9cff514697e4bdf311540f3c1",
+    "tree_identical_at_validation": true,
+    "current_head_validation_pending": true,
+    "artifact_id": 17609849431,
+    "artifact_sha256": "2c4bfa8535a020b31aaa15a879dc2d9a2b785f95a3d10609f6f863d955f63722",
+    "semantic_execution": false
   }
 }

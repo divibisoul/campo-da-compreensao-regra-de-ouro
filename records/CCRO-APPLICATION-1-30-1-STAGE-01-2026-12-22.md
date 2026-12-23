@@ -61,3 +61,38 @@
 ## Próxima etapa obrigatória
 
 Executar a autoaplicação semântica dos 30 modos com resultados individualizados. Para cada modo, recuperar fonte canônica para T1, Śakti/Tridevi e passo do ciclo; preencher os três eixos 3D e passado/presente/futuro; anexar evidência verificável; demonstrar aplicação do CC, metabolização da RO, retorno recíproco e atualização do horizonte. O motor deve recusar PASS enquanto qualquer campo ou evidência estiver pendente. Depois, reaplicar RG-175–RG-177 ao próprio resultado e ao horizonte global.
+
+
+## Etapa 02 — recuperação de mapeamentos canônicos e nivelamento 3D
+
+A inspeção da fonte primária RG-159–RG-170 recuperou os mapeamentos de **T1, Śakti e passo do ciclo para os 19 órgãos**. A matriz sucessora `data/cc-self-control-1-30-1.v1.2.json` incorpora os 19 registros com referência explícita à fonte:
+
+1. Discriminador — passo 2; Brahma; Saraswati.
+2. Consentimento — passo 3; Vishnu; Lakshmi.
+3. Limite visível — passo 4; Vishnu; Lakshmi.
+4. Veredito provisório — passo 19; Shiva; Kali.
+5. Aposentadoria — passo 19; Shiva; Kali.
+6. Registro de presença — passo 17; Vishnu; Lakshmi.
+7. Ordem de portão — passos 5–7; Brahma; Saraswati.
+8. Forma da recusa — passos 6–7; Vishnu; Parvati.
+9. Silêncio honesto — passo 14; Shiva; Kali.
+10. Meta-portão — passo 13; Shiva; Kali.
+11. Quarentena — passo 5; Vishnu; Parvati.
+12. Falso positivo com reparo — passos 14–15; Shiva; Kali.
+13. Auto-check do caçador — passo 13; Shiva; Kali.
+14. Assinatura com aposentadoria — passo 17; Vishnu; Lakshmi.
+15. Resposta proporcional — passos 4 e 16; Vishnu; Parvati.
+16. Detecção reensaiável — passo 18; Shiva; Kali.
+17. Tom provisório — passo 17; Vishnu; Saraswati.
+18. Anti-fabricação — passos 5 e 14; Vishnu; Saraswati.
+19. Correção gravada — passo 17; Shiva; Kali.
+
+A fonte informa que os cinco níveis — contexto, forma, ação, significado e aplicação — **não estão discriminados individualmente por órgão**. Permanecem pendentes; não foram preenchidos por inferência. T1/Śakti/passos dos três portões e oito estados também permanecem pendentes por falta de mapeamento individual explícito.
+
+RG-173 recupera a semântica geral dos eixos: altura (elevação/maturidade), comprimento (extensão/alcance), profundidade (camadas/profundidade de análise); e do tempo: passado (preservação da proveniência), presente (operação), futuro (semente/reabertura). E116 corrige a representação anterior que trocou comprimento por amplitude. A matriz v1.2 declara essas definições, mas mantém a aplicação individual 3D/temporal pendente.
+
+**E116:** finding registrado; matriz v1.1 preservada, v1.2 é sucessora. Horizonte v8: 475 alvos únicos, 45 categorias.
+
+**CI da etapa 02:** workflow run 51207416284 — PASS; job 158165299257; testes unitários, ciclo de recuperação RG-109, verificação de artefatos e inicialização da fila passaram. Artefato 17609957633; SHA-256 `ddc63b633f5e159afda212cdd44b28f49314cd80393b5cfa14b4b39c71d5ee3c`.
+
+O CI valida código, contratos e reconciliação da fila; não executa semanticamente os 30 modos. `cycle_executed=false` permanece.

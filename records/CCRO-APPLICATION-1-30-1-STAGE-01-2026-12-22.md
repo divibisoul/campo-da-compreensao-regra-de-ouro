@@ -184,3 +184,12 @@ A auditoria da fonte canônica confirmou: seis estados epistemológicos; BLOQUEA
 ## Etapa 11 — E120: cinco camadas em todos os modos
 
 A matriz v1.5 e manifestações v3 declaram Contexto, Forma, Ação, Significado e Aplicação para os 30 modos. A aplicação específica permanece `PENDING_PER_MODE`; o motor exige as cinco camadas em cada resultado e bloqueia PASS enquanto houver pendência. Horizonte v12: 484 alvos/45 categorias; execução semântica continua falsa.
+
+
+## Etapa 12 — E120 validado em runtime
+
+- Workflow run **51210670356** — PASS; commit validado `50429a0c83e136af312bc15f5688c796ac03f083`; job **158176230809**.
+- **36 testes** passaram. A fila runtime foi reconciliada com o horizonte durável v12; os 30 modos aparecem como modos do CC e a matriz v1.5 declara as cinco camadas P1 para todos.
+- Horizonte v12: **484 alvos únicos, 45 categorias**. A fila contém 20 rotas alternativas e mantém `semantic_execution=false`.
+- Artefato **17612525302**, SHA-256 `d9ac7d0f8603a10a103985848e5f77b813a1a4d889f6f6880680e8f8e150e802`.
+- A aplicação individual das cinco camadas permanece pendente; a declaração estrutural não equivale a execução semântica. O motor bloqueia PASS se qualquer camada estiver `PENDING_PER_MODE`.

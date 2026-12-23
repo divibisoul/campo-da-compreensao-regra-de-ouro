@@ -101,3 +101,8 @@ A matriz v1.5 e manifestações v3 declaram Contexto, Forma, Ação, Significado
 ## E121 — T1 como Operação Triádica simultânea
 
 T1 = Brahma cria, Vishnu preserva, Shiva transfigura; os três modos estão presentes em toda operação. A ênfase por órgão não exclui os demais. E117 é reclassificado: O18 preserva as variantes Brahma/Vishnu como ênfases, sem seleção exclusiva. Matriz v1.6 e manifestações v4 representam a tríade simultânea.
+
+
+## Trimurti v5.0 — contrato triádico 1–3–3
+
+A especificação recebida está preservada em `docs/CAMPO-DA-COMPREENSao-REGRA-DE-OURO-TRIMURTI-V5.md` e `data/triadic-comprehension.v1.json`. A Trimurti (Brahma, Vishnu e Shiva) opera simultaneamente em cada ação CC–RO; cada alvo deve revisar passado/presente/futuro e altura/comprimento/profundidade. Início/meio/fim descrevem o percurso, sem substituir os eixos temporais. T1/T2/T3 passam a integrar o gate de conclusão do motor. Horizonte v17: 495 alvos/46 categorias; execução semântica 0 comprovada. Tocha v19. CI do novo HEAD pendente.

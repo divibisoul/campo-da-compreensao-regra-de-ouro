@@ -65,7 +65,8 @@
         "non_inference": "Maior profundidade explicativa não prova correção."
       }
     ],
-    "measurement": "Qualitativa ou ordinal por padrão; valores métricos exigem instrumento e unidade definidos."
+    "measurement": "Qualitativa ou ordinal por padrão; valores métricos exigem instrumento e unidade definidos.",
+    "simultaneous_axes": true
   },
   "temporal_axes": [
     {
@@ -613,5 +614,6 @@
       "purpose": "Manifestação, auditoria, registro, retorno recíproco e abertura do próximo ciclo."
     },
     "invariant": "Início, meio e fim organizam o percurso; passado, presente e futuro são examinados simultaneamente em cada parte do percurso."
-  }
+  },
+  "temporal_axes_simultaneous": true
 }

@@ -600,5 +600,18 @@
       "semantic execution",
       "operational effectiveness"
     ]
+  },
+  "process_arc": {
+    "distinct_from_temporal_axes": true,
+    "beginning": {
+      "purpose": "Abertura, discriminação do fenômeno, consentimento, limite, origem e escopo."
+    },
+    "middle": {
+      "purpose": "Decomposição, investigação simultânea, relações, digestão, preservação e síntese provisória."
+    },
+    "end": {
+      "purpose": "Manifestação, auditoria, registro, retorno recíproco e abertura do próximo ciclo."
+    },
+    "invariant": "Início, meio e fim organizam o percurso; passado, presente e futuro são examinados simultaneamente em cada parte do percurso."
   }
 }

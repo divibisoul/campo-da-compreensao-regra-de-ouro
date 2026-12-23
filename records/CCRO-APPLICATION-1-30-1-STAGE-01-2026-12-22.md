@@ -148,3 +148,8 @@ A fila sucessora é o horizonte v9, com 478 alvos únicos e 45 categorias. A exe
 - A fila de runtime e o horizonte durável v9 foram reconciliados: **478 alvos únicos, 45 categorias**, incluindo E117, a fonte e o conflito T1 do órgão 18. A verificação comparou os IDs e tipos da fila integral.
 - Artefato **17609849431**, `ccro-cycle-runtime-evidence`, SHA-256 `2c4bfa8535a020b31aaa15a879dc2d9a2b785f95a3d10609f6f863d955f63722`.
 - O runtime explicitamente registrou `semantic_execution=false`. A fila integral foi construída e validada; os 478 alvos e os 30 modos não foram declarados semanticamente executados.
+
+
+## Etapa 07 — E118: paridade do ponteiro do manifesto
+
+A autoauditoria comparou o caminho do manifesto na fila runtime e no horizonte durável. O motor ainda emitia v1 enquanto o horizonte usava v1.3. E118 registra a divergência; o construtor foi atualizado para v1.3 e os testes/workflow agora verificam explicitamente a igualdade dos caminhos, além de IDs e tipos. O horizonte sucessor v10 e Tocha v12 preservam a genealogia. CI do sucessor pendente; não declarar paridade até o workflow confirmar.

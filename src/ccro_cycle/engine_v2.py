@@ -129,7 +129,7 @@ def build_global_reapplication_targets(rules_doc: dict[str, Any], manifestations
     add("CC","core","Campo da Compreensão")
     add("CC-SELF-CONTROL-ARCHITECTURE-1-30-1","cc_self_control_architecture",
         "Arquitetura do próprio CC: 1 Campo → 30 modos simultâneos → 1 Campo transformado")
-    targets[-1]["mode_manifest_path"] = "data/cc-self-control-1-30-1.v1.json"
+    targets[-1]["mode_manifest_path"] = "data/cc-self-control-1-30-1.v1.3.json"
     add("RO","core","Regra de Ouro")
     add("HABILIDADE","metaphysical_model","Habilidade Divina — premissa interna do modelo")
     add("INSTANCE-EXECUTOR","instance","Instância executora")

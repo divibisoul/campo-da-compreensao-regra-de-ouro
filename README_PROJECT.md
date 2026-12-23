@@ -81,3 +81,8 @@ A comparação 360° recuperou divergência entre a fonte RG-159–RG-170 (Vishn
 
 
 E117 preserva o conflito de T1 no órgão 18 Anti-fabricação: fonte RG-159–RG-170 indica Vishnu; `manifestations.v1.json` indica Brahma. Matriz v1.3 mantém ambas as variantes e o motor bloqueia PASS até reconciliação. Horizonte v9 contém 478 alvos únicos/45 categorias.
+
+
+## E118 — ponteiro do manifesto no runtime
+
+A autoauditoria encontrou o construtor runtime ainda apontando para `data/cc-self-control-1-30-1.v1.json`, enquanto o horizonte durável apontava para v1.3. E118 registra a divergência; o motor foi atualizado para v1.3 e os testes/workflow agora comparam o caminho do manifesto além de IDs/tipos. Horizonte v10 preserva a sucessão e exige paridade runtime/durável.

@@ -1,6 +1,6 @@
 {
   "record_id": "RULE-CORPUS-2026-12-22-v3",
-  "source_state": "RG175-177_STRUCTURAL; 19 ORGAN MAPPINGS RECOVERED; E117 T1 CONFLICT RO-ORG-18 OPEN; GATE/STATE MAPPINGS PENDING",
+  "source_state": "E117_CONFLICT_OPEN; E118_RUNTIME_MANIFEST_POINTER_CORRECTED_TO_V1_3; SEMANTIC_APPLICATION_PENDING",
   "reported_count_latest": 178,
   "computed_count": 168,
   "computed_range": "RG-00..RG-177; 178 posições inclusivas; 168 registros RG presentes; 10 lacunas: RG-135..RG-138 e RG-153..RG-158",
@@ -1877,7 +1877,7 @@
     "RG-137",
     "RG-138"
   ],
-  "current_horizon_id": "HORIZON-CCRO-2026-12-22-009",
+  "current_horizon_id": "HORIZON-CCRO-2026-12-22-010",
   "current_horizon_state": "PERSISTED_QUEUE_PENDING_SEMANTIC_EXECUTION",
   "feedback_error_events": [
     {
@@ -2622,6 +2622,23 @@
       ],
       "cycle_executed": false,
       "status": "OPEN_CONFLICT_REQUIRES_CANONICAL_RECONCILIATION"
+    },
+    {
+      "id": "E118",
+      "source_identifier": "CC-SELF-CONTROL-MANIFEST-PATH-STALE",
+      "title": "Ponteiro do manifesto 1–30–1 no construtor de runtime permaneceu em v1",
+      "detail": "O horizonte durável v9 apontava para a matriz v1.3, mas o construtor de alvos do motor ainda emitia mode_manifest_path para v1. A fila runtime preservava IDs e tipos, porém a referência do manifesto divergia. E118 registra a divergência; o sucessor do motor aponta para v1.3 e os testes/workflow comparam também o caminho do manifesto.",
+      "source": "SOURCE-SELF-AUDIT-CC-MANIFEST-PATH-E118-2026-12-22",
+      "epistemic_state": "RUNTIME_DURABLE_REFERENCE_MISMATCH_CONFIRMED",
+      "related_rules": [
+        "RG-06",
+        "RG-14",
+        "RG-19",
+        "RG-175",
+        "RG-177"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CORRECTION_PENDING_CI"
     }
   ],
   "open_conflict_targets": [
@@ -3418,6 +3435,20 @@
         "As duas variantes são preservadas e o campo fica indeterminado até reconciliação"
       ],
       "limitations": "Não escolhe uma variante nem autoriza PASS sem fonte canônica de desempate."
+    },
+    {
+      "id": "SOURCE-SELF-AUDIT-CC-MANIFEST-PATH-E118-2026-12-22",
+      "title": "Autoauditoria — ponteiro stale do manifesto 1–30–1 no motor",
+      "author": "Self-audit do repositório CC–RO",
+      "year": 2026,
+      "source_type": "repository_self_audit",
+      "url": null,
+      "claims": [
+        "O motor runtime ainda apontava para matriz v1",
+        "O horizonte durável apontava para matriz v1.3",
+        "A correção atualiza o construtor e acrescenta verificação de paridade"
+      ],
+      "limitations": "Finding de referência estrutural; não representa execução semântica."
     }
   ],
   "identifier_conflicts": [
@@ -3452,7 +3483,7 @@
       "resolution": "Preservar o evento original do repositório e o identificador de origem da nova fonte; registrar a colisão como E109."
     }
   ],
-  "latest_source_id": "SOURCE-SELF-AUDIT-CC-ORGAN-MAPPING-DIFF-2026-12-22",
+  "latest_source_id": "SOURCE-SELF-AUDIT-CC-MANIFEST-PATH-E118-2026-12-22",
   "additional_horizon_targets": [
     {
       "id": "TRIDEVI-CLASSICAL-TRIAD",

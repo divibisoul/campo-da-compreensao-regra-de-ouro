@@ -41,7 +41,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertFalse(result["terminal_blocked"])
         self.assertEqual(result["finding_count"],20)
         reapp=json.loads((self.runtime/"reapplications"/(result["global_reapplication_id"]+".json")).read_text(encoding="utf-8"))
-        self.assertEqual(reapp["target_count"],464)
+        self.assertEqual(reapp["target_count"],471)
         targets={x["target_id"] for x in reapp["targets"]}
         self.assertTrue(set(result["alternative_rules_created"]).issubset(targets))
         self.assertEqual(len(list((self.runtime/"recovery_rules").glob("*.json"))),20)

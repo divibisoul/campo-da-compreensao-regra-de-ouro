@@ -1,6 +1,6 @@
 ## v0.8.0 — 2026-12-22 — Trimurti v5 / contrato 1–3–3
 
-- Especificação conceitual Trimurti v5.0 persistida em `data/triadic-comprehension.v1.json` e documentada em `docs/CAMPO-DA-COMPREENSao-REGRA-DE-OURO-TRIMURTI-V5.md`.
+- Especificação conceitual Trimurti v5.0 persistida em `data/triadic-comprehension.v1.json` e documentada em `docs/TRIMURTI-V5-CC-RO.md`.
 - T1 valida Brahma, Vishnu e Shiva simultâneos; T2 separa escolha de enquadramento da realidade e exige sujeito em BLOQUEADO; T3 exige transfiguração em nova capacidade com evidência, não apenas correção.
 - Motor de horizonte passa a exigir passado/presente/futuro, altura/comprimento/profundidade e os contratos T1/T2/T3 para concluir cada alvo.
 - Manifesto v6 preserva v5 e vincula o novo contrato; fonte do usuário adicionada ao registro de proveniência.

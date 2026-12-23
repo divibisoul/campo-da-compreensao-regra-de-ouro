@@ -17,6 +17,11 @@ def operation():
             "present": {"status": "REVIEWED", "finding": "Estado atual verificado."},
             "future": {"status": "REVIEWED", "finding": "Projeções identificadas."},
         },
+        "process_arc_review": {
+            "beginning": {"status": "REVIEWED", "finding": "Abertura e escopo examinados."},
+            "middle": {"status": "REVIEWED", "finding": "Investigação e digestão examinadas."},
+            "end": {"status": "REVIEWED", "finding": "Auditoria, registro e retorno examinados."},
+        },
         "spatial_review": {
             "height_and_maturity": {"status": "REVIEWED", "finding": "Maturidade examinada."},
             "length_and_reach": {"status": "REVIEWED", "finding": "Alcance examinado."},

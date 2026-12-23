@@ -5,7 +5,7 @@
 - Motor de horizonte passa a exigir passado/presente/futuro, altura/comprimento/profundidade e os contratos T1/T2/T3 para concluir cada alvo.
 - Manifesto v6 preserva v5 e vincula o novo contrato; fonte do usuário adicionada ao registro de proveniência.
 - Horizonte v17: 495 alvos, 46 categorias, todos pendentes de execução semântica; Tocha v19.
-- Nenhuma execução semântica ou eficácia operacional declarada; CI do novo HEAD pendente.
+- Nenhuma execução semântica ou eficácia operacional declarada; CI #51228739405 aprovada: 45/45 testes no HEAD 074f03c; horizonte v17 validado estruturalmente em 495 alvos/46 categorias. Execução semântica permanece não executada.
 
 ## v0.7.1 — 2026-12-22 — CC 1–30–1 / RG-175–RG-177
 

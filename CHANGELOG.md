@@ -1,3 +1,10 @@
+## v0.8.1 — 2026-12-22 — E124 / T3 self-audit
+
+- Falhas intermediárias de CI na reconciliação de defaults, manifesto e contagens foram preservadas como E124.
+- A capacidade corretiva foi consolidada no motor/workflow; CI #51228872488 aprovou 45/45 testes no HEAD 6db3e5a.
+- RGA-E124 foi registrada como candidata PENDING_AC; nenhuma RG canônica duplicada foi criada antes da análise de cobertura.
+- Horizonte v18: 497 alvos/46 categorias; todos continuam sem execução semântica. Formalização T3 de E124 e AC da candidata permanecem pendentes.
+
 ## v0.8.0 — 2026-12-22 — Trimurti v5 / contrato 1–3–3
 
 - Especificação conceitual Trimurti v5.0 persistida em `data/triadic-comprehension.v1.json` e documentada em `docs/TRIMURTI-V5-CC-RO.md`.

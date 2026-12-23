@@ -126,7 +126,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertIn("E114",{x["id"] for x in rules["feedback_error_events"]})
 
     def test_cc_mode_manifest_defines_all_30_without_claiming_execution(self):
-        manifest=self.load("cc-self-control-1-30-1.v1.1.json")
+        manifest=self.load("cc-self-control-1-30-1.v1.2.json")
         self.assertEqual(manifest["architecture"],"1-30-1")
         self.assertEqual(manifest["mode_counts"],{"organs":19,"gates":3,"claim_states":8,"total":30})
         self.assertEqual(len(manifest["modes"]),30)
@@ -137,5 +137,10 @@ class EngineV2Tests(unittest.TestCase):
         states=[x for x in manifest["modes"] if x["mode_component"]=="claim_state"]
         self.assertEqual([x["state_axis"] for x in states],["epistemic"]*6+["operational_decisional"]*2)
         self.assertTrue(all(x["cc_application"] and x["ro_application"] for x in states))
+        organs=[x for x in manifest["modes"] if x["mode_component"]=="organ"]
+        self.assertTrue(all(x["t1_mode"] not in {"PENDING_SOURCE_MAPPING",""} for x in organs))
+        self.assertTrue(all(x["shakti_mode"] not in {"PENDING_SOURCE_MAPPING",""} for x in organs))
+        self.assertTrue(all(x["cycle_step"] not in {"PENDING_CANONICAL_SEQUENCE_MAPPING",""} for x in organs))
+        self.assertEqual(manifest["axis_definitions"]["length_and_reach"],"comprimento — extensão/alcance")
 
 if __name__=="__main__": unittest.main()

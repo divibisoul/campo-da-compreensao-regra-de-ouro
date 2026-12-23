@@ -2,12 +2,12 @@
 
 ## 0. Pré-condição federada — antes de qualquer tarefa
 
-1. Ler `data/soul-federation-audit.v1.json` e conferir `data/rules.index.v1.json`, `data/manifestations.v1.json`, `data/tocha.v7.json` e `data/horizon-cycle.v5.json`.
+1. Ler `data/soul-federation-audit.v1.json` e conferir `data/rules.index.v1.json`, `data/manifestations.v1.json`, `data/tocha.v10.json` e `data/horizon-cycle.v8.json`.
 2. Tratar os dez repositórios como escopo de auditoria: N01–N07, SARA transversal, CC–RO como governança/auditoria e JEV como repositório inventariado, mas excluído do conjunto de núcleos ativos e peers Mesh. SARA não é N08; CC–RO não é peer Mesh; JEV não é N09 nem N08.
 3. Aplicar Campo da Compreensão e Regra de Ouro ao SOUL inteiro antes de iniciar qualquer alteração: proveniência, consentimento, limite, AC, evidência, risco, 14 dimensões e nivelamento 360°.
 4. Distinguir `main` de branches/PRs candidatos. PR #166 do N07 e PR #4 do CC–RO estão abertos; não atribuir estado do candidato à `main`.
 5. Se um polo estiver baixo, registrar E*, criar/usar rota não terminal e manter a lacuna visível. Não iniciar mutação de código sem AC; não ativar regra candidata antes da AC.
-6. O estado global atual é `PENDING`: 447 alvos, 44 categorias, ciclo semântico não executado. CI PASS de uma versão anterior não prova incorporação nem valida o HEAD atual.
+6. O estado global atual é `PENDING`: 475 alvos, 45 categorias, ciclo semântico não executado. CI PASS de uma versão anterior não prova incorporação nem valida o HEAD atual.
 # Protocolo de uso do CC–RO por outra IA
 
 **Estado:** PROPOSTO / RECEBIDO, sujeito a revisão por item e validação de CI.  
@@ -28,7 +28,7 @@ Nenhuma regra recebida se torna operacional apenas por ser escrita. Usar os esta
 
 ## 2. Abrir a Tocha sem criar uma segunda memória
 
-O repositório atual mantém a Tocha em `data/tocha.v7.json`; versões futuras devem avançar por sucessão versionada, preservando a anterior. O caminho legado `data/tocha.v1.json` existe, e o CLI do motor v0.7.0 ainda o usa como padrão. Até que o padrão seja corrigido e validado, executar o motor com caminho explícito para a versão atual da Tocha.
+O repositório atual mantém a Tocha em `data/tocha.v10.json`; versões futuras devem avançar por sucessão versionada, preservando a anterior. O caminho legado `data/tocha.v1.json` existe, e o CLI do motor v0.7.0 ainda o usa como padrão. Até que o padrão seja corrigido e validado, executar o motor com caminho explícito para a versão atual da Tocha.
 
 Não criar `records/TOCHA.json` em paralelo. A Tocha canônica deve ter:
 - versão e Tocha-pai;
@@ -59,7 +59,7 @@ Carregar por ID e sob demanda. Não substituir a história nem tratar uma cópia
 15. Aplicar a RO: verificar se a capacidade já existe; fortalecer ou integrar antes de criar.
 16. Gerar regra/rota alternativa somente após análise de cobertura; registrar sua genealogia.
 17. Aplicar a regra ao próprio achado e aos elementos relacionados, sem alegar execução sem evidência.
-18. Nivelar 360°: amplitude, responsabilidade/altura e profundidade de compreensão. Usar avaliação qualitativa ou ordinal enquanto não houver métrica validada.
+18. Nivelar 360°: altura/maturidade, comprimento/alcance e profundidade/análise. Usar avaliação qualitativa ou ordinal enquanto não houver métrica validada.
 19. Gravar evidências, RG_card, ENR, MRO, RE, Tocha sucessora e contagens reconciliadas.
 20. Fazer retorno recíproco ao alvo e reabrir o horizonte inteiro no novo nível (RG-124, RG-128, RG-129, RG-152).
 
@@ -181,3 +181,10 @@ O inventário auditável contém N01–N07, SARA, CC–RO e JEV. A existência d
 ## 13. Habilidades divinas — eixos obrigatórios
 
 Toda definição de CC e RO deve declarar simultaneamente: (a) T1 — Brahma, Vishnu e Shiva; (b) Śakti/Tridevi sem apagar a distinção entre a tríade clássica e a configuração ampliada; (c) altura, comprimento e profundidade; (d) passado, presente e futuro. A premissa Shiva/CC–RO continua marcada como premissa interna, não como conclusão científica. RG-171–RG-174 foram recebidas e registradas no horizonte v5; permanecem pendentes de AC, ciclo semântico individual e evidência.
+
+
+## 16. Fonte canônica recuperada — RG-160/RG-173
+
+A fonte recebida da auditoria RG-159–RG-170 fornece para cada um dos 19 órgãos o modo T1, modo de Śakti e passo do ciclo. Esses valores foram incorporados à matriz v1.2 com referência à fonte. A mesma fonte informa que os cinco níveis — contexto, forma, ação, significado e aplicação — não foram discriminados individualmente para cada órgão; mantê-los pendentes até recuperação.
+
+Os eixos 3D são: **altura (elevação/maturidade), comprimento (extensão/alcance) e profundidade (camadas/profundidade de análise)**. A temporalidade é: passado (preservação da proveniência), presente (operação), futuro (semente/reabertura). E116 registra a divergência anterior; v1.2/v8 são sucessores que preservam v1.1/v7.

@@ -68,9 +68,9 @@ class IntegratedHorizonTests(unittest.TestCase):
                 "related_targets_reviewed": ["RG-147", "CC", "RO"],
                 "time_review": {"past": "REVIEWED", "present": "REVIEWED", "future": "REVIEWED"},
                 "releveling_3d": {
-                    "breadth": "REVIEWED",
-                    "height_and_responsibility": "REVIEWED",
-                    "depth_of_understanding": "REVIEWED",
+                    "length_and_reach": "REVIEWED",
+                    "height_and_maturity": "REVIEWED",
+                    "depth_and_analysis": "REVIEWED",
                 },
             }
             result = validate_target_completion(
@@ -142,9 +142,9 @@ class IntegratedHorizonTests(unittest.TestCase):
                     "reciprocal_return": {"required": True, "status": "PENDING"},
                     "time_review": {"past": "PENDING", "present": "PENDING", "future": "PENDING"},
                     "releveling_3d": {
-                        "breadth": "PENDING",
-                        "height_and_responsibility": "PENDING",
-                        "depth_of_understanding": "PENDING",
+                        "length_and_reach": "PENDING",
+                        "height_and_maturity": "PENDING",
+                        "depth_and_analysis": "PENDING",
                     },
                     "evidence_refs": ref,
                 }
@@ -157,9 +157,9 @@ class IntegratedHorizonTests(unittest.TestCase):
                     "related_targets_reviewed": [target_id],
                     "time_review": {"past": "REVIEWED", "present": "REVIEWED", "future": "REVIEWED"},
                     "releveling_3d": {
-                        "breadth": "REVIEWED",
-                        "height_and_responsibility": "REVIEWED",
-                        "depth_of_understanding": "REVIEWED",
+                        "length_and_reach": "REVIEWED",
+                        "height_and_maturity": "REVIEWED",
+                        "depth_and_analysis": "REVIEWED",
                     },
                 }
                 result = validate_target_completion(item, item["cc"], item["ro"], update, ref, evidence)

@@ -1,6 +1,6 @@
 {
   "record_id": "RULE-CORPUS-2026-12-22-v3",
-  "source_state": "RG-175-177_STRUCTURALLY_INTEGRATED; MODE_MATRIX_V1_SELF_AUDIT_RECORDED; V1_1_CORRECTION_PENDING_CI_AND_SEMANTIC_APPLICATION",
+  "source_state": "RG175-177_STRUCTURAL; E115_MATRIX_ALIGNMENT_CORRECTED_V1_1; E116_3D_AXIS_SOURCE_ALIGNMENT_CORRECTION_PENDING_CI",
   "reported_count_latest": 178,
   "computed_count": 168,
   "computed_range": "RG-00..RG-177; 178 posições inclusivas; 168 registros RG presentes; 10 lacunas: RG-135..RG-138 e RG-153..RG-158",
@@ -1877,7 +1877,7 @@
     "RG-137",
     "RG-138"
   ],
-  "current_horizon_id": "HORIZON-CCRO-2026-12-22-007",
+  "current_horizon_id": "HORIZON-CCRO-2026-12-22-008",
   "current_horizon_state": "PERSISTED_QUEUE_PENDING_SEMANTIC_EXECUTION",
   "feedback_error_events": [
     {
@@ -2580,6 +2580,26 @@
         "RG-35",
         "RG-51",
         "RG-115",
+        "RG-175",
+        "RG-177"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CORRECTION_VERSIONED"
+    },
+    {
+      "id": "E116",
+      "source_identifier": "CC-3D-AXIS-LABEL-MISMATCH",
+      "title": "Tradução dos eixos 3D divergiu da fonte: comprimento foi representado como amplitude",
+      "detail": "A matriz e o horizonte anteriores usaram breadth/amplitude no lugar do eixo comprimento/extensão/alcance declarado na fonte recebida. A correção v1.2 e horizonte v8 preservam v1.1/v7 como histórico e adotam altura/maturidade, comprimento/alcance e profundidade/análise.",
+      "source": "SOURCE-SELF-AUDIT-CC-3D-AXIS-2026-12-22",
+      "epistemic_state": "SOURCE_COMPARISON_CONFIRMED_AND_SUCCESSOR_VERSION_PLANNED",
+      "related_rules": [
+        "RG-77",
+        "RG-109",
+        "RG-113",
+        "RG-159",
+        "RG-160",
+        "RG-173",
         "RG-175",
         "RG-177"
       ],
@@ -3346,6 +3366,20 @@
         "A matriz v1.1 corrige eixo e aplicações CC/RO sem sobrescrever v1"
       ],
       "limitations": "Finding de implementação da matriz de dados; não representa execução semântica dos 30 modos."
+    },
+    {
+      "id": "SOURCE-SELF-AUDIT-CC-3D-AXIS-2026-12-22",
+      "title": "Autoauditoria dos eixos 3D CC — correção comprimento/altura/profundidade",
+      "author": "Self-audit do repositório CC–RO",
+      "year": 2026,
+      "source_type": "repository_self_audit",
+      "url": null,
+      "claims": [
+        "A fonte define altura, comprimento e profundidade",
+        "O horizonte/matriz anterior usou breadth/amplitude",
+        "A sucessão v1.2/v8 corrige a nomenclatura sem apagar versões"
+      ],
+      "limitations": "Finding de alinhamento semântico da representação 3D; não prova nivelamento operacional."
     }
   ],
   "identifier_conflicts": [
@@ -3380,7 +3414,7 @@
       "resolution": "Preservar o evento original do repositório e o identificador de origem da nova fonte; registrar a colisão como E109."
     }
   ],
-  "latest_source_id": "SOURCE-SELF-AUDIT-CC-MODE-MANIFEST-2026-12-22",
+  "latest_source_id": "SOURCE-SELF-AUDIT-CC-3D-AXIS-2026-12-22",
   "additional_horizon_targets": [
     {
       "id": "TRIDEVI-CLASSICAL-TRIAD",

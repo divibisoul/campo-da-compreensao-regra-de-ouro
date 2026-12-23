@@ -255,7 +255,7 @@ def validate_leveling_360(cycle_input: dict[str, Any], targets: list[dict[str, A
         "elevated_tradition_results": ["source", "t1_mode", "cycle_step", "shakti_mode"],
         "elevated_system_results": ["source", "t1_mode", "cycle_step", "shakti_mode"],
         "record_organ_results": ["record_id", "identity", "mode", "cycle_step", "shakti_mode", "durability_state"],
-        "cc_self_control_mode_results": ["mode_id", "mode_component", "identity", "function", "trigger", "avoids", "cycle_step", "t1_mode", "shakti_mode", "axes_3d", "temporal_scope"],
+        "cc_self_control_mode_results": ["mode_id", "mode_component", "identity", "function", "trigger", "avoids", "cc_application", "ro_application", "cycle_step", "t1_mode", "shakti_mode", "axes_3d", "temporal_scope"],
     }
     for key, count in expected.items():
         values = cycle_input.get(key)
@@ -295,20 +295,30 @@ def validate_leveling_360(cycle_input: dict[str, Any], targets: list[dict[str, A
             axes = item.get("axes_3d")
             temporal = item.get("temporal_scope")
             if not isinstance(axes, dict) or not {
-                "breadth", "height_and_responsibility", "depth_of_understanding"
+                "height_and_maturity", "length_and_reach", "depth_and_analysis"
             }.issubset(axes):
                 missing.append(f"cc_self_control_mode_results[{index}]:axes_3d_incomplete")
             if not isinstance(temporal, dict) or not {"past", "present", "future"}.issubset(temporal):
                 missing.append(f"cc_self_control_mode_results[{index}]:temporal_scope_incomplete")
             if item.get("status") in {"PASS", "COMPLETED"}:
                 def unresolved(value: Any) -> bool:
-                    return isinstance(value, str) and (value.startswith("PENDING") or value == "UNDEFINED_IN_SOURCE")
+                    if isinstance(value, str):
+                        return value.startswith("PENDING") or value == "UNDEFINED_IN_SOURCE"
+                    if isinstance(value, dict):
+                        return value.get("application_state", "PENDING") not in {"PASS", "COMPLETED"}
+                    return value is None
                 if any(unresolved(item.get(key)) for key in ("t1_mode", "shakti_mode", "cycle_step")):
                     missing.append(f"cc_self_control_mode_results[{index}]:unresolved_canonical_mapping")
                 if isinstance(axes, dict) and any(unresolved(value) for value in axes.values()):
                     missing.append(f"cc_self_control_mode_results[{index}]:axes_3d_unresolved")
                 if isinstance(temporal, dict) and any(unresolved(value) for value in temporal.values()):
                     missing.append(f"cc_self_control_mode_results[{index}]:temporal_scope_unresolved")
+                if item.get("mode_component") == "organ":
+                    layers = item.get("five_layers")
+                    if not isinstance(layers, dict) or not {"context", "form", "action", "meaning", "application"}.issubset(layers):
+                        missing.append(f"cc_self_control_mode_results[{index}]:five_layers_incomplete")
+                    elif any(unresolved(value) for value in layers.values()):
+                        missing.append(f"cc_self_control_mode_results[{index}]:five_layers_unresolved")
     from .coverage import validate_coverage_assessment
     coverage_record = cycle_input.get("coverage_analysis_result")
     capability_types = {

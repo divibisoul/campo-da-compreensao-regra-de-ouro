@@ -75,9 +75,9 @@ def build_horizon_queue(
                 "future": "PENDING_MARK_AS_PROJECTION",
             },
             "releveling_3d": {
-                "breadth": "PENDING",
-                "height_and_responsibility": "PENDING",
-                "depth_of_understanding": "PENDING",
+                "length_and_reach": "PENDING",
+                "height_and_maturity": "PENDING",
+                "depth_and_analysis": "PENDING",
                 "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC",
             },
             "horizon_update": {
@@ -151,7 +151,7 @@ def validate_target_completion(
         if time_review.get(key) != "REVIEWED":
             findings.append(f"TIME_REVIEW_INCOMPLETE:{key}")
     axes = horizon_update.get("releveling_3d", {})
-    for key in ("breadth", "height_and_responsibility", "depth_of_understanding"):
+    for key in ("length_and_reach", "height_and_maturity", "depth_and_analysis"):
         if axes.get(key) != "REVIEWED":
             findings.append(f"THREE_D_RELEVELING_INCOMPLETE:{key}")
 

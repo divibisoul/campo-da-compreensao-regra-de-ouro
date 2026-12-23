@@ -68,3 +68,8 @@ A matriz de aplicação dos 30 modos está em `data/cc-self-control-1-30-1.v1.js
 
 
 Autoauditoria da matriz 1–30–1: a primeira versão v1 tinha desalinhamento de campos nos oito estados. O finding E115 foi registrado; v1 permanece preservada e a versão sucessora v1.1 corrige o eixo e as aplicações CC/RO. Nenhum dos 30 modos foi marcado como executado.
+
+
+## E116 — recuperação da fonte 3D e matriz v1.2
+
+A fonte recebida recupera T1, Śakti e passo do ciclo para os 19 órgãos; a matriz v1.2 incorpora esses campos por órgão e preserva proveniência. Os cinco níveis de cada órgão continuam pendentes porque a fonte não os discrimina individualmente. A nomenclatura 3D foi corrigida para altura/maturidade, comprimento/alcance e profundidade/análise. Horizonte v8: 475 alvos únicos, 45 categorias; execução semântica dos 30 modos permanece pendente.

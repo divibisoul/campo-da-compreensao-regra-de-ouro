@@ -74,11 +74,11 @@ jobs:
           reapp = json.loads(reapps[0].read_text(encoding="utf-8"))
           rules = json.loads(Path("data/rules.index.v1.json").read_text(encoding="utf-8"))
           queue = build_horizon_queue(cycle, reapp, rules["current_horizon_id"])
-          durable = json.loads(Path("data/horizon-cycle.v7.json").read_text(encoding="utf-8"))
+          durable = json.loads(Path("data/horizon-cycle.v8.json").read_text(encoding="utf-8"))
           durable_ids = {item["target_id"] for item in durable["items"]}
           runtime_ids = {item["target_id"] for item in queue["items"]}
           assert durable["manifest"]["target_count"] == len(durable_ids)
-          assert durable["manifest"]["target_count"] == 473
+          assert durable["manifest"]["target_count"] == 475
           if durable_ids != runtime_ids:
             print({"durable_only": sorted(durable_ids - runtime_ids), "runtime_only": sorted(runtime_ids - durable_ids)})
           assert durable_ids == runtime_ids
@@ -97,7 +97,7 @@ jobs:
           assert {f"CONFLICT-{key}" for key in ["COUNT-003","COUNT-004","COUNT-005","TRIDEVI-002","RG-ID-COLLISION-147","ERROR-ID-COLLISION-E73","ERROR-ID-COLLISION-E74","ERROR-ID-COLLISION-E99","ERROR-ID-COLLISION-E100","SOUL-REPO-JEV-OMITTED","DASHAVATARA-SEQUENCE-VARIANTS","HANUMAN-SOURCE-VARIANTS"]}.issubset(runtime_ids)
           assert {"RG-147","RG-148","RG-149","RG-150","RG-151","RG-152","RG-171","RG-172","RG-173","RG-174"}.issubset(runtime_ids)
           assert {f"RG-{i}" for i in range(159,178)}.issubset(runtime_ids)
-          assert {f"ERROR-E{i}" for i in range(86,116)}.issubset(runtime_ids)
+          assert {f"ERROR-E{i}" for i in range(86,117)}.issubset(runtime_ids)
           assert {f"RO-ORG-{i:02d}" for i in range(1,20)}.issubset(runtime_ids)
           cc_modes = [item for item in queue["items"] if item.get("cc_self_control_mode") is True]
           assert len(cc_modes) == 30

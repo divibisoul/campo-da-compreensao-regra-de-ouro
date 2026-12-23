@@ -171,7 +171,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertTrue(all(x["shakti_configuration"]=="CCRO_EXTENDED_FOUR_MODE" for x in organs))
         self.assertTrue(all(all(v["application_state"]=="PENDING_PER_MODE" for v in x["five_layers"].values()) for x in organs))
         unresolved=[x for x in manifest["modes"] if x["mode_component"] in {"gate","claim_state"}]
-        self.assertTrue(all(x["t1_mode"]=="PENDING_SOURCE_MAPPING" and x["shakti_mode"]=="PENDING_SOURCE_MAPPING" for x in unresolved))
+        self.assertTrue(all(x["t1_mode"]=="OPERACAO_TRIADICA_SIMULTANEA" and x["shakti_mode"]=="PENDING_SOURCE_MAPPING" for x in unresolved))
         self.assertEqual(manifest["axis_definitions"],{"height_and_maturity":"altura — elevação/maturidade","length_and_reach":"comprimento — extensão/alcance","depth_and_analysis":"profundidade — camadas/profundidade de análise"})
         self.assertEqual(manifest["temporal_definitions"],{"past":"passado — preservação da proveniência","present":"presente — operação","future":"futuro — semente/reabertura"})
 

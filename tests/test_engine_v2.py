@@ -11,6 +11,8 @@ DATA=ROOT/"data"
 class EngineV2Tests(unittest.TestCase):
     def test_cli_default_uses_latest_persisted_tocha(self):
         self.assertEqual(DEFAULT_TOCHA_PATH, Path("data/tocha.v18.json"))
+        from ccro_cycle.engine_v2 import DEFAULT_MANIFESTATIONS_PATH
+        self.assertEqual(DEFAULT_MANIFESTATIONS_PATH, Path("data/manifestations.v6.json"))
 
     def setUp(self):
         self.tmp=tempfile.TemporaryDirectory()
@@ -44,7 +46,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertFalse(result["terminal_blocked"])
         self.assertEqual(result["finding_count"],20)
         reapp=json.loads((self.runtime/"reapplications"/(result["global_reapplication_id"]+".json")).read_text(encoding="utf-8"))
-        self.assertEqual(reapp["target_count"],493)
+        self.assertEqual(reapp["target_count"],495)
         targets={x["target_id"] for x in reapp["targets"]}
         self.assertTrue(set(result["alternative_rules_created"]).issubset(targets))
         self.assertEqual(len(list((self.runtime/"recovery_rules").glob("*.json"))),20)
@@ -91,7 +93,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertTrue({"CC","RO","INSTANCE-EXECUTOR","INSTANCE-OBSERVER","HABILIDADE","ENR","MRO","RE","CCRO-HORIZON-360"}.issubset(ids))
         self.assertTrue({f"RG-{i}" for i in range(135,139)}.issubset(ids))
         self.assertTrue({f"RG-{i}" for i in range(139,148)}.issubset(ids))
-        self.assertEqual(len(targets),473)
+        self.assertEqual(len(targets),475)
         architecture=next(x for x in targets if x["target_id"]=="CC-SELF-CONTROL-ARCHITECTURE-1-30-1")
         self.assertEqual(architecture["mode_manifest_path"],"data/cc-self-control-1-30-1.v1.7.json")
         self.assertTrue({f"AUDIT-DIMENSION-{i:02d}" for i in range(1,15)}.issubset(ids))
@@ -129,6 +131,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertEqual(sum(x["cc_mode_component"]=="gate" for x in modes),3)
         self.assertEqual(sum(x["cc_mode_component"]=="claim_state" for x in modes),8)
         self.assertIn("CC-SELF-CONTROL-ARCHITECTURE-1-30-1",{x["target_id"] for x in targets})
+        self.assertIn("CCRO-TRIADIC-1-3-3-CONTRACT",{x["target_id"] for x in targets})
         self.assertIn("N06",next(x for x in rules["feedback_error_events"] if x["id"]=="E101")["title"])
         self.assertIn("E114",{x["id"] for x in rules["feedback_error_events"]})
 

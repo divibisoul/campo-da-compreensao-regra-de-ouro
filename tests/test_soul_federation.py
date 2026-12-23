@@ -12,7 +12,7 @@ def load(name):
 
 class SoulFederationAuditTests(unittest.TestCase):
     def test_ten_repository_roles_are_explicit(self):
-        manifest = load("manifestations.v4.json")
+        manifest = load("manifestations.v5.json")
         repos = {item["id"]: item for item in manifest["soul_repositories"]}
         expected = {
             "SOUL-REPO-CCRO", "SOUL-REPO-N01", "SOUL-REPO-N02",
@@ -29,7 +29,7 @@ class SoulFederationAuditTests(unittest.TestCase):
         self.assertFalse(repos["SOUL-REPO-SARA"]["mesh_peer"])
 
     def test_mesh_health_matrix_distinguishes_advertisement_from_handler(self):
-        manifest = load("manifestations.v4.json")
+        manifest = load("manifestations.v5.json")
         health = manifest["soul_mesh_contract"]["health_matrix"]
         self.assertEqual(set(health), {"N01", "N02", "N03", "N04", "N05", "N06"})
         self.assertEqual(health["N01"], "PRESENT")
@@ -40,7 +40,7 @@ class SoulFederationAuditTests(unittest.TestCase):
         self.assertIn("MISSING", health["N06"])
 
     def test_n07_candidate_is_not_main(self):
-        manifest = load("manifestations.v4.json")
+        manifest = load("manifestations.v5.json")
         n07 = next(x for x in manifest["soul_repositories"] if x["id"] == "SOUL-REPO-N07")
         self.assertEqual(n07["candidate_pr"]["state"], "OPEN_NOT_MERGED")
         self.assertNotEqual(n07["main_commit"], n07["candidate_pr"]["head_sha"])
@@ -77,7 +77,7 @@ class SoulFederationAuditTests(unittest.TestCase):
         modes=[x for x in horizon["items"] if x.get("cc_self_control_mode") is True]
         self.assertEqual(len(modes),30)
         architecture=next(x for x in horizon["items"] if x["target_id"]=="CC-SELF-CONTROL-ARCHITECTURE-1-30-1")
-        self.assertEqual(architecture["mode_manifest_path"],"data/cc-self-control-1-30-1.v1.6.json")
+        self.assertEqual(architecture["mode_manifest_path"],"data/cc-self-control-1-30-1.v1.7.json")
         self.assertEqual({x["cc_mode_component"] for x in modes},{"organ","gate","claim_state"})
         states=[x for x in modes if x["cc_mode_component"]=="claim_state"]
         self.assertEqual([x["cc_mode_axis"] for x in states],["epistemic"]*6+["operational","decisional"])
@@ -106,7 +106,7 @@ class SoulFederationAuditTests(unittest.TestCase):
         self.assertFalse(horizon["cycle_executed"])
 
     def test_cc_mode_manifest_preserves_all_components_and_pending_axes(self):
-        manifest=load("cc-self-control-1-30-1.v1.6.json")
+        manifest=load("cc-self-control-1-30-1.v1.7.json")
         self.assertEqual(len(manifest["modes"]),30)
         self.assertEqual({x["mode_component"] for x in manifest["modes"]},{"organ","gate","claim_state"})
         self.assertEqual(sum(x["mode_component"]=="organ" for x in manifest["modes"]),19)

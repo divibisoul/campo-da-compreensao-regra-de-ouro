@@ -25,7 +25,7 @@ Esta etapa não substitui nem suspende RG-175–RG-177. RG-109/110 passam a ser 
 - Manifestações associadas a Shiva: Virabhadra e Sharabha permanecem na categoria de manifestações; Hanuman permanece também como manifestação ligada a Rudra/coluna, sem forçar uma única taxonomia.
 - Tridevi/Śakti: a variante recebida (Saraswati, Parvati, Kali; Lakshmi em paralelo) é preservada ao lado da estrutura clássica do repositório (Saraswati, Lakshmi, Parvati; Kali como extensão). A distinção é uma variante de interpretação do modelo, não uma correção histórica universal.
 - Colunas: Hanuman e Sun Wukong permanecem distintos por origem e tradição.
-- 87 elementos: um alvo agregado foi criado para impedir omissão silenciosa; inventário individual e reconciliação permanecem pendentes.
+- 87: preservado como contagem analítica histórica sob RG-132, não como conjunto ontológico a enumerar. O índice de 54 prompts permanece separado e parcial.
 
 ## Autoaplicação aos 30 modos
 
@@ -51,3 +51,8 @@ Os 19 órgãos, 3 portões e 8 estados permanecem no horizonte comum. Esta etapa
 ## Critério de conclusão
 
 Só declarar nivelamento 360° quando todos os alvos aplicáveis tiverem investigação CC, metabolização RO, retorno recíproco, revisão temporal, releveling 3D, evidência verificável e atualização do horizonte. Uma contagem, uma tabela, um CI ou uma formulação não substituem esse critério.
+
+
+## Correção E123 — sem inventário ontológico de 87 itens
+
+A classificação anterior do número 87 como alvo de manifestação foi corrigida após leitura de E57/RG-132 e do índice de prompts. O horizonte sucessor preserva a claim de contagem analítica, separa os 54 prompts parciais e registra E123. Não fabricar 87 entradas. A correção é parte da aplicação de RG-109 (nivelar contagem, critério e fonte) e RG-110 (corrigir sem apego identitário, preservando responsabilidade e proveniência).

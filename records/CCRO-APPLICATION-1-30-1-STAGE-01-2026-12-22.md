@@ -168,3 +168,14 @@ A autoauditoria comparou o caminho do manifesto na fila runtime e no horizonte d
 ## Etapa 09 — E119: estados com eixos separados
 
 A auditoria da fonte canônica confirmou: seis estados epistemológicos; BLOQUEADO é operacional; NEGADO é decisional. E119 registra o colapso anterior. Matriz v1.4 e manifestações v2 preservam 6+1+1; builder runtime emite os eixos corretos e os nomes canônicos dos oito estados e três portões. Os mapeamentos T1/Śakti/passos dos portões e estados continuam pendentes.
+
+
+## Etapa 10 — E119: três eixos dos estados e fonte de manifestações v2
+
+- A fonte de manifestações sucessora `data/manifestations.v2.json` marca os 19 órgãos, 3 portões e 8 estados como modos do próprio CC na arquitetura 1–30–1. A versão v1 foi preservada.
+- Os três portões agora aparecem com seus nomes canônicos; os oito estados também, sem rótulos genéricos.
+- A classificação dos estados foi corrigida para **6 epistemológicos + 1 operacional (BLOQUEADO) + 1 decisional (NEGADO)**. E119 registra a versão anterior que colapsava os dois últimos eixos.
+- Matriz v1.4 e horizonte v11 mantêm os eixos separados. O builder runtime, a fonte de manifestações e a fila durável passaram a usar os mesmos IDs, nomes, eixos e caminho do manifesto.
+- Workflow run **51209872226** — PASS; commit validado `f689f37f7607494c8f0ed8456a1e299b9c81fae2`; job **158173557770**; 36 testes passaram; horizonte v11 reconciliado em **482 alvos únicos/45 categorias**.
+- Artefato **17610617779**, SHA-256 `ecaae2924c3853283010c7be05a7e58a0314e00f2369be9ee7ddcd9de8f01ba6`.
+- `semantic_execution=false`; o CI validou a fila e os contratos, não a execução semântica dos 30 modos.

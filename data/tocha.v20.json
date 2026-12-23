@@ -251,18 +251,15 @@
     "category_count": 31
   },
   "current_branch_ci_validation": {
-    "status": "PASS_ON_VALIDATED_HEAD; METADATA_SUCCESSOR_REQUIRES_OWN_CI",
+    "status": "PENDING_CI_AFTER_E124_AND_HORIZON_V18",
     "workflow": "CCRO Cycle Engine Tests",
-    "workflow_run_id": 51228739405,
-    "validated_commit_sha": "074f03c530cccf67065327ada670e6dc8c0cd08b",
-    "validated_horizon": "HORIZON-CCRO-2026-12-22-017",
-    "target_count": 495,
+    "validated_commit_sha": null,
+    "workflow_run_id": null,
+    "verified_horizon": "HORIZON-CCRO-2026-12-22-018",
+    "target_count": 497,
     "category_count": 46,
-    "tests_passed": 45,
-    "run_conclusion": "success",
     "semantic_execution": false,
-    "html_url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51228739405",
-    "note": "A validação passou no HEAD indicado. Este registro Tocha é um sucessor documental; o novo HEAD deve receber sua própria CI antes de ser tratado como validado."
+    "note": "The previous CI run validated the Trimurti v5 contract before E124 and horizon v18 were added; this successor requires its own CI."
   },
   "previous_branch_ci_validation": {
     "status": "PENDING_CI_AFTER_P1_SOURCE_PROFILE_RECOVERY",

@@ -210,8 +210,8 @@
     "semantic_execution": false,
     "notes": "Testes validam o código, os contratos e a igualdade do manifesto; não provam investigação semântica individual de nenhum dos 364 alvos."
   },
-  "last_touch": "RG-175–RG-177; manifestações v2; matriz 1–30–1 v1.4; 19 mapeamentos de órgãos com E117 preservado; E118 ponteiro corrigido; E119 eixos 6+1+1; horizonte v11 reconciliado em 482 alvos/45 categorias; CI 51209872226 PASS.",
-  "next_touch": "Resolver E117 (Vishnu/Brahma no órgão 18) com fonte canônica; recuperar T1/Śakti/passos dos 3 portões e 8 estados; recuperar cinco camadas por órgão; completar aplicação 3D/temporal e evidências individuais dos 30 modos; executar ciclo semântico somente após esses critérios.",
+  "last_touch": "RG-175–RG-177; manifestações v3; matriz 1–30–1 v1.5; 30 modos com P1 declarado; E114–E120 registrados; horizonte v12 reconciliado em 484 alvos/45 categorias; CI 51210670356 PASS.",
+  "next_touch": "Aplicar individualmente as cinco camadas P1; resolver E117 (Vishnu/Brahma no órgão 18); recuperar T1/Śakti/passos dos 3 portões e 8 estados; completar aplicação 3D/temporal e evidências individuais dos 30 modos; só então executar o ciclo semântico.",
   "prior_horizon": {
     "horizon_id": "HORIZON-CCRO-2026-12-22-001",
     "engine_version": "0.5.0",
@@ -224,7 +224,18 @@
     "category_count": 31
   },
   "current_branch_ci_validation": {
-    "status": "PENDING_FOR_SUCCESSOR_HEAD",
-    "current_head_validation_pending": true
+    "status": "PASS_FOR_VERIFIED_RUNTIME_AND_DURABLE_TREE",
+    "workflow_run_id": 51210670356,
+    "job_id": 158176230809,
+    "validated_commit_sha": "50429a0c83e136af312bc15f5688c796ac03f083",
+    "branch_head_at_validation": "f8f4a23167dd24de9b4f5500c4227300137b297b",
+    "tree_identical_at_validation": true,
+    "current_head_validation_pending": true,
+    "artifact_id": 17612525302,
+    "artifact_sha256": "d9ac7d0f8603a10a103985848e5f77b813a1a4d889f6f6880680e8f8e150e802",
+    "semantic_execution": false,
+    "verified_horizon": "HORIZON-CCRO-2026-12-22-012",
+    "target_count": 484,
+    "category_count": 45
   }
 }

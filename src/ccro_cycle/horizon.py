@@ -12,6 +12,7 @@ from pathlib import Path
 from typing import Any
 
 from .engine_v2 import verify_evidence_refs
+from .triadic import validate_triadic_operation
 
 PENDING = "PENDING_CC_RO_INTEGRATED_REVIEW"
 RG109_SOURCE_ID = "SOURCE-USER-RG109-RG110-360-2026-12-22"

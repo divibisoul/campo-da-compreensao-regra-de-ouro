@@ -90,7 +90,7 @@ class SoulFederationAuditTests(unittest.TestCase):
         self.assertIn("SOURCE-SOUL-JEV", source_ids)
         self.assertIn("SOURCE-SOUL-JEV", horizon_ids)
         self.assertIn("SOUL-REPO-JEV", horizon_ids)
-        self.assertEqual(horizon["manifest"]["target_count"], 464)
+        self.assertEqual(horizon["manifest"]["target_count"], 471)
         self.assertFalse(horizon["cycle_executed"])
 
 if __name__ == "__main__":

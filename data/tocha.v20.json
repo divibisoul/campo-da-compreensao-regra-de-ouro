@@ -89,7 +89,7 @@
     "E113": "CONFIRMED: conflict targets lacked required CONFLICT- prefix; three IDs corrected in durable horizon; retest pending",
     "E122": "RECEIVED_AND_REGISTERED; RG-109/110 360-DEGREE REAPPLICATION PENDING",
     "E123": "REPOSITORY_SOURCE_CONFIRMED; 87 IS ANALYTICAL COUNT UNDER RG-132; PROMPT INDEX 54 IS DISTINCT AND PARTIAL",
-    "E124": "CONFIRMED_CI_INTEGRATION_MISMATCH; defaults/workflow reconciled; residual test assertion 475->477 found and corrected; final CI pending; candidate RGA-E124 pending full AC and formal T3 evidence"
+    "E124": "CONFIRMED_CI_INTEGRATION_MISMATCH; defaults/workflow reconciled; residual test assertion 475->477 corrected; CI #51229370210 passed 45/45 on commit 811e7baa333395c8012a74368e15545a0204b706; formal T3 target cycle pending; RGA-E124 pending full AC"
   },
   "prior_cycle": {
     "cycle_id": "CYC-07856d1e7c5d427995d1d19d505af855",
@@ -237,7 +237,7 @@
     "semantic_execution": false,
     "notes": "Testes validam o código, os contratos e a igualdade do manifesto; não provam investigação semântica individual de nenhum dos 364 alvos."
   },
-  "last_touch": "E124 registrado; correção de reconciliação do CI convertida em capacidade de validação; RGA-E124 pendente de AC; horizonte v18 com 497 alvos/46 categorias.",
+  "last_touch": "E124 corrigido e retestado; CI #51229370210 aprovada com 45/45 testes no horizonte v18 (497 alvos/46 categorias); T3 formal e AC de RGA-E124 permanecem pendentes.",
   "next_touch": "Executar AC da RGA-E124, formalizar T3 com evidência local e iniciar aplicação semântica individual do horizonte v18.",
   "prior_horizon": {
     "horizon_id": "HORIZON-CCRO-2026-12-22-001",
@@ -251,15 +251,18 @@
     "category_count": 31
   },
   "current_branch_ci_validation": {
-    "status": "PENDING_CI_AFTER_RESIDUAL_ASSERTION_FIX",
+    "status": "PASS_ON_COMMIT_811E; METADATA_SUCCESSOR_CI_PENDING",
     "workflow": "CCRO Cycle Engine Tests",
-    "validated_commit_sha": null,
-    "workflow_run_id": null,
-    "verified_horizon": "HORIZON-CCRO-2026-12-22-018",
+    "workflow_run_id": 51229370210,
+    "validated_commit_sha": "811e7baa333395c8012a74368e15545a0204b706",
+    "validated_horizon": "HORIZON-CCRO-2026-12-22-018",
     "target_count": 497,
     "category_count": 46,
+    "tests_passed": 45,
+    "run_conclusion": "success",
     "semantic_execution": false,
-    "note": "The previous CI run validated the Trimurti v5 contract before E124 and horizon v18 were added; this successor requires its own CI."
+    "html_url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51229370210",
+    "note": "O registro Tocha é atualizado depois do commit validado; a CI do sucessor documental permanece pendente até o próximo run."
   },
   "previous_branch_ci_validation": {
     "status": "PENDING_CI_AFTER_P1_SOURCE_PROFILE_RECOVERY",

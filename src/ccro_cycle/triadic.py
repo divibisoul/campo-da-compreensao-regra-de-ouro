@@ -100,8 +100,32 @@ def validate_triadic_operation(record: Any, evidence_dir: Path) -> dict[str, Any
         findings.append("TEMPORAL_AXES_NOT_SIMULTANEOUS")
     if record.get("spatial_simultaneous") is not True:
         findings.append("SPATIAL_AXES_NOT_SIMULTANEOUS")
-    findings.extend(_reviewed_axes(record.get("temporal_review"), TIME_AXES, "TEMPORAL"))
-    findings.extend(_reviewed_axes(record.get("spatial_review"), SPACE_AXES, "SPATIAL"))
+    temporal = record.get("temporal_review")
+    findings.extend(_reviewed_axes(temporal, TIME_AXES, "TEMPORAL"))
+    expected_kinds = {
+        "past": "PROVENANCE_REVIEW",
+        "present": "CURRENT_STATE_REVIEW",
+        "future": "PROJECTION_REVIEW",
+    }
+    if isinstance(temporal, dict):
+        for axis, expected in expected_kinds.items():
+            entry = temporal.get(axis)
+            if isinstance(entry, dict) and entry.get("review_kind") != expected:
+                findings.append(f"TEMPORAL_REVIEW_KIND_INVALID:{axis}")
+    spatial = record.get("spatial_review")
+    findings.extend(_reviewed_axes(spatial, SPACE_AXES, "SPATIAL"))
+    if isinstance(spatial, dict):
+        for axis in SPACE_AXES & set(spatial):
+            entry = spatial[axis]
+            if not isinstance(entry, dict):
+                continue
+            mode = entry.get("measurement_mode")
+            if mode not in {"QUALITATIVE", "ORDINAL", "METRIC"}:
+                findings.append(f"SPATIAL_MEASUREMENT_MODE_INVALID:{axis}")
+            if mode == "METRIC":
+                for field in ("instrument", "unit", "method"):
+                    if not isinstance(entry.get(field), str) or not entry[field].strip():
+                        findings.append(f"SPATIAL_METRIC_METADATA_MISSING:{axis}:{field}")
     findings.extend(_reviewed_axes(record.get("process_arc_review"), {"beginning", "middle", "end"}, "PROCESS_ARC"))
     findings.extend(validate_state_framing(record.get("state_framing")))
     findings.extend(validate_error_transmutation(record.get("error_transmutation"), evidence_dir))

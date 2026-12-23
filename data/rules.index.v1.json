@@ -1897,7 +1897,7 @@
     "RG-137",
     "RG-138"
   ],
-  "current_horizon_id": "HORIZON-CCRO-2026-12-22-017",
+  "current_horizon_id": "HORIZON-CCRO-2026-12-22-018",
   "current_horizon_state": "PERSISTED_GLOBAL_TRIADIC_BINDINGS_PENDING_SEMANTIC_EXECUTION",
   "feedback_error_events": [
     {
@@ -2746,6 +2746,31 @@
       ],
       "cycle_executed": false,
       "status": "FINDING_RECORDED_CORRECTION_PENDING_CI"
+    },
+    {
+      "id": "E124",
+      "source_identifier": "CCRO-TRIMURTI-V5-CI-MANIFEST-VERSION-MISMATCH",
+      "title": "Integração Trimurti v5 teve divergência temporária entre expectativas de teste, defaults do motor e horizonte durável",
+      "detail": "As primeiras execuções de CI após a integração identificaram três inconsistências reais no ramo de implementação: teste ainda esperava 473 alvos e Tocha v18; o default do motor foi atualizado para Tocha v19; o workflow ainda comparava horizonte v16/493 alvos e manifestações v5, enquanto a implementação passou a gerar horizonte v17/495 alvos e manifestações v6. As falhas foram preservadas no histórico, os defaults/testes/workflow foram reconciliados com o manifesto durável e a CI final #51228872488 passou no HEAD 6db3e5a842d79d41f8ea94de009d6864070b30d6.",
+      "source": "GITHUB_ACTIONS_RUNS_51228174100_51228235311_51228739405_51228872488",
+      "epistemic_state": "REAL_CI_FINDING_CORRECTED_AND_RETESTED; FORMAL_T3_EVIDENCE_GATE_PENDING",
+      "related_rules": [
+        "RG-109",
+        "RG-139",
+        "RG-175",
+        "RG-176",
+        "RG-177"
+      ],
+      "cycle_executed": false,
+      "status": "CORRECTED_IN_CODE_AND_CI; FORMAL_T3_TARGET_CYCLE_PENDING",
+      "transmutation": {
+        "error_recorded": true,
+        "correction_recorded": true,
+        "transfiguration_recorded": true,
+        "new_capacity": "O motor e o workflow reconciliam defaults, fonte de manifestações, IDs, tipos, contagens e horizonte durável antes de validar a integração; divergência bloqueia o fechamento.",
+        "ci_run": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51228872488",
+        "formal_evidence_validation": "PENDING"
+      }
     }
   ],
   "open_conflict_targets": [
@@ -3944,6 +3969,16 @@
       "id": "PROMPT-INVENTORY-54-PARTIAL",
       "target_type": "claim_provenance",
       "label": "Índice parcial de 54 prompts referidos; 0 mensagens literais recuperadas"
+    },
+    {
+      "id": "RGA-E124-CI-MANIFEST-RECONCILIATION",
+      "target_type": "alternative_rule",
+      "label": "Regra alternativa candidata E124 — reconciliar versão do motor, Tocha, manifestações, manifesto durável, IDs/tipos/contagens e workflow CI antes de declarar integração válida.",
+      "activation_state": "PENDING_AC",
+      "official_rule_created": false,
+      "origin_error": "E124",
+      "not_equivalent_to_missing_historical_source": true,
+      "rationale": "Candidata derivada de falha real de CI; AC completa ainda precisa verificar sobreposição com RG-109/RG-139/RG-177 antes de criar RG canônica."
     }
   ]
 }

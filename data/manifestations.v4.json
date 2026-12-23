@@ -1683,7 +1683,7 @@
           "application_state": "PENDING_PER_MODE"
         }
       },
-      "t1_emphasis": "Brahma",
+      "t1_emphasis": "MULTIPLE_SOURCE_VARIANTS",
       "t1_source_ids": [
         "SOURCE-USER-AUDITORIA-360-RG159-170",
         "data/manifestations.v1.json"
@@ -1701,7 +1701,8 @@
         "Brahma": "cria",
         "Vishnu": "preserva",
         "Shiva": "transfigura"
-      }
+      },
+      "t1_role": "MULTIPLE_SOURCE_VARIANTS"
     },
     {
       "id": "RO-ORG-19",

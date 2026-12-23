@@ -159,7 +159,7 @@ class EngineV2Tests(unittest.TestCase):
             ("5–7","Brahma","Saraswati"),("6–7","Vishnu","Parvati"),("14","Shiva","Kali"),
             ("13","Shiva","Kali"),("5","Vishnu","Parvati"),("14–15","Shiva","Kali"),
             ("13","Shiva","Kali"),("17","Vishnu","Lakshmi"),("4, 16","Vishnu","Parvati"),
-            ("18","Shiva","Kali"),("17","Vishnu","Saraswati"),("5, 14","Vishnu","Saraswati"),
+            ("18","Shiva","Kali"),("17","Vishnu","Saraswati"),("5, 14","MULTIPLE_SOURCE_VARIANTS","Saraswati"),
             ("17","Shiva","Kali"),
         ]
         actual=[(x["cycle_step"],x["t1_emphasis"],x["shakti_mode"]) for x in organs]

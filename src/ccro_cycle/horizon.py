@@ -102,6 +102,7 @@ def build_horizon_queue(
                 "triadic_operation": {
                     "status": "PENDING_T1_T2_T3_AND_1_3_3_REVIEW",
                     "trimurti_modes": [], "simultaneous": False,
+                    "temporal_simultaneous": False, "spatial_simultaneous": False,
                     "temporal_review": {}, "spatial_review": {},
                     "state_framing": {},
                     "error_transmutation": {"status": "PENDING"},
@@ -133,6 +134,7 @@ def build_horizon_queue(
             "trimurti": {"modes": ["Brahma", "Vishnu", "Shiva"], "simultaneous": True},
             "temporal_axes": ["past", "present", "future"],
             "spatial_axes": ["height_and_maturity", "length_and_reach", "depth_and_analysis"],
+            "process_arc": ["beginning", "middle", "end"],
             "contracts": ["T1_TRIADIC_OPERATION", "T2_STATE_FRAMING_CHOICE", "T3_ERROR_TO_BRIGHTNESS"],
         },
         "manifest": manifest,

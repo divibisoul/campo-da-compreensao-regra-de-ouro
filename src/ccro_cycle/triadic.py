@@ -96,6 +96,10 @@ def validate_triadic_operation(record: Any, evidence_dir: Path) -> dict[str, Any
         findings.append("T1_TRIMURTI_MODES_INCOMPLETE")
     if record.get("simultaneous") is not True:
         findings.append("T1_SIMULTANEITY_NOT_DECLARED")
+    if record.get("temporal_simultaneous") is not True:
+        findings.append("TEMPORAL_AXES_NOT_SIMULTANEOUS")
+    if record.get("spatial_simultaneous") is not True:
+        findings.append("SPATIAL_AXES_NOT_SIMULTANEOUS")
     findings.extend(_reviewed_axes(record.get("temporal_review"), TIME_AXES, "TEMPORAL"))
     findings.extend(_reviewed_axes(record.get("spatial_review"), SPACE_AXES, "SPATIAL"))
     findings.extend(validate_state_framing(record.get("state_framing")))

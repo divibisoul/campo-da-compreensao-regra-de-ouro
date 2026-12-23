@@ -12,6 +12,7 @@ from pathlib import Path
 from typing import Any
 
 ENGINE_VERSION = "0.7.0"
+DEFAULT_TOCHA_PATH = Path("data/tocha.v18.json")
 NONTERMINAL_RECOVERY = "TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE"
 
 def now() -> str:
@@ -553,7 +554,7 @@ def cycle(item_id: str, tocha_path: Path, rules_path: Path, config_path: Path,
 def main() -> int:
     p=argparse.ArgumentParser(description="CC–RO Cycle 360 engine with nonterminal blockage transmutation")
     p.add_argument("item_id")
-    p.add_argument("--tocha",type=Path,default=Path("data/tocha.v7.json"))
+    p.add_argument("--tocha",type=Path,default=DEFAULT_TOCHA_PATH)
     p.add_argument("--rules",type=Path,default=Path("data/rules.index.v1.json"))
     p.add_argument("--config",type=Path,default=Path("data/engine-config.v1.json"))
     p.add_argument("--manifestations",type=Path,default=Path("data/manifestations.v5.json"))

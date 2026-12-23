@@ -21,7 +21,7 @@
 - Motor marca os 30 modos e exige 30 resultados individualizados com evidências para nivelamento.
 - E101 técnico do N06 preservado; E114 registra a colisão com E101 conceitual.
 - Horizonte v6: 471 alvos únicos, 45 categorias; Tocha v8 aponta para v6; v5/v7 preservados.
-- Nenhuma execução semântica declarada; CI do novo HEAD pendente.
+- Nenhuma execução semântica declarada; CI #51229370210 aprovada: 45/45 testes no commit 811e7baa; horizonte v18 com 497 alvos/46 categorias reconciliado. Execução semântica permanece não executada.
 
 # Changelog — CC–RO Cycle Engine
 

@@ -25,6 +25,24 @@ class IntegratedHorizonTests(unittest.TestCase):
         self.assertTrue(all(x["cc"]["required"] and x["ro"]["required"] for x in queue["items"]))
         self.assertTrue(all(x["cycle_executed"] is False for x in queue["items"]))
 
+    def test_every_target_receives_pending_rg109_and_rg110_bindings(self):
+        cycle = {"cycle_id": "CYC-GLOBAL", "global_reapplication_id": "REAPPLY-GLOBAL"}
+        reapp = {"reapplication_id": "REAPPLY-GLOBAL", "targets": [
+            {"target_id": "CC", "target_type": "core"},
+            {"target_id": "RO", "target_type": "core"},
+            {"target_id": "TRIDEVI", "target_type": "manifestation"},
+        ]}
+        queue = build_horizon_queue(cycle, reapp, "HORIZON-GLOBAL")
+        for item in queue["items"]:
+            bindings = item["rule_bindings"]
+            self.assertEqual(set(bindings), {"RG-109", "RG-110"})
+            self.assertTrue(bindings["RG-109"]["required"])
+            self.assertTrue(bindings["RG-110"]["required"])
+            self.assertFalse(bindings["RG-109"]["cycle_executed"])
+            self.assertFalse(bindings["RG-110"]["cycle_executed"])
+            self.assertEqual(bindings["RG-109"]["source_id"], bindings["RG-110"]["source_id"])
+        self.assertFalse(queue["cycle_executed"])
+
     def test_queue_refuses_cycle_and_reapplication_mismatch(self):
         with self.assertRaises(ValueError):
             build_horizon_queue({"cycle_id": "C1", "global_reapplication_id": "R1"},

@@ -613,7 +613,13 @@
     "end": {
       "purpose": "Manifestação, auditoria, registro, retorno recíproco e abertura do próximo ciclo."
     },
-    "invariant": "Início, meio e fim organizam o percurso; passado, presente e futuro são examinados simultaneamente em cada parte do percurso."
+    "invariant": "Início, meio e fim organizam o percurso; passado, presente e futuro são examinados simultaneamente em cada parte do percurso.",
+    "requires_per_operation_review": true,
+    "review_axes": [
+      "beginning",
+      "middle",
+      "end"
+    ]
   },
   "temporal_axes_simultaneous": true
 }

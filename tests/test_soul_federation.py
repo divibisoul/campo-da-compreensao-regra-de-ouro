@@ -56,24 +56,31 @@ class SoulFederationAuditTests(unittest.TestCase):
         self.assertIn("SOUL-MESH-CONTRACT-1.1.0", target_ids)
         self.assertIn("E107", {x["id"] for x in rules["feedback_error_events"]})
 
-    def test_horizon_v4_is_complete_as_a_queue_not_as_semantic_execution(self):
-        horizon = load("horizon-cycle.v5.json")
-        self.assertEqual(horizon["manifest"]["target_count"], 464)
-        self.assertEqual(horizon["manifest"]["unique_target_count"], 464)
-        self.assertEqual(horizon["manifest"]["category_count"], 44)
+    def test_horizon_v6_is_complete_as_a_queue_not_as_semantic_execution(self):
+        horizon = load("horizon-cycle.v6.json")
+        self.assertEqual(horizon["manifest"]["target_count"], 471)
+        self.assertEqual(horizon["manifest"]["unique_target_count"], 471)
+        self.assertEqual(horizon["manifest"]["category_count"], 45)
         self.assertEqual(horizon["completed_target_count"], 0)
         self.assertFalse(horizon["cycle_executed"])
 
-    def test_tocha_v7_points_to_horizon_v5_and_does_not_claim_current_head_ci(self):
-        tocha = load("tocha.v7.json")
-        self.assertEqual(tocha["current_horizon"]["horizon_id"], "HORIZON-CCRO-2026-12-22-005")
-        self.assertEqual(tocha["current_horizon"]["target_count"], 464)
+    def test_tocha_v8_points_to_horizon_v6_and_does_not_claim_current_head_ci(self):
+        tocha = load("tocha.v8.json")
+        self.assertEqual(tocha["current_horizon"]["horizon_id"], "HORIZON-CCRO-2026-12-22-006")
+        self.assertEqual(tocha["current_horizon"]["target_count"], 471)
         self.assertFalse(tocha["cycle_executed"])
         self.assertTrue(tocha["current_branch_ci_validation"]["current_head_validation_pending"])
 
 
-if __name__ == "__main__":
-    unittest.main()
+    def test_cc_1_30_1_modes_are_persisted_as_cc_self_control(self):
+        horizon=load("horizon-cycle.v6.json")
+        modes=[x for x in horizon["items"] if x.get("cc_self_control_mode") is True]
+        self.assertEqual(len(modes),30)
+        self.assertEqual({x["cc_mode_component"] for x in modes},{"organ","gate","claim_state"})
+        self.assertTrue(all(x["cc_self_control_architecture"]=="1-30-1" for x in modes))
+        self.assertIn("CC-SELF-CONTROL-ARCHITECTURE-1-30-1",{x["target_id"] for x in horizon["items"]})
+        rules=load("rules.index.v1.json")
+        self.assertIn("E114",{x["id"] for x in rules["feedback_error_events"]})
 
     def test_jev_source_has_durable_horizon_target(self):
         rules = self.load("rules.index.v1.json")
@@ -85,3 +92,6 @@ if __name__ == "__main__":
         self.assertIn("SOUL-REPO-JEV", horizon_ids)
         self.assertEqual(horizon["manifest"]["target_count"], 464)
         self.assertFalse(horizon["cycle_executed"])
+
+if __name__ == "__main__":
+    unittest.main()

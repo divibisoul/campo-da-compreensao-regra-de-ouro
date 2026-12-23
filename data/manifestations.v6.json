@@ -4361,7 +4361,9 @@
       "T2",
       "T3"
     ],
-    "semantic_execution": "PENDING_PER_TARGET"
+    "semantic_execution": "PENDING_PER_TARGET",
+    "temporal_axes_simultaneous": true,
+    "spatial_axes_simultaneous": true
   },
   "state_framing_contract": {
     "id": "T2",

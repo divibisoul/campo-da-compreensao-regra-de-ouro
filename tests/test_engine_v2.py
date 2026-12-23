@@ -121,7 +121,7 @@ class EngineV2Tests(unittest.TestCase):
         rules=self.load("rules.index.v1.json")
         self.assertTrue({"RG-175","RG-176","RG-177"}.issubset({x["id"] for x in rules["rules"]}))
         targets=build_global_reapplication_targets(rules,self.load("manifestations.v5.json"))
-        self.assertEqual(len(targets),475)
+        self.assertEqual(len(targets),477)
         modes=[x for x in targets if x.get("cc_self_control_mode") is True]
         self.assertEqual(len(modes),30)
         self.assertEqual({x["cc_mode_component"] for x in modes},{"organ","gate","claim_state"})

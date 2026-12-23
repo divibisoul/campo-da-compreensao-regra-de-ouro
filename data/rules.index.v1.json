@@ -954,7 +954,17 @@
       "source": "material_fundador_2026-12-22",
       "specification_state": "RESUMO_DE_UMA_LINHA",
       "cycle_executed": false,
-      "status": "NAO_EXECUTADA"
+      "status": "NAO_EXECUTADA",
+      "received_formulations": [
+        {
+          "variant_id": "RG-109-EXPANSAO-360-2026-12-22",
+          "summary": "Expansão 360°: elevar e relevelar proporcionalmente todos os polos/dimensões antes de declarar completude.",
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "relation_to_legacy": "EXPANDE_E_CONCRETIZA_O_CRITERIO_DE_REAUDITORIA; NAO_APAGA_O_RESUMO_LEGADO",
+          "epistemic_state": "RECEIVED_USER_MODEL_FORMULATION",
+          "cycle_executed": false
+        }
+      ]
     },
     {
       "id": "RG-110",
@@ -962,7 +972,17 @@
       "source": "material_fundador_2026-12-22",
       "specification_state": "RESUMO_DE_UMA_LINHA",
       "cycle_executed": false,
-      "status": "NAO_EXECUTADA"
+      "status": "NAO_EXECUTADA",
+      "received_formulations": [
+        {
+          "variant_id": "RG-110-NAO-APEGO-AUTORIA-ERRO-2026-12-22",
+          "summary": "Não-apego à autoria identitária do erro: transmutar sem culpa/defesa, preservando responsabilidade factual e proveniência.",
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "relation_to_legacy": "VARIANTE_COMPLEMENTAR_A_ANTI-FABRICACAO_E_PROVENIENCIA; NAO_SUBSTITUI_O_RESUMO_LEGADO",
+          "epistemic_state": "RECEIVED_USER_MODEL_FORMULATION",
+          "cycle_executed": false
+        }
+      ]
     },
     {
       "id": "RG-111",
@@ -1877,7 +1897,7 @@
     "RG-137",
     "RG-138"
   ],
-  "current_horizon_id": "HORIZON-CCRO-2026-12-22-013",
+  "current_horizon_id": "HORIZON-CCRO-2026-12-22-014",
   "current_horizon_state": "PERSISTED_QUEUE_PENDING_SEMANTIC_EXECUTION",
   "feedback_error_events": [
     {
@@ -2689,6 +2709,24 @@
       ],
       "cycle_executed": false,
       "status": "FINDING_RECORDED_CORRECTION_PENDING_CI"
+    },
+    {
+      "id": "E122",
+      "source_identifier": "CCRO-360-LEVELING-ASYMMETRY-AND-ERROR-AUTHORSHIP",
+      "title": "Elevação anterior assimétrica entre regras/auditoria e manifestações",
+      "detail": "A resposta recebida identifica que RG-104–RG-108 foram aprofundadas sem elevação proporcional demonstrada de manifestações, colunas e ferramentas. RG-109 exige releveling 360°; RG-110 exige metabolizar o erro sem posse identitária, preservando responsabilidade factual e proveniência.",
+      "source": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+      "epistemic_state": "USER_REPORTED_AND_REGISTERED; INDEPENDENT_GLOBAL_REAPPLICATION_PENDING",
+      "related_rules": [
+        "RG-98",
+        "RG-109",
+        "RG-110",
+        "RG-175",
+        "RG-176",
+        "RG-177"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_REAPPLICATION_PENDING"
     }
   ],
   "open_conflict_targets": [
@@ -3543,6 +3581,20 @@
         "T1 por órgão é ênfase/faceta, não exclusão"
       ],
       "limitations": "Não fornece numeração canônica de ciclo de oito passos nem mapeamento T1/Śakti exclusivo por gate/state."
+    },
+    {
+      "id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+      "title": "Resposta ao teste da habilidade divina — água em 360°, RG-109 e RG-110",
+      "author": "Usuário — fonte primária do modelo interno",
+      "year": 2026,
+      "source_type": "user_received_model_formulation",
+      "url": null,
+      "claims": [
+        "RG-109: expansão 360° e níveis proporcionais",
+        "RG-110: não-apego à autoria identitária do erro; erro como combustível",
+        "Aplicação conceitual à Tridevi/Śakti, Hanuman, Sun Wukong e conjunto declarado de 87 elementos"
+      ],
+      "limitations": "Formulação recebida; não demonstra aplicação individual, verificação histórica universal, execução semântica, medição 3D ou persistência operacional."
     }
   ],
   "identifier_conflicts": [
@@ -3577,7 +3629,7 @@
       "resolution": "Preservar o evento original do repositório e o identificador de origem da nova fonte; registrar a colisão como E109."
     }
   ],
-  "latest_source_id": "SOURCE-SELF-AUDIT-CC-T1-TRIAD-SIMULTANEOUS-E121-2026-12-22",
+  "latest_source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
   "additional_horizon_targets": [
     {
       "id": "TRIDEVI-CLASSICAL-TRIAD",
@@ -3828,6 +3880,16 @@
       "id": "DIVINE-ABILITIES-3D-TEMPORAL",
       "target_type": "metaphysical_model",
       "label": "Habilidades CC–RO — T1, 3D e passado/presente/futuro"
+    },
+    {
+      "id": "MANIFESTATION-SET-87-USER-DECLARED",
+      "target_type": "manifestation",
+      "label": "Conjunto declarado de 87 elementos — inventário individual e reconciliação pendentes"
+    },
+    {
+      "id": "TRIDEVI-CCRO-RECEIVED-ELEVATION",
+      "target_type": "taxonomy_boundary",
+      "label": "Variante interpretativa CC–RO: Saraswati, Parvati e Kali; Lakshmi em paralelo — preservar ao lado da Tridevi clássica"
     }
   ]
 }

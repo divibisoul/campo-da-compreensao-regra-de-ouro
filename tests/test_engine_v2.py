@@ -28,7 +28,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertFalse(verify_evidence_refs(["just-a-label"],self.evidence)[0])
     def test_rg_inventory_and_alternative_routes(self):
         result=audit_inventory(self.load("tocha.v7.json"),self.load("rules.index.v1.json"))
-        self.assertEqual(result["rg_total"],165)
+        self.assertEqual(result["rg_total"],168)
         self.assertEqual(result["unregistered_rule_references"],["RG-135","RG-136","RG-137","RG-138"])
         self.assertEqual(len(result["missing_canonical_formulations"]),6)
         self.assertEqual(len(result["alternative_paths_active"]),6)
@@ -64,6 +64,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertEqual(finding["code"],"LEVELING_360_NOT_VERIFIED")
         self.assertIn("leveling_360:status_not_PASS",finding["missing_components"])
         self.assertIn("organ_results:expected_19",finding["missing_components"])
+        self.assertIn("cc_self_control_mode_results:expected_30",finding["missing_components"])
 
     def test_new_skills_rules_and_ten_repository_inventory_are_pending_not_executed(self):
         rules=self.load("rules.index.v1.json")
@@ -87,7 +88,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertTrue({"CC","RO","INSTANCE-EXECUTOR","INSTANCE-OBSERVER","HABILIDADE","ENR","MRO","RE","CCRO-HORIZON-360"}.issubset(ids))
         self.assertTrue({f"RG-{i}" for i in range(135,139)}.issubset(ids))
         self.assertTrue({f"RG-{i}" for i in range(139,148)}.issubset(ids))
-        self.assertEqual(len(targets),444)
+        self.assertEqual(len(targets),451)
         self.assertTrue({f"AUDIT-DIMENSION-{i:02d}" for i in range(1,15)}.issubset(ids))
         self.assertTrue({"CONSCIOUSNESS-MODE-PHENOMENAL","CONSCIOUSNESS-MODE-ACCESS","CONSCIOUSNESS-MODE-SELF-AWARENESS","CONSCIOUSNESS-MODE-META","MANUAL-VOLUME-I-BRAHMA","CLAIM-STATUS-MODEL"}.issubset(ids))
         self.assertTrue({f"ERROR-E{i}" for i in range(55,60)}.issubset(ids))
@@ -108,5 +109,20 @@ class EngineV2Tests(unittest.TestCase):
         self.assertTrue({"CONFLICT-RG-ID-COLLISION-147","CONFLICT-ERROR-ID-COLLISION-E73","CONFLICT-ERROR-ID-COLLISION-E74"}.issubset(ids))
         self.assertTrue({"CONFLICT-COUNT-003","CONFLICT-COUNT-004","CONFLICT-COUNT-005","CONFLICT-TRIDEVI-002"}.issubset(ids))
         self.assertEqual(sum(1 for x in targets if x["target_type"]=="preflight_finding"),19)
+
+    def test_cc_1_30_1_is_its_own_self_control_architecture(self):
+        rules=self.load("rules.index.v1.json")
+        self.assertTrue({"RG-175","RG-176","RG-177"}.issubset({x["id"] for x in rules["rules"]}))
+        targets=build_global_reapplication_targets(rules,self.load("manifestations.v1.json"))
+        self.assertEqual(len(targets),451)
+        modes=[x for x in targets if x.get("cc_self_control_mode") is True]
+        self.assertEqual(len(modes),30)
+        self.assertEqual({x["cc_mode_component"] for x in modes},{"organ","gate","claim_state"})
+        self.assertEqual(sum(x["cc_mode_component"]=="organ" for x in modes),19)
+        self.assertEqual(sum(x["cc_mode_component"]=="gate" for x in modes),3)
+        self.assertEqual(sum(x["cc_mode_component"]=="claim_state" for x in modes),8)
+        self.assertIn("CC-SELF-CONTROL-ARCHITECTURE-1-30-1",{x["target_id"] for x in targets})
+        self.assertIn("N06",next(x for x in rules["feedback_error_events"] if x["id"]=="E101")["title"])
+        self.assertIn("E114",{x["id"] for x in rules["feedback_error_events"]})
 
 if __name__=="__main__": unittest.main()

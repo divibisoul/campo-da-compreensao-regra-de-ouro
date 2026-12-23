@@ -211,8 +211,8 @@
     "semantic_execution": false,
     "notes": "Testes validam o código, os contratos e a igualdade do manifesto; não provam investigação semântica individual de nenhum dos 364 alvos."
   },
-  "last_touch": "RG-175–RG-177; manifestações v3; matriz 1–30–1 v1.5; 30 modos com P1 declarado; E114–E120 registrados; horizonte v12 reconciliado em 484 alvos/45 categorias; CI 51210670356 PASS.",
-  "next_touch": "Aplicar individualmente as cinco camadas P1; resolver E117 (Vishnu/Brahma no órgão 18); recuperar T1/Śakti/passos dos 3 portões e 8 estados; completar aplicação 3D/temporal e evidências individuais dos 30 modos; só então executar o ciclo semântico.",
+  "last_touch": "RG-175–RG-177; manifestações v4; matriz 1–30–1 v1.6; T1 triádico simultâneo nos 30 modos; E117 reclassificado como variantes de ênfase; E121 registrado; horizonte v13 reconciliado em 486 alvos/45 categorias; CI 51211821356 PASS.",
+  "next_touch": "Aplicar individualmente as cinco camadas P1; completar aplicação 3D/temporal por modo; recuperar Śakti/passos dos 3 portões e 8 estados sem inferência; resolver os exemplos P1 ainda não fornecidos; executar ciclo semântico só com evidências individuais.",
   "prior_horizon": {
     "horizon_id": "HORIZON-CCRO-2026-12-22-001",
     "engine_version": "0.5.0",
@@ -225,7 +225,18 @@
     "category_count": 31
   },
   "current_branch_ci_validation": {
-    "status": "PENDING_FOR_SUCCESSOR_HEAD",
-    "current_head_validation_pending": true
+    "status": "PASS_FOR_VERIFIED_RUNTIME_AND_DURABLE_TREE",
+    "workflow_run_id": 51211821356,
+    "job_id": 158180098899,
+    "validated_commit_sha": "2788b0ad77683b92dd8d4c34898028f84d3c6ad2",
+    "branch_head_at_validation": "9c9354abf0c797c7c6549b9bc278dcf3e071627c",
+    "tree_identical_at_validation": true,
+    "current_head_validation_pending": true,
+    "artifact_id": 17612875856,
+    "artifact_sha256": "6d7f8b4cf0b5e00d5e010a92fb6c34a338ffa43ed9c3b2deb73d25f44a1cf5ec",
+    "semantic_execution": false,
+    "verified_horizon": "HORIZON-CCRO-2026-12-22-013",
+    "target_count": 486,
+    "category_count": 45
   }
 }

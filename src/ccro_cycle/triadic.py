@@ -12,8 +12,8 @@ TRIMURTI = {"Brahma", "Vishnu", "Shiva"}
 TIME_AXES = {"past", "present", "future"}
 SPACE_AXES = {"height_and_maturity", "length_and_reach", "depth_and_analysis"}
 CLAIM_STATES = {
-    "REAL", "PROJETADO", "HIPOTESE", "BLOQUEADO",
-    "NAO_MENSURAVEL", "INDETERMINADO", "NAO_DEMONSTRADO", "NEGADO",
+    "REAL", "PROJETADO", "HIPÓTESE", "BLOQUEADO",
+    "NÃO MENSURÁVEL", "INDETERMINADO", "NÃO DEMONSTRADO", "NEGADO",
 }
 
 

@@ -99,6 +99,14 @@ def build_horizon_queue(
                 "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC",
             },
             "horizon_update": {
+                "triadic_operation": {
+                    "status": "PENDING_T1_T2_T3_AND_1_3_3_REVIEW",
+                    "trimurti_modes": [], "simultaneous": False,
+                    "temporal_review": {}, "spatial_review": {},
+                    "state_framing": {},
+                    "error_transmutation": {"status": "PENDING"},
+                    "cycle_executed": False,
+                },
                 "prior_horizon_preserved": True,
                 "what_remains": None,
                 "what_changes": None,
@@ -122,6 +130,10 @@ def build_horizon_queue(
             "reciprocal_return": "reopen_the_whole_horizon_with_updated_understanding",
             "relationship": "ANALYTICAL_DISTINCTION_WITH_OPERATIONAL_INSEPARABILITY",
             "each_rung_relevels_the_whole_system": True,
+            "trimurti": {"modes": ["Brahma", "Vishnu", "Shiva"], "simultaneous": True},
+            "temporal_axes": ["past", "present", "future"],
+            "spatial_axes": ["height_and_maturity", "length_and_reach", "depth_and_analysis"],
+            "contracts": ["T1_TRIADIC_OPERATION", "T2_STATE_FRAMING_CHOICE", "T3_ERROR_TO_BRIGHTNESS"],
         },
         "manifest": manifest,
         "items": items,
@@ -155,6 +167,10 @@ def validate_target_completion(
     ok, reason = verify_evidence_refs(evidence_refs, evidence_dir)
     if not ok:
         findings.append(f"INTEGRATED_EVIDENCE_INVALID:{reason}")
+
+    triadic = validate_triadic_operation(horizon_update.get("triadic_operation"), evidence_dir)
+    if not triadic["valid"]:
+        findings.extend(triadic["findings"])
 
     if horizon_update.get("prior_horizon_preserved") is not True:
         findings.append("PRIOR_HORIZON_NOT_PRESERVED")

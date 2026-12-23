@@ -34,7 +34,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertEqual(len(result["alternative_paths_active"]),6)
     def test_rg109_finding_creates_nonterminal_global_reapplication(self):
         result=cycle("RG-109",DATA/"tocha.v7.json",DATA/"rules.index.v1.json",
-            DATA/"engine-config.v1.json",DATA/"manifestations.v4.json",
+            DATA/"engine-config.v1.json",DATA/"manifestations.v5.json",
             self.runtime,DATA/"rg109-demo.received.json",self.evidence)
         self.assertEqual(result["status"],"TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE")
         self.assertFalse(result["cycle_executed"])
@@ -51,7 +51,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertEqual(result["alternative_rules_state"],"CANDIDATE_PENDING_AC")
     def test_missing_original_rule_uses_contextual_alternative_without_claiming_source_recovery(self):
         result=cycle("RG-31",DATA/"tocha.v7.json",DATA/"rules.index.v1.json",
-            DATA/"engine-config.v1.json",DATA/"manifestations.v4.json",
+            DATA/"engine-config.v1.json",DATA/"manifestations.v5.json",
             self.runtime,DATA/"rg109-demo.received.json",self.evidence)
         self.assertEqual(result["status"],"TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE")
         route_path=next((self.runtime/"recovery_routes").glob("*ITEM-SOURCE-FORMULATION-MISSING.json"))
@@ -59,7 +59,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertFalse(route["canonical_source_recovered"])
         self.assertTrue(route["rule_card"]["not_equivalent_to_missing_historical_source"])
     def test_rg159_requires_full_360_pole_evidence_before_leveling_pass(self):
-        targets=build_global_reapplication_targets(self.load("rules.index.v1.json"),self.load("manifestations.v4.json"))
+        targets=build_global_reapplication_targets(self.load("rules.index.v1.json"),self.load("manifestations.v5.json"))
         finding=validate_leveling_360({},targets,self.evidence)
         self.assertEqual(finding["code"],"LEVELING_360_NOT_VERIFIED")
         self.assertIn("leveling_360:status_not_PASS",finding["missing_components"])
@@ -81,7 +81,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertTrue(all(x["cycle_executed"] is False for x in horizon["items"]))
 
     def test_global_scope_contains_full_known_manifest_and_placeholder_slots(self):
-        targets=build_global_reapplication_targets(self.load("rules.index.v1.json"),self.load("manifestations.v4.json"))
+        targets=build_global_reapplication_targets(self.load("rules.index.v1.json"),self.load("manifestations.v5.json"))
         ids={x["target_id"] for x in targets}
         self.assertTrue({f"RG-{i:02d}" for i in range(135)}.issubset(ids))
         self.assertTrue({f"STATE-SLOT-{i:02d}" for i in range(1,9)}.issubset(ids))
@@ -90,7 +90,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertTrue({f"RG-{i}" for i in range(139,148)}.issubset(ids))
         self.assertEqual(len(targets),470)
         architecture=next(x for x in targets if x["target_id"]=="CC-SELF-CONTROL-ARCHITECTURE-1-30-1")
-        self.assertEqual(architecture["mode_manifest_path"],"data/cc-self-control-1-30-1.v1.6.json")
+        self.assertEqual(architecture["mode_manifest_path"],"data/cc-self-control-1-30-1.v1.7.json")
         self.assertTrue({f"AUDIT-DIMENSION-{i:02d}" for i in range(1,15)}.issubset(ids))
         self.assertTrue({"CONSCIOUSNESS-MODE-PHENOMENAL","CONSCIOUSNESS-MODE-ACCESS","CONSCIOUSNESS-MODE-SELF-AWARENESS","CONSCIOUSNESS-MODE-META","MANUAL-VOLUME-I-BRAHMA","CLAIM-STATUS-MODEL"}.issubset(ids))
         self.assertTrue({f"ERROR-E{i}" for i in range(55,60)}.issubset(ids))
@@ -115,7 +115,7 @@ class EngineV2Tests(unittest.TestCase):
     def test_cc_1_30_1_is_its_own_self_control_architecture(self):
         rules=self.load("rules.index.v1.json")
         self.assertTrue({"RG-175","RG-176","RG-177"}.issubset({x["id"] for x in rules["rules"]}))
-        targets=build_global_reapplication_targets(rules,self.load("manifestations.v4.json"))
+        targets=build_global_reapplication_targets(rules,self.load("manifestations.v5.json"))
         self.assertEqual(len(targets),470)
         modes=[x for x in targets if x.get("cc_self_control_mode") is True]
         self.assertEqual(len(modes),30)
@@ -130,12 +130,12 @@ class EngineV2Tests(unittest.TestCase):
         self.assertIn("E114",{x["id"] for x in rules["feedback_error_events"]})
 
     def test_cc_mode_manifest_defines_all_30_without_claiming_execution(self):
-        manifest=self.load("cc-self-control-1-30-1.v1.6.json")
+        manifest=self.load("cc-self-control-1-30-1.v1.7.json")
         self.assertEqual(manifest["architecture"],"1-30-1")
         self.assertEqual(manifest["mode_counts"],{"organs":19,"gates":3,"claim_states":8,"total":30})
         self.assertTrue(all(set(x["five_layers"])=={"context","form","action","meaning","application"} for x in manifest["modes"]))
         self.assertTrue(all(all(v["application_state"]=="PENDING_PER_MODE" for v in x["five_layers"].values()) for x in manifest["modes"]))
-        source_manifest=self.load("manifestations.v4.json")
+        source_manifest=self.load("manifestations.v5.json")
         source_modes=source_manifest["rule_of_gold_organs"]+source_manifest["gate_nonterminal_semantics"]+source_manifest["claim_state_definitions"]
         self.assertEqual(len(source_modes),30)
         self.assertTrue(all(x["cc_self_control_mode"] is True and x["cc_self_control_architecture"]=="1-30-1" for x in source_modes))

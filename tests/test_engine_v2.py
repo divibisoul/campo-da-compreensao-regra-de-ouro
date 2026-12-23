@@ -142,5 +142,22 @@ class EngineV2Tests(unittest.TestCase):
         self.assertTrue(all(x["shakti_mode"] not in {"PENDING_SOURCE_MAPPING",""} for x in organs))
         self.assertTrue(all(x["cycle_step"] not in {"PENDING_CANONICAL_SEQUENCE_MAPPING",""} for x in organs))
         self.assertEqual(manifest["axis_definitions"]["length_and_reach"],"comprimento — extensão/alcance")
+        expected=[
+            ("2","Brahma","Saraswati"),("3","Vishnu","Lakshmi"),("4","Vishnu","Lakshmi"),
+            ("19","Shiva","Kali"),("19","Shiva","Kali"),("17","Vishnu","Lakshmi"),
+            ("5–7","Brahma","Saraswati"),("6–7","Vishnu","Parvati"),("14","Shiva","Kali"),
+            ("13","Shiva","Kali"),("5","Vishnu","Parvati"),("14–15","Shiva","Kali"),
+            ("13","Shiva","Kali"),("17","Vishnu","Lakshmi"),("4, 16","Vishnu","Parvati"),
+            ("18","Shiva","Kali"),("17","Vishnu","Saraswati"),("5, 14","Vishnu","Saraswati"),
+            ("17","Shiva","Kali"),
+        ]
+        actual=[(x["cycle_step"],x["t1_mode"],x["shakti_mode"]) for x in organs]
+        self.assertEqual(actual,expected)
+        self.assertTrue(all(x["mapping_source_id"]=="SOURCE-USER-AUDITORIA-360-RG159-170" for x in organs))
+        self.assertTrue(all(all(v=="PENDING_SOURCE_MAPPING" for v in x["five_layers"].values()) for x in organs))
+        unresolved=[x for x in manifest["modes"] if x["mode_component"] in {"gate","claim_state"}]
+        self.assertTrue(all(x["t1_mode"]=="PENDING_SOURCE_MAPPING" and x["shakti_mode"]=="PENDING_SOURCE_MAPPING" for x in unresolved))
+        self.assertEqual(manifest["axis_definitions"],{"height_and_maturity":"altura — elevação/maturidade","length_and_reach":"comprimento — extensão/alcance","depth_and_analysis":"profundidade — camadas/profundidade de análise"})
+        self.assertEqual(manifest["temporal_definitions"],{"past":"passado — preservação da proveniência","present":"presente — operação","future":"futuro — semente/reabertura"})
 
 if __name__=="__main__": unittest.main()

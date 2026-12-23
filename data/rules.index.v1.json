@@ -3628,6 +3628,22 @@
         "O índice de prompts declara 54 unidades parciais e zero mensagens literais recuperadas"
       ],
       "limitations": "Não recupera 87 itens individuais nem a transcrição literal completa dos prompts."
+    },
+    {
+      "id": "SOURCE-USER-CCRO-TRIMURTI-V5-2026-12-22",
+      "title": "Atualização Campo da Compreensão + Regra de Ouro — Trimurti v5.0",
+      "author": "Usuário — fonte primária do modelo interno",
+      "year": 2026,
+      "source_type": "user_received_model_specification",
+      "url": null,
+      "claims": [
+        "Brahma, Vishnu e Shiva como modos simultâneos de toda operação CC–RO",
+        "Passado, presente e futuro simultaneamente",
+        "Altura, comprimento e profundidade simultaneamente",
+        "Ciclo CC em oito passos; SDTAN em nove fases; T1, T2 e T3",
+        "Erro → transfiguração → brilho/capacidade verificável"
+      ],
+      "limitations": "Especificação conceitual recebida; não demonstra eficácia operacional, verdade metafísica universal nem execução semântica individual."
     }
   ],
   "identifier_conflicts": [
@@ -3662,7 +3678,7 @@
       "resolution": "Preservar o evento original do repositório e o identificador de origem da nova fonte; registrar a colisão como E109."
     }
   ],
-  "latest_source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+  "latest_source_id": "SOURCE-USER-CCRO-TRIMURTI-V5-2026-12-22",
   "additional_horizon_targets": [
     {
       "id": "TRIDEVI-CLASSICAL-TRIAD",

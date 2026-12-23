@@ -232,7 +232,7 @@
     "semantic_execution": false,
     "notes": "Testes validam o código, os contratos e a igualdade do manifesto; não provam investigação semântica individual de nenhum dos 364 alvos."
   },
-  "last_touch": "Contrato Trimurti v5.0 persistido; motor passa a exigir T1/T2/T3 e revisão 1-3-3 para fechamento de cada alvo; horizonte v17 com 495 alvos pendentes.",
+  "last_touch": "Trimurti v5 incorporada; CI #51228739405 aprovada (45 testes) no HEAD 074f03c; horizonte 495 alvos/46 categorias; execução semântica permanece false.",
   "next_touch": "Executar CI no novo HEAD; corrigir falhas de contrato/teste; depois iniciar execução semântica individual com evidências.",
   "prior_horizon": {
     "horizon_id": "HORIZON-CCRO-2026-12-22-001",
@@ -246,16 +246,18 @@
     "category_count": 31
   },
   "current_branch_ci_validation": {
-    "status": "PENDING_CI_AFTER_TRIMURTI_V5_INTEGRATION",
-    "validated_commit_sha": null,
-    "branch_head_at_validation": null,
-    "workflow_run_id": null,
-    "semantic_execution": false,
-    "verified_horizon": "HORIZON-CCRO-2026-12-22-017",
+    "status": "PASS_ON_VALIDATED_HEAD; METADATA_SUCCESSOR_REQUIRES_OWN_CI",
+    "workflow": "CCRO Cycle Engine Tests",
+    "workflow_run_id": 51228739405,
+    "validated_commit_sha": "074f03c530cccf67065327ada670e6dc8c0cd08b",
+    "validated_horizon": "HORIZON-CCRO-2026-12-22-017",
     "target_count": 495,
     "category_count": 46,
-    "source_count": 37,
-    "contract_path": "data/triadic-comprehension.v1.json"
+    "tests_passed": 45,
+    "run_conclusion": "success",
+    "semantic_execution": false,
+    "html_url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51228739405",
+    "note": "A validação passou no HEAD indicado. Este registro Tocha é um sucessor documental; o novo HEAD deve receber sua própria CI antes de ser tratado como validado."
   },
   "previous_branch_ci_validation": {
     "status": "PENDING_CI_AFTER_P1_SOURCE_PROFILE_RECOVERY",

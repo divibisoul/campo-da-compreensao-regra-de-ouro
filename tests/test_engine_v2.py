@@ -125,4 +125,14 @@ class EngineV2Tests(unittest.TestCase):
         self.assertIn("N06",next(x for x in rules["feedback_error_events"] if x["id"]=="E101")["title"])
         self.assertIn("E114",{x["id"] for x in rules["feedback_error_events"]})
 
+    def test_cc_mode_manifest_defines_all_30_without_claiming_execution(self):
+        manifest=self.load("cc-self-control-1-30-1.v1.json")
+        self.assertEqual(manifest["architecture"],"1-30-1")
+        self.assertEqual(manifest["mode_counts"],{"organs":19,"gates":3,"claim_states":8,"total":30})
+        self.assertEqual(len(manifest["modes"]),30)
+        self.assertEqual(len({x["mode_id"] for x in manifest["modes"]}),30)
+        self.assertTrue(all(x["status"]=="PENDING_SEMANTIC_APPLICATION" for x in manifest["modes"]))
+        self.assertFalse(manifest["cycle_executed"])
+        self.assertTrue(all(not x["evidence_refs"] for x in manifest["modes"]))
+
 if __name__=="__main__": unittest.main()

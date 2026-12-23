@@ -62,3 +62,6 @@ O inventário federado registra N01–N07, SARA (transversal, não N08) e CC–R
 Os 19 órgãos, 3 portões e 8 estados são trinta modos simultâneos de autocontrole do próprio Campo da Compreensão, não aparato externo ou exclusivo da RO. A arquitetura é 1–30–1: um CC abre, os 30 modos operam e o mesmo CC retorna transformado. RG-176 exige expansão proporcional CC–RO e nivelamento 360°; RG-177 exige que o CC verifique também suas próprias claims, regras e critérios. E101 técnico do N06 permanece intacto; E114 registra a colisão com o E101 conceitual.
 
 Tocha v8 e horizonte v6 são sucessores versionados; v7/v5 permanecem preservados. Horizonte v6: 471 alvos únicos, 45 categorias, execução semântica ainda pendente.
+
+
+A matriz de aplicação dos 30 modos está em `data/cc-self-control-1-30-1.v1.json`. Ela registra função, disparo, prevenção, aplicação CC/RO e lacunas por modo; T1, Śakti, ciclo, 3D e temporalidade permanecem explicitamente pendentes quando a fonte canônica ainda não os define.

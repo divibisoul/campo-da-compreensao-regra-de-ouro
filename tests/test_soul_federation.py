@@ -93,5 +93,14 @@ class SoulFederationAuditTests(unittest.TestCase):
         self.assertEqual(horizon["manifest"]["target_count"], 471)
         self.assertFalse(horizon["cycle_executed"])
 
+    def test_cc_mode_manifest_preserves_all_components_and_pending_axes(self):
+        manifest=load("cc-self-control-1-30-1.v1.json")
+        self.assertEqual(len(manifest["modes"]),30)
+        self.assertEqual({x["mode_component"] for x in manifest["modes"]},{"organ","gate","claim_state"})
+        self.assertEqual(sum(x["mode_component"]=="organ" for x in manifest["modes"]),19)
+        self.assertEqual(sum(x["mode_component"]=="gate" for x in manifest["modes"]),3)
+        self.assertEqual(sum(x["mode_component"]=="claim_state" for x in manifest["modes"]),8)
+        self.assertFalse(manifest["cycle_executed"])
+
 if __name__ == "__main__":
     unittest.main()

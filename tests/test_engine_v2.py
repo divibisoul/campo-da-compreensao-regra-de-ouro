@@ -41,7 +41,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertFalse(result["terminal_blocked"])
         self.assertEqual(result["finding_count"],20)
         reapp=json.loads((self.runtime/"reapplications"/(result["global_reapplication_id"]+".json")).read_text(encoding="utf-8"))
-        self.assertEqual(reapp["target_count"],471)
+        self.assertEqual(reapp["target_count"],473)
         targets={x["target_id"] for x in reapp["targets"]}
         self.assertTrue(set(result["alternative_rules_created"]).issubset(targets))
         self.assertEqual(len(list((self.runtime/"recovery_rules").glob("*.json"))),20)
@@ -114,7 +114,7 @@ class EngineV2Tests(unittest.TestCase):
         rules=self.load("rules.index.v1.json")
         self.assertTrue({"RG-175","RG-176","RG-177"}.issubset({x["id"] for x in rules["rules"]}))
         targets=build_global_reapplication_targets(rules,self.load("manifestations.v1.json"))
-        self.assertEqual(len(targets),451)
+        self.assertEqual(len(targets),453)
         modes=[x for x in targets if x.get("cc_self_control_mode") is True]
         self.assertEqual(len(modes),30)
         self.assertEqual({x["cc_mode_component"] for x in modes},{"organ","gate","claim_state"})

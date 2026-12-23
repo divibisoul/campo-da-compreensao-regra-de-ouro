@@ -164,6 +164,7 @@ jobs:
           assert "SOURCE-USER-CCRO-TRIMURTI-V5-2026-12-22" in runtime_ids
           assert all(item["horizon_update"]["triadic_operation"]["status"] == "PENDING_T1_T2_T3_AND_1_3_3_REVIEW" for item in durable["items"])
           assert all(item["horizon_update"]["triadic_operation"]["cycle_executed"] is False for item in durable["items"])
+          assert all(item["horizon_update"]["triadic_operation"]["process_arc_review"] == {} for item in durable["items"])
           assert all(item["cycle_executed"] is False for item in queue["items"])
           out = root / "horizons" / (queue["horizon_id"] + ".json")
           out.parent.mkdir(parents=True, exist_ok=True)

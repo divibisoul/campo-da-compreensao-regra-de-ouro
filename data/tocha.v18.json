@@ -168,7 +168,8 @@
     "Executar releveling 360° proporcional de RG-109/RG-110 e E122 no horizonte inteiro, com CC, RO, retorno, 3D, temporalidade e evidência por alvo.",
     "Preservar 87 como contagem analítica histórica (E57/RG-132); recuperar apenas critério de inclusão e proveniência disponíveis, sem fabricar inventário; manter índice de 54 prompts separado.",
     "Comparar a variante interpretativa Tridevi recebida com a Tridevi clássica e a extensão Śākta sem fundir categorias históricas.",
-    "Reaplicar E123/RG-132: preservar 87 como contagem analítica, separar o índice parcial de 54 prompts e não fabricar inventários."
+    "Reaplicar E123/RG-132: preservar 87 como contagem analítica, separar o índice parcial de 54 prompts e não fabricar inventários.",
+    "Recuperar fontes P1 individuais para os 19 órgãos, 3 portões, 8 estados, Tridevi, avatares e colunas; não derivar camadas apenas da função."
   ],
   "cycle_executed": false,
   "ci_validation": {
@@ -221,7 +222,7 @@
     "semantic_execution": false,
     "notes": "Testes validam o código, os contratos e a igualdade do manifesto; não provam investigação semântica individual de nenhum dos 364 alvos."
   },
-  "last_touch": "RG-109/RG-110 vinculadas estruturalmente a todos os 493 alvos do horizonte v16; 30 modos 1–30–1 também possuem aplicações estruturais próprias; execução semântica segue pendente.",
+  "last_touch": "RG-109/RG-110 vinculadas estruturalmente a todos os 493 alvos do horizonte v16; 30 modos 1–30–1 também possuem aplicações estruturais próprias; execução semântica segue pendente. Quatro perfis P1 com fonte recuperada (Shiva, Śakti, Brahma, Vishnu) adicionados sem inferir aplicações para os demais.",
   "next_touch": "Executar CC, RO, retorno, releveling 360°, 3D/temporalidade e evidências por alvo; completar P1 individual e fontes canônicas pendentes.",
   "prior_horizon": {
     "horizon_id": "HORIZON-CCRO-2026-12-22-001",
@@ -235,7 +236,7 @@
     "category_count": 31
   },
   "current_branch_ci_validation": {
-    "status": "PENDING_CI_FOR_GLOBAL_RG109_RG110_BINDINGS",
+    "status": "PENDING_CI_AFTER_P1_SOURCE_PROFILE_RECOVERY",
     "workflow_run_id": 51211821356,
     "job_id": 158180098899,
     "validated_commit_sha": "2788b0ad77683b92dd8d4c34898028f84d3c6ad2",

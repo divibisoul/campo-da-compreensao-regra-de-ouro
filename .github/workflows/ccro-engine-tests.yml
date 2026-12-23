@@ -99,6 +99,14 @@ jobs:
           assert all(item["t1_mode"] == "OPERACAO_TRIADICA_SIMULTANEA" for item in source_modes)
           assert all(set(item["t1_components"]) == {"Brahma","Vishnu","Shiva"} for item in source_modes)
           assert all(set(item["p1_layers"]) == {"context","form","action","meaning","application"} for item in source_modes)
+          assert all(item["rg109_360_application"]["rule_id"] == "RG-109" for item in source_modes)
+          assert all(item["rg110_error_nonattachment_application"]["rule_id"] == "RG-110" for item in source_modes)
+          assert all(item["rg109_360_application"]["cycle_executed"] is False and item["rg110_error_nonattachment_application"]["cycle_executed"] is False for item in source_modes)
+          mode_matrix = json.loads(Path("data/cc-self-control-1-30-1.v1.7.json").read_text(encoding="utf-8"))
+          assert len(mode_matrix["modes"]) == 30
+          assert all("rg109_360_application" in item and "rg110_error_nonattachment_application" in item for item in mode_matrix["modes"])
+          assert source_manifest["received_elevation_variants"]["declared_87_element_scope"]["count"] == 87
+          assert source_manifest["received_elevation_variants"]["tridevi_interpretation"]["members"] == ["Saraswati","Parvati","Kali"]
           assert durable["manifest"]["category_count"] == queue["manifest"]["category_count"]
           assert len([item for item in queue["items"] if item["target_type"] == "preflight_finding"]) == 19
           assert len([item for item in queue["items"] if item["target_type"] == "soul_repository"]) == 10

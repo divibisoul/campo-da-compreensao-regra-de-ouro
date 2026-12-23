@@ -14,6 +14,22 @@ from typing import Any
 from .engine_v2 import verify_evidence_refs
 
 PENDING = "PENDING_CC_RO_INTEGRATED_REVIEW"
+RG109_SOURCE_ID = "SOURCE-USER-RG109-RG110-360-2026-12-22"
+
+def pending_global_rule_bindings() -> dict[str, Any]:
+    """Bind received rules to every target without claiming semantic execution."""
+    return {
+        "RG-109": {
+            "required": True, "source_id": RG109_SOURCE_ID,
+            "scope": "360_DEGREE_PROPORTIONAL_RELEVELING",
+            "status": "PENDING_PER_TARGET_CC_RO_REVIEW", "cycle_executed": False,
+        },
+        "RG-110": {
+            "required": True, "source_id": RG109_SOURCE_ID,
+            "scope": "ERROR_AS_LEARNING_WITH_FACTUAL_ACCOUNTABILITY_AND_PROVENANCE",
+            "status": "PENDING_PER_TARGET_CC_RO_METABOLIZATION", "cycle_executed": False,
+        },
+    }
 
 
 def build_category_manifest(targets: list[dict[str, Any]]) -> dict[str, Any]:
@@ -66,6 +82,7 @@ def build_horizon_queue(
             **{key: target[key] for key in ("cc_self_control_mode", "cc_self_control_architecture", "cc_mode_component", "cc_mode_index", "cc_mode_axis", "mode_manifest_path") if key in target},
             "horizon_id": horizon_id,
             "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+            "rule_bindings": pending_global_rule_bindings(),
             "cc": {"required": True, "status": "PENDING", "evidence_refs": []},
             "ro": {"required": True, "status": "PENDING", "evidence_refs": []},
             "reciprocal_return": {"required": True, "status": "PENDING"},

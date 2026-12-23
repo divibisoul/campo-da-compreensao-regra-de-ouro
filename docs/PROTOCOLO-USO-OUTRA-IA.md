@@ -188,3 +188,8 @@ Toda definição de CC e RO deve declarar simultaneamente: (a) T1 — Brahma, Vi
 A fonte recebida da auditoria RG-159–RG-170 fornece para cada um dos 19 órgãos o modo T1, modo de Śakti e passo do ciclo. Esses valores foram incorporados à matriz v1.2 com referência à fonte. A mesma fonte informa que os cinco níveis — contexto, forma, ação, significado e aplicação — não foram discriminados individualmente para cada órgão; mantê-los pendentes até recuperação.
 
 Os eixos 3D são: **altura (elevação/maturidade), comprimento (extensão/alcance) e profundidade (camadas/profundidade de análise)**. A temporalidade é: passado (preservação da proveniência), presente (operação), futuro (semente/reabertura). E116 registra a divergência anterior; v1.2/v8 são sucessores que preservam v1.1/v7.
+
+
+## 17. Conflito T1 — órgão 18 Anti-fabricação
+
+E117 registra a divergência: fonte RG-159–RG-170 = Vishnu; `manifestations.v1.json` = Brahma. Preservar ambas; não escolher por inferência. A matriz v1.3 sinaliza `INDETERMINATE_CONFLICT` e o motor não permite PASS nesse modo até fonte canônica de desempate.

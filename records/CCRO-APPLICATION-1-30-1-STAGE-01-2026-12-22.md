@@ -130,3 +130,12 @@ As 14 dimensões e as seis classes permanecem categorias próprias (RG-171); nã
 
 
 **Revalidação da matriz v1.2:** workflow run **51207756027** — PASS; job **158166439020**; 36 testes aprovados, incluindo a sequência exata dos 19 mapeamentos T1/Śakti/passos e a preservação dos mapeamentos ausentes para os três portões e oito estados. Horizonte v8 reconciliado em 475 alvos/45 categorias; `semantic_execution=false`. Artefato **17610266594**, SHA-256 `3a2649b67450ffea255f0971ad3bba47119eaf36fd3a9da96fce63a7983749fa`.
+
+
+## Etapa 05 — E117: reconciliação de fontes sem colapso
+
+A comparação da matriz v1.2 com `data/manifestations.v1.json` encontrou uma divergência no T1 do órgão 18 Anti-fabricação: a fonte da auditoria RG-159–RG-170 informa Vishnu, enquanto a manifestação persistida informa Brahma. O finding E117 e o conflito aberto preservam as duas variantes; a matriz v1.3 registra `INDETERMINATE_CONFLICT` e o motor impede PASS até reconciliação canônica explícita. Os outros 18 mapeamentos T1/Śakti/passos coincidem entre as fontes.
+
+A configuração `CCRO_EXTENDED_FOUR_MODE` é registrada para os 19 órgãos, mantendo a distinção entre Tridevi clássica e configuração ampliada de quatro modos. Os três portões e oito estados seguem sem mapeamento T1/Śakti canônico recuperado; não inventar.
+
+A fila sucessora é o horizonte v9, com 478 alvos únicos e 45 categorias. A execução semântica continua pendente.

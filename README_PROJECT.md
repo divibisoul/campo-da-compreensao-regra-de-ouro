@@ -78,3 +78,6 @@ A fonte recebida recupera T1, Śakti e passo do ciclo para os 19 órgãos; a mat
 ## E117 — divergência T1 no órgão 18
 
 A comparação 360° recuperou divergência entre a fonte RG-159–RG-170 (Vishnu para Anti-fabricação) e `data/manifestations.v1.json` (Brahma). Nenhuma variante foi apagada ou escolhida por inferência. E117 e um conflito aberto preservam as duas fontes; a matriz v1.3 marca o T1 do órgão 18 como `INDETERMINATE_CONFLICT` e o motor impede PASS até reconciliação canônica. Horizonte v9 preserva a divergência como alvo auditável.
+
+
+E117 preserva o conflito de T1 no órgão 18 Anti-fabricação: fonte RG-159–RG-170 indica Vishnu; `manifestations.v1.json` indica Brahma. Matriz v1.3 mantém ambas as variantes e o motor bloqueia PASS até reconciliação. Horizonte v9 contém 478 alvos únicos/45 categorias.

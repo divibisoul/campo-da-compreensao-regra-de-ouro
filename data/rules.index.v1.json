@@ -2456,6 +2456,23 @@
       ],
       "cycle_executed": false,
       "status": "FINDING_RECORDED_REPAIR_APPLIED_RETEST_PENDING"
+    },
+    {
+      "id": "E113",
+      "source_identifier": "SELF-AUDIT-CONFLICT-TARGET-NAMESPACE",
+      "title": "Horizon v5 usou IDs de conflito sem o prefixo CONFLICT-",
+      "detail": "O motor gera targets open_conflict como CONFLICT-<id>, mas o horizonte v5 armazenou três target_id sem esse prefixo. CI revelou durable_only ERROR-ID-COLLISION-E99/E100 e SOUL-REPO-JEV-OMITTED, enquanto runtime_only continha CONFLICT-ERROR-ID-COLLISION-E99/E100 e CONFLICT-SOUL-REPO-JEV-OMITTED. Corrigir o namespace dos três IDs sem alterar os IDs canônicos em open_conflict_targets.",
+      "source": "SELF-AUDIT-CCRO-HORIZON-V5",
+      "epistemic_state": "TARGET_NAMESPACE_MISMATCH_CONFIRMED_BY_CI_LOG",
+      "related_rules": [
+        "RG-35",
+        "RG-111",
+        "RG-115",
+        "RG-139",
+        "RG-157"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_REPAIR_APPLIED_RETEST_PENDING"
     }
   ],
   "open_conflict_targets": [

@@ -12,7 +12,7 @@ from pathlib import Path
 from typing import Any
 
 ENGINE_VERSION = "0.8.0"
-DEFAULT_TOCHA_PATH = Path("data/tocha.v19.json")
+DEFAULT_TOCHA_PATH = Path("data/tocha.v20.json")
 DEFAULT_MANIFESTATIONS_PATH = Path("data/manifestations.v6.json")
 NONTERMINAL_RECOVERY = "TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE"
 

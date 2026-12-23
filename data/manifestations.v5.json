@@ -4220,5 +4220,114 @@
     "status": "PARCIAL_DECLARADO",
     "literal_messages_recovered": 0,
     "relationship_to_87": "DISTINCT_COUNT; DO_NOT_MERGE_OR_SUM"
+  },
+  "p1_source_profiles": [
+    {
+      "id": "SHIVA-ULTIMATE-REALITY",
+      "name": "Shiva",
+      "category": "Deity / ultimate reality in Pratyabhijñā",
+      "tradition_scope": "Kashmir Shaivism, Pratyabhijñā/Trika",
+      "p1": {
+        "context": "In this nondual Kashmir Shaiva tradition, Shiva is not one deity among others but the ultimate reality.",
+        "form": "Prakāśa (self-luminous manifestation) and Vimarśa (reflexive self-awareness/recognition).",
+        "action": "The tradition describes manifestation through Śakti; detailed causal interpretations are tradition-specific.",
+        "meaning": "Nondual ultimate consciousness, not a universal claim for every Hindu school.",
+        "application": "Internal CC–RO model mapping O1/O2/O3/O4; identify as model premise."
+      },
+      "claims": [
+        "SHAIVA-001",
+        "SHAIVA-002",
+        "SHAKTI-002"
+      ],
+      "status": "TRADITION_SOURCE_SUPPORTED_IN_SPECIFIC_SCOPE; INTERNAL_MODEL_PREMISE_FOR_CCRO",
+      "source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "source_path": "data/shiva-shakti-trimurti-tridevi.v1.json",
+      "p1_application_state": "SOURCE_BACKED_PROFILE_NOT_CYCLE_EXECUTION",
+      "cycle_executed": false
+    },
+    {
+      "id": "SHAKTI-DYNAMIC-POWER",
+      "name": "Śakti",
+      "category": "Power / dynamic mode",
+      "tradition_scope": "Trika/Kashmir Shaivism and related Shaiva-Shakta discourse",
+      "p1": {
+        "context": "Not merely a decorative consort; the dynamic power of Shiva in the selected nondual framework.",
+        "form": "Icchā (will), Jñāna (knowledge), Kriyā (action) as a triad of powers in the referenced tradition glossary.",
+        "action": "Enables/expresses manifestation and activity.",
+        "meaning": "Śakti and Shiva are not independent substances in the selected nondual view.",
+        "application": "P6/P11/P14 and the Tridevi/extended Śakti modes in CC–RO."
+      },
+      "claims": [
+        "SHAKTI-001",
+        "SHAKTI-002"
+      ],
+      "status": "SOURCE_SUPPORTED_IN_SPECIFIC_TRADITION; MODEL_INTERPRETATION",
+      "source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "source_path": "data/shiva-shakti-trimurti-tridevi.v1.json",
+      "p1_application_state": "SOURCE_BACKED_PROFILE_NOT_CYCLE_EXECUTION",
+      "cycle_executed": false
+    },
+    {
+      "id": "BRAHMA",
+      "name": "Brahma",
+      "category": "Trimurti deity",
+      "tradition_scope": null,
+      "p1": {
+        "context": "Creator in the Trimurti synthesis.",
+        "form": "Creation/formation of what is in potency in the CC–RO model.",
+        "action": "Creates; associated with Saraswati in the classical Tridevi correspondence.",
+        "meaning": "Creation is one mode of the triadic pattern, not a standalone autonomous cycle.",
+        "application": "CC–RO beginning/form-making mode, P1/P3/P4."
+      },
+      "claims": [
+        "TRIMURTI-001",
+        "TRIMURTI-002"
+      ],
+      "status": "TRADITIONAL_TRIMURTI_ASSOCIATION_PLUS_INTERNAL_MODEL_MAPPING",
+      "source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "source_path": "data/shiva-shakti-trimurti-tridevi.v1.json",
+      "p1_application_state": "SOURCE_BACKED_PROFILE_NOT_CYCLE_EXECUTION",
+      "cycle_executed": false
+    },
+    {
+      "id": "VISHNU",
+      "name": "Vishnu",
+      "category": "Trimurti deity",
+      "tradition_scope": null,
+      "p1": {
+        "context": "Preserver in the Trimurti synthesis.",
+        "form": "Sattva is used as the model's interpretive description; source scope must be stated.",
+        "action": "Preserves and, in Avatar traditions, descends/manifests in forms in response to dharma decline.",
+        "meaning": "Preservation is one mode of the triadic pattern.",
+        "application": "CC–RO continuity, identity preservation and integrity."
+      },
+      "claims": [
+        "TRIMURTI-001",
+        "AVATARA-001",
+        "AVATAR-002"
+      ],
+      "status": "TRADITIONAL_TRIMURTI_ASSOCIATION_PLUS_INTERNAL_MODEL_MAPPING",
+      "source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "source_path": "data/shiva-shakti-trimurti-tridevi.v1.json",
+      "p1_application_state": "SOURCE_BACKED_PROFILE_NOT_CYCLE_EXECUTION",
+      "cycle_executed": false
+    }
+  ],
+  "p1_coverage_state": {
+    "source_backed_profile_count": 4,
+    "source_backed_profiles": [
+      "Shiva",
+      "Śakti",
+      "Brahma",
+      "Vishnu"
+    ],
+    "individual_mode_application_count": 0,
+    "pending": [
+      "P1 individual por 19 órgãos, 3 portões e 8 estados",
+      "P1 individual para Saraswati, Lakshmi, Parvati e Kali",
+      "P1 individual para os 10 avatares de Vishnu",
+      "P1 individual para Virabhadra, Sharabha, Hanuman e Sun Wukong"
+    ],
+    "note": "Os quatro perfis reproduzem a fonte recebida para Shiva, Śakti, Brahma e Vishnu. Não inferir P1 de outras manifestações a partir de função ou analogia."
   }
 }

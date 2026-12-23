@@ -17,8 +17,8 @@
     "source_variants": "PRESERVE_BRANCHES_AND_DO_NOT_MIX_SOURCE_SEQUENCES"
   },
   "manifest": {
-    "target_count": 463,
-    "unique_target_count": 463,
+    "target_count": 464,
+    "unique_target_count": 464,
     "duplicate_target_ids": [],
     "category_count": 44,
     "by_category": {
@@ -159,7 +159,7 @@
         ]
       },
       "error_event": {
-        "count": 54,
+        "count": 55,
         "target_ids": [
           "ERROR-E100",
           "ERROR-E101",
@@ -174,6 +174,7 @@
           "ERROR-E110",
           "ERROR-E111",
           "ERROR-E112",
+          "ERROR-E113",
           "ERROR-E55",
           "ERROR-E56",
           "ERROR-E57",
@@ -290,14 +291,14 @@
           "CONFLICT-COUNT-004",
           "CONFLICT-COUNT-005",
           "CONFLICT-DASHAVATARA-SEQUENCE-VARIANTS",
+          "CONFLICT-ERROR-ID-COLLISION-E100",
           "CONFLICT-ERROR-ID-COLLISION-E73",
           "CONFLICT-ERROR-ID-COLLISION-E74",
+          "CONFLICT-ERROR-ID-COLLISION-E99",
           "CONFLICT-HANUMAN-SOURCE-VARIANTS",
           "CONFLICT-RG-ID-COLLISION-147",
-          "CONFLICT-TRIDEVI-002",
-          "ERROR-ID-COLLISION-E100",
-          "ERROR-ID-COLLISION-E99",
-          "SOUL-REPO-JEV-OMITTED"
+          "CONFLICT-SOUL-REPO-JEV-OMITTED",
+          "CONFLICT-TRIDEVI-002"
         ]
       },
       "p1_layer": {
@@ -20318,7 +20319,7 @@
       "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
     },
     {
-      "target_id": "ERROR-ID-COLLISION-E99",
+      "target_id": "CONFLICT-ERROR-ID-COLLISION-E99",
       "target_type": "open_conflict",
       "label": "Colisão de namespace E99",
       "horizon_id": "HORIZON-CCRO-2026-12-22-005",
@@ -20361,7 +20362,7 @@
       "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
     },
     {
-      "target_id": "ERROR-ID-COLLISION-E100",
+      "target_id": "CONFLICT-ERROR-ID-COLLISION-E100",
       "target_type": "open_conflict",
       "label": "Colisão de namespace E100",
       "horizon_id": "HORIZON-CCRO-2026-12-22-005",
@@ -20404,7 +20405,7 @@
       "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
     },
     {
-      "target_id": "SOUL-REPO-JEV-OMITTED",
+      "target_id": "CONFLICT-SOUL-REPO-JEV-OMITTED",
       "target_type": "open_conflict",
       "label": "JEV omitido do inventário de dez repositórios",
       "horizon_id": "HORIZON-CCRO-2026-12-22-005",
@@ -20618,10 +20619,53 @@
       "evidence_refs": [],
       "cycle_executed": false,
       "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
+    },
+    {
+      "target_id": "ERROR-E113",
+      "target_type": "error_event",
+      "label": "E113 — namespace CONFLICT- ausente nos três targets de conflito",
+      "horizon_id": "HORIZON-CCRO-2026-12-22-005",
+      "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+      "cc": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "ro": {
+        "required": true,
+        "status": "PENDING",
+        "evidence_refs": []
+      },
+      "reciprocal_return": {
+        "required": true,
+        "status": "PENDING"
+      },
+      "time_review": {
+        "past": "PENDING_PRESERVE_PROVENANCE",
+        "present": "PENDING_REVIEW_CURRENT_STATE",
+        "future": "PENDING_MARK_AS_PROJECTION"
+      },
+      "releveling_3d": {
+        "breadth": "PENDING",
+        "height_and_responsibility": "PENDING",
+        "depth_of_understanding": "PENDING",
+        "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC"
+      },
+      "horizon_update": {
+        "prior_horizon_preserved": true,
+        "what_remains": null,
+        "what_changes": null,
+        "what_expands": null,
+        "what_remains_indeterminate": null,
+        "related_targets_reviewed": []
+      },
+      "evidence_refs": [],
+      "cycle_executed": false,
+      "status": "PENDING_CC_RO_INTEGRATED_REVIEW"
     }
   ],
   "completed_target_count": 0,
   "cycle_executed": false,
-  "note": "Horizonte v5 reconciliado: 463 alvos, incluindo RG-171–RG-174, E108–E112, fonte de habilidades, fonte do JEV e JEV inventariado. Todos os alvos permanecem pendentes de ciclo semântico individual.",
-  "source_audit": "RG-159–RG-174; E86–E112; dez repositórios; JEV inventariado e excluído da federação ativa; E111 corrige duplicações; E112 corrige a ausência de SOURCE-SOUL-JEV no horizonte; nenhum ciclo semântico executado."
+  "note": "Horizonte v5 reconciliado após E113: 464 alvos, 44 categorias, IDs de conflito com prefixo CONFLICT- e todos os alvos pendentes de ciclo semântico individual.",
+  "source_audit": "RG-159–RG-174; E86–E113; dez repositórios; JEV inventariado e excluído da federação ativa; E111 corrige duplicações; E112 registra fonte JEV; E113 corrige prefixo CONFLICT- nos IDs duráveis; nenhum ciclo semântico executado."
 }

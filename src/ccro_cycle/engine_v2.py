@@ -13,6 +13,7 @@ from typing import Any
 
 ENGINE_VERSION = "0.7.0"
 DEFAULT_TOCHA_PATH = Path("data/tocha.v18.json")
+DEFAULT_MANIFESTATIONS_PATH = Path("data/manifestations.v6.json")
 NONTERMINAL_RECOVERY = "TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE"
 
 def now() -> str:
@@ -187,6 +188,7 @@ def build_global_reapplication_targets(rules_doc: dict[str, Any], manifestations
     for extra in rules_doc.get("additional_horizon_targets", []):
         add(extra["id"],extra.get("target_type","additional_horizon_target"),extra.get("label",extra["id"]))
     add("CLAIM-STATUS-MODEL","epistemic_model","Classificação epistemológica aplicada a afirmações (claims), não a entidades")
+    add("CCRO-TRIADIC-1-3-3-CONTRACT","triadic_contract","Contrato integrado Trimurti v5: T1/T2/T3, passado-presente-futuro e altura-comprimento-profundidade")
     for i, gate in enumerate(manifestations.get("gate_nonterminal_semantics", []), 1):
         add(gate.get("id", f"GATE-{i}"), "gate", gate.get("name", f"GATE-{i}"))
     for i, state in enumerate(manifestations.get("claim_state_definitions", []), 1):
@@ -557,7 +559,7 @@ def main() -> int:
     p.add_argument("--tocha",type=Path,default=DEFAULT_TOCHA_PATH)
     p.add_argument("--rules",type=Path,default=Path("data/rules.index.v1.json"))
     p.add_argument("--config",type=Path,default=Path("data/engine-config.v1.json"))
-    p.add_argument("--manifestations",type=Path,default=Path("data/manifestations.v5.json"))
+    p.add_argument("--manifestations",type=Path,default=DEFAULT_MANIFESTATIONS_PATH)
     p.add_argument("--input",type=Path,default=Path("data/rg109-demo.received.json"))
     p.add_argument("--runtime",type=Path,default=Path("runtime"))
     p.add_argument("--evidence-dir",type=Path,default=Path("evidence"))

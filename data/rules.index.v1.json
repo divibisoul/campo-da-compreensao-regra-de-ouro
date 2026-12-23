@@ -2751,7 +2751,7 @@
       "id": "E124",
       "source_identifier": "CCRO-TRIMURTI-V5-CI-MANIFEST-VERSION-MISMATCH",
       "title": "Integração Trimurti v5 teve divergência temporária entre expectativas de teste, defaults do motor e horizonte durável",
-      "detail": "As primeiras execuções de CI após a integração identificaram três inconsistências reais no ramo de implementação: teste ainda esperava 473 alvos e Tocha v18; o default do motor foi atualizado para Tocha v19; o workflow ainda comparava horizonte v16/493 alvos e manifestações v5, enquanto a implementação passou a gerar horizonte v17/495 alvos e manifestações v6. As falhas foram preservadas no histórico, os defaults/testes/workflow foram reconciliados com o manifesto durável e a CI final #51228872488 passou no HEAD 6db3e5a842d79d41f8ea94de009d6864070b30d6.",
+      "detail": "As primeiras execuções de CI após a integração identificaram três inconsistências reais no ramo de implementação: teste ainda esperava 473 alvos e Tocha v18; o default do motor foi atualizado para Tocha v19; o workflow ainda comparava horizonte v16/493 alvos e manifestações v5, enquanto a implementação passou a gerar horizonte v17/495 alvos e manifestações v6. As falhas foram preservadas no histórico, os defaults/testes/workflow foram reconciliados com o manifesto durável e a CI final #51228872488 passou no HEAD 6db3e5a842d79d41f8ea94de009d6864070b30d6. Uma execução intermediária posterior também revelou uma asserção residual no teste test_cc_1_30_1_is_its_own_self_control_architecture (475 em vez de 477); a asserção foi identificada e corrigida antes da próxima validação.",
       "source": "GITHUB_ACTIONS_RUNS_51228174100_51228235311_51228739405_51228872488",
       "epistemic_state": "REAL_CI_FINDING_CORRECTED_AND_RETESTED; FORMAL_T3_EVIDENCE_GATE_PENDING",
       "related_rules": [
@@ -2762,7 +2762,7 @@
         "RG-177"
       ],
       "cycle_executed": false,
-      "status": "CORRECTED_IN_CODE_AND_CI; FORMAL_T3_TARGET_CYCLE_PENDING",
+      "status": "CORRECTED_IN_CODE; FINAL_CI_PENDING",
       "transmutation": {
         "error_recorded": true,
         "correction_recorded": true,

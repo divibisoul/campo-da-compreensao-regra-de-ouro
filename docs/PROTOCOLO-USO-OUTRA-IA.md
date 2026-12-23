@@ -203,3 +203,8 @@ Preservar a classificação da fonte: REAL, PROJETADO, HIPÓTESE, NÃO MENSURÁV
 ## 19. P1 — cinco camadas em cada modo
 
 Cada um dos 19 órgãos, 3 portões e 8 estados declara Contexto, Forma, Ação, Significado e Aplicação. A aplicação específica de cada modo deve ser comprovada; não preencher por inferência. E120 registra a lacuna anterior. Matriz v1.5/manifestações v3 exigem os cinco campos e bloqueiam PASS enquanto qualquer camada permanecer pendente.
+
+
+## 20. T1 — Operação Triádica simultânea
+
+Brahma cria, Vishnu preserva e Shiva transfigura; os três modos estão presentes simultaneamente em toda operação. A ênfase por órgão não exclui os demais. E117 preserva as variantes Brahma/Vishnu de O18. Não confundir o ciclo operacional de 19 passos com os oito estados; não presumir um ciclo canônico de oito passos sem fonte.

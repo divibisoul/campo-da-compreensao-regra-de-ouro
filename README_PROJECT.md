@@ -96,3 +96,8 @@ A fonte canônica distingue seis estados epistemológicos, BLOQUEADO como operac
 ## E120 — P1 nos 30 modos
 
 A matriz v1.5 e manifestações v3 declaram Contexto, Forma, Ação, Significado e Aplicação para cada órgão, portão e estado. A aplicação específica permanece pendente e o motor bloqueia PASS enquanto qualquer camada estiver `PENDING_PER_MODE`. Horizonte v12: 484 alvos únicos, 45 categorias.
+
+
+## E121 — T1 como Operação Triádica simultânea
+
+T1 = Brahma cria, Vishnu preserva, Shiva transfigura; os três modos estão presentes em toda operação. A ênfase por órgão não exclui os demais. E117 é reclassificado: O18 preserva as variantes Brahma/Vishnu como ênfases, sem seleção exclusiva. Matriz v1.6 e manifestações v4 representam a tríade simultânea.

@@ -193,3 +193,8 @@ A matriz v1.5 e manifestações v3 declaram Contexto, Forma, Ação, Significado
 - Horizonte v12: **484 alvos únicos, 45 categorias**. A fila contém 20 rotas alternativas e mantém `semantic_execution=false`.
 - Artefato **17612525302**, SHA-256 `d9ac7d0f8603a10a103985848e5f77b813a1a4d889f6f6880680e8f8e150e802`.
 - A aplicação individual das cinco camadas permanece pendente; a declaração estrutural não equivale a execução semântica. O motor bloqueia PASS se qualquer camada estiver `PENDING_PER_MODE`.
+
+
+## Etapa 13 — E121: T1 simultâneo
+
+T1 = Operação Triádica simultânea: Brahma cria, Vishnu preserva, Shiva transfigura. Os três modos estão presentes em toda operação. A atribuição por órgão é ênfase/faceta. Para O18, Brahma e Vishnu são preservados como variantes; E117 foi reclassificado sem escolha exclusiva. Matriz v1.6/manifestações v4 refletem a tríade. O contexto recuperado não fornece numeração canônica de ciclo de oito passos nem mapeamentos T1/Śakti exclusivos para portões/estados; o ciclo operacional disponível tem 19 passos.

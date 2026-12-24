@@ -110,21 +110,22 @@ def evaluate_question_preflight(audit: dict[str, Any]) -> dict[str, Any]:
             "cycle_executed": False,
         }
 
-    if answer_found:
-        if not evidence_refs:
-            return _invalid("answer_found_requires_evidence_refs")
+    if answer_found and not evidence_refs:
+        return _invalid("answer_found_requires_evidence_refs")
+
+    essential = [item for item in unresolved if item["essential"]]
+    nonessential = [item for item in unresolved if not item["essential"]]
+
+    if answer_found and not essential:
         return {
             "decision": "REUSE_EXISTING_CONTEXT",
             "ask_user": False,
             "reason": "supported_answer_already_exists_in_inspected_context",
             "audit_id": audit_id,
             "evidence_refs": evidence_refs,
-            "unresolved_requirements": unresolved,
+            "unresolved_requirements": nonessential,
             "cycle_executed": False,
         }
-
-    essential = [item for item in unresolved if item["essential"]]
-    nonessential = [item for item in unresolved if not item["essential"]]
 
     if essential:
         question = audit.get("single_question")

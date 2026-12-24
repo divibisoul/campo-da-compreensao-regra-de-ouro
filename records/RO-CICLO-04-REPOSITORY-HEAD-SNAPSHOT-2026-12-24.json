@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "snapshot_id": "SOUL-10-REPOSITORY-HEADS-2026-12-24",
+  "captured_at": "2026-12-24",
+  "source": "GitHub API repository default-branch commit refs",
+  "repositories": [
+    {"id":"N01","repository":"divibisoul/aeternum-core-29","branch":"main","head_sha":"da36c41e080c7662b9c2db903c26795053df20eb","commit_date":"2026-10-20T10:34:47Z","subject":"ci: scope critical workflows to integration branch"},
+    {"id":"N02","repository":"divibisoul/Eternium-","branch":"main","head_sha":"1fec2ee2682fa962afb746d0cdc8fbcf398abf35","commit_date":"2026-10-20T10:27:06Z","subject":"ci: pause automatic workflow fan-out during runner recovery"},
+    {"id":"N03","repository":"divibisoul/nexus-aeternum-fusion","branch":"main","head_sha":"3325cfa8960f4624a5e00d691edb6e0e92f4b3ef","commit_date":"2026-10-20T10:27:30Z","subject":"ci: pause automatic workflow fan-out during runner recovery"},
+    {"id":"N04","repository":"divibisoul/nextjs-ai-chatbots","branch":"main","head_sha":"34bf30c707d7e384fe4bfd4efc60533cadb0a007","commit_date":"2026-10-20T10:28:01Z","subject":"ci: pause automatic workflow fan-out during runner recovery"},
+    {"id":"N05","repository":"divibisoul/nextjs-ai-chatbot","branch":"main","head_sha":"b631a010f70663958b93fd9bb265f53493e7f971","commit_date":"2026-10-20T10:28:17Z","subject":"ci: pause automatic workflow fan-out during runner recovery"},
+    {"id":"N06","repository":"divibisoul/nextjs-ai-chatbot-2000","branch":"main","head_sha":"8ea114ba19607347b12c7aa2adf8e1c51c8d79d2","commit_date":"2026-10-20T10:28:37Z","subject":"ci: pause automatic workflow fan-out during runner recovery"},
+    {"id":"N07","repository":"divibisoul/Orquestrador-","branch":"main","head_sha":"c4582f178a6bc82ad7a7a2ebbe4332cd7982439d","commit_date":"2026-10-20T10:29:40Z","subject":"ci: pause automatic workflow fan-out during runner recovery"},
+    {"id":"SARA","repository":"divibisoul/SARA","branch":"main","head_sha":"bad23bf1a3d7585d91573a584454f1683e5d2cfe","commit_date":"2026-10-20T10:28:54Z","subject":"ci: pause automatic workflow fan-out during runner recovery"},
+    {"id":"JEV","repository":"divibisoul/jev-api","branch":"main","head_sha":"0143980833a4351f9e73d7141555b62ed1e798e0","commit_date":"2026-10-03T16:23:48Z","subject":"feat(JEV): expose resident agent and capability fabric runtime"},
+    {"id":"CCRO","repository":"divibisoul/campo-da-compreensao-regra-de-ouro","branch":"main","head_sha":"7c28f70f889a8395facfb4969df7245d6ca6b73c","commit_date":"2026-12-23T02:33:44Z","subject":"revert: remove accidentally created self-audit record from default branch"}
+  ],
+  "candidate_pull_requests": [
+    {"repository":"divibisoul/aeternum-core-29","pr":109,"head_sha":"95ea70d7839fe236564bf34a0c57ba10e96797c8","state":"OPEN","draft":false,"purpose":"N01-N07 Go HMAC conformance","checks":"SUCCESS"},
+    {"repository":"divibisoul/Eternium-","pr":61,"head_sha":"f30acb8703a4ba7621323ba2df707feb1b4a83b7","state":"OPEN","draft":false,"purpose":"N02-N07 Go HMAC conformance","checks":"SUCCESS"},
+    {"repository":"divibisoul/nexus-aeternum-fusion","pr":49,"head_sha":"e83b03db2cf6d3aa5f6e6bf50e98e9ff0d75d61e","state":"OPEN","draft":false,"purpose":"N03-N07 Go HMAC conformance","checks":"SUCCESS"},
+    {"repository":"divibisoul/nextjs-ai-chatbots","pr":52,"head_sha":"4dfb5376300a32837916c1e969a55b3c1714dca6","state":"OPEN","draft":false,"purpose":"N04-N07 Go HMAC conformance","checks":"SUCCESS"},
+    {"repository":"divibisoul/nextjs-ai-chatbot","pr":54,"head_sha":"7801c5e40a03bdbe1cab4948f5c47d2cbcc422f1","state":"OPEN","draft":false,"purpose":"N05-N07 Go HMAC conformance","checks":"SUCCESS"},
+    {"repository":"divibisoul/nextjs-ai-chatbot-2000","pr":47,"head_sha":"e1e85446692340dcb4fa396f160faa678235d2a6","state":"OPEN","draft":false,"purpose":"N06-N07 Go HMAC conformance","checks":"SUCCESS"},
+    {"repository":"divibisoul/Orquestrador-","pr":166,"head_sha":"a130b487b73ca42da2e3a03579edaabac4eceaaf","state":"OPEN","draft":false,"purpose":"N07 versioned local capability routing","checks":"NO_CHECK_RUNS_OBSERVED"},
+    {"repository":"divibisoul/Orquestrador-","pr":167,"head_sha":"0dc8c59a3f74ec03adb2b241dd7e74b305c892a8","state":"OPEN","draft":false,"purpose":"cross-nucleus health gate evidence","checks":"NO_CHECK_RUNS_OBSERVED"},
+    {"repository":"divibisoul/SARA","pr":45,"head_sha":"2520383fba97d3a96dc8c5d0dcaa5c6e8bbfbcd7","state":"OPEN","draft":true,"purpose":"agent behavior auditor","checks":"SUCCESS"},
+    {"repository":"divibisoul/campo-da-compreensao-regra-de-ouro","pr":2,"head_sha":"eb01b7d2b15abe69d4856cfc018aa29f18f06550","state":"OPEN","draft":false,"purpose":"CCRO reapplication batch 001","checks":"SUCCESS"},
+    {"repository":"divibisoul/campo-da-compreensao-regra-de-ouro","pr":4,"head_sha":"62e09d2b68538a366d5a5f201b5cac1b4730f2c0","state":"OPEN","draft":true,"purpose":"RG159-RG170 audit and AC","checks":"SUCCESS_ON_HEAD; BASE_STALE"},
+    {"repository":"divibisoul/campo-da-compreensao-regra-de-ouro","pr":5,"head_sha":"585f88a8c0d4428848e62ef3370b798070cbbd2f","state":"OPEN","draft":true,"purpose":"interplugins protocol","checks":"NO_CHECK_RUNS_OBSERVED"},
+    {"repository":"divibisoul/campo-da-compreensao-regra-de-ouro","pr":6,"head_sha":"b4f49c9eaeccc08b0518924a3f9b58d4123e1b21","state":"OPEN","draft":true,"purpose":"RO-CICLO-04 federation audit and role map","checks":"SUCCESS"}
+  ],
+  "observations": [
+    "N01-N07 and SARA main heads are dated 2026-10-20; December HMAC work remains in open PRs.",
+    "JEV main head is dated 2026-10-03.",
+    "CCRO main head is dated 2026-12-23.",
+    "Open PR checks do not mean the changes are merged into main.",
+    "The snapshot is immutable evidence for this audit point, not a claim that the repositories are currently deployed."
+  ]
+}

@@ -42,14 +42,23 @@ class QuestionPreflightTests(unittest.TestCase):
         result = evaluate_question_preflight(base_audit(
             answer_found=True,
             evidence_refs=["conversation:message-42"],
-            unresolved_requirements=[{
-                "name": "date",
-                "essential": True,
-                "reason": "already answered in earlier context",
-            }],
         ))
         self.assertEqual(result["decision"], "REUSE_EXISTING_CONTEXT")
         self.assertFalse(result["ask_user"])
+
+    def test_partial_context_answer_does_not_hide_another_essential_gap(self):
+        result = evaluate_question_preflight(base_audit(
+            answer_found=True,
+            evidence_refs=["conversation:message-42"],
+            unresolved_requirements=[{
+                "name": "target_environment",
+                "essential": True,
+                "reason": "the installation method depends on the target",
+            }],
+            single_question="Qual ambiente de execução devo considerar?",
+        ))
+        self.assertEqual(result["decision"], "ASK_ONE_ESSENTIAL_QUESTION")
+        self.assertTrue(result["ask_user"])
 
     def test_answer_without_evidence_is_rejected(self):
         result = evaluate_question_preflight(base_audit(answer_found=True))

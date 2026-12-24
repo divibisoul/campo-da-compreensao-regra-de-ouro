@@ -38,6 +38,22 @@ class QuestionPreflightTests(unittest.TestCase):
         self.assertEqual(result["decision"], "BLOCK_QUESTION_AUDIT_INCOMPLETE")
         self.assertFalse(result["ask_user"])
 
+    def test_blocks_when_all_context_scopes_are_unavailable(self):
+        result = evaluate_question_preflight(base_audit(
+            checked_sources=[
+                {"scope": "saved_memory", "state": "NOT_AVAILABLE"},
+                {"scope": "library", "state": "NOT_AVAILABLE"},
+            ],
+            unresolved_requirements=[{
+                "name": "missing_detail",
+                "essential": True,
+                "reason": "required for safe execution",
+            }],
+            single_question="Qual detalhe devo considerar?",
+        ))
+        self.assertEqual(result["decision"], "BLOCK_QUESTION_AUDIT_INCOMPLETE")
+        self.assertFalse(result["ask_user"])
+
     def test_reuses_supported_answer_and_suppresses_question(self):
         result = evaluate_question_preflight(base_audit(
             answer_found=True,

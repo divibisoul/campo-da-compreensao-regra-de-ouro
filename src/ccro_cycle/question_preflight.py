@@ -101,11 +101,13 @@ def evaluate_question_preflight(audit: dict[str, Any]) -> dict[str, Any]:
             "cycle_executed": False,
         }
 
-    if not checked_sources:
+    if not checked_sources or not any(
+        source.get("state") == "CHECKED" for source in checked_sources
+    ):
         return {
             "decision": "BLOCK_QUESTION_AUDIT_INCOMPLETE",
             "ask_user": False,
-            "reason": "no_context_scope_was_recorded_as_inspected",
+            "reason": "no_accessible_context_scope_was_actually_inspected",
             "audit_id": audit_id,
             "cycle_executed": False,
         }

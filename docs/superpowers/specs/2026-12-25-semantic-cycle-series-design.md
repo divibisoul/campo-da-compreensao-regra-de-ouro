@@ -1,0 +1,57 @@
+# Design — Execução semântica rastreável da série de 150 ciclos CC–RO
+
+**Data:** 2026-12-25  
+**Estado:** proposta técnica autorizada para implementação aditiva nesta branch.  
+**Base preservada:** `main@7c28f70f889a8395facfb4969df7245d6ca6b73c`.
+
+## Intenção
+
+Permitir que o horizonte CC–RO receba e valide resultados semânticos reais, registrados por alvo, segundo a fórmula integral da Regra de Ouro:
+
+`R(n+1) = F(T(I(A(O,C),C),C),C)`.
+
+A série contém até 150 ciclos sequenciais. Cada ciclo é uma reavaliação integral dos alvos do horizonte compartilhado; a execução local, a fila e a CI nunca equivalem à conclusão semântica do ciclo.
+
+## Contrato funcional da fórmula
+
+Cada alvo de cada ciclo deve fornecer:
+- **O — Objeto:** identidade, tipo, fonte, escopo, contexto, dependências e restrições.
+- **C — Constantes:** C1 preservação de histórico/proveniência/evidência; C2 conversão de falhas acionáveis em aprendizado/capacidade, ou justificativa explícita de não aplicabilidade.
+- **A — Auditoria Forense:** findings, evidência, causas e incertezas.
+- **I — Inventário:** fontes, itens, dependências e cobertura.
+- **T — Transmutação:** dual funcional fundamentado; escolha entre REUTILIZAR, MELHORAR, FUNDIR ou CRIAR, ou justificativa de nenhuma ação; aplicação, testes e validação.
+- **F — Fusão por Semelhança:** capacidades integradas, relações, propagação contextual, efeitos, custos/riscos e lacunas residuais.
+
+O resultado de cada alvo também deve conter investigação CC, metabolização RO, retorno recíproco, revisão passado/presente/futuro e releveling nas três dimensões do horizonte.
+
+## Abordagem escolhida
+
+**REUTILIZAR e MELHORAR `horizon.py`:** ele já contém `apply_target_completion`, `validate_target_completion` e `validate_horizon_completion`. A extensão deve compor essas capacidades numa aplicação de ciclo integral e persistir o registro de modo append-only.
+
+Abordagens não escolhidas:
+1. Substituir `engine_v2.cycle()`: incorreto, pois sua função atual é preflight, geração de rotas de recuperação e enfileiramento.
+2. Criar um módulo M11: desnecessário; a execução integra M01–M10 existentes, especialmente auditoria, filtros, metacognição, orquestração e persistência.
+
+## Regras de aceitação
+
+1. Exigir exatamente um resultado por alvo do manifesto; IDs ausentes, repetidos ou extras impedem o ciclo integral.
+2. Exigir os seis estágios O/C/A/I/T/F e a aplicação explícita de C1/C2 em cada alvo.
+3. Validar evidências por caminho relativo e SHA-256, reutilizando `verify_evidence_refs`.
+4. Exigir CC, RO, retorno, revisão temporal e releveling 3D por alvo.
+5. Exigir uma série identificada, ciclo 1–150 em sequência, `previous_cycle_id` coerente e um gatilho real (novo finding, validação falha, nova evidência ou expansão de escopo).
+6. Marcar `cycle_executed=true` apenas quando todos os alvos passarem. Caso contrário, manter `HORIZON_INCOMPLETE` e preservar os resultados pendentes.
+7. Persistir cada ciclo sem sobrescrever registros anteriores, com encadeamento SHA-256 dos eventos.
+8. Não preencher critérios desconhecidos dos três portões, nove fases SDTAN, oito estados, seis classes ou ENR/MRO/RE. Esses requisitos continuam bloqueantes até recuperação de fonte canônica.
+
+## Não objetivos
+
+- Não gerar raciocínio semântico automaticamente nem simular evidência.
+- Não alterar a fórmula histórica, regras RG, identidades, versões ou histórico.
+- Não tratar os quatro modos de consciência já identificados como os oito estados epistemológicos ausentes.
+- Não declarar a série de 150 concluída pela existência de 150 arquivos, filas ou testes.
+
+## Arquivos previstos
+
+- Modificar: `src/ccro_cycle/horizon.py` — função integrada de aplicação e persistência.
+- Criar: `tests/test_horizon_semantic_cycles.py` — cobertura RED/GREEN para fórmula, cobertura, sequência e integridade.
+- Criar: `docs/superpowers/plans/2026-12-25-semantic-cycle-series-150.md` — plano rastreável.

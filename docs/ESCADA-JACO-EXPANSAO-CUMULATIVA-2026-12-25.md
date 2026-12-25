@@ -236,3 +236,15 @@ A aplicação da Regra de Ouro é integral ao alvo da passagem. A abrangência d
 ### 12.10 Autoauditoria e estado preservado
 
 O arquivo de trace da tentativa RG-150 mantém a contradição já identificada: há um registro local do alvo marcado como concluído, mas o pré-voo canônico está bloqueado, o horizonte global está incompleto e cycle_executed=false. Até reconciliação, a classificação continua: **registro local presente; conclusão global não demonstrada; ciclos globais completos confirmados: zero**. Este adendo não altera esse histórico.
+
+
+## 13. Camada proposta também é preservada quando a passagem fica bloqueada
+
+A passagem que não satisfaz a fórmula integral não pode promover sua camada à escada canônica; isso não significa apagar o que foi revelado ou tentado. O registro de tentativa conserva:
+- a camada proposta;
+- a imagem completa da escada proposta;
+- o hash dessa imagem;
+- a imagem canônica anterior;
+- o motivo do bloqueio e as evidências disponíveis.
+
+Assim, a camada proposta continua acolhida e recuperável no ledger de tentativas, enquanto a fronteira canônica só avança após validação. A distinção é entre **preservar a manifestação recebida** e **confirmar sua incorporação estrutural**. Nenhuma tentativa é descartada; nenhuma tentativa incompleta é promovida falsamente.

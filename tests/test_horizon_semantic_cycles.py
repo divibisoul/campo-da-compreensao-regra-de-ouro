@@ -190,6 +190,17 @@ class SemanticCycleTests(unittest.TestCase):
                 "reason": "A test-level finding requires a verified correction.",
                 "evidence_refs": self.refs,
             },
+            "input_absorptions": [{
+                "input_id": "CYCLE-INPUT-TEST-001",
+                "input_class": "ERROR",
+                "absorbed_content": "A cycle-level input is preserved and integrated.",
+                "evolutionary_effect": "The global cycle context is expanded by the received input.",
+                "reason": "Every incoming material is eligible for assimilation.",
+                "disposition": "INTEGRATED",
+                "source_refs": ["SRC-TEST-001"],
+                "affected_relations": ["cycle-input-to-horizon"],
+                "evidence_refs": self.refs,
+            }],
             "canonical_preflight": {
                 "status": "PASS",
                 "evidence_refs": self.refs,
@@ -360,6 +371,12 @@ class SemanticCycleTests(unittest.TestCase):
                     "reason": f"Assimilate the {input_class.lower()} input as evolutionary material.",
                     "evidence_refs": self.refs,
                 }
+                cycle_input["input_absorptions"][0].update({
+                    "input_class": input_class,
+                    "absorbed_content": f"A cycle-level {input_class.lower()} is preserved.",
+                    "evolutionary_effect": f"The {input_class.lower()} becomes new cycle context.",
+                    "reason": "Universal acolhimento applies to every input class.",
+                })
                 if input_class not in {"ERROR", "FAILURE", "CONTRADICTION", "GAP"}:
                     trace["audit"]["findings"] = []
                     trace["audit"]["cause_analysis"] = "No defect is asserted; the input contributes context or a successful mechanism."
@@ -381,6 +398,15 @@ class SemanticCycleTests(unittest.TestCase):
                 )
                 self.assertEqual(result["cycle_record"]["absorbed_input_count"], 1)
                 self.assertEqual(result["cycle_record"]["absorbed_input_classes"], {input_class: 1})
+                self.assertEqual(result["cycle_record"]["incoming_input_count"], 1)
+                self.assertEqual(result["cycle_record"]["incoming_input_classes"], {input_class: 1})
+
+    def test_missing_cycle_input_absorption_blocks_advancement(self):
+        queue, cycle_input = self.valid_item()
+        cycle_input.pop("input_absorptions")
+        result = apply_horizon_cycle(queue, cycle_input, self.evidence)
+        self.assertFalse(result["cycle_record"]["cycle_executed"])
+        self.assertIn("CYCLE_INPUT_ABSORPTION_MISSING", result["cycle_record"]["findings"])
 
     def test_requires_all_four_recursive_operations_and_self_application(self):
         queue, cycle_input = self.valid_item()

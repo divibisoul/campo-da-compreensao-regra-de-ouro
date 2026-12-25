@@ -295,6 +295,13 @@ CANONICAL_PREFLIGHT_CHECKS = (
     "RULE_INVENTORY_RECONCILED",
 )
 
+# Deliberately empty until the canonical source wording and its audited SHA-256
+# are recovered for every global prerequisite. Test fixtures may patch this
+# trust registry, but user-provided claims cannot populate it at runtime.
+TRUSTED_CANONICAL_DEFINITION_SHAS: dict[str, dict[str, str]] = {}
+
+CONSTANT_APPLICATION_SITES = ("A", "I", "T", "F")
+
 
 def _nonempty_text(value: Any) -> bool:
     return isinstance(value, str) and bool(value.strip())
@@ -368,6 +375,32 @@ def _validate_formula_trace(
         if not _nonempty_text(c2.get("reason")):
             findings.append("C2_REASON_MISSING")
         _verify_refs(c2.get("evidence_refs"), evidence_dir, f"{target_id}:C2", findings)
+
+    # The historical formula contains C at every nesting level:
+    # A(O,C), I(A,C), T(I,C), F(T,C). One global C1/C2 declaration is not
+    # sufficient; both constants must be shown operating at all four sites.
+    constant_applications = trace.get("constant_applications")
+    if not isinstance(constant_applications, dict):
+        findings.append("CONSTANT_APPLICATIONS_MISSING")
+    else:
+        for site in CONSTANT_APPLICATION_SITES:
+            site_record = constant_applications.get(site)
+            if not isinstance(site_record, dict):
+                findings.append(f"CONSTANT_APPLICATION_MISSING:{site}")
+                continue
+            for constant_name in ("C1", "C2"):
+                applied = site_record.get(constant_name)
+                if not isinstance(applied, dict) or applied.get("status") != "APPLIED":
+                    findings.append(f"CONSTANT_NOT_APPLIED:{site}:{constant_name}")
+                    continue
+                if not _nonempty_text(applied.get("result")):
+                    findings.append(f"CONSTANT_APPLICATION_RESULT_MISSING:{site}:{constant_name}")
+                _verify_refs(
+                    applied.get("evidence_refs"),
+                    evidence_dir,
+                    f"{target_id}:constant:{site}:{constant_name}",
+                    findings,
+                )
 
     absorption = trace.get("absorption")
     if not isinstance(absorption, dict):
@@ -480,6 +513,14 @@ def _validate_formula_trace(
             findings.append("FUSION_PROPAGATION_NOT_REVIEWED")
         elif not _string_list(propagation.get("contexts"), allow_empty=True):
             findings.append("FUSION_PROPAGATION_CONTEXTS_INVALID")
+        next_state = fusion.get("next_state")
+        if not isinstance(next_state, dict) or next_state.get("status") != "DERIVED":
+            findings.append("FUSION_SUCCESSOR_STATE_MISSING")
+        else:
+            for key in ("what_remains", "what_changes", "what_expands", "what_remains_indeterminate", "next_cycle_basis"):
+                if not _nonempty_text(next_state.get(key)):
+                    findings.append(f"FUSION_SUCCESSOR_STATE_MISSING:{key}")
+            _verify_refs(next_state.get("evidence_refs"), evidence_dir, f"{target_id}:fusion:next_state", findings)
         _verify_refs(fusion.get("evidence_refs"), evidence_dir, f"{target_id}:fusion", findings)
 
     operations = trace.get("reciprocal_operations")
@@ -522,9 +563,17 @@ def _validate_canonical_preflight(preflight: Any, evidence_dir: Path) -> list[st
         if not isinstance(item, dict) or item.get("status") != "PASS":
             findings.append(f"CANONICAL_DEFINITION_UNRECOVERED:{check_id}")
             continue
-        if not _string_list(item.get("definition_refs")):
-            findings.append(f"CANONICAL_DEFINITION_SOURCE_MISSING:{check_id}")
-        _verify_refs(item.get("evidence_refs"), evidence_dir, f"canonical-preflight:{check_id}", findings)
+        trusted = TRUSTED_CANONICAL_DEFINITION_SHAS.get(check_id)
+        if not isinstance(trusted, dict) or not trusted:
+            findings.append(f"CANONICAL_SOURCE_NOT_TRUSTED:{check_id}")
+            continue
+        provided = item.get("definition_refs")
+        if not isinstance(provided, dict) or provided != trusted:
+            findings.append(f"CANONICAL_DEFINITION_SOURCE_MISMATCH:{check_id}")
+            continue
+        refs = [{"path": path, "sha256": digest} for path, digest in trusted.items()]
+        _verify_refs(refs, evidence_dir, f"canonical-preflight:{check_id}", findings)
+        _verify_refs(item.get("evidence_refs"), evidence_dir, f"canonical-preflight:{check_id}:audit", findings)
     _verify_refs(preflight.get("evidence_refs"), evidence_dir, "canonical-preflight:integrated", findings)
     return findings
 
@@ -593,6 +642,24 @@ def apply_horizon_cycle(
         findings.append("TRIGGER_NOT_ACTIONABLE")
     else:
         _verify_refs(trigger.get("evidence_refs"), evidence_dir, "cycle:trigger", findings)
+
+    predecessor_state_sha256 = cycle_input.get("predecessor_state_sha256")
+    inherited_context = cycle_input.get("inherited_context")
+    if cycle_number == 1:
+        if predecessor_state_sha256 is not None or inherited_context is not None:
+            findings.append("INITIAL_CYCLE_HAS_UNEXPECTED_PREDECESSOR_STATE")
+    elif prior:
+        latest_for_state = max(prior, key=lambda item: item.get("cycle_number", 0))
+        expected_predecessor_state = latest_for_state.get("successor_state_sha256")
+        if not _nonempty_text(expected_predecessor_state):
+            findings.append("PREDECESSOR_SUCCESSOR_STATE_MISSING")
+        if predecessor_state_sha256 != expected_predecessor_state:
+            findings.append("PREDECESSOR_SUCCESSOR_STATE_MISMATCH")
+        if not _nonempty_text(inherited_context):
+            findings.append("PREDECESSOR_CONTEXT_NOT_INHERITED")
+    else:
+        if not _nonempty_text(predecessor_state_sha256) or not _nonempty_text(inherited_context):
+            findings.append("PREDECESSOR_CONTEXT_NOT_INHERITED")
 
     canonical_preflight_findings = _validate_canonical_preflight(
         cycle_input.get("canonical_preflight"), evidence_dir
@@ -688,12 +755,24 @@ def apply_horizon_cycle(
         "WHOLE_HORIZON_CC_RO_COMPLETED" if passed else "HORIZON_INCOMPLETE"
     )
 
+    successor_states = [
+        item.get("formula_trace", {}).get("fusion", {}).get("next_state")
+        for item in updated_items
+        if isinstance(item.get("formula_trace"), dict)
+        and isinstance(item.get("formula_trace", {}).get("fusion"), dict)
+        and isinstance(item.get("formula_trace", {}).get("fusion", {}).get("next_state"), dict)
+    ]
+    successor_state_sha256 = hashlib.sha256(_canonical_json(successor_states)).hexdigest() if len(successor_states) == len(updated_items) and successor_states else None
+
     cycle_record = {
         "schema_version": "1.0.0",
         "series_id": series_id,
         "cycle_number": cycle_number,
         "cycle_id": cycle_id,
         "previous_cycle_id": previous_cycle_id,
+        "predecessor_state_sha256": predecessor_state_sha256,
+        "successor_state_sha256": successor_state_sha256,
+        "inherited_context": inherited_context,
         "horizon_id": queue.get("horizon_id"),
         "trigger": trigger,
         "formula": "R(n+1)=F(T(I(A(O,C),C),C),C)",
@@ -792,6 +871,26 @@ def persist_horizon_cycle(cycle_record: dict[str, Any], output_dir: Path) -> dic
         raise ValueError("cycle_number must be in the range 1..150")
     if not isinstance(cycle_record.get("cycle_executed"), bool):
         raise ValueError("cycle_executed must be an explicit boolean")
+    if cycle_record["cycle_executed"]:
+        target_count = cycle_record.get("target_count")
+        completed_count = cycle_record.get("completed_target_count")
+        absorbed_count = cycle_record.get("absorbed_input_count")
+        summaries = cycle_record.get("target_summaries")
+        if cycle_record.get("status") != "WHOLE_HORIZON_CC_RO_COMPLETED":
+            raise ValueError("Executed cycle has inconsistent status")
+        if cycle_record.get("canonical_preflight_state") != "PASS":
+            raise ValueError("Executed cycle lacks a passing canonical preflight")
+        if not isinstance(target_count, int) or target_count <= 0 or completed_count != target_count or absorbed_count != target_count:
+            raise ValueError("Executed cycle lacks full target completion and assimilation")
+        if not isinstance(summaries, list) or len(summaries) != target_count or any(not isinstance(item, dict) or item.get("cycle_executed") is not True for item in summaries):
+            raise ValueError("Executed cycle target summaries are incomplete")
+        successor_hash = cycle_record.get("successor_state_sha256")
+        if not isinstance(successor_hash, str) or len(successor_hash) != 64:
+            raise ValueError("Executed cycle lacks a successor-state digest")
+        if cycle_record.get("findings"):
+            raise ValueError("Executed cycle cannot contain unresolved findings")
+    elif cycle_record.get("status") != "HORIZON_INCOMPLETE":
+        raise ValueError("Incomplete cycle has inconsistent status")
 
     series_dir = output_dir / series_id
     series_dir.mkdir(parents=True, exist_ok=True)

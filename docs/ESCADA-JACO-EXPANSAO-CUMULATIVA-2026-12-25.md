@@ -248,3 +248,12 @@ A passagem que não satisfaz a fórmula integral não pode promover sua camada �
 - o motivo do bloqueio e as evidências disponíveis.
 
 Assim, a camada proposta continua acolhida e recuperável no ledger de tentativas, enquanto a fronteira canônica só avança após validação. A distinção é entre **preservar a manifestação recebida** e **confirmar sua incorporação estrutural**. Nenhuma tentativa é descartada; nenhuma tentativa incompleta é promovida falsamente.
+
+
+## 14. Escopo explícito da matriz 27 por passagem
+
+A matriz recuperada é composta por Tempo (Passado, Presente, Futuro) × Dimensão (Altura, Comprimento, Profundidade) × Aspecto (Unidade, Diferenciação, Relação). A identidade de cada posição é a tupla P(tempo, dimensão, aspecto), sem abreviações U/D/R inventadas.
+
+Uma passagem pode registrar somente as tuplas que efetivamente examina, com estado ASSESSED, NOT_APPLICABLE justificado ou UNASSESSED. As posições omitidas continuam UNASSESSED; não são implicitamente avaliadas. A matriz global permanece preservada e não é percorrida integralmente em cada degrau.
+
+Os 14 domínios de auditoria e os 30 modos continuam preservados no horizonte global. O escopo de alvos de cada passagem deve conter apenas os elementos relacionados ao degrau atual; os demais permanecem intactos e pendentes. A falta de critérios canônicos de um domínio não autoriza inventá-los nem força a execução de uma varredura completa em cada degrau.

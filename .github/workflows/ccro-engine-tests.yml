@@ -258,7 +258,7 @@ jobs:
               "persistence": persisted["persistence_state"],
           })
           PY
-      - name: Apply RG-150 target-level CC-RO cycle 001 attempt 004 (global horizon remains incomplete)
+      - name: Apply RG-150 target-level CC-RO cycle 001 attempt 005 with durable full trace (global horizon remains incomplete)
         run: |
           python - <<'PY'
           import hashlib
@@ -461,8 +461,8 @@ jobs:
           cycle_input = {
               "series_id": "CCRO-150",
               "cycle_number": 1,
-              "cycle_id": "CCRO-150-C001-RG150-PARTIAL",
-              "attempt_id": "CCRO-150-C001-ATTEMPT-004-RG150",
+              "cycle_id": "CCRO-150-C001-RG150-PARTIAL-TRACE",
+              "attempt_id": "CCRO-150-C001-ATTEMPT-005-RG150-TRACE",
               "previous_cycle_id": None,
               "trigger": {
                   "type": "NEW_PERSPECTIVE",
@@ -537,6 +537,15 @@ jobs:
           assert record["canonical_preflight_state"] == "BLOCKED"
           assert len(record["canonical_preflight_findings"]) == 8
           assert "TARGET_COVERAGE_MISMATCH" in record["findings"]
+          assert record["target_application_record_count"] == 1
+          rg150_detail = next(
+              item for item in record["target_application_records"]
+              if item["target_id"] == "RG-150"
+          )
+          assert rg150_detail["cycle_executed"] is True
+          assert rg150_detail["formula_trace"]["constants"]["C2"]["status"] == "ABSORBED"
+          assert set(rg150_detail["formula_trace"]["reciprocal_operations"]) == {"CCxRO", "ROxCC", "CCxCC", "ROxRO"}
+          assert rg150_detail["formula_trace"]["self_application"]["status"] == "COMPLETED"
 
           persisted = persist_horizon_cycle(
               record, root / "runtime-ci" / "semantic-series"
@@ -551,6 +560,7 @@ jobs:
               "targets_completed_this_attempt": record["completed_target_count"],
               "rg150_target_status": rg150_updated["status"],
               "rg150_validation_findings": rg150_updated["validation_findings"],
+              "full_rg150_trace_persisted": record["target_application_record_count"] == 1,
               "global_semantic_cycle_completed": record["cycle_executed"],
               "incoming_inputs_absorbed": record["incoming_input_count"],
               "canonical_prerequisites_blocking": len(record["canonical_preflight_findings"]),

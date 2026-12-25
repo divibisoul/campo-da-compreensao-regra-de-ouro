@@ -616,3 +616,46 @@ O próximo incremento deve:
 7. resolver a nomenclatura dos eixos antes de mapear para as 27 posições.
 
 A formulação anterior “fruto sem registro tipado” permanece correta. A formulação “sem mecanismo de retorno” seria incorreta: o mecanismo já existe no horizonte.
+
+
+## 17. Correção da matriz 27 e reconciliação com o PR #10
+
+A formalização das 27 posições não deve mais ser descrita apenas como hipótese de expansão de 9×1. A fonte primária foi recuperada na branch do PR #10.
+
+O Manual Operacional SOUL, seção “Leis fundacionais preservadas”, item 7, define:
+- nove perspectivas: Passado/Presente/Futuro × Altura/Comprimento/Profundidade;
+- cada perspectiva investigada em unidade, diferenciação e relação.
+
+A formalização explícita é, portanto:
+
+**27 posições = 3 tempos × 3 dimensões × 3 aspectos.**
+
+Cada posição é a tupla P(tempo, dimensão, aspecto). O documento CCRO-27-POSICOES-MATRIZ-RECOBRADA.md, na branch do PR #10, preserva essa proveniência e declara corretamente que:
+- a estrutura está recuperada e formalizada;
+- os critérios de cada posição permanecem pendentes;
+- calibração e instrumentos permanecem pendentes;
+- a execução semântica das 27 posições nos 364 alvos não foi realizada.
+
+**Correção:** a estrutura 27 não é apenas reconstrução sem fonte; é formalização sustentada pela regra recebida das nove perspectivas, cada uma em 3 em 1. O que ainda não está recuperado são os critérios operacionais e a calibração de cada posição.
+
+### 17.1 Escada de Jacó e aplicação local
+
+A branch do PR #10 também contém o contrato LADDER_STEP:
+- seleciona apenas as perspectivas temporais pertinentes;
+- usa os eixos espaciais height, length e depth;
+- permite avaliar apenas os eixos efetivamente iluminados pela nova entrada;
+- preserva posições omitidas como UNASSESSED;
+- não exige varredura integral 3×3×3 em cada degrau;
+- mantém a progressão ascendente de um degrau por vez e a revisitação aditiva.
+
+Isso é coerente com a regra de que o horizonte global orienta a investigação, mas cada passagem trabalha o degrau e as relações diretamente afetadas.
+
+### 17.2 Dois contratos tridimensionais não devem ser fundidos
+
+O horizonte geral usa breadth, height_and_responsibility e depth_of_understanding. O escopo específico LADDER_STEP usa height, length e depth. O segundo corresponde aos eixos da Escada recuperados no Manual; o primeiro é um contrato de releveling do horizonte geral.
+
+Manter as duas estruturas tipadas. Não traduzir breadth automaticamente como length nem height_and_responsibility como height.
+
+### 17.3 Estado de integração
+
+A matriz 27 está formalizada em documento e registrada como única definição estrutural confiável no preflight da branch do PR #10. Essa branch continua em rascunho; a formalização ainda não está integrada à main. Critérios, instrumentos, aplicação integral e propagação permanecem pendentes.

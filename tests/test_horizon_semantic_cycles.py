@@ -678,6 +678,16 @@ class SemanticCycleTests(unittest.TestCase):
         queue["manifest"]["unique_target_count"] = 2
 
         ladder = self.make_ladder()
+        cycle_input["target_results"][0]["horizon_update"]["time_review"] = {
+            "past": "UNASSESSED",
+            "present": "UNASSESSED",
+            "future": "UNASSESSED",
+        }
+        cycle_input["target_results"][0]["horizon_update"]["releveling_3d"] = {
+            "breadth": "UNASSESSED",
+            "height_and_responsibility": "UNASSESSED",
+            "depth_of_understanding": "UNASSESSED",
+        }
         cycle_input["rung_pass"] = self.make_rung_pass(
             ladder, ["TARGET-001"], direction="ASCENDING"
         )
@@ -691,9 +701,15 @@ class SemanticCycleTests(unittest.TestCase):
         self.assertFalse(result["updated_queue"]["cycle_executed"])
         self.assertEqual(result["horizon_validation"]["status"], "HORIZON_INCOMPLETE")
         by_id = {item["target_id"]: item for item in result["updated_queue"]["items"]}
-        self.assertEqual(by_id["TARGET-001"]["status"], "CC_RO_INTEGRATED_CYCLE_COMPLETED")
+        self.assertFalse(by_id["TARGET-001"]["cycle_executed"])
+        self.assertEqual(by_id["TARGET-001"]["status"], "PENDING_CC_RO_INTEGRATED_REVIEW")
         self.assertEqual(by_id["TARGET-002"]["status"], "PENDING_CC_RO_INTEGRATED_REVIEW")
+        self.assertEqual(by_id["TARGET-001"]["last_ladder_step"]["status"], "LADDER_STEP_CC_RO_COMPLETED")
         self.assertEqual(record["target_summaries"][0]["target_id"], "TARGET-001")
+        self.assertEqual(
+            record["target_application_records"][0]["horizon_update"]["review_scope"]["spatial_axes"],
+            ["depth"],
+        )
 
     def test_descending_revisit_adds_layer_and_preserves_highest_rung(self):
         queue, cycle_input = self.valid_item()
@@ -719,6 +735,27 @@ class SemanticCycleTests(unittest.TestCase):
         rung_pass["rung_id"] = "JACOB-0003"
         rung_pass["frontier_after"] = "JACOB-0003"
         cycle_input["rung_pass"] = rung_pass
+        with self.assertRaises(ValueError):
+            apply_ladder_step_cycle(queue, ladder, cycle_input, self.evidence)
+
+    def test_append_next_rung_advances_exactly_one_level(self):
+        queue, cycle_input = self.valid_item()
+        ladder = self.make_ladder()
+        cycle_input["rung_pass"] = self.make_rung_pass(
+            ladder, ["TARGET-001"], action="APPEND_NEXT_RUNG"
+        )
+        result = apply_ladder_step_cycle(queue, ladder, cycle_input, self.evidence)
+        self.assertTrue(result["cycle_record"]["cycle_executed"])
+        self.assertEqual(result["updated_ladder"]["known_rung_count"], 2)
+        self.assertEqual(result["updated_ladder"]["current_rung_id"], "JACOB-0002")
+        self.assertEqual(validate_ladder(result["updated_ladder"]), [])
+
+    def test_step_rejects_target_ids_outside_the_global_horizon(self):
+        queue, cycle_input = self.valid_item()
+        ladder = self.make_ladder()
+        cycle_input["rung_pass"] = self.make_rung_pass(
+            ladder, ["TARGET-NOT-IN-MANIFEST"]
+        )
         with self.assertRaises(ValueError):
             apply_ladder_step_cycle(queue, ladder, cycle_input, self.evidence)
 

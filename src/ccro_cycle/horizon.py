@@ -1171,6 +1171,7 @@ def apply_ladder_step_cycle(
 
     rung_state_before_sha256 = hashlib.sha256(_canonical_json(ladder)).hexdigest()
     rung_state_after_sha256 = hashlib.sha256(_canonical_json(updated_ladder)).hexdigest()
+    proposed_rung_state_sha256 = hashlib.sha256(_canonical_json(proposed_ladder)).hexdigest()
     target_state_projection = [
         {
             "target_id": item.get("target_id"),
@@ -1195,6 +1196,8 @@ def apply_ladder_step_cycle(
         "rung_state_before_sha256": rung_state_before_sha256,
         "rung_state_after_sha256": rung_state_after_sha256,
         "rung_state_snapshot": updated_ladder,
+        "proposed_rung_state_snapshot": proposed_ladder,
+        "proposed_rung_state_sha256": proposed_rung_state_sha256,
         "horizon_target_count": len(queue_items),
         "horizon_completed_target_count": global_validation.get("completed_target_count", 0),
         "global_horizon_status": global_validation.get("status"),
@@ -1304,6 +1307,17 @@ def persist_horizon_cycle(cycle_record: dict[str, Any], output_dir: Path) -> dic
             raise ValueError("Every locally completed target must have one persisted full application record")
         if not set(detailed_records).issubset(set(summary_by_id)):
             raise ValueError("A target application record has no corresponding target summary")
+        if cycle_record.get("scope_type") == "LADDER_STEP":
+            rung_pass = cycle_record.get("rung_pass")
+            proposed_snapshot = cycle_record.get("proposed_rung_state_snapshot")
+            if not isinstance(rung_pass, dict) or not isinstance(proposed_snapshot, dict):
+                raise ValueError("Incomplete ladder-step attempt must preserve its proposed rung state")
+            proposed_findings = validate_ladder(proposed_snapshot)
+            if proposed_findings:
+                raise ValueError(f"Proposed rung state is invalid: {proposed_findings}")
+            proposed_digest = hashlib.sha256(_canonical_json(proposed_snapshot)).hexdigest()
+            if cycle_record.get("proposed_rung_state_sha256") != proposed_digest:
+                raise ValueError("Proposed rung state digest does not match")
         for target_id, detailed in detailed_records.items():
             summary = summary_by_id[target_id]
             if detailed.get("cycle_executed") is not summary.get("cycle_executed"):

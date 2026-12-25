@@ -1283,17 +1283,15 @@ def persist_horizon_cycle(cycle_record: dict[str, Any], output_dir: Path) -> dic
         completed_count = cycle_record.get("completed_target_count")
         absorbed_count = cycle_record.get("absorbed_input_count")
         summaries = cycle_record.get("target_summaries")
-        if cycle_record.get("status") != "WHOLE_HORIZON_CC_RO_COMPLETED":
-            raise ValueError("Executed cycle has inconsistent status")
         if cycle_record.get("canonical_preflight_state") != "PASS":
             raise ValueError("Executed cycle lacks a passing canonical preflight")
         if not isinstance(target_count, int) or target_count <= 0 or completed_count != target_count or absorbed_count != target_count:
-            raise ValueError("Executed cycle lacks full target completion and assimilation")
+            raise ValueError("Executed cycle lacks full scoped target completion and assimilation")
         if not isinstance(summaries, list) or len(summaries) != target_count or any(not isinstance(item, dict) or item.get("cycle_executed") is not True for item in summaries):
             raise ValueError("Executed cycle target summaries are incomplete")
         application_records = cycle_record.get("target_application_records")
         if not isinstance(application_records, list) or len(application_records) != target_count:
-            raise ValueError("Executed cycle lacks one full application record per target")
+            raise ValueError("Executed cycle lacks one full application record per scoped target")
         application_ids = [item.get("target_id") for item in application_records if isinstance(item, dict)]
         if len(application_ids) != target_count or len(set(application_ids)) != target_count or set(application_ids) != {item.get("target_id") for item in summaries}:
             raise ValueError("Executed cycle application-record coverage is incomplete")
@@ -1304,6 +1302,31 @@ def persist_horizon_cycle(cycle_record: dict[str, Any], output_dir: Path) -> dic
             raise ValueError("Executed cycle lacks a successor-state digest")
         if cycle_record.get("findings"):
             raise ValueError("Executed cycle cannot contain unresolved findings")
+
+        if cycle_record.get("scope_type") == "LADDER_STEP":
+            if cycle_record.get("status") != "LADDER_STEP_CC_RO_COMPLETED":
+                raise ValueError("Completed ladder step has inconsistent status")
+            rung_pass = cycle_record.get("rung_pass")
+            if not isinstance(rung_pass, dict):
+                raise ValueError("Completed ladder step lacks rung_pass")
+            scoped_ids = rung_pass.get("target_ids")
+            if not isinstance(scoped_ids, list) or len(scoped_ids) != target_count or set(scoped_ids) != set(application_ids):
+                raise ValueError("Completed ladder step target scope is inconsistent")
+            if cycle_record.get("global_horizon_cycle_executed") not in {True, False}:
+                raise ValueError("Ladder step must state global horizon completion separately")
+            ladder_snapshot = cycle_record.get("rung_state_snapshot")
+            ladder_findings = validate_ladder(ladder_snapshot) if isinstance(ladder_snapshot, dict) else ["RUNG_STATE_SNAPSHOT_MISSING"]
+            if ladder_findings:
+                raise ValueError(f"Completed ladder step has invalid ladder snapshot: {ladder_findings}")
+            ladder_digest = hashlib.sha256(_canonical_json(ladder_snapshot)).hexdigest()
+            if cycle_record.get("rung_state_after_sha256") != ladder_digest:
+                raise ValueError("Ladder state snapshot digest does not match")
+            if not isinstance(cycle_record.get("horizon_target_count"), int) or cycle_record["horizon_target_count"] < target_count:
+                raise ValueError("Ladder step global horizon target count is invalid")
+            if cycle_record.get("global_horizon_status") not in {"HORIZON_INCOMPLETE", "WHOLE_HORIZON_CC_RO_COMPLETED"}:
+                raise ValueError("Ladder step global horizon status is invalid")
+        elif cycle_record.get("status") != "WHOLE_HORIZON_CC_RO_COMPLETED":
+            raise ValueError("Executed full-horizon cycle has inconsistent status")
     elif cycle_record.get("status") != "HORIZON_INCOMPLETE":
         raise ValueError("Incomplete cycle has inconsistent status")
 

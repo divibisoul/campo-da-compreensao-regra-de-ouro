@@ -410,3 +410,55 @@ Portanto:
 5. Exigir identidade semântica dos três modos e da Tridevī, não apenas três registros genéricos.
 6. Resolver a colisão P16 antes de combinar o manifesto de princípios com o inventário P01–P32.
 7. Preservar a execução local RG-150 sem promovê-la à conclusão dos outros 363 alvos.
+
+
+## 11. Findings técnicos adicionais antes de qualquer implementação
+
+### F-TECH-007 — localização duplicada de tempo e releveling no contrato de horizonte
+
+Na branch PR #10, build_horizon_queue cria time_review e releveling_3d como campos no nível do item. Porém, validate_target_completion lê time_review e releveling_3d de dentro de horizon_update. apply_target_completion atualiza horizon_update, mas não sincroniza os campos irmãos no nível do item.
+
+Consequência: o registro pode conter os campos superiores ainda PENDING e, simultaneamente, horizon_update interno com REVIEWED. O validador decide pelo objeto interno, enquanto o registro preserva placeholders superiores. Isso cria duas localizações para a mesma informação e uma fonte de verdade ambígua.
+
+A suíte possui testes para a validação dos campos aninhados, mas não foi localizado um teste round-trip que prove sincronização entre o item criado pela fila, a aplicação e o estado persistido.
+
+**Correção proposta:** escolher um único caminho canônico versionado; fornecer normalizador de compatibilidade para registros antigos; sincronizar ou derivar a representação legada; adicionar testes de construção → aplicação → persistência → validação global. Não alterar dados históricos em massa.
+
+### F-TECH-008 — cobertura das lentes divinas é cardinalidade, não identidade/cobertura cruzada
+
+engine_v2.validate_cycle_artifacts exige 3 t1_modes e 3 tridevi_results, além de 5 p1_layers, 2 column_results e 14 dimension_results. Cada registro precisa de status aceito e evidência.
+
+Na implementação examinada, o validador não confirma que os três registros correspondem semanticamente a Brahmā, Viṣṇu e Śiva, ou a Sarasvatī, Lakṣmī e Pārvatī, nem exige o cruzamento de cada lente com cada camada, alvo e posição pertinente.
+
+**Finding:** três registros com status PASS não demonstram, por si, a cobertura correta das três manifestações. A próxima especificação precisa de identidade estável, relação deva–devī, alvo, etapa/camada, posição, estado ASSESSED/NOT_APPLICABLE/UNASSESSED e evidência.
+
+### F-TECH-009 — 27 posições ainda não estão ligadas à cobertura divina por alvo
+
+O PR #10 formaliza as 27 posições e o contrato LADDER_STEP permite revisão seletiva das coordenadas pertinentes. O preflight reconhece a estrutura de 27 como fonte confiável. Entretanto, não foi localizado um contrato que cruze, por alvo, as 27 posições com as três lentes da Trimūrti e as relações deva–devī.
+
+A cobertura não deve ser forçada integralmente em cada degrau. Deve ser explícita, cumulativa e seletiva: posições examinadas, não aplicáveis com justificativa e ainda não examinadas precisam permanecer distintas.
+
+### F-TECH-010 — fusão dos inventários pode colidir em P16
+
+O manifesto global usa P16 como target_type=principle. A planilha de dependências usa P16 como objeto Chuva. build_category_manifest rejeita IDs duplicados globalmente sem considerar target_type. Portanto, a união direta dos dois inventários falhará ou exigirá renomeação não autorizada.
+
+**Correção proposta:** tipar namespaces antes da composição e preservar aliases/proveniência. Não renomear os IDs de origem nem usar apenas o nome legível para resolver identidade.
+
+### 11.1 Fruto e fusão: contrato recomendado
+
+A estrutura existente sugere que o fruto não precisa ser um novo módulo:
+- a entrada/cause é registrada na absorção;
+- a auditoria/inventário identifica relações e findings;
+- a transmutação decide REUSE, IMPROVE, MERGE, CREATE ou JUSTIFIED_NONE;
+- fusion registra decisão, capacidades, relações, efeitos, custos/riscos, lacunas e propagação;
+- next_state registra o que permanece, muda, expande, continua indeterminado e fundamenta o próximo ciclo;
+- horizon_update devolve a aprendizagem ao horizonte e aos alvos relacionados.
+
+O que falta é tornar explícito, dentro desse fluxo, que efeito/fruto pertence a uma relação identificável e quais são seus efeitos:
+1. sobre cada participante;
+2. sobre a própria relação;
+3. sobre o meio/campo compartilhado.
+
+O fruto deve poder ser classificado como observado, hipótese, validado, positivo, adverso, misto, neutro ou indeterminado, sem confundir classificação de efeito com verdade ou propósito metafísico. A estrutura deve conter evidências, limites, reversibilidade, reparo e decisão de reinvestimento.
+
+**Direção técnica:** avaliar um subobjeto versionado de fruto dentro de fusion, ligado a horizon_update e às evidências verificadas. Só implementar após testes de compatibilidade e depois de reconciliar o PR #10; não criar motor, módulo ou verificador paralelo.

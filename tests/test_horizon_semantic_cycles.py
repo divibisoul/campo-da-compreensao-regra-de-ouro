@@ -72,8 +72,27 @@ class SemanticCycleTests(unittest.TestCase):
                 "constraints": ["preserve source"],
             },
             "constants": {
-                "C1": {"status": "PASS", "evidence_refs": self.refs},
-                "C2": {"status": "CONVERTED", "evidence_refs": self.refs},
+                "C1": {"status": "PASS", "reason": "Source provenance and history are preserved.", "evidence_refs": self.refs},
+                "C2": {"status": "CONVERTED", "reason": "The actionable finding is converted into a reusable evidence gate.", "evidence_refs": self.refs},
+            },
+            "absorption": {
+                "input_class": "ERROR",
+                "absorbed_content": "An actionable evidence-validation defect.",
+                "evolutionary_effect": "The evidence gate becomes an explicit reusable capability.",
+                "affected_relations": ["target-to-evidence-validator"],
+                "evidence_refs": self.refs,
+            },
+            "reciprocal_operations": {
+                "CCxRO": {"status": "COMPLETED", "result": "Investigation was metabolized.", "evidence_refs": self.refs},
+                "ROxCC": {"status": "COMPLETED", "result": "Metabolization reopened investigation.", "evidence_refs": self.refs},
+                "CCxCC": {"status": "COMPLETED", "result": "The investigation examined itself.", "evidence_refs": self.refs},
+                "ROxRO": {"status": "COMPLETED", "result": "The golden rule metabolized its own application.", "evidence_refs": self.refs},
+            },
+            "self_application": {
+                "status": "COMPLETED",
+                "targeted_objects": ["formula", "cycle-engine", "evidence-validator", "series"],
+                "result": "The application contract was re-audited recursively.",
+                "evidence_refs": self.refs,
             },
             "audit": {
                 "findings": [{"finding_id": "F-TEST-001", "description": "test finding"}],
@@ -87,7 +106,7 @@ class SemanticCycleTests(unittest.TestCase):
                 "coverage": {"status": "REVIEWED"},
             },
             "transmutation": {
-                "duals": [{"finding_id": "F-TEST-001", "dual_function": "evidence gate"}],
+                "duals": [{"finding_id": "F-TEST-001", "dual_function": "evidence gate", "status": "DERIVED"}],
                 "capacity_decision": {
                     "strategy": "REUSE",
                     "capability_ids": ["M04-EVIDENCE-VALIDATOR"],
@@ -160,6 +179,45 @@ class SemanticCycleTests(unittest.TestCase):
         self.assertFalse(result["cycle_record"]["cycle_executed"])
         self.assertIn("TARGET_COVERAGE_MISMATCH", result["cycle_record"]["findings"])
         self.assertFalse(queue["cycle_executed"])
+
+    def test_absorbs_non_error_perspective_as_a_valid_evolutionary_input(self):
+        queue, cycle_input = self.valid_item()
+        trace = cycle_input["target_results"][0]["formula_trace"]
+        trace["absorption"].update({
+            "input_class": "NEW_PERSPECTIVE",
+            "absorbed_content": "A new worldview adds an explanatory perspective.",
+            "evolutionary_effect": "The model expands its semantic context without rejecting the incoming perspective.",
+            "affected_relations": ["perspective-to-model", "model-to-relationship"],
+        })
+        trace["constants"]["C2"] = {
+            "status": "ABSORBED",
+            "reason": "The input is not a defect; it is integrated as new context.",
+            "evidence_refs": self.refs,
+        }
+        trace["audit"]["findings"] = []
+        trace["audit"]["cause_analysis"] = "No defect is asserted; the input contributes new context."
+        trace["transmutation"]["duals"] = []
+        trace["transmutation"]["capacity_decision"] = {
+            "strategy": "REUSE",
+            "capability_ids": ["M07-METACOGNITIVE-CORE"],
+            "reason": "Reuse the existing self-reflective capability to assimilate the new perspective.",
+        }
+        result = apply_horizon_cycle(queue, cycle_input, self.evidence)
+        self.assertTrue(result["cycle_record"]["cycle_executed"])
+        self.assertEqual(result["cycle_record"]["absorbed_input_count"], 1)
+
+    def test_requires_all_four_recursive_operations_and_self_application(self):
+        queue, cycle_input = self.valid_item()
+        cycle_input["target_results"][0]["formula_trace"]["reciprocal_operations"].pop("ROxRO")
+        result = apply_horizon_cycle(queue, cycle_input, self.evidence)
+        self.assertFalse(result["cycle_record"]["cycle_executed"])
+        self.assertTrue(any("RECIPROCAL_OPERATION_MISSING:ROxRO" in item for item in result["cycle_record"]["findings"]))
+
+        queue, cycle_input = self.valid_item()
+        cycle_input["target_results"][0]["formula_trace"].pop("self_application")
+        result = apply_horizon_cycle(queue, cycle_input, self.evidence)
+        self.assertFalse(result["cycle_record"]["cycle_executed"])
+        self.assertTrue(any("SELF_APPLICATION_MISSING" in item for item in result["cycle_record"]["findings"]))
 
     def test_missing_formula_stage_prevents_cycle_completion(self):
         queue, cycle_input = self.valid_item()

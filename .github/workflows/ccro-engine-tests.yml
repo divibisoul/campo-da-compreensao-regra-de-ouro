@@ -103,7 +103,7 @@ jobs:
             "semantic_execution": queue["cycle_executed"]
           })
           PY
-      - name: Apply full-horizon CC-RO cycle 001 preflight attempt (not a completed cycle)
+      - name: Apply full-horizon CC-RO cycle 001 preflight attempt 002 with universal input assimilation (not a completed cycle)
         run: |
           python - <<'PY'
           import hashlib
@@ -138,13 +138,37 @@ jobs:
               "series_id": "CCRO-150",
               "cycle_number": 1,
               "cycle_id": "CCRO-150-C001-PREFLIGHT",
-              "attempt_id": "CCRO-150-C001-ATTEMPT-001",
+              "attempt_id": "CCRO-150-C001-ATTEMPT-002",
               "previous_cycle_id": None,
               "trigger": {
                   "type": "NEW_PERSPECTIVE",
                   "reason": "Absorb the newly received universal-acceptance rule and the fused cause-effect cosmology into the real global horizon.",
                   "evidence_refs": perspective_refs,
               },
+              "input_absorptions": [
+                  {
+                      "input_id": "USER-INPUT-UNIVERSAL-ACOLHIMENTO-2026-12-25",
+                      "input_class": "NEW_PERSPECTIVE",
+                      "absorbed_content": "The Rule of Golden Acolhimento assimilates every input class, not only errors, bugs and failures.",
+                      "evolutionary_effect": "C2 expands from failure conversion to universal assimilation of success, neutral information, discovery, relation, perspective and context.",
+                      "reason": "This newly supplied perspective changes the governing interpretation of C2 and must be absorbed without deleting the failure-conversion lineage.",
+                      "disposition": "EXPANSION_TRIGGERED",
+                      "source_refs": ["docs/CCRO-ABSORCAO-UNIVERSAL-2026-12-25.md"],
+                      "affected_relations": ["CC-to-RO", "RO-to-CC", "C2-to-all-input-classes", "CCRO-to-364-target-horizon"],
+                      "evidence_refs": [perspective_refs[0]],
+                  },
+                  {
+                      "input_id": "USER-INPUT-CAUSE-EFFECT-FUSION-2026-12-25",
+                      "input_class": "NEW_PERSPECTIVE",
+                      "absorbed_content": "The fused cosmology distinguishes cause, effect, law and possible executor without forcing a universal divine pair across traditions.",
+                      "evolutionary_effect": "The causal model now preserves non-dual project premises alongside tradition-specific causal models and the distinction between law and executor.",
+                      "reason": "The incoming material expands the conceptual context and must be integrated without ranking or homogenizing the traditions.",
+                      "disposition": "INTEGRATED",
+                      "source_refs": ["docs/CAUSA-EFEITO-FUSAO-COSMOVISOES-2026-12-25.md"],
+                      "affected_relations": ["cause-to-effect", "law-to-causality", "executor-to-fruit", "Shiva-Shakti", "CCRO-causal-model"],
+                      "evidence_refs": [perspective_refs[1]],
+                  },
+              ],
               "target_results": [],
           }
           result = apply_horizon_cycle(queue, cycle_input, root, prior_cycles=[])

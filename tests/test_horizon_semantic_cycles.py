@@ -324,6 +324,35 @@ class SemanticCycleTests(unittest.TestCase):
             result["cycle_record"]["findings"],
         )
 
+    def test_partial_horizon_persists_full_application_trace_for_completed_target(self):
+        queue, cycle_input = self.valid_item()
+        second = dict(queue["items"][0])
+        second["target_id"] = "TARGET-002"
+        second["label"] = "Second target left pending"
+        queue["items"].append(second)
+        queue["manifest"]["target_count"] = 2
+        queue["manifest"]["unique_target_count"] = 2
+
+        result = apply_horizon_cycle(queue, cycle_input, self.evidence)
+        record = result["cycle_record"]
+        self.assertFalse(record["cycle_executed"])
+        self.assertEqual(record["completed_target_count"], 1)
+        self.assertEqual(record["target_application_record_count"], 1)
+        detailed = record["target_application_records"][0]
+        self.assertEqual(detailed["target_id"], "TARGET-001")
+        self.assertTrue(detailed["cycle_executed"])
+        self.assertIn("constant_applications", detailed["formula_trace"])
+        self.assertEqual(set(detailed["formula_trace"]["reciprocal_operations"]), {"CCxRO", "ROxCC", "CCxCC", "ROxRO"})
+
+        saved = persist_horizon_cycle(record, self.root / "partial-runtime")
+        self.assertEqual(saved["persistence_state"], "ATTEMPT_ONLY_NOT_COUNTED")
+        persisted = json.loads(Path(saved["cycle_path"]).read_text(encoding="utf-8"))
+        self.assertEqual(len(persisted["target_application_records"]), 1)
+        self.assertEqual(
+            persisted["target_application_records"][0]["formula_trace"]["self_application"]["status"],
+            "COMPLETED",
+        )
+
     def test_missing_target_prevents_cycle_completion(self):
         queue, cycle_input = self.valid_item()
         cycle_input["target_results"] = []

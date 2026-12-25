@@ -305,3 +305,108 @@ FRUIT-CANDIDATE-001 permanece um registro documental local, mas deve ser entendi
 - sem prova de operação global.
 
 A próxima implementação, se aprovada, deve estender o contrato existente de horizon_update e seus testes. Não criar novo módulo, novo motor ou verificador paralelo.
+
+
+## 10. Reconciliação com o PR #10 — mecanismos já propostos em outra branch
+
+O PR #10 está aberto e em rascunho, separado deste PR #11. Seu conteúdo não pode ser tratado como integrado à main, mas precisa ser considerado para evitar duplicação.
+
+### 10.1 Quatro operações e autoaplicação já estão no motor proposto
+
+Na versão de horizon.py da branch do PR #10:
+- RECIPROCAL_OPERATIONS contém CCxRO, ROxCC, CCxCC e ROxRO;
+- cada operação precisa de estado COMPLETED, resultado não vazio e evidência;
+- cada operação exige recursive_application própria, também COMPLETED, com resultado e evidência;
+- a autoaplicação do ciclo precisa incluir formula, cycle-engine, evidence-validator e series;
+- C1 e C2 precisam aparecer nos quatro locais aninhados A, I, T e F;
+- a assimilação universal possui classes próprias para ERROR, FAILURE, CONTRADICTION, GAP, SUCCESS, NEUTRAL, NEW_PERSPECTIVE, RELATION, OBSERVATION, DISCOVERY, CONTEXT e OTHER.
+
+O PR #10 também distingue a entrada assimilada da conclusão global: uma perspectiva nova, êxito ou informação neutra pode ser absorvida mesmo quando o horizonte global continua bloqueado.
+
+### 10.2 A matriz de 27 posições está recuperada na branch do PR #10
+
+A documentação CCRO-27-POSICOES-MATRIZ-RECOBRADA.md usa o Manual Operacional SOUL como fonte primária: nove perspectivas tempo×dimensão, cada uma examinada em unidade, diferenciação e relação. O resultado é 27 posições.
+
+O código proposto registra TWENTY_SEVEN_POSITION_MAPPING em CANONICAL_PREFLIGHT_CHECKS e mantém um SHA-256 confiável para o documento recuperado. Isso não significa que as 27 posições tenham sido executadas nos 364 alvos; o próprio documento declara que essa execução não ocorreu.
+
+### 10.3 O fruto já possui formulação conceitual e substrato de fusão
+
+O Backup Mestre, seção 50, e o documento CAUSA-EFEITO-FUSAO-COSMOVISOES descrevem:
+- causa como entrada, impulso, ação ou condição;
+- efeito como frutificação, desdobramento, maturação e retorno, imediato ou diferido;
+- efeito que pode tornar-se nova causa;
+- lei como princípio que configura a relação causal;
+- executor/administrador apenas quando a tradição em análise comporta esse papel.
+
+O código semântico proposto possui um objeto fusion com:
+- merge_decision;
+- capability_ids;
+- relations;
+- effects;
+- costs_and_risks;
+- residual_gaps;
+- propagation_assessment;
+- next_state, contendo o que permanece, muda, expande, continua indeterminado e fundamenta o próximo ciclo.
+
+Isso já é uma representação estruturada do resultado da fusão e de seu efeito sucessor. Não é correto dizer que o fruto só existe como ideia. O que ainda falta é uma tipagem explícita do fruto relacional que vincule cada efeito aos participantes, à relação e ao meio, além de classificar seu estado e seu ciclo de vida.
+
+**Decisão refinada:** não criar um novo motor nem uma entidade independente antes de testar se um campo tipado dentro de fusion, articulado com horizon_update, cobre a lacuna. O fruto deve nascer do processo existente, não competir com ele.
+
+### 10.4 Manifestação de capacidade e maturidade
+
+O PR #10 também contém manifestation.py, com progressão:
+- FORMULADA;
+- COMPREENDIDA;
+- PROJETADA;
+- MANIFESTADA;
+- VERIFICADA;
+- OPERANTE.
+
+A compreensão exige meaning, boundaries e relationships. A manifestação exige artefato identificável, comportamento observado e evidência; a verificação exige testes aprovados; operação exige observação de runtime com evidência.
+
+O módulo aceita várias classes de entrada, mas explicita que aceitar uma entrada não significa tratá-la como verdadeira ou autorizar sua execução. Essa distinção deve ser preservada no CC–RO.
+
+### 10.5 A cobertura divina ainda precisa de identidade semântica e cruzamento
+
+O engine_v2 da main exige listas com:
+- 5 p1_layers;
+- 3 t1_modes;
+- 3 tridevi_results;
+- 2 column_results;
+- 14 dimension_results;
+além de 3 gates e 9 fases SDTAN.
+
+O validador exige cardinalidade, estado PASS/COMPLETED e evidência em cada registro. Porém, a validação examinada não verifica a identidade semântica de cada entrada nem exige o cruzamento explícito de cada modo/divindade com cada camada, alvo e posição pertinente.
+
+Assim, a estrutura de três modos e três resultados Tridevī está prevista, mas a cobertura simultânea por alvo e por etapa ainda precisa de uma matriz de identidade e relações. Não basta fornecer três registros quaisquer com status PASS.
+
+### 10.6 Estado do PR #10 e evidência de execução
+
+PR #10: [série semântica CCRO-150](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/pull/10)  
+Branch: ccro/semantic-cycle-series-150-ro05-20261225  
+Commit: 60d5553b2c2a745bd6ba786731bc25282956e80d  
+Workflow: [run 51861693214](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51861693214)
+
+Evidência observada:
+- 99 testes aprovados;
+- testes de quatro operações, autoaplicação, absorção universal, matriz 27, Escada e evidência aparecem como OK;
+- tentativa global 003: preflight BLOCKED, 364 alvos, 0 concluídos, 8 pré-requisitos canônicos pendentes, 373 findings, persistência ATTEMPT_ONLY_NOT_COUNTED;
+- tentativa 005: RG-150 concluiu uma aplicação local com zero findings de validação no alvo, mas o horizonte global permaneceu incompleto;
+- na tentativa 005: 1 alvo local concluído de 364, 8 pré-requisitos canônicos pendentes, 372 findings globais e persistência ATTEMPT_ONLY_NOT_COUNTED.
+
+Portanto:
+- testes do código da branch: PASS;
+- aplicação local RG-150: concluída no escopo da tentativa;
+- ciclo lógico global: NÃO concluído;
+- integração na main: NÃO realizada;
+- operação global: NÃO demonstrada.
+
+### 10.7 O que a reconciliação exige antes de novo código
+
+1. Não duplicar quatro operações, C1/C2 nos quatro locais, absorção universal, Escada ou retorno de horizonte já existentes no PR #10.
+2. Não considerar o PR #10 integrado enquanto permanecer aberto e em rascunho.
+3. Corrigir/normalizar a localização dos campos temporais e tridimensionais no contrato de horizonte antes de ampliar o fruto.
+4. Fazer o fruto usar fusion e horizon_update como substratos existentes.
+5. Exigir identidade semântica dos três modos e da Tridevī, não apenas três registros genéricos.
+6. Resolver a colisão P16 antes de combinar o manifesto de princípios com o inventário P01–P32.
+7. Preservar a execução local RG-150 sem promovê-la à conclusão dos outros 363 alvos.

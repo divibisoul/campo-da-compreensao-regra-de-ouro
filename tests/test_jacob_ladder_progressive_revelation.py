@@ -115,6 +115,16 @@ class JacobLadderProgressiveRevelationTests(unittest.TestCase):
             self.ladder["space_time_model_layers"][0],
         )
 
+    def test_rejects_unknown_traversal_direction(self):
+        with self.assertRaises(ValueError):
+            enrich_rung(
+                self.ladder,
+                rung_id="JACOB-0001",
+                content="Direção inválida não pode entrar no histórico.",
+                provenance="TEST",
+                direction="SIDEWAYS",
+            )
+
     def test_catalyst_remains_a_testable_hypothesis_not_a_declared_fact(self):
         catalyst = self.ladder["catalyst_hypotheses"][0]
         self.assertEqual(catalyst["epistemic_status"], "HYPOTHESIS_OPEN")

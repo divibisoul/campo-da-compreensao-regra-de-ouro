@@ -330,6 +330,58 @@ class SemanticCycleTests(unittest.TestCase):
         self.assertTrue(result["cycle_record"]["cycle_executed"])
         self.assertEqual(result["cycle_record"]["absorbed_input_count"], 1)
 
+    def test_universal_absorption_accepts_every_input_class(self):
+        trigger_for_class = {
+            "ERROR": "NEW_FINDING",
+            "FAILURE": "NEW_FINDING",
+            "CONTRADICTION": "NEW_FINDING",
+            "GAP": "NEW_FINDING",
+            "SUCCESS": "SUCCESS_SIGNAL",
+            "NEUTRAL": "NEUTRAL_SIGNAL",
+            "NEW_PERSPECTIVE": "NEW_PERSPECTIVE",
+            "RELATION": "RELATION_DISCOVERED",
+            "OBSERVATION": "OBSERVATION",
+            "DISCOVERY": "DISCOVERY",
+            "CONTEXT": "CONTEXT_CHANGE",
+            "OTHER": "NON_ERROR_INPUT",
+        }
+        for input_class, trigger_type in trigger_for_class.items():
+            with self.subTest(input_class=input_class):
+                queue, cycle_input = self.valid_item()
+                trace = cycle_input["target_results"][0]["formula_trace"]
+                trace["absorption"].update({
+                    "input_class": input_class,
+                    "absorbed_content": f"A preserved {input_class.lower()} input.",
+                    "evolutionary_effect": f"The {input_class.lower()} input expands or strengthens the reusable model.",
+                    "affected_relations": [f"{input_class.lower()}-to-CCRO"],
+                })
+                cycle_input["trigger"] = {
+                    "type": trigger_type,
+                    "reason": f"Assimilate the {input_class.lower()} input as evolutionary material.",
+                    "evidence_refs": self.refs,
+                }
+                if input_class not in {"ERROR", "FAILURE", "CONTRADICTION", "GAP"}:
+                    trace["audit"]["findings"] = []
+                    trace["audit"]["cause_analysis"] = "No defect is asserted; the input contributes context or a successful mechanism."
+                    trace["constants"]["C2"] = {
+                        "status": "ABSORBED",
+                        "reason": "The input is retained and integrated as material for evolution without treating it as a defect.",
+                        "evidence_refs": self.refs,
+                    }
+                    trace["transmutation"]["duals"] = []
+                    trace["transmutation"]["capacity_decision"] = {
+                        "strategy": "REUSE",
+                        "capability_ids": ["M07-METACOGNITIVE-CORE"],
+                        "reason": "Reuse the existing metacognitive capability to assimilate non-error input.",
+                    }
+                result = apply_horizon_cycle(queue, cycle_input, self.evidence)
+                self.assertTrue(
+                    result["cycle_record"]["cycle_executed"],
+                    f"{input_class}: {result['cycle_record']['findings']}",
+                )
+                self.assertEqual(result["cycle_record"]["absorbed_input_count"], 1)
+                self.assertEqual(result["cycle_record"]["absorbed_input_classes"], {input_class: 1})
+
     def test_requires_all_four_recursive_operations_and_self_application(self):
         queue, cycle_input = self.valid_item()
         cycle_input["target_results"][0]["formula_trace"]["reciprocal_operations"].pop("ROxRO")

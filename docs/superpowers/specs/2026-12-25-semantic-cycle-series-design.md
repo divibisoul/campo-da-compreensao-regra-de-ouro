@@ -16,7 +16,7 @@ A série contém até 150 ciclos sequenciais. Cada ciclo é uma reavaliação in
 
 Cada alvo de cada ciclo deve fornecer:
 - **O — Objeto:** identidade, tipo, fonte, escopo, contexto, dependências e restrições.
-- **C — Constantes:** C1 preservação de histórico/proveniência/evidência; C2 conversão de falhas acionáveis em aprendizado/capacidade, ou justificativa explícita de não aplicabilidade.
+- **C — Constantes:** C1 preservação de histórico/proveniência/evidência; C2 assimilação universal de toda entrada. Como C aparece quatro vezes na fórmula aninhada, C1 e C2 precisam ser explicitamente reaplicadas em A, I, T e F, com resultado e evidência em cada nível.
 - **A — Auditoria Forense:** findings, evidência, causas e incertezas.
 - **I — Inventário:** fontes, itens, dependências e cobertura.
 - **T — Transmutação:** dual funcional fundamentado; escolha entre REUTILIZAR, MELHORAR, FUNDIR ou CRIAR, ou justificativa de nenhuma ação; aplicação, testes e validação.
@@ -25,7 +25,7 @@ Cada alvo de cada ciclo deve fornecer:
 - **Quatro operações recursivas:** registrar resultados próprios para CC×RO, RO×CC, CC×CC e RO×RO em cada alvo, com evidência.
 - **Autoaplicação:** reaplicar o contrato à fórmula, executor, validador e série.
 
-O resultado de cada alvo também deve conter investigação CC, metabolização RO, retorno recíproco, revisão passado/presente/futuro e releveling nas três dimensões do horizonte.
+O resultado de cada alvo também deve conter investigação CC, metabolização RO, retorno recíproco, revisão passado/presente/futuro, releveling nas três dimensões do horizonte e estado sucessor explícito que alimenta R(n+1). O ciclo seguinte herda o hash do estado sucessor anterior e declara como o assimilou.
 
 ## Abordagem escolhida
 
@@ -43,7 +43,7 @@ Abordagens não escolhidas:
 4. Exigir CC, RO, retorno, revisão temporal e releveling 3D por alvo.
 5. Exigir uma série identificada, ciclo 1–150 em sequência, `previous_cycle_id` coerente e um gatilho real (novo finding, validação falha, nova evidência ou expansão de escopo), conforme o anti-loop do backup mestre.
 6. Marcar `cycle_executed=true` apenas quando todos os alvos passarem. Caso contrário, manter `HORIZON_INCOMPLETE` e preservar os resultados pendentes.
-7. Persistir cada ciclo sem sobrescrever registros anteriores, com encadeamento SHA-256 dos eventos.
+7. Persistir tentativas incompletas em trilha separada de tentativas, sem consumir o número do ciclo completo; persistir ciclos completos em ledger próprio, append-only e encadeado por SHA-256. Um ciclo lógico só avança quando concluído integralmente.
 8. Exigir absorção universal de entradas, as quatro operações CC×RO/RO×CC/CC×CC/RO×RO e autoaplicação em cada alvo. Não preencher critérios desconhecidos dos três portões, nove fases SDTAN, oito estados, seis classes ou ENR/MRO/RE. Esses requisitos continuam bloqueantes até recuperação de fonte canônica.
 9. Autoaplicar o mesmo contrato à própria série, validador e registros produzidos.
 
@@ -57,5 +57,5 @@ Abordagens não escolhidas:
 ## Arquivos previstos
 
 - Modificar: `src/ccro_cycle/horizon.py` — função integrada de aplicação e persistência.
-- Criar: `tests/test_horizon_semantic_cycles.py` — cobertura RED/GREEN para fórmula, cobertura, sequência e integridade.
+- Criar: `tests/test_horizon_semantic_cycles.py` — cobertura RED/GREEN para fórmula, constantes nos quatro níveis, absorção universal, operações recursivas, fontes canônicas confiáveis, cobertura, tentativas incompletas, cadeia sucessora e integridade.
 - Criar: `docs/superpowers/plans/2026-12-25-semantic-cycle-series-150.md` — plano rastreável.

@@ -344,6 +344,11 @@ class SemanticCycleTests(unittest.TestCase):
         self.assertIn("constant_applications", detailed["formula_trace"])
         self.assertEqual(set(detailed["formula_trace"]["reciprocal_operations"]), {"CCxRO", "ROxCC", "CCxCC", "ROxRO"})
 
+        incomplete_trace_record = dict(record)
+        incomplete_trace_record.pop("target_application_records")
+        with self.assertRaises(ValueError):
+            persist_horizon_cycle(incomplete_trace_record, self.root / "rejected-runtime")
+
         saved = persist_horizon_cycle(record, self.root / "partial-runtime")
         self.assertEqual(saved["persistence_state"], "ATTEMPT_ONLY_NOT_COUNTED")
         persisted = json.loads(Path(saved["cycle_path"]).read_text(encoding="utf-8"))

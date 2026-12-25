@@ -800,3 +800,19 @@ PROMOVIDO para VALIDADO exige evidência do caminho real, teste relevante, refer
 12. Reaplicar RO×RO ao próprio RO-CICLO-05, ao teste pré-pergunta e ao executor que o utiliza.
 
 **Estado do RO-CICLO-05:** a especificação foi recebida, confrontada com parte da genealogia recuperável e parcialmente operacionalizada no repositório CC–RO. A instalação federada do SOUL permanece pendente de adaptação, CI, execução semântica e validação por runtime. Nenhuma etapa anterior foi apagada.
+
+
+## 16. Regra da Memória Responsável e da Reintegração do Esquecimento
+
+A extensão aditiva está especificada em [REGRA-MEMORIA-RESPONSAVEL-REINTEGRACAO-ESQUECIMENTO-2026-12-25.md](REGRA-MEMORIA-RESPONSAVEL-REINTEGRACAO-ESQUECIMENTO-2026-12-25.md), com contrato em `src/ccro_cycle/memory_reintegration.py`, schema `schemas/memory-reintegration.v1.schema.json` e testes em `tests/test_memory_reintegration.py`.
+
+A regra complementa o preflight RO-CICLO-05: o gate pré-pergunta verifica se o contexto disponível foi auditado; o contrato de reintegração registra omissões e perdas detectadas, preserva desconhecidos, mantém responsabilidades abertas e impede fechamento sem evidência.
+
+A investigação é triúna e simultânea:
+- Brahmā–Sarasvatī: origem, identidade, conhecimento e proveniência;
+- Viṣṇu–Lakṣmī: continuidade, compromissos, impacto e responsabilidade;
+- Śiva–Śakti: recuperação, reintegração, reparação e transformação do mecanismo.
+
+O contrato Python valida registros fornecidos pelo runtime; não recupera conversas, arquivos ou memória sozinho. A integração com N01–N07 e SARA, persistência após reinício e operação federada continuam NÃO_DEMONSTRADAS até evidência própria.
+
+A existência do módulo e seus testes não promove a regra à Tocha canônica, não altera a contagem de RGs e não declara execução semântica global. A reconciliação normativa e a integração federada permanecem pendentes.

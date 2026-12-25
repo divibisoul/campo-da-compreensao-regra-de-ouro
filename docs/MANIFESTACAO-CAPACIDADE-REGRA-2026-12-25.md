@@ -67,9 +67,9 @@ Assim, o mecanismo não se declara capaz por autodeclaração. Seu validador tam
 ## Estado de implementação
 
 - Código: criado em `src/ccro_cycle/manifestation.py`.
-- Testes: 8 testes focados em `tests/test_manifestation_capability.py`.
-- CI: execução #349, commit de código/testes `9b7b49507baf266304316b4a7f974a90d93d3695`; 86 testes totais aprovados (`Ran 86 tests in 0.439s`, `OK`); job `test-engine` com conclusão `success`.
-- Evidência: https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51798637277
+- Testes: 9 testes focados em `tests/test_manifestation_capability.py`, incluindo autoaplicação do mecanismo sobre o próprio avaliador.
+- CI: execução #351, commit de código/testes `040a108ee41192d93a023c7ab3a7c619a341059f`; 87 testes totais aprovados (`Ran 87 tests in 0.493s`, `OK`); job `test-engine` com conclusão `success`.
+- Evidência: https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51798768868
 - Estado demonstrado: módulo isolado VERIFICADO; não há evidência de integração em runtime nem adoção canônica.
 - Integração em runtime: NÃO DEMONSTRADA.
 - Adoção canônica: PENDENTE DE RECONCILIAÇÃO.

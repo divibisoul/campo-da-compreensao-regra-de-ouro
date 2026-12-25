@@ -124,4 +124,5 @@ class ManifestationCapabilityTests(unittest.TestCase):
         self.assertEqual(assess_manifestation(updated)["state"], "PROJETADA")
 
 
-if __ (unittest.main())
+if __name__ == "__main__":
+    unittest.main()

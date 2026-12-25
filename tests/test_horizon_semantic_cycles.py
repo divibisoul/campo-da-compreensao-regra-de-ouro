@@ -6,7 +6,8 @@ from pathlib import Path
 from unittest.mock import patch
 
 from ccro_cycle import horizon as horizon_module
-from ccro_cycle.horizon import apply_horizon_cycle, persist_horizon_cycle
+from ccro_cycle.horizon import apply_horizon_cycle, apply_ladder_step_cycle, persist_horizon_cycle
+from ccro_cycle.rung_ladder import append_rung, create_ladder, validate_ladder
 
 
 class SemanticCycleTests(unittest.TestCase):
@@ -619,6 +620,134 @@ class SemanticCycleTests(unittest.TestCase):
         })
         with self.assertRaises(ValueError):
             persist_horizon_cycle(third, output_dir)
+
+
+    def make_ladder(self, second_rung=False):
+        ladder = create_ladder(
+            source_id="SRC-JACOB-0001",
+            source_text="Primeiro degrau simbólico: óvulo fecundado.",
+            provenance="USER_SUPPLIED_CURRENT_CONVERSATION",
+        )
+        if second_rung:
+            ladder = append_rung(
+                ladder,
+                rung_id="JACOB-0002",
+                label="Segundo degrau descoberto",
+                source_id="SRC-JACOB-0002",
+                content="Uma descoberta sustentada permite somente o próximo degrau.",
+                provenance="TEST_SOURCE",
+            )
+        return ladder
+
+    def make_rung_pass(self, ladder, target_ids, action="REVISIT_EXISTING_RUNG", direction="ASCENDING"):
+        frontier = ladder["current_rung_id"]
+        if action == "APPEND_NEXT_RUNG":
+            ordinal = ladder["known_rung_count"] + 1
+            rung_id = f"JACOB-{ordinal:04d}"
+            frontier_after = rung_id
+        else:
+            ordinal = 1 if direction == "DESCENDING" else ladder["known_rung_count"]
+            rung_id = f"JACOB-{ordinal:04d}"
+            frontier_after = frontier
+        return {
+            "action": action,
+            "rung_id": rung_id,
+            "rung_ordinal": ordinal,
+            "traversal_direction": direction,
+            "target_ids": target_ids,
+            "layer_content": "A passagem acrescenta uma camada sem apagar as anteriores.",
+            "source_id": f"SRC-{rung_id}",
+            "source_refs": ["SRC-TEST-001"],
+            "provenance": "USER_SUPPLIED_CURRENT_CONVERSATION",
+            "evidence_refs": self.refs,
+            "axis_additions": {"depth": "Nova camada de profundidade desta passagem."},
+            "relations_added": [],
+            "frontier_before": frontier,
+            "frontier_after": frontier_after,
+        }
+
+    def test_ladder_step_completes_local_scope_without_reexecuting_global_horizon(self):
+        queue, cycle_input = self.valid_item()
+        second = dict(queue["items"][0])
+        second.update({
+            "target_id": "TARGET-002",
+            "label": "Target outside this rung scope",
+        })
+        queue["items"].append(second)
+        queue["manifest"]["target_count"] = 2
+        queue["manifest"]["unique_target_count"] = 2
+
+        ladder = self.make_ladder()
+        cycle_input["rung_pass"] = self.make_rung_pass(
+            ladder, ["TARGET-001"], direction="ASCENDING"
+        )
+        result = apply_ladder_step_cycle(queue, ladder, cycle_input, self.evidence)
+
+        record = result["cycle_record"]
+        self.assertTrue(record["cycle_executed"])
+        self.assertEqual(record["status"], "LADDER_STEP_CC_RO_COMPLETED")
+        self.assertEqual(record["target_count"], 1)
+        self.assertEqual(record["horizon_target_count"], 2)
+        self.assertFalse(result["updated_queue"]["cycle_executed"])
+        self.assertEqual(result["horizon_validation"]["status"], "HORIZON_INCOMPLETE")
+        by_id = {item["target_id"]: item for item in result["updated_queue"]["items"]}
+        self.assertEqual(by_id["TARGET-001"]["status"], "CC_RO_INTEGRATED_CYCLE_COMPLETED")
+        self.assertEqual(by_id["TARGET-002"]["status"], "PENDING_CC_RO_INTEGRATED_REVIEW")
+        self.assertEqual(record["target_summaries"][0]["target_id"], "TARGET-001")
+
+    def test_descending_revisit_adds_layer_and_preserves_highest_rung(self):
+        queue, cycle_input = self.valid_item()
+        ladder = self.make_ladder(second_rung=True)
+        before_layers = len(ladder["rungs"][0]["layers"])
+        cycle_input["rung_pass"] = self.make_rung_pass(
+            ladder, ["TARGET-001"], direction="DESCENDING"
+        )
+        result = apply_ladder_step_cycle(queue, ladder, cycle_input, self.evidence)
+
+        updated = result["updated_ladder"]
+        self.assertEqual(updated["current_rung_id"], "JACOB-0002")
+        self.assertEqual(updated["known_rung_count"], 2)
+        self.assertEqual(len(updated["rungs"][0]["layers"]), before_layers + 1)
+        self.assertEqual(updated["rungs"][0]["layers"][-1]["direction"], "DESCENDING")
+        self.assertEqual(validate_ladder(updated), [])
+
+    def test_append_next_rung_accepts_only_the_immediate_next_ordinal(self):
+        queue, cycle_input = self.valid_item()
+        ladder = self.make_ladder()
+        rung_pass = self.make_rung_pass(ladder, ["TARGET-001"], action="APPEND_NEXT_RUNG")
+        rung_pass["rung_ordinal"] = 3
+        rung_pass["rung_id"] = "JACOB-0003"
+        rung_pass["frontier_after"] = "JACOB-0003"
+        cycle_input["rung_pass"] = rung_pass
+        with self.assertRaises(ValueError):
+            apply_ladder_step_cycle(queue, ladder, cycle_input, self.evidence)
+
+    def test_step_persistence_accepts_local_completion_without_global_closure(self):
+        queue, cycle_input = self.valid_item()
+        second = dict(queue["items"][0])
+        second["target_id"] = "TARGET-002"
+        queue["items"].append(second)
+        queue["manifest"]["target_count"] = 2
+        queue["manifest"]["unique_target_count"] = 2
+        ladder = self.make_ladder()
+        cycle_input["rung_pass"] = self.make_rung_pass(ladder, ["TARGET-001"])
+        result = apply_ladder_step_cycle(queue, ladder, cycle_input, self.evidence)
+        saved = persist_horizon_cycle(result["cycle_record"], self.root / "step-runtime")
+        self.assertEqual(saved["persistence_state"], "LEDGER_AND_SNAPSHOT")
+        self.assertFalse(result["updated_queue"]["cycle_executed"])
+
+    def test_step_still_requires_the_complete_formula_for_each_selected_target(self):
+        queue, cycle_input = self.valid_item()
+        ladder = self.make_ladder()
+        cycle_input["target_results"][0]["formula_trace"].pop("fusion")
+        cycle_input["rung_pass"] = self.make_rung_pass(ladder, ["TARGET-001"])
+        result = apply_ladder_step_cycle(queue, ladder, cycle_input, self.evidence)
+        self.assertFalse(result["cycle_record"]["cycle_executed"])
+        self.assertIn(
+            "FORMULA_STAGE_MISSING:fusion",
+            result["cycle_record"]["findings"],
+        )
+        self.assertEqual(result["updated_ladder"], ladder)
 
 
 if __name__ == "__main__":

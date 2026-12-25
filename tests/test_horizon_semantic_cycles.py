@@ -161,6 +161,28 @@ class SemanticCycleTests(unittest.TestCase):
                 "reason": "A test-level finding requires a verified correction.",
                 "evidence_refs": self.refs,
             },
+            "canonical_preflight": {
+                "status": "PASS",
+                "evidence_refs": self.refs,
+                "checks": {
+                    key: {
+                        "status": "PASS",
+                        "definition_refs": [f"CANONICAL-TEST-FIXTURE:{key}"],
+                        "evidence_refs": self.refs,
+                    }
+                    for key in [
+                        "THREE_GATE_CRITERIA",
+                        "NINE_SDTAN_PHASES",
+                        "FOURTEEN_AUDIT_DIMENSION_CRITERIA",
+                        "EIGHT_STATE_DEFINITIONS",
+                        "SIX_CLASS_DEFINITIONS",
+                        "ENR_MRO_RE_SCHEMAS",
+                        "TWENTY_SEVEN_POSITION_MAPPING",
+                        "THIRTY_MODE_REGISTRY",
+                        "RULE_INVENTORY_RECONCILED",
+                    ]
+                },
+            },
             "target_results": [target_result],
         }
         return queue, cycle_input
@@ -173,6 +195,17 @@ class SemanticCycleTests(unittest.TestCase):
         self.assertEqual(
             result["updated_queue"]["items"][0]["status"],
             "CC_RO_INTEGRATED_CYCLE_COMPLETED",
+        )
+
+    def test_missing_canonical_definitions_block_global_cycle(self):
+        queue, cycle_input = self.valid_item()
+        cycle_input["canonical_preflight"]["checks"].pop("NINE_SDTAN_PHASES")
+        result = apply_horizon_cycle(queue, cycle_input, self.evidence)
+        self.assertFalse(result["cycle_record"]["cycle_executed"])
+        self.assertEqual(result["cycle_record"]["canonical_preflight_state"], "BLOCKED")
+        self.assertIn(
+            "CANONICAL_DEFINITION_UNRECOVERED:NINE_SDTAN_PHASES",
+            result["cycle_record"]["findings"],
         )
 
     def test_missing_target_prevents_cycle_completion(self):

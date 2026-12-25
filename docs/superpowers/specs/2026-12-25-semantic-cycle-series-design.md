@@ -59,3 +59,65 @@ Abordagens não escolhidas:
 - Modificar: `src/ccro_cycle/horizon.py` — função integrada de aplicação e persistência.
 - Criar: `tests/test_horizon_semantic_cycles.py` — cobertura RED/GREEN para fórmula, constantes nos quatro níveis, absorção universal, operações recursivas, fontes canônicas confiáveis, cobertura, tentativas incompletas, preservação de traces completos por alvo, cadeia sucessora e integridade.
 - Criar: `docs/superpowers/plans/2026-12-25-semantic-cycle-series-150.md` — plano rastreável.
+
+
+## 12. Emenda de escopo — ciclo por degrau, horizonte cumulativo
+
+**Proveniência:** correção posterior e explícita do usuário sobre a Escada de Jacó. Esta emenda preserva a decisão histórica de ciclo integral descrita acima, mas a substitui como contrato operacional vigente. O texto original permanece para proveniência; não deve continuar comandando a implementação nova.
+
+### 12.1 Distinção entre horizonte e passagem
+
+O manifesto global continua preservando todos os alvos (atualmente 364). Esse inventário é o campo total de relações possíveis, não a lista obrigatória de alvos a reexecutar em cada ciclo.
+
+Cada ciclo da série CCRO-150 trabalha **um único degrau ou uma revisitação identificada** e somente os alvos diretamente relacionados a essa passagem. Os demais alvos mantêm exatamente seus estados anteriores; não são reclassificados como findings por não terem sido revisitados.
+
+### 12.2 Contrato de escopo do ciclo
+
+Cada ciclo contém um bloco rung_pass com:
+- rung_id e rung_ordinal;
+- action: APPEND_NEXT_RUNG ou REVISIT_EXISTING_RUNG;
+- traversal_direction: ASCENDING ou DESCENDING;
+- target_ids: conjunto não vazio, único e contido no manifesto global;
+- layer_content, provenance e source_refs;
+- axis_additions: apenas os eixos altura, comprimento e/ou profundidade efetivamente ampliados;
+- relations_added: somente relações descobertas ou revistas nessa passagem;
+- frontier_before e frontier_after.
+
+APPEND_NEXT_RUNG só aceita o ordinal imediatamente seguinte à fronteira e cria exatamente um degrau. REVISIT_EXISTING_RUNG só aceita um degrau existente e acrescenta uma camada sequencial; não altera a fronteira mais alta, mesmo quando a direção do percurso é DESCENDING.
+
+### 12.3 Validação local e estado global separados
+
+O ciclo pode receber cycle_executed=true quando todos os alvos do seu escopo local passam pela fórmula integral, pelas evidências e pelo contrato do degrau. O estado global do horizonte é calculado separadamente e só se torna completo quando todos os alvos globais tiverem sido efetivamente cobertos ao longo da série.
+
+Usar estados distintos:
+- LADDER_STEP_CC_RO_COMPLETED: a passagem local terminou;
+- HORIZON_INCOMPLETE: ainda há alvos globais sem aplicação;
+- WHOLE_HORIZON_CC_RO_COMPLETED: todo o inventário global foi coberto e validado.
+
+A conclusão local nunca promove automaticamente o horizonte inteiro.
+
+### 12.4 Fórmula integral por alvo local
+
+Cada alvo realmente incluído em rung_pass.target_ids continua sujeito à fórmula integral:
+R(n+1)=F(T(I(A(O,C),C),C),C).
+C1 e C2 devem operar em A, I, T e F; as quatro operações recíprocas e sua autoaplicação devem ser registradas; evidências devem ser verificadas por SHA-256. A redução do escopo não reduz a profundidade da fórmula aplicada ao alvo.
+
+### 12.5 Dimensões sem varredura indiscriminada
+
+A passagem registra os 14 domínios de auditoria, os 27 posicionamentos e os 30 modos como mapa global. Para o degrau em foco, cada domínio/posição/modo recebe estado ASSESSED, NOT_APPLICABLE com justificativa ou UNASSESSED. Somente os itens pertinentes recebem investigação aprofundada naquela passagem; os demais permanecem visíveis e pendentes, sem serem tratados como falhas.
+
+Altura, comprimento e profundidade são os eixos constitutivos da escada. Uma passagem pode ampliar um eixo específico e deixar os outros intactos. As próprias definições dos três eixos também são versionadas e podem crescer. Não exigir varredura 3×3×3, temporal/processual/espacial completa ou 360° em cada degrau.
+
+### 12.6 Série de 150 ciclos
+
+Os 150 ciclos são até 150 transições semânticas válidas e sequenciais. Não equivalem a 150 degraus, 150 varreduras globais nem 150 repetições do mesmo trabalho. Uma transição pode:
+- avançar para o próximo degrau sustentado;
+- aprofundar o degrau atual;
+- revisitar um degrau anterior a partir de uma perspectiva mais ampla;
+- propagar uma descoberta para relações diretamente afetadas.
+
+Toda passagem acolhe qualquer classe de entrada; o roteamento determina onde ela é relevante. Acolhimento universal não exige varredura universal em toda passagem.
+
+### 12.7 Preservação e migração
+
+O contrato anterior de cobertura global por ciclo permanece preservado como versão histórica e pode ser usado em auditorias globais explicitamente solicitadas. O contrato vigente da série CCRO-150 é o ciclo por degrau. Não reescrever eventos anteriores, não promover tentativas antigas a ciclos completos e não converter retrospectivamente os 364 alvos em resultados concluídos.

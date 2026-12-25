@@ -27,7 +27,7 @@ Cada degrau aceito eleva o horizonte do conjunto inteiro. As versões histórica
 - Estado semântico: **0 alvos concluídos**; `cycle_executed=false`. Fila persistida e CI aprovada não equivalem à execução semântica individual.
 - Tridevi clássica: Saraswati, Lakshmi e Parvati. Kali permanece na configuração ampliada de quatro modos de Śakti do CC–RO, não como substituta de Lakshmi. Hanuman permanece figura masculina/Rudra-linked em tradições específicas, não Deusa ou membro da Tridevi.
 - Sequências Dashavatara do Vāmana Purāṇa e do Narasiṃha Purāṇa permanecem separadas por fonte.
-- CI do HEAD atual `62e09d2b68538a366d5a5f201b5cac1b4730f2c0`: [run #51236354123 — SUCCESS, 45 testes](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51236354123). O log confirma a construção da fila 497/46; não afirma execução semântica.
+- CI mais recente **antes das correções documentais e do índice**: [run #51236354123 — SUCCESS, 45 testes](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51236354123), no HEAD `62e09d2b68538a366d5a5f201b5cac1b4730f2c0`. O log confirma a construção da fila 497/46; não afirma execução semântica. Os commits posteriores de README/índice/registro ainda aguardam CI no HEAD mais recente.
 - Integração: a branch está 279 commits à frente e 2 atrás de `main`; as divergências com os dois commits mais recentes de `main` continuam pendentes de reconciliação. Não promover/mesclar até comparar e revalidar.
 
 

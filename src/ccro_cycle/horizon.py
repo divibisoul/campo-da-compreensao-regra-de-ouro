@@ -845,6 +845,8 @@ def _verify_event_chain(ledger_path: Path) -> tuple[list[dict[str, Any]], str]:
                 raise ValueError(f"Cycle identity mismatch at line {line_number}")
             if event.get("cycle_number") != embedded_record.get("cycle_number"):
                 raise ValueError(f"Cycle number mismatch at line {line_number}")
+            if event.get("cycle_executed") is not embedded_record.get("cycle_executed"):
+                raise ValueError(f"Cycle execution-state mismatch at line {line_number}")
             events.append(event)
             expected_previous = event_hash
     return events, expected_previous
@@ -912,6 +914,11 @@ def persist_horizon_cycle(cycle_record: dict[str, Any], output_dir: Path) -> dic
             raise ValueError("Persisted cycle numbers must be strictly sequential")
         if cycle_record.get("previous_cycle_id") != latest.get("cycle_id"):
             raise ValueError("previous_cycle_id must point to the latest persisted cycle")
+        latest_record = latest.get("cycle_record", {})
+        if cycle_record.get("predecessor_state_sha256") != latest_record.get("successor_state_sha256"):
+            raise ValueError("The new cycle must inherit the previous cycle successor state")
+        if not _nonempty_text(cycle_record.get("inherited_context")):
+            raise ValueError("The new cycle must describe how the predecessor state was assimilated")
 
     cycle_digest = hashlib.sha256(_canonical_json(cycle_record)).hexdigest()
     event = {

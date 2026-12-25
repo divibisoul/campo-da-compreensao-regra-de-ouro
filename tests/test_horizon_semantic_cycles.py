@@ -1,4 +1,5 @@
 import hashlib
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -249,20 +250,33 @@ class SemanticCycleTests(unittest.TestCase):
         self.assertFalse(result["cycle_record"]["cycle_executed"])
         self.assertTrue(any("PREDECESSOR" in item for item in result["cycle_record"]["findings"]))
 
+        prior_149 = [
+            {
+                "series_id": "CCRO-150",
+                "cycle_number": number,
+                "cycle_id": f"CCRO-150-C{number:03d}",
+                "previous_cycle_id": None if number == 1 else f"CCRO-150-C{number - 1:03d}",
+                "cycle_executed": True,
+            }
+            for number in range(1, 150)
+        ]
         cycle_input["cycle_number"] = 150
         cycle_input["cycle_id"] = "CCRO-150-C150"
         cycle_input["previous_cycle_id"] = "CCRO-150-C149"
-        result = apply_horizon_cycle(queue, cycle_input, self.evidence, prior_cycles=[
-            {"series_id": "CCRO-150", "cycle_number": 149, "cycle_id": "CCRO-150-C149", "cycle_executed": True}
-        ])
+        result = apply_horizon_cycle(queue, cycle_input, self.evidence, prior_cycles=prior_149)
         self.assertTrue(result["cycle_record"]["cycle_executed"])
 
+        prior_150 = prior_149 + [{
+            "series_id": "CCRO-150",
+            "cycle_number": 150,
+            "cycle_id": "CCRO-150-C150",
+            "previous_cycle_id": "CCRO-150-C149",
+            "cycle_executed": True,
+        }]
         cycle_input["cycle_number"] = 151
         cycle_input["cycle_id"] = "CCRO-150-C151"
         cycle_input["previous_cycle_id"] = "CCRO-150-C150"
-        result = apply_horizon_cycle(queue, cycle_input, self.evidence, prior_cycles=[
-            {"series_id": "CCRO-150", "cycle_number": 150, "cycle_id": "CCRO-150-C150", "cycle_executed": True}
-        ])
+        result = apply_horizon_cycle(queue, cycle_input, self.evidence, prior_cycles=prior_150)
         self.assertFalse(result["cycle_record"]["cycle_executed"])
         self.assertIn("CYCLE_NUMBER_OUT_OF_RANGE", result["cycle_record"]["findings"])
 
@@ -306,9 +320,9 @@ class SemanticCycleTests(unittest.TestCase):
 
         ledger = Path(saved["ledger_path"])
         events = ledger.read_text(encoding="utf-8").splitlines()
-        corrupted = __import__("json").loads(events[0])
+        corrupted = json.loads(events[0])
         corrupted["cycle_sha256"] = "0" * 64
-        events[0] = __import__("json").dumps(corrupted, ensure_ascii=False, sort_keys=True)
+        events[0] = json.dumps(corrupted, ensure_ascii=False, sort_keys=True)
         ledger.write_text("\\n".join(events) + "\\n", encoding="utf-8")
         third = dict(result["cycle_record"])
         third.update({

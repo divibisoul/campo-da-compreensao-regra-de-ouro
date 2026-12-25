@@ -303,10 +303,17 @@ CANONICAL_PREFLIGHT_CHECKS = (
     "RULE_INVENTORY_RECONCILED",
 )
 
-# Deliberately empty until the canonical source wording and its audited SHA-256
-# are recovered for every global prerequisite. Test fixtures may patch this
-# trust registry, but user-provided claims cannot populate it at runtime.
-TRUSTED_CANONICAL_DEFINITION_SHAS: dict[str, dict[str, str]] = {}
+# Partial trust registry. Only the 27-position structural mapping was
+# recovered from the RO-CICLO-05 primary project manual and formalized in a
+# separately versioned artifact. Operational criteria/calibration remain open.
+# All other prerequisites stay untrusted until their own canonical source and
+# SHA-256 are recovered. User-provided PASS claims cannot populate this map.
+TRUSTED_CANONICAL_DEFINITION_SHAS: dict[str, dict[str, str]] = {
+    "TWENTY_SEVEN_POSITION_MAPPING": {
+        "docs/CCRO-27-POSICOES-MATRIZ-RECOBRADA.md":
+            "9771fbc7438752d65496dadfd2494d36b804a67cce32eede1df8cfe2a7d91aaa",
+    },
+}
 
 CONSTANT_APPLICATION_SITES = ("A", "I", "T", "F")
 

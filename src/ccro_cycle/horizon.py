@@ -698,6 +698,18 @@ def _verify_event_chain(ledger_path: Path) -> tuple[list[dict[str, Any]], str]:
             calculated = hashlib.sha256(_canonical_json(body)).hexdigest()
             if event_hash != calculated:
                 raise ValueError(f"Event-chain digest mismatch at line {line_number}")
+            embedded_record = event.get("cycle_record")
+            if not isinstance(embedded_record, dict):
+                raise ValueError(f"Cycle record missing from event at line {line_number}")
+            embedded_digest = hashlib.sha256(_canonical_json(embedded_record)).hexdigest()
+            if event.get("cycle_sha256") != embedded_digest:
+                raise ValueError(f"Cycle record digest mismatch at line {line_number}")
+            if event.get("series_id") != embedded_record.get("series_id"):
+                raise ValueError(f"Cycle series identity mismatch at line {line_number}")
+            if event.get("cycle_id") != embedded_record.get("cycle_id"):
+                raise ValueError(f"Cycle identity mismatch at line {line_number}")
+            if event.get("cycle_number") != embedded_record.get("cycle_number"):
+                raise ValueError(f"Cycle number mismatch at line {line_number}")
             events.append(event)
             expected_previous = event_hash
     return events, expected_previous
@@ -734,6 +746,17 @@ def persist_horizon_cycle(cycle_record: dict[str, Any], output_dir: Path) -> dic
         raise FileExistsError("Cycle ID or number already exists in the append-only ledger")
     if cycle_path.exists():
         raise FileExistsError(f"Cycle snapshot already exists: {cycle_path}")
+    if not events:
+        if cycle_number != 1 or cycle_record.get("previous_cycle_id") is not None:
+            raise ValueError("The first persisted cycle must be number 1 with no predecessor")
+    else:
+        latest = events[-1]
+        if latest.get("series_id") != series_id:
+            raise ValueError("Append-only ledger belongs to a different cycle series")
+        if cycle_number != latest.get("cycle_number", 0) + 1:
+            raise ValueError("Persisted cycle numbers must be strictly sequential")
+        if cycle_record.get("previous_cycle_id") != latest.get("cycle_id"):
+            raise ValueError("previous_cycle_id must point to the latest persisted cycle")
 
     cycle_digest = hashlib.sha256(_canonical_json(cycle_record)).hexdigest()
     event = {

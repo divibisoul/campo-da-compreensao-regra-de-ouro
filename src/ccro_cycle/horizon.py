@@ -878,6 +878,25 @@ def apply_horizon_cycle(
             }
             for item in updated_items
         ],
+        "target_application_record_count": sum(
+            1 for item in updated_items if isinstance(item.get("formula_trace"), dict)
+        ),
+        "target_application_records": [
+            {
+                "target_id": item.get("target_id"),
+                "cycle_executed": item.get("cycle_executed") is True,
+                "assimilation_class": item.get("assimilation_class"),
+                "cc": item.get("cc"),
+                "ro": item.get("ro"),
+                "reciprocal_return": item.get("reciprocal_return"),
+                "horizon_update": item.get("horizon_update"),
+                "evidence_refs": item.get("evidence_refs"),
+                "formula_trace": item.get("formula_trace"),
+                "validation_findings": item.get("validation_findings", []),
+            }
+            for item in updated_items
+            if isinstance(item.get("formula_trace"), dict)
+        ],
     }
     return {
         "cycle_record": cycle_record,
@@ -1012,6 +1031,14 @@ def persist_horizon_cycle(cycle_record: dict[str, Any], output_dir: Path) -> dic
             raise ValueError("Executed cycle lacks full target completion and assimilation")
         if not isinstance(summaries, list) or len(summaries) != target_count or any(not isinstance(item, dict) or item.get("cycle_executed") is not True for item in summaries):
             raise ValueError("Executed cycle target summaries are incomplete")
+        application_records = cycle_record.get("target_application_records")
+        if not isinstance(application_records, list) or len(application_records) != target_count:
+            raise ValueError("Executed cycle lacks one full application record per target")
+        application_ids = [item.get("target_id") for item in application_records if isinstance(item, dict)]
+        if len(application_ids) != target_count or len(set(application_ids)) != target_count or set(application_ids) != {item.get("target_id") for item in summaries}:
+            raise ValueError("Executed cycle application-record coverage is incomplete")
+        if any(item.get("cycle_executed") is not True or not isinstance(item.get("formula_trace"), dict) for item in application_records):
+            raise ValueError("Executed cycle has an incomplete target application record")
         successor_hash = cycle_record.get("successor_state_sha256")
         if not isinstance(successor_hash, str) or len(successor_hash) != 64:
             raise ValueError("Executed cycle lacks a successor-state digest")

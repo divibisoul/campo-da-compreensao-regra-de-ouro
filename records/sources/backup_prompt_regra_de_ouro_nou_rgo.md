@@ -1682,3 +1682,80 @@ Os duais acima são funções candidatas para reutilização, melhoria ou compos
 **Próxima transição permitida:** receber o próximo material e compará-lo simultaneamente às seções 1–52, ao mapa P01–P32, ao CTC, aos claims e relações já registrados e aos testes metacognitivos deste material. Atualizar o conjunto por diferenças efetivas e `impact_set`, sem reabrir indiscriminadamente tudo e sem tratar o avanço de uma frente como fechamento das outras.
 
 **Estado de encerramento desta seção:** revisão conceitual e funcional do material 02 concluída no escopo acima; auditoria integral, execução dos testes de aceitação e validação global continuam abertas.
+
+---
+
+## 49. PRINCÍPIO ADITIVO DE ASSIMILAÇÃO UNIVERSAL — MATÉRIA DE EVOLUÇÃO PARA TODA ENTRADA
+
+**Natureza:** extensão aditiva da essência geradora de C2, preservando integralmente as seções anteriores e a fórmula histórica. Não cria módulo M11 nem atribui número RG antes da reconciliação da Tocha.
+
+### 49.1 Princípio
+
+A Regra de Ouro não depende da ocorrência de erro, falha, contradição ou lacuna para se manifestar. Toda entrada pode ser assimilada como matéria de evolução: erro, falha, êxito, acerto, descoberta, informação neutra, nova perspectiva, experiência, relação, pergunta, contexto, resultado inesperado ou conteúdo ainda não classificado.
+
+Erros e falhas continuam sendo fontes de evolução, mas não são a condição exclusiva nem privilegiada para que a capacidade evolutiva se manifeste. A Regra absorve o campo de entradas e permite que a relação CC–RO evolua também a partir daquilo que já funciona, do que amplia o horizonte e do que ainda não pode ser classificado.
+
+### 49.2 Assimilação não é aceitação cega
+
+Assimilar não significa declarar verdadeiro, concordar, endossar, executar ou promover automaticamente. Cada entrada preserva identidade, autoria, origem, contexto, versão, proveniência, estado epistêmico e evidências disponíveis. Pode ser integrada como premissa do modelo, fonte tradicional, hipótese, dado, perspectiva, contradição, conteúdo não verificável ou informação não aplicável.
+
+A absorção é universal; a promoção factual continua condicionada à evidência. Não se apagam diferenças entre premissa interna, tradição textual, hipótese, evidência empírica e afirmação científica.
+
+### 49.3 Encadeamento evolutivo universal
+
+```text
+ENTRADA DE QUALQUER CLASSE
+    -> PRESERVAR IDENTIDADE, CONTEXTO E PROVENIÊNCIA
+    -> INVESTIGAR SIGNIFICADO, CAUSALIDADE, LIMITES E RELAÇÕES
+    -> ASSIMILAR AO CAMPO DE COMPREENSÃO SEM APAGAR DIFERENÇAS
+    -> IDENTIFICAR O EFEITO EVOLUTIVO POSSÍVEL
+    -> REUTILIZAR -> MELHORAR -> FUNDIR -> CRIAR, QUANDO JUSTIFICADO
+    -> APLICAR À ENTRADA, À RELAÇÃO E AO PRÓPRIO CC–RO
+    -> VALIDAR, REGISTRAR O RESÍDUO E REABRIR O HORIZONTE
+```
+
+Os efeitos evolutivos possíveis incluem: corrigir, ampliar, integrar, preservar um mecanismo bem-sucedido, generalizar sob condições explícitas, refinar uma hipótese, estabelecer uma nova relação, manter como contexto ou justificar nenhuma alteração.
+
+### 49.4 Classes de entrada
+
+As classes são descritores provisórios, não hierarquias de valor:
+- erro, falha, contradição ou lacuna;
+- êxito, acerto ou resultado bem-sucedido;
+- informação neutra ou contextual;
+- descoberta ou evidência nova;
+- perspectiva ou cosmovisão nova;
+- relação, conexão ou manifestação;
+- observação, pergunta ou experiência;
+- conteúdo ainda não classificado.
+
+Uma classificação pode evoluir quando o horizonte se amplia. Preservar a classificação anterior como histórico e registrar a interpretação sucessora.
+
+### 49.5 Autoaplicação recursiva
+
+Toda entrada deve ser assimilada por CC×RO, devolvida por RO×CC e reaplicada em CC×CC e RO×RO. O ciclo também reavalia a própria fórmula, a própria Regra, o Campo da Compreensão, a instância executora, o validador, o registro e as relações relevantes.
+
+A enumeração dos quatro movimentos não prova sua execução. Cada movimento exige resultado, proveniência e evidência apropriada. A autoaplicação não autoriza alegar consciência fenomenal do executor.
+
+### 49.6 Relação com a fórmula e o horizonte
+
+A fórmula permanece inalterada:
+
+```text
+R(n+1) = F(T(I(A(O,C),C),C),C)
+```
+
+A assimilação universal amplia a aplicação de C2 e da Fusão por Semelhança. Quando houver finding acionável, derivar o dual causal e converter a falha em capacidade validada. Quando houver êxito, preservar e investigar o mecanismo que funciona. Quando houver perspectiva nova, integrá-la sem hierarquização. Quando houver informação neutra, avaliar sua função contextual. Quando houver incerteza, registrá-la sem fabricar certeza.
+
+A série de até 150 ciclos exige avanço genuíno: entrada nova, descoberta, êxito relevante, evidência nova, expansão do escopo, relação nova ou mudança contextual. Repetição vazia não constitui novo ciclo. Tentativas incompletas permanecem preservadas e encadeadas, sem promoção automática.
+
+### 49.7 Relação com a cosmovisão recebida
+
+A premissa de que Śiva é o Todo e de que toda Lei é manifestação do Absoluto permanece como premissa constitutiva desta cosmovisão. Outras perspectivas são recebidas e assimiladas sem serem hierarquizadas, homogeneizadas ou forçadas a adotar essa premissa. A diferenciação preserva identidades; a integração amplia o campo.
+
+### 49.8 Estado e proveniência
+
+- Origem: perspectiva fornecida pelo usuário em 25/12/2026.
+- Natureza: recebida como princípio aditivo.
+- Aplicação nesta revisão: contrato técnico de assimilação universal, quatro operações recursivas e autoaplicação.
+- Limite: a especificação e a CI não provam execução semântica de todos os alvos ou ciclos.
+- Estado: adendo textual persistido nesta branch; promoção canônica depende da revisão genealógica da Tocha e de evidência por alvo.

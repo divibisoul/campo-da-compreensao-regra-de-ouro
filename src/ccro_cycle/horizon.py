@@ -776,6 +776,7 @@ def apply_horizon_cycle(
         "series_id": series_id,
         "cycle_number": cycle_number,
         "cycle_id": cycle_id,
+        "attempt_id": cycle_input.get("attempt_id") or cycle_id,
         "previous_cycle_id": previous_cycle_id,
         "predecessor_state_sha256": predecessor_state_sha256,
         "successor_state_sha256": successor_state_sha256,
@@ -880,6 +881,52 @@ def persist_horizon_cycle(cycle_record: dict[str, Any], output_dir: Path) -> dic
         raise ValueError("cycle_number must be in the range 1..150")
     if not isinstance(cycle_record.get("cycle_executed"), bool):
         raise ValueError("cycle_executed must be an explicit boolean")
+    if not cycle_record["cycle_executed"]:
+        if cycle_record.get("status") != "HORIZON_INCOMPLETE":
+            raise ValueError("Incomplete attempt has inconsistent status")
+        attempt_id = cycle_record.get("attempt_id") or cycle_id
+        if not isinstance(attempt_id, str) or not safe_component.fullmatch(attempt_id) or ".." in attempt_id:
+            raise ValueError("Invalid attempt_id path component")
+        attempts_dir = output_dir / series_id / "attempts"
+        attempts_dir.mkdir(parents=True, exist_ok=True)
+        attempts_ledger = attempts_dir / "events.jsonl"
+        attempt_path = attempts_dir / f"{cycle_number:03d}-{attempt_id}.json"
+        prior_attempts, previous_attempt_hash = _verify_event_chain(attempts_ledger)
+        if any(event.get("attempt_id") == attempt_id for event in prior_attempts) or attempt_path.exists():
+            raise FileExistsError("Attempt ID already exists in the append-only attempt ledger")
+        attempt_digest = hashlib.sha256(_canonical_json(cycle_record)).hexdigest()
+        attempt_event = {
+            "event_type": "CCRO_SEMANTIC_CYCLE_ATTEMPT_RECORDED",
+            "series_id": series_id,
+            "cycle_number": cycle_number,
+            "cycle_id": cycle_id,
+            "attempt_id": attempt_id,
+            "cycle_sha256": attempt_digest,
+            "cycle_executed": False,
+            "previous_event_sha256": previous_attempt_hash,
+            "cycle_record": cycle_record,
+        }
+        attempt_event["event_sha256"] = hashlib.sha256(_canonical_json(attempt_event)).hexdigest()
+        with attempts_ledger.open("a", encoding="utf-8") as handle:
+            handle.write(json.dumps(attempt_event, ensure_ascii=False, sort_keys=True) + "\n")
+            handle.flush()
+            os.fsync(handle.fileno())
+        with attempt_path.open("x", encoding="utf-8") as handle:
+            json.dump(cycle_record, handle, ensure_ascii=False, indent=2, sort_keys=True)
+            handle.write("\n")
+            handle.flush()
+            os.fsync(handle.fileno())
+        return {
+            "persisted": True,
+            "persistence_state": "ATTEMPT_ONLY_NOT_COUNTED",
+            "attempt_id": attempt_id,
+            "cycle_path": str(attempt_path),
+            "ledger_path": str(attempts_ledger),
+            "cycle_sha256": attempt_digest,
+            "event_sha256": attempt_event["event_sha256"],
+            "previous_event_sha256": previous_attempt_hash,
+        }
+
     if cycle_record["cycle_executed"]:
         target_count = cycle_record.get("target_count")
         completed_count = cycle_record.get("completed_target_count")

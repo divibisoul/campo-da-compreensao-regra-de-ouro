@@ -119,8 +119,10 @@ class SemanticCycleTests(unittest.TestCase):
             "fusion": {
                 "merge_decision": "REUSE_EXISTING",
                 "capability_ids": ["M04-EVIDENCE-VALIDATOR"],
+                "relations": ["target-to-evidence-validator"],
                 "propagation_assessment": {"status": "REVIEWED", "contexts": ["test"]},
                 "effects": ["invalid evidence is rejected"],
+                "costs_and_risks": ["Evidence storage and digest maintenance remain necessary."],
                 "residual_gaps": [],
                 "evidence_refs": self.refs,
             },
@@ -201,6 +203,11 @@ class SemanticCycleTests(unittest.TestCase):
             "strategy": "REUSE",
             "capability_ids": ["M07-METACOGNITIVE-CORE"],
             "reason": "Reuse the existing self-reflective capability to assimilate the new perspective.",
+        }
+        cycle_input["trigger"] = {
+            "type": "NEW_PERSPECTIVE",
+            "reason": "A distinct non-error perspective adds relevant context.",
+            "evidence_refs": self.refs,
         }
         result = apply_horizon_cycle(queue, cycle_input, self.evidence)
         self.assertTrue(result["cycle_record"]["cycle_executed"])

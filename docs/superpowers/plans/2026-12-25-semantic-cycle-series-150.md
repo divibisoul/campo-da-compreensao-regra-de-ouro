@@ -68,7 +68,7 @@
 - [ ] Persist each completed numbered cycle as a unique JSON record in the completed-cycle ledger.
 - [ ] Append hash-chained JSONL events for both attempt and completed-cycle records.
 - [ ] Reject duplicate cycle IDs/paths and malformed sequence metadata.
-- [ ] Test tamper detection, hash continuity, and duplicate-write refusal.
+- [ ] Test tamper detection, hash continuity, duplicate-write refusal, and rejection when a completed target is missing its detailed trace.
 
 ### Task 4: Full repository verification
 

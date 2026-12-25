@@ -531,14 +531,28 @@ def apply_horizon_cycle(
     if not prior:
         if cycle_number != 1 or previous_cycle_id is not None:
             findings.append("PREDECESSOR_MISSING_FOR_INITIAL_CYCLE")
-    elif isinstance(cycle_number, int) and not isinstance(cycle_number, bool):
-        latest = max(prior, key=lambda item: item.get("cycle_number", 0))
-        if cycle_number != latest.get("cycle_number", 0) + 1:
+    else:
+        ordered_prior = sorted(prior, key=lambda item: item.get("cycle_number", 0) if isinstance(item, dict) else 0)
+        expected_numbers = list(range(1, len(ordered_prior) + 1))
+        actual_numbers = [item.get("cycle_number") for item in ordered_prior if isinstance(item, dict)]
+        if actual_numbers != expected_numbers:
+            findings.append("PRIOR_CYCLE_SEQUENCE_HAS_GAPS")
+        previous_id = None
+        for index, prior_record in enumerate(ordered_prior):
+            if not isinstance(prior_record, dict):
+                continue
+            if prior_record.get("series_id") != series_id:
+                findings.append(f"PRIOR_CYCLE_SERIES_MISMATCH:{index + 1}")
+            if not _nonempty_text(prior_record.get("cycle_id")):
+                findings.append(f"PRIOR_CYCLE_ID_MISSING:{index + 1}")
+            if prior_record.get("previous_cycle_id") != previous_id:
+                findings.append(f"PRIOR_CYCLE_LINK_INVALID:{index + 1}")
+            previous_id = prior_record.get("cycle_id")
+        latest = ordered_prior[-1]
+        if isinstance(cycle_number, int) and not isinstance(cycle_number, bool) and cycle_number != latest.get("cycle_number", 0) + 1:
             findings.append("PREDECESSOR_SEQUENCE_GAP")
         if previous_cycle_id != latest.get("cycle_id"):
             findings.append("PREDECESSOR_ID_MISMATCH")
-        if latest.get("series_id") != series_id:
-            findings.append("PREDECESSOR_SERIES_MISMATCH")
 
     trigger = cycle_input.get("trigger")
     if not isinstance(trigger, dict) or trigger.get("type") not in ADVANCE_TRIGGERS or not _nonempty_text(trigger.get("reason")):

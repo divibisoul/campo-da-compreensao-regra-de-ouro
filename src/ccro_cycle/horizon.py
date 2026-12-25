@@ -16,6 +16,7 @@ from pathlib import Path
 from typing import Any
 
 from .engine_v2 import verify_evidence_refs
+from .rung_ladder import append_rung, enrich_rung, validate_ladder
 
 PENDING = "PENDING_CC_RO_INTEGRATED_REVIEW"
 
@@ -902,6 +903,239 @@ def apply_horizon_cycle(
         "cycle_record": cycle_record,
         "updated_queue": updated_queue,
         "horizon_validation": horizon_validation,
+    }
+
+
+def apply_ladder_step_cycle(
+    queue: dict[str, Any],
+    ladder: dict[str, Any],
+    cycle_input: dict[str, Any],
+    evidence_dir: Path,
+    prior_cycles: list[dict[str, Any]] | None = None,
+) -> dict[str, Any]:
+    """Apply one complete CC–RO pass to one rung and its explicitly related targets.
+
+    The global horizon remains cumulative. Unselected targets are preserved
+    byte-for-byte at the item level and are not treated as failed or unreviewed
+    findings in the local step. A completed local step never implies global
+    horizon completion.
+    """
+    if not isinstance(queue, dict) or not isinstance(ladder, dict) or not isinstance(cycle_input, dict):
+        raise TypeError("queue, ladder and cycle_input must be dictionaries")
+
+    rung_pass = cycle_input.get("rung_pass")
+    if not isinstance(rung_pass, dict):
+        raise ValueError("rung_pass is required for ladder-scoped execution")
+
+    action = rung_pass.get("action")
+    direction = rung_pass.get("traversal_direction")
+    if action not in {"APPEND_NEXT_RUNG", "REVISIT_EXISTING_RUNG"}:
+        raise ValueError("Invalid rung_pass action")
+    if direction not in {"ASCENDING", "DESCENDING"}:
+        raise ValueError("Invalid rung_pass traversal_direction")
+
+    findings = validate_ladder(ladder)
+    if findings:
+        raise ValueError(f"Invalid ladder state: {findings}")
+
+    target_ids = rung_pass.get("target_ids")
+    if not _string_list(target_ids):
+        raise ValueError("rung_pass.target_ids must be a non-empty list of target IDs")
+    if len(target_ids) != len(set(target_ids)):
+        raise ValueError("rung_pass.target_ids must be unique")
+
+    queue_items = queue.get("items")
+    manifest = queue.get("manifest")
+    if not isinstance(queue_items, list) or not isinstance(manifest, dict):
+        raise ValueError("A valid global horizon queue and manifest are required")
+    global_items = {
+        item.get("target_id"): item
+        for item in queue_items
+        if isinstance(item, dict) and _nonempty_text(item.get("target_id"))
+    }
+    if len(global_items) != len(queue_items):
+        raise ValueError("Global horizon target identities are invalid")
+    if not set(target_ids).issubset(global_items):
+        raise ValueError("rung_pass contains target IDs outside the global horizon")
+
+    for key in ("layer_content", "source_id", "provenance", "frontier_before", "frontier_after"):
+        if not _nonempty_text(rung_pass.get(key)):
+            raise ValueError(f"rung_pass.{key} is required")
+    if not _string_list(rung_pass.get("source_refs")):
+        raise ValueError("rung_pass.source_refs must be non-empty")
+    rung_evidence_ok, rung_evidence_reason = verify_evidence_refs(
+        rung_pass.get("evidence_refs"), evidence_dir
+    )
+    if not rung_evidence_ok:
+        raise ValueError(f"rung_pass evidence is invalid: {rung_evidence_reason}")
+
+    frontier = ladder.get("current_rung_id")
+    if rung_pass.get("frontier_before") != frontier:
+        raise ValueError("rung_pass frontier_before does not match the current ladder frontier")
+
+    rung_id = rung_pass.get("rung_id")
+    rung_ordinal = rung_pass.get("rung_ordinal")
+    if not _nonempty_text(rung_id) or not isinstance(rung_ordinal, int) or isinstance(rung_ordinal, bool):
+        raise ValueError("rung_pass rung identity and ordinal are required")
+
+    axis_additions = rung_pass.get("axis_additions", {})
+    relations_added = rung_pass.get("relations_added", [])
+    if not isinstance(axis_additions, dict) or not isinstance(relations_added, list):
+        raise ValueError("rung_pass axis_additions and relations_added have invalid shapes")
+
+    if action == "APPEND_NEXT_RUNG":
+        expected_ordinal = ladder["known_rung_count"] + 1
+        expected_id = f"JACOB-{expected_ordinal:04d}"
+        if direction != "ASCENDING":
+            raise ValueError("A new rung can only be appended in ASCENDING direction")
+        if rung_ordinal != expected_ordinal or rung_id != expected_id:
+            raise ValueError(f"Only the immediate next rung may be appended: expected {expected_id}")
+        if rung_pass.get("frontier_after") != rung_id:
+            raise ValueError("An appended rung must become the new frontier")
+        proposed_ladder = append_rung(
+            ladder,
+            rung_id=rung_id,
+            label=rung_pass.get("label") or rung_pass["layer_content"],
+            source_id=rung_pass["source_id"],
+            content=rung_pass["layer_content"],
+            provenance=rung_pass["provenance"],
+        )
+        if axis_additions or relations_added:
+            proposed_ladder = enrich_rung(
+                proposed_ladder,
+                rung_id=rung_id,
+                content="Initial axis/relationship additions for the newly discovered rung.",
+                provenance=rung_pass["provenance"],
+                pass_type="INITIAL_RUNG_RELATIONS",
+                direction="ASCENDING",
+                axis_additions=axis_additions,
+                relations=relations_added,
+            )
+    else:
+        existing = next(
+            (item for item in ladder["rungs"] if item.get("rung_id") == rung_id),
+            None,
+        )
+        if existing is None or existing.get("ordinal") != rung_ordinal:
+            raise ValueError("REVISIT_EXISTING_RUNG must identify an existing rung and its ordinal")
+        frontier_ordinal = ladder["rungs"][-1]["ordinal"]
+        if direction == "DESCENDING" and rung_ordinal >= frontier_ordinal:
+            raise ValueError("DESCENDING revisit must move to a lower existing rung")
+        if direction == "ASCENDING" and rung_ordinal != frontier_ordinal:
+            raise ValueError("ASCENDING revisit must remain on the current highest rung")
+        if rung_pass.get("frontier_after") != frontier:
+            raise ValueError("A revisit cannot move the highest reached frontier")
+        proposed_ladder = enrich_rung(
+            ladder,
+            rung_id=rung_id,
+            content=rung_pass["layer_content"],
+            provenance=rung_pass["provenance"],
+            pass_type="REVISIT",
+            direction=direction,
+            axis_additions=axis_additions,
+            relations=relations_added,
+        )
+
+    ladder_findings = validate_ladder(proposed_ladder)
+    if ladder_findings:
+        raise ValueError(f"Proposed ladder state is invalid: {ladder_findings}")
+
+    selected_items = [global_items[target_id] for target_id in target_ids]
+    target_results = cycle_input.get("target_results")
+    result_ids = [
+        item.get("target_id") for item in target_results
+        if isinstance(item, dict)
+    ] if isinstance(target_results, list) else []
+    if (
+        not isinstance(target_results, list)
+        or len(result_ids) != len(target_results)
+        or len(result_ids) != len(set(result_ids))
+        or set(result_ids) != set(target_ids)
+    ):
+        raise ValueError("target_results must cover exactly the rung_pass target_ids")
+
+    local_queue = dict(queue)
+    local_queue["items"] = selected_items
+    local_queue["manifest"] = build_category_manifest(selected_items)
+    local_queue["completed_target_count"] = sum(
+        1 for item in selected_items if item.get("cycle_executed") is True
+    )
+    local_queue["cycle_executed"] = False
+
+    local_result = apply_horizon_cycle(
+        local_queue,
+        cycle_input,
+        evidence_dir,
+        prior_cycles=prior_cycles,
+    )
+    cycle_record = dict(local_result["cycle_record"])
+    step_completed = cycle_record.get("cycle_executed") is True
+
+    if step_completed:
+        updated_ladder = proposed_ladder
+        local_by_id = {
+            item["target_id"]: item
+            for item in local_result["updated_queue"]["items"]
+        }
+        updated_items = [
+            local_by_id.get(item.get("target_id"), item)
+            if item.get("target_id") in target_ids else item
+            for item in queue_items
+        ]
+    else:
+        updated_ladder = ladder
+        updated_items = queue_items
+
+    updated_queue = dict(queue)
+    updated_queue["items"] = updated_items
+    updated_queue["completed_target_count"] = sum(
+        1 for item in updated_items if item.get("cycle_executed") is True
+    )
+    global_validation = validate_horizon_completion(updated_queue, evidence_dir)
+    updated_queue["cycle_executed"] = global_validation.get("cycle_executed") is True
+    updated_queue["cycle_status"] = global_validation.get("status", "HORIZON_INCOMPLETE")
+
+    rung_state_before_sha256 = hashlib.sha256(_canonical_json(ladder)).hexdigest()
+    rung_state_after_sha256 = hashlib.sha256(_canonical_json(updated_ladder)).hexdigest()
+    target_state_projection = [
+        {
+            "target_id": item.get("target_id"),
+            "cycle_executed": item.get("cycle_executed") is True,
+            "status": item.get("status"),
+        }
+        for item in updated_items
+    ]
+    successor_state_sha256 = hashlib.sha256(
+        _canonical_json({
+            "ladder_state_sha256": rung_state_after_sha256,
+            "global_target_states": target_state_projection,
+        })
+    ).hexdigest()
+
+    cycle_record.update({
+        "scope_type": "LADDER_STEP",
+        "status": "LADDER_STEP_CC_RO_COMPLETED" if step_completed else "HORIZON_INCOMPLETE",
+        "cycle_executed": step_completed,
+        "rung_pass": rung_pass,
+        "rung_state_before_sha256": rung_state_before_sha256,
+        "rung_state_after_sha256": rung_state_after_sha256,
+        "rung_state_snapshot": updated_ladder,
+        "horizon_target_count": len(queue_items),
+        "horizon_completed_target_count": updated_queue["completed_target_count"],
+        "global_horizon_status": global_validation.get("status"),
+        "global_horizon_cycle_executed": global_validation.get("cycle_executed") is True,
+        "horizon_progress": {
+            "target_count": len(queue_items),
+            "completed_target_count": updated_queue["completed_target_count"],
+            "status": global_validation.get("status"),
+        },
+        "successor_state_sha256": successor_state_sha256,
+    })
+    return {
+        "cycle_record": cycle_record,
+        "updated_queue": updated_queue,
+        "updated_ladder": updated_ladder,
+        "horizon_validation": global_validation,
     }
 
 

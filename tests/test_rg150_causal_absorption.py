@@ -35,7 +35,7 @@ class RG150CausalAbsorptionTests(unittest.TestCase):
         self.assertIn("Causa", self.application)
         self.assertIn("Executor/administrador", self.application)
         self.assertIn("não existe um par divino universal fixo", self.application)
-        self.assertIn("não invalida a formulação anterior", self.application)
+        self.assertIn("sem invalidar a formulação anterior", self.application)
         self.assertIn("Não se cria uma RG concorrente", self.application)
 
     def test_four_noncommutative_operations_and_recursive_return_are_recorded(self):

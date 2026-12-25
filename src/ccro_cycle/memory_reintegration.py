@@ -1,4 +1,4 @@
-"Auditable contract for responsible memory and forgetting reintegration.
+"""Auditable contract for responsible memory and forgetting reintegration.
 
 This module validates caller-supplied records. It does not search conversation
 history, files, repositories, or external memory and never invents recovered

@@ -7,6 +7,7 @@ from typing import Any
 SCHEMA_VERSION = "1.0.0"
 AXES = ("height", "length", "depth")
 ORIENTATION = "INVERTED_PYRAMID_NARROW_ORIGIN_WIDENS_UPWARD"
+REVISIT_DIRECTIONS = {"ASCENDING", "DESCENDING", "REVISIT_WITHOUT_REVERSING_PROGRESSION"}
 
 def _stamp() -> str:
     return datetime.now(timezone.utc).isoformat()
@@ -124,6 +125,9 @@ def enrich_rung(ladder: dict[str, Any], *, rung_id: str, content: str,
     _require_text(rung_id, "rung_id")
     _require_text(content, "content")
     _require_text(provenance, "provenance")
+    _require_text(direction, "direction")
+    if direction not in REVISIT_DIRECTIONS:
+        raise ValueError(f"Unknown traversal direction: {direction}")
     rung = next((r for r in result["rungs"] if r["rung_id"] == rung_id), None)
     if rung is None:
         raise KeyError(f"Unknown rung: {rung_id}")

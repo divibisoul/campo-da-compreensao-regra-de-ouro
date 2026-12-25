@@ -544,3 +544,75 @@ O próximo fruto não deve duplicar essa arquitetura. Deve completar sua camada 
 8. devolver a aprendizagem ao Campo e à RO sem apagar a genealogia.
 
 Esta é uma extensão candidata do processo já proposto, não uma nova arquitetura autônoma.
+
+
+## 16. Correção aditiva — o motor de horizonte já fornece parte do retorno relacional
+
+A inspeção posterior do código de main revelou que a ausência identificada em F-ID-011 é mais específica do que a primeira formulação indicava.
+
+O módulo src/ccro_cycle/horizon.py já contém um contrato de retorno e atualização do horizonte:
+- revisão obrigatória do CC;
+- metabolização obrigatória da RO;
+- retorno recíproco;
+- preservação do horizonte anterior;
+- registro do que permanece, muda, expande e continua indeterminado;
+- revisão dos alvos relacionados;
+- revisão temporal de passado, presente e futuro;
+- releveling tridimensional;
+- evidência integrada e evidência separada para CC e RO.
+
+O validador exige que os quatro campos de delta sejam preenchidos, que o alvo apareça em related_targets_reviewed, que as três perspectivas temporais sejam REVIEWED e que os três eixos de releveling sejam REVIEWED. A conclusão global exige que todos os alvos passem pelo portão CC–RO, que o retorno esteja COMPLETED e que as relações não apontem para alvos desconhecidos.
+
+O módulo reutiliza engine_v2.verify_evidence_refs, que verifica:
+- referência como caminho relativo seguro;
+- permanência do arquivo dentro do diretório de evidências;
+- existência do arquivo;
+- correspondência do SHA-256.
+
+**Correção de F-ID-011:** não falta um mecanismo de retorno nem um registro de delta. O que falta é um objeto/campo explícito para classificar o fruto relacional e descrever seus efeitos nos participantes, na relação e no meio. O objeto horizon_update já é o substrato existente e deve ser reutilizado antes de qualquer novo esquema.
+
+**Correção relacionada a F-TECH-001:** o verificador de evidências por SHA-256 já existe e é usado por horizon.py. A integração do validador da esfera deve reutilizar esse verificador, não criar um segundo mecanismo de evidência.
+
+### 16.1 Evidência de teste do código existente
+
+No commit main 7c28f70f889a8395facfb4969df7245d6ca6b73c, o workflow GitHub Actions run 51229245550 concluiu com sucesso:
+- 18 testes unitários aprovados;
+- os seis testes de tests/test_horizon.py aparecem individualmente como OK;
+- o passo de inicialização da fila integrada do horizonte foi concluído;
+- a fila registrada contém 364 alvos em 39 categorias;
+- semantic_execution=false;
+- completed_target_count=0;
+- todos os 364 alvos permanecem PENDING_CC_RO_INTEGRATED_REVIEW.
+
+O workflow comprova testes do contrato e criação da fila. Não comprova que os 364 alvos foram semanticamente examinados nem que o ciclo global foi concluído.
+
+O código atual de main não é byte a byte idêntico ao arquivo horizon.py observado em um commit de teste anterior. Por isso, a evidência citada acima é vinculada especificamente ao commit main e ao workflow indicado, não generalizada para outros SHAs.
+
+### 16.2 Divergência de nomes dos eixos
+
+A imagem do Mapa Cósmico nomeia:
+- altura/origem;
+- comprimento/relações;
+- profundidade/camadas.
+
+O contrato de horizon.py nomeia:
+- breadth;
+- height_and_responsibility;
+- depth_of_understanding.
+
+Não existe crosswalk canônico recuperado que demonstre que breadth equivale a comprimento/relações ou que height_and_responsibility equivale a altura/origem. Preservar as duas taxonomias até recuperar sua genealogia; não normalizar por tradução intuitiva.
+
+O código também valida três revisões temporais e três campos de releveling de forma separada. Ele não exige uma matriz explícita de 27 posições. A matriz 3×3×3 permanece uma camada distinta que precisa de contrato próprio ou de ligação comprovada com o horizonte.
+
+### 16.3 Nova decisão de arquitetura
+
+O próximo incremento deve:
+1. reutilizar horizon_update e seu validador;
+2. acrescentar, após versionamento, um registro de fruto dentro do contrato de retorno, não um novo motor;
+3. vincular o fruto às evidências verificadas por engine_v2.verify_evidence_refs;
+4. declarar efeitos nos participantes, na relação e no meio;
+5. distinguir fruto observado, hipótese, validado, misto, adverso, neutro e indeterminado;
+6. manter os critérios de retorno, releveling, revisão temporal e conclusão global;
+7. resolver a nomenclatura dos eixos antes de mapear para as 27 posições.
+
+A formulação anterior “fruto sem registro tipado” permanece correta. A formulação “sem mecanismo de retorno” seria incorreta: o mecanismo já existe no horizonte.

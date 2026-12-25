@@ -249,7 +249,17 @@ class SemanticCycleTests(unittest.TestCase):
         self.assertFalse(result["cycle_record"]["cycle_executed"])
         self.assertTrue(any("PREDECESSOR" in item for item in result["cycle_record"]["findings"]))
 
+        cycle_input["cycle_number"] = 150
+        cycle_input["cycle_id"] = "CCRO-150-C150"
+        cycle_input["previous_cycle_id"] = "CCRO-150-C149"
+        result = apply_horizon_cycle(queue, cycle_input, self.evidence, prior_cycles=[
+            {"series_id": "CCRO-150", "cycle_number": 149, "cycle_id": "CCRO-150-C149", "cycle_executed": True}
+        ])
+        self.assertTrue(result["cycle_record"]["cycle_executed"])
+
         cycle_input["cycle_number"] = 151
+        cycle_input["cycle_id"] = "CCRO-150-C151"
+        cycle_input["previous_cycle_id"] = "CCRO-150-C150"
         result = apply_horizon_cycle(queue, cycle_input, self.evidence, prior_cycles=[
             {"series_id": "CCRO-150", "cycle_number": 150, "cycle_id": "CCRO-150-C150", "cycle_executed": True}
         ])
@@ -276,6 +286,38 @@ class SemanticCycleTests(unittest.TestCase):
         self.assertTrue(Path(saved["ledger_path"]).is_file())
         with self.assertRaises(FileExistsError):
             persist_horizon_cycle(result["cycle_record"], output_dir)
+
+        second = dict(result["cycle_record"])
+        second.update({
+            "cycle_number": 2,
+            "cycle_id": "CCRO-150-C002",
+            "previous_cycle_id": "CCRO-150-C001",
+        })
+        persist_horizon_cycle(second, output_dir)
+
+        gap = dict(result["cycle_record"])
+        gap.update({
+            "cycle_number": 4,
+            "cycle_id": "CCRO-150-C004",
+            "previous_cycle_id": "CCRO-150-C002",
+        })
+        with self.assertRaises(ValueError):
+            persist_horizon_cycle(gap, output_dir)
+
+        ledger = Path(saved["ledger_path"])
+        events = ledger.read_text(encoding="utf-8").splitlines()
+        corrupted = __import__("json").loads(events[0])
+        corrupted["cycle_sha256"] = "0" * 64
+        events[0] = __import__("json").dumps(corrupted, ensure_ascii=False, sort_keys=True)
+        ledger.write_text("\\n".join(events) + "\\n", encoding="utf-8")
+        third = dict(result["cycle_record"])
+        third.update({
+            "cycle_number": 3,
+            "cycle_id": "CCRO-150-C003",
+            "previous_cycle_id": "CCRO-150-C002",
+        })
+        with self.assertRaises(ValueError):
+            persist_horizon_cycle(third, output_dir)
 
 
 if __name__ == "__main__":

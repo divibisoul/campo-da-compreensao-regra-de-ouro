@@ -65,3 +65,10 @@ A série só poderá avançar quando os 364 alvos tiverem resultados reais, a f�
 ## Limites
 
 CI verde e 47 testes aprovados demonstram que o código e o pipeline passaram nos testes existentes. Não demonstram que 364 alvos foram semanticamente compreendidos. Este relatório separa a validação de engenharia da execução semântica do CC–RO.
+
+
+## Revisão retrospectiva da tentativa 001
+
+Após a preservação do artefato, o código do validador foi refinado para tratar `TARGET_RESULT_MISSING` como causa primária e não repetir os bloqueios derivados de evidência, retorno e releveling para o mesmo alvo. O artefato original da tentativa 001 permanece imutável: seus 7.282 findings são a contabilidade histórica daquela versão do validador. A correção será demonstrada por uma nova tentativa e por testes, não por reescrita do registro anterior.
+
+Também foi ampliado o contrato para registrar a assimilação das entradas recebidas no próprio ciclo (além da assimilação por alvo). A tentativa 002 separa a assimilação comprovável dos dois materiais recebidos da execução semântica ainda pendente dos 364 alvos.

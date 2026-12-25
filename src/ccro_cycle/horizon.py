@@ -103,7 +103,10 @@ def build_horizon_queue(
         "cycle_status": "QUEUE_CREATED_NOT_SEMANTICALLY_EXECUTED",
         "operating_contract": {
             "campo_da_compreensao": "investigate_identity_source_context_causes_relations_and_gaps",
-            "regra_de_ouro": "metabolize_errors_conflicts_bugs_successes_and_discoveries",
+            "regra_de_ouro": "universally_absorb_all_input_classes_and_metabolize_findings_without_hierarchizing_perspectives",
+            "universal_assimilation": "errors_failures_successes_neutral_information_new_perspectives_relations_and_discoveries_are_all_evolutionary_inputs",
+            "reciprocal_operations": ["CCxRO", "ROxCC", "CCxCC", "ROxRO"],
+            "recursive_self_application": ["formula", "CC", "RO", "executor", "evidence_validator", "horizon", "series"],
             "reciprocal_return": "reopen_the_whole_horizon_with_updated_understanding",
             "relationship": "ANALYTICAL_DISTINCTION_WITH_OPERATIONAL_INSEPARABILITY",
             "each_rung_relevels_the_whole_system": True,

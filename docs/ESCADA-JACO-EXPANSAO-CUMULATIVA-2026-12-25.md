@@ -145,3 +145,94 @@ Portanto, o alvo possui um registro de aplicação local, mas a promoção desse
 - Ciclos globais concluídos: 0 confirmados.
 
 A especificação não substitui nem apaga o histórico anterior; acrescenta uma nova camada interpretativa e operacional.
+
+
+## 12. Adendo — revelação progressiva, catalisador e expansão sem inversão
+
+**Proveniência:** nova orientação do usuário, recebida após a especificação inicial. Esta seção amplia a interpretação anterior; não substitui as seções 1–11 nem apaga qualquer camada.
+
+### 12.1 O ponto de revelação e a formação da escada
+
+A imagem do poema que começa a partir de um ponto na folha, em vez de começar pela primeira linha, acrescenta uma distinção entre **origem mínima**, **conteúdo latente** e **forma progressivamente revelada**. O ponto inicial não contém uma lista pronta de degraus; ele é a origem a partir da qual a estrutura vai sendo descoberta.
+
+Para a Escada de Jacó, o único primeiro degrau atualmente autorizado continua sendo o óvulo fecundado. A escada não deve ser pré-desenhada nem preenchida com degraus presumidos. Ela se forma diante da investigação, um degrau ascendente de cada vez, com base em descoberta ou fonte.
+
+### 12.2 A pirâmide invertida não pode ser girada
+
+A base é estreita e corresponde ao primeiro degrau. A expansão ocorre para cima: cada degrau novo acrescenta altura e pode ampliar comprimento e profundidade. A orientação é invariável. Revisitar um degrau anterior não o transforma no degrau atual, não reduz a fronteira alcançada e não inverte a ordem de desenvolvimento.
+
+A progressão estrutural é exclusivamente ascendente. O percurso de revisão pode ser ascendente ou descendente:
+- passagem ascendente: acrescenta uma nova camada ao degrau atual ou cria somente o próximo degrau, se houver sustentação;
+- passagem descendente: retorna a um degrau já conhecido e acrescenta nele uma nova camada, preservando todas as camadas anteriores e a fronteira mais alta alcançada.
+
+Portanto, “descer” descreve o caminho de revisitação, não uma regressão do desenvolvimento.
+
+### 12.3 Não executar uma varredura 360° em cada degrau
+
+A existência de dimensões temporais, espaciais e processuais no horizonte global não significa que cada degrau deva receber uma varredura integral de todas elas em toda passagem. O escopo operacional é **um degrau por vez**. Em cada passagem, registrar as dimensões e relações que a nova entrada realmente ilumina; não forçar uma cobertura 3×3×3 nem reexecutar o horizonte inteiro sem uma dependência ou descoberta que justifique isso.
+
+As 14 dimensões de auditoria, os 27 posicionamentos e os 30 modos continuam pertencendo ao organismo CC–RO. Sua existência permanece preservada. A correção é sobre o escopo e a ordem de aplicação: o mapa global orienta a investigação, mas a passagem local trabalha o degrau em foco e propaga a nova camada apenas às relações afetadas.
+
+### 12.4 A própria definição de 3D também evolui
+
+Altura, comprimento e profundidade permanecem os três eixos. As descrições registradas na seção 3 são uma camada inicial de interpretação, não definições finais ou imutáveis. Cada eixo pode receber novas definições, relações e níveis de precisão. As definições da própria geometria 3D são mantidas em histórico cumulativo, assim como as definições de cada degrau.
+
+Uma passagem pode ampliar somente profundidade, por exemplo, sem ser obrigada a modificar simultaneamente altura e comprimento. Isso não reduz a natureza tridimensional do modelo: registra o delta efetivamente revelado naquela passagem. A expansão de um eixo não apaga os outros nem os declara concluídos.
+
+### 12.5 O exemplo do nome como analogia de revelação
+
+A sequência de fragmentos do nome ilustra a revelação progressiva de uma identidade: uma forma parcial pode ganhar novas partes até que uma formulação mais ampla se torne visível. As formas abreviadas ou truncadas também podem representar perspectivas parciais durante o retorno. Não são identidades substitutas, não apagam a forma integral e não constituem degraus literais da escada.
+
+Aplicado ao CC–RO: cada camada acrescentada amplia a expressão do Campo, da Regra e da relação entre ambos. A camada anterior continua consultável como origem e histórico; a compreensão atual resulta da acumulação, não de uma substituição.
+
+### 12.6 O grafite e o catalisador
+
+A metáfora do lápis acrescenta a hipótese de que um conteúdo pode estar presente sem estar ainda legível, e que uma condição catalítica permite sua revelação. O catalisador não deve ser declarado como descoberto apenas pela metáfora. Permanecem separados:
+1. conteúdo latente ou ainda não reconhecido;
+2. estímulo/condição que desencadeia a revelação;
+3. mecanismo pelo qual o conteúdo se torna legível;
+4. observação ou evidência de que algo novo foi revelado;
+5. interpretação posterior e explicações alternativas.
+
+A relação CC–RO, o acolhimento universal, a atenção ao contexto e a operação integral da fórmula são candidatos a condições catalíticas. Essa relação é hipótese de trabalho e precisa ser examinada em passagens concretas, sem atribuir ao catalisador a criação retroativa da origem.
+
+### 12.7 Aplicação simultânea ao CC, à RO e à relação
+
+Em cada passagem, o registro distingue analiticamente:
+- o que o Campo da Compreensão reconheceu ou tornou visível;
+- o que a Regra de Ouro acolheu, assimilou e transformou;
+- o que emergiu da relação CC–RO;
+- o que mudou na definição do degrau;
+- o que mudou na definição dos eixos 3D;
+- quais regras e relações foram realmente afetadas.
+
+Essa distinção não separa ontologicamente CC e RO. Ela permite verificar a manifestação sem confundir os resultados de cada função.
+
+A fórmula histórica permanece integral em cada alvo efetivamente trabalhado: R(n+1)=F(T(I(A(O,C),C),C),C). As constantes C1 e C2, os estágios A/I/T/F e as quatro operações recursivas continuam obrigatórios. O que não se exige é repetir uma varredura global em todos os degraus a cada passagem.
+
+### 12.8 Critério de registro por passagem
+
+Cada passagem deve acrescentar, sem apagar:
+- identificador do degrau;
+- sentido do percurso (ascendente ou descendente);
+- camada sequencial adicionada;
+- entrada acolhida e sua classe;
+- proveniência e evidências;
+- delta em altura, comprimento e/ou profundidade;
+- alteração na definição da própria 3D, se houver;
+- relações e regras afetadas;
+- hipótese de catalisador e estado de validação;
+- o que permaneceu indeterminado;
+- fronteira evolutiva antes e depois da passagem.
+
+A fronteira evolutiva só avança quando o próximo degrau é criado com sustentação. Uma revisitação descendente nunca a reduz. Nenhuma camada pode ser apagada, condensada como se nunca tivesse existido ou promovida de hipótese a fato sem evidência.
+
+### 12.9 Correção de escopo para a série de 150 ciclos
+
+Os 150 ciclos são transições semânticas rastreáveis, não 150 varreduras 360° completas nem 150 degraus presumidos. Cada ciclo deve produzir um delta real em um degrau, em uma revisitação ou em uma relação justificada. Se uma passagem não acrescentar compreensão, conexão, evidência ou transformação, ela permanece tentativa sem consumir um ciclo concluído.
+
+A aplicação da Regra de Ouro é integral ao alvo da passagem. A abrangência do acolhimento é universal; a abrangência da varredura não é indiscriminada. Acolher tudo não significa processar todos os degraus em toda passagem: significa não excluir nenhuma entrada, preservando-a e roteando-a para o degrau e as relações pertinentes.
+
+### 12.10 Autoauditoria e estado preservado
+
+O arquivo de trace da tentativa RG-150 mantém a contradição já identificada: há um registro local do alvo marcado como concluído, mas o pré-voo canônico está bloqueado, o horizonte global está incompleto e cycle_executed=false. Até reconciliação, a classificação continua: **registro local presente; conclusão global não demonstrada; ciclos globais completos confirmados: zero**. Este adendo não altera esse histórico.

@@ -108,9 +108,12 @@ def build_horizon_queue(
             "universal_assimilation": "errors_failures_successes_neutral_information_new_perspectives_relations_and_discoveries_are_all_evolutionary_inputs",
             "reciprocal_operations": ["CCxRO", "ROxCC", "CCxCC", "ROxRO"],
             "recursive_self_application": ["formula", "CC", "RO", "executor", "evidence_validator", "horizon", "series"],
-            "reciprocal_return": "reopen_the_whole_horizon_with_updated_understanding",
+            "reciprocal_return": "append_new_understanding_to_the_affected_rung_and_relations_without_reexecuting_every_global_target",
             "relationship": "ANALYTICAL_DISTINCTION_WITH_OPERATIONAL_INSEPARABILITY",
-            "each_rung_relevels_the_whole_system": True,
+            "progression": "ASCEND_ONE_RUNG_AT_A_TIME_IN_AN_INVERTED_PYRAMID",
+            "each_rung_relevels_the_whole_system": False,
+            "each_rung_updates_only_relevant_relations": True,
+            "global_horizon_accumulates_step_results": True,
         },
         "manifest": manifest,
         "items": items,
@@ -154,13 +157,34 @@ def validate_target_completion(
     if not isinstance(related, list) or item_record.get("target_id") not in related:
         findings.append("RECIPROCAL_SCOPE_REVIEW_MISSING")
     time_review = horizon_update.get("time_review", {})
-    for key in ("past", "present", "future"):
-        if time_review.get(key) != "REVIEWED":
-            findings.append(f"TIME_REVIEW_INCOMPLETE:{key}")
-    axes = horizon_update.get("releveling_3d", {})
-    for key in ("breadth", "height_and_responsibility", "depth_of_understanding"):
-        if axes.get(key) != "REVIEWED":
-            findings.append(f"THREE_D_RELEVELING_INCOMPLETE:{key}")
+    if item_record.get("shared_scope") == "LADDER_STEP":
+        review_scope = horizon_update.get("review_scope", {})
+        temporal_axes = review_scope.get("temporal_axes", []) if isinstance(review_scope, dict) else None
+        spatial_axes = review_scope.get("spatial_axes", []) if isinstance(review_scope, dict) else None
+        if not _string_list(temporal_axes, allow_empty=True) or not set(temporal_axes).issubset({"past", "present", "future"}):
+            findings.append("LADDER_STEP_TEMPORAL_SCOPE_INVALID")
+            temporal_axes = []
+        if not _string_list(spatial_axes, allow_empty=True) or not set(spatial_axes).issubset({"height", "length", "depth"}):
+            findings.append("LADDER_STEP_SPATIAL_SCOPE_INVALID")
+            spatial_axes = []
+        for key in temporal_axes:
+            if time_review.get(key) != "REVIEWED":
+                findings.append(f"TIME_REVIEW_INCOMPLETE:{key}")
+        ladder_3d = horizon_update.get("ladder_3d", {})
+        if not isinstance(ladder_3d, dict):
+            findings.append("LADDER_STEP_3D_SCOPE_MISSING")
+        else:
+            for key in spatial_axes:
+                if ladder_3d.get(key) != "REVIEWED":
+                    findings.append(f"LADDER_STEP_3D_AXIS_NOT_REVIEWED:{key}")
+    else:
+        for key in ("past", "present", "future"):
+            if time_review.get(key) != "REVIEWED":
+                findings.append(f"TIME_REVIEW_INCOMPLETE:{key}")
+        axes = horizon_update.get("releveling_3d", {})
+        for key in ("breadth", "height_and_responsibility", "depth_of_understanding"):
+            if axes.get(key) != "REVIEWED":
+                findings.append(f"THREE_D_RELEVELING_INCOMPLETE:{key}")
 
     passed = not findings
     return {

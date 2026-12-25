@@ -1,7 +1,7 @@
 # Manifestação de uma regra como capacidade — CC–RO
 
 **Data de origem:** 2026-12-25  
-**Estado inicial:** PROJETADO; implementação criada nesta branch, aguardando execução de CI e verificação independente.  
+**Estado após implementação:** VERIFICADA como módulo isolado nesta branch; integração em runtime ainda NÃO DEMONSTRADA.  
 **Proveniência:** orientação do usuário nesta conversa. Esta camada não renumera nem substitui regras canônicas existentes.
 
 ## Princípio
@@ -15,7 +15,7 @@ A metáfora operacional é: a regra é luz formulada; o mecanismo é a manifesta
 | Estado | Critério mínimo | O que não autoriza afirmar |
 |---|---|---|
 | FORMULADA | Há uma declaração identificável da regra. | Que foi compreendida, implementada ou manifestada. |
-| COMPREENDIDA | Seu sentido, finalidade, limites e relações foram explicitados. | Que existe mecanismo executável. |
+| COMPREENDIDA | Significado, limites e relações foram explicitados. | Que existe mecanismo executável. |
 | PROJETADA | Há mecanismo especificado: gatilho, operação e saída observável. | Que o mecanismo existe ou funciona. |
 | MANIFESTADA | Há artefato identificável, comportamento observado e referência de evidência. | Que passou nos testes ou está operante em runtime. |
 | VERIFICADA | Testes passaram e existe evidência rastreável dos resultados. | Que foi integrada ao runtime ou adotada em campo. |
@@ -28,11 +28,12 @@ A capacidade só pode ser reivindicada como capacidade verificada nos estados VE
 O módulo `src/ccro_cycle/manifestation.py` implementa:
 
 1. **Registro de identidade:** vincula capacidade, regra, finalidade e proveniência.
-2. **Acolhimento integral:** recebe erro, falha, êxito, informação neutra, descoberta, nova perspectiva, relação, pergunta, contexto, experiência e entrada ainda não classificada.
-3. **Separação epistêmica:** aceitar uma entrada não a declara verdadeira nem autoriza sua execução.
-4. **Progressão por evidência:** avalia mecanismo, artefato, comportamento observado, evidência, testes e observação de runtime.
-5. **Histórico append-only:** cada nova manifestação é acrescentada sem apagar passagens anteriores.
-6. **Auditoria de lacunas:** retorna o estado mais forte sustentado e os requisitos que faltam.
+2. **Compreensão distinta:** exige significado, limites e relações; não é confundida com formulação nem com projeto.
+3. **Acolhimento integral:** recebe erro, falha, êxito, informação neutra, descoberta, nova perspectiva, relação, pergunta, contexto, experiência e entrada ainda não classificada.
+4. **Separação epistêmica:** aceitar uma entrada não a declara verdadeira nem autoriza sua execução.
+5. **Progressão por evidência:** avalia mecanismo, artefato, comportamento observado, evidência, testes e observação de runtime.
+6. **Histórico append-only:** cada nova manifestação é acrescentada sem apagar passagens anteriores.
+7. **Auditoria de lacunas:** retorna o estado mais forte sustentado e os requisitos que faltam.
 
 ## Aplicação recursiva
 
@@ -66,7 +67,9 @@ Assim, o mecanismo não se declara capaz por autodeclaração. Seu validador tam
 ## Estado de implementação
 
 - Código: criado em `src/ccro_cycle/manifestation.py`.
-- Testes: especificados em `tests/test_manifestation_capability.py`.
-- CI desta alteração: aguardando resultado.
+- Testes: 8 testes focados em `tests/test_manifestation_capability.py`.
+- CI: execução #349, commit de código/testes `9b7b49507baf266304316b4a7f974a90d93d3695`; 86 testes totais aprovados (`Ran 86 tests in 0.439s`, `OK`); job `test-engine` com conclusão `success`.
+- Evidência: https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51798637277
+- Estado demonstrado: módulo isolado VERIFICADO; não há evidência de integração em runtime nem adoção canônica.
 - Integração em runtime: NÃO DEMONSTRADA.
 - Adoção canônica: PENDENTE DE RECONCILIAÇÃO.

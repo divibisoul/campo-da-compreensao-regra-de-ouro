@@ -19,6 +19,7 @@ class SemanticCycleTests(unittest.TestCase):
         self.source.write_text("inspectable source evidence\n", encoding="utf-8")
         self.digest = hashlib.sha256(self.source.read_bytes()).hexdigest()
         self.refs = [{"path": "source.txt", "sha256": self.digest}]
+        self.production_trusted_sources = dict(horizon_module.TRUSTED_CANONICAL_DEFINITION_SHAS)
         self.trusted_sources = {
             key: {"source.txt": self.digest}
             for key in horizon_module.CANONICAL_PREFLIGHT_CHECKS
@@ -258,6 +259,39 @@ class SemanticCycleTests(unittest.TestCase):
             "CONSTANT_APPLICATION_MISSING:T" in item
             for item in result["cycle_record"]["findings"]
         ))
+
+    def test_recovered_27_position_source_hash_matches_trust_registry(self):
+        repo_root = Path(__file__).resolve().parents[1]
+        self.assertIn("TWENTY_SEVEN_POSITION_MAPPING", self.production_trusted_sources)
+        source_map = self.production_trusted_sources["TWENTY_SEVEN_POSITION_MAPPING"]
+        self.assertEqual(len(source_map), 1)
+        for relative_path, expected_sha256 in source_map.items():
+            path = repo_root / relative_path
+            self.assertTrue(path.is_file(), f"Trusted source is missing: {relative_path}")
+            actual_sha256 = hashlib.sha256(path.read_bytes()).hexdigest()
+            self.assertEqual(actual_sha256, expected_sha256)
+
+    def test_partial_canonical_preflight_accepts_27_mapping_but_keeps_other_gaps(self):
+        queue, cycle_input = self.valid_item()
+        production_map = self.production_trusted_sources
+        definition_map = production_map["TWENTY_SEVEN_POSITION_MAPPING"]
+        doc_relative_path = next(iter(definition_map))
+        doc_digest = definition_map[doc_relative_path]
+        destination = self.evidence / doc_relative_path
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        repo_source = Path(__file__).resolve().parents[1] / doc_relative_path
+        destination.write_bytes(repo_source.read_bytes())
+
+        cycle_input["canonical_preflight"]["checks"]["TWENTY_SEVEN_POSITION_MAPPING"]["definition_refs"] = definition_map
+        with patch.dict(horizon_module.TRUSTED_CANONICAL_DEFINITION_SHAS, production_map, clear=True):
+            result = apply_horizon_cycle(queue, cycle_input, self.evidence)
+
+        preflight_findings = result["cycle_record"]["canonical_preflight_findings"]
+        self.assertFalse(any("TWENTY_SEVEN_POSITION_MAPPING" in item for item in preflight_findings))
+        self.assertTrue(any("CANONICAL_SOURCE_NOT_TRUSTED:THREE_GATE_CRITERIA" in item for item in preflight_findings))
+        self.assertTrue(any("CANONICAL_SOURCE_NOT_TRUSTED:NINE_SDTAN_PHASES" in item for item in preflight_findings))
+        self.assertEqual(result["cycle_record"]["canonical_preflight_state"], "BLOCKED")
+        self.assertFalse(result["cycle_record"]["cycle_executed"])
 
     def test_production_default_blocks_untrusted_canonical_claims(self):
         queue, cycle_input = self.valid_item()

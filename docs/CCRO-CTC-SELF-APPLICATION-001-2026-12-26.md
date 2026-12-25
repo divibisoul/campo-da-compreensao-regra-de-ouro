@@ -209,3 +209,99 @@ A próxima tarefa técnica deve começar por contrato documental, não por novo 
 **NÃO EXECUTADO:** integração de runtime, testes TST19–TST23, promoção canônica, validação independente, propagação global e operação automática.
 
 O resultado desta passagem não é “CC–RO concluído”. É uma aplicação local que revelou o que já existia, corrigiu interpretações excessivas, encontrou uma colisão estrutural e delimitou o próximo mecanismo a completar. O Campo e a Regra foram examinados; a relação produziu um fruto documental; e o próprio fruto foi submetido a limites e proveniência.
+
+
+## 9. Reauditoria do fruto à luz do motor de horizonte já existente
+
+A inspeção de código posterior à primeira versão deste documento encontrou um mecanismo existente que precisa ser reutilizado.
+
+### 9.1 Contrato existente em horizon.py
+
+O módulo src/ccro_cycle/horizon.py cria uma fila por alvo dentro de um horizonte compartilhado. Criar a fila não é execução semântica. Cada alvo exige:
+- investigação CC;
+- metabolização RO;
+- retorno recíproco;
+- evidência verificável;
+- preservação do horizonte anterior;
+- registro do que permanece, muda, expande e continua indeterminado;
+- revisão dos alvos relacionados;
+- revisão de passado, presente e futuro;
+- releveling tridimensional.
+
+O validador exige os quatro campos de delta, o próprio alvo na lista related_targets_reviewed, três estados temporais REVIEWED e três estados de releveling REVIEWED. O validador global exige que todos os alvos passem pelo contrato, que o retorno esteja COMPLETED e que as relações não apontem para alvos desconhecidos.
+
+### 9.2 Verificação de evidências existente
+
+horizon.py reutiliza engine_v2.verify_evidence_refs. Esse verificador não aceita apenas rótulos ou nomes: exige lista não vazia, caminho relativo seguro, arquivo existente dentro de evidence_dir e SHA-256 correspondente.
+
+**Decisão:** reutilizar esse verificador no validador da esfera e em qualquer novo contrato de fruto. Não criar um segundo verificador de evidência.
+
+### 9.3 O que já está coberto e o que falta
+
+| Elemento do fruto | Cobertura atual |
+|---|---|
+| O que permanece | Campo what_remains em horizon_update |
+| O que muda | Campo what_changes |
+| O que se expande | Campo what_expands |
+| O que continua indeterminado | Campo what_remains_indeterminate |
+| Relações/alvos revisados | related_targets_reviewed |
+| Tempo | past, present e future |
+| Releveling | breadth, height_and_responsibility e depth_of_understanding |
+| Evidência | referências verificadas por caminho seguro e SHA-256 |
+| Efeitos por participante | não há campo explícito recuperado |
+| Efeitos na própria relação | não há campo explícito recuperado |
+| Efeitos no meio compartilhado | não há campo explícito recuperado |
+| Classificação do fruto | não há campo explícito recuperado |
+| Identidade e ciclo de vida do fruto | não há contrato explícito recuperado |
+| Decisão de reinvestimento | parcialmente representada por horizon_update; falta classificar preservar/reutilizar/melhorar/fundir/criar/manter hipótese |
+
+Portanto, o fruto não começa do zero. O contrato atual já captura o delta de compreensão e a revisão do horizonte. A lacuna é tipar o resultado relacional e seus efeitos, aproveitando os campos e as evidências existentes.
+
+### 9.4 Testes e estado do horizonte
+
+Workflow: [CCRO Cycle Engine Tests — run 51229245550](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51229245550)  
+Commit main: 7c28f70f889a8395facfb4969df7245d6ca6b73c  
+Resultado: 18 testes unitários aprovados. Os seis testes de test_horizon.py aparecem como OK nos logs.
+
+O workflow também inicializou a fila integrada:
+- horizonte HORIZON-CCRO-2026-12-22-002;
+- 364 alvos;
+- 39 categorias;
+- semantic_execution=false.
+
+A leitura do arquivo data/horizon-cycle.v2.json confirma:
+- 364/364 alvos em PENDING_CC_RO_INTEGRATED_REVIEW;
+- completed_target_count=0;
+- cycle_executed=false.
+
+Isso comprova a criação e validação estrutural da fila, não a execução semântica dos alvos.
+
+### 9.5 Colisão P16 confirmada no manifesto global
+
+O manifesto de horizonte possui 16 alvos target_type=principle com IDs P1–P16. O inventário da planilha v2 possui P01–P32 como objetos de conhecimento e define P16 como Chuva.
+
+O código build_category_manifest rejeita IDs duplicados globalmente, independentemente do target_type. Portanto, a fusão direta dos dois inventários produziria uma colisão real de identidade para P16. A solução deve ser tipagem/namespace explícita antes da composição, sem renomear silenciosamente os registros históricos.
+
+O manifesto também separa:
+- P1-LAYER-1..5: as cinco camadas;
+- AUDIT-DIMENSION-01..14: dimensões de auditoria;
+- STATE-SLOT-01..08: estados epistemológicos ainda sem definição canônica;
+- CORE: CC e RO.
+
+Isso confirma que as cinco camadas, 16 princípios, 14 dimensões, oito slots de estado e dois núcleos são famílias diferentes. CTC-01..14 permanece provisório e não deve ser fundido com AUDIT-DIMENSION-01..14 ou T01..14 sem reconciliação de fonte.
+
+### 9.6 Eixos tridimensionais ainda não reconciliados
+
+A imagem do Mapa Cósmico usa altura/origem, comprimento/relações e profundidade/camadas. horizon.py usa breadth, height_and_responsibility e depth_of_understanding. O contrato não demonstra que os pares são equivalentes.
+
+Além disso, o código revisa três dimensões temporais e três campos de releveling separadamente; não valida uma matriz de 27 posições. A relação entre 9×1, 27 posições e os eixos operacionais do horizonte continua em aberto.
+
+### 9.7 Correção do registro do fruto desta interação
+
+FRUIT-CANDIDATE-001 permanece um registro documental local, mas deve ser entendido como:
+- um resultado observado desta interação;
+- estruturado inicialmente pelo delta do horizonte e pela revisão recíproca;
+- ainda sem identidade canônica ou ciclo de vida formal de fruto;
+- sem prova de operação global.
+
+A próxima implementação, se aprovada, deve estender o contrato existente de horizon_update e seus testes. Não criar novo módulo, novo motor ou verificador paralelo.

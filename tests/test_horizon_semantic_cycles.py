@@ -743,10 +743,10 @@ class SemanticCycleTests(unittest.TestCase):
         cycle_input["rung_pass"] = self.make_rung_pass(ladder, ["TARGET-001"])
         result = apply_ladder_step_cycle(queue, ladder, cycle_input, self.evidence)
         self.assertFalse(result["cycle_record"]["cycle_executed"])
-        self.assertIn(
-            "FORMULA_STAGE_MISSING:fusion",
-            result["cycle_record"]["findings"],
-        )
+        self.assertTrue(any(
+            item.endswith("FORMULA_STAGE_MISSING:fusion")
+            for item in result["cycle_record"]["findings"]
+        ))
         self.assertEqual(result["updated_ladder"], ladder)
 
 

@@ -279,5 +279,17 @@
     "target_count": 486,
     "category_count": 45,
     "previous_validated_commit": "2788b0ad77683b92dd8d4c34898028f84d3c6ad2"
+  },
+  "latest_observed_ci": {
+    "workflow": "CCRO Cycle Engine Tests",
+    "run_id": 51838246528,
+    "run_number": 360,
+    "conclusion": "success",
+    "validated_commit_sha": "71e1e66b17af69dd9eb306122b720bc5e663fa28",
+    "target_count": 497,
+    "category_count": 46,
+    "tests_passed": 45,
+    "semantic_execution": false,
+    "note": "Última CI observada antes desta atualização de metadados. O novo HEAD gerado por esta atualização precisa de CI própria; esta observação não valida o commit sucessor."
   }
 }

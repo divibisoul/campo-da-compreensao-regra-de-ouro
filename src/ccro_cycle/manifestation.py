@@ -27,6 +27,7 @@ INPUT_CLASSES = (
 )
 
 MECHANISM_FIELDS = ("trigger", "operation", "observable_output")
+COMPREHENSION_FIELDS = ("meaning", "boundaries", "relationships")
 
 
 def _now() -> str:
@@ -45,6 +46,7 @@ def create_capability_record(
     rule_statement: str,
     purpose: str,
     mechanism: dict[str, Any] | None = None,
+    comprehension: dict[str, Any] | None = None,
     artifact_id: str | None = None,
     observed_behavior: str | None = None,
     evidence_refs: list[str] | None = None,
@@ -60,6 +62,7 @@ def create_capability_record(
         "purpose": _require_text(purpose, "purpose"),
         "accepted_input_classes": list(INPUT_CLASSES),
         "acceptance_is_not_truth_or_execution": True,
+        "comprehension": deepcopy(comprehension),
         "mechanism": deepcopy(mechanism),
         "artifact_id": artifact_id,
         "observed_behavior": observed_behavior,
@@ -75,6 +78,7 @@ def create_capability_record(
         }],
         "invariants": [
             "FORMULATION_ALONE_IS_NOT_A_CAPABILITY",
+            "COMPREHENSION_REQUIRES_MEANING_BOUNDARIES_AND_RELATIONSHIPS",
             "A_PROPOSED_MECHANISM_IS_NOT_A_MANIFESTED_MECHANISM",
             "MANIFESTATION_REQUIRES_AN_IDENTIFIABLE_ARTIFACT_AND_OBSERVED_BEHAVIOR",
             "VERIFICATION_REQUIRES_PASSED_TESTS_AND_EVIDENCE",
@@ -128,6 +132,13 @@ def assess_manifestation(record: dict[str, Any]) -> dict[str, Any]:
         for field in MECHANISM_FIELDS
     )
     state = "FORMULADA"
+    comprehension = record.get("comprehension")
+    understood = isinstance(comprehension, dict) and all(
+        isinstance(comprehension.get(field), str) and comprehension[field].strip()
+        for field in COMPREHENSION_FIELDS
+    )
+    if understood:
+        state = "COMPREENDIDA"
     if not has_mechanism:
         if not proposed_event:
             findings.append("MECHANISM_NOT_SPECIFIED")

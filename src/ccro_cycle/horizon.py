@@ -1064,7 +1064,10 @@ def apply_ladder_step_cycle(
     if ladder_findings:
         raise ValueError(f"Proposed ladder state is invalid: {ladder_findings}")
 
-    selected_items = [global_items[target_id] for target_id in target_ids]
+    selected_items = [
+        dict(global_items[target_id], shared_scope="LADDER_STEP")
+        for target_id in target_ids
+    ]
     target_results = cycle_input.get("target_results")
     result_ids = [
         item.get("target_id") for item in target_results
@@ -1078,6 +1081,29 @@ def apply_ladder_step_cycle(
     ):
         raise ValueError("target_results must cover exactly the rung_pass target_ids")
 
+    temporal_axes = rung_pass.get("temporal_axes", [])
+    if (
+        not _string_list(temporal_axes, allow_empty=True)
+        or not set(temporal_axes).issubset({"past", "present", "future"})
+    ):
+        raise ValueError("rung_pass.temporal_axes must contain only past, present and/or future")
+    spatial_axes = list(axis_additions)
+
+    scoped_results = []
+    for target_result in target_results:
+        scoped_result = dict(target_result)
+        horizon_update = dict(scoped_result.get("horizon_update", {}))
+        horizon_update["review_scope"] = {
+            "temporal_axes": list(temporal_axes),
+            "spatial_axes": spatial_axes,
+        }
+        ladder_3d = dict(horizon_update.get("ladder_3d", {}))
+        for axis in spatial_axes:
+            ladder_3d[axis] = "REVIEWED"
+        horizon_update["ladder_3d"] = ladder_3d
+        scoped_result["horizon_update"] = horizon_update
+        scoped_results.append(scoped_result)
+
     local_queue = dict(queue)
     local_queue["items"] = selected_items
     local_queue["manifest"] = build_category_manifest(selected_items)
@@ -1085,10 +1111,12 @@ def apply_ladder_step_cycle(
         1 for item in selected_items if item.get("cycle_executed") is True
     )
     local_queue["cycle_executed"] = False
+    local_cycle_input = dict(cycle_input)
+    local_cycle_input["target_results"] = scoped_results
 
     local_result = apply_horizon_cycle(
         local_queue,
-        cycle_input,
+        local_cycle_input,
         evidence_dir,
         prior_cycles=prior_cycles,
     )
@@ -1097,25 +1125,41 @@ def apply_ladder_step_cycle(
 
     if step_completed:
         updated_ladder = proposed_ladder
-        local_by_id = {
+        local_result_by_id = {
             item["target_id"]: item
-            for item in local_result["updated_queue"]["items"]
+            for item in scoped_results
         }
-        updated_items = [
-            local_by_id.get(item.get("target_id"), item)
-            if item.get("target_id") in target_ids else item
-            for item in queue_items
-        ]
+        updated_items = []
+        for item in queue_items:
+            target_id = item.get("target_id")
+            if target_id not in target_ids:
+                updated_items.append(item)
+                continue
+            global_item = dict(item)
+            history = list(global_item.get("ladder_step_history", []))
+            result_for_target = local_result_by_id[target_id]
+            formula_trace = result_for_target.get("formula_trace", {})
+            history_entry = {
+                "cycle_id": cycle_input.get("cycle_id"),
+                "cycle_number": cycle_input.get("cycle_number"),
+                "rung_id": rung_id,
+                "rung_ordinal": rung_ordinal,
+                "traversal_direction": direction,
+                "status": "LADDER_STEP_CC_RO_COMPLETED",
+                "formula_trace_sha256": hashlib.sha256(_canonical_json(formula_trace)).hexdigest(),
+            }
+            history.append(history_entry)
+            global_item["ladder_step_history"] = history
+            global_item["last_ladder_step"] = history_entry
+            updated_items.append(global_item)
     else:
         updated_ladder = ladder
         updated_items = queue_items
 
     updated_queue = dict(queue)
     updated_queue["items"] = updated_items
-    updated_queue["completed_target_count"] = sum(
-        1 for item in updated_items if item.get("cycle_executed") is True
-    )
     global_validation = validate_horizon_completion(updated_queue, evidence_dir)
+    updated_queue["completed_target_count"] = global_validation.get("completed_target_count", 0)
     updated_queue["cycle_executed"] = global_validation.get("cycle_executed") is True
     updated_queue["cycle_status"] = global_validation.get("status", "HORIZON_INCOMPLETE")
 
@@ -1126,6 +1170,7 @@ def apply_ladder_step_cycle(
             "target_id": item.get("target_id"),
             "cycle_executed": item.get("cycle_executed") is True,
             "status": item.get("status"),
+            "last_ladder_step": item.get("last_ladder_step"),
         }
         for item in updated_items
     ]
@@ -1145,7 +1190,7 @@ def apply_ladder_step_cycle(
         "rung_state_after_sha256": rung_state_after_sha256,
         "rung_state_snapshot": updated_ladder,
         "horizon_target_count": len(queue_items),
-        "horizon_completed_target_count": updated_queue["completed_target_count"],
+        "horizon_completed_target_count": global_validation.get("completed_target_count", 0),
         "global_horizon_status": global_validation.get("status"),
         "global_horizon_cycle_executed": global_validation.get("cycle_executed") is True,
         "horizon_progress": {

@@ -80,3 +80,35 @@
 - [ ] Confirm CI continues to distinguish semantic execution from manifest validation.
 - [ ] Report exact counts, failures, and remaining canonical-source blockers.
 
+
+
+---
+
+### Task 5: Add rung-scoped semantic cycle execution
+
+**Reason:** The original full-horizon-per-cycle contract conflicts with the later explicit inverted-ladder instruction. Preserve the original contract as historical; use rung-scoped cycles for CCRO-150.
+
+**Files:**
+- Modify: src/ccro_cycle/horizon.py
+- Test: tests/test_horizon_semantic_cycles.py
+- Reuse: src/ccro_cycle/rung_ladder.py
+
+**Interfaces:**
+- Add rung_pass to cycle_input with action, rung_id, rung_ordinal, traversal_direction, target_ids, layer_content, provenance, source_refs, axis_additions, relations_added, frontier_before, frontier_after.
+- A cycle is complete when all targets in its rung_pass scope pass the full formula.
+- The global horizon remains separately incomplete until all global targets are covered over the series.
+
+- [ ] Add tests for a local step with a strict subset of global targets, preserving unrelated target states.
+- [ ] Add tests for ascending creation of only the next rung and descending revisit that appends a layer without lowering the frontier.
+- [ ] Add tests that a local completed step does not mark the 364-target global horizon complete.
+- [ ] Add tests that each scoped target still requires all O/C/A/I/T/F stages, C1/C2 at A/I/T/F, universal absorption, four reciprocal operations, recursive self-application, and verified evidence.
+- [ ] Add tests that invalid/unknown target IDs, skipped rung ordinals, invalid directions, duplicate target IDs, and empty scopes block the attempt.
+- [ ] Add tests that persistence accepts a completed rung-step record while preserving the global horizon as incomplete.
+- [ ] Run the focused test file; verify expected RED before implementation.
+- [ ] Implement the smallest additive rung-scoped path; preserve the legacy full-horizon path.
+- [ ] Run the full unittest suite and inspect the latest CI logs.
+
+**Completion distinction:**
+- A completed rung-step consumes one of the 150 semantic transitions.
+- An incomplete attempt is preserved but does not consume the next cycle number.
+- A global horizon closure is a separate event and requires global target coverage.

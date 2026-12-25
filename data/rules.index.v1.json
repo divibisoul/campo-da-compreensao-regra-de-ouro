@@ -1861,7 +1861,7 @@
       "coverage_status": "STRUCTURAL_INTEGRATION_PENDING_SEMANTIC_APPLICATION"
     }
   ],
-  "count_semantics": "reported_count_latest=171 é a extensão inclusiva RG-00..RG-170; computed_count é a quantidade de registros existentes (161); dez IDs permanecem ausentes (RG-135..138 e RG-153..158). Não confundir posições do intervalo com registros reais.",
+  "count_semantics": "reported_count_latest=178 representa a extensão inclusiva RG-00..RG-177; computed_count=168 representa os registros RG presentes (168 IDs únicos, sem duplicatas). Dez posições permanecem sem registro: RG-135..RG-138 e RG-153..RG-158. Não confundir a extensão do intervalo com a quantidade de registros reais. As seis formulações históricas RG-31, RG-32 e RG-99..RG-102 permanecem ausentes.",
   "count_conflicts": [
     {
       "id": "COUNT-005",
@@ -3979,6 +3979,14 @@
       "origin_error": "E124",
       "not_equivalent_to_missing_historical_source": true,
       "rationale": "Candidata derivada de falha real de CI; AC completa ainda precisa verificar sobreposição com RG-109/RG-139/RG-177 antes de criar RG canônica."
+    }
+  ],
+  "count_semantics_history": [
+    {
+      "snapshot": "TOCHA-CCRO-v5",
+      "status": "HISTORICAL_SNAPSHOT_PRESERVED",
+      "text": "reported_count_latest=171 é a extensão inclusiva RG-00..RG-170; computed_count é a quantidade de registros existentes (161); dez IDs permanecem ausentes (RG-135..138 e RG-153..158). Não confundir posições do intervalo com registros reais.",
+      "source_blob_sha": "7129057b26aab6c925994264eb487f4cf382d472"
     }
   ]
 }

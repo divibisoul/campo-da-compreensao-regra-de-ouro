@@ -106,3 +106,34 @@ Commits das correções:
 - Execução semântica global: **NÃO DEMONSTRADA**.
 
 Este registro não declara a issue #7 concluída. Ele delimita o que foi realmente corrigido e o que continua exigindo investigação e evidência.
+
+
+## 9. Rechecagem posterior — CI do HEAD atual e conflito de proveniência da Tocha
+
+A consulta foi repetida depois da redação inicial deste registro.
+
+- HEAD da PR #4: e813018c3b18be33f3d9f71bda30b338b3681c8c.
+- Workflow run #51837336469 (run number #359), evento pull_request, executado exatamente nesse HEAD; conclusão SUCCESS.
+- Log do job: 45 testes aprovados; engine instalado como v0.8.0; manifesto/horizonte com 497 alvos e 46 categorias; 20 rotas alternativas; cycle_executed=false e semantic_execution=false.
+- O artefato gerado é evidência de integridade estrutural e de teste do motor/fila, não de execução semântica individual dos 497 alvos.
+- A comparação atual de PR #4 contra main é 286 commits à frente e 0 atrás; main é ancestral. A PR #2 está 3 commits à frente e 0 atrás de main.
+
+### Finding adicional — metadado de CI herdado em Tocha v20
+
+A leitura direta de data/tocha.v20.json encontrou ci_validation ainda apontando para:
+- engine_version 0.6.0;
+- workflow run 51145027117;
+- 18 testes;
+- manifesto de 364 alvos/38 categorias.
+
+Isso corresponde à validação histórica da linha main v0.6.0/Tocha v4, não à validação atual da candidata v0.8.0/Tocha v20. O run #51837336469 prova que o HEAD candidato foi testado, mas não altera retroativamente o snapshot Tocha v20.
+
+**Diretriz de preservação:** não editar Tocha v20 para reescrever sua proveniência. Registrar o run #359 como evidência CI separada e avaliar um sucessor Tocha versionado somente quando houver decisão explícita sobre o papel do campo ci_validation. A versão antiga e seu metadado permanecem históricos; a diferença não pode ser ocultada nem tratada como falha dos testes atuais.
+
+### Estado atualizado da rodada
+
+- CI no HEAD e813018c: **REAL / SUCCESS**, 45 testes, 497/46, sem execução semântica.
+- CI dentro do snapshot Tocha v20: **HISTÓRICO / DESATUALIZADO PARA A CANDIDATA**, ainda aponta para v0.6.0/364.
+- Reconciliação do campo de CI entre snapshot e evidência atual: **PENDENTE**.
+- Reconciliação dos 19 conflitos e 43 pendências da Tocha v20: **PENDENTE**, sem seleção automática de variantes.
+- Merge, deploy e execução semântica global: **NÃO REALIZADOS / NÃO DEMONSTRADOS**.

@@ -3,7 +3,9 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
+from ccro_cycle import horizon as horizon_module
 from ccro_cycle.horizon import apply_horizon_cycle, persist_horizon_cycle
 
 
@@ -17,6 +19,17 @@ class SemanticCycleTests(unittest.TestCase):
         self.source.write_text("inspectable source evidence\n", encoding="utf-8")
         self.digest = hashlib.sha256(self.source.read_bytes()).hexdigest()
         self.refs = [{"path": "source.txt", "sha256": self.digest}]
+        self.trusted_sources = {
+            key: {"source.txt": self.digest}
+            for key in horizon_module.CANONICAL_PREFLIGHT_CHECKS
+        }
+        self.trusted_patch = patch.dict(
+            horizon_module.TRUSTED_CANONICAL_DEFINITION_SHAS,
+            self.trusted_sources,
+            clear=True,
+        )
+        self.trusted_patch.start()
+        self.addCleanup(self.trusted_patch.stop)
 
     def tearDown(self):
         self.tmp.cleanup()
@@ -76,6 +89,13 @@ class SemanticCycleTests(unittest.TestCase):
                 "C1": {"status": "PASS", "reason": "Source provenance and history are preserved.", "evidence_refs": self.refs},
                 "C2": {"status": "CONVERTED", "reason": "The actionable finding is converted into a reusable evidence gate.", "evidence_refs": self.refs},
             },
+            "constant_applications": {
+                site: {
+                    "C1": {"status": "APPLIED", "result": f"Preservation C1 applied at {site}.", "evidence_refs": self.refs},
+                    "C2": {"status": "APPLIED", "result": f"Assimilation C2 applied at {site}.", "evidence_refs": self.refs},
+                }
+                for site in ["A", "I", "T", "F"]
+            },
             "absorption": {
                 "input_class": "ERROR",
                 "absorbed_content": "An actionable evidence-validation defect.",
@@ -125,6 +145,15 @@ class SemanticCycleTests(unittest.TestCase):
                 "effects": ["invalid evidence is rejected"],
                 "costs_and_risks": ["Evidence storage and digest maintenance remain necessary."],
                 "residual_gaps": [],
+                "next_state": {
+                    "status": "DERIVED",
+                    "what_remains": "Historical source and provenance remain intact.",
+                    "what_changes": "Evidence gate is now explicit.",
+                    "what_expands": "The next review can reuse the evidence gate.",
+                    "what_remains_indeterminate": "No claim is made about all other contexts.",
+                    "next_cycle_basis": "Carry the validated evidence-gate result into the next full-horizon review.",
+                    "evidence_refs": self.refs,
+                },
                 "evidence_refs": self.refs,
             },
             "evidence_refs": self.refs,
@@ -167,7 +196,7 @@ class SemanticCycleTests(unittest.TestCase):
                 "checks": {
                     key: {
                         "status": "PASS",
-                        "definition_refs": [f"CANONICAL-TEST-FIXTURE:{key}"],
+                        "definition_refs": {"source.txt": self.digest},
                         "evidence_refs": self.refs,
                     }
                     for key in [
@@ -196,6 +225,31 @@ class SemanticCycleTests(unittest.TestCase):
             result["updated_queue"]["items"][0]["status"],
             "CC_RO_INTEGRATED_CYCLE_COMPLETED",
         )
+
+    def test_untrusted_or_changed_canonical_source_cannot_be_self_declared(self):
+        queue, cycle_input = self.valid_item()
+        cycle_input["canonical_preflight"]["checks"]["NINE_SDTAN_PHASES"]["definition_refs"] = {
+            "invented_definition.txt": self.digest
+        }
+        result = apply_horizon_cycle(queue, cycle_input, self.evidence)
+        self.assertFalse(result["cycle_record"]["cycle_executed"])
+        self.assertTrue(any(
+            "CANONICAL_DEFINITION_SOURCE_MISMATCH:NINE_SDTAN_PHASES" in item
+            for item in result["cycle_record"]["findings"]
+        ))
+
+    def test_missing_constant_application_at_any_formula_depth_blocks_cycle(self):
+        queue, cycle_input = self.valid_item()
+        cycle_input["target_results"][0]["formula_trace"]["constant_applications"].pop("T")
+        result = apply_horizon_cycle(queue, cycle_input, self.evidence)
+        self.assertFalse(result["cycle_record"]["cycle_executed"])
+        self.assertIn(
+            "CONSTANT_APPLICATION_MISSING:T",
+            cycle_input["target_results"][0]["formula_trace"]["constant_applications"].get("T", {}).get("findings", [])
+        ) if False else self.assertTrue(any(
+            "CONSTANT_APPLICATION_MISSING:T" in item
+            for item in result["cycle_record"]["findings"]
+        ))
 
     def test_missing_canonical_definitions_block_global_cycle(self):
         queue, cycle_input = self.valid_item()
@@ -289,10 +343,13 @@ class SemanticCycleTests(unittest.TestCase):
                 "cycle_number": number,
                 "cycle_id": f"CCRO-150-C{number:03d}",
                 "previous_cycle_id": None if number == 1 else f"CCRO-150-C{number - 1:03d}",
+                "successor_state_sha256": self.digest,
                 "cycle_executed": True,
             }
             for number in range(1, 150)
         ]
+        cycle_input["predecessor_state_sha256"] = self.digest
+        cycle_input["inherited_context"] = "The 150th cycle assimilates the previous cycle's verified successor state."
         cycle_input["cycle_number"] = 150
         cycle_input["cycle_id"] = "CCRO-150-C150"
         cycle_input["previous_cycle_id"] = "CCRO-150-C149"
@@ -304,6 +361,7 @@ class SemanticCycleTests(unittest.TestCase):
             "cycle_number": 150,
             "cycle_id": "CCRO-150-C150",
             "previous_cycle_id": "CCRO-150-C149",
+            "successor_state_sha256": self.digest,
             "cycle_executed": True,
         }]
         cycle_input["cycle_number"] = 151
@@ -339,6 +397,8 @@ class SemanticCycleTests(unittest.TestCase):
             "cycle_number": 2,
             "cycle_id": "CCRO-150-C002",
             "previous_cycle_id": "CCRO-150-C001",
+            "predecessor_state_sha256": result["cycle_record"]["successor_state_sha256"],
+            "inherited_context": "Carry the first cycle successor state forward.",
         })
         persist_horizon_cycle(second, output_dir)
 

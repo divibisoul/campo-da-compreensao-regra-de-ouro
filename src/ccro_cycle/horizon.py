@@ -203,6 +203,14 @@ def validate_horizon_completion(
         target_id = item.get("target_id")
         if item.get("horizon_id") != horizon_id:
             findings.append(f"HORIZON_ID_MISMATCH:{target_id}")
+
+        # A missing target result is the primary cause. Do not explode it into
+        # derivative evidence/return/releveling findings that merely restate
+        # that no semantic result was supplied. Preserve the root finding in
+        # the target record; resume the full validator when a result arrives.
+        if "TARGET_RESULT_MISSING" in item.get("validation_findings", []):
+            continue
+
         result = validate_target_completion(
             item,
             item.get("cc", {}),

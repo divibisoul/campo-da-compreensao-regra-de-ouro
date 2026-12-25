@@ -51,7 +51,7 @@
 - `apply_horizon_cycle(queue: dict[str, Any], cycle_input: dict[str, Any], evidence_dir: Path, prior_cycles: Sequence[dict[str, Any]] = ()) -> dict[str, Any]`.
 
 - [ ] Validate series metadata, trigger, cycle sequence and complete/unique target coverage.
-- [ ] Validate O/C/A/I/T/F trace, universal absorption, C1/C2, all four recursive operations and self-application for every target.
+- [ ] Validate O/C/A/I/T/F trace, universal absorption, fourfold C1/C2 application, all four recursive operations, self-application, and successor-state output for every target.
 - [ ] Verify each evidence path and digest.
 - [ ] Reuse `apply_target_completion` for each target and `validate_horizon_completion` for the global decision.
 - [ ] Run targeted tests and confirm the prior failure changes to PASS.
@@ -64,8 +64,9 @@
 **Interfaces:**
 - `persist_horizon_cycle(cycle_record: dict[str, Any], output_dir: Path) -> dict[str, str]`.
 
-- [ ] Persist each numbered cycle as a unique JSON record.
-- [ ] Append a JSONL event with previous hash and current SHA-256.
+- [ ] Persist incomplete attempts in a separate append-only attempt ledger without consuming a completed cycle number.
+- [ ] Persist each completed numbered cycle as a unique JSON record in the completed-cycle ledger.
+- [ ] Append hash-chained JSONL events for both attempt and completed-cycle records.
 - [ ] Reject duplicate cycle IDs/paths and malformed sequence metadata.
 - [ ] Test tamper detection, hash continuity, and duplicate-write refusal.
 

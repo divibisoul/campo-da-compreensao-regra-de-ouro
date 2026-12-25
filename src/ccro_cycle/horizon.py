@@ -979,6 +979,11 @@ def apply_ladder_step_cycle(
     }
     if len(global_items) != len(queue_items):
         raise ValueError("Global horizon target identities are invalid")
+    if (
+        manifest.get("target_count") != len(queue_items)
+        or manifest.get("unique_target_count") != len(global_items)
+    ):
+        raise ValueError("Global horizon manifest does not match its target inventory")
     if not set(target_ids).issubset(global_items):
         raise ValueError("rung_pass contains target IDs outside the global horizon")
 
@@ -1084,6 +1089,7 @@ def apply_ladder_step_cycle(
     temporal_axes = rung_pass.get("temporal_axes", [])
     if (
         not _string_list(temporal_axes, allow_empty=True)
+        or len(temporal_axes) != len(set(temporal_axes))
         or not set(temporal_axes).issubset({"past", "present", "future"})
     ):
         raise ValueError("rung_pass.temporal_axes must contain only past, present and/or future")

@@ -191,6 +191,17 @@ class SemanticCycleTests(unittest.TestCase):
         self.assertFalse(result["cycle_record"]["cycle_executed"])
         self.assertIn("CYCLE_NUMBER_OUT_OF_RANGE", result["cycle_record"]["findings"])
 
+    def test_rejects_cycle_without_a_real_advance_trigger(self):
+        queue, cycle_input = self.valid_item()
+        cycle_input["trigger"] = {
+            "type": "EMPTY_REPETITION",
+            "reason": "No new finding, failed validation, evidence, or scope expansion.",
+            "evidence_refs": self.refs,
+        }
+        result = apply_horizon_cycle(queue, cycle_input, self.evidence)
+        self.assertFalse(result["cycle_record"]["cycle_executed"])
+        self.assertIn("TRIGGER_NOT_ACTIONABLE", result["cycle_record"]["findings"])
+
     def test_persistence_is_append_only_and_rejects_duplicate_cycle_file(self):
         queue, cycle_input = self.valid_item()
         result = apply_horizon_cycle(queue, cycle_input, self.evidence)

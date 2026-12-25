@@ -116,7 +116,7 @@ jobs:
           raw = horizon_file.read_text(encoding="utf-8")
           # The current queue writer appends a literal backslash-n; remove it
           # without rewriting or changing the historical artifact.
-          if raw.endswith(r"\\n"):
+          if raw.endswith(r"\n"):
               raw = raw[:-2]
           queue = json.loads(raw)
           assert queue["manifest"]["target_count"] == 364

@@ -104,10 +104,10 @@ class SemanticCycleTests(unittest.TestCase):
                 "evidence_refs": self.refs,
             },
             "reciprocal_operations": {
-                "CCxRO": {"status": "COMPLETED", "result": "Investigation was metabolized.", "evidence_refs": self.refs},
-                "ROxCC": {"status": "COMPLETED", "result": "Metabolization reopened investigation.", "evidence_refs": self.refs},
-                "CCxCC": {"status": "COMPLETED", "result": "The investigation examined itself.", "evidence_refs": self.refs},
-                "ROxRO": {"status": "COMPLETED", "result": "The golden rule metabolized its own application.", "evidence_refs": self.refs},
+                "CCxRO": {"status": "COMPLETED", "result": "Investigation was metabolized.", "evidence_refs": self.refs, "recursive_application": {"status": "COMPLETED", "result": "This operation was reapplied to its own output.", "evidence_refs": self.refs}},
+                "ROxCC": {"status": "COMPLETED", "result": "Metabolization reopened investigation.", "evidence_refs": self.refs, "recursive_application": {"status": "COMPLETED", "result": "This operation was reapplied to its own output.", "evidence_refs": self.refs}},
+                "CCxCC": {"status": "COMPLETED", "result": "The investigation examined itself.", "evidence_refs": self.refs, "recursive_application": {"status": "COMPLETED", "result": "This operation was reapplied to its own output.", "evidence_refs": self.refs}},
+                "ROxRO": {"status": "COMPLETED", "result": "The golden rule metabolized its own application.", "evidence_refs": self.refs, "recursive_application": {"status": "COMPLETED", "result": "This operation was reapplied to its own output.", "evidence_refs": self.refs}},
             },
             "self_application": {
                 "status": "COMPLETED",
@@ -243,11 +243,28 @@ class SemanticCycleTests(unittest.TestCase):
         cycle_input["target_results"][0]["formula_trace"]["constant_applications"].pop("T")
         result = apply_horizon_cycle(queue, cycle_input, self.evidence)
         self.assertFalse(result["cycle_record"]["cycle_executed"])
-        self.assertIn(
-            "CONSTANT_APPLICATION_MISSING:T",
-            cycle_input["target_results"][0]["formula_trace"]["constant_applications"].get("T", {}).get("findings", [])
-        ) if False else self.assertTrue(any(
+        self.assertTrue(any(
             "CONSTANT_APPLICATION_MISSING:T" in item
+            for item in result["cycle_record"]["findings"]
+        ))
+
+    def test_production_default_blocks_untrusted_canonical_claims(self):
+        queue, cycle_input = self.valid_item()
+        with patch.dict(horizon_module.TRUSTED_CANONICAL_DEFINITION_SHAS, {}, clear=True):
+            result = apply_horizon_cycle(queue, cycle_input, self.evidence)
+        self.assertFalse(result["cycle_record"]["cycle_executed"])
+        self.assertTrue(any(
+            "CANONICAL_SOURCE_NOT_TRUSTED:THREE_GATE_CRITERIA" in item
+            for item in result["cycle_record"]["findings"]
+        ))
+
+    def test_requires_recursive_self_application_for_every_operation(self):
+        queue, cycle_input = self.valid_item()
+        del cycle_input["target_results"][0]["formula_trace"]["reciprocal_operations"]["ROxRO"]["recursive_application"]
+        result = apply_horizon_cycle(queue, cycle_input, self.evidence)
+        self.assertFalse(result["cycle_record"]["cycle_executed"])
+        self.assertTrue(any(
+            "RECURSIVE_OPERATION_SELF_APPLICATION_MISSING:ROxRO" in item
             for item in result["cycle_record"]["findings"]
         ))
 

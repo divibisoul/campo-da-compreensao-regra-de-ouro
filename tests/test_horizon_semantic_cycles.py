@@ -287,6 +287,18 @@ class SemanticCycleTests(unittest.TestCase):
         self.assertIn("TARGET_COVERAGE_MISMATCH", result["cycle_record"]["findings"])
         self.assertFalse(queue["cycle_executed"])
 
+    def test_missing_target_result_reports_primary_cause_without_cascade(self):
+        queue, cycle_input = self.valid_item()
+        cycle_input["target_results"] = []
+        result = apply_horizon_cycle(queue, cycle_input, self.evidence)
+        findings = result["cycle_record"]["findings"]
+        self.assertIn("TARGET_COVERAGE_MISMATCH", findings)
+        self.assertIn("TARGET-001:TARGET_RESULT_MISSING", findings)
+        self.assertFalse(any("EVIDENCE_INVALID" in item for item in findings))
+        self.assertFalse(any("RETURN_NOT_COMPLETE" in item for item in findings))
+        self.assertFalse(any("THREE_D_RELEVELING_INCOMPLETE" in item for item in findings))
+        self.assertFalse(result["cycle_record"]["cycle_executed"])
+
     def test_absorbs_non_error_perspective_as_a_valid_evolutionary_input(self):
         queue, cycle_input = self.valid_item()
         trace = cycle_input["target_results"][0]["formula_trace"]

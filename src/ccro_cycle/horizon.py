@@ -1094,6 +1094,40 @@ def apply_ladder_step_cycle(
     ):
         raise ValueError("rung_pass.temporal_axes must contain only past, present and/or future")
     spatial_axes = list(axis_additions)
+    position_scope = rung_pass.get("position_scope", [])
+    if not isinstance(position_scope, list):
+        raise ValueError("rung_pass.position_scope must be a list")
+    valid_times = {"PASSADO", "PRESENTE", "FUTURO"}
+    valid_dimensions = {"ALTURA", "COMPRIMENTO", "PROFUNDIDADE"}
+    valid_aspects = {"UNIDADE", "DIFERENCIAÇÃO", "RELAÇÃO"}
+    valid_position_states = {"ASSESSED", "NOT_APPLICABLE", "UNASSESSED"}
+    seen_positions = set()
+    for index, position in enumerate(position_scope):
+        if not isinstance(position, dict):
+            raise ValueError(f"position_scope[{index}] must be an object")
+        key = (
+            position.get("time"),
+            position.get("dimension"),
+            position.get("aspect"),
+        )
+        if (
+            key[0] not in valid_times
+            or key[1] not in valid_dimensions
+            or key[2] not in valid_aspects
+        ):
+            raise ValueError(f"position_scope[{index}] has an unknown 27-position coordinate")
+        if key in seen_positions:
+            raise ValueError("position_scope contains a duplicate 27-position coordinate")
+        seen_positions.add(key)
+        state = position.get("status")
+        if state not in valid_position_states:
+            raise ValueError(f"position_scope[{index}] has an invalid epistemic coverage state")
+        if state == "ASSESSED":
+            ok, reason = verify_evidence_refs(position.get("evidence_refs"), evidence_dir)
+            if not ok:
+                raise ValueError(f"position_scope[{index}] evidence is invalid: {reason}")
+        elif state == "NOT_APPLICABLE" and not _nonempty_text(position.get("reason")):
+            raise ValueError(f"position_scope[{index}] requires a reason for NOT_APPLICABLE")
 
     scoped_results = []
     for target_result in target_results:

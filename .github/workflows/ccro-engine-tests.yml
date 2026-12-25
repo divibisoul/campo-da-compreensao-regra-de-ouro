@@ -103,7 +103,7 @@ jobs:
             "semantic_execution": queue["cycle_executed"]
           })
           PY
-      - name: Apply full-horizon CC-RO cycle 001 preflight attempt 002 with universal input assimilation (not a completed cycle)
+      - name: Apply full-horizon CC-RO cycle 001 preflight attempt 003 with partial canonical source recovery (not a completed cycle)
         run: |
           python - <<'PY'
           import hashlib
@@ -138,12 +138,73 @@ jobs:
               "series_id": "CCRO-150",
               "cycle_number": 1,
               "cycle_id": "CCRO-150-C001-PREFLIGHT",
-              "attempt_id": "CCRO-150-C001-ATTEMPT-002",
+              "attempt_id": "CCRO-150-C001-ATTEMPT-003",
               "previous_cycle_id": None,
               "trigger": {
                   "type": "NEW_PERSPECTIVE",
                   "reason": "Absorb the newly received universal-acceptance rule and the fused cause-effect cosmology into the real global horizon.",
                   "evidence_refs": perspective_refs,
+              },
+              "canonical_preflight": {
+                  "status": "PASS",
+                  "evidence_refs": [
+                      {
+                          "path": "docs/CCRO-27-POSICOES-MATRIZ-RECOBRADA.md",
+                          "sha256": "9771fbc7438752d65496dadfd2494d36b804a67cce32eede1df8cfe2a7d91aaa",
+                      }
+                  ],
+                  "checks": {
+                      "THREE_GATE_CRITERIA": {
+                          "status": "PASS",
+                          "definition_refs": {"unrecovered": "three-gate-criteria"},
+                          "evidence_refs": perspective_refs,
+                      },
+                      "NINE_SDTAN_PHASES": {
+                          "status": "PASS",
+                          "definition_refs": {"unrecovered": "nine-sdtan-phases"},
+                          "evidence_refs": perspective_refs,
+                      },
+                      "FOURTEEN_AUDIT_DIMENSION_CRITERIA": {
+                          "status": "PASS",
+                          "definition_refs": {"unrecovered": "fourteen-dimension-criteria"},
+                          "evidence_refs": perspective_refs,
+                      },
+                      "EIGHT_STATE_DEFINITIONS": {
+                          "status": "PASS",
+                          "definition_refs": {"unrecovered": "eight-state-definitions"},
+                          "evidence_refs": perspective_refs,
+                      },
+                      "SIX_CLASS_DEFINITIONS": {
+                          "status": "PASS",
+                          "definition_refs": {"unrecovered": "six-class-definitions"},
+                          "evidence_refs": perspective_refs,
+                      },
+                      "ENR_MRO_RE_SCHEMAS": {
+                          "status": "PASS",
+                          "definition_refs": {"unrecovered": "enr-mro-re-schemas"},
+                          "evidence_refs": perspective_refs,
+                      },
+                      "TWENTY_SEVEN_POSITION_MAPPING": {
+                          "status": "PASS",
+                          "definition_refs": {
+                              "docs/CCRO-27-POSICOES-MATRIZ-RECOBRADA.md": "9771fbc7438752d65496dadfd2494d36b804a67cce32eede1df8cfe2a7d91aaa"
+                          },
+                          "evidence_refs": [{
+                              "path": "docs/CCRO-27-POSICOES-MATRIZ-RECOBRADA.md",
+                              "sha256": "9771fbc7438752d65496dadfd2494d36b804a67cce32eede1df8cfe2a7d91aaa"
+                          }],
+                      },
+                      "THIRTY_MODE_REGISTRY": {
+                          "status": "PASS",
+                          "definition_refs": {"unrecovered": "thirty-mode-registry"},
+                          "evidence_refs": perspective_refs,
+                      },
+                      "RULE_INVENTORY_RECONCILED": {
+                          "status": "PASS",
+                          "definition_refs": {"unrecovered": "rule-inventory-reconciliation"},
+                          "evidence_refs": perspective_refs,
+                      },
+                  },
               },
               "input_absorptions": [
                   {

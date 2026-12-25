@@ -25,7 +25,7 @@ Cada alvo de cada ciclo deve fornecer:
 - **Quatro operações recursivas:** registrar resultados próprios para CC×RO, RO×CC, CC×CC e RO×RO em cada alvo, com evidência.
 - **Autoaplicação:** reaplicar o contrato à fórmula, executor, validador e série.
 
-O resultado de cada alvo também deve conter investigação CC, metabolização RO, retorno recíproco, revisão passado/presente/futuro, releveling nas três dimensões do horizonte e estado sucessor explícito que alimenta R(n+1). O ciclo seguinte herda o hash do estado sucessor anterior e declara como o assimilou.
+Cada ciclo também deve assimilar explicitamente as entradas que iniciaram a revisão, com classe, conteúdo, efeito evolutivo, disposição, fonte e evidência; essa absorção global não substitui a absorção por alvo. O resultado de cada alvo também deve conter investigação CC, metabolização RO, retorno recíproco, revisão passado/presente/futuro, releveling nas três dimensões do horizonte e estado sucessor explícito que alimenta R(n+1). O ciclo seguinte herda o hash do estado sucessor anterior e declara como o assimilou.
 
 ## Abordagem escolhida
 
@@ -38,7 +38,7 @@ Abordagens não escolhidas:
 ## Regras de aceitação
 
 1. Exigir exatamente um resultado por alvo do manifesto; IDs ausentes, repetidos ou extras impedem o ciclo integral.
-2. Exigir os seis estágios O/C/A/I/T/F e a aplicação explícita de C1/C2 em cada alvo.
+2. Exigir assimilação documentada das entradas recebidas no nível do ciclo e os seis estágios O/C/A/I/T/F, com aplicação explícita de C1/C2 em cada alvo.
 3. Validar evidências por caminho relativo e SHA-256, reutilizando `verify_evidence_refs`.
 4. Exigir CC, RO, retorno, revisão temporal e releveling 3D por alvo.
 5. Exigir uma série identificada, ciclo 1–150 em sequência, `previous_cycle_id` coerente e um gatilho real (novo finding, validação falha, nova evidência ou expansão de escopo), conforme o anti-loop do backup mestre.

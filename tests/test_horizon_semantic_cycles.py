@@ -691,6 +691,13 @@ class SemanticCycleTests(unittest.TestCase):
         cycle_input["rung_pass"] = self.make_rung_pass(
             ladder, ["TARGET-001"], direction="ASCENDING"
         )
+        cycle_input["rung_pass"]["position_scope"] = [{
+            "time": "PRESENTE",
+            "dimension": "PROFUNDIDADE",
+            "aspect": "RELAÇÃO",
+            "status": "ASSESSED",
+            "evidence_refs": self.refs,
+        }]
         result = apply_ladder_step_cycle(queue, ladder, cycle_input, self.evidence)
 
         record = result["cycle_record"]
@@ -706,6 +713,7 @@ class SemanticCycleTests(unittest.TestCase):
         self.assertEqual(by_id["TARGET-002"]["status"], "PENDING_CC_RO_INTEGRATED_REVIEW")
         self.assertEqual(by_id["TARGET-001"]["last_ladder_step"]["status"], "LADDER_STEP_CC_RO_COMPLETED")
         self.assertEqual(record["target_summaries"][0]["target_id"], "TARGET-001")
+        self.assertEqual(len(record["rung_pass"]["position_scope"]), 1)
         self.assertEqual(
             record["target_application_records"][0]["horizon_update"]["review_scope"]["spatial_axes"],
             ["depth"],

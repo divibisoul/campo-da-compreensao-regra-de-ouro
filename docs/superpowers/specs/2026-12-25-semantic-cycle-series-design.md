@@ -42,8 +42,8 @@ Abordagens não escolhidas:
 3. Validar evidências por caminho relativo e SHA-256, reutilizando `verify_evidence_refs`.
 4. Exigir CC, RO, retorno, revisão temporal e releveling 3D por alvo.
 5. Exigir uma série identificada, ciclo 1–150 em sequência, `previous_cycle_id` coerente e um gatilho real (novo finding, validação falha, nova evidência ou expansão de escopo), conforme o anti-loop do backup mestre.
-6. Marcar `cycle_executed=true` apenas quando todos os alvos passarem. Caso contrário, manter `HORIZON_INCOMPLETE` e preservar os resultados pendentes.
-7. Persistir tentativas incompletas em trilha separada de tentativas, sem consumir o número do ciclo completo; persistir ciclos completos em ledger próprio, append-only e encadeado por SHA-256. Um ciclo lógico só avança quando concluído integralmente.
+6. Marcar `cycle_executed=true` apenas quando todos os alvos passarem. Caso contrário, manter `HORIZON_INCOMPLETE`, preservar resultados pendentes e persistir o trace O/C/A/I/T/F integral de todo alvo que recebeu resultado, inclusive quando sua validação ainda estiver pendente.
+7. Persistir tentativas incompletas em trilha separada de tentativas, sem consumir o número do ciclo completo; persistir ciclos completos em ledger próprio, append-only e encadeado por SHA-256. Cada resumo de alvo concluído deve ter um registro detalhado correspondente, com o mesmo estado e trace integral. Um ciclo lógico só avança quando concluído integralmente.
 8. Exigir absorção universal de entradas, as quatro operações CC×RO/RO×CC/CC×CC/RO×RO e autoaplicação em cada alvo. Não preencher critérios desconhecidos dos três portões, nove fases SDTAN, oito estados, seis classes ou ENR/MRO/RE. Esses requisitos continuam bloqueantes até recuperação de fonte canônica.
 9. Autoaplicar o mesmo contrato à própria série, validador e registros produzidos.
 
@@ -57,5 +57,5 @@ Abordagens não escolhidas:
 ## Arquivos previstos
 
 - Modificar: `src/ccro_cycle/horizon.py` — função integrada de aplicação e persistência.
-- Criar: `tests/test_horizon_semantic_cycles.py` — cobertura RED/GREEN para fórmula, constantes nos quatro níveis, absorção universal, operações recursivas, fontes canônicas confiáveis, cobertura, tentativas incompletas, cadeia sucessora e integridade.
+- Criar: `tests/test_horizon_semantic_cycles.py` — cobertura RED/GREEN para fórmula, constantes nos quatro níveis, absorção universal, operações recursivas, fontes canônicas confiáveis, cobertura, tentativas incompletas, preservação de traces completos por alvo, cadeia sucessora e integridade.
 - Criar: `docs/superpowers/plans/2026-12-25-semantic-cycle-series-150.md` — plano rastreável.

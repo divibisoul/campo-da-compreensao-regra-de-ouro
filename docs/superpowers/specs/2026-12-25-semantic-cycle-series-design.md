@@ -21,6 +21,9 @@ Cada alvo de cada ciclo deve fornecer:
 - **I — Inventário:** fontes, itens, dependências e cobertura.
 - **T — Transmutação:** dual funcional fundamentado; escolha entre REUTILIZAR, MELHORAR, FUNDIR ou CRIAR, ou justificativa de nenhuma ação; aplicação, testes e validação.
 - **F — Fusão por Semelhança:** capacidades integradas, relações, propagação contextual, efeitos, custos/riscos e lacunas residuais.
+- **Assimilação universal:** classificar e integrar também êxitos, entradas neutras, descobertas, novas perspectivas, relações e contexto; não apenas falhas. Assimilar não significa adotar automaticamente como fato.
+- **Quatro operações recursivas:** registrar resultados próprios para CC×RO, RO×CC, CC×CC e RO×RO em cada alvo, com evidência.
+- **Autoaplicação:** reaplicar o contrato à fórmula, executor, validador e série.
 
 O resultado de cada alvo também deve conter investigação CC, metabolização RO, retorno recíproco, revisão passado/presente/futuro e releveling nas três dimensões do horizonte.
 
@@ -41,7 +44,7 @@ Abordagens não escolhidas:
 5. Exigir uma série identificada, ciclo 1–150 em sequência, `previous_cycle_id` coerente e um gatilho real (novo finding, validação falha, nova evidência ou expansão de escopo), conforme o anti-loop do backup mestre.
 6. Marcar `cycle_executed=true` apenas quando todos os alvos passarem. Caso contrário, manter `HORIZON_INCOMPLETE` e preservar os resultados pendentes.
 7. Persistir cada ciclo sem sobrescrever registros anteriores, com encadeamento SHA-256 dos eventos.
-8. Não preencher critérios desconhecidos dos três portões, nove fases SDTAN, oito estados, seis classes ou ENR/MRO/RE. Esses requisitos continuam bloqueantes até recuperação de fonte canônica.
+8. Exigir absorção universal de entradas, as quatro operações CC×RO/RO×CC/CC×CC/RO×RO e autoaplicação em cada alvo. Não preencher critérios desconhecidos dos três portões, nove fases SDTAN, oito estados, seis classes ou ENR/MRO/RE. Esses requisitos continuam bloqueantes até recuperação de fonte canônica.
 9. Autoaplicar o mesmo contrato à própria série, validador e registros produzidos.
 
 ## Não objetivos

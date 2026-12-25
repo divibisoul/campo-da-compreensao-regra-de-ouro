@@ -103,6 +103,76 @@ jobs:
             "semantic_execution": queue["cycle_executed"]
           })
           PY
+      - name: Apply full-horizon CC-RO cycle 001 preflight attempt (not a completed cycle)
+        run: |
+          python - <<'PY'
+          import hashlib
+          import json
+          from pathlib import Path
+          from ccro_cycle.horizon import apply_horizon_cycle, persist_horizon_cycle
+
+          root = Path(".")
+          horizon_file = root / "runtime-ci" / "horizons" / "HORIZON-CCRO-2026-12-22-002.json"
+          raw = horizon_file.read_text(encoding="utf-8")
+          # The current queue writer appends a literal backslash-n; remove it
+          # without rewriting or changing the historical artifact.
+          if raw.endswith(r"\\n"):
+              raw = raw[:-2]
+          queue = json.loads(raw)
+          assert queue["manifest"]["target_count"] == 364
+          assert queue["completed_target_count"] == 0
+          assert queue["cycle_executed"] is False
+
+          def evidence_ref(relative_path):
+              payload = (root / relative_path).read_bytes()
+              return {
+                  "path": relative_path,
+                  "sha256": hashlib.sha256(payload).hexdigest(),
+              }
+
+          perspective_refs = [
+              evidence_ref("docs/CCRO-ABSORCAO-UNIVERSAL-2026-12-25.md"),
+              evidence_ref("docs/CAUSA-EFEITO-FUSAO-COSMOVISOES-2026-12-25.md"),
+          ]
+          cycle_input = {
+              "series_id": "CCRO-150",
+              "cycle_number": 1,
+              "cycle_id": "CCRO-150-C001-PREFLIGHT",
+              "attempt_id": "CCRO-150-C001-ATTEMPT-001",
+              "previous_cycle_id": None,
+              "trigger": {
+                  "type": "NEW_PERSPECTIVE",
+                  "reason": "Absorb the newly received universal-acceptance rule and the fused cause-effect cosmology into the real global horizon.",
+                  "evidence_refs": perspective_refs,
+              },
+              "target_results": [],
+          }
+          result = apply_horizon_cycle(queue, cycle_input, root, prior_cycles=[])
+          record = result["cycle_record"]
+          assert record["cycle_executed"] is False
+          assert record["status"] == "HORIZON_INCOMPLETE"
+          assert record["target_count"] == 364
+          assert record["completed_target_count"] == 0
+          assert record["canonical_preflight_state"] == "BLOCKED"
+          assert "TARGET_COVERAGE_MISMATCH" in record["findings"]
+
+          persisted = persist_horizon_cycle(
+              record, root / "runtime-ci" / "semantic-series"
+          )
+          assert persisted["persisted"] is True
+          assert persisted["persistence_state"] == "ATTEMPT_ONLY_NOT_COUNTED"
+          print({
+              "series_id": record["series_id"],
+              "attempt_id": persisted["attempt_id"],
+              "logical_cycle_number": record["cycle_number"],
+              "horizon_targets": record["target_count"],
+              "completed_targets": record["completed_target_count"],
+              "semantic_cycle_completed": record["cycle_executed"],
+              "canonical_preflight": record["canonical_preflight_state"],
+              "findings": len(record["findings"]),
+              "persistence": persisted["persistence_state"],
+          })
+          PY
       - name: Upload runtime evidence artifacts
         uses: actions/upload-artifact@v4
         with:

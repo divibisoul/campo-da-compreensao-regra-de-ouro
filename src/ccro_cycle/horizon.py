@@ -533,6 +533,13 @@ def _validate_formula_trace(
             findings.append(f"RECIPROCAL_OPERATION_MISSING:{operation}")
             continue
         _verify_refs(result.get("evidence_refs"), evidence_dir, f"{target_id}:{operation}", findings)
+        recursive = result.get("recursive_application")
+        if not isinstance(recursive, dict) or recursive.get("status") != "COMPLETED":
+            findings.append(f"RECURSIVE_OPERATION_SELF_APPLICATION_MISSING:{operation}")
+        else:
+            if not _nonempty_text(recursive.get("result")):
+                findings.append(f"RECURSIVE_OPERATION_RESULT_MISSING:{operation}")
+            _verify_refs(recursive.get("evidence_refs"), evidence_dir, f"{target_id}:{operation}:recursive", findings)
 
     self_application = trace.get("self_application")
     if not isinstance(self_application, dict) or self_application.get("status") != "COMPLETED":

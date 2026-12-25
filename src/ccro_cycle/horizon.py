@@ -975,6 +975,20 @@ def persist_horizon_cycle(cycle_record: dict[str, Any], output_dir: Path) -> dic
     if not cycle_record["cycle_executed"]:
         if cycle_record.get("status") != "HORIZON_INCOMPLETE":
             raise ValueError("Incomplete attempt has inconsistent status")
+        target_summaries = cycle_record.get("target_summaries", [])
+        application_records = cycle_record.get("target_application_records", [])
+        completed_target_ids = {
+            item.get("target_id") for item in target_summaries
+            if isinstance(item, dict) and item.get("cycle_executed") is True
+        }
+        detailed_records = {
+            item.get("target_id"): item for item in application_records
+            if isinstance(item, dict) and _nonempty_text(item.get("target_id"))
+        } if isinstance(application_records, list) else {}
+        if completed_target_ids != set(detailed_records):
+            raise ValueError("Every locally completed target must have one persisted full application record")
+        if any(not isinstance(item.get("formula_trace"), dict) for item in detailed_records.values()):
+            raise ValueError("A completed target application record must preserve the full formula trace")
         attempt_id = cycle_record.get("attempt_id") or cycle_id
         if not isinstance(attempt_id, str) or not safe_component.fullmatch(attempt_id) or ".." in attempt_id:
             raise ValueError("Invalid attempt_id path component")

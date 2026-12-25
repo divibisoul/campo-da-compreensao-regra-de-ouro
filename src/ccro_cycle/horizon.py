@@ -283,6 +283,17 @@ ADVANCE_TRIGGERS = {
     "NEW_PERSPECTIVE", "NON_ERROR_INPUT", "SUCCESS_SIGNAL", "NEUTRAL_SIGNAL",
     "RELATION_DISCOVERED", "OBSERVATION", "DISCOVERY", "CONTEXT_CHANGE",
 }
+CANONICAL_PREFLIGHT_CHECKS = (
+    "THREE_GATE_CRITERIA",
+    "NINE_SDTAN_PHASES",
+    "FOURTEEN_AUDIT_DIMENSION_CRITERIA",
+    "EIGHT_STATE_DEFINITIONS",
+    "SIX_CLASS_DEFINITIONS",
+    "ENR_MRO_RE_SCHEMAS",
+    "TWENTY_SEVEN_POSITION_MAPPING",
+    "THIRTY_MODE_REGISTRY",
+    "RULE_INVENTORY_RECONCILED",
+)
 
 
 def _nonempty_text(value: Any) -> bool:
@@ -498,6 +509,26 @@ def _validate_formula_trace(
     return findings, input_class
 
 
+def _validate_canonical_preflight(preflight: Any, evidence_dir: Path) -> list[str]:
+    """Prevent a local target pass from bypassing unresolved global definitions."""
+    findings: list[str] = []
+    if not isinstance(preflight, dict) or preflight.get("status") != "PASS":
+        return ["CANONICAL_PREFLIGHT_MISSING_OR_BLOCKED"]
+    checks = preflight.get("checks")
+    if not isinstance(checks, dict):
+        return ["CANONICAL_PREFLIGHT_CHECKS_MISSING"]
+    for check_id in CANONICAL_PREFLIGHT_CHECKS:
+        item = checks.get(check_id)
+        if not isinstance(item, dict) or item.get("status") != "PASS":
+            findings.append(f"CANONICAL_DEFINITION_UNRECOVERED:{check_id}")
+            continue
+        if not _string_list(item.get("definition_refs")):
+            findings.append(f"CANONICAL_DEFINITION_SOURCE_MISSING:{check_id}")
+        _verify_refs(item.get("evidence_refs"), evidence_dir, f"canonical-preflight:{check_id}", findings)
+    _verify_refs(preflight.get("evidence_refs"), evidence_dir, "canonical-preflight:integrated", findings)
+    return findings
+
+
 def apply_horizon_cycle(
     queue: dict[str, Any],
     cycle_input: dict[str, Any],
@@ -562,6 +593,11 @@ def apply_horizon_cycle(
         findings.append("TRIGGER_NOT_ACTIONABLE")
     else:
         _verify_refs(trigger.get("evidence_refs"), evidence_dir, "cycle:trigger", findings)
+
+    canonical_preflight_findings = _validate_canonical_preflight(
+        cycle_input.get("canonical_preflight"), evidence_dir
+    )
+    findings.extend(canonical_preflight_findings)
 
     queue_items = queue.get("items")
     manifest = queue.get("manifest")
@@ -662,6 +698,9 @@ def apply_horizon_cycle(
         "trigger": trigger,
         "formula": "R(n+1)=F(T(I(A(O,C),C),C),C)",
         "formula_stages": list(FORMULA_STAGES),
+        "canonical_preflight_checks": list(CANONICAL_PREFLIGHT_CHECKS),
+        "canonical_preflight_state": "PASS" if not canonical_preflight_findings else "BLOCKED",
+        "canonical_preflight_findings": canonical_preflight_findings,
         "reciprocal_operations": list(RECIPROCAL_OPERATIONS),
         "universal_absorption": True,
         "target_count": len(queue_items),

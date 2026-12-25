@@ -565,6 +565,55 @@ def _validate_formula_trace(
     return findings, input_class
 
 
+
+CYCLE_ABSORPTION_DISPOSITIONS = {
+    "INTEGRATED", "PRESERVED_CONTEXT", "EXPANSION_TRIGGERED",
+    "SUCCESS_MECHANISM_RETAINED", "NO_CHANGE_JUSTIFIED",
+}
+
+
+def _validate_cycle_input_absorptions(
+    inputs: Any,
+    evidence_dir: Path,
+) -> tuple[list[str], Counter[str]]:
+    """Assimilate cycle-level incoming material independently of target completion.
+
+    This permits a new perspective or successful/neutral input to be genuinely
+    preserved and metabolized even while the full 364-target horizon remains
+    blocked. It never promotes the whole horizon by itself.
+    """
+    findings: list[str] = []
+    classes: Counter[str] = Counter()
+    if not isinstance(inputs, list) or not inputs:
+        return ["CYCLE_INPUT_ABSORPTION_MISSING"], classes
+    seen_ids: set[str] = set()
+    for index, item in enumerate(inputs):
+        if not isinstance(item, dict):
+            findings.append(f"CYCLE_INPUT_ABSORPTION_INVALID:{index}")
+            continue
+        input_id = item.get("input_id")
+        input_class = item.get("input_class")
+        if not _nonempty_text(input_id) or input_id in seen_ids:
+            findings.append(f"CYCLE_INPUT_ID_INVALID:{index}")
+        else:
+            seen_ids.add(input_id)
+        if input_class not in ABSORPTION_CLASSES:
+            findings.append(f"CYCLE_INPUT_CLASS_INVALID:{index}")
+        else:
+            classes[input_class] += 1
+        for key in ("absorbed_content", "evolutionary_effect", "reason"):
+            if not _nonempty_text(item.get(key)):
+                findings.append(f"CYCLE_INPUT_MISSING:{index}:{key}")
+        if item.get("disposition") not in CYCLE_ABSORPTION_DISPOSITIONS:
+            findings.append(f"CYCLE_INPUT_DISPOSITION_INVALID:{index}")
+        if not _string_list(item.get("affected_relations"), allow_empty=True):
+            findings.append(f"CYCLE_INPUT_RELATIONS_INVALID:{index}")
+        if not _string_list(item.get("source_refs")):
+            findings.append(f"CYCLE_INPUT_SOURCES_MISSING:{index}")
+        _verify_refs(item.get("evidence_refs"), evidence_dir, f"cycle-input:{input_id or index}", findings)
+    return findings, classes
+
+
 def _validate_canonical_preflight(preflight: Any, evidence_dir: Path) -> list[str]:
     """Prevent a local target pass from bypassing unresolved global definitions."""
     findings: list[str] = []
@@ -657,6 +706,11 @@ def apply_horizon_cycle(
         findings.append("TRIGGER_NOT_ACTIONABLE")
     else:
         _verify_refs(trigger.get("evidence_refs"), evidence_dir, "cycle:trigger", findings)
+
+    cycle_input_absorption_findings, cycle_input_classes = _validate_cycle_input_absorptions(
+        cycle_input.get("input_absorptions"), evidence_dir
+    )
+    findings.extend(cycle_input_absorption_findings)
 
     predecessor_state_sha256 = cycle_input.get("predecessor_state_sha256")
     inherited_context = cycle_input.get("inherited_context")
@@ -798,6 +852,9 @@ def apply_horizon_cycle(
         "canonical_preflight_findings": canonical_preflight_findings,
         "reciprocal_operations": list(RECIPROCAL_OPERATIONS),
         "universal_absorption": True,
+        "incoming_input_count": sum(cycle_input_classes.values()),
+        "incoming_input_classes": dict(sorted(cycle_input_classes.items())),
+        "cycle_input_absorption_findings": cycle_input_absorption_findings,
         "target_count": len(queue_items),
         "completed_target_count": updated_queue["completed_target_count"],
         "absorbed_input_count": absorbed_input_count,

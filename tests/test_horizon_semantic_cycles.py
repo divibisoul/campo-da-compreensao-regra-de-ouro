@@ -785,6 +785,19 @@ class SemanticCycleTests(unittest.TestCase):
             for item in result["cycle_record"]["findings"]
         ))
         self.assertEqual(result["updated_ladder"], ladder)
+        proposed = result["cycle_record"]["proposed_rung_state_snapshot"]
+        self.assertEqual(proposed["current_rung_id"], "JACOB-0001")
+        self.assertEqual(len(proposed["rungs"][0]["layers"]), len(ladder["rungs"][0]["layers"]) + 1)
+        self.assertEqual(result["cycle_record"]["rung_state_snapshot"], ladder)
+        saved = persist_horizon_cycle(
+            result["cycle_record"],
+            self.root / "incomplete-step-runtime",
+        )
+        persisted = json.loads(Path(saved["cycle_path"]).read_text(encoding="utf-8"))
+        self.assertEqual(
+            persisted["proposed_rung_state_snapshot"]["rungs"][0]["layers"][-1]["content"],
+            cycle_input["rung_pass"]["layer_content"],
+        )
 
 
 if __name__ == "__main__":

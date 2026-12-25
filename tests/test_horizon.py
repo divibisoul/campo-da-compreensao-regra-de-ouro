@@ -182,6 +182,18 @@ class IntegratedHorizonTests(unittest.TestCase):
             self.assertTrue(result["cycle_executed"])
             self.assertEqual(result["status"], "WHOLE_HORIZON_CC_RO_COMPLETED")
             self.assertEqual(result["completed_target_count"], 2)
+    def test_queue_contract_absorbs_all_input_classes_and_recursive_operations(self):
+        cycle_result = {"global_reapplication_id": "REAPPLY-TEST", "cycle_id": "CYCLE-TEST"}
+        reapplication = {
+            "reapplication_id": "REAPPLY-TEST",
+            "targets": [{"target_id": "T-001", "target_type": "test", "label": "test"}],
+        }
+        queue = build_horizon_queue(cycle_result, reapplication, "HORIZON-TEST")
+        contract = queue["operating_contract"]
+        self.assertIn("universally_absorb_all_input_classes", contract["regra_de_ouro"])
+        self.assertEqual(contract["reciprocal_operations"], ["CCxRO", "ROxCC", "CCxCC", "ROxRO"])
+        self.assertTrue(contract["recursive_self_application"])
+
 
 if __name__ == "__main__":
     unittest.main()

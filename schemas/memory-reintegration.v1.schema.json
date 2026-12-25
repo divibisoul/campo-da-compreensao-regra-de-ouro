@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/ccro/semantic-cycle-series-150-ro05-20261225/schemas/memory-reintegration.v1.schema.json",
+  "title": "CC–RO Responsible Memory and Forgetting Reintegration Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["record_id","target_id","target_type","observer_id","relationship_id","discovery","checked_scopes","knowledge","impact","active_responsibilities","next_action","triune_review","recovery_disposition","resolution","recovery_evidence_refs","understanding_evidence_refs","reintegration_evidence_refs","repair_evidence_refs","verification_refs"],
+  "properties": {
+    "record_id":{"type":"string","minLength":1},
+    "target_id":{"type":"string","minLength":1},
+    "target_type":{"type":"string","minLength":1},
+    "observer_id":{"type":"string","minLength":1},
+    "relationship_id":{"type":"string","minLength":1},
+    "discovery":{"type":"object","additionalProperties":false,"required":["trigger","detected_at"],"properties":{"trigger":{"type":"string","minLength":1},"detected_at":{"type":"string","minLength":1}}},
+    "checked_scopes":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["scope","state"],"properties":{"scope":{"type":"string","minLength":1},"state":{"enum":["CHECKED","NOT_AVAILABLE","NOT_IN_SCOPE"]},"result":{"type":"string"}},"allOf":[{"if":{"properties":{"state":{"const":"CHECKED"}},"required":["state"]},"then":{"required":["result"],"properties":{"result":{"type":"string","minLength":1}}}}]}},
+    "knowledge":{"type":"object","additionalProperties":false,"required":["known_facts","unknowns","source_refs"],"properties":{"known_facts":{"type":"array","items":{"type":"string"}},"unknowns":{"type":"array","items":{"type":"string"}},"source_refs":{"type":"array","items":{"type":"string","minLength":1}}}},
+    "impact":{"type":"string","minLength":1},
+    "active_responsibilities":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["description","status"],"properties":{"description":{"type":"string","minLength":1},"status":{"enum":["OPEN","IN_PROGRESS","REPAIRED","CLOSED","NOT_APPLICABLE"]},"reason":{"type":"string"}}}},
+    "next_action":{"type":"string","minLength":1},
+    "triune_review":{"type":"object","additionalProperties":false,"required":["creation_knowledge","continuity_responsibility","transformation_manifestation"],"properties":{"creation_knowledge":{"$ref":"#/$defs/lens"},"continuity_responsibility":{"$ref":"#/$defs/lens"},"transformation_manifestation":{"$ref":"#/$defs/lens"}}},
+    "recovery_disposition":{"enum":["PENDING","RECOVERED","UNRECOVERABLE_DOCUMENTED"]},
+    "unrecoverable_reason":{"type":"string"},
+    "resolution":{"type":"object","additionalProperties":false,"required":["recovered","understood","reintegrated","repaired","verified"],"properties":{"recovered":{"type":"boolean"},"understood":{"type":"boolean"},"reintegrated":{"type":"boolean"},"repaired":{"type":"boolean"},"verified":{"type":"boolean"}}},
+    "recovery_evidence_refs":{"type":"array","items":{"type":"string","minLength":1}},
+    "understanding_evidence_refs":{"type":"array","items":{"type":"string","minLength":1}},
+    "reintegration_evidence_refs":{"type":"array","items":{"type":"string","minLength":1}},
+    "repair_evidence_refs":{"type":"array","items":{"type":"string","minLength":1}},
+    "verification_refs":{"type":"array","items":{"type":"string","minLength":1}}
+  },
+  "$defs":{"lens":{"type":"object","additionalProperties":false,"required":["state","notes"],"properties":{"state":{"enum":["REVIEWED","OPEN","NOT_APPLICABLE"]},"notes":{"type":"string","minLength":1},"reason":{"type":"string"}},"allOf":[{"if":{"properties":{"state":{"const":"NOT_APPLICABLE"}},"required":["state"]},"then":{"required":["reason"],"properties":{"reason":{"type":"string","minLength":1}}}}]}}
+}

@@ -18,17 +18,19 @@ Cada degrau aceito eleva o horizonte do conjunto inteiro. As versões histórica
 - Premissas internas do modelo não são apresentadas como conclusões científicas.
 - Tradição, fonte, identidade, função, relação e analogia do modelo permanecem distintas.
 
-## Estado atual — 2026-12-22
+## Estado atual da branch candidata — 2026-12-25
 
-- Engine: **v0.6.0** (alvos globais incluem fontes, ramos tradicionais e limites de categoria).
-- Corpus: **149 registros RG**. A antiga RG-147 sobre elevação integral foi migrada para RG-152; a nova RG-147 recebida trata da inclusão de Lakshmi.
-- Quatro referências RG-135–RG-138 continuam não localizadas; seis formulações históricas RG-31/32/99–102 seguem ausentes.
-- Fonte integral Shiva–Shakti, Trimurti, Avatares e Tridevi preservada em [documento recebido](docs/SHIVA-SHAKTI-TRIMURTI-AVATARES-TRIDEVI-RECEBIDO.md).
-- Tridevi clássica: Saraswati, Lakshmi e Parvati. Kali permanece na configuração ampliada de quatro modos de Śakti do CC–RO, não como substituta de Lakshmi.
-- Hanuman é tratado como figura masculina/Rudra-linked em tradições específicas, e não como Deusa ou membro da Tridevi.
-- Sequências Dashavatara do Vāmana Purāṇa e do Narasiṃha Purāṇa estão separadas por fonte.
-- Novo horizonte: **364 registros individuais em 44 categorias** (345 alvos-base + 19 regras alternativas). Todos permanecem pendentes de execução semântica.
-- CI v0.5.0 anterior: [run #51142190713 — 18/18 testes aprovados para o horizonte anterior de 317 alvos](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51142190713). CI v0.6.0: [run #51145027117 — 18/18 testes aprovados](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51145027117); manifesto durável e fila do motor reconciliados em 364 IDs únicos/44 categorias.
+- Engine: **v0.8.0**; `pyproject.toml` e `src/ccro_cycle/engine_v2.py` declaram a mesma versão. O motor usa `data/tocha.v20.json` e `data/manifestations.v6.json` como defaults.
+- Tocha atual: **v20**, sucessora explícita de v19; a cadeia v5–v20 preserva cada versão e seus respectivos pais. Tocha v4 permanece como snapshot histórico da linha main.
+- Corpus atual: **168 registros RG únicos**, sem duplicatas, no intervalo RG-00..RG-177 (178 posições). Dez IDs não possuem registro: RG-135–RG-138 e RG-153–RG-158. As seis formulações históricas RG-31, RG-32 e RG-99–RG-102 continuam ausentes; não foram reconstruídas por inferência.
+- Horizonte atual: **497 alvos em 46 categorias** (477 alvos-base + 20 rotas alternativas), registrado em `data/horizon-cycle.v18.json`. O manifesto gerado pela CI confirma 497 itens/46 categorias.
+- Estado semântico: **0 alvos concluídos**; `cycle_executed=false`. Fila persistida e CI aprovada não equivalem à execução semântica individual.
+- Tridevi clássica: Saraswati, Lakshmi e Parvati. Kali permanece na configuração ampliada de quatro modos de Śakti do CC–RO, não como substituta de Lakshmi. Hanuman permanece figura masculina/Rudra-linked em tradições específicas, não Deusa ou membro da Tridevi.
+- Sequências Dashavatara do Vāmana Purāṇa e do Narasiṃha Purāṇa permanecem separadas por fonte.
+- CI do HEAD atual `62e09d2b68538a366d5a5f201b5cac1b4730f2c0`: [run #51236354123 — SUCCESS, 45 testes](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51236354123). O log confirma a construção da fila 497/46; não afirma execução semântica.
+- Integração: a branch está 279 commits à frente e 2 atrás de `main`; as divergências com os dois commits mais recentes de `main` continuam pendentes de reconciliação. Não promover/mesclar até comparar e revalidar.
+
+
 
 ## Documentação
 
@@ -43,12 +45,13 @@ Cada degrau aceito eleva o horizonte do conjunto inteiro. As versões histórica
 - [Auditoria Shiva–Shakti, Trimurti, Avatares e Tridevi](docs/AUDITORIA-SHIVA-SHAKTI-TRIMURTI-AVATARES-TRIDEVI-2026-12-22.md)
 - [Dados estruturados Shiva–Shakti, Trimurti, Avatares e Tridevi](data/shiva-shakti-trimurti-tridevi.v1.json)
 - [Manifesto do horizonte v2](data/horizon-cycle.v2.json)
-- [Tocha v6](data/tocha.v4.json)
+- [Tocha v20 — snapshot atual da branch candidata](data/tocha.v20.json)
+- [Tocha v4 — snapshot histórico da linha main](data/tocha.v4.json)
 - [Registro de abertura do horizonte v2](records/CICLO-HORIZONTE-360-002-REABERTO-2026-12-22.md)
 
 A transcrição integral dos prompts históricos e a recuperação das formulações originais ausentes continuam em andamento.
 
-- [Evidência durável da CI v0.6.0](records/CI-51145027117-EVIDENCIA-DURAVEL.md)
+- [Evidência durável histórica da CI v0.6.0](records/CI-51145027117-EVIDENCIA-DURAVEL.md)
 ## Auditoria 360° e RG-159–RG-170
 
 A branch de auditoria registra a fonte recebida, RG-159–RG-170, E86–E106, os 19 órgãos, seis classes nutricionais, autoaplicação das 14 dimensões, contrato AC, manual para outra IA e horizonte v4. A Tocha v6 registra 161 regras existentes no intervalo RG-00..RG-170 (dez lacunas) e 447 alvos pendentes. Nenhum desses registros declara execução semântica: o ciclo global permanece não executado até que cada alvo tenha CC, RO, evidências, retorno e nivelamento.

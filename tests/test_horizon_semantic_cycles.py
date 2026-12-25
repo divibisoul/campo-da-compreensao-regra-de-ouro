@@ -399,6 +399,25 @@ class SemanticCycleTests(unittest.TestCase):
         self.assertFalse(result["cycle_record"]["cycle_executed"])
         self.assertIn("TRIGGER_NOT_ACTIONABLE", result["cycle_record"]["findings"])
 
+    def test_incomplete_attempt_is_preserved_without_consuming_cycle_number(self):
+        queue, cycle_input = self.valid_item()
+        cycle_input["attempt_id"] = "CCRO-150-C001-TRY-001"
+        cycle_input["target_results"][0]["formula_trace"].pop("fusion")
+        attempt = apply_horizon_cycle(queue, cycle_input, self.evidence)
+        self.assertFalse(attempt["cycle_record"]["cycle_executed"])
+        runtime = self.root / "runtime"
+        attempt_saved = persist_horizon_cycle(attempt["cycle_record"], runtime)
+        self.assertEqual(attempt_saved["persistence_state"], "ATTEMPT_ONLY_NOT_COUNTED")
+        self.assertTrue(Path(attempt_saved["cycle_path"]).is_file())
+
+        queue, cycle_input = self.valid_item()
+        cycle_input["attempt_id"] = "CCRO-150-C001-COMPLETED"
+        completed = apply_horizon_cycle(queue, cycle_input, self.evidence)
+        self.assertTrue(completed["cycle_record"]["cycle_executed"])
+        completed_saved = persist_horizon_cycle(completed["cycle_record"], runtime)
+        self.assertEqual(completed_saved["persistence_state"], "LEDGER_AND_SNAPSHOT")
+        self.assertTrue(Path(completed_saved["cycle_path"]).is_file())
+
     def test_persistence_is_append_only_and_rejects_duplicate_cycle_file(self):
         queue, cycle_input = self.valid_item()
         result = apply_horizon_cycle(queue, cycle_input, self.evidence)

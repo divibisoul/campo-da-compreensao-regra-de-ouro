@@ -138,5 +138,31 @@ class ManifestationCapabilityTests(unittest.TestCase):
         self.assertEqual(assess_manifestation(record)["state"], "COMPREENDIDA")
 
 
+    def test_manifestation_engine_applies_its_own_gate(self):
+        engine_record = create_capability_record(
+            rule_id="CAP-MANIFESTATION-ENGINE-SELF-AUDIT",
+            rule_statement="O avaliador também precisa demonstrar a capacidade que classifica.",
+            purpose="Impedir que o mecanismo se declare operante sem evidência.",
+            comprehension={
+                "meaning": "O classificador deve obedecer ao próprio critério de evidência.",
+                "boundaries": "Testes locais não demonstram integração em runtime.",
+                "relationships": "Código, testes, evidências e runtime são camadas distintas.",
+            },
+            mechanism={
+                "trigger": "Receber um registro de capacidade.",
+                "operation": "Classificar o estado mais forte sustentado pelas evidências.",
+                "observable_output": "Estado, achados e permissões explícitas de alegação.",
+            },
+            artifact_id="src/ccro_cycle/manifestation.py",
+            observed_behavior="A função assess_manifestation retorna VERIFICADA sem alegar operação em runtime.",
+            evidence_refs=["test-fixture:self-audit"],
+            tests={"status": "PASSED", "evidence_ref": "test-fixture:self-audit-passed"},
+        )
+        assessment = assess_manifestation(engine_record)
+        self.assertEqual(assessment["state"], "VERIFICADA")
+        self.assertTrue(assessment["capability_claim_allowed"])
+        self.assertFalse(assessment["runtime_operating_claim_allowed"])
+
+
 if __name__ == "__main__":
     unittest.main()

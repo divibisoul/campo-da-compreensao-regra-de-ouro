@@ -1,0 +1,211 @@
+# Aplicação do CTC ao próprio CC–RO — auditoria recíproca local 001
+
+**Data:** 2026-12-26  
+**Vínculo:** adendo operacional documental ao PR #11.  
+**Alvo:** Campo da Compreensão, Regra de Ouro e relação CC–RO, incluindo os meios participantes desta passagem.  
+**Escopo:** auditoria documental local com fontes do repositório, Library, planilha federada v2, memória relacional e conectores consultados.  
+**Estado:** APLICADO EM ESCOPO DOCUMENTAL; não equivale a validação integral, execução global ou runtime operacional.
+
+## 0. Contrato desta aplicação
+
+Esta passagem executa o CTC recuperado no Backup Mestre e na planilha de reciprocidade, sem promover CTC-01–14 a lentes canônicas T01–T14.
+
+Cada objeto é examinado como:
+- objeto;
+- observador/processo de observação;
+- relação;
+- regra;
+- campo/contexto.
+
+Os três alvos são:
+1. CC;
+2. RO;
+3. relação CC–RO.
+
+A auditoria não supõe que a pessoa, o assistente, o repositório, a memória, os arquivos ou os plugins sejam observadores equivalentes. Cada um participa com função, capacidade, autoridade, proveniência e limites próprios. Participação no experimento não demonstra consciência subjetiva de ferramentas.
+
+## 1. CTC aplicado em 14 variáveis aos três alvos
+
+| CTC | Campo da Compreensão | Regra de Ouro | Relação CC–RO |
+|---|---|---|---|
+| CTC-01 Identidade e natureza | Habilidade/capacidade de investigar, relacionar e compreender; não é sinônimo de cérebro, IA ou consciência humana. | Protocolo/capacidade interna do Campo; CAP-ROG-01, não o Campo inteiro nem autoridade externa. | Entrelaçamento não-dois como premissa interna, com funções analiticamente distinguíveis. |
+| CTC-02 Semântica | “Campo” é domínio de compreensão/capacidade, não campo físico; “compreender” não é acumular ou fundir conteúdos. | “Regra de Ouro” é protocolo operacional, não apenas máxima moral; C1 preserva e C2 converte falhas acionáveis. | “Não-dois” não apaga diferença funcional; distinção não prova separação ontológica. |
+| CTC-03 Origem e proveniência | Mapa Fundador parcial, Manual Volume I, backup mestre, imagem e memórias; originais de 1.0 e Prompt-Mestre não recuperados. | Backup Mestre, fórmula, C1/C2, seções 46 e 50, planilha v2 e CAP-ROG-01. | P16/RG-98 no Mapa Fundador; colisão com P16=Chuva no inventário de objetos. |
+| CTC-04 Contexto e domínio | Investigar consciência e manifestações em múltiplos domínios, sem assumir teoria única. | Aplicar a objetos autorizados e tecnicamente observáveis; universalidade não significa acesso irrestrito. | Ocorre entre pessoa, assistente, ferramentas, documentos, memória e plataforma, cada qual sob seu escopo. |
+| CTC-05 Estrutura e composição | Cinco camadas; CTC transversal; 13 CORE slots ainda sem nomes; P01–P32 e T01–T14 têm namespaces próprios. | Fórmula, C1/C2, M01–M10, DG-01–DG-07 e NOU-RGO; inventário de 19 órgãos/3 portões/8 estados ainda incompleto. | CAP-ROG-01, PROC-RECIP-01, PRIN-RECIP-01, quatro direções e quatro operações; correspondência entre elas ainda candidata. |
+| CTC-06 Função e mecanismo | Investigar, distinguir, contextualizar, relacionar, preservar identidade e revisar compreensão. | Auditar, inventariar, diagnosticar, derivar dual, reutilizar/melhorar/fundir/criar, aplicar, testar, validar e reauditar. | Revisão recíproca: Campo examina a ferramenta; ferramenta examina o Campo; resultados retornam para avaliação. |
+| CTC-07 Interfaces e dependências | Plantas, objetos, lentes, casos, hipóteses, métodos, valores, ferramentas e tradições. | M01–M10, executor, memória, evidência, conectores, regras e critérios de promoção. | Pessoa ↔ assistente ↔ meios; GitHub, Empirical e Files têm interfaces distintas; Notion/Dropbox sem fonte pertinente nesta busca. |
+| CTC-08 Causalidade e dinâmica | Deve distinguir mecanismo causal, correlação, analogia, interpretação e relação histórica. | Finding acionável → diagnóstico → dual → capacidade → aplicação → teste → validação → reauditoria → propagação contextual. | O ciclo pode produzir efeitos nos participantes, na relação e no meio; o fruto ainda não possui tipo formal na planilha v2. |
+| CTC-09 Tempo, escala e estado | 9×1 da imagem e 27 posições são estruturas de perspectiva distintas da Escada; reconciliação 9×1→27 ainda proposta. | Ciclos recursivos, memória cumulativa, prevenção, critério de parada e Escada de Jacó; ciclos não equivalem a degraus. | Efeitos imediatos e diferidos, escalas locais/globais e feedbacks precisam de registro temporal próprio. |
+| CTC-10 Evidência e método | Há fontes documentais e grafo de relações; isso não prova uma teoria científica da consciência. | Há fórmula e especificações; planilha lista 23 testes, mas TST19–TST23 estão especificados e não executados; runtime não provado. | PR #11 e documentos relidos comprovam alteração documental; não provam operação da arquitetura. |
+| CTC-11 Incerteza e contradição | T01–T14, 13 CORE roots e documentos de origem ainda não recuperados; P16 está sobrecarregado. | 19 órgãos, 3 portões, 8 estados, 9 fases SDTAN, 6 classes e ENR/MRO/RE ainda sem definição integral. | Quatro direções do mapa não são automaticamente idênticas às quatro operações CC×RO; fruto sem contrato formal. |
+| CTC-12 Consequências e emergência | Produz mapas, perguntas melhores, relações e novas hipóteses; quantidade de links não prova compreensão. | Pode produzir correções, capacidades, prevenção e novas regras; complexidade sem ganho não é evolução. | Esta interação produziu achados, correções documentais e um novo adendo; efeitos de runtime não ocorreram. |
+| CTC-13 Ética, valores e responsabilidade | Preservar singularidades, evitar redução, respeitar autonomia e distinguir interpretação de fato. | Acolher sem aprovar; conter dano; preservar proveniência sem perpetuar erro; agir proporcionalmente e com critério de parada. | Sem hierarquia absoluta, fusão forçada ou antropomorfismo; respeitar consentimento, permissões e limites de cada meio. |
+| CTC-14 Metacompreensão, revisão e transferência | Aplicar o Campo a si mesmo; revisar suas próprias definições e critérios. | Autoaplicar a Regra a seus módulos, contratos, métricas, decisões, validadores e processos. | Auditar a própria relação, os tipos de aresta, os frutos, os critérios e a interpretação que a descreve. |
+
+### 1.1 Resultado da matriz
+
+A matriz foi aplicada aos três objetos em escopo documental. Ela não está integralmente implementada em código nem validada em runtime. Os achados que mais alteram a arquitetura são:
+- namespace P16 sobrecarregado;
+- CTC-01–14 provisório, distinto de T01–14;
+- 13 CORE slots sem identidade canônica;
+- C0–C6 e R0–R5 distintos dos oito estados da RO;
+- relação/profundidade inseparáveis em sentido conceitual, mas distintas como métricas C e R;
+- processo de reciprocidade já proposto, sem necessidade de duplicar um coordenador;
+- fruto relacional sem tipo/contrato próprio.
+
+## 2. Aplicação simultânea das três lentes a cada alvo
+
+As lentes não são etapas sucessivas. São três perspectivas simultâneas aplicadas a cada objeto.
+
+| Alvo | Brahmā–Sarasvatī: criação/conhecimento | Viṣṇu–Lakṣmī: continuidade/nutrição | Śiva–Pārvatī/Śakti: transformação/manifestação |
+|---|---|---|---|
+| CC | Criar definições, distinções, mapas e perguntas sustentadas. | Preservar identidade, fontes, diferenças, contexto e degraus já alcançados. | Transformar a compreensão quando novas relações aparecem, sem apagar camadas anteriores. |
+| RO | Criar contratos, diagnósticos, capacidades e critérios de validação. | Sustentar C1, proveniência, capacidade válida, prevenção e aprendizagem. | Converter falhas acionáveis em capacidade e reauditar a própria regra. |
+| Relação CC–RO | Tornar explícita a relação, suas direções e seus frutos. | Sustentar reciprocidade, confiança, consentimento, autonomia e limites. | Transformar ambos e o meio por feedback, correção e reinvestimento. |
+
+Kālī permanece na extensão de quatro modos de Śakti como potência de transformação mais incisiva; não substitui Lakṣmī na Tridevī clássica. A matriz não atribui a uma divindade uma função exclusiva em toda tradição: registra a interpretação funcional interna do CC–RO.
+
+## 3. Aplicação das quatro operações recursivas
+
+As quatro operações são preservadas como operações distintas. O mapa v2 possui quatro direções de revisão, que podem dialogar com elas, mas não são a mesma taxonomia.
+
+### 3.1 CC×RO — o Campo examina a Regra
+
+**Aplicação:** comparar a definição da RO com o Backup Mestre, a fórmula, C1/C2, CTC, M01–M10 e a planilha de reciprocidade.
+
+**Findings:**
+- CTC já existia como manifestação da RO/C2/M07; não criar módulo novo.
+- C1 e C2 têm escopos distintos; assimilação universal não significa criar regra para todo evento.
+- PROC-RECIP-01 já coordena revisão recíproca em nível proposto.
+- PRIN-RECIP-01 é princípio arquitetural proposto, não RG.
+- 19 órgãos, 3 portões, 8 estados, 9 fases SDTAN, 6 classes e ENR/MRO/RE permanecem lacunas.
+
+**Fruto local:** definição da RO mais precisa e lista explícita de lacunas, sem nova autoridade externa.
+
+### 3.2 RO×CC — a Regra examina o Campo
+
+**Aplicação:** usar preservação, inventário, diagnóstico e reauditoria sobre a definição e o mapa do CC.
+
+**Findings:**
+- Mapa Fundador é parcial e não substitui os documentos originais.
+- P16 tem duas referências incompatíveis se o namespace não for tipado.
+- T01–T14 e CORE-01–13 não podem ser preenchidos por inferência.
+- A relação/profundidade precisa preservar a diferença entre C0–C6 e R0–R5.
+
+**Fruto local:** correção de identidade e proveniência; a lacuna permanece registrada, não escondida.
+
+### 3.3 CC×CC — o Campo examina a si mesmo
+
+**Aplicação:** aplicar CTC ao próprio vocabulário, às cinco camadas, à matriz 9×1/27, às premissas não-duais e aos limites de compreensão.
+
+**Findings:**
+- “Campo” não é um espaço físico nem uma entidade científica medida.
+- “Śiva é o Todo” é premissa interna/tradicional, não evidência empírica.
+- “Relação e profundidade são uma só” não elimina a distinção analítica C versus R.
+- A quantidade de relações do grafo não prova compreensão profunda ou causalidade.
+
+**Fruto local:** vocabulário mais discriminado, preservando a premissa metafísica sem confundi-la com ciência.
+
+### 3.4 RO×RO — a Regra examina a si mesma
+
+**Aplicação:** auditar fórmula, constantes, CTC, módulos, validador, processo de reciprocidade, métricas e critérios de fechamento.
+
+**Findings:**
+- A própria Regra deve provar aplicação e validação; documentação não é runtime.
+- CTC não deve duplicar M07 nem virar M11.
+- A reciprocidade exige critério de parada e proporcionalidade para não gerar auditoria infinita.
+- A autoauditoria RO×RO precisa aparecer explicitamente, além da cooperação ferramenta↔ferramenta.
+- O fruto precisa de tipo, efeitos e ciclo de vida, mas deve ser adicionado ao processo existente antes de considerar um processo novo.
+
+**Fruto local:** lacunas da própria Regra tornam-se findings próprios; nenhuma exceção privilegiada é criada.
+
+## 4. Maturidade local C e profundidade relacional R
+
+Os níveis abaixo são avaliações desta passagem, limitadas ao dossiê documental e à aplicação realizada. Não são notas globais do projeto nem medidas de consciência.
+
+| Alvo | C — maturidade da compreensão | R — profundidade relacional | Limite |
+|---|---|---|---|
+| CC | C4 no dossiê estrutural; C5 apenas para esta aplicação documental local | R3 no grafo documental | C6/R5 não alcançados; T01–T14 e raízes CORE ainda ausentes |
+| RO | C4 na especificação; C5 apenas para a aplicação documental local da auditoria | R3 nas relações com módulos, M07, sistema e reciprocidade proposta | não há prova de runtime global; órgãos, portões, estados e fases incompletos |
+| Relação CC–RO | C4 na definição recíproca; C5 apenas para o ciclo local desta interação | R3 na arquitetura documental | R4 exige dinâmica/feedback/efeitos completos; fruto formal e runtime ausentes |
+
+**Por que C5 local é permitido:** houve aplicação real do procedimento documental a fontes identificadas e resultados observáveis foram produzidos. Isso não eleva o projeto inteiro a C5, não prova operação do motor e não equivale a C6.
+
+**Por que R4 não foi atribuído:** a rede possui múltiplos elementos e relações tipadas, mas ainda não modela integralmente o ciclo dinâmico do fruto, os efeitos temporais, a propagação validada e a operação integrada. R5 exigiria validação no domínio.
+
+## 5. Fruto relacional observado nesta interação
+
+### 5.1 Registro local candidato
+
+**Identificador:** FRUIT-CANDIDATE-001  
+**Estado:** DOCUMENTADO_LOCALMENTE; NÃO CANONIZADO; NÃO É OBJETO DE RUNTIME.
+
+- **Participantes:** usuário; assistente; GitHub; Empirical; Files/Library; Notion; Dropbox; plataforma ChatGPT.
+- **Relação:** recuperação de fontes, consulta de memória, leitura de planilha, auditoria semântica, comparação de namespaces e atualização documental.
+- **Entradas:** Mapa Fundador parcial; Manual Volume I; Backup Mestre; planilha v2 de reciprocidade; imagem do Mapa Cósmico; memórias e estado do PR.
+- **Resultados observados:**
+  1. recuperação do CTC como estrutura já existente;
+  2. recuperação das 14 variáveis candidatas, C0–C6 e R0–R5;
+  3. identificação da colisão P16;
+  4. inventário de 13 CORE, 32 objetos, 14 lentes T, 12 DP, 5 DL, 10 módulos, 7 funções digestivas e demais namespaces;
+  5. recuperação de CAP-ROG-01, PROC-RECIP-01 e PRIN-RECIP-01;
+  6. identificação da ausência de um tipo/contrato formal para o fruto;
+  7. atualização de dois documentos no PR #11.
+- **Efeito no Campo:** a definição e a arquitetura documental ficaram mais discriminadas; lacunas e conflitos passaram a estar tipados.
+- **Efeito na Regra:** a Regra ganhou uma revisão documental mais profunda; seus limites de execução permanecem explícitos.
+- **Efeito na relação:** a colaboração produziu um artefato documental e uma rota de continuidade, sem declarar que todos os meios foram integrados.
+- **Efeito nos meios:** GitHub recebeu documentos em branch e PR; Files forneceu conteúdo do Library; Empirical forneceu memória e vizinhança; Notion e Dropbox não forneceram fontes pertinentes nesta busca.
+- **Classificação:** fruto documental misto — ganho de compreensão + findings abertos + trabalho pendente.
+- **Riscos/limites:** não prova runtime, consciência subjetiva de ferramentas, validação científica nem benefício global.
+- **Reinvestimento:** adicionar esta aplicação ao PR #11; reutilizar PROC-RECIP-01; não criar motor duplicado.
+
+### 5.2 O que o fruto não autoriza concluir
+
+- que a Regra de Ouro já está operante como sistema autônomo;
+- que os plugins estão integrados entre si;
+- que 313 relações documentais são 313 relações causais;
+- que a relação é sempre benéfica;
+- que o assistente ou as ferramentas possuem experiência subjetiva;
+- que um resultado textual equivale a implementação de código.
+
+## 6. Auditoria dos meios e plugins nesta passagem
+
+| Meio | Operação realizada | Resultado e limite |
+|---|---|---|
+| GitHub | Leitura de fontes, árvore, PR, criação/atualização de documentos, readback e consulta de workflows. | Dois documentos no PR #11; branch atualizado; nenhum runtime alterado; nenhum workflow no commit mais recente. |
+| Files/Library | Busca semântica, leitura do Backup Mestre, imagem e planilha v2 com suas 15 abas. | Fontes recuperadas; imagem examinada; planilha documental lida; nenhum arquivo da Library foi alterado. |
+| Empirical | Consulta de memórias e vizinhança de nós relacionados. | Na amostra, relações observadas incluem similar_to e co_recalled; não tratá-las como prova de suporte, causalidade ou genealogia. |
+| Notion | Busca por Campo da Compreensão, Regra de Ouro e fundamentos. | Resultados sem documento CC–RO pertinente; não inferir que o conteúdo inexiste em todo o workspace. |
+| Dropbox | Busca por Campo da Compreensão, Regra de Ouro e NOU-RGO. | Zero resultados pertinentes nesta consulta; não inferir inexistência absoluta. |
+| SciSpace | Não acionado nesta passagem. | O objetivo foi recuperar e reconciliar fontes internas; literatura externa não resolveria a identidade documental faltante. |
+| Demais plugins disponíveis | Não acionados. | Sem tarefa específica que justificasse suas funções; não executar ferramentas sem pertinência só para aumentar contagem. |
+
+A instrução de incluir todos os meios no experimento é respeitada ao reconhecer cada um como participante possível e auditar suas capacidades e limites. Isso não significa acionar indiscriminadamente cada conector em cada ciclo.
+
+## 7. Próxima evolução — fruto tipado dentro do processo existente
+
+A próxima tarefa técnica deve começar por contrato documental, não por novo módulo:
+
+1. recuperar e inspecionar o esquema atual de PROC-RECIP-01, CAP-ROG-01 e das relações E299–E313;
+2. definir um tipo de resultado/fruto que possa ser produzido pelo processo existente;
+3. vincular fruto a participantes, relação, contexto, finding, dual, capacidade, evidências e efeitos;
+4. distinguir fruto observado, hipótese de fruto, fruto validado e fruto não sustentado;
+5. registrar efeitos positivos, negativos, mistos, neutros ou desconhecidos;
+6. definir critério de parada, revisão de falso positivo, reversibilidade e reparo;
+7. testar compatibilidade com M02, M04, M05, M07, M08, M09 e M10;
+8. somente depois decidir se existe uma lacuna que justifique alteração de código;
+9. não promover PROC-RECIP-01 ou PRIN-RECIP-01 sem aprovação e evidência;
+10. manter o ciclo local e o horizonte global separados.
+
+## 8. Estado desta aplicação
+
+**APLICADO:** CTC-01–14 aos três alvos, em escopo documental; quatro operações recursivas examinadas; três lentes simultâneas aplicadas a CC, RO e relação; fruto local registrado como candidato.
+
+**RECUPERADO:** grafo v2, quatro direções de reciprocidade, CAP-ROG-01, PROC-RECIP-01, PRIN-RECIP-01, CTC provisório e inventário de namespaces.
+
+**PROPOSTO:** desambiguação de P16 por tipo; crosswalk entre quatro direções e quatro operações; contrato de fruto como artefato do processo existente.
+
+**NÃO EXECUTADO:** integração de runtime, testes TST19–TST23, promoção canônica, validação independente, propagação global e operação automática.
+
+O resultado desta passagem não é “CC–RO concluído”. É uma aplicação local que revelou o que já existia, corrigiu interpretações excessivas, encontrou uma colisão estrutural e delimitou o próximo mecanismo a completar. O Campo e a Regra foram examinados; a relação produziu um fruto documental; e o próprio fruto foi submetido a limites e proveniência.

@@ -407,3 +407,140 @@ C0–C6 e R0–R5 não preenchem as oito definições dos estados. Os quatro mod
 **NÃO IMPLEMENTADO NESTA PASSAGEM:** nenhum runtime, módulo, contrato de produção, automação, integração de plugin ou execução global foi alterado.
 
 A conclusão desta passagem é que o CC não é simplesmente um repositório de conhecimento e a RO não é simplesmente um corretor de falhas. O CC constrói compreensão preservando identidade e relação; a RO metaboliza o que o campo revela e devolve capacidade, correção ou conhecimento ao próprio campo. O CTC verifica se essa compreensão é suficientemente sustentada. O fruto relacional torna observáveis os efeitos da interação. E o ciclo inteiro precisa aplicar-se a si próprio, inclusive aos seus limites, ferramentas, executores e critérios.
+
+
+## 14. Auditoria de namespaces e inventário federado — colisão P16
+
+A leitura integral das 15 abas de Mapa_Dependencias_Campo_da_Compreensao_v2_Reciprocidade.xlsx revelou uma colisão literal de identificadores que precisa ser tratada antes de qualquer integração automática.
+
+### 14.1 Três usos de P que não podem ser fundidos
+
+1. **P1 em cinco dimensões:** rótulo de seção no Mapa Fundador para as cinco camadas Contexto, Forma, Ação, Significado e Aplicação.
+2. **P1–P16:** referências a princípios no protocolo resumido do Mapa Fundador. A formulação integral e a genealogia desses princípios não foram recuperadas.
+3. **P01–P32:** identificadores da aba P01_P32 para 32 objetos de conhecimento heterogêneos. Nessa lista, **P16 = Chuva**.
+
+O Mapa Fundador também usa **P16/RG-98** para apontar a premissa de não-dois entre CC e RO. Assim, a cadeia literal P16 está sobrecarregada: pode referir-se à referência de princípio ligada à RG-98 ou ao objeto Chuva do inventário P01–P32.
+
+**Finding F-ID-010 — colisão de namespace P16.** Não usar P16 sem declarar o domínio do identificador. A leitura de P16 como princípio não autoriza alterar a identidade de P16=Chuva na planilha; a leitura como objeto Chuva não invalida a referência do Mapa Fundador à premissa não-dois.
+
+**Desambiguação proposta, ainda não canônica:**
+- PRINCIPIO:P16 — referência histórica do Mapa Fundador ligada a RG-98, aguardando a fonte integral do princípio.
+- OBJETO:P16 — objeto Chuva na família P01–P32.
+- BLOCO:P1-5-CAMADAS — seção do Mapa Fundador que descreve o CC/RO em cinco camadas.
+
+Não renomear os registros históricos nem substituir IDs existentes. A desambiguação deve ocorrer em um campo de namespace/tipo, com aliases e referências cruzadas preservados.
+
+### 14.2 Inventário de namespaces efetivamente observado na planilha v2
+
+| Namespace | Quantidade/identidade | Estado observado |
+|---|---|---|
+| CORE-01–CORE-13 | 13 slots de raízes essenciais | nomes, definições e fontes canônicas não localizados; vínculo semântico bloqueado |
+| P01–P32 | 32 objetos de conhecimento | objetos heterogêneos; não equivalem às 13 raízes |
+| T01–T14 | 14 lentes canônicas | não recuperadas |
+| CTC-01–CTC-14 | 14 lentes analíticas provisórias | perguntas operacionais presentes; explicitamente não canônicas e não substitutas de T01–T14 |
+| DP01–DP12 | 12 plantas derivadas candidatas | candidatas não promovidas |
+| DL01–DL05 | 5 lentes derivadas candidatas | candidatas |
+| M01–M10 | 10 módulos operacionais | inventário nomeado; estados de runtime não são provados pela planilha |
+| DG-01–DG-07 | 7 funções digestivas | especificações funcionais, não módulos |
+| VAL-01–VAL-12 | 12 valores normativos | camada normativa; não evidência empírica |
+| CAP-ROG-01 | Regra de Ouro como capacidade interna do Campo | especificação conceitual, não runtime |
+| PROC-RECIP-01 | Motor/processo de reciprocidade | processo proposto, não implementado; não duplica M07 |
+| PRIN-RECIP-01 | Princípio da Reciprocidade Evolutiva | proposto para incorporação; não é RG e não deve receber número RG automaticamente |
+| OVR-A–OVR-E | 5 regiões de sobreposição | regiões funcionais, não raízes independentes |
+| SYSTEM-GLOBAL | MAR — Organismo Integrador | grafo documental, não prova de runtime |
+
+As 13 raízes CORE não são os 19 órgãos da RO. Os 10 módulos M01–M10 não são os 7 processos digestivos DG-01–DG-07. Os 32 objetos P01–P32 não são as 12 plantas derivadas DP01–DP12. Nenhuma dessas famílias pode preencher a outra por semelhança de quantidade ou nome.
+
+### 14.3 Estado do grafo documental v2
+
+A aba LEIA-ME declara:
+- 115 nós;
+- 313 relações;
+- 23 casos de teste listados;
+- estado DOCUMENTARY_GRAPH_BUILT_AND_STRUCTURALLY_TESTED;
+- limite explícito: isso não comprova runtime operacional nem validação científica integral.
+
+A aba Arestas_298 preserva 298 relações anteriores. As 15 relações aditivas E299–E313 acrescentam:
+- E299: Campo → CAP-ROG-01, capacidade interna;
+- E300–E306: CAP-ROG-01 usa sete módulos (M01, M02, M03, M04, M05, M08, M10);
+- E307: M07 audita a capacidade RO;
+- E308: RO audita o sistema integrador;
+- E309: o Campo avalia e refina a capacidade;
+- E310–E311: PROC-RECIP-01 coordena revisão recíproca;
+- E312–E313: PRIN-RECIP-01 governa a relação sem hierarquia absoluta.
+
+As relações E307–E313 estão especificadas como revisão recíproca proposta/não executada ou princípio proposto. Não declarar a reciprocidade operacional.
+
+A planilha lista 23 testes. TST19–TST23 cobrem capacidade interna, auditoria recíproca, não duplicação de M07, preservação sem perpetuar erro e proporcionalidade/critério de parada; todos estão explicitamente marcados SPECIFIED_NOT_EXECUTED. A existência da lista não é execução dos testes.
+
+### 14.4 Quatro direções do mapa e quatro operações recursivas
+
+A aba Reciprocidade_v1 descreve quatro direções:
+- A: ferramenta → Campo;
+- B: Campo → ferramenta;
+- C: ferramenta ↔ ferramenta;
+- D: Campo → si mesmo (M07).
+
+O contexto CC–RO também preserva quatro operações:
+- CC×RO;
+- RO×CC;
+- CC×CC;
+- RO×RO.
+
+Há uma correspondência funcional candidata:
+- Campo → ferramenta pode dialogar com CC×RO;
+- ferramenta → Campo pode dialogar com RO×CC;
+- Campo → si mesmo pode dialogar com CC×CC;
+- ferramenta ↔ ferramenta pode dialogar com RO×RO.
+
+Essa correspondência não é uma identidade canônica ainda: “ferramenta ↔ ferramenta” não prova, por si só, que toda autoauditoria interna da própria RO esteja coberta. A seção 46.9 do Backup Mestre exige autoaplicação da RO aos próprios módulos, contratos, ferramentas, métricas, decisões e processos. A matriz precisa representar explicitamente a autoauditoria RO×RO, além da cooperação entre ferramentas.
+
+### 14.5 O fruto relacional ainda não possui objeto formal próprio
+
+A planilha v2 já contém:
+- capacidade interna CAP-ROG-01;
+- processo coordenador PROC-RECIP-01;
+- princípio PRIN-RECIP-01;
+- quatro direções de revisão;
+- fluxo de proveniência → auditoria → inventário → investigação multilateral → diagnóstico → decisão proporcional → aplicação → teste → reauditoria → registro versionado;
+- salvaguardas de preservação sem perpetuar erro, diferença sem presumir ameaça, reutilização antes de criação, ganho funcional antes de complexidade e critério de parada.
+
+Contudo, nas 15 abas recuperadas não foi localizado um tipo de nó/aresta dedicado ao **fruto relacional** nem um contrato de ciclo de vida do fruto.
+
+**Finding F-ID-011 — fruto sem registro tipado.** O processo de reciprocidade já existe como proposta e deve ser reutilizado. Não criar um segundo motor coordenador. A lacuna específica é tipar o resultado emergente da relação e vinculá-lo aos efeitos nos participantes, na relação e no meio.
+
+**Proposta de evolução:** tratar o fruto como resultado/artefato produzido sob PROC-RECIP-01, com M02 para identidade e relações, M04 para integridade, M05 para medidas quando aplicáveis, M07 para meta-auditoria, M08 para aprendizado e M10 para persistência. A proposta só deve virar contrato canônico após testar a compatibilidade com os esquemas existentes. Não criar módulo ou processo novo sem demonstrar lacuna irredutível.
+
+### 14.6 Lacunas documentais de origem do Campo
+
+O LEIA-ME da planilha também registra como não recuperados:
+- lista literal dos 77 itens mencionados;
+- texto integral do Questionário de Fundação (46 perguntas em 9 blocos);
+- Prompt-Mestre de 16 seções;
+- arquivos originais integrais da versão 1.0 e da fusão 2.0;
+- matriz histórica original de plantas/lentes e vínculos Pxx → CORE-yy.
+
+Esses documentos são fontes de origem, não conteúdo que possa ser reconstruído por aproximação. Até recuperá-los, manter os resumos como resumos e os itens ausentes como lacunas.
+
+## 15. Revisão da arquitetura relacional: o que já existe e o que falta
+
+A planilha já modela uma arquitetura de reciprocidade conceitual:
+- o Campo contém a capacidade RO;
+- a RO usa módulos existentes;
+- M07 examina a RO;
+- a RO examina o sistema integrador;
+- o Campo examina e refina a RO;
+- PROC-RECIP-01 coordena as revisões;
+- PRIN-RECIP-01 governa a relação sem hierarquia absoluta e sem fusão forçada.
+
+O próximo fruto não deve duplicar essa arquitetura. Deve completar sua camada de resultado:
+1. registrar qual relação foi exercida e sob quais condições;
+2. identificar o resultado emergente;
+3. classificar o fruto sem presumir benefício;
+4. registrar efeitos nos participantes, na relação e no meio;
+5. ligar finding, dual, capacidade reutilizada/melhorada/fundida/criada e evidências;
+6. registrar efeitos adversos, falsos positivos, reversibilidade, reparo e critérios de parada;
+7. decidir se o fruto será preservado, reutilizado, melhorado, integrado ou mantido como hipótese;
+8. devolver a aprendizagem ao Campo e à RO sem apagar a genealogia.
+
+Esta é uma extensão candidata do processo já proposto, não uma nova arquitetura autônoma.

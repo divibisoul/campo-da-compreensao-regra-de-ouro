@@ -977,18 +977,30 @@ def persist_horizon_cycle(cycle_record: dict[str, Any], output_dir: Path) -> dic
             raise ValueError("Incomplete attempt has inconsistent status")
         target_summaries = cycle_record.get("target_summaries", [])
         application_records = cycle_record.get("target_application_records", [])
+        summary_by_id = {
+            item.get("target_id"): item for item in target_summaries
+            if isinstance(item, dict) and _nonempty_text(item.get("target_id"))
+        } if isinstance(target_summaries, list) else {}
         completed_target_ids = {
-            item.get("target_id") for item in target_summaries
-            if isinstance(item, dict) and item.get("cycle_executed") is True
+            target_id for target_id, item in summary_by_id.items()
+            if item.get("cycle_executed") is True
         }
         detailed_records = {
             item.get("target_id"): item for item in application_records
             if isinstance(item, dict) and _nonempty_text(item.get("target_id"))
         } if isinstance(application_records, list) else {}
-        if completed_target_ids != set(detailed_records):
+        if len(detailed_records) != len(application_records) if isinstance(application_records, list) else bool(application_records):
+            raise ValueError("Target application records contain invalid or duplicate identities")
+        if not completed_target_ids.issubset(set(detailed_records)):
             raise ValueError("Every locally completed target must have one persisted full application record")
-        if any(not isinstance(item.get("formula_trace"), dict) for item in detailed_records.values()):
-            raise ValueError("A completed target application record must preserve the full formula trace")
+        if not set(detailed_records).issubset(set(summary_by_id)):
+            raise ValueError("A target application record has no corresponding target summary")
+        for target_id, detailed in detailed_records.items():
+            summary = summary_by_id[target_id]
+            if detailed.get("cycle_executed") is not summary.get("cycle_executed"):
+                raise ValueError("Target application state differs from its target summary")
+            if not isinstance(detailed.get("formula_trace"), dict):
+                raise ValueError("A target application record must preserve its formula trace")
         attempt_id = cycle_record.get("attempt_id") or cycle_id
         if not isinstance(attempt_id, str) or not safe_component.fullmatch(attempt_id) or ".." in attempt_id:
             raise ValueError("Invalid attempt_id path component")

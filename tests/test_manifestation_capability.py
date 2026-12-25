@@ -124,5 +124,19 @@ class ManifestationCapabilityTests(unittest.TestCase):
         self.assertEqual(assess_manifestation(updated)["state"], "PROJETADA")
 
 
+    def test_comprehension_is_distinct_from_formulation_and_design(self):
+        record = create_capability_record(
+            rule_id="RG-CANDIDATE-MANIFESTATION-001",
+            rule_statement="Uma regra só é nossa quando sua capacidade se manifesta.",
+            purpose="Converter formulação em mecanismo observável.",
+            comprehension={
+                "meaning": "A regra precisa produzir uma capacidade observável.",
+                "boundaries": "Formulação não prova execução nem verdade.",
+                "relationships": "A regra deve avaliar também o mecanismo e o validador.",
+            },
+        )
+        self.assertEqual(assess_manifestation(record)["state"], "COMPREENDIDA")
+
+
 if __name__ == "__main__":
     unittest.main()

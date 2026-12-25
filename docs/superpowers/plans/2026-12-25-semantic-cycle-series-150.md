@@ -50,7 +50,7 @@
 **Interfaces:**
 - `apply_horizon_cycle(queue: dict[str, Any], cycle_input: dict[str, Any], evidence_dir: Path, prior_cycles: Sequence[dict[str, Any]] = ()) -> dict[str, Any]`.
 
-- [ ] Validate series metadata, trigger, cycle sequence and complete/unique target coverage.
+- [ ] Validate cycle-level input absorption, series metadata, trigger, cycle sequence and complete/unique target coverage.
 - [ ] Validate O/C/A/I/T/F trace, universal absorption, fourfold C1/C2 application, all four recursive operations, self-application, and successor-state output for every target.
 - [ ] Verify each evidence path and digest.
 - [ ] Reuse `apply_target_completion` for each target and `validate_horizon_completion` for the global decision.

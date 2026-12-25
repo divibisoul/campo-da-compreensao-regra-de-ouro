@@ -816,3 +816,18 @@ A investigação é triúna e simultânea:
 O contrato Python valida registros fornecidos pelo runtime; não recupera conversas, arquivos ou memória sozinho. A integração com N01–N07 e SARA, persistência após reinício e operação federada continuam NÃO_DEMONSTRADAS até evidência própria.
 
 A existência do módulo e seus testes não promove a regra à Tocha canônica, não altera a contagem de RGs e não declara execução semântica global. A reconciliação normativa e a integração federada permanecem pendentes.
+
+
+## 17. Esfera Autoimune de Integridade e Evolução do Campo
+
+A expansão recursiva e preventiva está especificada em [A-ESFERA-AUTOIMUNE-DE-INTEGRIDADE-E-EVOLUCAO-DO-CAMPO-CCRO-2026-12-25.md](A-ESFERA-AUTOIMUNE-DE-INTEGRIDADE-E-EVOLUCAO-DO-CAMPO-CCRO-2026-12-25.md), com contrato em `src/ccro_cycle/field_expansion.py` e testes em `tests/test_field_expansion.py`.
+
+A esfera envolve objeto, observador, relação, regra e Campo. A barreira é uma membrana seletiva, não uma parede impermeável: protege proveniência, identidade, responsabilidade e integridade, mas permanece permeável a evidência, diferença, crítica e novidade. O mecanismo inclui revisão contra falso positivo e autoagressão.
+
+A expansão é de dentro para fora: definições → relações → mecanismos → ferramentas → federação → retorno recursivo às definições. Cada camada é cumulativa e não sobrescreve a genealogia anterior.
+
+A natureza é triúna e simultânea: Brahmā–Sarasvatī (origem/conhecimento/expressão), Viṣṇu–Lakṣmī (continuidade/sustentação/responsabilidade) e Śiva–Śakti (transformação/potência/manifestação). A apresentação em sequência é didática, não ontológica.
+
+A virtude proposta é **Vigilância Fecunda**: perceber perdas sem suspeita permanente, preservar sem aprisionar, corrigir sem humilhar, proteger sem sufocar e transformar descoberta em capacidade compartilhável e verificável.
+
+O validador verifica registros fornecidos pelo executor; não modifica por si só todas as definições, não busca fontes e não prova integração externa. A CI e a implantação federada após esta alteração permanecem pendentes.

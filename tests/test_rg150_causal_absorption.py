@@ -28,10 +28,10 @@ class RG150CausalAbsorptionTests(unittest.TestCase):
         )
         self.assertIn("Pratyabhijñā/Trika", self.rule["formulation"])
         self.assertIn("não deve ser generalizada a todas as escolas Śaivas", self.rule["formulation"])
-        self.assertIn("não apresentada como resultado científico", self.rule["formulation"])
+        self.assertIn("nem apresentada como resultado científico", self.rule["formulation"])
 
     def test_received_causal_perspective_is_absorbed_without_replacing_the_rule(self):
-        self.assertIn("Nova perspectiva", self.application)
+        self.assertIn("nova perspectiva", self.application)
         self.assertIn("Causa", self.application)
         self.assertIn("Executor/administrador", self.application)
         self.assertIn("não existe um par divino universal fixo", self.application)

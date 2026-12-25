@@ -8,6 +8,10 @@ their reciprocal return, horizon re-leveling, and evidence verification.
 from __future__ import annotations
 
 from collections import Counter
+import hashlib
+import json
+import os
+import re
 from pathlib import Path
 from typing import Any
 
@@ -259,3 +263,515 @@ def apply_target_completion(
         "validation_findings": validation["findings"],
     })
     return result
+
+
+# The universal assimilation contract extends the original failure-oriented C2:
+# every input is material for evolution; errors are one class of input, not the
+# condition that makes a cycle meaningful.
+MAX_SEMANTIC_CYCLES = 150
+FORMULA_STAGES = ("object_profile", "constants", "audit", "inventory", "transmutation", "fusion")
+RECIPROCAL_OPERATIONS = ("CCxRO", "ROxCC", "CCxCC", "ROxRO")
+ABSORPTION_CLASSES = {
+    "ERROR", "FAILURE", "CONTRADICTION", "GAP", "SUCCESS", "NEUTRAL",
+    "NEW_PERSPECTIVE", "RELATION", "OBSERVATION", "DISCOVERY", "CONTEXT", "OTHER",
+}
+ADVANCE_TRIGGERS = {
+    "NEW_FINDING", "VALIDATION_FAILURE", "NEW_EVIDENCE", "SCOPE_EXPANSION",
+    "NEW_PERSPECTIVE", "NON_ERROR_INPUT", "SUCCESS_SIGNAL", "NEUTRAL_SIGNAL",
+    "RELATION_DISCOVERED", "OBSERVATION", "DISCOVERY", "CONTEXT_CHANGE",
+}
+
+
+def _nonempty_text(value: Any) -> bool:
+    return isinstance(value, str) and bool(value.strip())
+
+
+def _string_list(value: Any, *, allow_empty: bool = False) -> bool:
+    return (
+        isinstance(value, list)
+        and (allow_empty or bool(value))
+        and all(_nonempty_text(item) for item in value)
+    )
+
+
+def _verify_refs(refs: Any, evidence_dir: Path, label: str, findings: list[str]) -> None:
+    ok, reason = verify_evidence_refs(refs, evidence_dir)
+    if not ok:
+        findings.append(f"EVIDENCE_INVALID:{label}:{reason}")
+
+
+def _validate_formula_trace(
+    target_id: str,
+    target_type: str,
+    trace: Any,
+    evidence_dir: Path,
+) -> tuple[list[str], str | None]:
+    """Validate O/C/A/I/T/F plus universal absorption, the four recursive products,
+    and explicit self-application. This validates supplied work/evidence; it does
+    not generate or pretend to have generated semantic reasoning.
+    """
+    findings: list[str] = []
+    if not isinstance(trace, dict):
+        return ["FORMULA_TRACE_MISSING"], None
+
+    for stage in FORMULA_STAGES:
+        if not isinstance(trace.get(stage), dict):
+            findings.append(f"FORMULA_STAGE_MISSING:{stage}")
+
+    object_profile = trace.get("object_profile", {})
+    if isinstance(object_profile, dict):
+        if object_profile.get("object_id") != target_id:
+            findings.append("OBJECT_IDENTITY_MISMATCH")
+        if object_profile.get("object_type") != target_type:
+            findings.append("OBJECT_TYPE_MISMATCH")
+        for key in ("scope", "context"):
+            if not _nonempty_text(object_profile.get(key)):
+                findings.append(f"OBJECT_PROFILE_MISSING:{key}")
+        for key in ("source_refs", "dependencies", "constraints"):
+            if not _string_list(object_profile.get(key), allow_empty=(key == "dependencies")):
+                findings.append(f"OBJECT_PROFILE_INVALID:{key}")
+
+    constants = trace.get("constants", {})
+    c1 = constants.get("C1") if isinstance(constants, dict) else None
+    c2 = constants.get("C2") if isinstance(constants, dict) else None
+    if not isinstance(c1, dict) or c1.get("status") not in {"PASS", "PRESERVED"}:
+        findings.append("C1_PRESERVATION_NOT_CONFIRMED")
+    else:
+        if not _nonempty_text(c1.get("reason")):
+            findings.append("C1_REASON_MISSING")
+        _verify_refs(c1.get("evidence_refs"), evidence_dir, f"{target_id}:C1", findings)
+
+    if not isinstance(c2, dict):
+        findings.append("C2_ASSIMILATION_NOT_RECORDED")
+    else:
+        c2_status = c2.get("status")
+        allowed_c2 = {
+            "CONVERTED", "ABSORBED", "RETAINED_AS_CONTEXT",
+            "EXPANSION_DERIVED", "JUSTIFIED_NO_CHANGE",
+        }
+        if c2_status not in allowed_c2:
+            findings.append("C2_STATUS_INVALID")
+        if not _nonempty_text(c2.get("reason")):
+            findings.append("C2_REASON_MISSING")
+        _verify_refs(c2.get("evidence_refs"), evidence_dir, f"{target_id}:C2", findings)
+
+    absorption = trace.get("absorption")
+    if not isinstance(absorption, dict):
+        findings.append("UNIVERSAL_ABSORPTION_MISSING")
+        input_class = None
+    else:
+        input_class = absorption.get("input_class")
+        if input_class not in ABSORPTION_CLASSES:
+            findings.append("ABSORPTION_INPUT_CLASS_INVALID")
+        for key in ("absorbed_content", "evolutionary_effect"):
+            if not _nonempty_text(absorption.get(key)):
+                findings.append(f"ABSORPTION_MISSING:{key}")
+        if not _string_list(absorption.get("affected_relations"), allow_empty=True):
+            findings.append("ABSORPTION_RELATIONS_INVALID")
+        _verify_refs(absorption.get("evidence_refs"), evidence_dir, f"{target_id}:absorption", findings)
+
+    audit = trace.get("audit", {})
+    audit_findings = audit.get("findings") if isinstance(audit, dict) else None
+    if not isinstance(audit_findings, list):
+        findings.append("AUDIT_FINDINGS_INVALID")
+        audit_findings = []
+    if isinstance(audit, dict):
+        if not _nonempty_text(audit.get("cause_analysis")):
+            findings.append("AUDIT_CAUSE_ANALYSIS_MISSING")
+        _verify_refs(audit.get("evidence_refs"), evidence_dir, f"{target_id}:audit", findings)
+    actionable_ids: set[str] = set()
+    for index, finding in enumerate(audit_findings):
+        if not isinstance(finding, dict) or not _nonempty_text(finding.get("finding_id")):
+            findings.append(f"AUDIT_FINDING_INVALID:{index}")
+            continue
+        if finding.get("actionable", True) is True:
+            actionable_ids.add(finding["finding_id"])
+
+    if actionable_ids and (not isinstance(c2, dict) or c2.get("status") != "CONVERTED"):
+        findings.append("C2_ACTIONABLE_FINDING_NOT_CONVERTED")
+    if not actionable_ids and isinstance(c2, dict) and c2.get("status") == "CONVERTED":
+        findings.append("C2_CONVERSION_WITHOUT_ACTIONABLE_FINDING")
+
+    inventory = trace.get("inventory", {})
+    if isinstance(inventory, dict):
+        for key in ("source_refs", "items"):
+            if not _string_list(inventory.get(key)):
+                findings.append(f"INVENTORY_INVALID:{key}")
+        if not _string_list(inventory.get("dependencies"), allow_empty=True):
+            findings.append("INVENTORY_INVALID:dependencies")
+        if not isinstance(inventory.get("coverage"), dict) or inventory["coverage"].get("status") != "REVIEWED":
+            findings.append("INVENTORY_COVERAGE_NOT_REVIEWED")
+
+    transmutation = trace.get("transmutation", {})
+    duals = transmutation.get("duals") if isinstance(transmutation, dict) else None
+    if not isinstance(duals, list):
+        findings.append("TRANSMUTATION_DUALS_INVALID")
+        duals = []
+    dual_ids = {
+        item.get("finding_id") for item in duals
+        if isinstance(item, dict) and item.get("status") == "DERIVED"
+    }
+    for finding_id in sorted(actionable_ids - dual_ids):
+        findings.append(f"DUAL_NOT_DERIVED:{finding_id}")
+
+    if isinstance(transmutation, dict):
+        decision = transmutation.get("capacity_decision")
+        if not isinstance(decision, dict) or decision.get("strategy") not in {
+            "REUSE", "IMPROVE", "MERGE", "CREATE", "JUSTIFIED_NONE"
+        }:
+            findings.append("CAPABILITY_DECISION_INVALID")
+        elif not _nonempty_text(decision.get("reason")):
+            findings.append("CAPABILITY_DECISION_REASON_MISSING")
+        elif not _string_list(decision.get("capability_ids"), allow_empty=(decision.get("strategy") == "JUSTIFIED_NONE")):
+            findings.append("CAPABILITY_DECISION_IDS_INVALID")
+
+        application = transmutation.get("application")
+        if not isinstance(application, dict) or application.get("status") not in {"APPLIED", "NO_CHANGE_JUSTIFIED"}:
+            findings.append("TRANSMUTATION_APPLICATION_INCOMPLETE")
+        else:
+            _verify_refs(application.get("evidence_refs"), evidence_dir, f"{target_id}:transmutation:application", findings)
+
+        tests = transmutation.get("tests")
+        if not isinstance(tests, list) or not tests:
+            findings.append("TRANSMUTATION_TESTS_MISSING")
+        else:
+            for index, test in enumerate(tests):
+                if not isinstance(test, dict) or test.get("status") != "PASS" or not _nonempty_text(test.get("name")):
+                    findings.append(f"TRANSMUTATION_TEST_NOT_PASSED:{index}")
+                    continue
+                _verify_refs(test.get("evidence_refs"), evidence_dir, f"{target_id}:transmutation:test:{index}", findings)
+
+        validation = transmutation.get("validation")
+        if not isinstance(validation, dict) or validation.get("status") != "PASS":
+            findings.append("TRANSMUTATION_VALIDATION_NOT_PASSED")
+        else:
+            _verify_refs(validation.get("evidence_refs"), evidence_dir, f"{target_id}:transmutation:validation", findings)
+
+    fusion = trace.get("fusion", {})
+    if isinstance(fusion, dict):
+        if not _nonempty_text(fusion.get("merge_decision")):
+            findings.append("FUSION_DECISION_MISSING")
+        if not _string_list(fusion.get("capability_ids"), allow_empty=True):
+            findings.append("FUSION_CAPABILITY_IDS_INVALID")
+        if not _string_list(fusion.get("relations"), allow_empty=True):
+            findings.append("FUSION_RELATIONS_MISSING")
+        if not _string_list(fusion.get("effects"), allow_empty=True):
+            findings.append("FUSION_EFFECTS_MISSING")
+        if not _string_list(fusion.get("costs_and_risks"), allow_empty=True):
+            findings.append("FUSION_COSTS_AND_RISKS_MISSING")
+        if not _string_list(fusion.get("residual_gaps"), allow_empty=True):
+            findings.append("FUSION_RESIDUAL_GAPS_INVALID")
+        propagation = fusion.get("propagation_assessment")
+        if not isinstance(propagation, dict) or propagation.get("status") != "REVIEWED":
+            findings.append("FUSION_PROPAGATION_NOT_REVIEWED")
+        elif not _string_list(propagation.get("contexts"), allow_empty=True):
+            findings.append("FUSION_PROPAGATION_CONTEXTS_INVALID")
+        _verify_refs(fusion.get("evidence_refs"), evidence_dir, f"{target_id}:fusion", findings)
+
+    operations = trace.get("reciprocal_operations")
+    if not isinstance(operations, dict):
+        findings.append("RECIPROCAL_OPERATIONS_MISSING")
+        operations = {}
+    for operation in RECIPROCAL_OPERATIONS:
+        result = operations.get(operation)
+        if not isinstance(result, dict) or result.get("status") != "COMPLETED" or not _nonempty_text(result.get("result")):
+            findings.append(f"RECIPROCAL_OPERATION_MISSING:{operation}")
+            continue
+        _verify_refs(result.get("evidence_refs"), evidence_dir, f"{target_id}:{operation}", findings)
+
+    self_application = trace.get("self_application")
+    if not isinstance(self_application, dict) or self_application.get("status") != "COMPLETED":
+        findings.append("SELF_APPLICATION_MISSING")
+    else:
+        required_self_targets = {"formula", "cycle-engine", "evidence-validator", "series"}
+        targets = set(self_application.get("targeted_objects", [])) if isinstance(self_application.get("targeted_objects"), list) else set()
+        if not required_self_targets.issubset(targets):
+            findings.append("SELF_APPLICATION_SCOPE_INCOMPLETE")
+        if not _nonempty_text(self_application.get("result")):
+            findings.append("SELF_APPLICATION_RESULT_MISSING")
+        _verify_refs(self_application.get("evidence_refs"), evidence_dir, f"{target_id}:self_application", findings)
+
+    _verify_refs(trace.get("evidence_refs"), evidence_dir, f"{target_id}:formula", findings)
+    return findings, input_class
+
+
+def apply_horizon_cycle(
+    queue: dict[str, Any],
+    cycle_input: dict[str, Any],
+    evidence_dir: Path,
+    prior_cycles: list[dict[str, Any]] | None = None,
+) -> dict[str, Any]:
+    """Apply the full CC–RO formula to every target in one shared horizon.
+
+    Every input class is assimilable, not only errors. A cycle is a genuine
+    advancement only when its trigger carries new information or context.
+    Failed/partial cycles remain recorded as incomplete and can be followed by
+    a causally linked successor; they are never silently promoted.
+    """
+    prior = list(prior_cycles or [])
+    findings: list[str] = []
+    if not isinstance(queue, dict) or not isinstance(cycle_input, dict):
+        raise TypeError("queue and cycle_input must be dictionaries")
+
+    series_id = cycle_input.get("series_id")
+    cycle_number = cycle_input.get("cycle_number")
+    cycle_id = cycle_input.get("cycle_id")
+    previous_cycle_id = cycle_input.get("previous_cycle_id")
+    if not _nonempty_text(series_id) or not _nonempty_text(cycle_id):
+        findings.append("SERIES_IDENTITY_MISSING")
+    if not isinstance(cycle_number, int) or isinstance(cycle_number, bool) or not (1 <= cycle_number <= MAX_SEMANTIC_CYCLES):
+        findings.append("CYCLE_NUMBER_OUT_OF_RANGE")
+    if any(not isinstance(item, dict) for item in prior):
+        findings.append("PRIOR_CYCLE_RECORD_INVALID")
+    prior_ids = [item.get("cycle_id") for item in prior if isinstance(item, dict)]
+    prior_numbers = [item.get("cycle_number") for item in prior if isinstance(item, dict)]
+    if len(prior_ids) != len(set(prior_ids)) or len(prior_numbers) != len(set(prior_numbers)):
+        findings.append("PRIOR_CYCLE_SEQUENCE_HAS_DUPLICATES")
+
+    if not prior:
+        if cycle_number != 1 or previous_cycle_id is not None:
+            findings.append("PREDECESSOR_MISSING_FOR_INITIAL_CYCLE")
+    elif isinstance(cycle_number, int) and not isinstance(cycle_number, bool):
+        latest = max(prior, key=lambda item: item.get("cycle_number", 0))
+        if cycle_number != latest.get("cycle_number", 0) + 1:
+            findings.append("PREDECESSOR_SEQUENCE_GAP")
+        if previous_cycle_id != latest.get("cycle_id"):
+            findings.append("PREDECESSOR_ID_MISMATCH")
+        if latest.get("series_id") != series_id:
+            findings.append("PREDECESSOR_SERIES_MISMATCH")
+
+    trigger = cycle_input.get("trigger")
+    if not isinstance(trigger, dict) or trigger.get("type") not in ADVANCE_TRIGGERS or not _nonempty_text(trigger.get("reason")):
+        findings.append("TRIGGER_NOT_ACTIONABLE")
+    else:
+        _verify_refs(trigger.get("evidence_refs"), evidence_dir, "cycle:trigger", findings)
+
+    queue_items = queue.get("items")
+    manifest = queue.get("manifest")
+    if not isinstance(queue_items, list) or not queue_items:
+        findings.append("HORIZON_ITEMS_MISSING")
+        queue_items = []
+    if not isinstance(manifest, dict):
+        findings.append("HORIZON_MANIFEST_MISSING")
+        manifest = {}
+    manifest_ids = [item.get("target_id") for item in queue_items if isinstance(item, dict)]
+    if len(manifest_ids) != len(queue_items) or len(set(manifest_ids)) != len(manifest_ids):
+        findings.append("HORIZON_TARGET_IDENTITIES_INVALID")
+    if manifest.get("target_count") != len(queue_items) or manifest.get("unique_target_count") != len(set(manifest_ids)):
+        findings.append("HORIZON_MANIFEST_COUNT_MISMATCH")
+
+    target_results = cycle_input.get("target_results")
+    if not isinstance(target_results, list):
+        findings.append("TARGET_RESULTS_MISSING")
+        target_results = []
+    result_ids = [item.get("target_id") for item in target_results if isinstance(item, dict)]
+    if len(result_ids) != len(target_results) or len(result_ids) != len(set(result_ids)):
+        findings.append("TARGET_RESULT_IDENTITIES_INVALID")
+    if set(result_ids) != set(manifest_ids) or len(result_ids) != len(manifest_ids):
+        findings.append("TARGET_COVERAGE_MISMATCH")
+
+    by_id = {item["target_id"]: item for item in target_results if isinstance(item, dict) and _nonempty_text(item.get("target_id"))}
+    updated_items: list[dict[str, Any]] = []
+    input_classes: Counter[str] = Counter()
+    absorbed_input_count = 0
+
+    for item in queue_items:
+        target_id = item.get("target_id")
+        target_result = by_id.get(target_id)
+        if target_result is None:
+            pending = dict(item)
+            pending["cycle_executed"] = False
+            pending["status"] = PENDING
+            pending["validation_findings"] = ["TARGET_RESULT_MISSING"]
+            updated_items.append(pending)
+            continue
+
+        formula_findings, input_class = _validate_formula_trace(
+            target_id,
+            item.get("target_type", "UNCLASSIFIED"),
+            target_result.get("formula_trace"),
+            evidence_dir,
+        )
+        if input_class is not None and not formula_findings:
+            input_classes[input_class] += 1
+            absorbed_input_count += 1
+
+        cc_result = target_result.get("cc_result", {})
+        ro_result = target_result.get("ro_result", {})
+        horizon_update = target_result.get("horizon_update", {})
+        evidence_refs = target_result.get("evidence_refs")
+        completed = apply_target_completion(
+            item, cc_result, ro_result, horizon_update, evidence_refs, evidence_dir
+        )
+        if formula_findings:
+            completed["cycle_executed"] = False
+            completed["status"] = PENDING
+            completed["reciprocal_return"] = {"required": True, "status": "PENDING"}
+            completed["validation_findings"] = sorted(set(completed.get("validation_findings", []) + formula_findings))
+        completed["formula_trace"] = target_result.get("formula_trace")
+        completed["assimilation_class"] = input_class
+        updated_items.append(completed)
+
+    updated_queue = dict(queue)
+    updated_queue["items"] = updated_items
+    updated_queue["completed_target_count"] = sum(1 for item in updated_items if item.get("cycle_executed") is True)
+    horizon_validation = validate_horizon_completion(updated_queue, evidence_dir)
+    findings.extend(horizon_validation.get("findings", []))
+    if any(item.get("validation_findings") for item in updated_items):
+        findings.extend(
+            f"{item.get('target_id')}:{finding}"
+            for item in updated_items
+            for finding in item.get("validation_findings", [])
+        )
+
+    passed = (
+        not findings
+        and horizon_validation.get("cycle_executed") is True
+        and len(target_results) == len(queue_items)
+        and absorbed_input_count == len(queue_items)
+    )
+    updated_queue["cycle_executed"] = passed
+    updated_queue["cycle_status"] = (
+        "WHOLE_HORIZON_CC_RO_COMPLETED" if passed else "HORIZON_INCOMPLETE"
+    )
+
+    cycle_record = {
+        "schema_version": "1.0.0",
+        "series_id": series_id,
+        "cycle_number": cycle_number,
+        "cycle_id": cycle_id,
+        "previous_cycle_id": previous_cycle_id,
+        "horizon_id": queue.get("horizon_id"),
+        "trigger": trigger,
+        "formula": "R(n+1)=F(T(I(A(O,C),C),C),C)",
+        "formula_stages": list(FORMULA_STAGES),
+        "reciprocal_operations": list(RECIPROCAL_OPERATIONS),
+        "universal_absorption": True,
+        "target_count": len(queue_items),
+        "completed_target_count": updated_queue["completed_target_count"],
+        "absorbed_input_count": absorbed_input_count,
+        "absorbed_input_classes": dict(sorted(input_classes.items())),
+        "cycle_executed": passed,
+        "status": updated_queue["cycle_status"],
+        "findings": sorted(set(findings)),
+        "target_summaries": [
+            {
+                "target_id": item.get("target_id"),
+                "cycle_executed": item.get("cycle_executed") is True,
+                "assimilation_class": item.get("assimilation_class"),
+                "findings": item.get("validation_findings", []),
+            }
+            for item in updated_items
+        ],
+    }
+    return {
+        "cycle_record": cycle_record,
+        "updated_queue": updated_queue,
+        "horizon_validation": horizon_validation,
+    }
+
+
+def _canonical_json(value: Any) -> bytes:
+    return json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
+
+
+def _verify_event_chain(ledger_path: Path) -> tuple[list[dict[str, Any]], str]:
+    if not ledger_path.exists():
+        return [], "GENESIS"
+    events: list[dict[str, Any]] = []
+    expected_previous = "GENESIS"
+    with ledger_path.open("r", encoding="utf-8") as handle:
+        for line_number, line in enumerate(handle, 1):
+            if not line.strip():
+                continue
+            try:
+                event = json.loads(line)
+            except json.JSONDecodeError as exc:
+                raise ValueError(f"Invalid event ledger JSON at line {line_number}") from exc
+            if not isinstance(event, dict):
+                raise ValueError(f"Invalid event record at line {line_number}")
+            event_hash = event.get("event_sha256")
+            previous_hash = event.get("previous_event_sha256")
+            body = {key: value for key, value in event.items() if key != "event_sha256"}
+            if previous_hash != expected_previous:
+                raise ValueError(f"Broken event-chain predecessor at line {line_number}")
+            calculated = hashlib.sha256(_canonical_json(body)).hexdigest()
+            if event_hash != calculated:
+                raise ValueError(f"Event-chain digest mismatch at line {line_number}")
+            events.append(event)
+            expected_previous = event_hash
+    return events, expected_previous
+
+
+def persist_horizon_cycle(cycle_record: dict[str, Any], output_dir: Path) -> dict[str, Any]:
+    """Persist every attempt append-only and hash-chain the event history.
+
+    An incomplete cycle may be persisted, but it cannot be promoted by storage.
+    The JSONL event ledger carries the complete cycle record and is the durable
+    source; the individual JSON file is a convenient immutable projection.
+    """
+    if not isinstance(cycle_record, dict):
+        raise TypeError("cycle_record must be a dictionary")
+    series_id = cycle_record.get("series_id")
+    cycle_id = cycle_record.get("cycle_id")
+    cycle_number = cycle_record.get("cycle_number")
+    safe_component = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$")
+    if not isinstance(series_id, str) or not safe_component.fullmatch(series_id) or ".." in series_id:
+        raise ValueError("Invalid series_id path component")
+    if not isinstance(cycle_id, str) or not safe_component.fullmatch(cycle_id) or ".." in cycle_id:
+        raise ValueError("Invalid cycle_id path component")
+    if not isinstance(cycle_number, int) or isinstance(cycle_number, bool) or not (1 <= cycle_number <= MAX_SEMANTIC_CYCLES):
+        raise ValueError("cycle_number must be in the range 1..150")
+    if not isinstance(cycle_record.get("cycle_executed"), bool):
+        raise ValueError("cycle_executed must be an explicit boolean")
+
+    series_dir = output_dir / series_id
+    series_dir.mkdir(parents=True, exist_ok=True)
+    ledger_path = series_dir / "events.jsonl"
+    cycle_path = series_dir / f"{cycle_number:03d}-{cycle_id}.json"
+    events, previous_hash = _verify_event_chain(ledger_path)
+    if any(event.get("cycle_id") == cycle_id or event.get("cycle_number") == cycle_number for event in events):
+        raise FileExistsError("Cycle ID or number already exists in the append-only ledger")
+    if cycle_path.exists():
+        raise FileExistsError(f"Cycle snapshot already exists: {cycle_path}")
+
+    cycle_digest = hashlib.sha256(_canonical_json(cycle_record)).hexdigest()
+    event = {
+        "event_type": "CCRO_SEMANTIC_CYCLE_RECORDED",
+        "series_id": series_id,
+        "cycle_number": cycle_number,
+        "cycle_id": cycle_id,
+        "cycle_sha256": cycle_digest,
+        "cycle_executed": cycle_record["cycle_executed"],
+        "previous_event_sha256": previous_hash,
+        "cycle_record": cycle_record,
+    }
+    event["event_sha256"] = hashlib.sha256(_canonical_json(event)).hexdigest()
+
+    with ledger_path.open("a", encoding="utf-8") as handle:
+        handle.write(json.dumps(event, ensure_ascii=False, sort_keys=True) + "\n")
+        handle.flush()
+        os.fsync(handle.fileno())
+
+    snapshot_created = False
+    try:
+        with cycle_path.open("x", encoding="utf-8") as handle:
+            json.dump(cycle_record, handle, ensure_ascii=False, indent=2, sort_keys=True)
+            handle.write("\n")
+            handle.flush()
+            os.fsync(handle.fileno())
+        snapshot_created = True
+    except OSError:
+        # The event ledger already durably contains the full record; the
+        # projection can be reconstructed without mutating the event history.
+        snapshot_created = False
+
+    return {
+        "persisted": True,
+        "persistence_state": "LEDGER_AND_SNAPSHOT" if snapshot_created else "LEDGER_ONLY_SNAPSHOT_RECOVERY_REQUIRED",
+        "cycle_path": str(cycle_path),
+        "ledger_path": str(ledger_path),
+        "cycle_sha256": cycle_digest,
+        "event_sha256": event["event_sha256"],
+        "previous_event_sha256": previous_hash,
+    }

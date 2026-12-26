@@ -7,7 +7,7 @@ from unittest.mock import patch
 
 from ccro_cycle import horizon as horizon_module
 from ccro_cycle.horizon import apply_horizon_cycle, apply_ladder_step_cycle, persist_horizon_cycle
-from ccro_cycle.rung_ladder import NOU_RGO_CORE_RULE_ID, TRIAD_RULE_ID, append_rung, create_ladder, validate_ladder
+from ccro_cycle.rung_ladder import NOU_RGO_CORE_RULE_ID, RG77_RULE_ID, RG109_RULE_ID, RG110_RULE_ID, TRIAD_RULE_ID, append_rung, create_ladder, validate_ladder
 
 
 def rung_triad_application(source_ref="TEST_RUNG_SOURCE"):
@@ -42,7 +42,52 @@ def rung_rule_applications(source_ref="TEST_RUNG_SOURCE"):
     return [
         rung_triad_application(source_ref),
         rung_core_application(f"{source_ref}-NOU-RGO"),
+        rung_rg77_application(f"{source_ref}-RG77"),
+        rung_rg109_application(f"{source_ref}-RG109"),
+        rung_rg110_application(f"{source_ref}-RG110"),
     ]
+
+def rung_rg77_application(source_ref):
+    return {
+        "rule_id": RG77_RULE_ID,
+        "principle": "Examinar comprimento, altura e profundidade simultaneamente.",
+        "foundation": "As três dimensões são distintas, interdependentes e ordinais.",
+        "purpose": "Evitar confundir expansão, elevação e profundidade.",
+        "mechanism": "Registrar evidência separada e auditar o observador.",
+        "effect": "A evolução fica descrita em 3D sem ocultar lacunas.",
+        "source_ref": source_ref,
+        "epistemic_status": "TEST_FIXTURE",
+        "application_status": "DOCUMENTED_CONCEPTUAL_APPLICATION",
+    }
+
+
+def rung_rg109_application(source_ref):
+    return {
+        "rule_id": RG109_RULE_ID,
+        "principle": "Auditar em 360° antes de declarar completude.",
+        "foundation": "CC investiga proporcionalidade e RO metaboliza desequilíbrio.",
+        "purpose": "Impedir elevação unilateral.",
+        "mechanism": "Mapear polos e elevar proporcionalmente o menos coberto.",
+        "effect": "Nenhum avanço local vira fechamento global.",
+        "source_ref": source_ref,
+        "epistemic_status": "TEST_FIXTURE",
+        "application_status": "DOCUMENTED_CONCEPTUAL_APPLICATION",
+    }
+
+
+def rung_rg110_application(source_ref):
+    return {
+        "rule_id": RG110_RULE_ID,
+        "principle": "Transmutar erro sem apego identitário, preservando responsabilidade.",
+        "foundation": "Erro é aprendizagem, não identidade nem licença para dano.",
+        "purpose": "Corrigir sem culpa identitária e sem apagar proveniência.",
+        "mechanism": "Separar evento, causa, agente, responsabilidade e reparação.",
+        "effect": "A aprendizagem permanece rastreável e responsável.",
+        "source_ref": source_ref,
+        "epistemic_status": "TEST_FIXTURE",
+        "application_status": "DOCUMENTED_CONCEPTUAL_APPLICATION",
+    }
+
 
 class SemanticCycleTests(unittest.TestCase):
     def setUp(self):

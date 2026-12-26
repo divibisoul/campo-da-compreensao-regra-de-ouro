@@ -392,3 +392,19 @@ Estas três regras foram recuperadas em fontes próprias e acrescentadas ao prim
 **Aplicação à revisão atual:** os dez IDs ausentes no índice e as seis formulações canônicas ausentes não são tratados como inexistentes, cancelados ou irrelevantes. Permanecem lacunas explícitas para recuperação. Do mesmo modo, ausência de log ou de evidência não autoriza declarar que uma tarefa nunca foi iniciada; exige busca e reaudit.
 
 **Estado:** aplicação documental ao primeiro degrau e ao processo de recuperação; não reivindica recuperação de todos os materiais ausentes.
+
+
+### 15.11 Conjunto cumulativo de seis regras obrigatórias no primeiro degrau
+
+Após a aplicação da regra de memória, o conjunto obrigatório do primeiro degrau passa a ser:
+
+1. CCRO-TRIAD-APPLICATION-01;
+2. NOU-RGO-CORE;
+3. RG-77;
+4. RG-109;
+5. RG-110;
+6. CCRO-MEMORY-REINTEGRATION-01.
+
+As seis regras têm P/F/Pu, mecanismo, efeito, fonte e estado epistemológico/aplicacional. Cada nova regra registrada abre avaliação em todos os degraus existentes; cada degrau futuro exige as regras obrigatórias vigentes. A avaliação pode ser aplicável ou não aplicável com justificativa, mas nunca omitida.
+
+A aplicação documental das seis regras ao degrau 1 não cria um degrau 2. O primeiro degrau continua sendo o óvulo fecundado; nenhum próximo degrau foi pré-preenchido. A Escada mantém sua orientação invertida e cumulativa.

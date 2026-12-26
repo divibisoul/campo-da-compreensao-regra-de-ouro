@@ -108,7 +108,7 @@ class RungLadderTests(unittest.TestCase):
         )
         self.assertEqual(revisited["rungs"][0]["layers"][0], before["layers"][0])
         self.assertEqual(len(revisited["rungs"][0]["layers"]), 2)
-        self.assertEqual(len(revisited["rungs"][0]["rule_applications"]), 2)
+        self.assertEqual(len(revisited["rungs"][0]["rule_applications"]), 4)
         self.assertEqual(revisited["current_rung_id"], "JACOB-0002")
         self.assertEqual(revisited["known_rung_count"], 2)
         self.assertEqual(validate_ladder(revisited), [])
@@ -166,8 +166,8 @@ class RungLadderTests(unittest.TestCase):
             "status": "DOCUMENTED",
         }
         expanded = register_rule_definition(self.ladder, new_rule)
-        self.assertEqual(len(self.ladder["rule_definitions"]), 1)
-        self.assertEqual(len(expanded["rule_definitions"]), 2)
+        self.assertEqual(len(self.ladder["rule_definitions"]), 2)
+        self.assertEqual(len(expanded["rule_definitions"]), 3)
         self.assertEqual(expanded["mandatory_rule_ids"], [TRIAD_RULE_ID, NOU_RGO_CORE_RULE_ID, "RG-TEST-001"])
         self.assertIn(
             "MANDATORY_RULE_NOT_APPLIED:JACOB-0001:RG-TEST-001",

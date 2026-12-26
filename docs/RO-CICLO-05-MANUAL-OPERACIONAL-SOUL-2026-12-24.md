@@ -939,3 +939,94 @@ As seis possuem definição P/F/Pu e aplicação contextual ao primeiro degrau. 
 **Cobertura:** 36/168 regras RG têm P/F/Pu documental nos lotes 001–003; apenas RG-77, RG-109 e RG-110 dentre essas 36 estão registradas no motor. As duas regras transversais NOU-RGO-CORE e CCRO-TRIAD-APPLICATION-01 e a regra de memória são regras de governança fora da contagem RG-168. Os outros 33 RG documentados e os 132 RG pendentes ainda não foram registrados no protótipo.
 
 **Estado:** código em branch e testes do motor em execução nesta atualização; integração federada e execução global não reivindicadas.
+
+
+---
+
+## 23. Reauditoria forense dos artefatos de runtime — RG-109, RG-150 e contagens
+
+**Fonte de execução:** CI run #51880380877, artifact `ccro-cycle-runtime-evidence` (46 arquivos; 1.004.480 bytes). A inspeção do ZIP confirmou os registros abaixo.
+
+### 23.1 RG-109 — transmutação parcial persistida, ciclo semântico não executado
+
+- Ciclo: `CYC-9e18a382ef874b35ade72963255f7d91`, engine 0.6.0.
+- Estado: `TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE`.
+- Findings: 19.
+- Regras alternativas derivadas e persistidas: 19.
+- Rotas alternativas persistidas: 19.
+- Reaplicação global criada: 364 alvos, `ENQUEUED_NOT_EXECUTED`.
+- Autoaplicação: aplicada aos registros de findings; a aplicação semântica aos alvos aguarda entradas/evidências.
+- `cycle_executed=false`; `cycle_executions_confirmed=0`.
+
+**Interpretação:** houve execução real de detecção, transmutação documental, geração de regras/rotas e persistência do artefato. Não houve ciclo semântico completo do alvo RG-109 nem execução da fila de 364 alvos. Não reduzir esse resultado a “nada aconteceu” nem promovê-lo a ciclo completo.
+
+### 23.2 RG-150 — um ciclo individual concluído, horizonte global incompleto
+
+O registro `CCRO-150-C001-ATTEMPT-005-RG150-TRACE` contém um `target_application_record`:
+
+- Alvo: RG-150.
+- Estado do alvo: `CC_RO_INTEGRATED_CYCLE_COMPLETED`.
+- `cycle_executed=true` no registro individual.
+- Findings de validação do alvo: 0.
+- Trace completo persistido com hashes e referências de evidência.
+- Entradas absorvidas: 2, classificadas como nova perspectiva, não erro.
+- Horizonte global: 364 alvos.
+- Restantes sem resultado nesta tentativa: 363.
+- Pré-requisitos canônicos bloqueando: 8.
+- `global_semantic_cycle_completed=false`.
+- Persistência do estado global: `ATTEMPT_ONLY_NOT_COUNTED`.
+
+**Interpretação:** RG-150 tem uma aplicação individual concluída e evidenciada. Isso não completa o ciclo lógico 001 sobre os 364 alvos.
+
+### 23.3 Lacuna de sincronização entre fila e aplicação individual
+
+O artefato de reaplicação criado pelo ciclo RG-109 ainda lista 364/364 alvos como `PENDENTE_DE_ENTRADA` e `cycle_executed=false`. O trace posterior de RG-150 registra um alvo concluído, mas a fila original não foi atualizada nesse artefato.
+
+**Finding aberto:** `STATE-RECONCILIATION-RG150-QUEUE-001`.
+
+Ação correta: preservar o snapshot original e gerar um sucessor da fila com vínculo ao trace RG-150, reconciliando 1 concluído e 363 pendentes. Não editar retroativamente o artefato histórico nem contar o mesmo alvo duas vezes.
+
+### 23.4 Conflito de contagens e horizontes
+
+Os artefatos consultados apresentam contagens de escopos/versões diferentes:
+
+| Fonte/snapshot | Contagem declarada/calculada | Estado |
+|---|---:|---|
+| Tocha v2.1: material declarado | 129 ativos; intervalo RG-00..RG-128, mas também lista RG-129 | Conflito |
+| Tocha v2.1: Manual Volume I | 134 RG declaradas | Conflito com intervalo inclusivo |
+| Tocha v2.1: cálculo | 135 RG, RG-00..RG-134 | Snapshot calculado |
+| Auditoria interna do ciclo RG-109 | 149 RG carregadas | Snapshot de runtime |
+| Índice candidato RG-168 da PR #4 | 168 registros | Branch candidata, não integrada ao runtime |
+| Horizonte PR #10 | 364 alvos; 149 regras + 19 regras alternativas | Fila de runtime, não execução |
+| Horizonte PR #4 | 497 alvos; 168 regras + 21 rotas alternativas | Fila candidata distinta |
+| Tocha v2.1: reaplicação anterior | 270 alvos | Snapshot anterior |
+
+Esses números não devem ser somados nem tratados como o mesmo conjunto. Estado: `COUNT_RECONCILIATION_OPEN`. O índice RG-168 ainda não foi incorporado à fila 364 do runtime nem à fila 497 da PR #4.
+
+### 23.5 Oito pré-requisitos canônicos ainda não confiáveis
+
+1. Critérios dos três portões.
+2. Definições das nove fases SDTAN.
+3. Critérios das 14 dimensões de auditoria.
+4. Definições dos oito estados.
+5. Definições das seis classes.
+6. Schemas canônicos ENR/MRO/RE.
+7. Registro dos 30 modos.
+8. Inventário de regras reconciliado.
+
+Sem esses oito itens, não declarar fechamento do horizonte global.
+
+### 23.6 Recuperação de fontes da Biblioteca
+
+- A planilha tridimensional C001 fornece formulação de RG-77 e um registro parcial de IEG; RG-19 integral continua não recuperada.
+- O Mapa de Dependências v2 é um artefato documental distinto: 115 nós, 313 relações e 23 casos de teste listados. Ele declara não recuperar integralmente 13 raízes CORE, 14 lentes T, a lista literal de 77 itens, o questionário de 46 perguntas e o prompt-mestre de 16 seções.
+- Esse mapa não substitui a matriz histórica 448/496/91 e não prova execução em runtime.
+
+### 23.7 Estado final desta reauditoria
+
+- RG-109: transmutação e persistência de 19 rotas/regras alternativas; ciclo do alvo não executado.
+- RG-150: um ciclo individual concluído com trace persistido.
+- Horizonte 364: 1 resultado individual, 363 pendentes; snapshot de fila precisa de sucessor reconciliado.
+- Horizonte global: incompleto.
+- Contagens 129/134/135/149/168 e horizontes 270/364/497: conflito aberto de versões/escopos.
+- Ação pendente: reconciliar sem apagar snapshots e recuperar os oito pré-requisitos.

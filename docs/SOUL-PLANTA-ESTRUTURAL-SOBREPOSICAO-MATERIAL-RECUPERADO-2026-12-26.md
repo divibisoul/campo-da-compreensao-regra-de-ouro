@@ -532,3 +532,28 @@ A auditoria detalhada, findings F-001–F-010, matriz de responsabilidades, plan
 A inspeção direcionada do runtime TypeScript localizado confirmou que o snapshot consultado cria 1 núcleo central, 3 nós primários e 5 secundários (9 nós no total), com 11 canais; o ciclo homeostático é 1.000 ms, Turbo dura 10 s e cooldown é 30 s. A temperatura é uma variável interna normalizada (0.1–1.0), não graus Celsius lidos de sensor. Isso diverge do material recebido (49 nós, ~150 canais, 100 ms, Turbo 30 s/cooldown 60 s e limite térmico em °C). A divergência permanece como finding de versão/proveniência; não autoriza substituir o código nem declarar que o material recebido é a mesma versão.
 
 A auditoria detalhada foi ampliada com esses dados e com os limites do AuditLog/PermissionManager em SARA. A seção 20 permanece camada documental aditiva; os testes, build Android, runtime e propagação continuam não executados.
+
+
+## 21. Sobreposição relacional: ambiente, comunicação entre sistemas e autorregulação
+
+A releitura do manifesto `divibisoul/Orquestrador-/soul-capability-authority.json` (main, blob `9a809fc7bf19a7c43814176e5d099758a54a160f`) confirma o princípio de owner canônico único por capacidade-folha, aliases preservados, distinção entre declarado e executável e exigência de evidência. N01 é owner das capacidades Android e de `clareira.ingest`/`clareira.metrics`; SARA é owner de `sara.health`, `sara.cycle`, `sara.audit`, `sara.regenerate`, `sara.state`, `sara.capabilities` e `sara.trace`; N07 mantém orquestração/federação/resolução. Essa divisão não autoriza copiar motores para outro núcleo.
+
+A leitura de `SARA/src/sara/infra/nervo_vago.py` (main, blob `e2d72b19a17109fa2a4e4ba136506cf58e86e946`) esclarece a genealogia nominal: `NervoVago` é o nome canônico, `VagusBus` é alias de compatibilidade e ambos apontam para a única implementação `VagusNerveBus`. O barramento é in-process e best-effort; não demonstra broker externo, entrega durável ou comunicação distribuída. Seus envelopes e histórico local oferecem material útil para correlação e feedback, mas não substituem o Soul Mesh nem confirmam execução física.
+
+### 21.1 Três orientações simultâneas de relacionamento
+
+- **Com o ambiente:** o sistema observa e age sobre host, Android, APIs, permissões, energia, rede e condições externas; cada dado exige fonte, unidade, tempo e confiança.
+- **Com os outros sistemas:** Clareira, N01, SARA e Mesh trocam mensagens por contratos, owners e transportes definidos; cada troca exige identidade, versão, correlação, retorno e semântica de entrega.
+- **Consigo mesmo:** cada componente inspeciona inventário, estado, saúde, consistência, memória, auditoria, falhas, recuperação e efeitos das próprias ações.
+
+As três dimensões não são módulos isolados nem degraus cronológicos. São aspectos simultâneos de cada relação. O ciclo só fecha quando a observação é contextualizada, a relação é comunicada, a decisão é autorizada, o efeito é verificado e o fruto retorna ao horizonte. Uma leitura interna não prova o ambiente; um ACK não prova execução; uma métrica não prova compreensão do efeito.
+
+### 21.2 Contrato mínimo da aresta relacional
+
+Cada aresta deve preservar: origem, destino, owner, propósito, contrato/versão, direção, contexto, proveniência, entradas/saídas, permissões, canal, IDs de correlação/trace/causation, unidade/relógio, prioridade/TTL, limites de fila, semântica de ACK/entrega, pós-condição verificável, risco, falha, recuperação, rollback e fruto tipado. Aplicar R0–R5 individualmente a cada aresta. O contrato é uma proposta transversal, não uma alegação de que todos os campos já existem nos runtimes.
+
+### 21.3 Vacina recursiva aplicada à própria integração
+
+Antes de promover qualquer integração: (a) consultar autoridade e owner; (b) confirmar a identidade de cada participante; (c) verificar se já existe canal/mecanismo; (d) distinguir simulação, observação, decisão, execução e verificação; (e) verificar efeitos no ambiente e nos próprios componentes; (f) registrar fruto e proveniência; (g) retornar às relações afetadas. A promoção pode resultar em preservar, corrigir, ampliar, combinar, manter como hipótese ou não alterar. Não há obrigação de criar ferramenta nova.
+
+**Estado:** sobreposição documental aditiva. Manifesto e fachada vagal foram lidos; não foram executados testes de runtime, CI, build Android ou deploy. A arquitetura permanece em reconciliação de contratos e owners.

@@ -144,7 +144,7 @@ Estados: `TRIAD_APPLIED_DOC_ONLY` = adendo P–F–Pu documentado, ainda sem val
 | RG-74 | autoridade implica responsabilidade | RESUMO_DE_UMA_LINHA / NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
 | RG-75 | afirmação exige evidência proporcional | RESUMO_DE_UMA_LINHA / NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
 | RG-76 | rotear por complementaridade e cobertura | RESUMO_DE_UMA_LINHA / NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-77 | manter separados os três eixos da escala 3D | RESUMO_DE_UMA_LINHA / NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
+| RG-77 | manter separados os três eixos da escala 3D | RESUMO_DE_UMA_LINHA / NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 003 | Ver lote 003 | Ver lote 003 |
 | RG-78 | assumir responsabilidade retrospectiva diante de nova compreensão | RESUMO_DE_UMA_LINHA / NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
 | RG-79 | preservar individualidade de cada falha | RESUMO_DE_UMA_LINHA / NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
 
@@ -191,13 +191,13 @@ Estados: `TRIAD_APPLIED_DOC_ONLY` = adendo P–F–Pu documentado, ainda sem val
 | RG-106 | reconciliar contagens em tempo real | RESUMO_DE_UMA_LINHA / NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
 | RG-107 | auditar conflitos entre regras | RESUMO_DE_UMA_LINHA / NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
 | RG-108 | expandir 360° em níveis proporcionais | RESUMO_DE_UMA_LINHA / NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-109 | verificar elevação declarada por reauditoria | RESUMO_DE_UMA_LINHA / NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
+| RG-109 | verificar elevação declarada por reauditoria | RESUMO_DE_UMA_LINHA / NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 003 | Ver lote 003 | Ver lote 003 |
 
 ### RG-110 a RG-119
 
 | Regra | Resumo preservado do índice | Estado da formulação | Estado P–F–Pu | P | F | Pu |
 |---|---|---|---|---|---|---|
-| RG-110 | não anexar regra sem formulação original disponível | RESUMO_DE_UMA_LINHA / NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
+| RG-110 | não anexar regra sem formulação original disponível | RESUMO_DE_UMA_LINHA / NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 003 | Ver lote 003 | Ver lote 003 |
 | RG-111 | declarar a parcialidade do inventário | RESUMO_DE_UMA_LINHA / NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
 | RG-112 | reconciliar contagens após adição | RESUMO_DE_UMA_LINHA / NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
 | RG-113 | reabrir/retomar o ponto de trabalho somente com estado e proveniência | RESUMO_DE_UMA_LINHA / NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |

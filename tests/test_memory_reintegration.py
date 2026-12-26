@@ -262,3 +262,7 @@ class MemoryLedgerPersistenceTests(unittest.TestCase):
             verification = verify_memory_reintegration_ledger(Path(tmp) / "events.jsonl")
             self.assertTrue(verification["valid"])
             self.assertEqual(verification["event_count"], 2)
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -462,3 +462,11 @@ O que falta é tornar explícito, dentro desse fluxo, que efeito/fruto pertence 
 O fruto deve poder ser classificado como observado, hipótese, validado, positivo, adverso, misto, neutro ou indeterminado, sem confundir classificação de efeito com verdade ou propósito metafísico. A estrutura deve conter evidências, limites, reversibilidade, reparo e decisão de reinvestimento.
 
 **Direção técnica:** avaliar um subobjeto versionado de fruto dentro de fusion, ligado a horizon_update e às evidências verificadas. Só implementar após testes de compatibilidade e depois de reconciliar o PR #10; não criar motor, módulo ou verificador paralelo.
+
+## 10. Sobreposição com a planta estrutural recuperada
+
+A planta `SOUL-STRUCTURAL-OVERLAY-RECOVERED-MATERIAL-001` posiciona o CTC como viga transversal de autoaplicação. O CTC não é substituído nem renomeado: a planta usa seus achados para conectar a autoaplicação do Campo, da Regra, da relação, das habilidades, dos mecanismos e do próprio observador/processo.
+
+A planta acrescenta a necessidade de manter separadas a ordem de recebimento dos fragmentos e a ordem arquitetural de dependências; preserva a contagem histórica de 87 elementos como analítica até recuperação do inventário; mantém U1–U8/O1–O8 em estado de recuperação parcial; e vincula cada fruto relacional à relação que o produziu e ao next_state que resulta de seu reinvestimento.
+
+**Relação:** CTC ↔ planta estrutural ↔ Escada/Vacina ↔ 3×1. **Estado:** vínculo documental aditivo. A cobertura CTC local anteriormente registrada não equivale à execução global de todas as habilidades ou dos 87 elementos.

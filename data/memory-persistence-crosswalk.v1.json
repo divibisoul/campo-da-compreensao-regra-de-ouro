@@ -59,8 +59,8 @@
   "technical_components": [
     {
       "path": "src/ccro_cycle/memory_reintegration.py",
-      "capability": "validate, append-only persist, verify hash chain, recover snapshots",
-      "state": "IMPLEMENTED_ON_BRANCH_NOT_CI_VERIFIED"
+      "capability": "validate caller-supplied memory reintegration records; no search or durable storage",
+      "state": "VALIDATOR_ONLY"
     },
     {
       "path": "src/ccro_cycle/horizon.py::persist_horizon_cycle",
@@ -71,11 +71,6 @@
       "path": "src/ccro_cycle/engine_v2.py",
       "capability": "atomic JSON snapshots and append-only event records",
       "state": "EXISTING_IMPLEMENTATION_REQUIRES_RECONCILIATION"
-    },
-    {
-      "path": "src/ccro_cycle/memory_reintegration.py",
-      "capability": "validate caller-supplied memory reintegration records; no search or durable storage",
-      "state": "VALIDATOR_ONLY"
     },
     {
       "path": "SARA PR #47",
@@ -239,10 +234,10 @@
     },
     {
       "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
-      "ref": "feat/ccro-durable-memory-ledger-20261226",
+      "ref": "fix/ccro-validator-malformed-inputs-20261226",
       "path": "src/ccro_cycle/memory_reintegration.py",
-      "observation": "Existing validation module extended in this branch with durable ledger API.",
-      "sha": "b7db5d2403e30312603a16b7a79b31daaf27f416"
+      "observation": "Validator only; no search of external history and no durable storage.",
+      "sha": "4d2678b77beab6303b1246232357eb855a156d9e"
     },
     {
       "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
@@ -262,7 +257,7 @@
       "ref": "da36c41e080c7662b9c2db903c26795053df20eb",
       "path": "src/soul-fusion/SupabaseVectorMemory.ts",
       "sha": "1921b00572d33ca157178ce2df3376ff6f8113c3",
-      "observation": "Supabase semantic memory exists as a possible projection, not canonical rule ledger."
+      "observation": "Adapter code references soul_memories/match_soul_memories, but repository migrations/types do not define them and connected Supabase project was INACTIVE; remote durability unverified."
     },
     {
       "repository": "divibisoul/SARA",

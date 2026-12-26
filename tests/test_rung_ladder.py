@@ -12,12 +12,12 @@ from src.ccro_cycle.rung_ladder import (
 )
 
 
-def triad_application(*, principle="Preservar a origem como genealogia, sem congelar sua forma.",
+def triad_application(*, rule_id=TRIAD_RULE_ID, application_status="DOCUMENTED_CONCEPTUAL_APPLICATION", principle="Preservar a origem como genealogia, sem congelar sua forma.",
                       foundation="A continuidade do desenvolvimento não significa identidade material invariável.",
                       purpose="Manter origem, transformação e proveniência sem apagar etapas.",
                       source_ref="TEST_SOURCE"):
     return {
-        "rule_id": TRIAD_RULE_ID,
+        "rule_id": rule_id,
         "principle": principle,
         "foundation": foundation,
         "purpose": purpose,
@@ -25,7 +25,7 @@ def triad_application(*, principle="Preservar a origem como genealogia, sem cong
         "effect": "A origem permanece recuperável e a forma atual é descrita sem congelamento.",
         "source_ref": source_ref,
         "epistemic_status": "TEST_FIXTURE_CONCEPTUAL",
-        "application_status": "DOCUMENTED_CONCEPTUAL_APPLICATION",
+        "application_status": application_status,
     }
 
 
@@ -144,7 +144,26 @@ class RungLadderTests(unittest.TestCase):
         expanded = register_rule_definition(self.ladder, new_rule)
         self.assertEqual(len(self.ladder["rule_definitions"]), 1)
         self.assertEqual(len(expanded["rule_definitions"]), 2)
-        self.assertEqual(validate_ladder(expanded), [])
+        self.assertEqual(expanded["mandatory_rule_ids"], [TRIAD_RULE_ID, "RG-TEST-001"])
+        self.assertIn(
+            "MANDATORY_RULE_NOT_APPLIED:JACOB-0001:RG-TEST-001",
+            validate_ladder(expanded),
+        )
+        assessed = enrich_rung(
+            expanded,
+            rung_id="JACOB-0001",
+            content="RG-TEST-001 foi avaliada e não se aplica a este degrau por motivo documentado.",
+            provenance="TEST_ASSESSMENT",
+            rule_applications=[triad_application(
+                rule_id="RG-TEST-001",
+                application_status="NOT_APPLICABLE_WITH_REASON",
+                principle="Preservar a identidade de cada registro.",
+                foundation="A proveniência evita fundir versões concorrentes.",
+                purpose="Permitir reconciliação sem apagar o histórico.",
+                source_ref="TEST_RULE_SOURCE",
+            )],
+        )
+        self.assertEqual(validate_ladder(assessed), [])
 
     def test_rejects_rule_application_without_triad(self):
         incomplete = triad_application()

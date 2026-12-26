@@ -183,9 +183,10 @@
     },
     {
       "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
-      "ref": "fix/ccro-validator-malformed-inputs-20261226",
+      "ref": "feat/ccro-durable-memory-ledger-20261226",
       "path": "src/ccro_cycle/memory_reintegration.py",
-      "observation": "Existing validation module extended in this branch with durable ledger API."
+      "observation": "Existing validation module extended in this branch with durable ledger API.",
+      "sha": "b7db5d2403e30312603a16b7a79b31daaf27f416"
     },
     {
       "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",

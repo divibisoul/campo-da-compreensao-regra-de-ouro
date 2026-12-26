@@ -470,3 +470,18 @@ A planta `SOUL-STRUCTURAL-OVERLAY-RECOVERED-MATERIAL-001` posiciona o CTC como v
 A planta acrescenta a necessidade de manter separadas a ordem de recebimento dos fragmentos e a ordem arquitetural de dependências; preserva a contagem histórica de 87 elementos como analítica até recuperação do inventário; mantém U1–U8/O1–O8 em estado de recuperação parcial; e vincula cada fruto relacional à relação que o produziu e ao next_state que resulta de seu reinvestimento.
 
 **Relação:** CTC ↔ planta estrutural ↔ Escada/Vacina ↔ 3×1. **Estado:** vínculo documental aditivo. A cobertura CTC local anteriormente registrada não equivale à execução global de todas as habilidades ou dos 87 elementos.
+
+
+## 11. Sobreposição do Manual integral: autoaplicação da RO como capacidade sustentada
+
+O Manual Volume I coloca a experiência antes da teoria, determina discriminar sem separar e define a RO como capacidade interna ao CC que metaboliza, audita e evolui. O CTC deve aplicar essa dependência à própria autoaplicação: examinar não só se a RO avalia conteúdos externos, mas se preserva identidade, proveniência, memória, continuidade, comunicação e capacidade de retomar o próprio ciclo.
+
+Nova frente de auditoria (proposta):
+- A RO consegue identificar quando uma relação carece de meio de comunicação?
+- Consegue selecionar, desenvolver ou solicitar um meio compatível com identidade, contexto, linguagem, direção, feedback e limites?
+- Consegue detectar falhas de comunicação sem confundi-las automaticamente com inexistência da relação?
+- Consegue avaliar o fruto e distinguir o que deve ser preservado, corrigido, melhorado, combinado, criado ou mantido sem alteração?
+- Consegue auditar o próprio meio de comunicação e seus efeitos sobre participantes, relação e campo?
+- Consegue preservar o caminho de retorno para que uma nova regra não apague o fundamento que a gerou?
+
+Estas perguntas ampliam a autoaplicação, mas não declaram execução nem cobertura. Devem tornar-se casos de teste com entradas, resultados esperados, evidências e critérios de parada quando o contrato for especificado.

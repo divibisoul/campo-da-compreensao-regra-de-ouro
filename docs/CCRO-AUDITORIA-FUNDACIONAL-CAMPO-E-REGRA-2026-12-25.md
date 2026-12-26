@@ -721,3 +721,23 @@ Recuperar contexto, reintegrar o que foi omitido, preservar continuidade e respo
 Os dez IDs ausentes do índice RG e as seis formulações canônicas não recuperadas permanecem lacunas a investigar, não regras inexistentes ou canceladas. Uma tarefa sem log recuperado exige auditoria dos branches e runs antes de qualquer conclusão. A própria auditoria e suas afirmações são submetidas à regra.
 
 **Estado:** regra transversal documentada; aplicação à recuperação do corpus e à revisão de tarefas em andamento; recuperação integral ainda pendente.
+
+
+---
+
+## 19. Conjunto de seis regras obrigatórias por degrau
+
+Após a incorporação da Regra da Memória Responsável, o protótipo da Escada exige seis regras em cada degrau:
+
+1. CCRO-TRIAD-APPLICATION-01;
+2. NOU-RGO-CORE;
+3. RG-77;
+4. RG-109;
+5. RG-110;
+6. CCRO-MEMORY-REINTEGRATION-01.
+
+As seis têm P/F/Pu e aplicação contextual ao primeiro degrau. A regra de memória é transversal e não integra a contagem RG-168. Cada nova regra registrada torna-se obrigatória para avaliação em todos os degraus existentes e futuros; lacunas são findings, não motivo para apagar ou presumir inexistência.
+
+O corpus possui 36/168 regras RG com decomposição P/F/Pu documental; somente RG-77, RG-109 e RG-110, além das três regras transversais, estão registradas no protótipo. A integração das outras 33 RG documentadas e das 132 ainda pendentes permanece aberta.
+
+**Limite:** o protótipo e seus testes não demonstram execução dos 150 ciclos nem operação federada global.

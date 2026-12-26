@@ -70,6 +70,9 @@ def register_rule_definition(
     if normalized["rule_id"] in existing_ids:
         raise ValueError("rule_id already exists; enrich the existing definition append-only")
     result.setdefault("rule_definitions", []).append(normalized)
+    mandatory = result.setdefault("mandatory_rule_ids", [])
+    if normalized["rule_id"] not in mandatory:
+        mandatory.append(normalized["rule_id"])
     return result
 
 
@@ -138,8 +141,10 @@ def create_ladder(
     applications = _normalize_rule_applications(
         ladder, first_rung_rule_applications, first_rung_id
     )
-    if TRIAD_RULE_ID not in {item["rule_id"] for item in applications}:
-        raise ValueError("the mandatory Princípio–Fundamento–Propósito rule must be applied to the first rung")
+    applied_ids = {item["rule_id"] for item in applications}
+    missing_rule_ids = set(ladder["mandatory_rule_ids"]) - applied_ids
+    if missing_rule_ids:
+        raise ValueError(f"every registered rule must be assessed on the first rung: {sorted(missing_rule_ids)}")
     ladder["rungs"].append({
         "rung_id": first_rung_id,
         "ordinal": 1,
@@ -200,8 +205,10 @@ def append_rung(
     if rung_id != expected_id:
         raise ValueError(f"Only the next rung may be appended: expected {expected_id}")
     applications = _normalize_rule_applications(result, rule_applications, rung_id)
-    if TRIAD_RULE_ID not in {item["rule_id"] for item in applications}:
-        raise ValueError("the mandatory Princípio–Fundamento–Propósito rule must be applied to every new rung")
+    applied_ids = {item["rule_id"] for item in applications}
+    missing_rule_ids = set(result["mandatory_rule_ids"]) - applied_ids
+    if missing_rule_ids:
+        raise ValueError(f"every registered rule must be assessed on the new rung: {sorted(missing_rule_ids)}")
     rung = {
         "rung_id": rung_id,
         "ordinal": ordinal,

@@ -179,3 +179,251 @@ def validate_memory_reintegration_record(record: dict[str, Any]) -> dict[str, An
         "open_responsibility_count": len(open_responsibilities),
         "recovery_disposition": disposition if disposition in _ALLOWED_DISPOSITIONS else "UNCLASSIFIED",
     }
+
+
+def _canonical_bytes(value: Any) -> bytes:
+    import json
+    return json.dumps(
+        value, ensure_ascii=False, sort_keys=True, separators=(",", ":")
+    ).encode("utf-8")
+
+
+def _lock_file(handle: Any, exclusive: bool) -> None:
+    """Serialize ledger readers/writers on POSIX runtimes (Linux/Android/CI)."""
+    try:
+        import fcntl
+    except ImportError as exc:  # pragma: no cover - supported runtime is POSIX
+        raise RuntimeError(
+            "Durable memory ledger requires POSIX file locking; "
+            "use a supported Linux/Android runtime."
+        ) from exc
+    fcntl.flock(handle.fileno(), fcntl.LOCK_EX if exclusive else fcntl.LOCK_SH)
+
+
+def _read_verified_memory_events(handle: Any) -> tuple[list[dict[str, Any]], list[str], str | None]:
+    import hashlib
+    import json
+
+    handle.seek(0)
+    events: list[dict[str, Any]] = []
+    findings: list[str] = []
+    previous_hash: str | None = None
+    seen_record_ids: set[str] = set()
+
+    for line_number, line in enumerate(handle, 1):
+        if not line.strip():
+            continue
+        try:
+            event = json.loads(line)
+        except json.JSONDecodeError:
+            findings.append(f"INVALID_JSONL:{line_number}")
+            break
+        if not isinstance(event, dict):
+            findings.append(f"EVENT_NOT_OBJECT:{line_number}")
+            break
+
+        claimed_event_hash = event.get("event_sha256")
+        event_without_hash = dict(event)
+        event_without_hash.pop("event_sha256", None)
+        actual_event_hash = hashlib.sha256(_canonical_bytes(event_without_hash)).hexdigest()
+        if claimed_event_hash != actual_event_hash:
+            findings.append(f"EVENT_HASH_MISMATCH:{line_number}")
+
+        if event.get("event_type") != "CCRO_MEMORY_REINTEGRATION_RECORDED":
+            findings.append(f"EVENT_TYPE_INVALID:{line_number}")
+        if event.get("previous_event_sha256") != previous_hash:
+            findings.append(f"CHAIN_LINK_MISMATCH:{line_number}")
+
+        record = event.get("record")
+        if not isinstance(record, dict):
+            findings.append(f"RECORD_INVALID:{line_number}")
+        else:
+            record_id = record.get("record_id")
+            record_hash = hashlib.sha256(_canonical_bytes(record)).hexdigest()
+            if event.get("record_sha256") != record_hash:
+                findings.append(f"RECORD_HASH_MISMATCH:{line_number}")
+            if event.get("record_id") != record_id or not _nonempty(record_id):
+                findings.append(f"RECORD_ID_MISMATCH:{line_number}")
+            elif record_id in seen_record_ids:
+                findings.append(f"DUPLICATE_RECORD_ID:{record_id}")
+            else:
+                seen_record_ids.add(record_id)
+            validation = validate_memory_reintegration_record(record)
+            if not validation.get("valid"):
+                findings.append(f"RECORD_SCHEMA_INVALID:{line_number}")
+
+        events.append(event)
+        previous_hash = claimed_event_hash if isinstance(claimed_event_hash, str) else None
+
+    return events, findings, previous_hash
+
+
+def verify_memory_reintegration_ledger(ledger_path: Any) -> dict[str, Any]:
+    """Verify the append-only hash chain and every embedded memory record."""
+    from pathlib import Path
+
+    path = Path(ledger_path)
+    if not path.exists():
+        return {
+            "valid": True,
+            "event_count": 0,
+            "record_ids": [],
+            "last_event_sha256": None,
+            "findings": [],
+            "status": "EMPTY_LEDGER",
+        }
+
+    with path.open("r", encoding="utf-8") as handle:
+        _lock_file(handle, exclusive=False)
+        events, findings, last_hash = _read_verified_memory_events(handle)
+
+    return {
+        "valid": not findings,
+        "event_count": len(events),
+        "record_ids": [
+            event.get("record_id") for event in events
+            if isinstance(event.get("record_id"), str)
+        ],
+        "last_event_sha256": last_hash,
+        "findings": findings,
+        "status": "VERIFIED" if not findings else "INTEGRITY_FAILURE",
+    }
+
+
+def persist_memory_reintegration_record(record: dict[str, Any], output_dir: Any) -> dict[str, Any]:
+    """Persist a valid open or resolved memory record in an append-only hash chain.
+
+    The event ledger is canonical. Per-record JSON files are recoverable
+    projections; a missing projection never erases the ledger event.
+    """
+    import hashlib
+    import json
+    import os
+    import re
+    import uuid
+    from pathlib import Path
+
+    validation = validate_memory_reintegration_record(record)
+    if not validation.get("valid"):
+        raise ValueError(f"Invalid memory record: {validation.get('findings', [])}")
+
+    record_id = record["record_id"]
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,127}", record_id) or ".." in record_id:
+        raise ValueError("record_id is not a safe path component")
+
+    root = Path(output_dir)
+    records_dir = root / "records"
+    records_dir.mkdir(parents=True, exist_ok=True)
+    ledger_path = root / "events.jsonl"
+    snapshot_path = records_dir / f"{record_id}.json"
+
+    with ledger_path.open("a+", encoding="utf-8") as handle:
+        _lock_file(handle, exclusive=True)
+        events, findings, previous_hash = _read_verified_memory_events(handle)
+        if findings:
+            raise ValueError(f"Memory ledger integrity failure: {findings}")
+        if any(event.get("record_id") == record_id for event in events):
+            raise FileExistsError(f"Memory record already exists: {record_id}")
+        if snapshot_path.exists():
+            raise FileExistsError(f"Memory snapshot already exists: {snapshot_path}")
+
+        record_hash = hashlib.sha256(_canonical_bytes(record)).hexdigest()
+        event = {
+            "event_type": "CCRO_MEMORY_REINTEGRATION_RECORDED",
+            "record_id": record_id,
+            "record_sha256": record_hash,
+            "previous_event_sha256": previous_hash,
+            "record": record,
+        }
+        event["event_sha256"] = hashlib.sha256(_canonical_bytes(event)).hexdigest()
+
+        handle.seek(0, os.SEEK_END)
+        handle.write(json.dumps(event, ensure_ascii=False, sort_keys=True) + "\n")
+        handle.flush()
+        os.fsync(handle.fileno())
+
+        temp_path = records_dir / f".{record_id}.{uuid.uuid4().hex}.tmp"
+        snapshot_written = False
+        try:
+            with temp_path.open("x", encoding="utf-8") as snapshot:
+                json.dump(record, snapshot, ensure_ascii=False, indent=2, sort_keys=True)
+                snapshot.write("\n")
+                snapshot.flush()
+                os.fsync(snapshot.fileno())
+            os.replace(temp_path, snapshot_path)
+            snapshot_written = True
+        except OSError:
+            if temp_path.exists():
+                temp_path.unlink()
+
+    return {
+        "persisted": True,
+        "record_id": record_id,
+        "record_sha256": record_hash,
+        "event_sha256": event["event_sha256"],
+        "previous_event_sha256": previous_hash,
+        "ledger_path": str(ledger_path),
+        "snapshot_path": str(snapshot_path) if snapshot_written else None,
+        "persistence_state": (
+            "LEDGER_AND_SNAPSHOT"
+            if snapshot_written
+            else "LEDGER_ONLY_SNAPSHOT_RECOVERY_REQUIRED"
+        ),
+        "eligible_for_closure": validation.get("eligible_for_closure", False),
+    }
+
+
+def recover_memory_reintegration_snapshots(ledger_path: Any, output_dir: Any) -> dict[str, Any]:
+    """Rebuild missing per-record projections from a verified canonical ledger."""
+    import json
+    import uuid
+    from pathlib import Path
+
+    verification = verify_memory_reintegration_ledger(ledger_path)
+    if not verification["valid"]:
+        raise ValueError(f"Cannot recover from an invalid ledger: {verification['findings']}")
+
+    source = Path(ledger_path)
+    root = Path(output_dir)
+    records_dir = root / "records"
+    records_dir.mkdir(parents=True, exist_ok=True)
+    recovered: list[str] = []
+    existing: list[str] = []
+
+    if not source.exists():
+        return {"recovered_count": 0, "recovered_paths": [], "existing_paths": []}
+
+    with source.open("r", encoding="utf-8") as handle:
+        _lock_file(handle, exclusive=False)
+        events, findings, _ = _read_verified_memory_events(handle)
+    if findings:
+        raise ValueError(f"Ledger changed or failed verification: {findings}")
+
+    for event in events:
+        record = event["record"]
+        record_id = record["record_id"]
+        snapshot_path = records_dir / f"{record_id}.json"
+        if snapshot_path.exists():
+            existing.append(str(snapshot_path))
+            continue
+        temp_path = records_dir / f".{record_id}.{uuid.uuid4().hex}.tmp"
+        with temp_path.open("x", encoding="utf-8") as snapshot:
+            json.dump(record, snapshot, ensure_ascii=False, indent=2, sort_keys=True)
+            snapshot.write("\n")
+            snapshot.flush()
+            import os
+            os.fsync(snapshot.fileno())
+        if snapshot_path.exists():
+            temp_path.unlink()
+            existing.append(str(snapshot_path))
+        else:
+            import os
+            os.replace(temp_path, snapshot_path)
+            recovered.append(str(snapshot_path))
+
+    return {
+        "recovered_count": len(recovered),
+        "recovered_paths": recovered,
+        "existing_paths": existing,
+        "ledger_verification": verification["status"],
+    }

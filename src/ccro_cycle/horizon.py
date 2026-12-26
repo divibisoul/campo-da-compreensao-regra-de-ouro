@@ -992,6 +992,15 @@ def apply_ladder_step_cycle(
             raise ValueError(f"rung_pass.{key} is required")
     if not _string_list(rung_pass.get("source_refs")):
         raise ValueError("rung_pass.source_refs must be non-empty")
+    rule_applications = rung_pass.get("rule_applications")
+    if not isinstance(rule_applications, list) or not rule_applications:
+        raise ValueError("rung_pass.rule_applications must contain triadic assessments")
+    for application in rule_applications:
+        if not isinstance(application, dict):
+            raise ValueError("rung_pass.rule_applications entries must be mappings")
+        for field in ("rule_id", "principle", "foundation", "purpose", "mechanism", "effect", "source_ref", "epistemic_status", "application_status"):
+            if not _nonempty_text(application.get(field)):
+                raise ValueError(f"rung_pass.rule_applications.{field} is required")
     rung_evidence_ok, rung_evidence_reason = verify_evidence_refs(
         rung_pass.get("evidence_refs"), evidence_dir
     )
@@ -1028,6 +1037,7 @@ def apply_ladder_step_cycle(
             source_id=rung_pass["source_id"],
             content=rung_pass["layer_content"],
             provenance=rung_pass["provenance"],
+            rule_applications=rule_applications,
         )
         if axis_additions or relations_added:
             proposed_ladder = enrich_rung(
@@ -1063,6 +1073,7 @@ def apply_ladder_step_cycle(
             direction=direction,
             axis_additions=axis_additions,
             relations=relations_added,
+            rule_applications=rule_applications,
         )
 
     ladder_findings = validate_ladder(proposed_ladder)

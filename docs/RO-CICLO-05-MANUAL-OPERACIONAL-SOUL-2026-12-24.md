@@ -1030,3 +1030,14 @@ Sem esses oito itens, não declarar fechamento do horizonte global.
 - Horizonte global: incompleto.
 - Contagens 129/134/135/149/168 e horizontes 270/364/497: conflito aberto de versões/escopos.
 - Ação pendente: reconciliar sem apagar snapshots e recuperar os oito pré-requisitos.
+
+
+---
+
+## 24. Decomposição triádica das 19 regras alternativas RGA do ciclo RG-109
+
+O artifact do CI #51880380877 contém 19 regras alternativas RGA derivadas de findings do RG-109. Todas estavam em estado `PROPOSTA_DERIVADA_PERSISTIDA` e `cycle_executed=false`. O lote 004 aplicou P/F/Pu individualmente às 19 propostas, preservando o finding de origem, o alvo RG-109 e as regras governantes RG-127/128/129.
+
+[Adendo lote 004 — RGA-19](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/7c4fdfee58def18801f4a0ecd56815a717b23c8e/records/REAPLICACAO-SEMANTICA-CCRO-LOTE-004-RGA19-TRIAD-ADDENDUM-2026-12-26.md)
+
+**Distinção obrigatória:** a triadização documental não promove as RGA a regras ativas, não executa as rotas e não conclui o ciclo RG-109. As 19 propostas continuam propostas persistidas até revisão, consentimento quando necessário, implementação, teste, validação e reaudit.

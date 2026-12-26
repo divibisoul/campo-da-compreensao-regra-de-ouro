@@ -1,6 +1,33 @@
 import unittest
 from copy import deepcopy
-from src.ccro_cycle.rung_ladder import create_ladder, append_rung, enrich_rung, expand_space_time_model, validate_ladder
+
+from src.ccro_cycle.rung_ladder import (
+    TRIAD_RULE_ID,
+    append_rung,
+    create_ladder,
+    enrich_rung,
+    expand_space_time_model,
+    register_rule_definition,
+    validate_ladder,
+)
+
+
+def triad_application(*, principle="Preservar a origem como genealogia, sem congelar sua forma.",
+                      foundation="A continuidade do desenvolvimento não significa identidade material invariável.",
+                      purpose="Manter origem, transformação e proveniência sem apagar etapas.",
+                      source_ref="TEST_SOURCE"):
+    return {
+        "rule_id": TRIAD_RULE_ID,
+        "principle": principle,
+        "foundation": foundation,
+        "purpose": purpose,
+        "mechanism": "Registrar o que foi herdado, transformado e emergiu em cada degrau.",
+        "effect": "A origem permanece recuperável e a forma atual é descrita sem congelamento.",
+        "source_ref": source_ref,
+        "epistemic_status": "TEST_FIXTURE_CONCEPTUAL",
+        "application_status": "DOCUMENTED_CONCEPTUAL_APPLICATION",
+    }
+
 
 class RungLadderTests(unittest.TestCase):
     def setUp(self):
@@ -8,39 +35,131 @@ class RungLadderTests(unittest.TestCase):
             source_id="USER-MATERIAL-2026-12-25",
             source_text="A escada começa no óvulo fecundado; primeiro degrau simbólico.",
             provenance="USER_SUPPLIED_CURRENT_CONVERSATION",
+            first_rung_rule_applications=[triad_application(
+                principle="Preservar o zigoto como origem da trajetória, sem afirmar que o adulto é literalmente a mesma célula.",
+                foundation="O desenvolvimento humano envolve continuidade biológica com divisão, diferenciação e reorganização.",
+                purpose="Explicar como o indivíduo mantém continuidade enquanto sua organização se transforma.",
+                source_ref="USER_INSTRUCTION_2026-12-26_AND_ESCADA_SECTION_15",
+            )],
         )
 
-    def test_starts_with_only_the_known_first_rung(self):
+    def test_starts_with_only_the_known_first_rung_and_its_triad(self):
         self.assertEqual(self.ladder["known_rung_count"], 1)
         self.assertEqual(self.ladder["rungs"][0]["label"], "Óvulo fecundado")
+        application = self.ladder["rungs"][0]["rule_applications"][0]
+        self.assertEqual(application["rule_id"], TRIAD_RULE_ID)
+        self.assertTrue(application["principle"])
+        self.assertTrue(application["foundation"])
+        self.assertTrue(application["purpose"])
         self.assertEqual(validate_ladder(self.ladder), [])
 
     def test_revisit_appends_without_erasing_and_does_not_reverse_frontier(self):
-        advanced = append_rung(self.ladder, rung_id="JACOB-0002", label="Próximo degrau descoberto",
-                               source_id="SRC-02", content="Conteúdo recebido para o próximo degrau.", provenance="SOURCE")
+        advanced = append_rung(
+            self.ladder,
+            rung_id="JACOB-0002",
+            label="Próximo degrau descoberto",
+            source_id="SRC-02",
+            content="Conteúdo recebido para o próximo degrau.",
+            provenance="SOURCE",
+            rule_applications=[triad_application(
+                principle="O novo degrau deve declarar o que herda e o que transforma.",
+                foundation="Nenhum degrau futuro pode ser criado sem fonte ou descoberta efetiva.",
+                purpose="Impedir saltos e preservar a genealogia da progressão.",
+                source_ref="TEST_SOURCE_02",
+            )],
+        )
         before = deepcopy(advanced["rungs"][0])
-        revisited = enrich_rung(advanced, rung_id="JACOB-0001", content="Nova camada retrospectiva.",
-                                provenance="CURRENT_REVISIT", axis_additions={"depth":"Nova camada de profundidade."})
+        revisited = enrich_rung(
+            advanced,
+            rung_id="JACOB-0001",
+            content="Nova camada retrospectiva.",
+            provenance="CURRENT_REVISIT",
+            axis_additions={"depth": "Nova camada de profundidade."},
+            rule_applications=[triad_application(
+                principle="A revisitação acrescenta compreensão sem reduzir a fronteira alcançada.",
+                foundation="O histórico e as camadas anteriores são append-only.",
+                purpose="Aprofundar a origem sem apagar a progressão já alcançada.",
+                source_ref="TEST_REVISIT_01",
+            )],
+        )
         self.assertEqual(revisited["rungs"][0]["layers"][0], before["layers"][0])
         self.assertEqual(len(revisited["rungs"][0]["layers"]), 2)
+        self.assertEqual(len(revisited["rungs"][0]["rule_applications"]), 2)
         self.assertEqual(revisited["current_rung_id"], "JACOB-0002")
         self.assertEqual(revisited["known_rung_count"], 2)
         self.assertEqual(validate_ladder(revisited), [])
 
     def test_only_one_next_rung_can_be_appended(self):
+        app = [triad_application(source_ref="TEST_SOURCE")]
         with self.assertRaises(ValueError):
-            append_rung(self.ladder, rung_id="JACOB-0003", label="Pular degrau", source_id="S", content="x", provenance="S")
+            append_rung(
+                self.ladder,
+                rung_id="JACOB-0003",
+                label="Pular degrau",
+                source_id="S",
+                content="x",
+                provenance="S",
+                rule_applications=app,
+            )
         with self.assertRaises(ValueError):
-            append_rung(self.ladder, rung_id="JACOB-0001", label="Duplicado", source_id="S", content="x", provenance="S")
+            append_rung(
+                self.ladder,
+                rung_id="JACOB-0001",
+                label="Duplicado",
+                source_id="S",
+                content="x",
+                provenance="S",
+                rule_applications=app,
+            )
 
     def test_3d_definitions_are_append_only_and_expandable(self):
-        expanded = expand_space_time_model(self.ladder, definition="Nova definição relacional de 3D.", provenance="CURRENT_INSIGHT")
+        expanded = expand_space_time_model(
+            self.ladder,
+            definition="Nova definição relacional de 3D.",
+            provenance="CURRENT_INSIGHT",
+        )
         self.assertEqual(len(expanded["space_time_model_layers"]), 2)
         self.assertEqual(len(self.ladder["space_time_model_layers"]), 1)
 
     def test_axis_additions_reject_unknown_dimensions(self):
         with self.assertRaises(ValueError):
-            enrich_rung(self.ladder, rung_id="JACOB-0001", content="x", provenance="S", axis_additions={"width":"not part of current 3D axes"})
+            enrich_rung(
+                self.ladder,
+                rung_id="JACOB-0001",
+                content="x",
+                provenance="S",
+                axis_additions={"width": "not part of current 3D axes"},
+            )
+
+    def test_rule_definitions_are_added_without_replacing_existing(self):
+        new_rule = {
+            "rule_id": "RG-TEST-001",
+            "principle": "Preservar a identidade do registro.",
+            "foundation": "A proveniência evita a fusão de versões concorrentes.",
+            "purpose": "Permitir reconciliação sem apagar o histórico.",
+            "source_ref": "TEST_RULE_SOURCE",
+            "epistemic_status": "TEST_FIXTURE",
+            "status": "DOCUMENTED",
+        }
+        expanded = register_rule_definition(self.ladder, new_rule)
+        self.assertEqual(len(self.ladder["rule_definitions"]), 1)
+        self.assertEqual(len(expanded["rule_definitions"]), 2)
+        self.assertEqual(validate_ladder(expanded), [])
+
+    def test_rejects_rule_application_without_triad(self):
+        incomplete = triad_application()
+        incomplete.pop("purpose")
+        with self.assertRaises(ValueError):
+            append_rung(
+                self.ladder,
+                rung_id="JACOB-0002",
+                label="Incomplete",
+                source_id="SRC-02",
+                content="No purpose.",
+                provenance="SOURCE",
+                rule_applications=[incomplete],
+            )
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,475 @@
+{
+  "schema_version": "1.0.0",
+  "record_id": "CCRO-RULE-FAMILY-INVENTORY-001",
+  "recorded_at": "2026-12-26",
+  "status": "CONCEPTUAL_FAMILY_INVENTORY_CANDIDATE_MAPPINGS_NOT_CANONICAL_RG",
+  "purpose": "Preservar os 18 agrupamentos conceituais identificados na auditoria anterior e relacioná-los provisoriamente ao índice RG disponível, sem transformá-los em novas regras canônicas nem declarar aplicação.",
+  "source_context": "18 famílias e 4 relações recursivas recuperadas da auditoria anterior da conversa; formulações são agrupamentos de auditoria, não 18 IDs RG.",
+  "canonicality": {
+    "family_count": 18,
+    "family_ids_are_not_rg_ids": true,
+    "candidate_rg_associations_are_not_equivalences": true,
+    "no_new_rg_number_allocated": true,
+    "promotion_requires": "Auditoria de Conflitos (AC), formulação original, reconciliação com Tocha, proveniência e revisão das sobreposições."
+  },
+  "corpus_audit": {
+    "rules_index_ref": "fix/ccro-validator-malformed-inputs-20261226:data/rules.index.json",
+    "rules_index_sha": "b9a93ee4bd970ed80a54c97ddf6ee833555fc387",
+    "computed_rule_count": 127,
+    "all_indexed_rules_cycle_executed": false,
+    "all_indexed_rules_status": "NAO_EXECUTADA",
+    "all_indexed_rules_specification_state": "RESUMO_DE_UMA_LINHA",
+    "tocha_ref": "audit/rg159-170-soul-360-2026-12-22:data/tocha.v20.json",
+    "tocha_sha": "f59d61b1641ad8a02cc0ad7d4a34f4b422a019bd",
+    "tocha_current_rule_records": 168,
+    "tocha_rule_id_span": "RG-00..RG-177",
+    "tocha_missing_canonical_formulations": [
+      "RG-31",
+      "RG-32",
+      "RG-99",
+      "RG-100",
+      "RG-101",
+      "RG-102"
+    ],
+    "tocha_unregistered_referenced_ids": [
+      "RG-135",
+      "RG-136",
+      "RG-137",
+      "RG-138"
+    ],
+    "tocha_cycle_executed_rule_count": 0,
+    "reconciliation_state": "BLOCKED_COUNT_AND_PROVENANCE_CONFLICT"
+  },
+  "families": [
+    {
+      "id": "CCRO-FAM-01",
+      "name": "Inclusão universal",
+      "definition": "Nenhuma perspectiva, acontecimento, erro, diferença ou consequência é excluída previamente da investigação. Acolher não significa aprovar, obedecer ou executar indiscriminadamente.",
+      "candidate_rg_ids": [
+        "RG-26",
+        "RG-43",
+        "RG-45",
+        "RG-117"
+      ],
+      "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "mapping_rationale": "Diferença não é ameaça; preservar cobertura plural; não fechar universo prematuramente; declarar parcialidade.",
+      "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+    },
+    {
+      "id": "CCRO-FAM-02",
+      "name": "Autoraplicação",
+      "definition": "Toda regra deve ser confrontada com o próprio agente, procedimento e sistema que a formulam ou aplicam.",
+      "candidate_rg_ids": [
+        "RG-09",
+        "RG-16",
+        "RG-51",
+        "RG-97",
+        "RG-123"
+      ],
+      "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "mapping_rationale": "Mudanças CC/RO recíprocas; revisar a si mesmo com evidência; autoauditar e autoaplicar.",
+      "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+    },
+    {
+      "id": "CCRO-FAM-03",
+      "name": "Indissociabilidade CC–RO",
+      "definition": "Compreensão e Regra de Ouro são distintas, mas devem operar reciprocamente; uma não substitui a outra.",
+      "candidate_rg_ids": [
+        "RG-09",
+        "RG-41",
+        "RG-96",
+        "RG-98"
+      ],
+      "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "mapping_rationale": "Reciprocidade CC/RO; não separar ontologicamente; incorporar após processamento RO e compreensão CC.",
+      "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+    },
+    {
+      "id": "CCRO-FAM-04",
+      "name": "Dualidade e 3×1",
+      "definition": "Polos distintos permanecem identificáveis, enquanto a relação/fruto emergente constitui um terceiro campo sem fundir as identidades.",
+      "candidate_rg_ids": [
+        "RG-27",
+        "RG-29",
+        "RG-41",
+        "RG-88"
+      ],
+      "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "mapping_rationale": "Não reificar entrelaçamento; reconhecer simultaneidade; não separar ontologicamente; correspondência triádica não funde identidades.",
+      "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+    },
+    {
+      "id": "CCRO-FAM-05",
+      "name": "Recursividade triúna",
+      "definition": "As relações e capacidades devem poder revisar a si mesmas recursivamente, preservando origem e resultado.",
+      "candidate_rg_ids": [
+        "RG-09",
+        "RG-33",
+        "RG-51",
+        "RG-97"
+      ],
+      "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "mapping_rationale": "Mudança recíproca; ciclo recursivo; autoauditoria; autoaplicação.",
+      "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+    },
+    {
+      "id": "CCRO-FAM-06",
+      "name": "Simultaneidade",
+      "definition": "Movimentos e dimensões relacionados podem coexistir; não devem ser forçados a uma sequência linear quando a evidência não exige isso.",
+      "candidate_rg_ids": [
+        "RG-29",
+        "RG-63",
+        "RG-82"
+      ],
+      "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "mapping_rationale": "Simultaneidade do entrelaçamento; não linearidade; manifestação integral sem inferir completude documental.",
+      "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+    },
+    {
+      "id": "CCRO-FAM-07",
+      "name": "Preservação de identidade",
+      "definition": "Toda incorporação ou evolução preserva a identidade, namespace, proveniência e versões anteriores dos elementos envolvidos.",
+      "candidate_rg_ids": [
+        "RG-11",
+        "RG-35",
+        "RG-61",
+        "RG-116"
+      ],
+      "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "mapping_rationale": "Singularidade; namespace; fonte sem apagar identidade; versões concorrentes.",
+      "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+    },
+    {
+      "id": "CCRO-FAM-08",
+      "name": "Acolhimento universal com discernimento",
+      "definition": "A investigação acolhe diferenças e ocorrências sem converter acolhimento em aprovação, obediência ou permissão para dano.",
+      "candidate_rg_ids": [
+        "RG-17",
+        "RG-24",
+        "RG-26",
+        "RG-43"
+      ],
+      "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "mapping_rationale": "Autonomia/dignidade; preservação com contenção de dano; diferença não é ameaça; pluralidade.",
+      "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+    },
+    {
+      "id": "CCRO-FAM-09",
+      "name": "Metabolização evolutiva",
+      "definition": "Erros e descobertas devem ser processados em aprendizado verificável, sem apagar histórico nem presumir evolução automática.",
+      "candidate_rg_ids": [
+        "RG-00",
+        "RG-01",
+        "RG-02",
+        "RG-07",
+        "RG-10",
+        "RG-20",
+        "RG-33",
+        "RG-50",
+        "RG-115",
+        "RG-119"
+      ],
+      "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "mapping_rationale": "Transmutar com origem/efeito; investigar causa; verificar eficácia/reincidência; erro como combustível sem autorizar dano.",
+      "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+    },
+    {
+      "id": "CCRO-FAM-10",
+      "name": "Causalidade e consequências",
+      "definition": "Investigar causas, múltiplas causas, efeitos, dependências e responsabilidades antes de corrigir ou atribuir.",
+      "candidate_rg_ids": [
+        "RG-00",
+        "RG-02",
+        "RG-12",
+        "RG-13",
+        "RG-49",
+        "RG-78"
+      ],
+      "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "mapping_rationale": "Origem/efeito; causa antes de corrigir; não presumir causa única; reprodução não é atribuição; dependências e responsabilidade retrospectiva.",
+      "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+    },
+    {
+      "id": "CCRO-FAM-11",
+      "name": "Vacina recursiva",
+      "definition": "Cada falha gera investigação, correção, verificação e prevenção de reincidência; a própria prevenção também é auditada.",
+      "candidate_rg_ids": [
+        "RG-07",
+        "RG-10",
+        "RG-33",
+        "RG-49",
+        "RG-51",
+        "RG-54",
+        "RG-59",
+        "RG-97"
+      ],
+      "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "mapping_rationale": "Eficácia/reincidência; aprendizado por falha; ciclo recursivo; revisar dependências; autoauditar.",
+      "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+    },
+    {
+      "id": "CCRO-FAM-12",
+      "name": "Escada cumulativa",
+      "definition": "Cada degrau preserva sua origem e permanece ativo; avançar acrescenta camadas sem apagar fundamentos anteriores.",
+      "candidate_rg_ids": [
+        "RG-01",
+        "RG-33",
+        "RG-60",
+        "RG-113",
+        "RG-116",
+        "RG-122",
+        "RG-125"
+      ],
+      "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "mapping_rationale": "Histórico preservado; ciclo recursivo; continuidade; retomada por estado/proveniência; versões; handoff; espiral persistente.",
+      "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+    },
+    {
+      "id": "CCRO-FAM-13",
+      "name": "Reinterpretação retroativa",
+      "definition": "Nova compreensão revisa interpretações, dependências e decisões ainda modificáveis, sem alegar alteração causal do passado.",
+      "candidate_rg_ids": [
+        "RG-49",
+        "RG-78",
+        "RG-107",
+        "RG-113",
+        "RG-116",
+        "RG-120"
+      ],
+      "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "mapping_rationale": "Reauditar conclusões após mudança de premissa; responsabilidade retrospectiva; conflitos; retomada; versões; reconciliação.",
+      "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+    },
+    {
+      "id": "CCRO-FAM-14",
+      "name": "Proveniência",
+      "definition": "Toda regra, afirmação, relação, alteração e evidência deve apontar sua origem e cadeia de responsabilidade.",
+      "candidate_rg_ids": [
+        "RG-21",
+        "RG-61",
+        "RG-65",
+        "RG-75",
+        "RG-94",
+        "RG-104",
+        "RG-110",
+        "RG-113",
+        "RG-116",
+        "RG-120",
+        "RG-121",
+        "RG-122"
+      ],
+      "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "mapping_rationale": "Proveniência comprovada; fonte preservada; correspondência apontada; evidência proporcional; inventário; retomada; persistência e handoff.",
+      "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+    },
+    {
+      "id": "CCRO-FAM-15",
+      "name": "Manifestação obrigatória",
+      "definition": "Reconhecer ou especificar uma regra não basta; ela deve alterar comportamento/procedimento e ter cobertura, teste e evidência.",
+      "candidate_rg_ids": [
+        "RG-05",
+        "RG-06",
+        "RG-07",
+        "RG-38",
+        "RG-39",
+        "RG-59",
+        "RG-69",
+        "RG-80",
+        "RG-81",
+        "RG-84",
+        "RG-85",
+        "RG-96",
+        "RG-97"
+      ],
+      "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "mapping_rationale": "Prevenção acionável; corrigir com segurança; aplicar na ingestão; verificar cobertura; distinguir estado declarado de operação.",
+      "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+    },
+    {
+      "id": "CCRO-FAM-16",
+      "name": "Continuidade e recuperação",
+      "definition": "O trabalho deve ser retomável por identidade, estado, proveniência, dependências, evidências e próxima ação, sem depender de memória transitória.",
+      "candidate_rg_ids": [
+        "RG-34",
+        "RG-35",
+        "RG-36",
+        "RG-37",
+        "RG-60",
+        "RG-69",
+        "RG-80",
+        "RG-104",
+        "RG-105",
+        "RG-106",
+        "RG-111",
+        "RG-112",
+        "RG-113",
+        "RG-116",
+        "RG-120",
+        "RG-121",
+        "RG-122",
+        "RG-125"
+      ],
+      "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "mapping_rationale": "Contagem íntegra; identidade; reconciliação; assimilação; continuidade; retomada; persistência e handoff.",
+      "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+    },
+    {
+      "id": "CCRO-FAM-17",
+      "name": "Perspectivas próprias",
+      "definition": "Perspectivas, tradições, experiências e níveis de conhecimento devem ser examinados em seu contexto sem serem fundidos ou reduzidos.",
+      "candidate_rg_ids": [
+        "RG-11",
+        "RG-14",
+        "RG-19",
+        "RG-22",
+        "RG-26",
+        "RG-40",
+        "RG-43",
+        "RG-45",
+        "RG-46",
+        "RG-53",
+        "RG-56",
+        "RG-71",
+        "RG-73",
+        "RG-88",
+        "RG-91",
+        "RG-94",
+        "RG-98"
+      ],
+      "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "mapping_rationale": "Singularidade; experiência versus interpretação; comparação contextual; mapa/território; pluralidade; limites do observador.",
+      "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+    },
+    {
+      "id": "CCRO-FAM-18",
+      "name": "Evolução do Campo",
+      "definition": "A arquitetura deve ampliar sua capacidade de perceber relações, complementaridades, escalas e manifestações sem fechar prematuramente o Campo.",
+      "candidate_rg_ids": [
+        "RG-29",
+        "RG-33",
+        "RG-40",
+        "RG-45",
+        "RG-47",
+        "RG-56",
+        "RG-63",
+        "RG-64",
+        "RG-73",
+        "RG-76",
+        "RG-77",
+        "RG-82",
+        "RG-83",
+        "RG-108",
+        "RG-114",
+        "RG-118"
+      ],
+      "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "mapping_rationale": "Simultaneidade; ciclo; limites do observador; abertura; arquitetura acompanha manifestação; complementaridade; escalas 3D.",
+      "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+    }
+  ],
+  "newly_derived_family": {
+    "id": "CCRO-MEMORY-PERSISTENCE-CROSSWALK-001",
+    "name": "Memória persistente e não perda de conhecimento",
+    "definition": "Toda regra, descoberta, decisão, relação, correção, evidência e responsabilidade relevante deve gerar registro persistente, versionado, recuperável e com proveniência; continuidade não depende de memória transitória.",
+    "related_rg_ids": [
+      "RG-21",
+      "RG-35",
+      "RG-60",
+      "RG-113",
+      "RG-116",
+      "RG-120",
+      "RG-121",
+      "RG-122",
+      "RG-125"
+    ],
+    "runtime_authority": "SARA.RegenerativeMemory/ContinuityLedger",
+    "orchestrator": "N07",
+    "manifestation_state": "IMPLEMENTATION_IN_OPEN_PR_STACK_NOT_MERGED_OR_DEPLOYED"
+  },
+  "recursive_relations": [
+    {
+      "id": "CCRO-REL-01",
+      "expression": "CC × RO",
+      "meaning": "compreensão examina a regra e a regra orienta a manifestação da compreensão; reciprocidade preserva distinções."
+    },
+    {
+      "id": "CCRO-REL-02",
+      "expression": "RO × CC",
+      "meaning": "a Regra de Ouro deve processar a compreensão recebida, enquanto a compreensão verifica efeitos e coerência."
+    },
+    {
+      "id": "CCRO-REL-03",
+      "expression": "CC × CC",
+      "meaning": "a compreensão revisa, amplia e relaciona a si mesma sem apagar a origem."
+    },
+    {
+      "id": "CCRO-REL-04",
+      "expression": "RO × RO",
+      "meaning": "a regra examina sua própria aplicação, consistência, prevenção e efeitos recursivamente."
+    }
+  ],
+  "known_failure_modes": [
+    {
+      "id": "CCRO-FAIL-01",
+      "name": "Linearização",
+      "description": "forçar uma sequência rígida onde relações simultâneas coexistem."
+    },
+    {
+      "id": "CCRO-FAIL-02",
+      "name": "Compartimentalização",
+      "description": "isolar componentes e perder relações, dependências ou frutos emergentes."
+    },
+    {
+      "id": "CCRO-FAIL-03",
+      "name": "Confusão entre descoberta e interpretação",
+      "description": "promover uma leitura ou hipótese a fato sem evidência."
+    },
+    {
+      "id": "CCRO-FAIL-04",
+      "name": "Confusão entre especificação e aplicação",
+      "description": "declarar manifestação por existir uma formulação ou documento."
+    },
+    {
+      "id": "CCRO-FAIL-05",
+      "name": "Falha de continuidade",
+      "description": "perder estado, proveniência, pendências ou dependências entre conversas, processos e núcleos."
+    }
+  ],
+  "required_lifecycle": [
+    "capture_original_formulation_and_provenance",
+    "assign_stable_identity_without_premature_rg_number",
+    "specify_scope_relations_dependencies_and_epistemic_state",
+    "run_conflict_and_overlap_audit",
+    "map_to_existing_organs_and_runtime_owners",
+    "implement_additively_in_existing_authority",
+    "test_behavior_and_failure_recovery",
+    "record_external_evidence",
+    "revisit_original_step_without_erasing_identity",
+    "update_crosswalk_and_tocha_only_after_reconciliation"
+  ],
+  "global_blockers": [
+    "127_rule_index_records_vs_168_Tocha_current_rule_records",
+    "all_127_index_records_marked_not_executed",
+    "Tocha reports zero executed rules",
+    "10 rule-ID positions are gaps and six canonical formulations missing",
+    "18 family-to-organ/runtime mappings remain candidates, not verified implementations"
+  ]
+}

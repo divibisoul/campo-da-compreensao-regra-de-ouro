@@ -510,3 +510,18 @@ O meio não é a relação nem o fruto. É uma capacidade/interface que permite 
 A analogia do óvulo até o ser humano orienta a construção gradual: cada nível complexo depende de estruturas anteriores, incorpora-as e reorganiza suas relações sem apagá-las. No CC–RO, cada novo degrau deve identificar o que herda, o que acrescenta, quais novas relações permite, quais meios de comunicação passam a ser necessários, que frutos emergem e quais novos critérios de estabilidade se tornam pertinentes. Não se deve impor antecipadamente a arquitetura dos degraus superiores ao fundamento simples.
 
 **Estado:** sobreposição DOCUMENTAL realizada nesta branch; hipótese de propósito gerador da RO em investigação; contrato de comunicação ainda PROPOSTO; nenhuma implementação runtime ou validação global declarada.
+
+
+## 20. Sobreposição forense: Clareira, Teia Energética Dinâmica e SoulETR Omega
+
+**Novo material recebido:** auditoria Clareira + Teia Energética Dinâmica + Nervo Vago Digital; auditoria SoulETR Omega + prompt de implantação Android/Kotlin. A ordem de recebimento é preservada nesta ocorrência; a dependência arquitetural é analisada separadamente.
+
+A verificação organizacional encontrou o SoulETR Omega em SARA (`src/sara/omega/`), com orquestrador, modelos, núcleos ETR, scanner, serviços Soul, HAL genérica, segurança e testes. Encontrou Clareira em `aeternum-core-29` (`ProjetoClareira`, `ProcessingNode`, `HomeostasisManager`, `ClareiraBridge` e contrato compartilhado), além de contratos/bridges e reporter em outros repositórios. Encontrou também `VagusNerveBus` em SARA. Portanto, o novo material não deve iniciar uma reescrita nem uma autoridade concorrente.
+
+As implementações localizadas não equivalem integralmente aos textos recebidos: Omega está implementado em Python para métricas observáveis do host, sem AndroidAdapter/Kotlin demonstrado; Clareira localizada é TypeScript/JavaScript, não o Python/Kotlin descrito; energia e temperatura internas dos nós não são telemetria física do Android; VagusNerveBus é barramento in-process, não o Nervo Vago Digital com VagusBranch/VagusPlexus e SLA físico declarado. As buscas por `TeiaService`, `VagusBranch`, `VagusPlexus` e `clareira_neural_machine` não localizaram os artefatos específicos nas fontes organizacionais consultadas.
+
+A integração deve preservar identidades e owners: CC–RO governa propósito, relações, frutos e promoção; Omega/SARA audita e planeja; Clareira/N01 mantém a fronteira e o runtime canônicos de Clareira; VagusNerveBus permanece barramento local; Soul Mesh permanece transporte federado; Android HAL é uma camada futura de observação/ação por capacidades explícitas. Nenhuma destas partes substitui as outras.
+
+A auditoria detalhada, findings F-001–F-010, matriz de responsabilidades, plano de início–meio–fim e testes CRO-01–CRO-20 estão em `docs/SOUL-CLAREIRA-SOULETR-AUDITORIA-FORENSE-SOBREPOSICAO-2026-12-26.md`.
+
+**Estado:** fontes de código localizadas e parcialmente inspecionadas; sobreposição documental registrada; nenhum teste, build Android, benchmark, deploy ou propagação global foi executado nesta passagem. O estado “pronto para piloto” dos materiais recebidos permanece NÃO VALIDADO até evidência reproduzível.

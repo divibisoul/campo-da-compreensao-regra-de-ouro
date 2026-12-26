@@ -10,6 +10,7 @@ AXES = ("height", "length", "depth")
 ORIENTATION = "INVERTED_PYRAMID_NARROW_ORIGIN_WIDENS_UPWARD"
 REVISIT_DIRECTIONS = {"ASCENDING", "DESCENDING", "REVISIT_WITHOUT_REVERSING_PROGRESSION"}
 TRIAD_RULE_ID = "CCRO-TRIAD-APPLICATION-01"
+NOU_RGO_CORE_RULE_ID = "NOU-RGO-CORE"
 TRIAD_FIELDS = ("principle", "foundation", "purpose")
 APPLICATION_FIELDS = (
     "rule_id", "principle", "foundation", "purpose", "mechanism",
@@ -104,14 +105,23 @@ def create_ladder(
         "epistemic_status": "NORMATIVE_PROJECT_RULE",
         "status": "DOCUMENTED",
     })
+    core_rule_definition = _validate_rule_definition({
+        "rule_id": NOU_RGO_CORE_RULE_ID,
+        "principle": "Acolher toda entrada relevante; converter erros e falhas em diagnóstico, capacidade corretiva e prevenção, sem apagar a proveniência.",
+        "foundation": "O ciclo NOU-RGO preserva descoberta, inventário, diagnóstico causal, ação, implementação, teste, validação, reaudit e registro append-only, distinguindo entradas, evidências e estados.",
+        "purpose": "Transformar entradas em aprendizagem reutilizável e evolução segura, mantendo identidade, contexto, responsabilidade e continuidade.",
+        "source_ref": "BACKUP_PROMPT_NOU_RGO_SECTIONS_1_52; USER_INSTRUCTION_2026-12-26",
+        "epistemic_status": "NORMATIVE_PROJECT_RULE",
+        "status": "DOCUMENTED",
+    })
     ladder = {
         "schema_version": SCHEMA_VERSION,
         "ladder_id": "ESCADA-JACO-CCRO",
         "orientation": ORIENTATION,
         "progression_policy": "ASCEND_ONE_RUNG_AT_A_TIME",
         "revisit_policy": "APPEND_LAYER_WITHOUT_ERASURE_OR_DOWNWARD_PROGRESSION",
-        "mandatory_rule_ids": [TRIAD_RULE_ID],
-        "rule_definitions": [rule_definition],
+        "mandatory_rule_ids": [TRIAD_RULE_ID, NOU_RGO_CORE_RULE_ID],
+        "rule_definitions": [rule_definition, core_rule_definition],
         "known_rung_count": 1,
         "current_rung_id": first_rung_id,
         "rungs": [],

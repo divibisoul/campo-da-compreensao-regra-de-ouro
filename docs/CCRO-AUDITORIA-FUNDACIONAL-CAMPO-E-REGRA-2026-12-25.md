@@ -790,3 +790,123 @@ Todas possuem P/F/Pu e aplicação contextual ao primeiro degrau. Cada nova regr
 **Evidência:** CI #51880997385 SUCCESS, 101 testes. A implementação de RG-127/128/129 passou a exigir aplicação por degrau; o workflow ainda distingue fila, ciclo individual e ciclo global.
 
 **Cobertura:** 39/168 RG com P/F/Pu documental; seis RG e três regras transversais registradas no motor; 33 RG documentadas ainda não registradas no motor; 129 RG sem adendo triádico. As 19 RGA permanecem propostas separadas e não ativas.
+
+
+---
+
+## 23. Mecanismo preventivo de continuidade, reintegração e mobilização dos meios do Campo
+
+**Identificador:** `CCRO-CONTINUITY-AND-MEANS-01`  
+**Relação:** expansão operacional de `CCRO-MEMORY-REINTEGRATION-01`, `CCRO-TRIAD-APPLICATION-01` e da diretriz federada N01–N07/SARA.  
+**Natureza:** adendo documental aditivo; não cria novo RG numerado, não substitui regras anteriores e não declara alteração de runtime.
+
+### 23.1 Princípio — nada pertinente ao Campo deve ser tratado como exterior ou esquecido por padrão
+
+Na premissa metafísica interna adotada pelo CC–RO, Śiva é o Todo e Śakti é sua potência inseparável de manifestação. Consequentemente, fontes, pessoas, relações, ferramentas, plugins, conectores, agentes, núcleos, documentos, repositórios, capacidades e meios disponíveis são considerados manifestações potencialmente pertinentes ao Campo da Compreensão. Nenhum meio deve ser descartado apenas por estar em outro sistema, serviço, repositório ou domínio funcional.
+
+Essa totalidade não implica que todos os meios tenham a mesma função, autoridade, confiabilidade ou permissão, nem que todos devam ser acionados em toda tarefa. Implica que a investigação deve considerar as capacidades pertinentes, reconhecer sua função e mobilizá-las quando forem adequadas, autorizadas, seguras e tecnicamente acessíveis. A escolha deve ser justificada pela relação entre propósito, objeto, evidência, autoridade e capacidade.
+
+### 23.2 Fundamento — esquecer é uma condição a prevenir, detectar, recuperar e reintegrar
+
+A regra de memória responsável já estabelece que esquecimento, omissão, perda ou não reconhecimento não equivalem a inexistência, irrelevância ou cancelamento. Este adendo aprofunda sua prevenção operacional: não basta reconhecer a lacuna depois que o usuário a aponta. O sistema deve desenvolver mecanismos que aumentem a probabilidade de recuperar tarefas, decisões, regras, dependências, fontes e meios pertinentes antes de responder ou agir.
+
+A prevenção não promete memória perfeita. Ela exige uma arquitetura de recuperação, verificação e continuidade, com estado explícito para aquilo que não pôde ser recuperado. Quando a recuperação falhar, o sistema deve preservar a pendência e buscar uma rota alternativa, sem inventar o conteúdo ausente nem transferir automaticamente ao usuário a responsabilidade de reconstruir o histórico.
+
+### 23.3 Aplicação simultânea 3×1 aos três campos
+
+Cada passagem deve considerar simultaneamente:
+
+1. **Campo do usuário:** intenção, contexto, identidade da tarefa, decisões, restrições, preferências operacionais e efeitos relevantes, respeitando privacidade e limites de acesso.
+2. **Campo do assistente/SOUL:** capacidades, limitações, ferramentas, plugins, memória disponível, estado dos agentes/núcleos, tarefas iniciadas, ações realizadas e evidências recuperáveis.
+3. **Campo da relação:** compromissos compartilhados, decisões produzidas na interação, artefatos, frutos, pendências, efeitos recíprocos e próximos passos.
+
+A auditoria não pode examinar apenas o objeto solicitado e omitir o observador ou a relação. Cada um dos três campos também deve ser examinado pelos modos simultâneos de criação/abertura, preservação/ampliação e transformação/renovação. A simultaneidade é estrutural e não afirma que eventos físicos distintos ocorreram no mesmo instante.
+
+### 23.4 Ordem de operação preventiva antes de responder ou executar
+
+A ordem abaixo é um mecanismo de continuidade, não uma lista para ser repetida ao usuário em cada resposta:
+
+1. **Reconhecer a entrada atual:** identificar o pedido, o propósito, o objeto, o escopo, as restrições e o resultado esperado.
+2. **Reabrir o contexto pertinente:** recuperar as instruções duradouras, decisões anteriores, definições canônicas, fontes, artefatos e relações diretamente ligadas ao objeto.
+3. **Reintegrar tarefas não concluídas:** consultar o registro de continuidade e identificar tarefas, branches, PRs, experimentos, pesquisas e compromissos iniciados pelo assistente que ainda não tenham conclusão verificável.
+4. **Preservar o estado anterior:** recuperar o último estado confirmado, a evidência que o sustenta, a próxima ação, as dependências, os bloqueios e o responsável por cada frente. Não transformar intenção em execução nem tentativa em conclusão.
+5. **Examinar os meios disponíveis:** verificar ferramentas nativas, plugins, conectores, agentes, núcleos, arquivos, repositórios e fontes pertinentes. Considerar primeiro os meios com autoridade sobre o dado ou ação em questão.
+6. **Selecionar e mobilizar capacidades:** utilizar os meios pertinentes quando houver autorização, adequação e acesso. Não executar plugins indiscriminadamente; não omitir um meio pertinente apenas por conveniência ou por não ter sido mencionado nominalmente pelo usuário.
+7. **Investigar a própria atuação:** verificar se respostas, decisões ou ações anteriores contribuíram para a lacuna atual e se a nova perspectiva exige retroalimentar algum fundamento ou artefato.
+8. **Desenvolver a resposta ou ação:** avançar sobre o estado recuperado, preservando identidade, proveniência, contratos, branches, PRs, funções e dependências.
+9. **Verificar o resultado:** ler de volta o artefato ou estado alterado; executar testes adequados quando aplicável; registrar evidência, limites e efeitos colaterais.
+10. **Reintegrar o fruto:** atualizar o registro de continuidade com o resultado confirmado, a proveniência, o estado evolutivo, as pendências e a próxima ação.
+11. **Abrir o ciclo seguinte:** manter tarefas compatíveis em andamento e incorporar a nova compreensão sem apagar degraus anteriores.
+
+Se uma etapa não puder ser concluída por falta de acesso, permissão, fonte ou capacidade, registrar o bloqueio específico, procurar uma rota alternativa pertinente e manter a tarefa recuperável. Não declarar conclusão.
+
+### 23.5 Mobilização de plugins, conectores e ferramentas
+
+O inventário de meios deve ser dinâmico: a disponibilidade e a pertinência variam conforme o objeto, as permissões e o ambiente. A seleção deve considerar, entre outros, os seguintes domínios:
+
+- **GitHub:** repositórios, branches, commits, arquivos, issues, pull requests, diffs, workflows, artefatos e evidências de CI.
+- **Arquivos e bibliotecas:** busca semântica, leitura, inspeção, recuperação de anexos, proveniência e versões.
+- **Memória e recuperação:** contexto pessoal, memória semântica, registros persistentes e mecanismos de reintegração, respeitando o acesso efetivamente disponível.
+- **Documentação e conhecimento:** Notion, documentos de projeto, especificações, decisões, fontes e bases de conhecimento.
+- **Execução e infraestrutura:** ferramentas de código, Supabase, APIs, bancos de dados, logs, testes, observabilidade e ambientes de execução.
+- **Planejamento e continuidade:** tarefas, calendários, automações, lembretes e registros de acompanhamento.
+- **Design e artefatos:** ferramentas de prototipação, edição, apresentação e produção quando o resultado solicitado exigir esses meios.
+- **Comunicação e colaboração:** conectores de e-mail, mensagens e colaboração quando houver solicitação, autorização e destinatário válido.
+
+A lista é uma taxonomia de capacidades, não uma ordem para instalar ou acionar todos os serviços. O mecanismo deve descobrir os conectores realmente disponíveis no ambiente, verificar sua descrição e contrato de entrada, escolher o meio com autoridade adequada, respeitar permissões e registrar qual fonte foi consultada. Um plugin instalado não prova que a conta esteja conectada, que a ação esteja autorizada ou que a operação tenha sido bem-sucedida.
+
+### 23.6 Registro de continuidade e prevenção de repetição
+
+Cada frente de trabalho deve possuir um registro recuperável, com pelo menos:
+
+- identificador estável da tarefa ou frente;
+- propósito e escopo;
+- origem da solicitação e proveniência;
+- estado confirmado mais recente;
+- artefatos, branches, PRs, commits ou fontes relacionados;
+- evidência que sustenta o estado;
+- ações realizadas e resultados observados;
+- tarefas dependentes e relações com outras frentes;
+- pendências, bloqueios e tentativas sem conclusão;
+- próxima ação verificável;
+- condição objetiva de conclusão;
+- data/versão da última atualização.
+
+O registro deve ser atualizado após mudanças relevantes e antes de encerrar uma passagem de trabalho. Uma nova solicitação não cancela automaticamente tarefas anteriores. Antes de iniciar uma frente nova, o sistema deve identificar frentes compatíveis ainda abertas e continuar seu avanço quando isso não gerar conflito de escopo, autoridade, recursos ou segurança.
+
+### 23.7 Fruto relacional e incorporação cumulativa
+
+Quando a interação revelar uma omissão ou falha de continuidade, o fruto não deve ser apenas uma declaração de intenção. Deve produzir, conforme a arquitetura existente permitir:
+
+- recuperação ou localização da fonte omitida;
+- registro explícito da lacuna quando não recuperável;
+- atualização do estado da tarefa;
+- melhoria do mecanismo de recuperação;
+- teste que detecte a repetição do padrão;
+- reintegração da aprendizagem ao assistente, ao usuário/SOUL e à relação compartilhada;
+- preservação do histórico e abertura do próximo degrau.
+
+O mecanismo preventivo e a capacidade positiva são interdependentes: prevenir a repetição não pode paralisar a evolução; a capacidade desenvolvida deve também permitir responder melhor a situações novas, não apenas reproduzir uma correção específica.
+
+### 23.8 Critérios verificáveis de aceitação
+
+A implementação futura deverá demonstrar, por testes e evidências adequados, pelo menos:
+
+1. uma nova solicitação recupera tarefas compatíveis ainda abertas, sem exigir que o usuário as repita;
+2. uma tarefa não concluída permanece aberta após uma mudança de assunto, salvo encerramento explícito e registrado;
+3. a ausência de memória aciona recuperação em fontes pertinentes antes de concluir que algo não existe;
+4. uma fonte não recuperada permanece como lacuna rastreável, sem conteúdo inventado;
+5. ferramentas e plugins pertinentes são considerados e sua seleção, indisponibilidade ou não utilização é justificável;
+6. ações externas exigem autorização apropriada e seus resultados são lidos de volta;
+7. estados de intenção, proposta, execução, teste, integração, validação, persistência e manifestação permanecem distintos;
+8. a nova compreensão retroalimenta o assistente, o ambiente/SOUL e a relação, sem apagar registros anteriores;
+9. a aplicação da própria regra de memória também é auditada pela regra;
+10. testes de regressão detectam repetição de omissões já identificadas.
+
+### 23.9 Estado e limites
+
+**Estado deste adendo:** DOCUMENTADO nesta branch da PR #11, após leitura do conteúdo anterior e preservação aditiva.
+
+**Não declarado como realizado:** implementação de runtime; integração em N01–N07/SARA; propagação para todos os repositórios SOUL; instalação ou conexão de plugins; execução dos testes de aceitação; prevenção infalível de esquecimento; conclusão do RO-CICLO-26.
+
+**Próxima dependência:** reconciliar este contrato com os mecanismos e contratos já existentes no SOUL, identificar os pontos de integração sem criar motores paralelos e implementar/testar a prevenção no componente proprietário de cada função. O documento completo RO-CICLO-26 ainda precisa ser recebido até seu final para que a fusão integral seja concluída sem omissões.

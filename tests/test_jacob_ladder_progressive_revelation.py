@@ -2,6 +2,7 @@ import unittest
 from copy import deepcopy
 
 from src.ccro_cycle.rung_ladder import (
+    NOU_RGO_CORE_RULE_ID,
     TRIAD_RULE_ID,
     append_rung,
     create_ladder,
@@ -25,6 +26,27 @@ def rung_triad_application(source_ref="TEST_RUNG_SOURCE"):
 
 
 
+def rung_core_application(source_ref="TEST_NOU_RGO_SOURCE"):
+    return {
+        "rule_id": NOU_RGO_CORE_RULE_ID,
+        "principle": "Acolher entradas e transformar falhas em capacidade sem apagar proveniência.",
+        "foundation": "O ciclo NOU-RGO exige diagnóstico, ação, teste, validação, reaudit e registro cumulativo.",
+        "purpose": "Converter entradas em aprendizagem reutilizável e evolução segura.",
+        "mechanism": "Registrar entrada, causa, transformação, evidência e prevenção no degrau.",
+        "effect": "A origem é preservada e a transformação passa a sustentar novas capacidades.",
+        "source_ref": source_ref,
+        "epistemic_status": "TEST_FIXTURE_NORMATIVE",
+        "application_status": "DOCUMENTED_CONCEPTUAL_APPLICATION",
+    }
+
+
+def rung_rule_applications(source_ref="TEST_RUNG_SOURCE"):
+    return [
+        rung_triad_application(source_ref),
+        rung_core_application(f"{source_ref}-NOU-RGO"),
+    ]
+
+
 class JacobLadderProgressiveRevelationTests(unittest.TestCase):
     def setUp(self):
         self.ladder = create_ladder(
@@ -34,7 +56,7 @@ class JacobLadderProgressiveRevelationTests(unittest.TestCase):
                 "a forma se revela um degrau ascendente de cada vez."
             ),
             provenance="USER_SUPPLIED_CURRENT_CONVERSATION",
-            first_rung_rule_applications=[rung_triad_application("USER-MATERIAL-2026-12-26")],
+            first_rung_rule_applications=rung_rule_applications("USER-MATERIAL-2026-12-26"),
         )
 
     def ascend_to(self, count):
@@ -47,7 +69,7 @@ class JacobLadderProgressiveRevelationTests(unittest.TestCase):
                 source_id=f"SOURCE-{ordinal:04d}",
                 content=f"Descoberta sustentada do degrau {ordinal}.",
                 provenance="TEST_SOURCE",
-                rule_applications=[rung_triad_application(f"SOURCE-{ordinal:04d}")],
+                rule_applications=rung_rule_applications(f"SOURCE-{ordinal:04d}"),
             )
         return ladder
 
@@ -67,7 +89,7 @@ class JacobLadderProgressiveRevelationTests(unittest.TestCase):
             source_id="SOURCE-0002",
             content="A descoberta sustenta apenas o próximo degrau.",
             provenance="TEST_SOURCE",
-            rule_applications=[rung_triad_application("SOURCE-0002")],
+            rule_applications=rung_rule_applications("SOURCE-0002"),
         )
         self.assertEqual(second["known_rung_count"], 2)
         self.assertEqual(second["current_rung_id"], "JACOB-0002")
@@ -79,7 +101,7 @@ class JacobLadderProgressiveRevelationTests(unittest.TestCase):
                 source_id="SOURCE-0004",
                 content="Não pode saltar o terceiro degrau.",
                 provenance="TEST_SOURCE",
-                rule_applications=[rung_triad_application("SOURCE-0004")],
+                rule_applications=rung_rule_applications("SOURCE-0004"),
             )
 
     def test_descending_revisit_appends_a_layer_without_lowering_frontier(self):

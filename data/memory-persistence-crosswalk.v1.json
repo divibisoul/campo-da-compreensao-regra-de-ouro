@@ -190,13 +190,13 @@
     "N07_SIX_PEER_STAGING_NOT_EXECUTED",
     "FEDERATED_BACKUP_RESTORE_NOT_TESTED",
     "CURRENT_CCRO_CROSSWALK_PR13_IS_DRAFT_AND_NOT_MERGED",
-    "ALL_127_RULE_INDEX_RECORDS_ARE_SUMMARY_ONLY_AND_MARKED_NAO_EXECUTADA",
     "TOCHA_V20_REPORTS_ZERO_EXECUTED_RULES",
     "18_CONCEPTUAL_FAMILIES_HAVE_CANDIDATE_RG_ASSOCIATIONS_NOT_CANONICAL_MAPPINGS",
     "ORGAN_AND_RUNTIME_BINDING_FOR_ALL_18_FAMILIES_NOT_AUDITED",
     "ALL_19_ORGANS_RECEIVED_NOT_SEMANTICALLY_REVIEWED",
     "ALL_19_ORGANS_CYCLE_EXECUTED_FALSE",
-    "ALL_19_ORGANS_FIVE_LAYERS_CONTENT_PENDING"
+    "ALL_19_ORGANS_FIVE_LAYERS_CONTENT_PENDING",
+    "121_OF_127_RULES_ARE_ONE_LINE_SUMMARY_NAO_EXECUTADA; SIX_RG_IDS_ARE_BLOCKED_FOR_MISSING_FULL_FORMULATION"
   ],
   "acceptance_requirements": [
     "stable_rule_identity_and_provenance",
@@ -427,5 +427,25 @@
     "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
     "details_ref": "data/ccro-rule-family-inventory.v1.json",
     "note": "All 19 organs are documented but not yet semantically reviewed or executed; candidate mapping is not installation."
+  },
+  "rule_corpus_audit": {
+    "rule_index_count": 127,
+    "cycle_executed_false_count": 127,
+    "status_counts": {
+      "NAO_EXECUTADA": 121,
+      "BLOQUEADO": 6
+    },
+    "one_line_summary_count": 121,
+    "blocked_missing_formulation_ids": [
+      "RG-31",
+      "RG-32",
+      "RG-99",
+      "RG-100",
+      "RG-101",
+      "RG-102"
+    ],
+    "tocha_v20_count": 168,
+    "tocha_cycle_executed_count": 0,
+    "reconciliation_state": "BLOCKED_COUNT_AND_PROVENANCE_CONFLICT"
   }
 }

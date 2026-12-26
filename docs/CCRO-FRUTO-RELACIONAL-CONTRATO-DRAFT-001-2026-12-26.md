@@ -278,3 +278,11 @@ O contrato só pode passar de PROPOSTO para IMPLEMENTADO quando:
 - nenhum estado global for promovido por um resultado local.
 
 **Conclusão:** o fruto deve nascer do processo de relação e fusão que já existe. A proposta formaliza o resultado e seus efeitos; não cria uma nova autoridade, módulo ou motor. A própria especificação permanece sujeita ao CTC e à Regra de Ouro.
+
+## 13. Sobreposição com a planta estrutural recuperada
+
+A planta `SOUL-STRUCTURAL-OVERLAY-RECOVERED-MATERIAL-001` utiliza este contrato como viga para registrar os efeitos que emergem das relações entre fundamentos, habilidades, regras, órgãos, ferramentas, agentes e contextos. A planta não transforma toda correspondência simbólica em relação causal: cada aresta continua exigindo tipo, contexto, mecanismo, temporalidade, evidência, confiança e limites.
+
+A planta reforça a distinção entre participante, relação, fruto e next_state; exige profundidade R0–R5 por aresta; preserva frutos adversos, mistos, neutros e indeterminados; e proíbe a criação automática de ferramenta ou regra a partir de qualquer fruto. O fruto pode tornar-se nó candidato e gerar novas relações, mas sua genealogia deve permanecer ligada à relação de origem.
+
+**Relação:** contrato de fruto ↔ planta estrutural ↔ 3×1 ↔ Escada/Vacina. **Estado:** vínculo documental; o contrato de fruto permanece PROPOSTO, NÃO CANONIZADO e NÃO IMPLEMENTADO.

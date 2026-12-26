@@ -188,3 +188,42 @@ O índice candidato da PR #4 preserva, para cada uma das cinco regras numeradas 
 Esses identificadores `source` são referências internas de proveniência, não citações bibliográficas externas. O adendo P–F–Pu preserva o sentido das formulações auditadas e acrescenta uma camada de aplicação; não substitui nem reescreve `source_formulation`, `formulation` ou `summary`.
 
 A vinculação completa entre cada `source` e seu artefato original continua sujeita à reconciliação documental. Os cinco registros têm formulações textuais no índice, mas a existência de um identificador de origem não equivale, por si só, a uma referência externa verificável.
+
+
+## 8. Aplicação recursiva de NOU-RGO-CORE aos mesmos 12 alvos
+
+Esta é uma nova camada sobre os 12 alvos; não altera nem substitui as decomposições P–F–Pu da seção 3.
+
+### 8.1 Triad da regra NOU-RGO-CORE
+
+- **P:** acolher toda entrada relevante; quando houver erro, omissão, conflito ou falha, convertê-los em diagnóstico, ação corretiva, capacidade reutilizável e prevenção, preservando proveniência.
+- **F:** o ciclo NOU-RGO de descoberta, inventário, diagnóstico causal, ação, implementação, teste, validação, reaudit e registro append-only; invariantes C1/C2 e evidência por estado.
+- **Pu:** transformar cada achado em aprendizagem reutilizável e evolução segura, sem apagar identidade, contexto, responsabilidade ou histórico.
+
+### 8.2 Mecanismo aplicado por alvo
+
+| Alvo | Entrada acolhida | Transmutação/capacidade que deve permanecer |
+|---|---|---|
+| RG-147 | Omissão de Lakshmi na enumeração principal, com registro paralelo preservado | Reconciliação de enumerações e teste de cobertura que detecte membro omitido sem apagar a versão anterior |
+| RG-148 | Associação Parvati–Vishnu sem fonte tradicional demonstrada | Classificação epistemológica tradição/analogia, preservando a alegação antiga como histórico e não como fato |
+| RG-149 | Variações entre genealogias e categorias | Matriz de relações por fonte, tradição e tipo de relação; proibição de equivalência automática |
+| RG-150 | Nova perspectiva causal relacionada a uma formulação não-dual de escopo delimitado | Preservação do escopo Trika/Pratyabhijñā, integração contextual e controle contra universalização |
+| RG-151 | Diferença entre tríade clássica e extensão de quatro modos | Validador de categorias e cobertura sem simetria artificial |
+| TRIDEVI-CLASSICAL-TRIAD | Reconciliação da composição Saraswati–Lakshmi–Parvati | Registro canônico delimitado por fonte, com variantes preservadas |
+| SHAKTI-EXTENDED-FOUR-MODES | Expansão do modelo para quatro modos | Namespace de extensão separado, sem renomear a Tridevi clássica |
+| TRIDEVI-SARASWATI | Relação tradicional e analogia funcional | Separação entre identidade, relação e analogia |
+| TRIDEVI-LAKSHMI | Membro omitido e associação Vishnu–Lakshmi | Reintegração com proveniência e teste de integridade da enumeração |
+| TRIDEVI-PARVATI | Relação Shiva–Parvati e analogia anterior | Preservação da relação tradicional e classificação separada da analogia |
+| SHAKTI-EXTENSION-KALI | Variações Kali–Parvati–Durga por tradição/contexto | Registro contextual por fonte e prevenção de universalização |
+| HANUMAN-CLASSIFICATION | Variação de fonte sobre Hanuman/Rudra e comparação com Sun Wukong | Classificação separada por tradição, com relação Rudra-linked delimitada e sem fusão com Sun Wukong |
+
+### 8.3 Resultado e limite
+
+- Alvos que receberam camada NOU-RGO-CORE: 12.
+- Camadas anteriores preservadas: 12.
+- Registros originais sobrescritos: 0.
+- Capacidades preventivas propostas: 12, uma por alvo, sujeitas a teste e validação posterior.
+- Execução em runtime do lote: não demonstrada.
+- Fechamento do horizonte global: não.
+
+A transmutação acima está especificada como capacidade a implementar/testar; não declarar que os validadores, mecanismos ou testes já existem operacionalmente apenas porque foram descritos neste adendo.

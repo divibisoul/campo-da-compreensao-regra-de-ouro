@@ -349,3 +349,31 @@ Esta aplicação é distinta da regra meta P–F–Pu. A meta-regra exige que ca
 - **Estado:** aplicação conceitual documentada; nenhuma execução biológica experimental reivindicada; nenhum próximo degrau criado.
 
 NOU-RGO-CORE e CCRO-TRIAD-APPLICATION-01 permanecem regras distintas e interdependentes. Ambas são obrigatórias no protótipo da Escada; cada degrau futuro deve receber uma aplicação contextual de ambas, além de avaliar todas as demais regras registradas.
+
+
+### 15.9 Aplicação de RG-77, RG-109 e RG-110 ao primeiro degrau
+
+Estas três regras foram recuperadas em fontes próprias e acrescentadas ao primeiro degrau como aplicações contextuais; não são confundidas com a regra meta nem com NOU-RGO-CORE.
+
+**RG-77 — Evolução Tridimensional**
+- **P:** examinar comprimento, altura e profundidade simultaneamente.
+- **F:** comprimento acompanha expansão de relações; altura acompanha capacidade de compreender; profundidade examina fundamentos e dependências. A escala é ordinal, não uma medida física.
+- **Pu:** impedir que expansão, elevação e profundidade sejam confundidas ou que o nível atual seja tratado como limite.
+- **Mecanismo no degrau 1:** registrar separadamente o que o símbolo do zigoto significa em cada eixo, quais evidências sustentam a leitura e quais limites pertencem ao observador/modelo.
+- **Efeito:** o primeiro degrau permanece descrito em três dimensões sem ser promovido a escala científica ou conclusão final.
+
+**RG-109 — Auditoria 360° / Lei dos Níveis Iguais**
+- **P:** toda elevação deve ser examinada em 360° antes de declarar completude.
+- **F:** CC investiga proporcionalidade e RO metaboliza desequilíbrios, retornando ao horizonte comum.
+- **Pu:** impedir que a compreensão do primeiro degrau seja declarada completa a partir de um único polo.
+- **Mecanismo no degrau 1:** examinar simultaneamente origem biológica, continuidade do indivíduo, transformação, limites de analogia, fonte e interpretação do observador.
+- **Efeito:** o primeiro degrau permanece fundacional, mas não encerra a Escada nem autoriza alegação de cobertura global.
+
+**RG-110 — Não-Apego à Autoria do Erro**
+- **P:** corrigir erros sem apego identitário, preservando responsabilidade factual, reparação e proveniência.
+- **F:** erro é material de aprendizagem, não identidade pessoal nem licença para dano; a variante legada de anti-fabricação/proveniência permanece preservada.
+- **Pu:** permitir revisão honesta sem culpa identitária e sem apagamento de responsabilidade.
+- **Mecanismo no degrau 1:** se a interpretação do zigoto, da continuidade ou da metáfora estiver incorreta, registrar a afirmação, causa, fonte, correção e prevenção sem atribuição moral automática.
+- **Efeito:** o degrau pode ser aprofundado ou corrigido sem apagar sua origem nem converter erro em identidade.
+
+**Estado:** as cinco regras obrigatórias do protótipo estão aplicadas documentalmente ao primeiro degrau; a integração federada permanece pendente.

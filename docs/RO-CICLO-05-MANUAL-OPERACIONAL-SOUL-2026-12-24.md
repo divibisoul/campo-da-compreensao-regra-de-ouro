@@ -873,3 +873,17 @@ Toda regra registrada precisa explicitar **Princípio, Fundamento e Propósito**
 ### 18.4 Evidência e estado global
 
 CI #51879174884: 101 testes passaram. O mesmo workflow confirma que a fila global tem 364 alvos, somente RG-150 concluiu uma aplicação individual nesta tentativa, 363 permanecem pendentes, oito pré-requisitos canônicos estão bloqueando e o ciclo global permanece `cycle_executed=false`. O trace de RG-150 permanece `ATTEMPT_ONLY_NOT_COUNTED`. Teste verde não equivale a 150 ciclos semânticos completos.
+
+
+---
+
+## 19. Autorreferência da Regra de Ouro central
+
+O protótipo da Escada registra agora duas regras obrigatórias, não uma:
+
+1. `CCRO-TRIAD-APPLICATION-01`: exige Princípio–Fundamento–Propósito em cada regra e em cada degrau.
+2. `NOU-RGO-CORE`: exige acolhimento das entradas e transmutação de falhas em capacidade reutilizável, preservando proveniência e continuidade.
+
+Ambas possuem definições próprias P/F/Pu e aplicações contextuais no primeiro degrau. Cada nova regra registrada torna-se obrigatória para avaliação em todos os degraus existentes e futuros; a avaliação pode ser `APPLICABLE` ou `NOT_APPLICABLE_WITH_REASON`, mas não pode ser omitida. A aplicação não pertinente também precisa declarar princípio, fundamento, propósito, mecanismo, efeito e razão da não aplicabilidade.
+
+O registro de uma nova regra não reescreve os degraus anteriores: ele abre uma pendência explícita de reaplicação em cada degrau já existente. A validação só volta a passar depois que todos os degraus tiverem recebido a avaliação correspondente. Isso aplica recursivamente a Regra de Ouro à própria Regra de Ouro.

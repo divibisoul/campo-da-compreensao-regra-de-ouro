@@ -741,3 +741,18 @@ As seis têm P/F/Pu e aplicação contextual ao primeiro degrau. A regra de mem�
 O corpus possui 36/168 regras RG com decomposição P/F/Pu documental; somente RG-77, RG-109 e RG-110, além das três regras transversais, estão registradas no protótipo. A integração das outras 33 RG documentadas e das 132 ainda pendentes permanece aberta.
 
 **Limite:** o protótipo e seus testes não demonstram execução dos 150 ciclos nem operação federada global.
+
+
+---
+
+## 20. Reauditoria dos artefatos runtime e reconciliação de snapshots
+
+O CI #51880380877 gerou artifact `ccro-cycle-runtime-evidence` com 46 arquivos. A leitura dos registros confirma:
+
+- RG-109: 19 findings, 19 regras alternativas e 19 rotas persistidas; reaplicação global de 364 alvos enfileirada; autoaplicação apenas nos registros de findings; `cycle_executed=false`.
+- RG-150: um registro individual `CC_RO_INTEGRATED_CYCLE_COMPLETED`, `cycle_executed=true`, zero findings de validação e trace completo persistido; o horizonte global continua falso, com 363 alvos sem resultado e oito pré-requisitos canônicos não confiáveis.
+- O snapshot de fila RG-109 ainda marca 364 alvos pendentes após o trace individual RG-150. Isso abre `STATE-RECONCILIATION-RG150-QUEUE-001`; gerar sucessor de fila com 1 concluído/363 pendentes sem alterar o snapshot original.
+- Contagens divergentes: 129 declaradas, 134 no Manual Volume I, 135 calculadas na Tocha, 149 carregadas na auditoria RG-109 e 168 no índice candidato. Horizontes distintos: 270 anterior, 364 runtime PR #10 e 497 candidato PR #4. Estado `COUNT_RECONCILIATION_OPEN`; não somar nem fundir.
+- Oito pré-requisitos canônicos permanecem bloqueando: 3 portões, 9 fases SDTAN, 14 dimensões, 8 estados, 6 classes, schemas ENR/MRO/RE, 30 modos e inventário de regras reconciliado.
+
+**Conclusão:** houve transmutação parcial e persistência de artefatos; houve uma aplicação individual RG-150 concluída; não houve execução global dos 364 alvos nem fechamento dos 150 ciclos.

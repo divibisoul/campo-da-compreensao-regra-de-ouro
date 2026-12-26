@@ -356,3 +356,36 @@ Cada aresta de integração passa a exigir, como proposta de contrato transversa
 - **CRO-28:** nenhum fruto vira regra/capacidade sem revisão CC–RO, evidência, escopo e reversibilidade/mitigação.
 
 **Execução deste addendum:** leitura direta do manifesto, da fachada canônica NervoVago e do VagusBus; comparação com o relatório existente; atualização documental aditiva. Não foram executados testes de runtime, CI, build Android ou deploy.
+
+
+## 14. Addendum de reconciliação entre contratos e fila de ingestão
+
+### F-011 — Deriva de schema entre cópias federadas do ClareiraMetrics
+
+Foram comparadas diretamente as versões de `shared/clareira-contract.ts` em três repositórios:
+
+- `aeternum-core-29`, blob `cefd792d7b959362720368474c4edc667ade0195`;
+- `nexus-aeternum-fusion`, blob `459fab2233b8c0dade6130ffab2408c69562f140`;
+- `nextjs-ai-chatbot`, blob `b631a010f70663958b93fd9bb265f53493e7f971`.
+
+As três cópias mantêm o nome `ClareiraMetrics`, mas os campos obrigatórios de `packets` divergem: o contrato local N01 exige `ingested`, `processed`, `dropped`, `errored`, `inFlight`; a cópia Nexus pesquisada exige `ingested`, `forwarded`, `failed`, `inFlight`, deixando alguns outros campos opcionais; a cópia Next.js também tem forma própria. Assim, o mesmo nome e versão declarada não garantem compatibilidade estrutural entre todos os consumidores. O `ClareiraBridge.metrics()` do N01 corresponde à interface local N01, mas não prova compatibilidade automática com os contratos federados divergentes.
+
+**Risco relacional:** consumidores podem interpretar contadores distintos como equivalentes, perder campos ou exigir propriedades não produzidas. Isso afeta roteamento, métricas, SLOs e a confiança nos frutos. Não corrigir por substituição em massa: primeiro definir schema canônico versionado, matriz de compatibilidade, adaptadores explícitos e testes de contrato em cada owner. Preservar aliases/campos antigos enquanto consumidores existentes forem identificados.
+
+### F-012 — A rota HTTP N01 declara ingestão, não processamento
+
+No snapshot `aeternum-core-29/scripts/soul-mesh-server.mjs`, blob `af87208d4a539b0658ade3dc627e8131dcfad378`, o servidor declara `clareiraMetrics()` com `ingressOnly: true`, mantém fila local limitada a 100 e reporta `processed: 0`. A busca por `clareiraIngress.queue` no repositório encontrou a declaração, a métrica e o `push` de entrada, mas não localizou um consumidor/drain da fila nesse servidor. Isso não prova que nenhum consumidor exista em outro processo/repositório; prova apenas que **esta rota não demonstra processamento ponta a ponta**.
+
+A bridge local `src/core/neural/ClareiraBridge.ts` (blob `b08ffe0a66e18a6f73f843a0c030408ef0cc589c`) é outra rota: converte `ClareiraPacket` em `InformationPacket`, injeta no runtime `ProjetoClareira` e acompanha eventos locais de processamento/descarte. As duas rotas não devem ser apresentadas como a mesma garantia operacional sem um elo verificável entre fila HTTP e bridge/runtime.
+
+**Estados obrigatórios a separar:** recebido/validado → aceito → enfileirado → retirado da fila → encaminhado à bridge → injetado no runtime → processado → resultado emitido → resultado verificado. Até demonstrar cada transição, a métrica da rota HTTP permanece ingress-only.
+
+### CRO-29 a CRO-33 — novos testes de relação
+
+- **CRO-29:** comparar schemas ClareiraPacket/ClareiraMetrics entre todos os owners e consumidores antes de promover versão.
+- **CRO-30:** testes de contrato garantem compatibilidade explícita entre versão canônica e adaptadores legados.
+- **CRO-31:** nenhuma métrica `ingressOnly` é reportada como processamento ou throughput do runtime.
+- **CRO-32:** a fila N01 tem consumidor, política de expiração, backpressure e recuperação demonstrados antes de alegar processamento ponta a ponta; se não houver consumidor, o estado é mantido como ingress-only.
+- **CRO-33:** a bridge local e a rota HTTP são relacionadas por teste de integração com correlationId e contabilidade de estados, ou permanecem declaradas como caminhos separados.
+
+**Execução deste addendum:** leitura dos três schemas e do servidor/bridge N01; busca por consumidor da fila no repositório N01; atualização documental. Não houve build TypeScript, teste de contrato, teste de integração, CI ou execução do servidor.

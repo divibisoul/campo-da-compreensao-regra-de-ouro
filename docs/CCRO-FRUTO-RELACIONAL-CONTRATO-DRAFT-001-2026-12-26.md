@@ -286,3 +286,14 @@ A planta `SOUL-STRUCTURAL-OVERLAY-RECOVERED-MATERIAL-001` utiliza este contrato 
 A planta reforça a distinção entre participante, relação, fruto e next_state; exige profundidade R0–R5 por aresta; preserva frutos adversos, mistos, neutros e indeterminados; e proíbe a criação automática de ferramenta ou regra a partir de qualquer fruto. O fruto pode tornar-se nó candidato e gerar novas relações, mas sua genealogia deve permanecer ligada à relação de origem.
 
 **Relação:** contrato de fruto ↔ planta estrutural ↔ 3×1 ↔ Escada/Vacina. **Estado:** vínculo documental; o contrato de fruto permanece PROPOSTO, NÃO CANONIZADO e NÃO IMPLEMENTADO.
+
+
+## 14. Sobreposição do Manual Volume I: fruto, comunicação e geração de regra
+
+O Manual integral estabelece a ordem de dependência e o início pela experiência; a planta estrutural acrescenta a hipótese de que a RO precisa mediar meios de comunicação para sustentar relações e avaliar seus frutos. Este contrato permanece aditivo e PROPOSTO.
+
+O fruto pode revelar uma necessidade comunicacional, produzir uma nova interface/protocolo/linguagem, ou fundamentar uma regra. Essas possibilidades são distintas: (1) o fruto é o resultado da relação; (2) o meio de comunicação é a capacidade/interface que permite a troca e o feedback; (3) a regra é um contrato normativo que orienta relações; (4) o next_state é a condição posterior ao reinvestimento avaliado.
+
+A avaliação deve perguntar: qual relação produziu o fruto; que meio foi utilizado ou faltou; qual falha/necessidade foi observada; que evidência sustenta essa leitura; quem/que identidade foi afetada; quais efeitos ocorreram na relação e no campo; se a solução requer preservar, melhorar, combinar ou criar um meio; e se há justificativa suficiente para promover uma regra. Uma regra nova deve incluir finalidade, escopo, participantes, relação-alvo, meio de comunicação requerido, condições de aplicação, feedback, falhas/recuperação, critérios de avaliação e proveniência.
+
+Não criar regra automaticamente a partir de fruto. O fruto pode resultar em ferramenta, capacidade, relação, correção, descoberta, hipótese, pergunta, registro, ou nenhuma alteração. A decisão de promoção deve permanecer rastreável e reversível quando possível.

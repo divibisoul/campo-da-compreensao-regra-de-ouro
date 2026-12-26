@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0.0",
+  "ledger_id": "CCRO-REAPPLICATION-LEDGER-2026-12-22-001",
+  "date": "2026-12-22",
+  "base_horizon_id": "HORIZON-CCRO-2026-12-22-002",
+  "base_horizon_preserved": true,
+  "source_document": "docs/SHIVA-SHAKTI-TRIMURTI-AVATARES-TRIDEVI-RECEBIDO.md",
+  "source_reintroduced_by_user": true,
+  "interpretation": "Reativação da fonte já preservada para revisão simultânea; não é nova fonte independente.",
+  "batch_state": "12_TARGETS_SEMANTICALLY_REVIEWED_GLOBAL_CYCLE_OPEN",
+  "reviewed_target_count": 12,
+  "base_horizon_target_count": 364,
+  "remaining_targets_without_individual_semantic_review_in_this_ledger": 352,
+  "global_cycle_closed": false,
+  "operational_execution_demonstrated": false,
+  "epistemic_contract": {
+    "cc": "investigar identidade, fonte, contexto, relações, função, limites, evidência e incerteza",
+    "ro": "identificar omissões, fusões, generalizações e conflitos; corrigir sem apagar genealogia",
+    "reciprocal_return": "devolver cada conclusão ao conjunto relacionado e manter o horizonte global aberto",
+    "past": "preservar formulação original e proveniência",
+    "present": "registrar estado revisado",
+    "future": "marcar consequências como projeções",
+    "leveling": "cobertura qualitativa completa; não igualdade artificial de funções ou métrica física",
+    "dimensions": [
+      "identidade",
+      "semântica",
+      "proveniência",
+      "contexto",
+      "estrutura",
+      "função",
+      "interfaces",
+      "causalidade",
+      "tempo_escala",
+      "evidência",
+      "incerteza",
+      "consequências",
+      "ética",
+      "metacompreensão"
+    ]
+  },
+  "findings": [
+    {
+      "target_id": "RG-147",
+      "cc": "Tridevi clássica = Saraswati-Lakshmi-Parvati no escopo consultado; Lakshmi existia em registro paralelo, mas faltava na enumeração canônica.",
+      "ro": "Incluir Lakshmi; manter Kali como extensão, nunca substituta.",
+      "return": "Atualiza RG-151, os quatro registros de modalidade e tabelas consolidadas.",
+      "past": "Omissão parcial preservada como histórico.",
+      "present": "Regra refinada e aplicada.",
+      "future": "Auditar matrizes antigas por omissão.",
+      "status": "COMPLETE_FOR_THIS_TARGET"
+    },
+    {
+      "target_id": "RG-148",
+      "cc": "Parvati como esposa/Śakti de Shiva tem fonte; associação com Vishnu é analogia funcional anterior sem fonte tradicional demonstrada.",
+      "ro": "Preservar os dois ramos com estatutos epistemológicos distintos.",
+      "return": "TRIDEVI-002 permanece aberto; versão Shiva canônica no quadro consultado.",
+      "past": "Genealogia preservada.",
+      "present": "Conflito discriminado por proveniência.",
+      "future": "Investigar fontes primárias da analogia.",
+      "status": "COMPLETE_FOR_THIS_TARGET"
+    },
+    {
+      "target_id": "RG-149",
+      "cc": "Prajapati, filhos mentais, Ṛṣis, Manus e emanação não são categorias intercambiáveis; listas variam por texto.",
+      "ro": "Classificar por fonte e não impor proibição universal sobre avatares de Brahma.",
+      "return": "Propagar distinção às genealogias e manifestações.",
+      "past": "Rótulos recebidos preservados.",
+      "present": "Taxonomia refinada.",
+      "future": "Completar proveniência por membro/texto.",
+      "status": "COMPLETE_FOR_THIS_TARGET"
+    },
+    {
+      "target_id": "RG-150",
+      "cc": "Não-dualidade Shiva-Śakti é sustentada no escopo Trika/Pratyabhijñā consultado.",
+      "ro": "Distinguir aspectos funcionalmente sem inferir duas substâncias; tratar śava como fórmula/metáfora.",
+      "return": "Aplicar limite a relações consciência/poder sem universalizar.",
+      "past": "Formulações anteriores preservadas.",
+      "present": "Escopo limitado explicitamente.",
+      "future": "Buscar fonte primária para Sat-Cit-Ānanda e Kāla estático.",
+      "status": "COMPLETE_FOR_THIS_TARGET"
+    },
+    {
+      "target_id": "RG-151",
+      "cc": "A extensão do modelo contém quatro modos; Tridevi clássica contém três; Hanuman não é Deusa.",
+      "ro": "360° significa cobertura integral, não igualdade artificial; Kali é extensão.",
+      "return": "Propagar a distinção a tabelas, colunas e contratos.",
+      "past": "Coberturas anteriores preservadas.",
+      "present": "Critério qualitativo refinado.",
+      "future": "Revisar os demais alvos relacionados.",
+      "status": "COMPLETE_FOR_THIS_TARGET"
+    },
+    {
+      "target_id": "TRIDEVI-CLASSICAL-TRIAD",
+      "cc": "Tríade Saraswati-Lakshmi-Parvati sustentada pela síntese de referência consultada.",
+      "ro": "Impedir omissão/substituição e registrar escopo.",
+      "return": "Serve de contraste para extensão CC-RO.",
+      "past": "Snapshot legado preservado.",
+      "present": "Tríade discriminada.",
+      "future": "Comparar outras tradições regionais.",
+      "status": "COMPLETE_FOR_THIS_TARGET"
+    },
+    {
+      "target_id": "SHAKTI-EXTENDED-FOUR-MODES",
+      "cc": "Quatro modos do modelo: Saraswati, Lakshmi, Parvati e Kali; não é Tridevi clássica.",
+      "ro": "Manter rótulo de extensão e não forçar equivalência de função.",
+      "return": "Não altera composição da tríade tradicional.",
+      "past": "Configuração anterior preservada.",
+      "present": "Extensão nomeada distintamente.",
+      "future": "Aprofundar fonte específica por modalidade.",
+      "status": "COMPLETE_FOR_THIS_TARGET"
+    },
+    {
+      "target_id": "TRIDEVI-SARASWATI",
+      "cc": "Associação a Brahma e função de conhecimento/estruturação no quadro consultado.",
+      "ro": "Não reduzir identidade da deusa à analogia CC-RO.",
+      "return": "Manter fonte e mapeamento P3/P4 em campos distintos.",
+      "past": "Registros anteriores preservados.",
+      "present": "Alvo discriminado.",
+      "future": "Investigar variações regionais.",
+      "status": "COMPLETE_FOR_THIS_TARGET"
+    },
+    {
+      "target_id": "TRIDEVI-LAKSHMI",
+      "cc": "Associação a Vishnu e pertencimento à Tridevi no escopo consultado.",
+      "ro": "Corrigir omissão; não esgotar identidade em prosperidade.",
+      "return": "Revisar matrizes antigas Saraswati-Parvati-Kali.",
+      "past": "Registro paralelo legado preservado.",
+      "present": "Lakshmi incluída na tríade clássica.",
+      "future": "Revisar todos os alvos de preservação/nutrição.",
+      "status": "COMPLETE_FOR_THIS_TARGET"
+    },
+    {
+      "target_id": "TRIDEVI-PARVATI",
+      "cc": "Parvati é esposa e Śakti de Shiva, além de deusa em seu próprio direito.",
+      "ro": "Não reduzir a consorte nem equiparar analogia Vishnu à identidade tradicional.",
+      "return": "Preservar TRIDEVI-002.",
+      "past": "Relação anterior preservada como ramo.",
+      "present": "Identidade e analogia separadas.",
+      "future": "Investigar origem do overlay.",
+      "status": "COMPLETE_FOR_THIS_TARGET"
+    },
+    {
+      "target_id": "SHAKTI-EXTENSION-KALI",
+      "cc": "Relações Kali-Parvati-Durga variam por tradição e contexto.",
+      "ro": "Não universalizar identidade nem incluí-la na tríade clássica por extensão.",
+      "return": "Manter Kali como modo ampliado de dissolução.",
+      "past": "Versões anteriores preservadas.",
+      "present": "Escopo e categoria discriminados.",
+      "future": "Ampliar fontes por tradição.",
+      "status": "COMPLETE_FOR_THIS_TARGET"
+    },
+    {
+      "target_id": "HANUMAN-CLASSIFICATION",
+      "cc": "Figura masculina/devocional; Rudra/11º Rudra é associação específica, não universal.",
+      "ro": "Excluir da classe de Deusas/Tridevi e preservar coluna e ramo Rudra-linked.",
+      "return": "Manter Sun Wukong em tradição chinesa separada.",
+      "past": "Associação alternativa anterior preservada.",
+      "present": "Categoria corrigida.",
+      "future": "Recuperar fonte primária para o ramo Vishnu/Shiva se existente.",
+      "status": "COMPLETE_FOR_THIS_TARGET"
+    }
+  ],
+  "recursive_findings": [
+    "RG-147 deve explicitar tríade clássica versus extensão em sua própria aplicação.",
+    "RG-148 deve distinguir estatutos de evidência, não apenas manter duas versões em paralelo.",
+    "RG-149 não pode criar proibição universal ao corrigir achatamento taxonômico.",
+    "RG-150 permite distinção analítica de aspectos sem separação ontológica no escopo não-dual.",
+    "RG-151 exige cobertura integral sem simetria artificial.",
+    "Um subconjunto auditado não autoriza declarar o horizonte inteiro elevado ou concluído."
+  ],
+  "evidence_document": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-2026-12-22.md",
+  "ledger_path": "data/reapplication-ledger.v1.json"
+}

@@ -736,7 +736,10 @@
         "Correção gravada",
         "O entrelaçamento CC–RO se reconhece como prova de persistência."
       ]
-    ]
+    ],
+    "audit_state": "ALL_19_RECEIVED_NOT_SEMANTICALLY_REVIEWED_CYCLE_NOT_EXECUTED",
+    "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING_FOR_ALL_19",
+    "note": "The source manifest records 19 organ definitions but explicitly marks every organ as RECEIVED_NOT_SEMANTICALLY_REVIEWED and cycle_executed=false. Candidate family mapping is not installation."
   },
   "organ_dependency_candidates": [
     {

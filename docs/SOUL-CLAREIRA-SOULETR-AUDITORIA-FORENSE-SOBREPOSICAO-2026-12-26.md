@@ -283,3 +283,30 @@ A busca organizacional por nomes Android/Kotlin específicos não encontrou `Tei
 **Não executado:** testes locais dos repositórios; CI; build Gradle; APK; instalação Android; benchmark físico; testes de temperatura/bateria; implantação em produção; alteração de código nos repositórios SARA/Clareira/Mesh; propagação global; canonização de regras CC–RO.
 
 **Estado final:** existe uma base de código substancial para SoulETR Omega e Clareira no ecossistema SOUL, mas ela não corresponde integralmente às duas especificações recebidas. A rota correta é integração aditiva, governada por contratos, com owner único, telemetria honesta, adapter Android separado e validação por evidência. Esta auditoria é um artefato documental na branch CC–RO, não uma declaração de implantação operacional.
+
+
+## 11. Addendum de verificação estrutural da Clareira localizada
+
+A leitura direcionada de `ProjetoClareira.ts` (linhas 1–150) e `types.ts` confirmou divergências quantitativas e temporais relevantes em relação à auditoria recebida:
+
+| Parâmetro | Material recebido | Código TypeScript consultado | Resultado |
+|---|---:|---:|---|
+| Núcleos/nós | 49 (1 central + 12 primários + 36 secundários) | 9 (1 central + 3 primários + 5 secundários) | NÃO CORRESPONDE |
+| Canais | ~150 | 11 (3 primário→central + 5 secundário→primário + 3 central→primário) | NÃO CORRESPONDE |
+| Ciclo homeostático | 100 ms | 1.000 ms | NÃO CORRESPONDE |
+| Duração Turbo | 30 s | 10 s | NÃO CORRESPONDE |
+| Cooldown Turbo | 60 s | 30 s | NÃO CORRESPONDE |
+| Temperatura | graus Celsius e limite >45 °C | leitura interna normalizada entre 0.1 e 1.0, com thresholds 0.7/0.9 | NÃO É SENSOR FÍSICO |
+| Fila | 50–200 como capacidade típica | MAX_QUEUE_SIZE = 100 | PARCIALMENTE COMPATÍVEL |
+
+O código usa `Math.random()` para gerar parte dos IDs de pacotes, selecionar destino em `injectStimulus` quando não há destino válido, injetar estímulos em `runSimulation` e simular chance de recuperação de nós em `HomeostasisManager`. Esses caminhos devem ser explicitamente classificados como simulação/teste, nunca como telemetria ou evidência de comportamento físico. A seleção de destino em `injectPacket` sem hint é determinística por hash do ID, o que deve ser preservado como distinção entre o caminho federado e o caminho de simulação.
+
+**Conclusão adicional:** o material recebido não descreve fielmente a topologia/constantes do snapshot TypeScript consultado. Pode representar uma versão posterior, uma implementação Python perdida, um projeto paralelo ou uma especificação-alvo; sem fonte literal ou commit correspondente, nenhuma dessas possibilidades deve ser presumida. A versão encontrada permanece preservada; a diferença gera finding de reconciliação, não autorização para sobrescrever o código.
+
+Fonte adicional: aeternum-core-29 `src/core/neural/ProjetoClareira.ts` blob SHA `9f08be28e0ae07d134d5a8277c77ffabd76f94fa`; `src/core/neural/types.ts` blob SHA `bbd45bcd1bad6986abc17b3a1a2e9680c8aa686d`.
+
+## 12. Addendum de limites do Omega/SARA
+
+A leitura de `security.py` confirmou que o `AuditLog` consultado mantém entradas em uma lista em memória, não em ledger imutável/durável. O `PermissionManager` observa disponibilidade de Docker no host, declara Shizuku indisponível no runtime Python e consulta root do host; isso não é um verificador de permissões Android. O `CodeValidator` delega análise estática ao SafeSandbox, mas esta leitura isolada não demonstra execução de código em sandbox, contenção de processo, auditoria criptográfica ou rollback transacional.
+
+O Omega localizado deve ser descrito como um núcleo Python agnóstico ao dispositivo, com métricas observáveis do host e operações privilegiadas externas não implementadas no adapter genérico. Não é correto afirmar que ele já administra CPU, rede, apps, temperatura ou bateria de um Android físico.

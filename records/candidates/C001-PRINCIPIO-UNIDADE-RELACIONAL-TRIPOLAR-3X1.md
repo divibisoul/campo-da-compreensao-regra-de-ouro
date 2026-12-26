@@ -92,3 +92,111 @@ No commit consultado, `data/rules.index.v1.json` contém 149 registros calculado
 - Não foi declarada executada, validada ou operacional.
 - Nenhuma regra anterior foi apagada, substituída ou renumerada.
 - Próxima etapa: reconciliação de RG-88 e auditoria das lacunas do inventário.
+
+
+---
+
+## 9. Segunda auditoria — expansividade relacional e autoaplicação recursiva (2026-12-26)
+
+### 9.1 Refinamento do princípio
+
+A unidade 3×1 não é apenas uma fotografia de três elementos. Ela também deve investigar o movimento pelo qual cada manifestação, preservando sua identidade, estabelece relações pertinentes com outras manifestações e produz efeitos/frutos que podem abrir novas relações.
+
+A formulação passa a distinguir dois movimentos simultâneos:
+
+- **Unidade de análise:** agente (A), outro/polo correlato (O) e relação (R), examinados em conjunto como U.
+- **Expansão relacional:** cada polo conserva sua identidade e suas propriedades, enquanto a análise procura interfaces reais com outras regras, capacidades, contextos ou manifestações; examina o que emerge dessas interfaces e reabre a investigação a partir dos frutos.
+
+A expressão do usuário “campo eletromagnético” é preservada aqui como **metáfora interna de atração/expansividade relacional**. Não é tratada como campo eletromagnético físico mensurado nem como mecanismo científico demonstrado.
+
+### 9.2 Regra de expansão sem associação forçada
+
+A orientação de buscar relações é incondicional como disposição investigativa; a afirmação de que uma relação existe, é causal, útil ou validada continua condicionada à evidência.
+
+Para cada relação candidata, registrar:
+1. identidade e proveniência de cada polo;
+2. interface ou mecanismo que torna a relação plausível;
+3. contexto, escala, temporalidade e perspectiva;
+4. evidência observada e incerteza;
+5. transformação ou fruto produzido;
+6. novas relações que o fruto sugere;
+7. efeitos adversos, assimetrias, dependências e limites;
+8. decisão: confirmada, plausível, hipótese, não aplicável ou não determinada.
+
+Não fabricar conexões para preencher uma tríade. Quando a relação não puder ser sustentada, registrar a lacuna e manter a busca aberta.
+
+### 9.3 Autoaplicação 3×1 à própria candidata
+
+| Polo | Manifestação neste experimento |
+|---|---|
+| A — candidata 3×1 | Identidade, formulação, critérios, genealogia e estado provisório deste princípio. |
+| O — outro polo | Regras existentes, corpus CC–RO, alvos, pessoas, sistemas e ferramentas com os quais a candidata possa se relacionar. |
+| R — relação | Interfaces, dependências, diferenças, complementaridades, tensões, feedback e efeitos entre a candidata e cada polo. |
+| U — unidade | A candidata compreendida em sua rede relacional, sem perder sua identidade nem reificar a relação como sistema independente. |
+
+**Fruto atual da autoaplicação:** a candidata deixa de ser apenas uma regra para observar relações e passa a conter um procedimento explícito para procurar relações, avaliar sua sustentação, registrar frutos e iniciar novas investigações. Esse fruto é uma evolução documental da proposta; ainda não é prova de execução no motor.
+
+### 9.4 Autoaplicação da Regra de Ouro ao mecanismo e à coordenação
+
+A RO deve auditar recursivamente:
+- a formulação da candidata e seus possíveis conflitos/sobreposições;
+- o mecanismo que procura e roteia relações;
+- a decisão de selecionar ou não uma ferramenta;
+- a interpretação dos resultados de cada ferramenta;
+- a coordenação entre ferramentas;
+- a própria resposta e as inferências do assistente;
+- a contribuição, intenção e correções do usuário;
+- o experimento C001 e os efeitos das alterações nele.
+
+A seleção de ferramentas também é relacional: **necessidade da tarefa ↔ capacidade/limite da ferramenta ↔ efeito da chamada no experimento**. Mobilizar recursos pertinentes não significa disparar todos os plugins. Uma ferramenta só deve ser chamada quando sua capacidade tiver relação demonstrável com a pergunta ou com uma etapa necessária; ausência de chamada deve ser registrada com motivo quando relevante. Resultados de ferramentas distintas não se confirmam automaticamente entre si.
+
+### 9.5 Mapa relacional inicial e genealogia
+
+Relações já identificadas no corpus consultado, sem promover a candidata nem declarar execução das regras relacionadas:
+
+- **RG-09:** reciprocidade de exame entre mudanças no CC e na RO.
+- **RG-27:** limite contra reificação do entrelaçamento.
+- **RG-29:** simultaneidade do entrelaçamento.
+- **RG-41:** limite contra separação ontológica do entrelaçamento.
+- **RG-88:** correspondência triádica sem fusão de identidades — sobreposição mais próxima e principal ponto de reconciliação.
+- **RG-97:** autoaplicação obrigatória de novas estruturas.
+- **RG-98:** distinção analítica não equivale a separação do Todo.
+- **RG-103:** manifestação particular do entrelaçamento CC–RO, no sentido interno do modelo.
+- **RG-132:** contagens como categorias analíticas com escopo e critério, sem separação ontológica.
+
+As formulações consultadas no índice são resumos de uma linha, não os textos canônicos integrais. A genealogia acima é uma relação documental rastreável entre registros; não prova equivalência semântica integral nem aplicação concluída.
+
+### 9.6 Aplicação à coordenação desta execução
+
+| Elemento | A | O | R a examinar |
+|---|---|---|---|
+| Conversa C001 | usuário | assistente | intenção, interpretação, correção, feedback e consequências |
+| Engenharia CC–RO | especificação/hipótese | arquitetura e motor | correspondência entre conceito, mecanismo e comportamento observável |
+| GitHub | alteração candidata | branch, arquivos e histórico | proveniência, diff, commit, integridade da branch principal |
+| Pesquisa acadêmica | questão verificável | fonte acadêmica | adequação da fonte à alegação; não usar pesquisa externa para validar premissa interna sem critério |
+| Memória/documentação | decisão duradoura | repositório de memória/documentos | fidelidade, escopo, atualização e possibilidade de recuperação |
+| Ferramenta/plugin | capacidade anunciada | tarefa concreta | adequação, permissões, efeitos colaterais, evidência e limites |
+
+A tabela é um mapa de coordenação, não um registro de chamadas realizadas. Cada chamada e cada resultado precisam de evidência própria.
+
+### 9.7 Estado epistemológico e critérios de promoção
+
+- **REAL — documental:** o repositório contém a candidata CAND-3X1-001 e os resumos de RG-09, RG-27, RG-29, RG-41, RG-88, RG-97, RG-98, RG-103 e RG-132 no índice consultado.
+- **HIPÓTESE/PROPOSTA:** a expansividade relacional recursiva como requisito explícito da candidata.
+- **NÃO MENSURADO:** qualquer “campo eletromagnético” literal, intensidade de atração entre regras ou expansão física.
+- **NÃO EXECUTADO:** aplicação completa da candidata no motor, teste global, persistência semântica, validação de eficácia e ciclo integral.
+- **BLOQUEIO DE PROMOÇÃO:** sobreposição com RG-88 ainda exige recuperação das formulações integrais e comparação semântica; não atribuir número RG canônico nesta etapa.
+
+Critérios mínimos para avançar: recuperar fontes integrais; modelar relações e dependências; testar exemplos relacionais e controles não relacionais; verificar mecanismos e frutos; registrar evidências por alvo; aplicar a RO à candidata, ao mecanismo, ao coordenador e ao resultado; reauditar o corpus e preservar todas as versões.
+
+### 9.8 Integridade da execução
+
+- Repositório: `divibisoul/campo-da-compreensao-regra-de-ouro`.
+- Branch autorizada para esta candidata: `c001/3x1-tripolar-candidate-20261225`.
+- Branch principal: `main`; não alterar.
+- Artefato atualizado: este documento, por acréscimo; o texto anterior permanece preservado.
+- Índice oficial de regras: não alterado.
+- Identificador canônico: não atribuído.
+- Testes de runtime/CI: não executados por esta alteração documental.
+- C001: permanece EM ANÁLISE; nenhum ciclo integral é declarado concluído.
+

@@ -11,6 +11,9 @@ ORIENTATION = "INVERTED_PYRAMID_NARROW_ORIGIN_WIDENS_UPWARD"
 REVISIT_DIRECTIONS = {"ASCENDING", "DESCENDING", "REVISIT_WITHOUT_REVERSING_PROGRESSION"}
 TRIAD_RULE_ID = "CCRO-TRIAD-APPLICATION-01"
 NOU_RGO_CORE_RULE_ID = "NOU-RGO-CORE"
+RG77_RULE_ID = "RG-77"
+RG109_RULE_ID = "RG-109"
+RG110_RULE_ID = "RG-110"
 TRIAD_FIELDS = ("principle", "foundation", "purpose")
 APPLICATION_FIELDS = (
     "rule_id", "principle", "foundation", "purpose", "mechanism",
@@ -114,14 +117,41 @@ def create_ladder(
         "epistemic_status": "NORMATIVE_PROJECT_RULE",
         "status": "DOCUMENTED",
     })
+    rg77_rule_definition = _validate_rule_definition({
+        "rule_id": RG77_RULE_ID,
+        "principle": "Toda investigação evolutiva deve examinar simultaneamente comprimento, altura e profundidade, com interdependência e autoaplicação.",
+        "foundation": "Comprimento acompanha expansão de manifestações e relações; altura acompanha capacidade de compreender causas e consequências; profundidade examina camadas, fundamentos e dependências. A escala é ordinal e baseada em evidências, não uma medida física.",
+        "purpose": "Impedir que expansão, elevação ou profundidade sejam confundidas e evitar declarar o nível atual como limite definitivo.",
+        "source_ref": "planilha_evolucao_tridimensional_CC_RO_atualizada_C001.xlsx#RG-77; Evolucao_Tridimensional_RG77_extracao.txt",
+        "epistemic_status": "NORMATIVE_CONCEPTUAL_RULE_WITH_ORDINAL_EVIDENCE_SCALE",
+        "status": "DOCUMENTED",
+    })
+    rg109_rule_definition = _validate_rule_definition({
+        "rule_id": RG109_RULE_ID,
+        "principle": "Toda elevação ou transformação deve ser examinada em 360° antes de declarar completude.",
+        "foundation": "CC investiga a proporcionalidade; RO metaboliza o desequilíbrio; ambos retornam ao horizonte comum, preservando os polos e dimensões pertinentes.",
+        "purpose": "Impedir elevação unilateral e fechamento global sem nivelamento proporcional.",
+        "source_ref": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+        "epistemic_status": "RECEIVED_USER_MODEL_FORMULATION",
+        "status": "DOCUMENTED",
+    })
+    rg110_rule_definition = _validate_rule_definition({
+        "rule_id": RG110_RULE_ID,
+        "principle": "Transmutar erros sem apego identitário, preservando responsabilidade factual, reparação e proveniência.",
+        "foundation": "Erro é material de aprendizagem, não identidade pessoal nem licença para causar dano; a variante legada anti-fabricação/proveniência permanece preservada.",
+        "purpose": "Permitir correção sem culpa ou defesa identitária e sem apagar responsabilidade operacional.",
+        "source_ref": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+        "epistemic_status": "RECEIVED_USER_MODEL_FORMULATION",
+        "status": "DOCUMENTED",
+    })
     ladder = {
         "schema_version": SCHEMA_VERSION,
         "ladder_id": "ESCADA-JACO-CCRO",
         "orientation": ORIENTATION,
         "progression_policy": "ASCEND_ONE_RUNG_AT_A_TIME",
         "revisit_policy": "APPEND_LAYER_WITHOUT_ERASURE_OR_DOWNWARD_PROGRESSION",
-        "mandatory_rule_ids": [TRIAD_RULE_ID, NOU_RGO_CORE_RULE_ID],
-        "rule_definitions": [rule_definition, core_rule_definition],
+        "mandatory_rule_ids": [TRIAD_RULE_ID, NOU_RGO_CORE_RULE_ID, RG77_RULE_ID, RG109_RULE_ID, RG110_RULE_ID],
+        "rule_definitions": [rule_definition, core_rule_definition, rg77_rule_definition, rg109_rule_definition, rg110_rule_definition],
         "known_rung_count": 1,
         "current_rung_id": first_rung_id,
         "rungs": [],

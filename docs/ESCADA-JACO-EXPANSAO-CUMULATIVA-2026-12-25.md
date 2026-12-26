@@ -408,3 +408,20 @@ Após a aplicação da regra de memória, o conjunto obrigatório do primeiro de
 As seis regras têm P/F/Pu, mecanismo, efeito, fonte e estado epistemológico/aplicacional. Cada nova regra registrada abre avaliação em todos os degraus existentes; cada degrau futuro exige as regras obrigatórias vigentes. A avaliação pode ser aplicável ou não aplicável com justificativa, mas nunca omitida.
 
 A aplicação documental das seis regras ao degrau 1 não cria um degrau 2. O primeiro degrau continua sendo o óvulo fecundado; nenhum próximo degrau foi pré-preenchido. A Escada mantém sua orientação invertida e cumulativa.
+
+
+### 15.12 Conjunto obrigatório atualizado — nove regras por degrau
+
+A aplicação cumulativa atual exige nove regras em cada degrau:
+
+1. CCRO-TRIAD-APPLICATION-01;
+2. NOU-RGO-CORE;
+3. CCRO-MEMORY-REINTEGRATION-01;
+4. RG-77;
+5. RG-109;
+6. RG-110;
+7. RG-127;
+8. RG-128;
+9. RG-129.
+
+As nove têm aplicação contextual ao primeiro degrau, sem criar um degrau futuro. A inclusão de qualquer regra adicional abre avaliação obrigatória em todos os degraus existentes. CI #51880997385 passou com 101 testes. Isso valida o protótipo, não a execução global da Escada nem a integração federada dos núcleos.

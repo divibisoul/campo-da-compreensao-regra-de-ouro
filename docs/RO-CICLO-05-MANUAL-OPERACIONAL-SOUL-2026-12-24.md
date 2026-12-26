@@ -1041,3 +1041,28 @@ O artifact do CI #51880380877 contém 19 regras alternativas RGA derivadas de fi
 [Adendo lote 004 — RGA-19](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/7c4fdfee58def18801f4a0ecd56815a717b23c8e/records/REAPLICACAO-SEMANTICA-CCRO-LOTE-004-RGA19-TRIAD-ADDENDUM-2026-12-26.md)
 
 **Distinção obrigatória:** a triadização documental não promove as RGA a regras ativas, não executa as rotas e não conclui o ciclo RG-109. As 19 propostas continuam propostas persistidas até revisão, consentimento quando necessário, implementação, teste, validação e reaudit.
+
+
+---
+
+## 26. Conjunto obrigatório atualizado — nove regras por degrau
+
+A inclusão de RG-127, RG-128 e RG-129 amplia o conjunto obrigatório do protótipo para nove regras:
+
+1. CCRO-TRIAD-APPLICATION-01.
+2. NOU-RGO-CORE.
+3. CCRO-MEMORY-REINTEGRATION-01.
+4. RG-77.
+5. RG-109.
+6. RG-110.
+7. RG-127.
+8. RG-128.
+9. RG-129.
+
+As nove têm definição P/F/Pu e aplicação contextual ao primeiro degrau. Cada degrau novo deve avaliar as nove; cada nova regra registrada torna-se obrigatória nos degraus existentes e futuros.
+
+**Validação:** CI #51880997385 SUCCESS; 101 testes passaram após a inclusão das nove regras e atualização dos fixtures. Isso valida o protótipo e seus contratos, não a execução dos 150 ciclos nem a integração federada.
+
+**Cobertura do corpus:** 39/168 RG possuem P/F/Pu documental; seis RG (77, 109, 110, 127, 128, 129) estão registradas no motor, além das três regras transversais. As outras 33 RG documentadas ainda não foram registradas no motor; 129 RG continuam sem adendo triádico. As 19 RGA propostas permanecem fora do motor até revisão/aceitação.
+
+**Estado:** nove regras por degrau validadas em testes do protótipo; ciclo global e integração federada permanecem abertos.

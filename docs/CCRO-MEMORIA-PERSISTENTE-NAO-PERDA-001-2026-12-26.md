@@ -177,9 +177,9 @@ O contrato é transversal, não um novo núcleo, não um novo peer Mesh e não u
 6. **N07:** PR #174 e PR #175/#178 são frentes separadas; recibo Horta ainda precisa de identidade/hash/backend/read-after-write, e o staging simultâneo continua pendente.
 7. **N03/N05/N06:** lacunas de contrato `mesh.health`; devem ser corrigidas antes de tratar os peers como uniformemente aptos.
 8. **N02/N04:** durabilidade de todos os stores não auditada.
-8. **Integração de runtime:** a API desta branch ainda não foi conectada automaticamente aos fluxos de descoberta de regras dos sete núcleos e SARA.
-9. **Backup/restore:** não há evidência de teste de restauração federada.
-10. **CI:** testes adicionados nesta branch ainda precisam ser executados no HEAD exato.
+9. **Integração de runtime:** a continuidade de N07 existe em PR #175, mas o checkpoint pós-execução ainda depende de `continuity_record_json`; a criação automática de registro para cada descoberta relevante não está demonstrada.
+10. **Backup/restore:** não há evidência de teste de restauração federada.
+11. **CI:** há CI reportada em alguns HEADs individuais, mas não existe evidência de CI no conjunto integrado de branches.
 
 ## 8. Critérios de aceitação
 
@@ -187,9 +187,9 @@ A regra só pode ser declarada instalada globalmente quando:
 
 - [ ] cada regra candidata recebe identidade e proveniência;
 - [ ] o índice canônico e a Tocha são reconciliados sem perda;
-- [ ] cada gravação relevante produz evento durável e verificável;
-- [ ] o ledger rejeita duplicidade, adulteração e quebra de cadeia;
-- [ ] snapshots podem ser reconstruídos do ledger;
+- [ ] cada descoberta relevante produz revisão durável e verificável na autoridade de memória adequada;
+- [ ] revisões são append-only, preservam predecessor, proveniência e evidências, e não sobrescrevem histórico;
+- [ ] integridade é verificada antes da recuperação; escopo e paginação são completos e estáveis;
 - [ ] recuperação reintegra a regra ao contexto e às responsabilidades ativas;
 - [ ] os adaptadores N01–N07 e SARA usam o contrato versionado;
 - [ ] N01 só declara durabilidade após backend verificado e recuperação após reinício real;
@@ -207,7 +207,7 @@ A regra só pode ser declarada instalada globalmente quando:
 
 - **REAL:** regras RG-21, 35, 60, 106, 111, 112, 113, 116, 120, 121, 122, 123, 125 e 126 foram encontradas no índice consultado.
 - **REAL:** RO-ORG-06, RO-ORG-19, ENR, MRO e RE foram encontrados no manifesto v6.
-- **REAL:** módulo de reintegração de memória e ledger de ciclos hash-chained existem na branch de código consultada.
+- **REAL:** o módulo de reintegração valida registros fornecidos pelo chamador; o ledger de ciclos semânticos tem persistência hash-chained na branch de código consultada. A memória runtime de continuidade é responsabilidade do SARA ContinuityLedger, não de um ledger paralelo neste repositório.
 - **REAL:** a regra foi registrada nesta crosswalk e relacionada às regras RG existentes, sem criar número duplicado.
 - **REAL:** SARA #48 e N07 #175/#178 já implementam partes centrais do ciclo de continuidade em branches abertas; #47/#49/#50 e N01 #111/N07 #174 completam frentes relacionadas.
 - **PENDENTE:** reconciliar genealogia de branches e contratos, executar CI no conjunto integrado e realizar deploy.

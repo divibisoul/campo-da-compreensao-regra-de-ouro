@@ -310,3 +310,49 @@ Fonte adicional: aeternum-core-29 `src/core/neural/ProjetoClareira.ts` blob SHA 
 A leitura de `security.py` confirmou que o `AuditLog` consultado mantém entradas em uma lista em memória, não em ledger imutável/durável. O `PermissionManager` observa disponibilidade de Docker no host, declara Shizuku indisponível no runtime Python e consulta root do host; isso não é um verificador de permissões Android. O `CodeValidator` delega análise estática ao SafeSandbox, mas esta leitura isolada não demonstra execução de código em sandbox, contenção de processo, auditoria criptográfica ou rollback transacional.
 
 O Omega localizado deve ser descrito como um núcleo Python agnóstico ao dispositivo, com métricas observáveis do host e operações privilegiadas externas não implementadas no adapter genérico. Não é correto afirmar que ele já administra CPU, rede, apps, temperatura ou bateria de um Android físico.
+
+
+## 13. Sobreposição CC–RO: autoridade de capacidades e identidade do Nervo Vago
+
+### 13.1 Manifesto de autoridade consultado
+
+Foi relido diretamente o manifesto organizacional `divibisoul/Orquestrador-/soul-capability-authority.json`, branch `main`, blob SHA `9a809fc7bf19a7c43814176e5d099758a54a160f`. O manifesto estabelece `oneCanonicalOwnerPerLeafCapability: true`, preserva aliases legados e declara expressamente que capacidade declarada não implica capacidade executável; exige evidência de fonte. No mapa de owners:
+
+- **N01** possui `android.device_info`, `android.battery`, `android.memory`, `android.network`, `android.events`, `shizuku.bridge`, `brightness`, `clareira.ingest` e `clareira.metrics`.
+- **N07** possui orquestração, federação e resolução de capacidades, mas não deve absorver a implementação interna da Clareira.
+- **SARA** possui capacidades próprias `sara.health`, `sara.cycle`, `sara.audit`, `sara.regenerate`, `sara.state`, `sara.capabilities` e `sara.trace`.
+
+A regra do manifesto sobre serviço externo tipado reforça a fronteira: a camada N07 pode adaptar/rotear uma decisão externa, mas o repositório-fonte continua independente e não deve ser copiado para dentro de núcleos. Logo, a integração proposta deve manter N01 como owner das folhas Android/Clareira, SARA como owner de suas operações Omega e N07 como plano de orquestração/federação, respeitando os contratos atuais.
+
+### 13.2 Identidade canônica do barramento vagal
+
+A fonte `divibisoul/SARA/src/sara/infra/nervo_vago.py`, branch `main`, blob SHA `e2d72b19a17109fa2a4e4ba136506cf58e86e946`, declara que o runtime possui uma única implementação do barramento: `VagusNerveBus`. `NervoVago` é o nome arquitetural canônico e `VagusBus` é alias de compatibilidade; ambos apontam para a mesma classe. Isso corrige a leitura superficial de nomes: não existem três barramentos nem uma autoridade paralela.
+
+A implementação em `src/sara/infra/vagus_bus.py` se descreve como `in_process`, `in_process_best_effort`, sem broker externo e sem garantia de entrega durável. O envelope oferece identidade, source/target, tipo, timestamp, correlation_id, trace_id, causation_id, fase, proveniência, prioridade e TTL; há histórico/replay local e ACK. A própria auditoria estrutural pode retornar `functional_execution: UNMEASURABLE` e `external_broker: UNMEASURABLE`. Portanto, ACK/replay local não deve ser confundido com entrega distribuída durável ou confirmação de execução física.
+
+### 13.3 Relação 3×1 ampliada — ambiente, sistema e autorregulação
+
+A integração deve avaliar cada relação simultaneamente em três orientações complementares:
+
+1. **Sistema ↔ ambiente:** sensores/adapters, APIs Android, condições do host, rede, energia, fabricante, permissões, eventos externos e limites físicos. A origem e unidade do dado devem acompanhar a observação.
+2. **Sistema ↔ sistema:** contratos, canais, owners, versões, autenticação, roteamento, correlação, ACK, backpressure, TTL, replay, latência e falhas entre Clareira, SARA, N01 e Mesh.
+3. **Sistema ↔ si mesmo:** introspecção, inventário, estado interno, auditoria, detecção de divergência, autoavaliação, recuperação, rollback, aprendizagem baseada em resultado observado e preservação da identidade/proveniência.
+
+Esses três planos se condicionam, mas não se substituem. Uma telemetria interna não comprova estado físico; um ACK de barramento não comprova ação executada; uma métrica de ambiente não prova que o sistema compreendeu seu próprio efeito. Cada ciclo precisa fechar a cadeia: observar → contextualizar → relacionar → comunicar → decidir → executar se autorizado → verificar → registrar fruto → retornar ao horizonte.
+
+### 13.4 Contrato mínimo de cada relação
+
+Cada aresta de integração passa a exigir, como proposta de contrato transversal: `relation_id`, origem, destino, owner, propósito, versão de contrato, tipo de relação (R0–R5), direção, entradas/saídas, contexto, proveniência, unidade e relógio, permissões, meio de comunicação, correlation/trace/causation IDs, política de ACK, prioridade/TTL, limites de fila, garantias de entrega, critérios de sucesso, evidência pós-condição, riscos, falhas, recuperação, rollback e fruto tipado. Campos inaplicáveis devem ser explicitamente marcados como não aplicáveis; campos desconhecidos não podem ser preenchidos por suposição.
+
+### 13.5 Novos testes de aceitação relacionais
+
+- **CRO-21:** o manifesto de autoridade é consultado e validado antes de qualquer alteração de owner/capability.
+- **CRO-22:** N01 continua owner das folhas Android e Clareira listadas no manifesto.
+- **CRO-23:** N07 roteia/orquestra sem duplicar a implementação interna da Clareira ou Omega.
+- **CRO-24:** `NervoVago`, `VagusBus` e `VagusNerveBus` resolvem para uma única implementação em SARA.
+- **CRO-25:** transporte in-process best-effort não é rotulado como broker externo, durável ou distribuído.
+- **CRO-26:** ACK, aceitação, enfileiramento, processamento, execução, verificação e propagação são estados distintos.
+- **CRO-27:** cada relação registra ambiente, interação entre sistemas e autorregulação sem confundir seus sinais.
+- **CRO-28:** nenhum fruto vira regra/capacidade sem revisão CC–RO, evidência, escopo e reversibilidade/mitigação.
+
+**Execução deste addendum:** leitura direta do manifesto, da fachada canônica NervoVago e do VagusBus; comparação com o relatório existente; atualização documental aditiva. Não foram executados testes de runtime, CI, build Android ou deploy.

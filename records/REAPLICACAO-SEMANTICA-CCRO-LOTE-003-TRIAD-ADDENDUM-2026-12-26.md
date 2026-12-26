@@ -143,3 +143,18 @@ As sete manifestações/alvos relacionais do lote 001 são adicionais e não ent
 - Aplicação documental não equivale a execução, validação, persistência ou fechamento global.
 
 **Fechamento:** três regras adicionais receberam decomposição P/F/Pu e aplicação NOU-RGO-CORE com proveniência. O histórico legado permanece preservado; a cobertura global permanece aberta.
+
+
+## 7. Aplicação de CCRO-MEMORY-REINTEGRATION-01 às RG-77, RG-109 e RG-110
+
+- **P:** uma informação esquecida, omitida ou não recuperada é um sinal para investigar, não uma autorização para apagar ou abandonar.
+- **F:** as fontes do lote foram recuperadas em artefatos separados; o resumo do índice e a formulação externa devem coexistir com proveniência. O C001 parcial não demonstra ausência de outros ciclos.
+- **Pu:** preservar continuidade, recuperar formulações e manter os limites do que foi demonstrado.
+
+### Aplicação por regra
+
+- **RG-77:** a planilha C001 é recuperada como fonte; o fato de C001 ser parcial não cancela a escala nem prova que não existam outros registros. RG-19 continua UNRESOLVED_SOURCE.
+- **RG-109:** falta de reaudit 360° não prova que nunca houve revisão; exige busca de registros e, sem evidência, mantém o estado não validado.
+- **RG-110:** erro ou omissão não é apagado nem atribuído como identidade; a proveniência e a responsabilidade factual permanecem.
+
+**Estado:** aplicação documental; lacunas e ciclos não recuperados permanecem abertos.

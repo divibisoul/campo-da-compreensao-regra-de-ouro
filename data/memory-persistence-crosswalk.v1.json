@@ -1,0 +1,197 @@
+{
+  "schema_version": "1.0.0",
+  "record_id": "CCRO-MEMORY-PERSISTENCE-CROSSWALK-001",
+  "title": "Regra de Memória Persistente e Não Perda de Conhecimento",
+  "recorded_at": "2026-12-26",
+  "status": "PROPOSED_ADDITIVE_CROSSWALK_API_IMPLEMENTED_ON_BRANCH_FEDERATED_RUNTIME_PENDING",
+  "canonical_rg_id": null,
+  "canonical_rg_id_reason": "Não alocar novo RG antes da Auditoria de Conflitos e da reconciliação do namespace/Tocha. O princípio já se relaciona a regras existentes.",
+  "statement": "Toda regra, descoberta, decisão, relação, correção, evidência e responsabilidade relevante para a identidade, evolução ou operação do SOUL deve gerar ou atualizar um registro persistente e recuperável, preservando identidade, proveniência, versões, relações, estado e evidências. Nenhum conhecimento necessário à continuidade pode depender exclusivamente da memória transitória de uma conversa, agente, processo ou sessão.",
+  "operational_meaning": {
+    "forgetting": "Perda de identidade, proveniência, recuperabilidade, estado ou responsabilidade de conhecimento declarado necessário.",
+    "guarantee": "Detectar lacunas, preservar histórico disponível, recuperar projeções verificadas e bloquear alegações de continuidade sem evidência.",
+    "non_claims": [
+      "Não promete invulnerabilidade física ou disponibilidade absoluta.",
+      "Não autoriza retenção ilícita de dados pessoais ou secretos.",
+      "Não declara operação contínua sem persistência externa e teste de restauração."
+    ]
+  },
+  "related_existing_rules": [
+    "RG-21",
+    "RG-35",
+    "RG-60",
+    "RG-106",
+    "RG-111",
+    "RG-112",
+    "RG-113",
+    "RG-116",
+    "RG-120",
+    "RG-121",
+    "RG-122",
+    "RG-123",
+    "RG-125",
+    "RG-126"
+  ],
+  "related_organs": [
+    "RO-ORG-06",
+    "RO-ORG-19"
+  ],
+  "related_record_types": [
+    {
+      "id": "ENR",
+      "meaning": "Memória do nutriente",
+      "observed_implementation": "RECORD_TYPE_PLACEHOLDER",
+      "durability": "NOT_DEMONSTRATED"
+    },
+    {
+      "id": "MRO",
+      "meaning": "Relação viva entre componentes",
+      "observed_implementation": "RECORD_TYPE_PLACEHOLDER",
+      "durability": "NOT_DEMONSTRATED"
+    },
+    {
+      "id": "RE",
+      "meaning": "Memória da transformação",
+      "observed_implementation": "RECORD_TYPE_PLACEHOLDER",
+      "durability": "NOT_DEMONSTRATED"
+    }
+  ],
+  "technical_components": [
+    {
+      "path": "src/ccro_cycle/memory_reintegration.py",
+      "capability": "validate, append-only persist, verify hash chain, recover snapshots",
+      "state": "IMPLEMENTED_ON_BRANCH_NOT_CI_VERIFIED"
+    },
+    {
+      "path": "src/ccro_cycle/horizon.py::persist_horizon_cycle",
+      "capability": "append-only hash-chained semantic cycle ledger",
+      "state": "EXISTING_IMPLEMENTATION_IN_BRANCH"
+    },
+    {
+      "path": "src/ccro_cycle/engine_v2.py",
+      "capability": "atomic JSON snapshots and append-only event records",
+      "state": "EXISTING_IMPLEMENTATION_REQUIRES_RECONCILIATION"
+    }
+  ],
+  "federation": [
+    {
+      "id": "N01",
+      "repository": "divibisoul/aeternum-core-29",
+      "persistence_state": "IN_MEMORY_ONLY_OBSERVED_HORTACORE",
+      "adapter_state": "PENDING"
+    },
+    {
+      "id": "N02",
+      "repository": "divibisoul/Eternium-",
+      "persistence_state": "NOT_AUDITED_FOR_ALL_STORES",
+      "adapter_state": "PENDING"
+    },
+    {
+      "id": "N03",
+      "repository": "divibisoul/nexus-aeternum-fusion",
+      "persistence_state": "NOT_AUDITED",
+      "mesh_health_state": "CONTRACT_GAP",
+      "adapter_state": "PENDING"
+    },
+    {
+      "id": "N04",
+      "repository": "divibisoul/nextjs-ai-chatbots",
+      "persistence_state": "NOT_AUDITED",
+      "adapter_state": "PENDING"
+    },
+    {
+      "id": "N05",
+      "repository": "divibisoul/nextjs-ai-chatbot",
+      "persistence_state": "NOT_AUDITED",
+      "mesh_health_state": "CONTRACT_GAP",
+      "adapter_state": "PENDING"
+    },
+    {
+      "id": "N06",
+      "repository": "divibisoul/nextjs-ai-chatbot-2000",
+      "persistence_state": "NOT_AUDITED",
+      "mesh_health_state": "CONTRACT_GAP_AND_FALSE_POSITIVE_RISK",
+      "adapter_state": "PENDING"
+    },
+    {
+      "id": "N07",
+      "repository": "divibisoul/Orquestrador-",
+      "persistence_state": "RGO_SINK_REQUIRED_STAGING_PENDING",
+      "adapter_state": "PENDING"
+    },
+    {
+      "id": "SARA",
+      "repository": "divibisoul/SARA",
+      "persistence_state": "IN_MEMORY_LISTS_OBSERVED_DURABILITY_NOT_DEMONSTRATED",
+      "adapter_state": "PENDING"
+    },
+    {
+      "id": "CCRO",
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "persistence_state": "GOVERNANCE_REPOSITORY_NOT_EXECUTION_NUCLEUS",
+      "adapter_state": "CROSSWALK_OWNER"
+    }
+  ],
+  "unresolved_findings": [
+    "RULE_INDEX_VS_TOCHA_COUNT_MISMATCH_127_VS_168",
+    "ENR_MRO_RE_DURABILITY_NOT_DEMONSTRATED",
+    "N01_HORTACORE_IN_MEMORY",
+    "SARA_RGOENGINE_IN_MEMORY",
+    "N03_N05_N06_MESH_HEALTH_CONTRACT_GAPS",
+    "N02_N04_STORE_DURABILITY_NOT_AUDITED",
+    "N07_SIX_PEER_STAGING_NOT_EXECUTED",
+    "AUTOMATIC_RULE_DISCOVERY_TO_LEDGER_INTEGRATION_PENDING",
+    "FEDERATED_BACKUP_RESTORE_NOT_TESTED",
+    "CURRENT_BRANCH_CI_NOT_RUN"
+  ],
+  "acceptance_requirements": [
+    "stable_rule_identity_and_provenance",
+    "canonical_index_to_tocha_reconciliation",
+    "durable_append_only_event_for_each_relevant_rule_discovery",
+    "hash_chain_and_tamper_detection",
+    "snapshot_recovery_from_canonical_ledger",
+    "retrieval_and_reintegration_into_active_context",
+    "versioned_adapters_for_N01_to_N07_and_SARA",
+    "N07_authenticated_authorized_handoff_with_receipt",
+    "tested_backup_and_restore",
+    "resume_from_state_and_provenance",
+    "CI_on_exact_HEAD",
+    "authorized_simultaneous_peer_staging_and_end_to_end_tests",
+    "external_evidence_before_continuity_claim"
+  ],
+  "source_refs": [
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "ref": "fix/ccro-validator-malformed-inputs-20261226",
+      "path": "data/rules.index.json",
+      "sha": "b9a93ee4bd970ed80a54c97ddf6ee833555fc387",
+      "observation": "127 rule records; related RG summaries."
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "ref": "audit/rg159-170-soul-360-2026-12-22",
+      "path": "data/tocha.v20.json",
+      "sha": "f59d61b1641ad8a02cc0ad7d4a34f4b422a019bd",
+      "observation": "Tocha reports 168 records and unresolved count/provenance conflicts."
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "ref": "audit/rg159-170-soul-360-2026-12-22",
+      "path": "data/manifestations.v6.json",
+      "sha": "0675e2190b39096b55ff97fc115ccaaca299bad1",
+      "observation": "19 organs, RO-ORG-06/19, ENR/MRO/RE placeholders and federation audit."
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "ref": "fix/ccro-validator-malformed-inputs-20261226",
+      "path": "src/ccro_cycle/memory_reintegration.py",
+      "observation": "Existing validation module extended in this branch with durable ledger API."
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "ref": "fix/ccro-validator-malformed-inputs-20261226",
+      "path": "src/ccro_cycle/horizon.py",
+      "observation": "Hash-chained append-only cycle persistence."
+    }
+  ]
+}

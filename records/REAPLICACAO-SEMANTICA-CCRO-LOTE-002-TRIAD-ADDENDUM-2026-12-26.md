@@ -339,3 +339,25 @@ A seleção usa formulação textual recuperada, não apenas resumo de uma linha
 - As regras documentadas devem ser avaliadas por núcleo SOUL com `APPLICABLE`, `NOT_APPLICABLE_WITH_REASON`, `UNASSESSED` ou `BLOCKED`; a avaliação por núcleo não está concluída neste lote.
 
 **Fechamento:** 28 regras adicionais receberam aplicação triádica documental e rota de transmutação. O histórico anterior permanece preservado. O lote não declara validação, persistência ou operação federada global.
+
+
+## 7. Aplicação de CCRO-MEMORY-REINTEGRATION-01 às 28 regras
+
+- **P:** uma formulação, fonte, finding, execução ou relação não recuperada permanece lacuna investigável; não é automaticamente inexistente ou cancelada.
+- **F:** memória e registros podem falhar por contexto, recuperação, cobertura, retenção ou integração. A falta de evidência não prova execução nem não execução.
+- **Pu:** preservar continuidade e responsabilidade enquanto se recupera o que falta, sem fabricar fonte ou resultado.
+
+### Como a regra atua no lote
+
+- **RG-139:** contagem divergente abre reconciliação; item ausente não é descartado nem contado como presente.
+- **RG-140:** atribuições conflitantes permanecem paralelas até recuperação de fonte.
+- **RG-141:** log não localizado exige busca de run/commit/job; não prova que teste nunca ocorreu e tampouco autoriza afirmar que passou.
+- **RG-142:** item ausente do manifesto abre finding de cobertura e comparação com fontes.
+- **RG-143:** finding sem detalhe é finding incompleto a recuperar, não ruído a apagar.
+- **RG-144:** campo de evidência ausente aciona recuperação; não se inventa digest, artifact ou timestamp.
+- **RG-145:** tentativa sem recibo permanece não contada; ausência de recibo não prova inexistência da tentativa.
+- **RG-146:** premissa sem fonte empírica continua explicitamente como premissa interna.
+- **RG-152:** horizonte anterior permanece preservado; nova regra exige reaplicação, não cancelamento da fila anterior.
+- **RG-159–RG-177:** lacuna em polo, órgão, gate, estado, dimensão, fonte ou definição é registrada e reintegrada quando recuperada; não é preenchida por simetria ou suposição.
+
+**Estado:** aplicação documental aos 28 alvos; recuperação completa das fontes e execução dos mecanismos pendentes.

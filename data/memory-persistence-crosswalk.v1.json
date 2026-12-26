@@ -71,13 +71,48 @@
       "path": "src/ccro_cycle/engine_v2.py",
       "capability": "atomic JSON snapshots and append-only event records",
       "state": "EXISTING_IMPLEMENTATION_REQUIRES_RECONCILIATION"
+    },
+    {
+      "path": "N01/src/soul-fusion/SupabaseVectorMemory.ts",
+      "capability": "external semantic vector memory using Supabase soul_memories",
+      "state": "EXISTS_PROJECTION_NOT_CANONICAL_RULE_LEDGER"
+    },
+    {
+      "path": "N01/src/core/rgo/RgoHortaCore.ts",
+      "capability": "RGO stage write through hortaCore.set",
+      "state": "IN_MEMORY_ONLY_BUT_HANDLER_CLAIMS_PERSISTED_TRUE"
+    },
+    {
+      "path": "SARA/src/sara/memory/temporal_vector_db.py",
+      "capability": "optional JSON persist/load and integrity checks",
+      "state": "EXISTS_OPTIONAL_SNAPSHOT_STORE_NOT_APPEND_ONLY_LEDGER"
+    },
+    {
+      "path": "SARA/src/sara/memory/regenerative_memory.py",
+      "capability": "optional versioned JSON persist/load and integrity checks",
+      "state": "EXISTS_OPTIONAL_SNAPSHOT_STORE_NOT_APPEND_ONLY_LEDGER"
+    },
+    {
+      "path": "SARA/src/sara/memory/lexical_retrieval.py",
+      "capability": "SQLite FTS5 lexical index",
+      "state": "DEFAULTS_TO_IN_MEMORY_DATABASE"
+    },
+    {
+      "path": "SARA/src/sara/rgo/engine.py",
+      "capability": "RGO finding/stage hash chains",
+      "state": "IN_MEMORY_LISTS_NOT_CONNECTED_TO_PERSISTENT_STORES"
+    },
+    {
+      "path": "N07/rgo/trinity_operation.go",
+      "capability": "N01 Horta stage sink orchestration",
+      "state": "SINK_RPC_SUCCESS_NOT_DURABILITY_RECEIPT"
     }
   ],
   "federation": [
     {
       "id": "N01",
       "repository": "divibisoul/aeternum-core-29",
-      "persistence_state": "IN_MEMORY_ONLY_OBSERVED_HORTACORE",
+      "persistence_state": "SUPABASE_VECTOR_MEMORY_EXISTS_BUT_RGO_HORTA_STAGE_STORE_IS_IN_MEMORY_AND_FALSE_PERSISTED_FLAG",
       "adapter_state": "PENDING"
     },
     {
@@ -116,13 +151,13 @@
     {
       "id": "N07",
       "repository": "divibisoul/Orquestrador-",
-      "persistence_state": "RGO_SINK_REQUIRED_STAGING_PENDING",
+      "persistence_state": "SINK_RPC_SUCCESS_NOT_DURABILITY_RECEIPT",
       "adapter_state": "PENDING"
     },
     {
       "id": "SARA",
       "repository": "divibisoul/SARA",
-      "persistence_state": "IN_MEMORY_LISTS_OBSERVED_DURABILITY_NOT_DEMONSTRATED",
+      "persistence_state": "PERSISTENT_CAPABLE_TEMPORAL_AND_REGENERATIVE_STORES_OPTIONAL_BUT_RGOENGINE_NOT_WIRED",
       "adapter_state": "PENDING"
     },
     {
@@ -142,7 +177,12 @@
     "N07_SIX_PEER_STAGING_NOT_EXECUTED",
     "AUTOMATIC_RULE_DISCOVERY_TO_LEDGER_INTEGRATION_PENDING",
     "FEDERATED_BACKUP_RESTORE_NOT_TESTED",
-    "CURRENT_BRANCH_CI_NOT_RUN"
+    "CURRENT_BRANCH_CI_NOT_RUN",
+    "N01_RGO_HORTA_HANDLER_RETURNS_PERSISTED_TRUE_FOR_IN_MEMORY_MAP_SET",
+    "N01_SUPABASE_VECTOR_MEMORY_IS_SEMANTIC_PROJECTION_NOT_CANONICAL_IMMUTABLE_RULE_LEDGER",
+    "SARA_TEMPORAL_AND_REGENERATIVE_STORES_OPTIONAL_NOT_WIRED_TO_RGOENGINE",
+    "SARA_LEXICAL_RETRIEVAL_DEFAULTS_TO_IN_MEMORY_SQLITE",
+    "N07_SINK_SUCCESS_DOES_NOT_VALIDATE_DURABILITY_RECEIPT"
   ],
   "acceptance_requirements": [
     "stable_rule_identity_and_provenance",
@@ -157,7 +197,10 @@
     "resume_from_state_and_provenance",
     "CI_on_exact_HEAD",
     "authorized_simultaneous_peer_staging_and_end_to_end_tests",
-    "external_evidence_before_continuity_claim"
+    "external_evidence_before_continuity_claim",
+    "N01_RGO_HORTA_DURABILITY_CLAIM_REQUIRES_VERIFIED_DURABLE_RECEIPT",
+    "SARA_RGOENGINE_REUSES_EXISTING_PERSISTENT_MEMORY_STORES_WITH_EXPLICIT_DURABILITY_STATE",
+    "N07_REQUIRES_TARGET_RECEIPT_WITH_RECORD_ID_HASH_BACKEND_AND_READ_AFTER_WRITE_VERIFICATION"
   ],
   "source_refs": [
     {
@@ -193,6 +236,55 @@
       "ref": "fix/ccro-validator-malformed-inputs-20261226",
       "path": "src/ccro_cycle/horizon.py",
       "observation": "Hash-chained append-only cycle persistence."
+    },
+    {
+      "repository": "divibisoul/aeternum-core-29",
+      "ref": "da36c41e080c7662b9c2db903c26795053df20eb",
+      "path": "src/core/rgo/RgoHortaCore.ts",
+      "sha": "d226919b2bc5048f093e6adb5043b1bf27011d8e",
+      "observation": "RGO stage stored via hortaCore.set; in-memory only."
+    },
+    {
+      "repository": "divibisoul/aeternum-core-29",
+      "ref": "da36c41e080c7662b9c2db903c26795053df20eb",
+      "path": "src/soul-fusion/SupabaseVectorMemory.ts",
+      "sha": "1921b00572d33ca157178ce2df3376ff6f8113c3",
+      "observation": "Supabase semantic memory exists as a possible projection, not canonical rule ledger."
+    },
+    {
+      "repository": "divibisoul/SARA",
+      "ref": "bad23bf1a3d7585d91573a584454f1683e5d2cfe",
+      "path": "src/sara/rgo/engine.py",
+      "sha": "1c5e5abf0b61b9bb1bbc8b18b9edbcb8c05a352b",
+      "observation": "RGOEngine record and stage chains are in-memory lists."
+    },
+    {
+      "repository": "divibisoul/SARA",
+      "ref": "bad23bf1a3d7585d91573a584454f1683e5d2cfe",
+      "path": "src/sara/memory/temporal_vector_db.py",
+      "sha": "8977f4318eeb737e495637ceebc996734a1d0b8a",
+      "observation": "Optional persist/load snapshot API; persistence disabled without configured path."
+    },
+    {
+      "repository": "divibisoul/SARA",
+      "ref": "bad23bf1a3d7585d91573a584454f1683e5d2cfe",
+      "path": "src/sara/memory/regenerative_memory.py",
+      "sha": "6d59419df8731b990993e6d582d89001de6f676d",
+      "observation": "Optional versioned persist/load snapshot API."
+    },
+    {
+      "repository": "divibisoul/SARA",
+      "ref": "bad23bf1a3d7585d91573a584454f1683e5d2cfe",
+      "path": "src/sara/memory/lexical_retrieval.py",
+      "sha": "966efa6f703b12457392b28d7fd9658d9108d874",
+      "observation": "SQLite FTS5 lexical index defaults to :memory:."
+    },
+    {
+      "repository": "divibisoul/Orquestrador-",
+      "ref": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d",
+      "path": "rgo/trinity_operation.go",
+      "sha": "064d27b527bb0eb757e552c6df762bf78d27de96",
+      "observation": "N07 treats successful sink call as Horta success without validating a durability receipt."
     }
   ]
 }

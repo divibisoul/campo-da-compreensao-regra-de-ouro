@@ -7,7 +7,7 @@ from unittest.mock import patch
 
 from ccro_cycle import horizon as horizon_module
 from ccro_cycle.horizon import apply_horizon_cycle, apply_ladder_step_cycle, persist_horizon_cycle
-from ccro_cycle.rung_ladder import TRIAD_RULE_ID, append_rung, create_ladder, validate_ladder
+from ccro_cycle.rung_ladder import NOU_RGO_CORE_RULE_ID, TRIAD_RULE_ID, append_rung, create_ladder, validate_ladder
 
 
 def rung_triad_application(source_ref="TEST_RUNG_SOURCE"):
@@ -23,6 +23,26 @@ def rung_triad_application(source_ref="TEST_RUNG_SOURCE"):
         "application_status": "DOCUMENTED_CONCEPTUAL_APPLICATION",
     }
 
+
+def rung_core_application(source_ref="TEST_NOU_RGO_SOURCE"):
+    return {
+        "rule_id": NOU_RGO_CORE_RULE_ID,
+        "principle": "Acolher entradas e transformar falhas em capacidade sem apagar proveniência.",
+        "foundation": "O ciclo NOU-RGO exige diagnóstico, ação, teste, validação, reaudit e registro cumulativo.",
+        "purpose": "Converter entradas em aprendizagem reutilizável e evolução segura.",
+        "mechanism": "Registrar entrada, causa, transformação, evidência e prevenção no degrau.",
+        "effect": "A origem é preservada e a transformação passa a sustentar novas capacidades.",
+        "source_ref": source_ref,
+        "epistemic_status": "TEST_FIXTURE_NORMATIVE",
+        "application_status": "DOCUMENTED_CONCEPTUAL_APPLICATION",
+    }
+
+
+def rung_rule_applications(source_ref="TEST_RUNG_SOURCE"):
+    return [
+        rung_triad_application(source_ref),
+        rung_core_application(f"{source_ref}-NOU-RGO"),
+    ]
 
 class SemanticCycleTests(unittest.TestCase):
     def setUp(self):
@@ -641,7 +661,7 @@ class SemanticCycleTests(unittest.TestCase):
             source_id="SRC-JACOB-0001",
             source_text="Primeiro degrau simbólico: óvulo fecundado.",
             provenance="USER_SUPPLIED_CURRENT_CONVERSATION",
-            first_rung_rule_applications=[rung_triad_application("SRC-JACOB-0001")],
+            first_rung_rule_applications=rung_rule_applications("SRC-JACOB-0001"),
         )
         if second_rung:
             ladder = append_rung(
@@ -651,7 +671,7 @@ class SemanticCycleTests(unittest.TestCase):
                 source_id="SRC-JACOB-0002",
                 content="Uma descoberta sustentada permite somente o próximo degrau.",
                 provenance="TEST_SOURCE",
-                rule_applications=[rung_triad_application("SRC-JACOB-0002")],
+                rule_applications=rung_rule_applications("SRC-JACOB-0002"),
             )
         return ladder
 
@@ -680,7 +700,7 @@ class SemanticCycleTests(unittest.TestCase):
             "relations_added": [],
             "frontier_before": frontier,
             "frontier_after": frontier_after,
-            "rule_applications": [rung_triad_application(f"SRC-{rung_id}-TRIAD")],
+            "rule_applications": rung_rule_applications(f"SRC-{rung_id}-TRIAD"),
         }
 
     def test_ladder_step_completes_local_scope_without_reexecuting_global_horizon(self):

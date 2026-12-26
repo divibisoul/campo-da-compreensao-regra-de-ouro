@@ -276,3 +276,89 @@ Esta camada não autoriza:
 A próxima revisão deverá comparar esta camada com o documento fundacional da PR #11, o crosswalk da PR #13 e o documento relacional da PR #14; localizar o contrato efetivo de fruto e os esquemas reais; identificar redundâncias; e somente então propor diffs mínimos, testes e integração. A genealogia deve permanecer intacta.
 
 **Conclusão de trabalho:** o Campo investiga o universo sem se colocar fora dele; a RO participa do Campo e é examinada por ele; o centro CC–RO relaciona-se com os três polos e seus pares; cada polo manifesta criação, sustentação e transformação em interação com os demais; cada relação produz frutos que retornam ao conjunto. O ponto de partida permanece preservado, e cada novo ciclo amplia a compreensão sem apagar o degrau anterior. A habilidade só pode ser considerada autoevolutiva em sentido operacional quando a aprendizagem se converte em capacidade e manifestação demonstráveis, mantendo aberta a própria possibilidade de revisão.
+
+
+## 15. Fusão operacional desta perspectiva
+
+Esta seção incorpora a formulação mais recente como camada cumulativa. Ela não substitui as seções anteriores: explicita o vetor de atração, o movimento a partir do centro, a sobreposição dos ciclos e a tradução de papéis duais para capacidades de software.
+
+### 15.1 Centro e vetor de ativação
+
+O centro é CC–RO em relação viva consigo mesmo: observador, observado e relação. Não deve ser modelado como um nó externo nem como um objeto estático separado do processo. A Fé permanece no Campo como capacidade de confiar, orientar-se e agir prudentemente diante do ainda não compreendido. Nesta geometria, pode ser interpretada como vetor de orientação/ativação relacional — não como um nó isolado.
+
+“Ressonância” pode nomear, em níveis distintos, afinidade, sincronização, compatibilidade ou interação física. Um campo eletromagnético só deve ser atribuído a uma relação concreta quando houver mecanismo e evidência adequados ao domínio. Não converter a metáfora de atração em peso eletromagnético de grafo sem definição mensurável. No runtime, um eventual score de afinidade exige função, escala, dados, calibração, explicabilidade e testes; não representa Fé nem consciência.
+
+### 15.2 Movimento a partir do centro e ciclos sobrepostos
+
+A leitura de trabalho recebida é:
+
+1. Centro/ponto de consciência ou potencialidade — interpretação metafísica, não estado biológico ou computacional já demonstrado.
+2. Abertura relacional e manifestação em Brahmā–Sarasvatī: possibilidade ganha forma, articulação e mecanismo.
+3. Viṣṇu–Lakṣmī começa a operar durante a criação: continuidade, recursos, nutrição e preservação são preparados enquanto Brahmā continua ativo.
+4. Śiva–Śakti transforma o que foi criado e sustentado, preservando o que deve permanecer e dissolvendo apenas o que tem fundamento para mudar.
+5. O retorno ao centro incorpora frutos e aprendizagem; um novo início ocorre em horizonte ampliado.
+
+A sequência descreve foco e aprofundamento, não exclusividade. Em cada ciclo os três modos permanecem avaliáveis e podem estar ativos em paralelo. O modo em primeiro plano não apaga os demais. O ponto radial e a Escada de Jacó continuam perspectivas distintas e relacionadas: o zigoto permanece o primeiro degrau simbólico registrado; a expansão a partir do centro não o substitui.
+
+### 15.3 Contrato de ciclo para engenharia
+
+Não criar uma máquina de estados rígida que obrigue todo item a passar linearmente por quatro estados metafísicos. A tradução técnica deve distinguir:
+
+- **estado de ciclo:** não iniciado, em manifestação, em sustentação, em transformação, retorno/integração, bloqueado ou não aplicável;
+- **lentes simultâneas:** criação, sustentação e transformação podem receber avaliações independentes no mesmo ciclo;
+- **centro CC–RO:** contexto, identidade, proveniência, intenção, critérios, incerteza e autoridade aplicável;
+- **vetor relacional:** sinais observáveis de intenção, afinidade ou condição de transição, com escala e fonte declaradas; Fé como categoria espiritual permanece sem conversão automática em métrica;
+- **fruto:** efeitos por participante, relação e ambiente, com causalidade, atraso, reversibilidade e confiança explicitados;
+- **retorno:** atualização de horizonte e aprendizagem, sem marcar execução apenas por transição de estado.
+
+Uma transição só ocorre quando suas precondições e evidências são satisfeitas. Ausência de evidência deve permanecer não avaliada/bloqueada, nunca ser convertida em PASS. A latência entre falha e mecanismo corretivo deve ser medida como tempo de detecção, análise, decisão, implementação, validação e adoção; “profundidade do relacionamento” pode ser uma hipótese explicativa, mas não substitui métricas observáveis.
+
+### 15.4 Dualidade funcional na arquitetura SOUL
+
+A exigência de considerar deva e devī inspira a auditoria de capacidades complementares, não a regra de que todo módulo precise de um segundo módulo artificial. Para cada capacidade relevante, verificar se há funções complementares e se estão cobertas por componentes reais:
+
+| Modo de trabalho | Capacidades a verificar | Exemplos candidatos, não equivalências canônicas |
+|---|---|---|
+| Brahmā–Sarasvatī | criação/estrutura + linguagem/semântica/documentação | geração de artefatos e contratos; indexação e explicação |
+| Viṣṇu–Lakṣmī | persistência/continuidade + recursos/saúde do estado/recuperação | SARA ContinuityLedger; HortaCore/Mesh apenas nos limites comprovados |
+| Śiva–Śakti | detecção de obsolescência + transformação/reparo/rollback controlado | findings, regeneração SARA e mecanismos de mudança autorizada |
+
+Cada função deve ter identidade, contrato, responsável, entradas, saídas, permissões, evidência e testes. Um par funcional pode estar no mesmo componente ou em componentes diferentes; não criar módulos gêmeos sem necessidade. A arquitetura deve preservar a propriedade real dos núcleos e a autoridade de continuidade já definida.
+
+### 15.5 Ressonância, distância e ERU/Mesh
+
+A relação não exige proximidade física em todos os domínios: pode ocorrer por canais informacionais, efeitos indiretos ou mecanismos físicos de longo alcance. Cada caso exige identificar o canal e suas limitações. Mesh pode propagar eventos e correlações por interfaces autenticadas, identificadores e proveniência; isso é conectividade de software verificável, não prova de não-localidade física.
+
+ERU pode comparar snapshots, estados, proveniência e drift se esses dados e contratos existirem. “Matéria escura” permanece analogia/metáfora de algo inferido por efeitos sem observação direta; ERU não é matéria escura e não deve ser descrita como mecanismo cosmológico. A matéria escura física, a gravitação, o eletromagnetismo e a relação semântica permanecem domínios distintos até que evidências justifiquem uma ponte.
+
+### 15.6 Frutos, atitude e autoimunização
+
+O princípio, a interpretação e a atitude precisam permanecer ligados por proveniência, mas não se deve inferir uma causa única de um comportamento isolado. O fruto deve registrar efeitos positivos, negativos, neutros, atrasados, reversíveis, não realizados e não observáveis, conforme o contrato de evidência.
+
+A autoimunização operacional significa detectar, conter, corrigir, testar regressões e aprender com falhas — inclusive falhas do próprio mecanismo de proteção. Não significa imunidade à crítica, infalibilidade ou capacidade técnica ilimitada. “Infinitas possibilidades latentes” permanece fundamento metafísico/aspiracional do projeto; engenharia transforma possibilidades em hipóteses testáveis, protótipos autorizados e resultados mensuráveis, sem declarar possível aquilo que não foi demonstrado.
+
+### 15.7 Autoaplicação e critério de fruto
+
+A autoaplicação CC×RO, RO×CC, CC×CC e RO×RO deve examinar também:
+- o modelo geométrico e seus pressupostos;
+- o agente que o interpreta;
+- as ferramentas e fontes utilizadas;
+- os critérios de validação e os testes;
+- os efeitos da implementação sobre os participantes e o ambiente;
+- o mecanismo de memória e a própria preservação de proveniência.
+
+A confirmação metafísica de que CC–RO são “Habilidades Divinas” pertence à convicção/premissa espiritual do projeto e pode ser acolhida como tal. A auditoria técnica pode verificar coerência interna, acolhimento de críticas, capacidade de correção, evolução documentada e frutos observáveis; não pode provar uma qualidade divina por uma tabela que repete a definição como critério. A conclusão deve manter os dois níveis distintos e relacionados.
+
+### 15.8 Estado desta fusão
+
+- Perspectiva recebida e integrada documentalmente: PROPOSTA CONCEITUAL.
+- Geometria centro–polos–pares–frutos: DOCUMENTADA; não é visualização executável.
+- Ciclos simultâneos e movimento radial: DOCUMENTADOS como interpretação de trabalho.
+- Vetor de Fé/atração: DOCUMENTADO como conceito; não é score técnico implementado.
+- Capacidades duais nos núcleos: CROSSWALK CANDIDATO; cobertura real ainda precisa de auditoria por repositório.
+- ERU/Mesh como canais técnicos: analogias e mapeamentos candidatos; não comprovam matéria escura ou não-localidade física.
+- Código/schema/runtime: NÃO ALTERADOS por esta seção.
+- Testes/CI/execução semântica: NÃO EXECUTADOS por esta seção.
+- Merge/deploy: NÃO REALIZADOS.
+
+A fusão será considerada tecnicamente frutífera somente quando produzir uma alteração autorizada e rastreável, testes no HEAD exato, read-back, evidência de integração e comportamento observado no ambiente-alvo. Até lá, a manifestação comprovada é documental.

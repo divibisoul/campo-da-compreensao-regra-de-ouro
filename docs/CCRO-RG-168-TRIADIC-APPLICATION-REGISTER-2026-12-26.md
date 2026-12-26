@@ -345,3 +345,10 @@ A inspeção do artifact `ccro-cycle-runtime-evidence` do CI #51880380877 confir
 O artefato RG-109 gerou 19 findings, 19 regras alternativas e 19 rotas alternativas persistidas, mas `cycle_executed=false`; a autoaplicação ocorreu nos registros de findings, não nos 364 alvos. O trace RG-150 posterior concluiu um alvo individual, mas o snapshot da fila RG-109 continua mostrando 364 pendentes. Abrir `STATE-RECONCILIATION-RG150-QUEUE-001` e criar sucessor da fila com 1 concluído/363 pendentes, sem alterar o snapshot original.
 
 Os oito pré-requisitos canônicos ainda não confiáveis são: critérios dos 3 portões; 9 fases SDTAN; 14 dimensões de auditoria; 8 estados; 6 classes; schemas ENR/MRO/RE; registro dos 30 modos; inventário de regras reconciliado. Sem isso, não declarar ciclo global concluído.
+
+
+## 10. Namespace separado — 19 regras alternativas RGA
+
+O artifact do CI #51880380877 contém 19 regras alternativas derivadas de findings RG-109. Elas usam IDs `RGA-RG-109-*`, são governadas por RG-127/128/129 e permanecem `PROPOSTA_DERIVADA_PERSISTIDA`, com `cycle_executed=false`.
+
+O lote 004 decompôs individualmente as 19 propostas em P/F/Pu, mecanismo e efeito. Elas não são parte do corpus RG-168 e não devem ser somadas aos 168. A triadização documental não as torna ativas nem executa suas rotas. [Adendo RGA-19](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/7c4fdfee58def18801f4a0ecd56815a717b23c8e/records/REAPLICACAO-SEMANTICA-CCRO-LOTE-004-RGA19-TRIAD-ADDENDUM-2026-12-26.md).

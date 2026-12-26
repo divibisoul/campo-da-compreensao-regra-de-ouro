@@ -2,6 +2,7 @@ import unittest
 from copy import deepcopy
 
 from src.ccro_cycle.rung_ladder import (
+    MEMORY_REINTEGRATION_RULE_ID,
     NOU_RGO_CORE_RULE_ID,
     RG77_RULE_ID,
     RG109_RULE_ID,
@@ -50,6 +51,7 @@ def rung_rule_applications(source_ref="TEST_RUNG_SOURCE"):
         rung_rg77_application(f"{source_ref}-RG77"),
         rung_rg109_application(f"{source_ref}-RG109"),
         rung_rg110_application(f"{source_ref}-RG110"),
+        rung_memory_application(f"{source_ref}-MEMORY"),
     ]
 
 
@@ -91,6 +93,20 @@ def rung_rg110_application(source_ref):
         "effect": "A aprendizagem permanece rastreável e responsável.",
         "source_ref": source_ref,
         "epistemic_status": "TEST_FIXTURE",
+        "application_status": "DOCUMENTED_CONCEPTUAL_APPLICATION",
+    }
+
+
+def rung_memory_application(source_ref):
+    return {
+        "rule_id": MEMORY_REINTEGRATION_RULE_ID,
+        "principle": "Esquecimento, omissão ou perda é achado a investigar, não prova de inexistência.",
+        "foundation": "Ausência de lembrança/registro pode decorrer de falha de contexto, recuperação, fonte ou cobertura.",
+        "purpose": "Recuperar e reintegrar contexto sem apagar nem fabricar.",
+        "mechanism": "Abrir finding, buscar fontes, preservar original e reintegrar com proveniência.",
+        "effect": "A lacuna gera ciclo de recuperação e não encerra responsabilidade.",
+        "source_ref": source_ref,
+        "epistemic_status": "TEST_FIXTURE_NORMATIVE",
         "application_status": "DOCUMENTED_CONCEPTUAL_APPLICATION",
     }
 

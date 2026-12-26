@@ -377,3 +377,18 @@ Estas três regras foram recuperadas em fontes próprias e acrescentadas ao prim
 - **Efeito:** o degrau pode ser aprofundado ou corrigido sem apagar sua origem nem converter erro em identidade.
 
 **Estado:** as cinco regras obrigatórias do protótipo estão aplicadas documentalmente ao primeiro degrau; a integração federada permanece pendente.
+
+
+### 15.10 Aplicação da Regra da Memória Responsável e da Reintegração do Esquecimento
+
+**Identificador:** `CCRO-MEMORY-REINTEGRATION-01`
+
+- **Princípio (P):** esquecimento, omissão, perda ou não reconhecimento deve ser acolhido como manifestação a investigar, nunca presumido como inexistência, irrelevância, cancelamento ou autorização para abandonar responsabilidade.
+- **Fundamento (F):** ausência de lembrança ou registro pode decorrer de falha de codificação, recuperação, contexto, fonte, sistema ou cobertura. Ausência de evidência não prova inexistência nem ocorrência; o estado correto permanece desconhecido/incompleto até recuperação.
+- **Propósito (Pu):** recuperar contexto, reintegrar o que foi omitido, preservar continuidade e responsabilidade, impedindo tanto apagamento quanto fabricação.
+- **Mecanismo no primeiro degrau:** se a origem, a fonte ou uma relação do zigoto não for recuperada, abrir uma lacuna de memória, examinar o contexto e as fontes acessíveis, preservar o que já está comprovado e registrar o que continua desconhecido.
+- **Efeito:** o primeiro degrau não desaparece por falta de lembrança; sua proveniência permanece recuperável, e qualquer lacuna é registrada sem preenchimento imaginado.
+
+**Aplicação à revisão atual:** os dez IDs ausentes no índice e as seis formulações canônicas ausentes não são tratados como inexistentes, cancelados ou irrelevantes. Permanecem lacunas explícitas para recuperação. Do mesmo modo, ausência de log ou de evidência não autoriza declarar que uma tarefa nunca foi iniciada; exige busca e reaudit.
+
+**Estado:** aplicação documental ao primeiro degrau e ao processo de recuperação; não reivindica recuperação de todos os materiais ausentes.

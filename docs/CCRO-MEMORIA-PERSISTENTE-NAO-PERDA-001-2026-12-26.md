@@ -80,7 +80,7 @@ Portanto, o inventário atual prova que existem resumos e relações candidatas;
 - **RO-ORG-06 — Registro de presença:** prova de que uma verificação ocorreu.
 - **RO-ORG-19 — Correção gravada:** prova de que uma correção foi persistida.
 
-RO-ORG-19 tem cinco camadas P1 declaradas no manifesto, mas seu conteúdo individual ainda está pendente; sua aplicação semântica continua não executada. Não declarar o órgão operacional apenas porque o manifesto o descreve.
+**Estado real dos 19 órgãos:** todos aparecem como `RECEIVED_NOT_SEMANTICALLY_REVIEWED`, com `cycle_executed=false` e `five_layers_state=SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING`. Portanto, os 19 estão recebidos no manifesto, mas nenhum passou pela revisão semântica ou execução do ciclo registrada. RO-ORG-19 tem cinco camadas P1 declaradas, mas o conteúdo individual ainda está pendente. Não declarar nenhum órgão operacional apenas porque o manifesto o descreve.
 
 ### 3.2 ENR, MRO e RE
 
@@ -224,7 +224,7 @@ A regra só pode ser declarada instalada globalmente quando:
 - **REAL:** regras RG-21, 35, 60, 106, 111, 112, 113, 116, 120, 121, 122, 123, 125 e 126 foram encontradas no índice consultado.
 - **REAL:** as 18 famílias conceituais estão registradas em `data/ccro-rule-family-inventory.v1.json`, relacionadas aos 19 órgãos por associações candidatas e não equivalências canônicas.
 - **REAL:** o índice consultado contém 127 resumos e todos estão marcados `NAO_EXECUTADA`; Tocha v20 declara 168 registros e zero regras executadas.
-- **REAL:** RO-ORG-06, RO-ORG-19, ENR, MRO e RE foram encontrados no manifesto v6.
+- **REAL:** RO-ORG-06, RO-ORG-19 e os outros 17 órgãos foram encontrados no manifesto v6; todos os 19 estão recebidos, mas não revisados semanticamente e não executados. ENR/MRO/RE permanecem placeholders.
 - **REAL:** o módulo de reintegração valida registros fornecidos pelo chamador; o ledger de ciclos semânticos tem persistência hash-chained na branch de código consultada. A memória runtime de continuidade é responsabilidade do SARA ContinuityLedger, não de um ledger paralelo neste repositório.
 - **REAL:** a regra foi registrada nesta crosswalk e relacionada às regras RG existentes, sem criar número duplicado.
 - **REAL:** SARA #48 e N07 #175/#178 já implementam partes centrais do ciclo de continuidade em branches abertas; #47/#49/#50 e N01 #111/N07 #174 completam frentes relacionadas.

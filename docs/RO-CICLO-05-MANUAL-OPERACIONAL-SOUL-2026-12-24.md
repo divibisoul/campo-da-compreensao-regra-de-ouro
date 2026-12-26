@@ -887,3 +887,20 @@ O protótipo da Escada registra agora duas regras obrigatórias, não uma:
 Ambas possuem definições próprias P/F/Pu e aplicações contextuais no primeiro degrau. Cada nova regra registrada torna-se obrigatória para avaliação em todos os degraus existentes e futuros; a avaliação pode ser `APPLICABLE` ou `NOT_APPLICABLE_WITH_REASON`, mas não pode ser omitida. A aplicação não pertinente também precisa declarar princípio, fundamento, propósito, mecanismo, efeito e razão da não aplicabilidade.
 
 O registro de uma nova regra não reescreve os degraus anteriores: ele abre uma pendência explícita de reaplicação em cada degrau já existente. A validação só volta a passar depois que todos os degraus tiverem recebido a avaliação correspondente. Isso aplica recursivamente a Regra de Ouro à própria Regra de Ouro.
+
+
+---
+
+## 20. Conjunto obrigatório atual do protótipo — cinco regras por degrau
+
+Atualização cumulativa do contrato descrito nas seções 18 e 19. O protótipo registra agora cinco definições obrigatórias, cada uma com aplicação contextual P/F/Pu em todo degrau:
+
+1. `CCRO-TRIAD-APPLICATION-01` — regra meta: exige P/F/Pu em cada regra.
+2. `NOU-RGO-CORE` — acolhimento, transmutação e preservação de proveniência.
+3. `RG-77` — evolução tridimensional: comprimento, altura e profundidade.
+4. `RG-109` — auditoria 360° e nivelamento proporcional.
+5. `RG-110` — não-apego identitário ao erro, com responsabilidade factual preservada.
+
+O primeiro degrau contém aplicações das cinco. `append_rung` exige avaliação das cinco em cada novo degrau. Quando uma nova regra for registrada, ela passa a integrar `mandatory_rule_ids`; cada degrau existente recebe uma finding de avaliação ausente até que a nova regra seja aplicada ou classificada como `NOT_APPLICABLE_WITH_REASON`, com P/F/Pu e mecanismo/efeito.
+
+CI #51880057643: 101 testes passaram após a inclusão das cinco regras e a exigência de avaliação por degrau. Isso valida o protótipo e seus contratos de teste, não a execução de 150 ciclos nem a integração federada.

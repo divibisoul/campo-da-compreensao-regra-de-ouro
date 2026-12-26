@@ -79,16 +79,11 @@ Os três aparecem como `RECORD_TYPE_PLACEHOLDER`, com durabilidade `NOT_DEMONSTR
 
 ### 4.1 Recuperação e validação de memória
 
-`src/ccro_cycle/memory_reintegration.py` já valida registros de recuperação e reintegração. Seu contrato original declara que não pesquisa histórico, arquivos, repositórios ou memória externa e não inventa conteúdo recuperado.
+`src/ccro_cycle/memory_reintegration.py` valida registros de recuperação e reintegração fornecidos pelo chamador. O contrato original é explícito: o módulo não pesquisa conversas, arquivos, repositórios ou memória externa e não inventa conteúdo recuperado. Ele não é, por si só, um armazenamento durável.
 
-Nesta branch, a API é ampliada com:
-- `persist_memory_reintegration_record(record, output_dir)`;
-- `verify_memory_reintegration_ledger(ledger_path)`;
-- `recover_memory_reintegration_snapshots(ledger_path, output_dir)`.
+A autoridade runtime de continuidade encontrada no SOUL é a `ContinuityLedger` de SARA, implementada na PR #48 sobre a autoridade existente `RegenerativeMemory`. O ledger cria revisões append-only com `record_id`, `revision` e `previous_version_id`; preserva campos omitidos, acumula evidências, exige escopo user/agent, registra `relation_id` e `relation_context`, pagina recuperação com `snapshot_at` estável e falha fechado quando a persistência durável é exigida mas `SARA_MEMORY_PERSIST_PATH` não está configurado.
 
-O ledger é append-only, encadeia eventos com SHA-256, serializa escritores por lock POSIX, faz fsync e mantém snapshots recuperáveis. Um registro aberto pode ser persistido sem ser promovido a concluído. IDs duplicados, registros estruturalmente inválidos e ledger adulterado bloqueiam novas gravações. Um snapshot ausente pode ser reconstruído do ledger verificado.
-
-**Limite:** a API grava no diretório fornecido pelo runtime. Ela não configura, por si só, armazenamento externo remoto, replicação, backup, restauração distribuída ou sincronização entre os sete núcleos.
+A escrita file-backed da SARA é reportada como `FILE_PERSISTED_NOT_RESTART_VERIFIED`; não equivale a prova de reinício real de produção. O ledger ainda está em PR aberta, sem merge/deploy.
 
 ### 4.2 Ledger de ciclos semânticos
 
@@ -100,14 +95,30 @@ O ledger é append-only, encadeia eventos com SHA-256, serializa escritores por 
 
 ### 4.4 Reuso de memória já existente em N01 e SARA
 
-A inspeção do código dos núcleos revelou que não devemos criar outro motor de memória:
+A inspeção do código e das PRs abertas revelou que a solução já está sendo desenvolvida em frentes coordenadas. A regra nova deve unificar os contratos, não criar outro banco:
 
-- **N01:** `SupabaseVectorMemory` já grava e recupera registros na tabela `soul_memories`. É uma memória semântica externa útil como projeção/índice, mas não é, sem contrato adicional, o ledger canônico imutável de regras. Separadamente, `rgo.hortacore.store` chama `storeRgoStageInHortaCore`, que usa `hortaCore.set` em memória. Mesmo assim, o handler responde `persisted: true`. Esse sinal é falso para durabilidade em disco/externa e precisa ser substituído por um recibo de durabilidade real ou por um estado explícito `IN_MEMORY_ONLY`.
-- **SARA:** `TemporalVectorDB` e `RegenerativeMemory` já têm `persist/load` e `persist_if_configured/load_if_configured`, com paths opcionais por ambiente e testes de round-trip/integridade. O `RGOEngine`, porém, mantém `_records`, `_chain`, `_stage_records` e `_stage_chain` em listas na memória e não recebe esses stores no construtor atual. Os métodos `persist` existentes gravam snapshots substituíveis; são úteis como projeções versionadas, mas não substituem um ledger append-only de eventos.
-- **SARA LexicalRetrieval:** usa SQLite FTS5, mas seu default é `:memory:`; com caminho de arquivo pode ser durável. O índice lexical deve ser uma projeção recuperável, não a fonte canônica, e a política de substituição por `fact_id` deve ser avaliada antes de indexar regras imutáveis.
-- **N07:** `RegisterTrinityOperation` considera `hortaOK` verdadeiro quando a chamada ao sink não retorna erro. Não valida um recibo de commit/durabilidade. Como N01 atualmente retorna `persisted: true` para um `Map.set` volátil, o fluxo pode anunciar `VALIDATED_WITH_HORTA` sem persistência durável. O contrato N07 precisa exigir recibo com identidade do registro, hash, backend, versão/commit e confirmação de leitura/verificação.
+- **N01:** a PR #111 corrige o falso-green de `rgo.hortacore.store`: a resposta passa a declarar `persisted=false`, `durable=false`, `storedInMemory=true` e `storage_scope=PROCESS_LOCAL`. A PR tem CI de unidade/build aprovada no HEAD descrito, mas não implementa persistência após reinício. O código `SupabaseVectorMemory` referencia `soul_memories` e `match_soul_memories`, porém essas estruturas não aparecem nas migrations/types do repositório e o projeto Supabase conectado foi observado como INACTIVE; portanto, não há evidência de store remoto utilizável.
+- **N07:** a PR #174 faz o orquestrador exigir `durable=true` para declarar HortaCore durável; recibos process-local ou legados ficam bloqueados. Ainda é uma camada de classificação por estado/booleano, não valida por si só um recibo completo com ID, hash, backend e read-after-write. A PR permanece aberta.
+- **SARA:** a PR #47 explicita estados de durabilidade; a PR #48 cria o `ContinuityLedger` sobre o `RegenerativeMemory` existente; a PR #49 acrescenta rate limit às operações POST. A PR #50 corrige convergência funcional preservando `release_blocking` para persistência pendente, mas sua base é a PR #47, não a #49; precisa ser reconciliada com a cadeia #47 → #48 → #49 antes de integração.
+- **N07 continuidade:** a PR #175 implementa proxy autenticado para `sara.continuity.record/recover/status`, recuperação paginada antes do roteamento e checkpoint pós-execução quando `continuity_record_json` é fornecido. O HEAD reporta CI SUCCESS. A PR #178, empilhada sobre #175, restringe escopo a configuração confiável, remove bypass por metadado e valida proveniência dos snapshots; também reporta CI SUCCESS. Multiusuário continua bloqueado sem principal autenticado.
+- **Limite do postflight:** na PR #175, o checkpoint pós-execução depende de `continuity_record_json`; sem ele, a ação não gera automaticamente um registro de continuidade. Para cumprir a regra em cada descoberta relevante, o chamador precisa gerar o registro ou o N07 precisa de uma política explícita de criação automática, sem inventar conteúdo.
 
-A integração correta é adaptar RGOEngine e HortaCore aos stores já existentes e ao ledger canônico, mantendo vetores/índices como projeções. Não criar um segundo HortaCore, outro RGOEngine ou outro banco paralelo.
+A arquitetura correta mantém SARA como autoridade de memória e continuidade; N07 como consumidor/orquestrador; N01 HortaCore como estado process-local até existir store durável verificado; CC–RO como governança, proveniência e auditoria. Nenhuma dessas responsabilidades deve ser duplicada em um segundo ledger runtime.
+
+### 4.5 Genealogia das frentes de implementação
+
+| Frente | Base/estado | Evidência e limite |
+|---|---|---|
+| N01 PR #111 | Aberta, draft, base `main` | Receipt process-local verdadeiro; CI de unidade/build reportada como SUCCESS; sem restart recovery. |
+| N07 PR #174 | Aberta, draft, base `main` | Bloqueia HortaCore não durável; CI/read-back ainda pendentes no registro da PR. |
+| SARA PR #47 | Aberta, draft, base `main` | Estados de persistência explícitos; três falhas de convergência documentadas como já existentes na base. |
+| SARA PR #48 | Aberta, draft, base PR #47 | ContinuityLedger implementado; 191 testes passaram e 3 falharam, as mesmas três falhas reproduzidas na base #47. |
+| SARA PR #49 | Aberta, draft, base PR #48 | Rate limit POST; workflow não disparou para a base empilhada. |
+| SARA PR #50 | Aberta, draft, base PR #47 | CI SUCCESS, 184 testes passaram; ainda não inclui as alterações de ledger da PR #48. |
+| N07 PR #175 | Aberta, draft, base `main` | Preflight/postflight e proxy de continuidade; CI SUCCESS no HEAD reportado. |
+| N07 PR #178 | Aberta, draft, base PR #175 | Escopo confiável e proteção contra bypass/spoofing; CI SUCCESS no HEAD reportado. |
+
+**Conflitos de integração:** N01 #111 e N07 #174 são frentes separadas; N07 #175/#178 são outra linha que consome SARA #48; SARA #50 está empilhada na #47, não na #49. Não há merge/deploy comprovado. A integração deve preservar esses ancestrais e reconciliar os diffs; não fazer merge em lote nem escolher uma branch apenas por ser mais recente.
 
 ## 5. Contrato de registro de cada regra descoberta
 
@@ -135,13 +146,13 @@ O contrato é transversal, não um novo núcleo, não um novo peer Mesh e não u
 | Componente | Responsabilidade candidata | Estado observado no inventário federado |
 |---|---|---|
 | CC–RO | Governança, registro canônico, AC, proveniência e auditoria | PRs em draft; não é núcleo de execução |
-| N01 / HortaCore | Adaptar HortaCore/RGO ao ledger durável existente; usar SupabaseVectorMemory apenas como projeção semântica | SupabaseVectorMemory externo existe; RGO Horta stage usa Map em memória e retorna `persisted:true` indevidamente |
+| N01 / HortaCore | Manter receipt process-local verdadeiro até existir backend durável e restart recovery | PR #111 corrige `persisted=false`; SupabaseVectorMemory não tem schema remoto verificado e projeto conectado está INACTIVE |
 | N02 | Adaptador de registro e recuperação | Durabilidade de todos os stores não auditada |
 | N03 | Adaptador de registro e recuperação | Gap no contrato primário `mesh.health`; durabilidade não auditada |
 | N04 | Adaptador de registro e recuperação | Durabilidade não auditada |
 | N05 | Adaptador de registro e recuperação | Gap no contrato primário `mesh.health`; durabilidade não auditada |
 | N06 | Adaptador de registro e recuperação | Gap no contrato `mesh.health` e risco de falso positivo; durabilidade não auditada |
-| N07 | Orquestração, handoff, identidade, autorização e recibo de durabilidade | Sink RGO obrigatório, mas hoje sucesso RPC é tratado como persistência sem validar recibo; staging simultâneo pendente |
+| N07 | Orquestração, preflight/postflight de continuidade e recibo de durabilidade | PR #174 exige durable=true; PR #175/#178 integra continuidade e escopo confiável; branches ainda abertas e não reconciliadas |
 | SARA | Conectar RGOEngine a TemporalVectorDB/RegenerativeMemory já existentes e ao ledger canônico | Stores persistentes opcionais existem; RGOEngine ainda mantém suas próprias listas em memória e não os recebe |
 
 ### 6.1 Regras de coexistência
@@ -160,11 +171,12 @@ O contrato é transversal, não um novo núcleo, não um novo peer Mesh e não u
 
 1. **COUNT-006 / inventário:** Tocha v20 declara 168 registros RG; o `data/rules.index.json` consultado contém 127. A diferença não pode ser preenchida por inferência.
 2. **ENR/MRO/RE:** tipos placeholder e durabilidade não demonstrada.
-3. **N01:** `SupabaseVectorMemory` existe, mas `rgo.hortacore.store` grava apenas em `Map` por meio de `hortaCore.set` e responde `persisted:true`; claim de durabilidade incorreto.
-4. **SARA:** TemporalVectorDB/RegenerativeMemory oferecem persistência opcional por arquivo, mas RGOEngine não os recebe e mantém suas listas em memória; LexicalRetrieval usa `:memory:` por default.
-5. **N03/N05/N06:** lacunas de contrato `mesh.health`; devem ser corrigidas antes de tratar os peers como uniformemente aptos.
-6. **N02/N04:** durabilidade de todos os stores não auditada.
-7. **N07:** valida sucesso da chamada ao sink, não um recibo de persistência; staging simultâneo de seis peers não realizado.
+3. **N01:** PR #111 corrige o receipt falso, mas HortaCore permanece process-local; schema remoto Supabase não verificado e projeto conectado INACTIVE.
+4. **SARA:** PR #48 fornece ledger sobre RegenerativeMemory, mas exige `SARA_MEMORY_PERSIST_PATH`; PR #50 não inclui #48 e PR #49 não tem CI confirmado.
+5. **N07:** PR #175 grava checkpoint apenas quando `continuity_record_json` é fornecido; PR #178 protege escopo, mas multiusuário permanece bloqueado sem principal autenticado.
+6. **N07:** PR #174 e PR #175/#178 são frentes separadas; recibo Horta ainda precisa de identidade/hash/backend/read-after-write, e o staging simultâneo continua pendente.
+7. **N03/N05/N06:** lacunas de contrato `mesh.health`; devem ser corrigidas antes de tratar os peers como uniformemente aptos.
+8. **N02/N04:** durabilidade de todos os stores não auditada.
 8. **Integração de runtime:** a API desta branch ainda não foi conectada automaticamente aos fluxos de descoberta de regras dos sete núcleos e SARA.
 9. **Backup/restore:** não há evidência de teste de restauração federada.
 10. **CI:** testes adicionados nesta branch ainda precisam ser executados no HEAD exato.
@@ -180,8 +192,9 @@ A regra só pode ser declarada instalada globalmente quando:
 - [ ] snapshots podem ser reconstruídos do ledger;
 - [ ] recuperação reintegra a regra ao contexto e às responsabilidades ativas;
 - [ ] os adaptadores N01–N07 e SARA usam o contrato versionado;
-- [ ] N01 não declara `persisted:true` sem recibo de durabilidade verificável;
-- [ ] SARA RGOEngine persiste por meio dos stores já existentes, sem listas voláteis como fonte canônica;
+- [ ] N01 só declara durabilidade após backend verificado e recuperação após reinício real;
+- [ ] SARA PR #47/#48/#49/#50 reconciliadas numa linha de integração testada;
+- [ ] N07 PR #174/#175/#178 reconciliadas e checkpoint automático definido para cada descoberta relevante;
 - [ ] N07 valida identidade, autorização, integridade, hash, backend e confirmação de leitura do destino;
 - [ ] backup e restauração foram testados;
 - [ ] handoff interrompido pode ser retomado por estado e proveniência;
@@ -195,11 +208,11 @@ A regra só pode ser declarada instalada globalmente quando:
 - **REAL:** regras RG-21, 35, 60, 106, 111, 112, 113, 116, 120, 121, 122, 123, 125 e 126 foram encontradas no índice consultado.
 - **REAL:** RO-ORG-06, RO-ORG-19, ENR, MRO e RE foram encontrados no manifesto v6.
 - **REAL:** módulo de reintegração de memória e ledger de ciclos hash-chained existem na branch de código consultada.
-- **IMPLEMENTADO NESTA BRANCH:** API de persistência append-only, verificação de cadeia e reconstrução de snapshots; testes adicionados.
-- **PENDENTE:** execução dos testes no HEAD desta branch e revisão do PR.
-- **PENDENTE:** integração automática com o ciclo de descoberta de regras.
-- **PENDENTE:** adaptadores N01–N07/SARA, backup/restore e staging real.
-- **NÃO DEMONSTRADO:** instalação global no SOUL, durabilidade federada ou operação contínua.
+- **REAL:** a regra foi registrada nesta crosswalk e relacionada às regras RG existentes, sem criar número duplicado.
+- **REAL:** SARA #48 e N07 #175/#178 já implementam partes centrais do ciclo de continuidade em branches abertas; #47/#49/#50 e N01 #111/N07 #174 completam frentes relacionadas.
+- **PENDENTE:** reconciliar genealogia de branches e contratos, executar CI no conjunto integrado e realizar deploy.
+- **PENDENTE:** checkpoint automático para cada descoberta relevante, sem depender de campo opcional fornecido pelo chamador.
+- **NÃO DEMONSTRADO:** instalação global no SOUL, persistência HortaCore após reinício, backup/restore federado ou operação contínua.
 - **NÃO AUTORIZADO POR ESTE REGISTRO:** criar novo RG canônico, novo núcleo, novo peer Mesh ou novo motor de memória paralelo.
 
 O princípio é simples: **o SOUL não deve depender de lembrar que precisa lembrar. A própria arquitetura deve tornar o registro, a recuperação e a comprovação partes obrigatórias de sua operação.**

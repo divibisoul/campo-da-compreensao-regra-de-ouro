@@ -54,7 +54,18 @@
       "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
       "mapping_rationale": "Diferença não é ameaça; preservar cobertura plural; não fechar universo prematuramente; declarar parcialidade.",
       "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
-      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+      "candidate_organ_ids": [
+        "RO-ORG-01",
+        "RO-ORG-02",
+        "RO-ORG-03",
+        "RO-ORG-08",
+        "RO-ORG-11",
+        "RO-ORG-15",
+        "RO-ORG-17"
+      ],
+      "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+      "organ_mapping_rationale": "Discriminador, consentimento e limite determinam o que entra, o escopo autorizado e as fronteiras; quarentena preserva sem descartar; recusa/resposta proporcional protegem contra uso indiscriminado."
     },
     {
       "id": "CCRO-FAM-02",
@@ -70,7 +81,15 @@
       "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
       "mapping_rationale": "Mudanças CC/RO recíprocas; revisar a si mesmo com evidência; autoauditar e autoaplicar.",
       "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
-      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+      "candidate_organ_ids": [
+        "RO-ORG-10",
+        "RO-ORG-13",
+        "RO-ORG-16",
+        "RO-ORG-18"
+      ],
+      "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+      "organ_mapping_rationale": "Meta-portão e auto-check aplicam auditoria aos próprios critérios e ao auditor; detecção reensaiável e anti-fabricação exigem revisão baseada em evidência."
     },
     {
       "id": "CCRO-FAM-03",
@@ -85,7 +104,16 @@
       "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
       "mapping_rationale": "Reciprocidade CC/RO; não separar ontologicamente; incorporar após processamento RO e compreensão CC.",
       "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
-      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+      "candidate_organ_ids": [
+        "RO-ORG-01",
+        "RO-ORG-04",
+        "RO-ORG-07",
+        "RO-ORG-10",
+        "RO-ORG-13"
+      ],
+      "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+      "organ_mapping_rationale": "Discriminador, veredito provisório, ordem de portão, meta-portão e auto-check são mecanismos candidatos para preservar distinções CC–RO enquanto verificam reciprocidade e revisão."
     },
     {
       "id": "CCRO-FAM-04",
@@ -100,7 +128,16 @@
       "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
       "mapping_rationale": "Não reificar entrelaçamento; reconhecer simultaneidade; não separar ontologicamente; correspondência triádica não funde identidades.",
       "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
-      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+      "candidate_organ_ids": [
+        "RO-ORG-01",
+        "RO-ORG-02",
+        "RO-ORG-03",
+        "RO-ORG-07",
+        "RO-ORG-15"
+      ],
+      "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+      "organ_mapping_rationale": "Discriminador, consentimento, limite e ordem de portão preservam polos/escopos; resposta proporcional trata o fruto relacional sem fundir identidades."
     },
     {
       "id": "CCRO-FAM-05",
@@ -115,7 +152,14 @@
       "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
       "mapping_rationale": "Mudança recíproca; ciclo recursivo; autoauditoria; autoaplicação.",
       "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
-      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+      "candidate_organ_ids": [
+        "RO-ORG-10",
+        "RO-ORG-13",
+        "RO-ORG-16"
+      ],
+      "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+      "organ_mapping_rationale": "Meta-portão, auto-check e detecção reensaiável são os órgãos candidatos para recursividade e revisão da própria regra."
     },
     {
       "id": "CCRO-FAM-06",
@@ -129,7 +173,15 @@
       "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
       "mapping_rationale": "Simultaneidade do entrelaçamento; não linearidade; manifestação integral sem inferir completude documental.",
       "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
-      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+      "candidate_organ_ids": [
+        "RO-ORG-04",
+        "RO-ORG-07",
+        "RO-ORG-15",
+        "RO-ORG-16"
+      ],
+      "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+      "organ_mapping_rationale": "Veredito provisório, precedência lógica e reensaio permitem coordenar movimentos simultâneos sem fechamento prematuro."
     },
     {
       "id": "CCRO-FAM-07",
@@ -144,7 +196,17 @@
       "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
       "mapping_rationale": "Singularidade; namespace; fonte sem apagar identidade; versões concorrentes.",
       "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
-      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+      "candidate_organ_ids": [
+        "RO-ORG-05",
+        "RO-ORG-06",
+        "RO-ORG-11",
+        "RO-ORG-14",
+        "RO-ORG-18",
+        "RO-ORG-19"
+      ],
+      "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+      "organ_mapping_rationale": "Aposentadoria, registro, quarentena e assinatura preservam identidade, origem e ciclo de vida; anti-fabricação e correção gravada preservam a evidência."
     },
     {
       "id": "CCRO-FAM-08",
@@ -159,7 +221,16 @@
       "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
       "mapping_rationale": "Autonomia/dignidade; preservação com contenção de dano; diferença não é ameaça; pluralidade.",
       "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
-      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+      "candidate_organ_ids": [
+        "RO-ORG-02",
+        "RO-ORG-03",
+        "RO-ORG-08",
+        "RO-ORG-11",
+        "RO-ORG-15"
+      ],
+      "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+      "organ_mapping_rationale": "Consentimento e limite acolhem sem violar escopo; quarentena preserva; recusa e resposta proporcional contêm dano sem descarte universal."
     },
     {
       "id": "CCRO-FAM-09",
@@ -180,7 +251,15 @@
       "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
       "mapping_rationale": "Transmutar com origem/efeito; investigar causa; verificar eficácia/reincidência; erro como combustível sem autorizar dano.",
       "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
-      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+      "candidate_organ_ids": [
+        "RO-ORG-12",
+        "RO-ORG-13",
+        "RO-ORG-16",
+        "RO-ORG-19"
+      ],
+      "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+      "organ_mapping_rationale": "Falso positivo com reparo, auto-check e detecção reensaiável metabolizam erro em correção; correção gravada preserva o fruto."
     },
     {
       "id": "CCRO-FAM-10",
@@ -197,7 +276,17 @@
       "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
       "mapping_rationale": "Origem/efeito; causa antes de corrigir; não presumir causa única; reprodução não é atribuição; dependências e responsabilidade retrospectiva.",
       "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
-      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+      "candidate_organ_ids": [
+        "RO-ORG-06",
+        "RO-ORG-12",
+        "RO-ORG-14",
+        "RO-ORG-15",
+        "RO-ORG-18",
+        "RO-ORG-19"
+      ],
+      "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+      "organ_mapping_rationale": "Registro de presença e assinatura sustentam origem; reparo corrige classificação; resposta proporcional e anti-fabricação limitam atribuição sem evidência."
     },
     {
       "id": "CCRO-FAM-11",
@@ -216,7 +305,15 @@
       "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
       "mapping_rationale": "Eficácia/reincidência; aprendizado por falha; ciclo recursivo; revisar dependências; autoauditar.",
       "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
-      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+      "candidate_organ_ids": [
+        "RO-ORG-10",
+        "RO-ORG-13",
+        "RO-ORG-16",
+        "RO-ORG-19"
+      ],
+      "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+      "organ_mapping_rationale": "Meta-portão e auto-check vacinam o auditor; reensaio verifica reincidência; correção gravada preserva a prevenção."
     },
     {
       "id": "CCRO-FAM-12",
@@ -234,7 +331,16 @@
       "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
       "mapping_rationale": "Histórico preservado; ciclo recursivo; continuidade; retomada por estado/proveniência; versões; handoff; espiral persistente.",
       "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
-      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+      "candidate_organ_ids": [
+        "RO-ORG-05",
+        "RO-ORG-06",
+        "RO-ORG-14",
+        "RO-ORG-16",
+        "RO-ORG-19"
+      ],
+      "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+      "organ_mapping_rationale": "Ciclo de vida, registro, assinatura, reensaio e correção gravada preservam degraus, origem, revisões e evidências acumuladas."
     },
     {
       "id": "CCRO-FAM-13",
@@ -251,7 +357,16 @@
       "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
       "mapping_rationale": "Reauditar conclusões após mudança de premissa; responsabilidade retrospectiva; conflitos; retomada; versões; reconciliação.",
       "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
-      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+      "candidate_organ_ids": [
+        "RO-ORG-04",
+        "RO-ORG-10",
+        "RO-ORG-12",
+        "RO-ORG-16",
+        "RO-ORG-17"
+      ],
+      "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+      "organ_mapping_rationale": "Veredito provisório, meta-portão, reparo e reensaio permitem revisar conclusões antigas; tom provisório explicita incerteza."
     },
     {
       "id": "CCRO-FAM-14",
@@ -274,7 +389,15 @@
       "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
       "mapping_rationale": "Proveniência comprovada; fonte preservada; correspondência apontada; evidência proporcional; inventário; retomada; persistência e handoff.",
       "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
-      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+      "candidate_organ_ids": [
+        "RO-ORG-06",
+        "RO-ORG-14",
+        "RO-ORG-18",
+        "RO-ORG-19"
+      ],
+      "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+      "organ_mapping_rationale": "Registro, assinatura, anti-fabricação e correção gravada formam a cadeia candidata de presença, origem, evidência e persistência."
     },
     {
       "id": "CCRO-FAM-15",
@@ -298,7 +421,16 @@
       "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
       "mapping_rationale": "Prevenção acionável; corrigir com segurança; aplicar na ingestão; verificar cobertura; distinguir estado declarado de operação.",
       "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
-      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+      "candidate_organ_ids": [
+        "RO-ORG-06",
+        "RO-ORG-13",
+        "RO-ORG-16",
+        "RO-ORG-18",
+        "RO-ORG-19"
+      ],
+      "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+      "organ_mapping_rationale": "Registro, auto-check, reensaio, anti-fabricação e correção gravada distinguem declaração, execução, verificação e prova persistida."
     },
     {
       "id": "CCRO-FAM-16",
@@ -327,7 +459,17 @@
       "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
       "mapping_rationale": "Contagem íntegra; identidade; reconciliação; assimilação; continuidade; retomada; persistência e handoff.",
       "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
-      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+      "candidate_organ_ids": [
+        "RO-ORG-05",
+        "RO-ORG-06",
+        "RO-ORG-11",
+        "RO-ORG-14",
+        "RO-ORG-16",
+        "RO-ORG-19"
+      ],
+      "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+      "organ_mapping_rationale": "Ciclo de vida, registro, quarentena, assinatura, reensaio e correção gravada sustentam retomada, preservação e recuperação."
     },
     {
       "id": "CCRO-FAM-17",
@@ -355,7 +497,18 @@
       "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
       "mapping_rationale": "Singularidade; experiência versus interpretação; comparação contextual; mapa/território; pluralidade; limites do observador.",
       "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
-      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+      "candidate_organ_ids": [
+        "RO-ORG-01",
+        "RO-ORG-02",
+        "RO-ORG-03",
+        "RO-ORG-04",
+        "RO-ORG-08",
+        "RO-ORG-09",
+        "RO-ORG-17"
+      ],
+      "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+      "organ_mapping_rationale": "Discriminador, consentimento, limite, veredito, recusa, silêncio honesto e tom provisório preservam perspectivas, escopo, ausência de achados e incerteza."
     },
     {
       "id": "CCRO-FAM-18",
@@ -382,7 +535,17 @@
       "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
       "mapping_rationale": "Simultaneidade; ciclo; limites do observador; abertura; arquitetura acompanha manifestação; complementaridade; escalas 3D.",
       "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
-      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK"
+      "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+      "candidate_organ_ids": [
+        "RO-ORG-04",
+        "RO-ORG-07",
+        "RO-ORG-10",
+        "RO-ORG-13",
+        "RO-ORG-15",
+        "RO-ORG-16"
+      ],
+      "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+      "organ_mapping_rationale": "Veredito provisório, ordem de portão, meta-portão, auto-check, resposta proporcional e reensaio sustentam evolução controlada e revisável."
     }
   ],
   "newly_derived_family": {
@@ -471,5 +634,177 @@
     "Tocha reports zero executed rules",
     "10 rule-ID positions are gaps and six canonical formulations missing",
     "18 family-to-organ/runtime mappings remain candidates, not verified implementations"
-  ]
+  ],
+  "organ_inventory": {
+    "source_ref": "data/manifestations.v6.json",
+    "source_sha": "0675e2190b39096b55ff97fc115ccaaca299bad1",
+    "count": 19,
+    "state": "SPECIFICATION_PRESENT_IMPLEMENTATION_NOT_INFERRED",
+    "organs": [
+      [
+        "RO-ORG-01",
+        "Discriminador",
+        "O entrelaçamento CC–RO se reconhece como distinção de tipo de pedido."
+      ],
+      [
+        "RO-ORG-02",
+        "Consentimento",
+        "O entrelaçamento CC–RO se reconhece como escopo autorizado."
+      ],
+      [
+        "RO-ORG-03",
+        "Limite visível",
+        "O entrelaçamento CC–RO se reconhece como fronteira legítima."
+      ],
+      [
+        "RO-ORG-04",
+        "Veredito provisório",
+        "O entrelaçamento CC–RO se reconhece como abertura à revisão."
+      ],
+      [
+        "RO-ORG-05",
+        "Aposentadoria",
+        "O entrelaçamento CC–RO se reconhece como ciclo de vida."
+      ],
+      [
+        "RO-ORG-06",
+        "Registro de presença",
+        "O entrelaçamento CC–RO se reconhece como prova de que a verificação ocorreu."
+      ],
+      [
+        "RO-ORG-07",
+        "Ordem de portão",
+        "O entrelaçamento CC–RO se reconhece como precedência lógica."
+      ],
+      [
+        "RO-ORG-08",
+        "Forma da recusa",
+        "O entrelaçamento CC–RO se reconhece como recusa com critério."
+      ],
+      [
+        "RO-ORG-09",
+        "Silêncio honesto",
+        "O entrelaçamento CC–RO se reconhece como zero achados como resultado válido."
+      ],
+      [
+        "RO-ORG-10",
+        "Meta-portão",
+        "O entrelaçamento CC–RO se reconhece como revisão dos próprios critérios."
+      ],
+      [
+        "RO-ORG-11",
+        "Quarentena",
+        "O entrelaçamento CC–RO se reconhece como preservação sem descarte."
+      ],
+      [
+        "RO-ORG-12",
+        "Falso positivo com reparo",
+        "O entrelaçamento CC–RO se reconhece como correção de classificação."
+      ],
+      [
+        "RO-ORG-13",
+        "Auto-check do caçador",
+        "O entrelaçamento CC–RO se reconhece como auditoria do auditor."
+      ],
+      [
+        "RO-ORG-14",
+        "Assinatura com aposentadoria",
+        "O entrelaçamento CC–RO se reconhece como origem e ciclo de vida."
+      ],
+      [
+        "RO-ORG-15",
+        "Resposta proporcional",
+        "O entrelaçamento CC–RO se reconhece como ponderação custo/risco."
+      ],
+      [
+        "RO-ORG-16",
+        "Detecção reensaiável",
+        "O entrelaçamento CC–RO se reconhece como reabertura com nova evidência."
+      ],
+      [
+        "RO-ORG-17",
+        "Tom provisório",
+        "O entrelaçamento CC–RO se reconhece como incerteza explícita."
+      ],
+      [
+        "RO-ORG-18",
+        "Anti-fabricação",
+        "O entrelaçamento CC–RO se reconhece como exigência de evidência."
+      ],
+      [
+        "RO-ORG-19",
+        "Correção gravada",
+        "O entrelaçamento CC–RO se reconhece como prova de persistência."
+      ]
+    ]
+  },
+  "organ_dependency_candidates": [
+    {
+      "from": "RO-ORG-01",
+      "to": "RO-ORG-02",
+      "relation": "precedes",
+      "rationale": "O tipo de pedido precisa ser discriminado antes de determinar escopo autorizado."
+    },
+    {
+      "from": "RO-ORG-02",
+      "to": "RO-ORG-03",
+      "relation": "constrains",
+      "rationale": "Escopo autorizado precisa respeitar fronteiras legítimas."
+    },
+    {
+      "from": "RO-ORG-03",
+      "to": "RO-ORG-07",
+      "relation": "feeds",
+      "rationale": "Fronteiras e permissões informam a precedência lógica dos portões."
+    },
+    {
+      "from": "RO-ORG-07",
+      "to": "RO-ORG-08",
+      "relation": "routes",
+      "rationale": "A ordem de portão determina quando uma recusa com critério é necessária."
+    },
+    {
+      "from": "RO-ORG-06",
+      "to": "RO-ORG-14",
+      "relation": "provenance_chain",
+      "rationale": "A prova de que a verificação ocorreu deve preservar origem e ciclo de vida."
+    },
+    {
+      "from": "RO-ORG-14",
+      "to": "RO-ORG-18",
+      "relation": "evidence_gate",
+      "rationale": "Origem/ciclo de vida precisam de evidência, não fabricação."
+    },
+    {
+      "from": "RO-ORG-18",
+      "to": "RO-ORG-19",
+      "relation": "supports",
+      "rationale": "Uma correção só pode ser declarada gravada com prova de persistência."
+    },
+    {
+      "from": "RO-ORG-10",
+      "to": "RO-ORG-13",
+      "relation": "recursive_audit",
+      "rationale": "Revisar critérios inclui auditar o próprio auditor."
+    },
+    {
+      "from": "RO-ORG-13",
+      "to": "RO-ORG-16",
+      "relation": "retest",
+      "rationale": "Auditoria do auditor deve poder reabrir o ensaio diante de nova evidência."
+    },
+    {
+      "from": "RO-ORG-16",
+      "to": "RO-ORG-12",
+      "relation": "repair_feedback",
+      "rationale": "Reensaio pode identificar falso positivo que requer reparo de classificação."
+    },
+    {
+      "from": "RO-ORG-11",
+      "to": "RO-ORG-05",
+      "relation": "preserve_then_retire",
+      "rationale": "Quarentena preserva sem descarte; aposentadoria encerra ciclo de vida de forma controlada."
+    }
+  ],
+  "organ_dependency_state": "CANDIDATE_GRAPH_REQUIRES_VALIDATION_AGAINST_FULL_ORGAN_CONTRACTS_AND_RUNTIME"
 }

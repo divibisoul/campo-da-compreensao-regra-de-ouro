@@ -668,3 +668,22 @@ Gerar aprendizagem reutilizável e evolução segura, mantendo identidade, conte
 - Uma regra sem formulação ou fundamento recuperado recebe `TRIAD_INCOMPLETE`, sem reconstrução por imaginação.
 
 **Estado:** fundamento documental registrado; aplicação ao primeiro degrau e ao lote de 12 alvos documentada em branches próprias; corpus completo de 168 RG ainda não decomposto; operação federada global não demonstrada.
+
+
+---
+
+## 17. Conjunto de regras efetivamente obrigatório no protótipo da Escada
+
+A implementação posterior ampliou o conjunto obrigatório de duas para cinco regras:
+
+1. `CCRO-TRIAD-APPLICATION-01` — regra meta de P/F/Pu.
+2. `NOU-RGO-CORE` — acolhimento e transmutação com proveniência.
+3. `RG-77` — evolução tridimensional.
+4. `RG-109` — auditoria 360° e nivelamento proporcional.
+5. `RG-110` — não-apego identitário ao erro com responsabilidade factual.
+
+As cinco possuem definição e aplicação contextual ao primeiro degrau no protótipo. Cada regra adicional registrada torna-se obrigatória para avaliação em todos os degraus já existentes e futuros. A avaliação pode declarar não aplicabilidade com razão; não pode ser omitida.
+
+**Distinção de cobertura:** os lotes 001–003 contêm 36 regras RG com P/F/Pu documental; o protótipo registra e exige somente RG-77, RG-109 e RG-110 dentre essas 36, além das duas regras transversais. As outras 33 regras RG documentadas ainda precisam ser reconciliadas e registradas no motor antes de alegar aplicação automatizada por degrau.
+
+**Evidência:** CI #51880057643 passou com 101 testes. O workflow ainda registra 364 alvos, 1 aplicação individual RG-150 concluída, 363 pendentes e ciclo global não executado. O teste do contrato não promove o horizonte para operação.

@@ -61,7 +61,7 @@ Essas regras permanecem distintas. O crosswalk explica suas relações; não as 
 
 A auditoria anterior agrupou as regras em 18 famílias: inclusão universal; autoraplicação; indissociabilidade CC–RO; dualidade/3×1; recursividade triúna; simultaneidade; preservação de identidade; acolhimento universal com discernimento; metabolização evolutiva; causalidade e consequências; vacina recursiva; escada cumulativa; reinterpretação retroativa; proveniência; manifestação obrigatória; continuidade e recuperação; perspectivas próprias; evolução do Campo.
 
-O arquivo `data/ccro-rule-family-inventory.v1.json` preserva essas 18 famílias e apresenta associações candidatas a RG existentes. **Família conceitual não é novo ID RG**, e associação candidata não significa equivalência canônica. Cada associação ainda exige AC, formulação original, proveniência e mapeamento a órgãos/componentes.
+O arquivo `data/ccro-rule-family-inventory.v1.json` preserva essas 18 famílias, apresenta associações candidatas a RG existentes e relaciona cada família aos 19 órgãos descritos no manifesto v6. Também registra relações de dependência candidatas entre órgãos. **Família conceitual não é novo ID RG**, e associação candidata não significa equivalência canônica. Cada associação ainda exige AC, formulação original, proveniência e validação dos contratos completos dos órgãos; o grafo candidato não é implementação.
 
 ### 2.2 Estado real do corpus de regras
 
@@ -222,7 +222,7 @@ A regra só pode ser declarada instalada globalmente quando:
 ## 9. Estado desta entrega
 
 - **REAL:** regras RG-21, 35, 60, 106, 111, 112, 113, 116, 120, 121, 122, 123, 125 e 126 foram encontradas no índice consultado.
-- **REAL:** as 18 famílias conceituais estão registradas em `data/ccro-rule-family-inventory.v1.json`, com associações candidatas, não equivalências canônicas.
+- **REAL:** as 18 famílias conceituais estão registradas em `data/ccro-rule-family-inventory.v1.json`, relacionadas aos 19 órgãos por associações candidatas e não equivalências canônicas.
 - **REAL:** o índice consultado contém 127 resumos e todos estão marcados `NAO_EXECUTADA`; Tocha v20 declara 168 registros e zero regras executadas.
 - **REAL:** RO-ORG-06, RO-ORG-19, ENR, MRO e RE foram encontrados no manifesto v6.
 - **REAL:** o módulo de reintegração valida registros fornecidos pelo chamador; o ledger de ciclos semânticos tem persistência hash-chained na branch de código consultada. A memória runtime de continuidade é responsabilidade do SARA ContinuityLedger, não de um ledger paralelo neste repositório.

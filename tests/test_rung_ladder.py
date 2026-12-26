@@ -7,6 +7,9 @@ from src.ccro_cycle.rung_ladder import (
     RG77_RULE_ID,
     RG109_RULE_ID,
     RG110_RULE_ID,
+    RG127_RULE_ID,
+    RG128_RULE_ID,
+    RG129_RULE_ID,
     TRIAD_RULE_ID,
     append_rung,
     create_ladder,
@@ -104,7 +107,49 @@ def memory_rule_application(source_ref="USER_RULE_2026-12-25_MEMORY"):
     }
 
 
-def all_six_rule_applications(source_ref="TEST_ALL_RULES"):
+def rg127_application(source_ref="RG127_SOURCE"):
+    return {
+        "rule_id": RG127_RULE_ID,
+        "principle": "Bloqueio gera finding, rota/regra alternativa e novo ciclo; não é terminal.",
+        "foundation": "BLOQUEADO é detecção momentânea e não autoriza bypass de consentimento ou evidência.",
+        "purpose": "Converter bloqueios em capacidade corretiva reutilizável.",
+        "mechanism": "Diagnosticar, derivar alternativa, persistir e enfileirar reaplicação.",
+        "effect": "O alvo permanece no horizonte com rota ou espera explícita.",
+        "source_ref": source_ref,
+        "epistemic_status": "TEST_FIXTURE_NORMATIVE",
+        "application_status": "DOCUMENTED_CONCEPTUAL_APPLICATION",
+    }
+
+
+def rg128_application(source_ref="RG128_SOURCE"):
+    return {
+        "rule_id": RG128_RULE_ID,
+        "principle": "Regra nova deve ser reaplicada a todo o escopo global pertinente.",
+        "foundation": "Mudanças locais propagam efeitos; o manifesto e os resultados por alvo definem cobertura.",
+        "purpose": "Propagar correções sem confundir fila com execução.",
+        "mechanism": "Gerar manifesto, fila, resultado e evidência por alvo.",
+        "effect": "O horizonte global fica rastreável e pendências explícitas.",
+        "source_ref": source_ref,
+        "epistemic_status": "TEST_FIXTURE_NORMATIVE",
+        "application_status": "DOCUMENTED_CONCEPTUAL_APPLICATION",
+    }
+
+
+def rg129_application(source_ref="RG129_SOURCE"):
+    return {
+        "rule_id": RG129_RULE_ID,
+        "principle": "BLOQUEADO deve avançar para alternativa, reaplicação ou espera por evidência.",
+        "foundation": "Falta de fonte, critério ou consentimento exige espera explícita, não PASS nem bypass.",
+        "purpose": "Manter evolução possível com limites seguros.",
+        "mechanism": "Registrar transição, condição, fonte e responsável.",
+        "effect": "Nenhum item é congelado nem promovido por silêncio.",
+        "source_ref": source_ref,
+        "epistemic_status": "TEST_FIXTURE_NORMATIVE",
+        "application_status": "DOCUMENTED_CONCEPTUAL_APPLICATION",
+    }
+
+
+def all_nine_rule_applications(source_ref="TEST_ALL_RULES"):
     return [
         triad_application(source_ref=source_ref),
         core_rule_application(source_ref=f"{source_ref}-NOU-RGO"),
@@ -112,6 +157,9 @@ def all_six_rule_applications(source_ref="TEST_ALL_RULES"):
         rg109_application(source_ref=f"{source_ref}-RG109"),
         rg110_application(source_ref=f"{source_ref}-RG110"),
         memory_rule_application(source_ref=f"{source_ref}-MEMORY"),
+        rg127_application(source_ref=f"{source_ref}-RG127"),
+        rg128_application(source_ref=f"{source_ref}-RG128"),
+        rg129_application(source_ref=f"{source_ref}-RG129"),
     ]
 
 
@@ -133,6 +181,9 @@ class RungLadderTests(unittest.TestCase):
                 rg109_application("SOURCE-USER-RG109-RG110-360-2026-12-22"),
                 rg110_application("SOURCE-USER-RG109-RG110-360-2026-12-22"),
                 memory_rule_application("USER_RULE_2026-12-25_MEMORY"),
+                rg127_application("SOURCE-RG127"),
+                rg128_application("SOURCE-RG128"),
+                rg129_application("SOURCE-RG129"),
             ],
         )
 
@@ -166,6 +217,9 @@ class RungLadderTests(unittest.TestCase):
                 rg109_application("TEST_SOURCE_02_RG109"),
                 rg110_application("TEST_SOURCE_02_RG110"),
                 memory_rule_application("TEST_SOURCE_02_MEMORY"),
+                rg127_application("TEST_SOURCE_02_RG127"),
+                rg128_application("TEST_SOURCE_02_RG128"),
+                rg129_application("TEST_SOURCE_02_RG129"),
             ],
         )
         before = deepcopy(advanced["rungs"][0])
@@ -187,11 +241,14 @@ class RungLadderTests(unittest.TestCase):
                 rg109_application("TEST_REVISIT_01_RG109"),
                 rg110_application("TEST_REVISIT_01_RG110"),
                 memory_rule_application("TEST_REVISIT_01_MEMORY"),
+                rg127_application("TEST_REVISIT_01_RG127"),
+                rg128_application("TEST_REVISIT_01_RG128"),
+                rg129_application("TEST_REVISIT_01_RG129"),
             ],
         )
         self.assertEqual(revisited["rungs"][0]["layers"][0], before["layers"][0])
         self.assertEqual(len(revisited["rungs"][0]["layers"]), 2)
-        self.assertEqual(len(revisited["rungs"][0]["rule_applications"]), 12)
+        self.assertEqual(len(revisited["rungs"][0]["rule_applications"]), 18)
         self.assertEqual(revisited["current_rung_id"], "JACOB-0002")
         self.assertEqual(revisited["known_rung_count"], 2)
         self.assertEqual(validate_ladder(revisited), [])
@@ -249,9 +306,9 @@ class RungLadderTests(unittest.TestCase):
             "status": "DOCUMENTED",
         }
         expanded = register_rule_definition(self.ladder, new_rule)
-        self.assertEqual(len(self.ladder["rule_definitions"]), 6)
-        self.assertEqual(len(expanded["rule_definitions"]), 7)
-        self.assertEqual(expanded["mandatory_rule_ids"], [TRIAD_RULE_ID, NOU_RGO_CORE_RULE_ID, RG77_RULE_ID, RG109_RULE_ID, RG110_RULE_ID, MEMORY_REINTEGRATION_RULE_ID, "RG-TEST-001"])
+        self.assertEqual(len(self.ladder["rule_definitions"]), 9)
+        self.assertEqual(len(expanded["rule_definitions"]), 10)
+        self.assertEqual(expanded["mandatory_rule_ids"], [TRIAD_RULE_ID, NOU_RGO_CORE_RULE_ID, RG77_RULE_ID, RG109_RULE_ID, RG110_RULE_ID, MEMORY_REINTEGRATION_RULE_ID, RG127_RULE_ID, RG128_RULE_ID, RG129_RULE_ID, "RG-TEST-001"])
         self.assertIn(
             "MANDATORY_RULE_NOT_APPLIED:JACOB-0001:RG-TEST-001",
             validate_ladder(expanded),

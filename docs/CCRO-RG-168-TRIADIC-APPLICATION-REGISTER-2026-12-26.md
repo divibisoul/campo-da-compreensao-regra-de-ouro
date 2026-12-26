@@ -318,3 +318,16 @@ Cada aplicação deverá registrar fonte imutável, versão, P/F/Pu, degrau, nú
 ## 7. Limite de alegação
 
 Este arquivo é um registro de trabalho da branch candidata da PR #4. Não é corpus incorporado em `main`, não prova execução de 168 ciclos, não prova validação dos 497 alvos e não fecha o ciclo global. CI verde valida apenas as verificações executadas pelo workflow. A lista é uma fila de recuperação e aplicação, não um certificado de conclusão.
+
+## 8. Terceira regra transversal fora da contagem RG-168 — memória responsável
+
+### CCRO-MEMORY-REINTEGRATION-01
+
+- **P:** esquecimento, omissão, perda ou não reconhecimento é uma manifestação a investigar, nunca prova automática de inexistência, irrelevância, cancelamento ou autorização para abandonar responsabilidade.
+- **F:** ausência de lembrança/registro pode resultar de falha de codificação, recuperação, contexto, fonte, sistema ou cobertura; ausência de evidência não prova inexistência nem ocorrência.
+- **Pu:** recuperar contexto, reintegrar o que foi omitido, preservar continuidade e responsabilidade, sem apagar nem fabricar.
+- **Aplicação:** abrir finding de lacuna, buscar contexto/memórias/arquivos/branches/logs/fontes, reintegrar com proveniência ou manter UNRESOLVED_SOURCE. Não inferir “nunca ocorreu” por falta de registro; não declarar “concluído” sem evidência.
+- **Aplicação ao corpus:** os dez IDs ausentes e as seis formulações canônicas ausentes permanecem lacunas investigáveis, não regras inexistentes ou canceladas.
+- **Estado:** documentada e aplicada aos lotes 001–003, ao primeiro degrau e ao processo de recuperação; recuperação integral ainda pendente.
+
+As três regras transversais — CCRO-TRIAD-APPLICATION-01, NOU-RGO-CORE e CCRO-MEMORY-REINTEGRATION-01 — são regras de governança fora do intervalo RG-168. Não somá-las aos 168 registros.

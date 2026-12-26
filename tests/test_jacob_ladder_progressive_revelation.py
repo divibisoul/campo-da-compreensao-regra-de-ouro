@@ -2,12 +2,27 @@ import unittest
 from copy import deepcopy
 
 from src.ccro_cycle.rung_ladder import (
+    TRIAD_RULE_ID,
     append_rung,
     create_ladder,
     enrich_rung,
     expand_space_time_model,
     validate_ladder,
 )
+
+def rung_triad_application(source_ref="TEST_RUNG_SOURCE"):
+    return {
+        "rule_id": TRIAD_RULE_ID,
+        "principle": "Preservar a origem e declarar o que o novo degrau herda.",
+        "foundation": "A progressão é cumulativa e depende de fonte ou descoberta sustentada.",
+        "purpose": "Impedir saltos e manter a genealogia recuperável.",
+        "mechanism": "Registrar princípio, fundamento, propósito, aplicação e efeito em cada degrau.",
+        "effect": "O degrau novo amplia a escada sem apagar o anterior.",
+        "source_ref": source_ref,
+        "epistemic_status": "TEST_FIXTURE",
+        "application_status": "DOCUMENTED_CONCEPTUAL_APPLICATION",
+    }
+
 
 
 class JacobLadderProgressiveRevelationTests(unittest.TestCase):
@@ -19,6 +34,7 @@ class JacobLadderProgressiveRevelationTests(unittest.TestCase):
                 "a forma se revela um degrau ascendente de cada vez."
             ),
             provenance="USER_SUPPLIED_CURRENT_CONVERSATION",
+            first_rung_rule_applications=[rung_triad_application("USER-MATERIAL-2026-12-26")],
         )
 
     def ascend_to(self, count):
@@ -31,6 +47,7 @@ class JacobLadderProgressiveRevelationTests(unittest.TestCase):
                 source_id=f"SOURCE-{ordinal:04d}",
                 content=f"Descoberta sustentada do degrau {ordinal}.",
                 provenance="TEST_SOURCE",
+                rule_applications=[rung_triad_application(f"SOURCE-{ordinal:04d}")],
             )
         return ladder
 

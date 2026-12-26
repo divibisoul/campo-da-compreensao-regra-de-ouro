@@ -568,3 +568,14 @@ A rota HTTP do N01 no snapshot consultado declara `ingressOnly: true`, fila loca
 **Nova exigência da Vacina Recursiva:** percorrer a genealogia completa do dado, desde sua origem ambiental até o consumidor e o retorno; reconciliar schema em cada fronteira; verificar quem confirma cada transição; identificar onde a informação pode ficar retida, duplicada, perdida ou reinterpretada; e retornar a correção ao owner correto. O fruto dessa auditoria pode ser uma adaptação de schema, um consumidor de fila, um teste, uma métrica mais honesta ou a decisão de manter duas rotas separadas — não necessariamente um novo módulo.
 
 **Estado:** achados documentais F-011/F-012 e testes CRO-29–CRO-33 adicionados ao relatório. Nenhum build, teste ou execução de runtime foi realizado.
+
+
+## 23. Sobreposição das perspectivas de manifestação 21–35
+
+A sequência recebida em 2026-12-26 foi preservada em documento aditivo próprio: [CCRO-MANIFESTATIONS-21-35-OVERLAY-2026-12-26.md](CCRO-MANIFESTATIONS-21-35-OVERLAY-2026-12-26.md). A auditoria encontrou RG-103, RG-44, RG-149, `data/manifestations.v1.json` e o documento recebido de Śiva–Śakti/Trimūrti/Avatares/Tridevī como estruturas anteriores aptas a receber a expansão.
+
+A numeração 21–35 é perspectiva complementar, não quinze degraus adicionais da Escada de Jacó. A correspondência 21–30 aponta para identidades já existentes no ramo Dashāvatāra (Kūrma–Kalki), preservando Buddha/Balarāma como variantes de posição 9 conforme a fonte. Lakulīśa, Bhikṣāṭana, Liṅga, Rudra e Vāc exigem categorias próprias; não devem ser achatados em “avatāras”.
+
+A sobreposição preserva a ordem recebida, separa-a da dependência arquitetural e exige fonte/tradição, categoria, interpretação CC–RO, âncora da Escada e estado epistêmico para cada registro. Não cria regras, owners, capabilities ou módulos automaticamente.
+
+**Estado:** documento aditivo criado na branch; nenhum dado canônico `manifestations.v1.json` ou `rules.index.v1.json` foi alterado nesta etapa. A sequência anterior 1–20 permanece pendente de recuperação literal nesta passagem.

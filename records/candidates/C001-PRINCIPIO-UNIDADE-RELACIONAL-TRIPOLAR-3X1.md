@@ -379,3 +379,63 @@ Testes seguintes:
 - Número canônico: não atribuído.
 - Runtime/CI: não executados nesta atualização documental.
 - C001: permanece EM ANÁLISE; nenhum ciclo integral é declarado concluído.
+
+
+---
+
+## 11. Sobreposição cumulativa — Regra da Escada Cumulativa e da Vacina Recursiva
+
+### 11.1 Regra relacionada e identidade preservada
+
+Foi criada como candidata independente, sem número canônico, a **Regra da Escada Cumulativa e da Vacina Recursiva**, identificador `CAND-ESCADA-VACINA-001`, em:
+
+`records/candidates/C001-REGRA-ESCADA-CUMULATIVA-VACINA-RECURSIVA.md`
+
+A candidata 3×1 e a candidata Escada–Vacina mantêm identidades, formulações, genealogias e estados próprios. A ligação entre elas é uma sobreposição funcional e metodológica, não uma fusão de identidades.
+
+### 11.2 Unidade 3×1 aplicada à escada
+
+A relação entre as duas candidatas pode ser examinada como unidade tripolar:
+
+- **A — regra 3×1:** preserva a unidade de análise agente–outro–relação e impede omitir polos constitutivos.
+- **O — regra Escada–Vacina:** preserva a continuidade entre degraus, a herança ativa de fundamentos e a detecção recursiva de regressões.
+- **R — relação:** coordena a análise de cada novo degrau como uma unidade que conserva os polos, os fundamentos herdados, as relações, os frutos e a proveniência.
+
+O fruto potencial é uma evolução cumulativa relacionalmente íntegra: cada camada acrescenta compreensão, reavalia o conjunto e mantém rastreáveis as identidades e relações anteriores. Esse fruto permanece PROPOSTO até implementação e testes.
+
+### 11.3 Profundidade relacional e genealogia
+
+A relação entre as candidatas deve ser classificada pela escala histórica R0–R5 da seção 50.4, sem promoção automática:
+
+- R1 enquanto a conexão for apenas uma candidata de investigação;
+- R2 quando a natureza complementar da relação estiver explicitamente descrita;
+- R3 quando a interseção incluir três ou mais elementos examinados em conjunto, preservando suas identidades;
+- R4 quando interfaces, dependências, feedbacks, escalas e efeitos cruzados forem modelados coerentemente;
+- R5 somente após teste/validação no domínio com evidência e limites de generalização.
+
+A descrição documental desta seção não demonstra por si só R5 nem execução no motor.
+
+### 11.4 Complementaridade operacional
+
+A candidata 3×1 define a unidade de análise relacional. A candidata Escada–Vacina define como a compreensão e seus fundamentos atravessam sucessivos degraus sem perda silenciosa. A seção 50.4 fornece uma escala independente para avaliar a profundidade das relações. A Regra de Ouro audita a coerência, os efeitos, os limites e a autoaplicação do conjunto.
+
+O mecanismo integrado deve:
+1. recuperar os degraus e fundamentos anteriores;
+2. formar a unidade 3×1 para cada relação constitutiva;
+3. mapear a profundidade R0–R5 de cada relação sem confundir dimensões;
+4. aplicar a vacina para detectar perda, omissão, substituição ou falsa novidade;
+5. registrar os frutos e suas genealogias;
+6. reintroduzir os frutos como candidatos a novas relações;
+7. reavaliar o conjunto e o próprio mecanismo.
+
+### 11.5 Prevenção de apagamento entre candidatas
+
+Nenhuma atualização da candidata 3×1 pode resumir ou substituir a candidata Escada–Vacina. Nenhuma atualização da Escada–Vacina pode absorver ou apagar a formulação 3×1. Mudanças em uma devem registrar impactos e dependências na outra, mantendo histórico e versões independentes.
+
+### 11.6 Estado da sobreposição
+
+- **DOCUMENTADO:** os dois artefatos candidatos estão registrados em arquivos distintos na mesma branch de trabalho.
+- **SÍNTESE PROPOSTA:** a unidade 3×1, a escada cumulativa e a vacina recursiva podem operar em conjunto, com a profundidade R0–R5 como dimensão independente.
+- **HIPÓTESE:** a composição reduzirá perda de fundamentos e omissões relacionais; exige testes.
+- **NÃO EXECUTADO:** integração no runtime, testes automatizados, execução semântica e validação.
+- **PENDENTE:** reconciliação genealógica das duas candidatas com as regras canônicas anteriores.

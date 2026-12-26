@@ -687,3 +687,37 @@ As cinco possuem definição e aplicação contextual ao primeiro degrau no prot
 **Distinção de cobertura:** os lotes 001–003 contêm 36 regras RG com P/F/Pu documental; o protótipo registra e exige somente RG-77, RG-109 e RG-110 dentre essas 36, além das duas regras transversais. As outras 33 regras RG documentadas ainda precisam ser reconciliadas e registradas no motor antes de alegar aplicação automatizada por degrau.
 
 **Evidência:** CI #51880057643 passou com 101 testes. O workflow ainda registra 364 alvos, 1 aplicação individual RG-150 concluída, 363 pendentes e ciclo global não executado. O teste do contrato não promove o horizonte para operação.
+
+
+---
+
+## 18. Regra da Memória Responsável e da Reintegração do Esquecimento
+
+**Identificador:** `CCRO-MEMORY-REINTEGRATION-01`.
+
+### Princípio (P)
+
+Esquecimento, omissão, perda ou não reconhecimento deve ser acolhido como manifestação a investigar, nunca presumido como inexistência, irrelevância, cancelamento ou autorização para abandonar responsabilidade.
+
+### Fundamento (F)
+
+A ausência de lembrança ou registro pode decorrer de falha de codificação, recuperação, contexto, fonte, sistema ou cobertura. Ausência de evidência não prova inexistência nem ocorrência. O estado correto permanece desconhecido/incompleto até que as fontes sejam examinadas; a recuperação deve preservar proveniência e não pode fabricar o conteúdo ausente.
+
+### Propósito (Pu)
+
+Recuperar contexto, reintegrar o que foi omitido, preservar continuidade e responsabilidade e impedir tanto o apagamento quanto a fabricação.
+
+### Mecanismo de aplicação
+
+1. Identificar a informação, tarefa, regra ou relação que não foi recuperada.
+2. Abrir finding de lacuna com último estado conhecido, contexto, fonte esperada e risco de omissão.
+3. Examinar contexto atual, memórias disponíveis, arquivos, branches, PRs, logs e fontes pertinentes.
+4. Reintegrar o achado com proveniência e versão quando recuperado.
+5. Se não for recuperado, registrar `UNRESOLVED_SOURCE`, preservar a pendência e declarar o limite.
+6. Não inferir “nunca ocorreu” a partir da ausência de registro; não declarar “concluído” sem evidência.
+
+### Aplicação ao corpus e ao SOUL
+
+Os dez IDs ausentes do índice RG e as seis formulações canônicas não recuperadas permanecem lacunas a investigar, não regras inexistentes ou canceladas. Uma tarefa sem log recuperado exige auditoria dos branches e runs antes de qualquer conclusão. A própria auditoria e suas afirmações são submetidas à regra.
+
+**Estado:** regra transversal documentada; aplicação à recuperação do corpus e à revisão de tarefas em andamento; recuperação integral ainda pendente.

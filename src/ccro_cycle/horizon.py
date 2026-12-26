@@ -135,7 +135,21 @@ def validate_target_completion(
     evidence_refs: Any,
     evidence_dir: Path,
 ) -> dict[str, Any]:
-    findings = []
+    """Validate a target result without trusting nested caller-provided shapes."""
+    findings: list[str] = []
+    if not isinstance(item_record, dict):
+        findings.append("TARGET_RECORD_INVALID")
+        item_record = {}
+    if not isinstance(cc_result, dict):
+        findings.append("CC_RESULT_INVALID")
+        cc_result = {}
+    if not isinstance(ro_result, dict):
+        findings.append("RO_RESULT_INVALID")
+        ro_result = {}
+    if not isinstance(horizon_update, dict):
+        findings.append("HORIZON_UPDATE_INVALID")
+        horizon_update = {}
+
     if cc_result.get("status") != "COMPLETED":
         findings.append("CC_INVESTIGATION_INCOMPLETE")
     if ro_result.get("status") != "COMPLETED":
@@ -154,9 +168,16 @@ def validate_target_completion(
         if not isinstance(horizon_update.get(key), str) or not horizon_update[key].strip():
             findings.append(f"HORIZON_DELTA_MISSING:{key}")
     related = horizon_update.get("related_targets_reviewed")
-    if not isinstance(related, list) or item_record.get("target_id") not in related:
+    if not isinstance(related, list) or any(not _nonempty_text(value) for value in related):
+        findings.append("RECIPROCAL_TARGETS_INVALID")
+        related = []
+    if item_record.get("target_id") not in related:
         findings.append("RECIPROCAL_SCOPE_REVIEW_MISSING")
+
     time_review = horizon_update.get("time_review", {})
+    if not isinstance(time_review, dict):
+        findings.append("TIME_REVIEW_INVALID")
+        time_review = {}
     if item_record.get("shared_scope") == "LADDER_STEP":
         review_scope = horizon_update.get("review_scope", {})
         temporal_axes = review_scope.get("temporal_axes", []) if isinstance(review_scope, dict) else None
@@ -182,6 +203,9 @@ def validate_target_completion(
             if time_review.get(key) != "REVIEWED":
                 findings.append(f"TIME_REVIEW_INCOMPLETE:{key}")
         axes = horizon_update.get("releveling_3d", {})
+        if not isinstance(axes, dict):
+            findings.append("THREE_D_RELEVELING_INVALID")
+            axes = {}
         for key in ("breadth", "height_and_responsibility", "depth_of_understanding"):
             if axes.get(key) != "REVIEWED":
                 findings.append(f"THREE_D_RELEVELING_INCOMPLETE:{key}")
@@ -197,12 +221,19 @@ def validate_target_completion(
     }
 
 
-
 def validate_horizon_completion(
     queue: dict[str, Any],
     evidence_dir: Path,
 ) -> dict[str, Any]:
     """A whole horizon completes only after every target passes the full CC–RO gate."""
+    if not isinstance(queue, dict):
+        return {
+            "cycle_executed": False,
+            "status": "HORIZON_INCOMPLETE",
+            "completed_target_count": 0,
+            "target_count": 0,
+            "findings": ["HORIZON_RECORD_INVALID"],
+        }
     items = queue.get("items")
     if not isinstance(items, list):
         return {
@@ -213,26 +244,38 @@ def validate_horizon_completion(
             "findings": ["HORIZON_ITEMS_MISSING"],
         }
 
-    target_ids = [item.get("target_id") for item in items if isinstance(item, dict)]
-    expected = queue.get("manifest", {}).get("target_count")
-    findings = []
+    findings: list[str] = []
+    target_ids: list[str] = []
+    for index, item in enumerate(items):
+        if not isinstance(item, dict):
+            findings.append(f"HORIZON_TARGET_RECORD_INVALID:{index}")
+            continue
+        target_id = item.get("target_id")
+        if not _nonempty_text(target_id):
+            findings.append(f"HORIZON_TARGET_ID_INVALID:{index}")
+            continue
+        target_ids.append(target_id)
+
     if len(target_ids) != len(items) or len(set(target_ids)) != len(target_ids):
         findings.append("HORIZON_TARGET_IDENTITIES_INVALID")
+    manifest = queue.get("manifest")
+    if not isinstance(manifest, dict):
+        findings.append("HORIZON_MANIFEST_INVALID")
+        expected = None
+    else:
+        expected = manifest.get("target_count")
     if expected != len(items):
         findings.append("HORIZON_MANIFEST_COUNT_MISMATCH")
     known_ids = set(target_ids)
     horizon_id = queue.get("horizon_id")
     completed = 0
 
-    for item in items:
+    for index, item in enumerate(items):
+        if not isinstance(item, dict):
+            continue
         target_id = item.get("target_id")
         if item.get("horizon_id") != horizon_id:
             findings.append(f"HORIZON_ID_MISMATCH:{target_id}")
-
-        # A missing target result is the primary cause. Do not explode it into
-        # derivative evidence/return/releveling findings that merely restate
-        # that no semantic result was supplied. Preserve the root finding in
-        # the target record; resume the full validator when a result arrives.
         if "TARGET_RESULT_MISSING" in item.get("validation_findings", []):
             continue
 
@@ -250,18 +293,24 @@ def validate_horizon_completion(
             findings.append(f"TARGET_NOT_EXECUTED:{target_id}")
         if item.get("status") != "CC_RO_INTEGRATED_CYCLE_COMPLETED":
             findings.append(f"TARGET_NOT_COMPLETE:{target_id}")
-        if item.get("reciprocal_return", {}).get("status") != "COMPLETED":
+        reciprocal_return = item.get("reciprocal_return", {})
+        if not isinstance(reciprocal_return, dict) or reciprocal_return.get("status") != "COMPLETED":
             findings.append(f"RETURN_NOT_COMPLETE:{target_id}")
-        related = item.get("horizon_update", {}).get("related_targets_reviewed")
-        if isinstance(related, list):
-            unknown_links = sorted(set(related) - known_ids)
-            if unknown_links:
-                findings.append(f"RELATED_TARGETS_UNKNOWN:{target_id}:{','.join(unknown_links)}")
+        horizon_update = item.get("horizon_update", {})
+        related = horizon_update.get("related_targets_reviewed") if isinstance(horizon_update, dict) else None
+        if related is not None:
+            if not isinstance(related, list) or any(not _nonempty_text(value) for value in related):
+                findings.append(f"RELATED_TARGETS_INVALID:{target_id}")
+            else:
+                unknown_links = sorted(set(related) - known_ids)
+                if unknown_links:
+                    findings.append(f"RELATED_TARGETS_UNKNOWN:{target_id}:{','.join(unknown_links)}")
         if (
             result["cycle_executed"]
             and item.get("cycle_executed") is True
             and item.get("status") == "CC_RO_INTEGRATED_CYCLE_COMPLETED"
-            and item.get("reciprocal_return", {}).get("status") == "COMPLETED"
+            and isinstance(reciprocal_return, dict)
+            and reciprocal_return.get("status") == "COMPLETED"
         ):
             completed += 1
 
@@ -775,7 +824,12 @@ def apply_horizon_cycle(
     if not isinstance(manifest, dict):
         findings.append("HORIZON_MANIFEST_MISSING")
         manifest = {}
-    manifest_ids = [item.get("target_id") for item in queue_items if isinstance(item, dict)]
+    manifest_ids = []
+    for index, item in enumerate(queue_items):
+        if not isinstance(item, dict) or not _nonempty_text(item.get("target_id")):
+            findings.append(f"HORIZON_TARGET_ID_INVALID:{index}")
+            continue
+        manifest_ids.append(item["target_id"])
     if len(manifest_ids) != len(queue_items) or len(set(manifest_ids)) != len(manifest_ids):
         findings.append("HORIZON_TARGET_IDENTITIES_INVALID")
     if manifest.get("target_count") != len(queue_items) or manifest.get("unique_target_count") != len(set(manifest_ids)):
@@ -785,7 +839,13 @@ def apply_horizon_cycle(
     if not isinstance(target_results, list):
         findings.append("TARGET_RESULTS_MISSING")
         target_results = []
-    result_ids = [item.get("target_id") for item in target_results if isinstance(item, dict)]
+    result_ids = []
+    if isinstance(target_results, list):
+        for index, item in enumerate(target_results):
+            if not isinstance(item, dict) or not _nonempty_text(item.get("target_id")):
+                findings.append(f"TARGET_RESULT_ID_INVALID:{index}")
+                continue
+            result_ids.append(item["target_id"])
     if len(result_ids) != len(target_results) or len(result_ids) != len(set(result_ids)):
         findings.append("TARGET_RESULT_IDENTITIES_INVALID")
     if set(result_ids) != set(manifest_ids) or len(result_ids) != len(manifest_ids):
@@ -797,6 +857,9 @@ def apply_horizon_cycle(
     absorbed_input_count = 0
 
     for item in queue_items:
+        if not isinstance(item, dict):
+            findings.append("HORIZON_TARGET_RECORD_INVALID")
+            continue
         target_id = item.get("target_id")
         target_result = by_id.get(target_id)
         if target_result is None:

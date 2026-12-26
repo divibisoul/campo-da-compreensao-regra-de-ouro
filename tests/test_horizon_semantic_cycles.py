@@ -7,7 +7,7 @@ from unittest.mock import patch
 
 from ccro_cycle import horizon as horizon_module
 from ccro_cycle.horizon import apply_horizon_cycle, apply_ladder_step_cycle, persist_horizon_cycle
-from ccro_cycle.rung_ladder import MEMORY_REINTEGRATION_RULE_ID, NOU_RGO_CORE_RULE_ID, RG77_RULE_ID, RG109_RULE_ID, RG110_RULE_ID, TRIAD_RULE_ID, append_rung, create_ladder, validate_ladder
+from ccro_cycle.rung_ladder import MEMORY_REINTEGRATION_RULE_ID, NOU_RGO_CORE_RULE_ID, RG77_RULE_ID, RG109_RULE_ID, RG110_RULE_ID, RG127_RULE_ID, RG128_RULE_ID, RG129_RULE_ID, TRIAD_RULE_ID, append_rung, create_ladder, validate_ladder
 
 
 def rung_triad_application(source_ref="TEST_RUNG_SOURCE"):
@@ -46,6 +46,9 @@ def rung_rule_applications(source_ref="TEST_RUNG_SOURCE"):
         rung_rg109_application(f"{source_ref}-RG109"),
         rung_rg110_application(f"{source_ref}-RG110"),
         rung_memory_application(f"{source_ref}-MEMORY"),
+        rung_rg127_application(f"{source_ref}-RG127"),
+        rung_rg128_application(f"{source_ref}-RG128"),
+        rung_rg129_application(f"{source_ref}-RG129"),
     ]
 
 def rung_rg77_application(source_ref):
@@ -98,6 +101,48 @@ def rung_memory_application(source_ref):
         "purpose": "Recuperar e reintegrar contexto sem apagar nem fabricar.",
         "mechanism": "Abrir finding, buscar fontes, preservar original e reintegrar com proveniência.",
         "effect": "A lacuna gera ciclo de recuperação e não encerra responsabilidade.",
+        "source_ref": source_ref,
+        "epistemic_status": "TEST_FIXTURE_NORMATIVE",
+        "application_status": "DOCUMENTED_CONCEPTUAL_APPLICATION",
+    }
+
+
+def rung_rg127_application(source_ref="RG127_SOURCE"):
+    return {
+        "rule_id": RG127_RULE_ID,
+        "principle": "Bloqueio gera finding, rota/regra alternativa e novo ciclo; não é terminal.",
+        "foundation": "BLOQUEADO é detecção momentânea e não autoriza bypass de consentimento ou evidência.",
+        "purpose": "Converter bloqueios em capacidade corretiva reutilizável.",
+        "mechanism": "Diagnosticar, derivar alternativa, persistir e enfileirar reaplicação.",
+        "effect": "O alvo permanece no horizonte com rota ou espera explícita.",
+        "source_ref": source_ref,
+        "epistemic_status": "TEST_FIXTURE_NORMATIVE",
+        "application_status": "DOCUMENTED_CONCEPTUAL_APPLICATION",
+    }
+
+
+def rung_rg128_application(source_ref="RG128_SOURCE"):
+    return {
+        "rule_id": RG128_RULE_ID,
+        "principle": "Regra nova deve ser reaplicada a todo o escopo global pertinente.",
+        "foundation": "Mudanças locais propagam efeitos; o manifesto e os resultados por alvo definem cobertura.",
+        "purpose": "Propagar correções sem confundir fila com execução.",
+        "mechanism": "Gerar manifesto, fila, resultado e evidência por alvo.",
+        "effect": "O horizonte global fica rastreável e pendências explícitas.",
+        "source_ref": source_ref,
+        "epistemic_status": "TEST_FIXTURE_NORMATIVE",
+        "application_status": "DOCUMENTED_CONCEPTUAL_APPLICATION",
+    }
+
+
+def rung_rg129_application(source_ref="RG129_SOURCE"):
+    return {
+        "rule_id": RG129_RULE_ID,
+        "principle": "BLOQUEADO deve avançar para alternativa, reaplicação ou espera por evidência.",
+        "foundation": "Falta de fonte, critério ou consentimento exige espera explícita, não PASS nem bypass.",
+        "purpose": "Manter evolução possível com limites seguros.",
+        "mechanism": "Registrar transição, condição, fonte e responsável.",
+        "effect": "Nenhum item é congelado nem promovido por silêncio.",
         "source_ref": source_ref,
         "epistemic_status": "TEST_FIXTURE_NORMATIVE",
         "application_status": "DOCUMENTED_CONCEPTUAL_APPLICATION",

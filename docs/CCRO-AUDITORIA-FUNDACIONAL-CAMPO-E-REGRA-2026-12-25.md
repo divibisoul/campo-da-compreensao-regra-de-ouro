@@ -636,3 +636,35 @@ Esta diretriz também se submete ao próprio contrato:
 - **Propósito:** tornar cada regra compreensível, aplicável, auditável e cumulativa, de modo que os degraus seguintes possam emergir sem apagar a base.
 
 A diretriz só poderá ser promovida de documentada a executada, validada ou operacional quando existirem registros e evidências correspondentes. A inclusão deste adendo não declara que os 168 registros já foram aplicados.
+
+
+---
+
+## 16. Autorreferência triúna da Regra de Ouro central — NOU-RGO-CORE
+
+A regra meta Princípio–Fundamento–Propósito não substitui a Regra de Ouro central. Ambas são distintas e precisam ser aplicadas uma à outra recursivamente.
+
+### Princípio (P)
+
+Acolher toda entrada relevante. Quando houver erro, falha, omissão ou perda, converter o achado em diagnóstico, ação corretiva, capacidade reutilizável e prevenção, sem apagar a proveniência nem reduzir a responsabilidade.
+
+### Fundamento (F)
+
+A genealogia preservada no backup NOU-RGO de 52 seções, os módulos M01–M10, o protocolo RGO-00–RGO-12, os invariantes C1/C2, a exigência de evidência, o diagnóstico causal, a implementação, o teste, a validação, a reaudit e o registro append-only.
+
+O acolhimento é mais amplo que o erro: sucesso, informação neutra, descoberta, relação, perspectiva e contexto também são entradas a assimilar. Isso não apaga o ciclo específico de correção de falhas; amplia o domínio de entrada preservando sua genealogia.
+
+### Propósito (Pu)
+
+Gerar aprendizagem reutilizável e evolução segura, mantendo identidade, contexto, continuidade, proveniência e prestação de contas. A regra deve produzir capacidades que possam ser reutilizadas por outros degraus e núcleos, sem alegar execução onde há somente documentação ou teste.
+
+### Aplicação recursiva
+
+- NOU-RGO-CORE é decomposta por P/F/Pu.
+- CCRO-TRIAD-APPLICATION-01 é decomposta por P/F/Pu e aplicada ao próprio NOU-RGO-CORE.
+- Cada regra RG recuperada recebe P/F/Pu, mecanismo, efeito, fonte e estado epistemológico.
+- Cada degrau da Escada recebe aplicação contextual das regras obrigatórias e avaliação explícita das demais.
+- Uma regra nova registrada abre reaplicação nos degraus existentes; a pendência não autoriza apagar o histórico nem declarar cobertura.
+- Uma regra sem formulação ou fundamento recuperado recebe `TRIAD_INCOMPLETE`, sem reconstrução por imaginação.
+
+**Estado:** fundamento documental registrado; aplicação ao primeiro degrau e ao lote de 12 alvos documentada em branches próprias; corpus completo de 168 RG ainda não decomposto; operação federada global não demonstrada.

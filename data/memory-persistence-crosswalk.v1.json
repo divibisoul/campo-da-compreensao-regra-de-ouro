@@ -193,7 +193,10 @@
     "ALL_127_RULE_INDEX_RECORDS_ARE_SUMMARY_ONLY_AND_MARKED_NAO_EXECUTADA",
     "TOCHA_V20_REPORTS_ZERO_EXECUTED_RULES",
     "18_CONCEPTUAL_FAMILIES_HAVE_CANDIDATE_RG_ASSOCIATIONS_NOT_CANONICAL_MAPPINGS",
-    "ORGAN_AND_RUNTIME_BINDING_FOR_ALL_18_FAMILIES_NOT_AUDITED"
+    "ORGAN_AND_RUNTIME_BINDING_FOR_ALL_18_FAMILIES_NOT_AUDITED",
+    "ALL_19_ORGANS_RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+    "ALL_19_ORGANS_CYCLE_EXECUTED_FALSE",
+    "ALL_19_ORGANS_FIVE_LAYERS_CONTENT_PENDING"
   ],
   "acceptance_requirements": [
     "stable_rule_identity_and_provenance",
@@ -216,7 +219,10 @@
     "all_18_conceptual_families_reconciled_against_canonical_rg_formulations",
     "every_rule_specified_beyond_one_line_summary",
     "every_rule_bound_to_existing_organs_and_runtime_owners_with_evidence",
-    "every_rule_application_tested_and_execution_state_recorded_without_fabricated_pass"
+    "every_rule_application_tested_and_execution_state_recorded_without_fabricated_pass",
+    "all_19_organs_semantically_reviewed_one_by_one_preserving_source_and_identity",
+    "five_layers_content_completed_and_validated_for_each_organ_before_installation_claim",
+    "organ_dependency_graph_verified_against_full_contracts_and_runtime_tests"
   ],
   "source_refs": [
     {
@@ -412,5 +418,14 @@
     "family_count": 18,
     "state": "CANDIDATE_ASSOCIATIONS_NOT_CANONICAL_RG",
     "notes": "All 18 prior conceptual families preserved; no new RG numbers allocated."
+  },
+  "organ_audit": {
+    "source_ref": "data/manifestations.v6.json",
+    "count": 19,
+    "state": "ALL_RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+    "cycle_executed_count": 0,
+    "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+    "details_ref": "data/ccro-rule-family-inventory.v1.json",
+    "note": "All 19 organs are documented but not yet semantically reviewed or executed; candidate mapping is not installation."
   }
 }

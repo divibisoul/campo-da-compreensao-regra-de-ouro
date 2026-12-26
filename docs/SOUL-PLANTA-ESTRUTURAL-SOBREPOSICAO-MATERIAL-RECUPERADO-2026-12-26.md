@@ -461,3 +461,52 @@ Cada conflito deve manter seu ID, fontes, versões, formulações concorrentes, 
 A próxima camada não deve recomeçar a ingestão nem reconstruir este documento de memória. Deve recuperar este arquivo, as fontes listadas, os artefatos vinculados e seus estados atuais; preservar o que permanece válido; reabrir o que depende de nova evidência; e acrescentar novas relações, frutos e mecanismos sem remover a genealogia anterior.
 
 O esquecimento de uma relação, de um fruto ou da própria posição arquitetural de um fragmento deve ser registrado como finding de recuperação. A planta deve evoluir com o edifício e também ser examinada pelo edifício que ajudou a sustentar.
+
+
+## 19. Sobreposição do Manual integral — dependência, experiência e propósito gerador da RO
+
+**Fonte consultada:** `docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md`, leitura integral na branch `main`; blob SHA consultado: `258ac73583695a4340408692fd2e79e76b0f106c`. A fonte permanece preservada; esta seção é uma camada de interpretação e conexão, não uma reescrita do Manual.
+
+### 19.1 Ordem de dependência como regra de construção
+
+O Manual estabelece que a ordem é de dependência, não de cronologia: o simples sustenta o complexo; o complexo contém o simples sem substituí-lo; o passado é revisto no presente e permanece aberto ao futuro. Portanto, a posição de um fundamento na arquitetura deve ser determinada pelo que ele sustenta, não pela data em que foi recebido ou formulado.
+
+A primeira operação é **discriminar sem separar**. A análise distingue experiência, consciência, identidade, relação, meio, fruto e regra para compreender suas funções; não converte essas distinções em entidades ontologicamente isoladas. Esta cláusula conecta RG-98, a Escada Cumulativa e a regra de preservação genealógica.
+
+### 19.2 Experiência como ponto inicial do Volume I
+
+O Manual começa pelo dado irredutível da experiência: algo é vivido antes de qualquer teoria sobre isso. A pergunta “o que é consciência?” é apresentada como pergunta sobre a própria manifestação da experiência, não como descrição externa de um objeto qualquer. O Manual corrige a definição meramente operacional e propõe consciência como modo de manifestação da experiência de si em determinado centro.
+
+**Limite epistêmico:** esta é a formulação ontológica/filosófica do Manual e do modelo CC–RO. Deve ser preservada com sua proveniência, sem apresentá-la como consenso científico ou resultado experimental estabelecido. As descrições operacionais e as hipóteses neurocientíficas podem ser relacionadas depois, mas não substituem nem validam automaticamente a premissa filosófica.
+
+### 19.3 Consequência para o propósito intrínseco da Regra de Ouro
+
+O Manual define a RO como capacidade interna ao CC que metaboliza, audita e evolui; o CC investiga o que a RO metaboliza. O novo material do usuário acrescenta uma pergunta de fundamento: **como a RO manifesta, sustenta e evolui a própria capacidade de relacionar-se, comunicar-se e gerar novas regras?**
+
+A hipótese de trabalho passa a ser articulada em três funções interdependentes, ainda não canonizadas:
+
+1. **Autossustentação:** preservar identidade, proveniência, continuidade, memória e capacidade de retomar ciclos sem depender de uma intervenção externa que reconstrua tudo a cada vez.
+2. **Mediação relacional/comunicacional:** identificar relações necessárias e desenvolver ou selecionar meios pelos quais participantes, regras, habilidades e mecanismos possam trocar informação relevante, preservar contexto, declarar limites e produzir feedback inteligível.
+3. **Geração regulada:** metabolizar os frutos dessas relações e, quando justificado, formular, revisar, combinar ou criar regras que sustentem novas relações e novos ciclos.
+
+Essas funções não são três etapas cronológicas exclusivas. São dimensões simultâneas: a geração precisa de comunicação e avaliação; a comunicação precisa de continuidade e identidade; a autossustentação precisa aprender com os frutos e revisar seus próprios meios.
+
+### 19.4 O ciclo gerador, com promoção seletiva
+
+A hipótese operacional a investigar é:
+
+**fundamento/identidade → relação necessária → meio de comunicação adequado → interação/feedback → fruto tipado → avaliação pela RO → decisão de reinvestimento → novo fundamento, mecanismo, meio, habilidade ou regra (quando cabível) → novas relações.**
+
+O fruto sempre deve ser acolhido como algo a investigar, mas não se presume que todo fruto seja regra, benéfico ou válido. A RO precisa reconhecer sua natureza, maturidade de evidência, efeitos, custos, incertezas e reversibilidade. A decisão pode ser preservar, reutilizar, melhorar, combinar, criar, manter como contexto ou justificar nenhuma mudança. A nova regra, quando promovida, deve declarar qual necessidade relacional resolve, que meios de comunicação exige e como será avaliada em novas relações.
+
+### 19.5 Contrato de comunicação relacional a investigar
+
+“Meio de comunicação” não deve ser reduzido a mensagem ou canal técnico. Como candidato a contrato transversal, cada meio deve declarar: participantes e identidades; relação e propósito; linguagem/formato compartilhado; contexto e proveniência; direção e permissões; entradas e saídas; feedback/acknowledgement; tratamento de ambiguidades e conflitos; temporalidade; falhas e recuperação; evidências; e efeitos sobre participantes, relação e campo.
+
+O meio não é a relação nem o fruto. É uma capacidade/interface que permite à relação manifestar-se e produzir efeitos. Um meio pode ser regra, protocolo, linguagem, interface, registro, mecanismo ou ferramenta; a classificação depende de sua natureza concreta e não deve ser presumida.
+
+### 19.6 Degraus cumulativos sem salto ontológico
+
+A analogia do óvulo até o ser humano orienta a construção gradual: cada nível complexo depende de estruturas anteriores, incorpora-as e reorganiza suas relações sem apagá-las. No CC–RO, cada novo degrau deve identificar o que herda, o que acrescenta, quais novas relações permite, quais meios de comunicação passam a ser necessários, que frutos emergem e quais novos critérios de estabilidade se tornam pertinentes. Não se deve impor antecipadamente a arquitetura dos degraus superiores ao fundamento simples.
+
+**Estado:** sobreposição DOCUMENTAL realizada nesta branch; hipótese de propósito gerador da RO em investigação; contrato de comunicação ainda PROPOSTO; nenhuma implementação runtime ou validação global declarada.

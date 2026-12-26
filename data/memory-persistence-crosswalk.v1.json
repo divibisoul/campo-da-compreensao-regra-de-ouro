@@ -189,7 +189,11 @@
     "N02_N04_STORE_DURABILITY_NOT_AUDITED",
     "N07_SIX_PEER_STAGING_NOT_EXECUTED",
     "FEDERATED_BACKUP_RESTORE_NOT_TESTED",
-    "CURRENT_CCRO_CROSSWALK_PR13_IS_DRAFT_AND_NOT_MERGED"
+    "CURRENT_CCRO_CROSSWALK_PR13_IS_DRAFT_AND_NOT_MERGED",
+    "ALL_127_RULE_INDEX_RECORDS_ARE_SUMMARY_ONLY_AND_MARKED_NAO_EXECUTADA",
+    "TOCHA_V20_REPORTS_ZERO_EXECUTED_RULES",
+    "18_CONCEPTUAL_FAMILIES_HAVE_CANDIDATE_RG_ASSOCIATIONS_NOT_CANONICAL_MAPPINGS",
+    "ORGAN_AND_RUNTIME_BINDING_FOR_ALL_18_FAMILIES_NOT_AUDITED"
   ],
   "acceptance_requirements": [
     "stable_rule_identity_and_provenance",
@@ -208,7 +212,11 @@
     "resume_from_state_and_provenance",
     "CI_ON_EXACT_INTEGRATED_HEAD",
     "authorized_simultaneous_peer_staging_and_end_to_end_tests",
-    "external_evidence_before_continuity_claim"
+    "external_evidence_before_continuity_claim",
+    "all_18_conceptual_families_reconciled_against_canonical_rg_formulations",
+    "every_rule_specified_beyond_one_line_summary",
+    "every_rule_bound_to_existing_organs_and_runtime_owners_with_evidence",
+    "every_rule_application_tested_and_execution_state_recorded_without_fabricated_pass"
   ],
   "source_refs": [
     {
@@ -340,6 +348,12 @@
       "ref": "fix/n07-trusted-continuity-scope-20261226",
       "path": "docs/CONTINUITY_SCOPE_SECURITY.md",
       "observation": "PR #178 enforces trusted deployment scope; multiuser remains blocked without authenticated principal."
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "ref": "feat/ccro-durable-memory-ledger-20261226",
+      "path": "data/ccro-rule-family-inventory.v1.json",
+      "observation": "18 conceptual families with candidate RG associations; not canonical equivalences or execution evidence."
     }
   ],
   "integration_stack": [
@@ -391,5 +405,12 @@
       ],
       "status": "CONTRACT_COMPATIBLE_BY_DESIGN_NOT_DEPLOYED"
     }
-  ]
+  ],
+  "rule_family_inventory": {
+    "path": "data/ccro-rule-family-inventory.v1.json",
+    "record_id": "CCRO-RULE-FAMILY-INVENTORY-001",
+    "family_count": 18,
+    "state": "CANDIDATE_ASSOCIATIONS_NOT_CANONICAL_RG",
+    "notes": "All 18 prior conceptual families preserved; no new RG numbers allocated."
+  }
 }

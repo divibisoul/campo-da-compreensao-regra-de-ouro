@@ -525,3 +525,10 @@ A integração deve preservar identidades e owners: CC–RO governa propósito, 
 A auditoria detalhada, findings F-001–F-010, matriz de responsabilidades, plano de início–meio–fim e testes CRO-01–CRO-20 estão em `docs/SOUL-CLAREIRA-SOULETR-AUDITORIA-FORENSE-SOBREPOSICAO-2026-12-26.md`.
 
 **Estado:** fontes de código localizadas e parcialmente inspecionadas; sobreposição documental registrada; nenhum teste, build Android, benchmark, deploy ou propagação global foi executado nesta passagem. O estado “pronto para piloto” dos materiais recebidos permanece NÃO VALIDADO até evidência reproduzível.
+
+
+### 20.1 Divergências quantitativas verificadas no snapshot Clareira
+
+A inspeção direcionada do runtime TypeScript localizado confirmou que o snapshot consultado cria 1 núcleo central, 3 nós primários e 5 secundários (9 nós no total), com 11 canais; o ciclo homeostático é 1.000 ms, Turbo dura 10 s e cooldown é 30 s. A temperatura é uma variável interna normalizada (0.1–1.0), não graus Celsius lidos de sensor. Isso diverge do material recebido (49 nós, ~150 canais, 100 ms, Turbo 30 s/cooldown 60 s e limite térmico em °C). A divergência permanece como finding de versão/proveniência; não autoriza substituir o código nem declarar que o material recebido é a mesma versão.
+
+A auditoria detalhada foi ampliada com esses dados e com os limites do AuditLog/PermissionManager em SARA. A seção 20 permanece camada documental aditiva; os testes, build Android, runtime e propagação continuam não executados.

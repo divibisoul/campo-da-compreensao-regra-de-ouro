@@ -14,6 +14,7 @@ NOU_RGO_CORE_RULE_ID = "NOU-RGO-CORE"
 RG77_RULE_ID = "RG-77"
 RG109_RULE_ID = "RG-109"
 RG110_RULE_ID = "RG-110"
+MEMORY_REINTEGRATION_RULE_ID = "CCRO-MEMORY-REINTEGRATION-01"
 TRIAD_FIELDS = ("principle", "foundation", "purpose")
 APPLICATION_FIELDS = (
     "rule_id", "principle", "foundation", "purpose", "mechanism",
@@ -144,14 +145,23 @@ def create_ladder(
         "epistemic_status": "RECEIVED_USER_MODEL_FORMULATION",
         "status": "DOCUMENTED",
     })
+    memory_rule_definition = _validate_rule_definition({
+        "rule_id": MEMORY_REINTEGRATION_RULE_ID,
+        "principle": "Esquecimento, omissão, perda ou não reconhecimento é uma manifestação a investigar, nunca prova automática de inexistência, irrelevância, cancelamento ou abandono de responsabilidade.",
+        "foundation": "Ausência de lembrança ou registro pode decorrer de falha de codificação, recuperação, contexto, fonte, sistema ou cobertura; ausência de evidência não prova inexistência nem ocorrência.",
+        "purpose": "Recuperar contexto, reintegrar o que foi omitido e preservar continuidade e responsabilidade sem apagar nem fabricar.",
+        "source_ref": "USER_RULE_2026-12-25_MEMORY_RESPONSIBLE_REINTEGRATION",
+        "epistemic_status": "NORMATIVE_PROJECT_RULE",
+        "status": "DOCUMENTED",
+    })
     ladder = {
         "schema_version": SCHEMA_VERSION,
         "ladder_id": "ESCADA-JACO-CCRO",
         "orientation": ORIENTATION,
         "progression_policy": "ASCEND_ONE_RUNG_AT_A_TIME",
         "revisit_policy": "APPEND_LAYER_WITHOUT_ERASURE_OR_DOWNWARD_PROGRESSION",
-        "mandatory_rule_ids": [TRIAD_RULE_ID, NOU_RGO_CORE_RULE_ID, RG77_RULE_ID, RG109_RULE_ID, RG110_RULE_ID],
-        "rule_definitions": [rule_definition, core_rule_definition, rg77_rule_definition, rg109_rule_definition, rg110_rule_definition],
+        "mandatory_rule_ids": [TRIAD_RULE_ID, NOU_RGO_CORE_RULE_ID, RG77_RULE_ID, RG109_RULE_ID, RG110_RULE_ID, MEMORY_REINTEGRATION_RULE_ID],
+        "rule_definitions": [rule_definition, core_rule_definition, rg77_rule_definition, rg109_rule_definition, rg110_rule_definition, memory_rule_definition],
         "known_rung_count": 1,
         "current_rung_id": first_rung_id,
         "rungs": [],

@@ -260,3 +260,11 @@ Pendências abertas:
 6. revisar a própria diretriz após as primeiras aplicações, preservando a versão atual.
 
 **Estado final:** FUNDAMENTO PROPOSTO E DOCUMENTADO NESTA BRANCH; CANONIZAÇÃO, IMPLEMENTAÇÃO, PROPAGAÇÃO E MANIFESTAÇÃO GLOBAL PENDENTES.
+
+## 15. Sobreposição estrutural do material fundador recuperado
+
+A planta `SOUL-STRUCTURAL-OVERLAY-RECOVERED-MATERIAL-001` foi acrescentada como camada federadora para os fragmentos recuperados fora de ordem. Ela não substitui este fundamento intrínseco: posiciona-o como viga de expansão da planta, ligado à fundação ontológica/epistemológica, à preservação cumulativa, à autoaplicação CTC, à unidade relacional 3×1 e ao contrato de fruto.
+
+A planta preserva a ordem de recebimento dos onze fragmentos e separa essa proveniência da ordem arquitetural de dependências. A regra de expansão aqui documentada fornece o critério para ampliar cada definição sem prolixidade vazia: acréscimos precisam esclarecer identidade, genealogia, propósito, mecanismo, relações, condições, consequências, evidência ou limites. A planta, por sua vez, fornece a localização estrutural dessas dimensões no SOUL.
+
+**Relação:** fundamento intrínseco ↔ planta estrutural. **Fruto esperado:** mapa de sustentação e dependências, ainda documental. **Estado:** vínculo documental; não implica integração canônica, runtime ou propagação federada.

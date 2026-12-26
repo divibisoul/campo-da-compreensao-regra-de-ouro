@@ -831,3 +831,45 @@ A natureza é triúna e simultânea: Brahmā–Sarasvatī (origem/conhecimento/e
 A virtude proposta é **Vigilância Fecunda**: perceber perdas sem suspeita permanente, preservar sem aprisionar, corrigir sem humilhar, proteger sem sufocar e transformar descoberta em capacidade compartilhável e verificável.
 
 O validador verifica registros fornecidos pelo executor; não modifica por si só todas as definições, não busca fontes e não prova integração externa. A CI e a implantação federada após esta alteração permanecem pendentes.
+
+
+---
+
+## 18. Aplicação triádica obrigatória por degrau — contrato do protótipo
+
+**Regra:** `CCRO-TRIAD-APPLICATION-01`  
+**Estado:** implementada no protótipo da Escada nesta branch; 101 testes do motor passaram no CI #51879174884; integração federada não demonstrada.
+
+### 18.1 Definição da regra
+
+Toda regra registrada precisa explicitar **Princípio, Fundamento e Propósito**. A aplicação a cada degrau acrescenta ainda mecanismo, efeito, fonte, estado epistemológico e estado de aplicação.
+
+- **Princípio:** o que a regra protege, orienta ou exige.
+- **Fundamento:** fonte, relação, premissa e evidência que sustentam e limitam o princípio.
+- **Propósito:** resultado pretendido, separado do resultado observado.
+- **Mecanismo:** como a regra atua naquele degrau.
+- **Efeito:** o que a aplicação produziu ou deixou pendente naquele degrau.
+
+### 18.2 Comportamento implementado
+
+- `create_ladder` cria somente o primeiro degrau conhecido e exige a aplicação triádica da regra meta.
+- `rule_definitions` mantém a definição da regra; `rule_applications` mantém aplicações contextuais por degrau.
+- `register_rule_definition` acrescenta uma regra à lista obrigatória de avaliação; não altera aplicações antigas.
+- A partir do registro de uma regra, cada degrau existente precisa receber uma aplicação ou uma avaliação explícita `NOT_APPLICABLE_WITH_REASON`, sempre com P/F/Pu completos.
+- `append_rung` só aceita o degrau imediatamente seguinte e exige avaliação de todas as regras registradas.
+- `enrich_rung` acrescenta nova camada à aplicação sem apagar as anteriores nem mover a fronteira da Escada.
+- `validate_ladder` identifica regra sem definição, aplicação sem triad, regra obrigatória não avaliada, duplicidade e quebra de genealogia.
+- `apply_ladder_step_cycle` exige `rung_pass.rule_applications`; a aplicação fica preservada em `cycle_record.rung_pass`, `rung_state_snapshot` e nos hashes do estado.
+
+### 18.3 Aplicação atual e limites
+
+- Primeiro degrau: `JACOB-0001 / Óvulo fecundado`, com P/F/Pu documentados.
+- Degraus posteriores: nenhum foi criado por esta alteração.
+- Regra meta registrada no protótipo: 1.
+- Corpus candidato de 168 RG: ainda não foi todo registrado no motor; RG-147 a RG-151 têm camada documental P/F/Pu no adendo do lote 001, mas isso não os registra automaticamente no protótipo.
+- Regras sem formulação ou fundamento recuperado não devem ser inventadas para satisfazer o schema; permanecem lacunas explícitas até recuperação.
+- O motor da Escada permanece um protótipo isolado, não uma capacidade federada operacional.
+
+### 18.4 Evidência e estado global
+
+CI #51879174884: 101 testes passaram. O mesmo workflow confirma que a fila global tem 364 alvos, somente RG-150 concluiu uma aplicação individual nesta tentativa, 363 permanecem pendentes, oito pré-requisitos canônicos estão bloqueando e o ciclo global permanece `cycle_executed=false`. O trace de RG-150 permanece `ATTEMPT_ONLY_NOT_COUNTED`. Teste verde não equivale a 150 ciclos semânticos completos.

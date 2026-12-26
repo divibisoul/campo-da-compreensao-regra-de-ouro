@@ -15,6 +15,9 @@ RG77_RULE_ID = "RG-77"
 RG109_RULE_ID = "RG-109"
 RG110_RULE_ID = "RG-110"
 MEMORY_REINTEGRATION_RULE_ID = "CCRO-MEMORY-REINTEGRATION-01"
+RG127_RULE_ID = "RG-127"
+RG128_RULE_ID = "RG-128"
+RG129_RULE_ID = "RG-129"
 TRIAD_FIELDS = ("principle", "foundation", "purpose")
 APPLICATION_FIELDS = (
     "rule_id", "principle", "foundation", "purpose", "mechanism",
@@ -154,14 +157,41 @@ def create_ladder(
         "epistemic_status": "NORMATIVE_PROJECT_RULE",
         "status": "DOCUMENTED",
     })
+    rg127_rule_definition = _validate_rule_definition({
+        "rule_id": RG127_RULE_ID,
+        "principle": "Bloqueio é sinal de transmutação: todo bloqueio gera finding, regra/rota alternativa e novo ciclo; não é destino terminal.",
+        "foundation": "BLOQUEADO descreve detecção momentânea; a transmutação exige diagnóstico, rota sustentada e novo ciclo, sem bypass de consentimento, segurança ou evidência.",
+        "purpose": "Converter bloqueios em capacidades corretivas e preventivas reutilizáveis, mantendo o alvo no horizonte.",
+        "source_ref": "correcao_usuario_2026-12-22; RG109_RECOVERY_ARTIFACT_CYC-9e18a382ef874b35ade72963255f7d91",
+        "epistemic_status": "RECEIVED_USER_RULE_WITH_RUNTIME_DERIVED_ARTIFACTS",
+        "status": "DOCUMENTED",
+    })
+    rg128_rule_definition = _validate_rule_definition({
+        "rule_id": RG128_RULE_ID,
+        "principle": "Toda regra nova derivada de erro ou bloqueio deve ser reaplicada a todos os elementos pertinentes do escopo global definido.",
+        "foundation": "Uma correção local pode alterar dependências; reaplicação exige manifesto, IDs únicos, resultados e evidências por alvo.",
+        "purpose": "Propagar a correção de forma integral e proporcional, sem confundir fila com execução.",
+        "source_ref": "correcao_usuario_2026-12-22; RG109_GLOBAL_REAPPLICATION_364",
+        "epistemic_status": "RECEIVED_USER_RULE_WITH_ENQUEUED_RUNTIME_ARTIFACT",
+        "status": "DOCUMENTED",
+    })
+    rg129_rule_definition = _validate_rule_definition({
+        "rule_id": RG129_RULE_ID,
+        "principle": "BLOQUEADO é estado transitório e deve avançar para rota alternativa, reaplicação ou espera por evidência.",
+        "foundation": "Ausência de fonte, critério, consentimento ou recibo exige espera explícita; não autoriza bypass nem PASS.",
+        "purpose": "Manter evolução possível sem congelar itens nem violar limites de segurança e evidência.",
+        "source_ref": "correcao_usuario_2026-12-22; RG109_RECOVERY_ARTIFACT_CYC-9e18a382ef874b35ade72963255f7d91",
+        "epistemic_status": "RECEIVED_USER_RULE_WITH_RUNTIME_DERIVED_ARTIFACTS",
+        "status": "DOCUMENTED",
+    })
     ladder = {
         "schema_version": SCHEMA_VERSION,
         "ladder_id": "ESCADA-JACO-CCRO",
         "orientation": ORIENTATION,
         "progression_policy": "ASCEND_ONE_RUNG_AT_A_TIME",
         "revisit_policy": "APPEND_LAYER_WITHOUT_ERASURE_OR_DOWNWARD_PROGRESSION",
-        "mandatory_rule_ids": [TRIAD_RULE_ID, NOU_RGO_CORE_RULE_ID, RG77_RULE_ID, RG109_RULE_ID, RG110_RULE_ID, MEMORY_REINTEGRATION_RULE_ID],
-        "rule_definitions": [rule_definition, core_rule_definition, rg77_rule_definition, rg109_rule_definition, rg110_rule_definition, memory_rule_definition],
+        "mandatory_rule_ids": [TRIAD_RULE_ID, NOU_RGO_CORE_RULE_ID, RG77_RULE_ID, RG109_RULE_ID, RG110_RULE_ID, MEMORY_REINTEGRATION_RULE_ID, RG127_RULE_ID, RG128_RULE_ID, RG129_RULE_ID],
+        "rule_definitions": [rule_definition, core_rule_definition, rg77_rule_definition, rg109_rule_definition, rg110_rule_definition, memory_rule_definition, rg127_rule_definition, rg128_rule_definition, rg129_rule_definition],
         "known_rung_count": 1,
         "current_rung_id": first_rung_id,
         "rungs": [],

@@ -331,3 +331,17 @@ Este arquivo é um registro de trabalho da branch candidata da PR #4. Não é co
 - **Estado:** documentada e aplicada aos lotes 001–003, ao primeiro degrau e ao processo de recuperação; recuperação integral ainda pendente.
 
 As três regras transversais — CCRO-TRIAD-APPLICATION-01, NOU-RGO-CORE e CCRO-MEMORY-REINTEGRATION-01 — são regras de governança fora do intervalo RG-168. Não somá-las aos 168 registros.
+
+
+## 9. Reconcilição de contagens e snapshots de runtime
+
+A inspeção do artifact `ccro-cycle-runtime-evidence` do CI #51880380877 confirma que o índice RG-168 desta branch não é o mesmo conjunto já carregado no runtime:
+
+- Tocha v2.1 declara 129 ativos, Manual Volume I declara 134, cálculo Tocha indica 135 (RG-00..RG-134), auditoria RG-109 encontrou 149 RG carregadas e este índice candidato contém 168 registros.
+- PR #10 possui horizonte de 364 alvos (149 regras + 19 alternativas); PR #4 possui horizonte candidato de 497 alvos (168 regras + 21 rotas alternativas).
+- Tocha v2.1 ainda referencia uma reaplicação anterior de 270 alvos.
+- Nenhum desses totais deve ser somado nem tratado como o mesmo snapshot. Estado: COUNT_RECONCILIATION_OPEN.
+
+O artefato RG-109 gerou 19 findings, 19 regras alternativas e 19 rotas alternativas persistidas, mas `cycle_executed=false`; a autoaplicação ocorreu nos registros de findings, não nos 364 alvos. O trace RG-150 posterior concluiu um alvo individual, mas o snapshot da fila RG-109 continua mostrando 364 pendentes. Abrir `STATE-RECONCILIATION-RG150-QUEUE-001` e criar sucessor da fila com 1 concluído/363 pendentes, sem alterar o snapshot original.
+
+Os oito pré-requisitos canônicos ainda não confiáveis são: critérios dos 3 portões; 9 fases SDTAN; 14 dimensões de auditoria; 8 estados; 6 classes; schemas ENR/MRO/RE; registro dos 30 modos; inventário de regras reconciliado. Sem isso, não declarar ciclo global concluído.

@@ -2,6 +2,7 @@ import unittest
 from copy import deepcopy
 
 from src.ccro_cycle.rung_ladder import (
+    NOU_RGO_CORE_RULE_ID,
     TRIAD_RULE_ID,
     append_rung,
     create_ladder,
@@ -29,18 +30,35 @@ def triad_application(*, rule_id=TRIAD_RULE_ID, application_status="DOCUMENTED_C
     }
 
 
+def core_rule_application(source_ref="TEST_NOU_RGO_SOURCE"):
+    return {
+        "rule_id": NOU_RGO_CORE_RULE_ID,
+        "principle": "Acolher entradas e transformar falhas em capacidade sem apagar proveniência.",
+        "foundation": "O ciclo NOU-RGO exige diagnóstico, ação, teste, validação, reaudit e registro cumulativo.",
+        "purpose": "Converter entradas em aprendizagem reutilizável e evolução segura.",
+        "mechanism": "Registrar entrada, causa, transformação, evidência e prevenção no degrau.",
+        "effect": "A origem é preservada e a transformação passa a sustentar novas capacidades.",
+        "source_ref": source_ref,
+        "epistemic_status": "TEST_FIXTURE_NORMATIVE",
+        "application_status": "DOCUMENTED_CONCEPTUAL_APPLICATION",
+    }
+
+
 class RungLadderTests(unittest.TestCase):
     def setUp(self):
         self.ladder = create_ladder(
             source_id="USER-MATERIAL-2026-12-25",
             source_text="A escada começa no óvulo fecundado; primeiro degrau simbólico.",
             provenance="USER_SUPPLIED_CURRENT_CONVERSATION",
-            first_rung_rule_applications=[triad_application(
-                principle="Preservar o zigoto como origem da trajetória, sem afirmar que o adulto é literalmente a mesma célula.",
-                foundation="O desenvolvimento humano envolve continuidade biológica com divisão, diferenciação e reorganização.",
-                purpose="Explicar como o indivíduo mantém continuidade enquanto sua organização se transforma.",
-                source_ref="USER_INSTRUCTION_2026-12-26_AND_ESCADA_SECTION_15",
-            )],
+            first_rung_rule_applications=[
+                triad_application(
+                    principle="Preservar o zigoto como origem da trajetória, sem afirmar que o adulto é literalmente a mesma célula.",
+                    foundation="O desenvolvimento humano envolve continuidade biológica com divisão, diferenciação e reorganização.",
+                    purpose="Explicar como o indivíduo mantém continuidade enquanto sua organização se transforma.",
+                    source_ref="USER_INSTRUCTION_2026-12-26_AND_ESCADA_SECTION_15",
+                ),
+                core_rule_application("USER_INSTRUCTION_2026-12-26_AND_NOU_RGO_CORE"),
+            ],
         )
 
     def test_starts_with_only_the_known_first_rung_and_its_triad(self):
@@ -61,12 +79,15 @@ class RungLadderTests(unittest.TestCase):
             source_id="SRC-02",
             content="Conteúdo recebido para o próximo degrau.",
             provenance="SOURCE",
-            rule_applications=[triad_application(
-                principle="O novo degrau deve declarar o que herda e o que transforma.",
-                foundation="Nenhum degrau futuro pode ser criado sem fonte ou descoberta efetiva.",
-                purpose="Impedir saltos e preservar a genealogia da progressão.",
-                source_ref="TEST_SOURCE_02",
-            )],
+            rule_applications=[
+                triad_application(
+                    principle="O novo degrau deve declarar o que herda e o que transforma.",
+                    foundation="Nenhum degrau futuro pode ser criado sem fonte ou descoberta efetiva.",
+                    purpose="Impedir saltos e preservar a genealogia da progressão.",
+                    source_ref="TEST_SOURCE_02",
+                ),
+                core_rule_application("TEST_SOURCE_02_NOU_RGO"),
+            ],
         )
         before = deepcopy(advanced["rungs"][0])
         revisited = enrich_rung(
@@ -75,12 +96,15 @@ class RungLadderTests(unittest.TestCase):
             content="Nova camada retrospectiva.",
             provenance="CURRENT_REVISIT",
             axis_additions={"depth": "Nova camada de profundidade."},
-            rule_applications=[triad_application(
-                principle="A revisitação acrescenta compreensão sem reduzir a fronteira alcançada.",
-                foundation="O histórico e as camadas anteriores são append-only.",
-                purpose="Aprofundar a origem sem apagar a progressão já alcançada.",
-                source_ref="TEST_REVISIT_01",
-            )],
+            rule_applications=[
+                triad_application(
+                    principle="A revisitação acrescenta compreensão sem reduzir a fronteira alcançada.",
+                    foundation="O histórico e as camadas anteriores são append-only.",
+                    purpose="Aprofundar a origem sem apagar a progressão já alcançada.",
+                    source_ref="TEST_REVISIT_01",
+                ),
+                core_rule_application("TEST_REVISIT_01_NOU_RGO"),
+            ],
         )
         self.assertEqual(revisited["rungs"][0]["layers"][0], before["layers"][0])
         self.assertEqual(len(revisited["rungs"][0]["layers"]), 2)
@@ -144,7 +168,7 @@ class RungLadderTests(unittest.TestCase):
         expanded = register_rule_definition(self.ladder, new_rule)
         self.assertEqual(len(self.ladder["rule_definitions"]), 1)
         self.assertEqual(len(expanded["rule_definitions"]), 2)
-        self.assertEqual(expanded["mandatory_rule_ids"], [TRIAD_RULE_ID, "RG-TEST-001"])
+        self.assertEqual(expanded["mandatory_rule_ids"], [TRIAD_RULE_ID, NOU_RGO_CORE_RULE_ID, "RG-TEST-001"])
         self.assertIn(
             "MANDATORY_RULE_NOT_APPLIED:JACOB-0001:RG-TEST-001",
             validate_ladder(expanded),

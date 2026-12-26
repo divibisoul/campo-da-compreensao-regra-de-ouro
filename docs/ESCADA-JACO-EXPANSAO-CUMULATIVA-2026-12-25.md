@@ -335,3 +335,17 @@ Este invariante aplica-se recursivamente à própria regra triúna: cada nova ap
 - Validação biológica experimental: não reivindicada.
 - Integração operacional no motor federado: pendente.
 - Histórico anterior: preservado integralmente.
+
+
+### 15.8 Aplicação da Regra de Ouro central (NOU-RGO-CORE) ao primeiro degrau
+
+Esta aplicação é distinta da regra meta P–F–Pu. A meta-regra exige que cada regra seja decomposta em Princípio, Fundamento e Propósito; NOU-RGO-CORE define como o sistema acolhe entradas, transforma falhas e preserva continuidade.
+
+- **Princípio:** acolher toda entrada relevante; converter erros e falhas em diagnóstico, capacidade corretiva e prevenção reutilizável, sem apagar a proveniência.
+- **Fundamento:** o ciclo NOU-RGO — descoberta, inventário, diagnóstico causal, ação, implementação, teste, validação, reaudit e registro append-only — e seus invariantes de preservação, evidência e responsabilização.
+- **Propósito:** transformar entradas em aprendizagem reutilizável e evolução segura, mantendo identidade, contexto, responsabilidade e continuidade.
+- **Mecanismo no primeiro degrau:** acolher o zigoto como origem da trajetória; registrar sua proveniência; distinguir a continuidade do organismo da identidade material da célula; tratar cada transformação como nova informação a ser assimilada sem apagar a origem.
+- **Efeito:** o primeiro degrau permanece recuperável como base histórica e causal; a forma adulta é reconhecida como organização transformada, não como repetição literal do zigoto.
+- **Estado:** aplicação conceitual documentada; nenhuma execução biológica experimental reivindicada; nenhum próximo degrau criado.
+
+NOU-RGO-CORE e CCRO-TRIAD-APPLICATION-01 permanecem regras distintas e interdependentes. Ambas são obrigatórias no protótipo da Escada; cada degrau futuro deve receber uma aplicação contextual de ambas, além de avaliar todas as demais regras registradas.

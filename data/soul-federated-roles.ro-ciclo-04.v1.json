@@ -1,0 +1,186 @@
+{
+  "schema_version": "1.0.0",
+  "record_id": "SOUL-FEDERATED-ROLE-MAP-RO-CICLO-04",
+  "created_at": "2026-12-24",
+  "source_cycle": "RO-CICLO-04",
+  "state": "PROPOSED_AUDITED_NOT_GLOBALLY_IMPLEMENTED",
+  "source_of_truth": "divibisoul/campo-da-compreensao-regra-de-ouro",
+  "repository_count": 10,
+  "active_nucleus_count": 7,
+  "active_nuclei": ["N01", "N02", "N03", "N04", "N05", "N06", "N07"],
+  "transversal_systems": ["SARA"],
+  "governance_repositories": ["CCRO"],
+  "inventory_only_repositories": ["JEV"],
+  "mesh_peer_set": ["N01", "N02", "N03", "N04", "N05", "N06", "N07"],
+  "invariants": {
+    "ccro_is_mesh_peer": false,
+    "sara_is_nucleus": false,
+    "sara_is_n08": false,
+    "jev_is_active_nucleus": false,
+    "jev_is_mesh_peer": false,
+    "jev_is_n08_or_n09": false,
+    "nucleus_count_includes_only_n01_to_n07": true,
+    "no_second_mesh": true,
+    "no_duplicate_sara": true,
+    "preserve_history_append_only": true,
+    "no_fake_execution": true,
+    "native_capability_ownership": true
+  },
+  "repositories": [
+    {
+      "id": "CCRO",
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "role": "GOVERNANCE_SEMANTIC_SOURCE_OF_TRUTH",
+      "active_nucleus": false,
+      "mesh_peer": false,
+      "owns": [
+        "canonical_cc_ro_definitions",
+        "rule_genealogy_and_tocha",
+        "source_provenance_and_conflicts",
+        "3d_temporal_graph_contract",
+        "nine_perspective_contract",
+        "four_noncommutative_operations_contract",
+        "integrated_1_30_1_mode_registry",
+        "coverage_analysis",
+        "global_horizon_and_reapplication_contract"
+      ],
+      "consumes": ["local_nucleus_evidence", "sara_regeneration_traces", "n07_federation_results"],
+      "must_not_own": ["native_mesh_runtime", "native_ai_provider_runtime", "duplicate_sara_runtime"]
+    },
+    {
+      "id": "N01",
+      "repository": "divibisoul/aeternum-core-29",
+      "role": "NODE_IDENTITY_TRANSPORT_DISCOVERY_AND_LOCAL_CONTINUITY",
+      "active_nucleus": true,
+      "mesh_peer": true,
+      "owns": ["node_identity", "mesh_transport", "discovery", "local_hortacore_events", "native_host_bridges"],
+      "ccro_adapter": ["envelope_provenance", "event_correlation", "local_state_and_transport_evidence"],
+      "known_limit": "HortaCore is in-process memory; durable persistence requires a separately verified backend."
+    },
+    {
+      "id": "N02",
+      "repository": "divibisoul/Eternium-",
+      "role": "AI_PROVIDERS_AND_SPECIALIST_AGENT_EXECUTION",
+      "active_nucleus": true,
+      "mesh_peer": true,
+      "owns": ["ai_provider_bridges", "specialist_agents", "capability_catalog", "agent_execution"],
+      "ccro_adapter": ["claim_provenance", "capability_state", "agent_execution_evidence", "delegation_trace"],
+      "known_limit": "Historical N02 catalog records 29 entries; 8 executable paths and 21 preserved without executor evidence."
+    },
+    {
+      "id": "N03",
+      "repository": "divibisoul/nexus-aeternum-fusion",
+      "role": "AUDIO_SPEECH_AND_MULTIMODAL_PERCEPTION",
+      "active_nucleus": true,
+      "mesh_peer": true,
+      "owns": ["audio_ingestion", "speech_to_text", "text_to_speech", "audio_translation", "speaker_and_emotion_analysis", "perception_adapters"],
+      "ccro_adapter": ["artifact_provenance", "mime_and_transform_lineage", "perception_claim_state", "correlated_result"]
+    },
+    {
+      "id": "N04",
+      "repository": "divibisoul/nextjs-ai-chatbots",
+      "role": "TOOLS_DOCUMENTS_BROWSER_UI_AND_WORKFLOW_COMPOSITION",
+      "active_nucleus": true,
+      "mesh_peer": true,
+      "owns": ["tool_registry", "document_operations", "browser_use", "gemini_skills", "workflow_composition", "collaboration_sessions", "ccro_visualization_projection"],
+      "ccro_adapter": ["tool_permission_envelope", "artifact_provenance", "workflow_execution_trace", "visualization_of_canonical_state"],
+      "known_limit": "UI and diagrams are projections, not canonical evidence of runtime execution."
+    },
+    {
+      "id": "N05",
+      "repository": "divibisoul/nextjs-ai-chatbot",
+      "role": "INFERENCE_CONVERSATION_AND_RETRIEVAL",
+      "active_nucleus": true,
+      "mesh_peer": true,
+      "owns": ["inference_runtime", "conversation_runtime", "retrieval_rag", "embeddings", "gemini_search_and_url_context", "execution_gateway"],
+      "ccro_adapter": ["prompt_and_context_provenance", "retrieval_source_refs", "epistemic_claim_state", "execution_guard"]
+    },
+    {
+      "id": "N06",
+      "repository": "divibisoul/nextjs-ai-chatbot-2000",
+      "role": "COGNITION_LEARNING_AND_REASONING_RUNTIME",
+      "active_nucleus": true,
+      "mesh_peer": true,
+      "owns": ["cognitive_processor", "learning_affinity", "execution_policy", "metagpt_bridge", "letta_bridge", "superagi_bridge"],
+      "ccro_adapter": ["reasoning_trace", "uncertainty_and_limit_state", "capability_execution_policy", "learning_provenance"]
+    },
+    {
+      "id": "N07",
+      "repository": "divibisoul/Orquestrador-",
+      "role": "FEDERATION_CONTROL_PLANE_AND_CAPABILITY_ROUTING",
+      "active_nucleus": true,
+      "mesh_peer": true,
+      "owns": ["native_ownership_registry", "mesh_discovery", "authorization", "routing", "delegation", "correlation", "retry_timeout", "compute_and_supergpu_coordination"],
+      "ccro_adapter": ["task_envelope_routing", "capability_owner_resolution", "federated_evidence_return", "global_cycle_coordination"],
+      "known_conflict": "A projected branch includes JEV in component authorities; JEV must remain inventory/external adapter only unless explicitly reauthorized."
+    },
+    {
+      "id": "SARA",
+      "repository": "divibisoul/SARA",
+      "role": "TRANSVERSAL_REGENERATIVE_GOVERNANCE_AND_TRACE_EXECUTION",
+      "active_nucleus": false,
+      "mesh_peer": false,
+      "owns": ["ARA", "ETR", "ITR", "regenerative_loop", "ethical_filtering", "identity", "rollback", "regenerative_memory", "temporal_vector_db", "decision_trace", "provenance", "governance"],
+      "ccro_adapter": ["regenerative_cycle_execution", "failure_transmutation_trace", "rollback_checkpoint", "persisted_evidence", "governance_result"],
+      "known_limit": "RegenerativeMemory and TemporalVectorDB persistence are configurable; DecisionTrace is in-memory with optional external publication."
+    },
+    {
+      "id": "JEV",
+      "repository": "divibisoul/jev-api",
+      "role": "EXTERNAL_TYPED_DECISION_SERVICE_INVENTORY_ONLY",
+      "active_nucleus": false,
+      "mesh_peer": false,
+      "owns": ["typed_choice_score_noul_decisions_as_external_service"],
+      "ccro_adapter": ["external_decision_request", "typed_response_provenance", "confidence_and_human_review_signal"],
+      "must_not_own": ["mesh_peer_identity", "nucleus_authority", "ccro_rule_corpus"],
+      "known_limit": "Rejected as a ninth nucleus; keep its repository in the ten-repository inventory without promoting it to the active federation."
+    }
+  ],
+  "implementation_layers": [
+    {
+      "layer": 0,
+      "name": "constitutional_semantics",
+      "owner": "CCRO",
+      "consumers": ["N01", "N02", "N03", "N04", "N05", "N06", "N07", "SARA"]
+    },
+    {
+      "layer": 1,
+      "name": "canonical_state_provenance_and_3d_temporal_model",
+      "owner": "CCRO",
+      "runtime_support": ["SARA", "N01", "N07"]
+    },
+    {
+      "layer": 2,
+      "name": "regenerative_cycle_execution",
+      "owner": "SARA",
+      "policy_source": "CCRO",
+      "federation_coordinator": "N07"
+    },
+    {
+      "layer": 3,
+      "name": "native_specialist_capability_adapters",
+      "owners": ["N01", "N02", "N03", "N04", "N05", "N06", "N07"]
+    },
+    {
+      "layer": 4,
+      "name": "interface_observability_and_audit_projection",
+      "primary_owner": "N04",
+      "federation_state_owner": "N07",
+      "semantic_state_owner": "CCRO"
+    }
+  ],
+  "promotion_requirements": [
+    "canonical_semantic_reconciliation",
+    "versioned_shared_envelope_schema",
+    "four_noncommutative_operations_tested_independently",
+    "nine_perspective_propagation_evidence",
+    "integrated_30_mode_registry_with_semantic_statuses",
+    "native_adapters_connected_to_real_runtimes",
+    "sara_persistence_and_recovery_verified",
+    "mesh_hmac_health_and_real_process_e2e_verified",
+    "jev_excluded_from_active_nucleus_and_peer_set",
+    "global_semantic_cycles_evidenced_per_target"
+  ],
+  "cycle_executed": false,
+  "global_installation_verified": false
+}

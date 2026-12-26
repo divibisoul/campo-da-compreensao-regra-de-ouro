@@ -17,8 +17,6 @@
     "rules_index_sha": "b9a93ee4bd970ed80a54c97ddf6ee833555fc387",
     "computed_rule_count": 127,
     "all_indexed_rules_cycle_executed": false,
-    "all_indexed_rules_status": "NAO_EXECUTADA",
-    "all_indexed_rules_specification_state": "RESUMO_DE_UMA_LINHA",
     "tocha_ref": "audit/rg159-170-soul-360-2026-12-22:data/tocha.v20.json",
     "tocha_sha": "f59d61b1641ad8a02cc0ad7d4a34f4b422a019bd",
     "tocha_current_rule_records": 168,
@@ -38,7 +36,22 @@
       "RG-138"
     ],
     "tocha_cycle_executed_rule_count": 0,
-    "reconciliation_state": "BLOCKED_COUNT_AND_PROVENANCE_CONFLICT"
+    "reconciliation_state": "BLOCKED_COUNT_AND_PROVENANCE_CONFLICT",
+    "rule_state_counts": {
+      "NAO_EXECUTADA": 121,
+      "BLOQUEADO_FORMULACAO_INTEGRAL_AUSENTE": 6
+    },
+    "unexecuted_rule_count": 127,
+    "blocked_rule_ids": [
+      "RG-31",
+      "RG-32",
+      "RG-99",
+      "RG-100",
+      "RG-101",
+      "RG-102"
+    ],
+    "one_line_summary_rule_count": 121,
+    "note": "All 127 indexed rules have cycle_executed=false. 121 are NAO_EXECUTADA with one-line summaries; six are BLOQUEADO because their full canonical formulation is absent."
   },
   "families": [
     {

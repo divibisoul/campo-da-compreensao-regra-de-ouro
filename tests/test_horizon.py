@@ -10,6 +10,38 @@ from ccro_cycle.horizon import (
 )
 
 
+def complete_triadic_operation(claim_id="RG-147"):
+    return {
+        "trimurti_modes": ["Brahma", "Vishnu", "Shiva"],
+        "simultaneous": True,
+        "temporal_simultaneous": True,
+        "spatial_simultaneous": True,
+        "temporal_review": {
+            "past": {"status": "REVIEWED", "finding": "Origem e proveniência conferidas.", "review_kind": "PROVENANCE_REVIEW"},
+            "present": {"status": "REVIEWED", "finding": "Estado atual e evidências conferidos.", "review_kind": "CURRENT_STATE_REVIEW"},
+            "future": {"status": "REVIEWED", "finding": "Projeções e riscos identificados como projeções.", "review_kind": "PROJECTION_REVIEW"},
+        },
+        "process_arc_review": {
+            "beginning": {"status": "REVIEWED", "finding": "Abertura e escopo examinados."},
+            "middle": {"status": "REVIEWED", "finding": "Investigação e digestão examinadas."},
+            "end": {"status": "REVIEWED", "finding": "Auditoria, registro e retorno examinados."},
+        },
+        "spatial_review": {
+            "height_and_maturity": {"status": "REVIEWED", "finding": "Nível e maturidade examinados sem hierarquia automática.", "measurement_mode": "QUALITATIVE"},
+            "length_and_reach": {"status": "REVIEWED", "finding": "Extensão e relações examinadas.", "measurement_mode": "QUALITATIVE"},
+            "depth_and_analysis": {"status": "REVIEWED", "finding": "Camadas e dependências examinadas.", "measurement_mode": "QUALITATIVE"},
+        },
+        "state_framing": {
+            "claim_id": claim_id, "selected_state": "PROJETADO",
+            "is_framing_choice": True, "reality_is_separate": True,
+        },
+        "error_transmutation": {
+            "error_present": False, "status": "NOT_APPLICABLE",
+            "rationale": "Nenhum erro foi identificado nesta operação; zero achados não é fabricado.",
+        },
+    }
+
+
 class IntegratedHorizonTests(unittest.TestCase):
     def test_queue_creates_one_record_per_target_in_one_shared_horizon(self):
         cycle = {"cycle_id": "CYC-CANARY", "global_reapplication_id": "REAPPLY-CANARY"}
@@ -24,6 +56,25 @@ class IntegratedHorizonTests(unittest.TestCase):
         self.assertEqual({x["horizon_id"] for x in queue["items"]}, {"HORIZON-001"})
         self.assertTrue(all(x["cc"]["required"] and x["ro"]["required"] for x in queue["items"]))
         self.assertTrue(all(x["cycle_executed"] is False for x in queue["items"]))
+        self.assertTrue(all(x["horizon_update"]["triadic_operation"]["status"] == "PENDING_T1_T2_T3_AND_1_3_3_REVIEW" for x in queue["items"]))
+
+    def test_every_target_receives_pending_rg109_and_rg110_bindings(self):
+        cycle = {"cycle_id": "CYC-GLOBAL", "global_reapplication_id": "REAPPLY-GLOBAL"}
+        reapp = {"reapplication_id": "REAPPLY-GLOBAL", "targets": [
+            {"target_id": "CC", "target_type": "core"},
+            {"target_id": "RO", "target_type": "core"},
+            {"target_id": "TRIDEVI", "target_type": "manifestation"},
+        ]}
+        queue = build_horizon_queue(cycle, reapp, "HORIZON-GLOBAL")
+        for item in queue["items"]:
+            bindings = item["rule_bindings"]
+            self.assertEqual(set(bindings), {"RG-109", "RG-110"})
+            self.assertTrue(bindings["RG-109"]["required"])
+            self.assertTrue(bindings["RG-110"]["required"])
+            self.assertFalse(bindings["RG-109"]["cycle_executed"])
+            self.assertFalse(bindings["RG-110"]["cycle_executed"])
+            self.assertEqual(bindings["RG-109"]["source_id"], bindings["RG-110"]["source_id"])
+        self.assertFalse(queue["cycle_executed"])
 
     def test_queue_refuses_cycle_and_reapplication_mismatch(self):
         with self.assertRaises(ValueError):
@@ -60,6 +111,7 @@ class IntegratedHorizonTests(unittest.TestCase):
             ref = [{"path": "cycle.txt", "sha256": digest}]
             item = {"target_id": "RG-147", "horizon_id": "H1"}
             horizon_update = {
+                "triadic_operation": complete_triadic_operation("RG-147"),
                 "prior_horizon_preserved": True,
                 "what_remains": "Identidade e proveniência preservadas.",
                 "what_changes": "A aplicação deixa de ser local e passa a ser integral.",
@@ -68,9 +120,9 @@ class IntegratedHorizonTests(unittest.TestCase):
                 "related_targets_reviewed": ["RG-147", "CC", "RO"],
                 "time_review": {"past": "REVIEWED", "present": "REVIEWED", "future": "REVIEWED"},
                 "releveling_3d": {
-                    "breadth": "REVIEWED",
-                    "height_and_responsibility": "REVIEWED",
-                    "depth_of_understanding": "REVIEWED",
+                    "length_and_reach": "REVIEWED",
+                    "height_and_maturity": "REVIEWED",
+                    "depth_and_analysis": "REVIEWED",
                 },
             }
             result = validate_target_completion(
@@ -142,13 +194,14 @@ class IntegratedHorizonTests(unittest.TestCase):
                     "reciprocal_return": {"required": True, "status": "PENDING"},
                     "time_review": {"past": "PENDING", "present": "PENDING", "future": "PENDING"},
                     "releveling_3d": {
-                        "breadth": "PENDING",
-                        "height_and_responsibility": "PENDING",
-                        "depth_of_understanding": "PENDING",
+                        "length_and_reach": "PENDING",
+                        "height_and_maturity": "PENDING",
+                        "depth_and_analysis": "PENDING",
                     },
                     "evidence_refs": ref,
                 }
                 update = {
+                    "triadic_operation": complete_triadic_operation(target_id),
                     "prior_horizon_preserved": True,
                     "what_remains": "Mantido.",
                     "what_changes": "Reinterpretado.",
@@ -157,9 +210,9 @@ class IntegratedHorizonTests(unittest.TestCase):
                     "related_targets_reviewed": [target_id],
                     "time_review": {"past": "REVIEWED", "present": "REVIEWED", "future": "REVIEWED"},
                     "releveling_3d": {
-                        "breadth": "REVIEWED",
-                        "height_and_responsibility": "REVIEWED",
-                        "depth_of_understanding": "REVIEWED",
+                        "length_and_reach": "REVIEWED",
+                        "height_and_maturity": "REVIEWED",
+                        "depth_and_analysis": "REVIEWED",
                     },
                 }
                 result = validate_target_completion(item, item["cc"], item["ro"], update, ref, evidence)

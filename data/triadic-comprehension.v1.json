@@ -1,0 +1,658 @@
+{
+  "schema_version": "1.0.0",
+  "id": "CCRO-TRIADIC-1-3-3-v1",
+  "version": "5.0",
+  "parent_contract": "CCRO-1-30-1-RG175-177",
+  "source_id": "SOURCE-USER-CCRO-TRIMURTI-V5-2026-12-22",
+  "specification_state": "PROJETADO",
+  "conversation_incorporation_state": "REAL",
+  "branch_persistence_state": "PENDING_READBACK_AND_CI",
+  "operational_effectiveness": "NAO_DEMONSTRADA",
+  "cycle_executed": false,
+  "foundation": {
+    "internal_model_premise": "Shiva é o Todo; CC e RO são habilidades Dele; a Trimurti é a estrutura triádica da manifestação na qual ambas participam.",
+    "epistemic_boundary": "Premissa interna do modelo; não apresentada como fato científico ou consenso universal das tradições hindus.",
+    "unity": "CC e RO são lados analíticos da mesma esfera e operam como unidade não fragmentada.",
+    "simultaneous_one_and_three": true,
+    "non_sequential_modes": [
+      "Brahma",
+      "Vishnu",
+      "Shiva"
+    ]
+  },
+  "trimurti": {
+    "simultaneous": true,
+    "modes": [
+      {
+        "name": "Brahma",
+        "function": "Criação (sṛṣṭi)",
+        "cc_operation": "Iniciar: discriminar, decompor e dar forma ao material.",
+        "ro_operation": "Iniciar o metabolismo: ingestão, digestão e triagem."
+      },
+      {
+        "name": "Vishnu",
+        "function": "Preservação (sthiti)",
+        "cc_operation": "Sustentar contexto, proveniência, relações e continuidade.",
+        "ro_operation": "Sustentar ENR/MRO/RE, quarentena, evidência e reensaiabilidade."
+      },
+      {
+        "name": "Shiva",
+        "function": "Dissolução-renovação (laya)",
+        "cc_operation": "Transfigurar o que não serve, preservando a genealogia do que foi dissolvido.",
+        "ro_operation": "Converter erro processado em aprendizado, regra/capacidade e brilho verificável."
+      }
+    ],
+    "invariant": "Cada operação do Campo e da RO contém os três modos simultaneamente; eles não são três etapas sucessivas."
+  },
+  "geometry": {
+    "axes": [
+      {
+        "id": "height_and_maturity",
+        "label": "Altura",
+        "meaning": "Níveis, maturidade, abrangência e organização.",
+        "non_inference": "Altura maior não implica qualidade ou verdade maior.",
+        "measurement_modes": [
+          "QUALITATIVE",
+          "ORDINAL",
+          "METRIC"
+        ],
+        "metric_requires": [
+          "instrument",
+          "unit",
+          "method"
+        ]
+      },
+      {
+        "id": "length_and_reach",
+        "label": "Comprimento",
+        "meaning": "Extensão, alcance, relações, continuidade e percurso.",
+        "non_inference": "Mais relações não implicam melhor compreensão.",
+        "measurement_modes": [
+          "QUALITATIVE",
+          "ORDINAL",
+          "METRIC"
+        ],
+        "metric_requires": [
+          "instrument",
+          "unit",
+          "method"
+        ]
+      },
+      {
+        "id": "depth_and_analysis",
+        "label": "Profundidade",
+        "meaning": "Camadas, dependências, fundamentos, causas e mecanismos.",
+        "non_inference": "Maior profundidade explicativa não prova correção.",
+        "measurement_modes": [
+          "QUALITATIVE",
+          "ORDINAL",
+          "METRIC"
+        ],
+        "metric_requires": [
+          "instrument",
+          "unit",
+          "method"
+        ]
+      }
+    ],
+    "measurement": "Qualitativa ou ordinal por padrão; valores métricos exigem instrumento e unidade definidos.",
+    "simultaneous_axes": true
+  },
+  "temporal_axes": [
+    {
+      "id": "past",
+      "label": "Passado",
+      "meaning": "Origem, genealogia, versões, proveniência e evidências históricas.",
+      "guardrail": "Não reconstruir conteúdo ausente como se a fonte tivesse sido recuperada.",
+      "required_review_kind": "PROVENANCE_REVIEW"
+    },
+    {
+      "id": "present",
+      "label": "Presente",
+      "meaning": "Estado atual, comportamento, relações, implementação e evidências observáveis.",
+      "guardrail": "Não confundir especificação, persistência, teste de software e execução semântica.",
+      "required_review_kind": "CURRENT_STATE_REVIEW"
+    },
+    {
+      "id": "future",
+      "label": "Futuro",
+      "meaning": "Consequências, riscos, projeções, cenários e possibilidades de evolução.",
+      "guardrail": "Toda projeção permanece identificada como projeção, não como fato.",
+      "required_review_kind": "PROJECTION_REVIEW"
+    }
+  ],
+  "operation_cycle_8": [
+    {
+      "step": 1,
+      "name": "Fenômeno",
+      "brahma": "Dá forma ao que se investiga.",
+      "vishnu": "Preserva o contexto.",
+      "shiva": "Distingue e dissolve o que não pertence ao fenômeno."
+    },
+    {
+      "step": 2,
+      "name": "Decomposição",
+      "brahma": "Decompõe o material.",
+      "vishnu": "Preserva relações entre partes.",
+      "shiva": "Dissolve confusões e agrupamentos falsos."
+    },
+    {
+      "step": 3,
+      "name": "Investigação simultânea",
+      "brahma": "Abre as plantas de investigação.",
+      "vishnu": "Sustenta interfaces e proveniência.",
+      "shiva": "Transfigura contradições em questões examináveis."
+    },
+    {
+      "step": 4,
+      "name": "Relacionamento",
+      "brahma": "Propõe conexões.",
+      "vishnu": "Preserva o mapa relacional.",
+      "shiva": "Remove conexões falsas ou abusivas."
+    },
+    {
+      "step": 5,
+      "name": "Digestão",
+      "brahma": "Decompõe em unidades tratáveis.",
+      "vishnu": "Preserva contexto e dependências.",
+      "shiva": "Transforma fragmentos válidos em nutrientes."
+    },
+    {
+      "step": 6,
+      "name": "Síntese",
+      "brahma": "Dá forma à compreensão.",
+      "vishnu": "Sustenta diferenças e incertezas.",
+      "shiva": "Dissolve sínteses falsas ou prematuras."
+    },
+    {
+      "step": 7,
+      "name": "Manifestação",
+      "brahma": "Aplica a compreensão.",
+      "vishnu": "Preserva proveniência e estado anterior.",
+      "shiva": "Transfigura o resultado em capacidade revisável."
+    },
+    {
+      "step": 8,
+      "name": "Auditoria",
+      "brahma": "Cria critérios e alternativas.",
+      "vishnu": "Preserva histórico e evidências.",
+      "shiva": "Converte achados confirmados em aprendizado e nova capacidade."
+    }
+  ],
+  "claim_states": [
+    {
+      "name": "REAL",
+      "axis": "epistemic",
+      "brahma": "Formula a afirmação observada.",
+      "vishnu": "Preserva evidência direta.",
+      "shiva": "Revisa a classificação se nova evidência contradiz."
+    },
+    {
+      "name": "PROJETADO",
+      "axis": "epistemic",
+      "brahma": "Formula proposta.",
+      "vishnu": "Preserva origem e premissas.",
+      "shiva": "Pode ser reclassificado como REAL após validação."
+    },
+    {
+      "name": "HIPÓTESE",
+      "axis": "epistemic",
+      "brahma": "Formula hipótese.",
+      "vishnu": "Preserva condições e incerteza.",
+      "shiva": "Pode tornar-se REAL ou NEGADO conforme evidência."
+    },
+    {
+      "name": "BLOQUEADO",
+      "axis": "operational",
+      "brahma": "Registra o enquadramento do impedimento.",
+      "vishnu": "Preserva evidências e contexto.",
+      "shiva": "Reabre como INDETERMINADO ou outro estado adequado quando o impedimento muda.",
+      "blocking_subject_required": true
+    },
+    {
+      "name": "NÃO MENSURÁVEL",
+      "axis": "epistemic",
+      "brahma": "Distingue o que não tem medida disponível.",
+      "vishnu": "Preserva a limitação instrumental.",
+      "shiva": "Pode ser reavaliado quando existir instrumento válido."
+    },
+    {
+      "name": "INDETERMINADO",
+      "axis": "epistemic",
+      "brahma": "Suspende conclusão.",
+      "vishnu": "Preserva insuficiência de informação.",
+      "shiva": "Reclassifica quando novas evidências forem suficientes."
+    },
+    {
+      "name": "NÃO DEMONSTRADO",
+      "axis": "epistemic",
+      "brahma": "Distingue ausência de demonstração.",
+      "vishnu": "Preserva a ausência de prova.",
+      "shiva": "Pode tornar-se demonstrado quando houver prova adequada."
+    },
+    {
+      "name": "NEGADO",
+      "axis": "decisional",
+      "brahma": "Registra decisão explícita de não realizar.",
+      "vishnu": "Preserva a decisão e sua justificativa.",
+      "shiva": "Permite reabertura diante de nova evidência ou novo consentimento."
+    }
+  ],
+  "state_framing_contract": {
+    "contract": "T2",
+    "invariant": "O estado é uma escolha de enquadramento aplicada a uma claim; não é a realidade externa nem altera a realidade por nomeação.",
+    "required_fields": [
+      "claim_id",
+      "selected_state",
+      "is_framing_choice",
+      "reality_is_separate"
+    ],
+    "blocked_requires": "blocking_subject",
+    "distinction": "BLOQUEADO não equivale a NEGADO."
+  },
+  "audit_dimensions": [
+    {
+      "index": 1,
+      "dimension": "Identidade",
+      "brahma": "Cria definição",
+      "vishnu": "Preserva identidade",
+      "shiva": "Dissolve identidade falsa"
+    },
+    {
+      "index": 2,
+      "dimension": "Semântica",
+      "brahma": "Cria significado",
+      "vishnu": "Preserva contexto",
+      "shiva": "Dissolve ambiguidade"
+    },
+    {
+      "index": 3,
+      "dimension": "Proveniência",
+      "brahma": "Cria registro",
+      "vishnu": "Preserva origem",
+      "shiva": "Dissolve origem falsa"
+    },
+    {
+      "index": 4,
+      "dimension": "Contexto",
+      "brahma": "Cria enquadramento",
+      "vishnu": "Preserva validade",
+      "shiva": "Dissolve contexto inválido"
+    },
+    {
+      "index": 5,
+      "dimension": "Estrutura",
+      "brahma": "Cria organização",
+      "vishnu": "Preserva relações",
+      "shiva": "Dissolve estrutura falsa"
+    },
+    {
+      "index": 6,
+      "dimension": "Função",
+      "brahma": "Cria mecanismo",
+      "vishnu": "Preserva função",
+      "shiva": "Dissolve função aparente"
+    },
+    {
+      "index": 7,
+      "dimension": "Interfaces",
+      "brahma": "Cria conexões",
+      "vishnu": "Preserva interfaces",
+      "shiva": "Dissolve conexão indevida"
+    },
+    {
+      "index": 8,
+      "dimension": "Causalidade",
+      "brahma": "Cria hipótese",
+      "vishnu": "Preserva evidência",
+      "shiva": "Dissolve causalidade falsa"
+    },
+    {
+      "index": 9,
+      "dimension": "Tempo/escala",
+      "brahma": "Cria ordem",
+      "vishnu": "Preserva escala",
+      "shiva": "Dissolve linearidade falsa"
+    },
+    {
+      "index": 10,
+      "dimension": "Evidência",
+      "brahma": "Cria critério",
+      "vishnu": "Preserva dado",
+      "shiva": "Dissolve evidência fabricada"
+    },
+    {
+      "index": 11,
+      "dimension": "Incerteza",
+      "brahma": "Cria distinção",
+      "vishnu": "Preserva incerteza",
+      "shiva": "Dissolve certeza falsa"
+    },
+    {
+      "index": 12,
+      "dimension": "Consequências",
+      "brahma": "Cria projeção",
+      "vishnu": "Preserva efeito",
+      "shiva": "Dissolve consequência não verificada"
+    },
+    {
+      "index": 13,
+      "dimension": "Ética",
+      "brahma": "Cria critério",
+      "vishnu": "Preserva limite",
+      "shiva": "Dissolve abuso disfarçado"
+    },
+    {
+      "index": 14,
+      "dimension": "Metacompreensão",
+      "brahma": "Cria autoauditoria",
+      "vishnu": "Preserva histórico",
+      "shiva": "Dissolve autoengano"
+    }
+  ],
+  "sdtan_9": [
+    {
+      "phase_index": 1,
+      "phase": "Ingestão",
+      "brahma": "Cria entrada",
+      "vishnu": "Preserva origem",
+      "shiva": "Dissolve o que não é material"
+    },
+    {
+      "phase_index": 2,
+      "phase": "Identificação",
+      "brahma": "Cria classificação",
+      "vishnu": "Preserva contexto",
+      "shiva": "Dissolve identidade falsa"
+    },
+    {
+      "phase_index": 3,
+      "phase": "Digestão",
+      "brahma": "Fragmenta",
+      "vishnu": "Preserva relações",
+      "shiva": "Dissolve o que não serve"
+    },
+    {
+      "phase_index": 4,
+      "phase": "Preservação relacional",
+      "brahma": "Cria mapa",
+      "vishnu": "Preserva conexões",
+      "shiva": "Dissolve relações falsas"
+    },
+    {
+      "phase_index": 5,
+      "phase": "Triagem",
+      "brahma": "Cria classe nutricional",
+      "vishnu": "Preserva necessidade",
+      "shiva": "Dissolve classe falsa"
+    },
+    {
+      "phase_index": 6,
+      "phase": "Distribuição",
+      "brahma": "Cria destino",
+      "vishnu": "Preserva cobertura",
+      "shiva": "Dissolve destino incorreto"
+    },
+    {
+      "phase_index": 7,
+      "phase": "Assimilação",
+      "brahma": "Cria transformação",
+      "vishnu": "Preserva estado anterior",
+      "shiva": "Transfigura erro em capacidade"
+    },
+    {
+      "phase_index": 8,
+      "phase": "Verificação",
+      "brahma": "Cria teste",
+      "vishnu": "Preserva resultado",
+      "shiva": "Dissolve resultado fabricado"
+    },
+    {
+      "phase_index": 9,
+      "phase": "Recirculação",
+      "brahma": "Cria novo ciclo",
+      "vishnu": "Preserva aprendizado",
+      "shiva": "Transfigura ciclo em evolução"
+    }
+  ],
+  "nutrition_classes": [
+    {
+      "class_index": 1,
+      "class_name": "Corretivo",
+      "brahma": "Cria correção",
+      "vishnu": "Preserva evidência do erro",
+      "shiva": "Transfigura erro em regra"
+    },
+    {
+      "class_index": 2,
+      "class_name": "Estrutural",
+      "brahma": "Cria estrutura",
+      "vishnu": "Preserva identidade",
+      "shiva": "Dissolve estrutura falsa"
+    },
+    {
+      "class_index": 3,
+      "class_name": "Funcional",
+      "brahma": "Cria função",
+      "vishnu": "Preserva mecanismo",
+      "shiva": "Dissolve função aparente"
+    },
+    {
+      "class_index": 4,
+      "class_name": "Regulador",
+      "brahma": "Cria limite",
+      "vishnu": "Preserva critério",
+      "shiva": "Dissolve limite arbitrário"
+    },
+    {
+      "class_index": 5,
+      "class_name": "Evolutivo",
+      "brahma": "Cria possibilidade",
+      "vishnu": "Preserva abertura",
+      "shiva": "Transfigura em nova capacidade"
+    },
+    {
+      "class_index": 6,
+      "class_name": "Energético",
+      "brahma": "Cria recurso",
+      "vishnu": "Preserva conhecimento",
+      "shiva": "Dissolve recurso esgotado"
+    }
+  ],
+  "selected_organ_examples": [
+    {
+      "organ": 1,
+      "name": "Discriminador",
+      "brahma": "Cria classificação do pedido",
+      "vishnu": "Preserva tipo",
+      "shiva": "Dissolve classificação errada"
+    },
+    {
+      "organ": 9,
+      "name": "Silêncio honesto",
+      "brahma": "Declara zero achados",
+      "vishnu": "Preserva evidência da busca",
+      "shiva": "Dissolve zero fabricado"
+    },
+    {
+      "organ": 11,
+      "name": "Quarentena",
+      "brahma": "Cria quarentena",
+      "vishnu": "Preserva evidência",
+      "shiva": "Transfigura em reavaliação"
+    },
+    {
+      "organ": 18,
+      "name": "Anti-fabricação",
+      "brahma": "Cria critério",
+      "vishnu": "Preserva evidência",
+      "shiva": "Dissolve afirmação sem fonte"
+    },
+    {
+      "organ": 19,
+      "name": "Correção gravada",
+      "brahma": "Cria registro",
+      "vishnu": "Preserva histórico",
+      "shiva": "Transfigura em persistência"
+    }
+  ],
+  "error_to_brightness": {
+    "formula": "erro → registro e preservação → correção → transfiguração → brilho/capacidade verificável",
+    "brahma": "Abre possibilidade de correção e aprendizagem.",
+    "vishnu": "Preserva o erro, evidências, contexto e genealogia; não apaga nem reescreve a origem.",
+    "shiva": "Transfigura o erro processado em capacidade, prevenção, conhecimento ou regra verificável.",
+    "quality_gate": "Correção isolada não basta para T3 quando houve erro; deve haver nova capacidade demonstrável.",
+    "no_error_case": "Registrar explicitamente NOT_APPLICABLE com justificativa; nunca inventar erro para completar a tríade."
+  },
+  "contracts": {
+    "total": 25,
+    "groups": [
+      {
+        "name": "O",
+        "count": 13,
+        "ids": "O1–O13",
+        "state": "ORIGINAL_SOURCE_RECOVERY_PENDING; do not reconstruct missing originals"
+      },
+      {
+        "name": "U",
+        "count": 8,
+        "ids": "U1–U8",
+        "state": "COUNT_AND_IDENTIFIERS_RECEIVED; canonical definitions must be source-linked"
+      },
+      {
+        "name": "ONI",
+        "count": 1,
+        "ids": [
+          "ONI"
+        ],
+        "state": "RECEIVED; source-level definition and application evidence pending"
+      },
+      {
+        "name": "T",
+        "count": 3,
+        "ids": [
+          "T1",
+          "T2",
+          "T3"
+        ],
+        "state": "SPECIFIED_IN_THIS_CONTRACT"
+      }
+    ],
+    "T1": {
+      "identity": "Operação Triádica",
+      "purpose": "Verificar presença simultânea de Brahma, Vishnu e Shiva em toda operação CC–RO.",
+      "trigger": "Antes de toda operação.",
+      "operations": [
+        "verificar Brahma",
+        "verificar Vishnu",
+        "verificar Shiva",
+        "registrar"
+      ],
+      "outputs": [
+        "TRIADIC_OPERATION_VALID",
+        "TRIADIC_OPERATION_INCOMPLETE"
+      ],
+      "permissions": [
+        "read",
+        "append_ENR"
+      ],
+      "limits": "Não cria os modos; verifica sua presença.",
+      "quality": "Nenhuma operação completa com apenas um ou dois modos.",
+      "tests": [
+        "T-T1-1: sem Brahma bloqueia",
+        "T-T1-2: sem Vishnu bloqueia",
+        "T-T1-3: sem Shiva bloqueia",
+        "T-T1-4: três modos simultâneos aprova"
+      ],
+      "retirement": "Revisão após 10 ciclos."
+    },
+    "T2": {
+      "identity": "Escolha de Enquadramento",
+      "purpose": "Impedir que estado epistemológico/operacional/decisório seja confundido com fato externo.",
+      "trigger": "Sempre que um estado for declarado.",
+      "operations": [
+        "identificar claim",
+        "registrar estado escolhido",
+        "se BLOQUEADO, declarar sujeito do bloqueio",
+        "separar enquadramento e realidade"
+      ],
+      "outputs": [
+        "estado escolhido e sujeito do bloqueio quando aplicável"
+      ],
+      "permissions": [
+        "read",
+        "append_ENR"
+      ],
+      "limits": "Não nega o estado; registra que é enquadramento e não realidade externa.",
+      "quality": "Todo estado tem claim; todo BLOQUEADO tem sujeito declarado.",
+      "tests": [
+        "T-T2-1: BLOQUEADO sem sujeito rejeita",
+        "T-T2-2: BLOQUEADO com sujeito aprova",
+        "T-T2-3: estado tratado como realidade externa bloqueia"
+      ],
+      "retirement": "Revisão após 10 ciclos."
+    },
+    "T3": {
+      "identity": "Transfiguração em Brilho",
+      "purpose": "Verificar que erro processado não permaneça apenas corrigido, mas gere capacidade nova verificável.",
+      "trigger": "Após processamento de erro.",
+      "operations": [
+        "registrar erro e evidência",
+        "registrar correção",
+        "verificar transfiguração",
+        "registrar nova capacidade e evidência"
+      ],
+      "outputs": [
+        "TRANSMUTED_TO_BRIGHTNESS ou achado ainda pendente"
+      ],
+      "permissions": [
+        "read",
+        "append_ENR"
+      ],
+      "limits": "Não fabrica brilho nem obriga resultado; pergunta e exige evidência.",
+      "quality": "Erro processado gera capacidade nova verificável; correção isolada permanece incompleta.",
+      "tests": [
+        "T-T3-1: só corrigido gera finding",
+        "T-T3-2: transfigurado com evidência aprova",
+        "T-T3-3: correção tratada como brilho é detectada"
+      ],
+      "retirement": "Revisão após 10 ciclos."
+    }
+  },
+  "organ_application_state": "PENDING_PER_ORGAN; 19 organs remain individually gated by source, P1 layers, 3D, temporal and evidence",
+  "gate_state_application": "PENDING_PER_GATE; do not infer Śakti or cycle-step mappings without canonical sources",
+  "claim_state_application": "PENDING_PER_STATE; T2 semantics specified, per-state source and evidence mapping pending",
+  "evidence_policy": {
+    "source_claim": "The user's v5 update is the primary source for this model specification.",
+    "software_tests": "Prove deterministic contract behavior only, not spiritual, metaphysical, or semantic efficacy.",
+    "execution": "Each target requires evidence refs with verified SHA-256 and separate CC, RO, reciprocal return, 3D and temporal reviews.",
+    "status_separation": [
+      "specification",
+      "conversation incorporation",
+      "repository persistence",
+      "CI validation",
+      "semantic execution",
+      "operational effectiveness"
+    ]
+  },
+  "process_arc": {
+    "distinct_from_temporal_axes": true,
+    "beginning": {
+      "purpose": "Abertura, discriminação do fenômeno, consentimento, limite, origem e escopo."
+    },
+    "middle": {
+      "purpose": "Decomposição, investigação simultânea, relações, digestão, preservação e síntese provisória."
+    },
+    "end": {
+      "purpose": "Manifestação, auditoria, registro, retorno recíproco e abertura do próximo ciclo."
+    },
+    "invariant": "Início, meio e fim organizam o percurso; passado, presente e futuro são examinados simultaneamente em cada parte do percurso.",
+    "requires_per_operation_review": true,
+    "review_axes": [
+      "beginning",
+      "middle",
+      "end"
+    ]
+  },
+  "temporal_axes_simultaneous": true
+}

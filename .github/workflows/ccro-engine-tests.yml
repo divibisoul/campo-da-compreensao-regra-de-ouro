@@ -43,10 +43,16 @@ jobs:
           assert cycle["status"] == "TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE"
           assert cycle["cycle_executed"] is False
           assert cycle["terminal_blocked"] is False
+          assert cycle["finding_count"] == 20
+          assert cycle["alternative_rules_state"] == "CANDIDATE_PENDING_AC"
           assert reapp["scope_type"] == "FULL_GLOBAL_SCOPE"
           assert reapp["cycle_executed"] is False
           assert len(routes) > 0
           assert len(rules) == len(routes), "every recovery route must persist a rule card"
+          for candidate_path in rules:
+            candidate = json.loads(candidate_path.read_text(encoding="utf-8"))
+            assert candidate["activation_state"] == "PENDING_AC"
+            assert candidate["official_rule_created"] is False
           print({
             "cycle_status": cycle["status"],
             "cycle_executed": cycle["cycle_executed"],
@@ -68,10 +74,13 @@ jobs:
           reapp = json.loads(reapps[0].read_text(encoding="utf-8"))
           rules = json.loads(Path("data/rules.index.v1.json").read_text(encoding="utf-8"))
           queue = build_horizon_queue(cycle, reapp, rules["current_horizon_id"])
-          durable = json.loads(Path("data/horizon-cycle.v2.json").read_text(encoding="utf-8"))
+          durable = json.loads(Path("data/horizon-cycle.v18.json").read_text(encoding="utf-8"))
           durable_ids = {item["target_id"] for item in durable["items"]}
           runtime_ids = {item["target_id"] for item in queue["items"]}
           assert durable["manifest"]["target_count"] == len(durable_ids)
+          assert durable["manifest"]["target_count"] == 497
+          if durable_ids != runtime_ids:
+            print({"durable_only": sorted(durable_ids - runtime_ids), "runtime_only": sorted(runtime_ids - durable_ids)})
           assert durable_ids == runtime_ids
           assert {
             item["target_id"]: item["target_type"] for item in durable["items"]
@@ -79,17 +88,85 @@ jobs:
             item["target_id"]: item["target_type"] for item in queue["items"]
           }
           assert all(item["cycle_executed"] is False for item in durable["items"])
+          assert all(set(item["rule_bindings"]) == {"RG-109","RG-110"} for item in durable["items"])
+          assert all(item["rule_bindings"]["RG-109"]["cycle_executed"] is False and item["rule_bindings"]["RG-110"]["cycle_executed"] is False for item in durable["items"])
+          assert all(item["rule_bindings"]["RG-109"]["source_id"] == item["rule_bindings"]["RG-110"]["source_id"] for item in durable["items"])
+          assert len(queue["items"]) == 497
+          assert all(set(item["rule_bindings"]) == {"RG-109","RG-110"} for item in queue["items"])
+          assert all(item["rule_bindings"]["RG-109"]["cycle_executed"] is False and item["rule_bindings"]["RG-110"]["cycle_executed"] is False for item in queue["items"])
+          p1_manifest = json.loads(Path("data/cc-self-control-1-30-1.v1.7.json").read_text(encoding="utf-8"))
+          assert len(p1_manifest["modes"]) == 30
+          assert all(set(item["five_layers"]) == {"context","form","action","meaning","application"} for item in p1_manifest["modes"])
+          assert all(all(layer["application_state"] == "PENDING_PER_MODE" for layer in item["five_layers"].values()) for item in p1_manifest["modes"])
+          source_manifest = json.loads(Path("data/manifestations.v6.json").read_text(encoding="utf-8"))
+          source_modes = source_manifest["rule_of_gold_organs"] + source_manifest["gate_nonterminal_semantics"] + source_manifest["claim_state_definitions"]
+          assert len(source_modes) == 30
+          assert all(item["cc_self_control_mode"] is True for item in source_modes)
+          assert all(item["t1_mode"] == "OPERACAO_TRIADICA_SIMULTANEA" for item in source_modes)
+          assert all(set(item["t1_components"]) == {"Brahma","Vishnu","Shiva"} for item in source_modes)
+          assert all(set(item["p1_layers"]) == {"context","form","action","meaning","application"} for item in source_modes)
+          assert all(item["rg109_360_application"]["rule_id"] == "RG-109" for item in source_modes)
+          assert all(item["rg110_error_nonattachment_application"]["rule_id"] == "RG-110" for item in source_modes)
+          assert all(item["rg109_360_application"]["cycle_executed"] is False and item["rg110_error_nonattachment_application"]["cycle_executed"] is False for item in source_modes)
+          mode_matrix = json.loads(Path("data/cc-self-control-1-30-1.v1.7.json").read_text(encoding="utf-8"))
+          assert len(mode_matrix["modes"]) == 30
+          assert all("rg109_360_application" in item and "rg110_error_nonattachment_application" in item for item in mode_matrix["modes"])
+          assert source_manifest["received_elevation_variants"]["historical_87_count_claim"]["count"] == 87
+          assert source_manifest["received_elevation_variants"]["historical_87_count_claim"]["is_ontological_inventory"] is False
+          assert source_manifest["received_elevation_variants"]["tridevi_interpretation"]["members"] == ["Saraswati","Parvati","Kali"]
           assert durable["manifest"]["category_count"] == queue["manifest"]["category_count"]
           assert len([item for item in queue["items"] if item["target_type"] == "preflight_finding"]) == 19
+          assert len([item for item in queue["items"] if item["target_type"] == "soul_repository"]) == 10
+          assert next(item for item in durable["items"] if item["target_id"] == "SOUL-REPO-JEV")["exclusion_state"] == "INVENTORY_ONLY_NOT_ACTIVE_NUCLEUS_OR_MESH_PEER"
           assert {f"ERROR-E{i}" for i in [64,65,66,67,68,69,70,71,72,75,76,77,78,79,80,81,82,83]}.issubset(runtime_ids)
           assert {"ERROR-E73-ENGINE","ERROR-E73-TRIDEVI","ERROR-E74-CI","ERROR-E74-BRAHMA"}.issubset(runtime_ids)
-          assert {f"CONFLICT-{key}" for key in ["COUNT-003","COUNT-004","COUNT-005","TRIDEVI-002","RG-ID-COLLISION-147","ERROR-ID-COLLISION-E73","ERROR-ID-COLLISION-E74","DASHAVATARA-SEQUENCE-VARIANTS","HANUMAN-SOURCE-VARIANTS"]}.issubset(runtime_ids)
-          assert {"RG-147","RG-148","RG-149","RG-150","RG-151","RG-152"}.issubset(runtime_ids)
-          assert {"TRIDEVI-LAKSHMI","SHAKTI-EXTENSION-KALI","RUDRA-LINKED-MANIFESTATION-01"}.issubset(runtime_ids)
+          assert {f"CONFLICT-{key}" for key in ["COUNT-003","COUNT-004","COUNT-005","TRIDEVI-002","RG-ID-COLLISION-147","ERROR-ID-COLLISION-E73","ERROR-ID-COLLISION-E74","ERROR-ID-COLLISION-E99","ERROR-ID-COLLISION-E100","SOUL-REPO-JEV-OMITTED","DASHAVATARA-SEQUENCE-VARIANTS","HANUMAN-SOURCE-VARIANTS"]}.issubset(runtime_ids)
+          assert {"RG-147","RG-148","RG-149","RG-150","RG-151","RG-152","RG-171","RG-172","RG-173","RG-174"}.issubset(runtime_ids)
+          assert {f"RG-{i}" for i in range(159,178)}.issubset(runtime_ids)
+          assert {f"ERROR-E{i}" for i in range(86,122)}.issubset(runtime_ids)
+          assert {f"RO-ORG-{i:02d}" for i in range(1,20)}.issubset(runtime_ids)
+          cc_modes = [item for item in queue["items"] if item.get("cc_self_control_mode") is True]
+          assert len(cc_modes) == 30
+          assert {item["cc_mode_component"] for item in cc_modes} == {"organ", "gate", "claim_state"}
+          assert all(item["cc_self_control_architecture"] == "1-30-1" for item in cc_modes)
+          state_modes = [item for item in cc_modes if item.get("cc_mode_component") == "claim_state"]
+          assert [item["cc_mode_axis"] for item in sorted(state_modes, key=lambda x: x["cc_mode_index"])] == ["epistemic"] * 6 + ["operational", "decisional"]
+          assert {item["label"] for item in queue["items"] if item.get("cc_mode_component") == "gate"} == {"Minério de verdade", "Evolução sem abuso", "Completude"}
+          assert {item["label"] for item in state_modes} == {"REAL", "PROJETADO", "HIPÓTESE", "NÃO MENSURÁVEL", "INDETERMINADO", "NÃO DEMONSTRADO", "BLOQUEADO", "NEGADO"}
+          durable_arch = next(item for item in durable["items"] if item["target_id"] == "CC-SELF-CONTROL-ARCHITECTURE-1-30-1")
+          runtime_arch = next(item for item in queue["items"] if item["target_id"] == "CC-SELF-CONTROL-ARCHITECTURE-1-30-1")
+          assert durable_arch["mode_manifest_path"] == runtime_arch["mode_manifest_path"] == "data/cc-self-control-1-30-1.v1.7.json"
+          assert {f"NUTRITION-CLASS-{i:02d}" for i in range(1,7)}.issubset(runtime_ids)
+          assert {"AC-CONTRACT","FOUNDATION-O1-O13","SOURCE-USER-AUDITORIA-360-RG159-170","SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22","SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22","SOURCE-USER-CORRECAO-CC-1-30-1-RG175-177-2026-12-22","CC-SELF-CONTROL-ARCHITECTURE-1-30-1","ERROR-E114","ERROR-E115","ERROR-E116","ERROR-E117","SOURCE-SELF-AUDIT-CC-MODE-MANIFEST-2026-12-22","SOURCE-SELF-AUDIT-CC-3D-AXIS-2026-12-22","SOURCE-SELF-AUDIT-CC-ORGAN-MAPPING-DIFF-2026-12-22","CONFLICT-ERROR-ID-COLLISION-E101","CONFLICT-ORGAN-MAPPING-CONFLICT-RO-ORG-18-T1"}.issubset(runtime_ids)
+          assert "RGA-RG-109-LEVELING-360-NOT-VERIFIED" in runtime_ids
+          assert {"SOURCE-USER-RG109-RG110-360-2026-12-22","MANIFESTATION-SET-87-USER-DECLARED","TRIDEVI-CCRO-RECEIVED-ELEVATION","ERROR-E122","PROMPT-INVENTORY-54-PARTIAL","SOURCE-SELF-AUDIT-87-COUNT-RG132-E123","ERROR-E123"}.issubset(runtime_ids)
+          assert next(item for item in durable["items"] if item["target_id"] == "MANIFESTATION-SET-87-USER-DECLARED")["target_type"] == "claim_provenance"
+          assert source_manifest["received_elevation_variants"]["historical_87_count_claim"]["is_ontological_inventory"] is False
+          assert source_manifest["prompt_inventory"]["reported_total"] == 54
+          assert source_manifest["prompt_inventory"]["status"] == "PARCIAL_DECLARADO"
+          assert source_manifest["triadic_comprehension_contract"]["id"] == "CCRO-TRIADIC-1-3-3-v1"
+          assert source_manifest["triadic_comprehension_contract"]["cycle_executed"] is False
+          assert len(source_manifest["p1_source_profiles"]) == 4
+          assert {item["name"] for item in source_manifest["p1_source_profiles"]} == {"Shiva","Śakti","Brahma","Vishnu"}
+          assert all(item["cycle_executed"] is False for item in source_manifest["p1_source_profiles"])
+          rules_doc = json.loads(Path("data/rules.index.v1.json").read_text(encoding="utf-8"))
+          assert any(v["variant_id"] == "RG-109-EXPANSAO-360-2026-12-22" for v in next(r for r in rules_doc["rules"] if r["id"] == "RG-109")["received_formulations"])
+          assert any(v["variant_id"] == "RG-110-NAO-APEGO-AUTORIA-ERRO-2026-12-22" for v in next(r for r in rules_doc["rules"] if r["id"] == "RG-110")["received_formulations"])
+          assert {f"SOUL-REPO-{n}" for n in ["CCRO","N01","N02","N03","N04","N05","N06","N07","SARA","JEV"]}.issubset(runtime_ids)
+          assert {f"SOURCE-SOUL-{n}" for n in ["CCRO","N01","N02","N03","N04","N05","N06","N07","SARA","JEV"]}.issubset(runtime_ids)
+          assert "SOUL-MESH-CONTRACT-1.1.0" in runtime_ids
+          assert {"TRIDEVI-LAKSHMI","SHAKTI-EXTENSION-KALI","RUDRA-LINKED-MANIFESTATION-01","DIVINE-ABILITIES-3D-TEMPORAL"}.issubset(runtime_ids)
           assert queue["manifest"]["target_count"] == durable["manifest"]["target_count"]
           assert queue["manifest"]["unique_target_count"] == len(runtime_ids)
           assert len(queue["items"]) == durable["manifest"]["target_count"]
           assert queue["cycle_executed"] is False
+          assert "CCRO-TRIADIC-1-3-3-CONTRACT" in runtime_ids
+          assert "SOURCE-USER-CCRO-TRIMURTI-V5-2026-12-22" in runtime_ids
+          assert "ERROR-E124" in runtime_ids
+          assert "RGA-E124-CI-MANIFEST-RECONCILIATION" in runtime_ids
+          assert all(item["horizon_update"]["triadic_operation"]["status"] == "PENDING_T1_T2_T3_AND_1_3_3_REVIEW" for item in durable["items"])
+          assert all(item["horizon_update"]["triadic_operation"]["cycle_executed"] is False for item in durable["items"])
+          assert all(item["horizon_update"]["triadic_operation"]["process_arc_review"] == {} for item in durable["items"])
           assert all(item["cycle_executed"] is False for item in queue["items"])
           out = root / "horizons" / (queue["horizon_id"] + ".json")
           out.parent.mkdir(parents=True, exist_ok=True)

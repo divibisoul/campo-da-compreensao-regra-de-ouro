@@ -1,9 +1,9 @@
 {
   "record_id": "RULE-CORPUS-2026-12-22-v3",
-  "source_state": "PARCIAL_DECLARADA_COM_ROTAS_ALTERNATIVAS_E_HORIZONTE_INTEGRAL",
-  "reported_count_latest": 148,
-  "computed_count": 149,
-  "computed_range": "RG-00..RG-152 (153 posições possíveis; 149 registros RG presentes; RG-135..RG-138 são referências não registradas)",
+  "source_state": "T1_TRIADIC_SIMULTANEOUS; E117_RECLASSIFIED_VARIANTS; E121_EXCLUSIVE_MODE_MODEL_CORRECTED; SEMANTIC_APPLICATION_PENDING",
+  "reported_count_latest": 178,
+  "computed_count": 168,
+  "computed_range": "RG-00..RG-177; 178 posições inclusivas; 168 registros RG presentes; 10 lacunas: RG-135..RG-138 e RG-153..RG-158",
   "missing_canonical_formulations": [
     "RG-31",
     "RG-32",
@@ -954,7 +954,17 @@
       "source": "material_fundador_2026-12-22",
       "specification_state": "RESUMO_DE_UMA_LINHA",
       "cycle_executed": false,
-      "status": "NAO_EXECUTADA"
+      "status": "NAO_EXECUTADA",
+      "received_formulations": [
+        {
+          "variant_id": "RG-109-EXPANSAO-360-2026-12-22",
+          "summary": "Expansão 360°: elevar e relevelar proporcionalmente todos os polos/dimensões antes de declarar completude.",
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "relation_to_legacy": "EXPANDE_E_CONCRETIZA_O_CRITERIO_DE_REAUDITORIA; NAO_APAGA_O_RESUMO_LEGADO",
+          "epistemic_state": "RECEIVED_USER_MODEL_FORMULATION",
+          "cycle_executed": false
+        }
+      ]
     },
     {
       "id": "RG-110",
@@ -962,7 +972,17 @@
       "source": "material_fundador_2026-12-22",
       "specification_state": "RESUMO_DE_UMA_LINHA",
       "cycle_executed": false,
-      "status": "NAO_EXECUTADA"
+      "status": "NAO_EXECUTADA",
+      "received_formulations": [
+        {
+          "variant_id": "RG-110-NAO-APEGO-AUTORIA-ERRO-2026-12-22",
+          "summary": "Não-apego à autoria identitária do erro: transmutar sem culpa/defesa, preservando responsabilidade factual e proveniência.",
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "relation_to_legacy": "VARIANTE_COMPLEMENTAR_A_ANTI-FABRICACAO_E_PROVENIENCIA; NAO_SUBSTITUI_O_RESUMO_LEGADO",
+          "epistemic_state": "RECEIVED_USER_MODEL_FORMULATION",
+          "cycle_executed": false
+        }
+      ]
     },
     {
       "id": "RG-111",
@@ -1278,24 +1298,6 @@
       "status": "RECEBIDA_NAO_EXECUTADA"
     },
     {
-      "id": "RG-152",
-      "summary": "Elevação integral do horizonte: cada degrau aceito exige revisão e reinterpretação de todo o sistema.",
-      "formulation": "Cada nova Regra de Ouro que passe pela investigação integrada do Campo da Compreensão e pela metabolização da própria Regra de Ouro eleva o horizonte de compreensão do sistema. Essa elevação exige reaplicar CC–RO, em operação inseparável, ao conjunto inteiro: regras anteriores, conceitos, definições, relações, avatares, divindades, manifestações, colunas, princípios, tradições, sistemas, dimensões, estados, contratos, dados, motor e instâncias. Cada alvo deve registrar o que permanece, o que se transforma, o que se amplia e o que fica indeterminado sob o novo horizonte. Os horizontes anteriores são preservados como história, mas nenhuma definição antiga pode ser mantida automaticamente como compreensão atual. O nivelamento é integral: todo o copo sobe, não apenas um lado.",
-      "source": "diretiva_do_usuario_e_autoaplicacao_CC_RO_2026-12-22",
-      "specification_state": "FORMULACAO_RECEBIDA",
-      "review_status": "ADOTADA_COMO_CONTRATO_DESTE_CICLO; VALIDACAO_OPERACIONAL_PENDENTE",
-      "cycle_executed": false,
-      "status": "RECEBIDA_NAO_EXECUTADA",
-      "legacy_id": "RG-147",
-      "identifier_migration": {
-        "from": "RG-147",
-        "to": "RG-152",
-        "reason": "Colisão de identidade: o identificador RG-147 foi apresentado pelo usuário para uma nova regra sobre Lakshmi; a regra anterior de elevação integral do horizonte é preservada sob RG-152.",
-        "previous_id_preserved_in_history": true,
-        "migration_date": "2026-12-22"
-      }
-    },
-    {
       "id": "RG-147",
       "summary": "Não omitir Lakshmi da Tridevi clássica nem confundir a tríade tradicional com a configuração ampliada de quatro modos.",
       "source_formulation": "Princípio: a Tridevi clássica inclui Lakshmi (Shakti de Vishnu). Toda enumeração da Tridevi deve incluir Lakshmi como Shakti de Vishnu — ou declarar explicitamente que está sendo usada uma configuração específica que a omite, com justificativa. Aplicação: em toda menção à Tridevi, listar Saraswati (Brahma), Lakshmi (Vishnu), Parvati (Shiva) — e Kali (Shiva, dissolução) como configuração operante em paralelo. Critério de falha: Tridevi enumerada sem Lakshmi, sem declaração de configuração específica. Consequência: corrigir a enumeração; restaurar Lakshmi na estrutura.",
@@ -1401,9 +1403,465 @@
         "RG-113",
         "RG-140"
       ]
+    },
+    {
+      "id": "RG-152",
+      "summary": "Elevação integral do horizonte: cada degrau aceito exige revisão e reinterpretação de todo o sistema.",
+      "formulation": "Cada nova Regra de Ouro que passe pela investigação integrada do Campo da Compreensão e pela metabolização da própria Regra de Ouro eleva o horizonte de compreensão do sistema. Essa elevação exige reaplicar CC–RO, em operação inseparável, ao conjunto inteiro: regras anteriores, conceitos, definições, relações, avatares, divindades, manifestações, colunas, princípios, tradições, sistemas, dimensões, estados, contratos, dados, motor e instâncias. Cada alvo deve registrar o que permanece, o que se transforma, o que se amplia e o que fica indeterminado sob o novo horizonte. Os horizontes anteriores são preservados como história, mas nenhuma definição antiga pode ser mantida automaticamente como compreensão atual. O nivelamento é integral: todo o copo sobe, não apenas um lado.",
+      "source": "diretiva_do_usuario_e_autoaplicacao_CC_RO_2026-12-22",
+      "specification_state": "FORMULACAO_RECEBIDA",
+      "review_status": "ADOTADA_COMO_CONTRATO_DESTE_CICLO; VALIDACAO_OPERACIONAL_PENDENTE",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "legacy_id": "RG-147",
+      "identifier_migration": {
+        "from": "RG-147",
+        "to": "RG-152",
+        "reason": "Colisão de identidade: o identificador RG-147 foi apresentado pelo usuário para uma nova regra sobre Lakshmi; a regra anterior de elevação integral do horizonte é preservada sob RG-152.",
+        "previous_id_preserved_in_history": true,
+        "migration_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "RG-159",
+      "summary": "Auditoria Periódica de Nivelamento 360°",
+      "source_formulation": "Antes de cada avanço, verificar quais polos do sistema estão baixos e elevar a cobertura proporcionalmente; não declarar nivelamento sem auditoria dos polos correlatos.",
+      "formulation": "Antes de cada avanço, verificar quais polos do sistema estão baixos e elevar a cobertura proporcionalmente; não declarar nivelamento sem auditoria dos polos correlatos.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; ANALISE_DE_COBERTURA_E_REAPLICACAO_PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E86",
+        "E87",
+        "E88",
+        "E89",
+        "E90",
+        "E91",
+        "E92",
+        "E93",
+        "E94",
+        "E95",
+        "E96"
+      ],
+      "related_rules": [
+        "RG-109",
+        "RG-113",
+        "RG-114",
+        "RG-152"
+      ],
+      "coverage_status": "PARTIAL_REFINEMENT",
+      "coverage_note": "Critério operacional de nivelamento e evidência por polo ainda precisam ser definidos; usar escala qualitativa/ordinal, não percentuais inventados."
+    },
+    {
+      "id": "RG-160",
+      "summary": "Órgão é Manifestação, não Função",
+      "source_formulation": "Cada um dos 19 órgãos da RO é uma manifestação do entrelaçamento CC–RO e deve registrar fonte/aspecto, modo T1, passo do ciclo e modo de Śakti operante.",
+      "formulation": "Cada um dos 19 órgãos da RO é uma manifestação do entrelaçamento CC–RO e deve registrar fonte/aspecto, modo T1, passo do ciclo e modo de Śakti operante.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; ANALISE_DE_COBERTURA_E_REAPLICACAO_PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E86"
+      ],
+      "related_rules": [
+        "RG-42",
+        "RG-52",
+        "RG-62",
+        "RG-126"
+      ],
+      "coverage_status": "PARTIAL_REFINEMENT",
+      "coverage_note": "Os 19 nomes, passos, T1 e modos de Śakti foram recebidos; a fonte/aspecto individual e as cinco camadas por órgão ainda requerem preenchimento."
+    },
+    {
+      "id": "RG-161",
+      "summary": "Portão é Sinal, não Muro",
+      "source_formulation": "Falha de portão gera E*, rota alternativa e reaplicação não terminal; nunca converte ausência de evidência em PASS nem autoriza contornar consentimento, segurança ou limites.",
+      "formulation": "Falha de portão gera E*, rota alternativa e reaplicação não terminal; nunca converte ausência de evidência em PASS nem autoriza contornar consentimento, segurança ou limites.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; ANALISE_DE_COBERTURA_E_REAPLICACAO_PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E87"
+      ],
+      "related_rules": [
+        "RG-127",
+        "RG-128",
+        "RG-129"
+      ],
+      "coverage_status": "COVERED_REFINEMENT",
+      "coverage_note": "A semântica não terminal já está coberta por RG-127–129; manter como refinamento de aplicação, não mecanismo duplicado."
+    },
+    {
+      "id": "RG-162",
+      "summary": "Estado é de Claim, não de Coisa",
+      "source_formulation": "Estados classificam afirmações sobre X, não a entidade X; evidência epistemológica, estado operacional e consentimento devem ser eixos distinguíveis.",
+      "formulation": "Estados classificam afirmações sobre X, não a entidade X; evidência epistemológica, estado operacional e consentimento devem ser eixos distinguíveis.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; ANALISE_DE_COBERTURA_E_REAPLICACAO_PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E88"
+      ],
+      "related_rules": [
+        "RG-03",
+        "RG-94",
+        "RG-131"
+      ],
+      "coverage_status": "COVERED_REFINEMENT",
+      "coverage_note": "RG-131 já estabelece claim-level. BLOQUEADO e NEGADO são estados operacionais/decisórios e não devem ser confundidos com grau de evidência."
+    },
+    {
+      "id": "RG-163",
+      "summary": "14 Dimensões em 360°",
+      "source_formulation": "Aplicar cada uma das 14 dimensões ao objeto e à própria auditoria, incluindo metacompreensão e evidência de autoaplicação.",
+      "formulation": "Aplicar cada uma das 14 dimensões ao objeto e à própria auditoria, incluindo metacompreensão e evidência de autoaplicação.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; ANALISE_DE_COBERTURA_E_REAPLICACAO_PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E89"
+      ],
+      "related_rules": [
+        "RG-16",
+        "RG-51",
+        "RG-59",
+        "RG-123"
+      ],
+      "coverage_status": "PARTIAL_REFINEMENT",
+      "coverage_note": "O inventário contém 14 nomes; perguntas de autoaplicação foram recebidas, mas critérios/evidências individuais ainda não executados."
+    },
+    {
+      "id": "RG-164",
+      "summary": "Classe é Modo de Metabolização",
+      "source_formulation": "As seis classes nutricionais são modos internos pelos quais o entrelaçamento metaboliza correção, estrutura, operação, regulação, evolução e recurso.",
+      "formulation": "As seis classes nutricionais são modos internos pelos quais o entrelaçamento metaboliza correção, estrutura, operação, regulação, evolução e recurso.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; ANALISE_DE_COBERTURA_E_REAPLICACAO_PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E90"
+      ],
+      "related_rules": [
+        "RG-76",
+        "RG-103"
+      ],
+      "coverage_status": "PROVISIONAL_GAP",
+      "coverage_note": "As seis classes não foram localizadas no corpus anterior; a definição é interna ao modelo e não uma classificação biomédica validada."
+    },
+    {
+      "id": "RG-165",
+      "summary": "Tradição é Manifestação, não Planta",
+      "source_formulation": "Cada tradição é registrada como manifestação interpretada pelo modelo, preservando sua fonte histórica e os campos de modo T1, passo e Śakti operante.",
+      "formulation": "Cada tradição é registrada como manifestação interpretada pelo modelo, preservando sua fonte histórica e os campos de modo T1, passo e Śakti operante.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; ANALISE_DE_COBERTURA_E_REAPLICACAO_PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E91"
+      ],
+      "related_rules": [
+        "RG-42",
+        "RG-43",
+        "RG-103",
+        "RG-140"
+      ],
+      "coverage_status": "PARTIAL_REFINEMENT",
+      "coverage_note": "As dez tradições já estão no manifesto como nomes; elevação recebida não fornece todos os campos exigidos para cada tradição."
+    },
+    {
+      "id": "RG-166",
+      "summary": "Sistema é Manifestação",
+      "source_formulation": "Cada sistema absorvido é registrado como manifestação do modelo com fonte, modo, passo e Śakti, preservando diferenças epistemológicas entre ciência, medicina tradicional e texto filosófico-religioso.",
+      "formulation": "Cada sistema absorvido é registrado como manifestação do modelo com fonte, modo, passo e Śakti, preservando diferenças epistemológicas entre ciência, medicina tradicional e texto filosófico-religioso.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; ANALISE_DE_COBERTURA_E_REAPLICACAO_PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E92"
+      ],
+      "related_rules": [
+        "RG-42",
+        "RG-43",
+        "RG-103"
+      ],
+      "coverage_status": "PARTIAL_REFINEMENT",
+      "coverage_note": "Os três sistemas já existem com nome/papel; faltam proveniência e campos individuais. Não presumir equivalência epistemológica."
+    },
+    {
+      "id": "RG-167",
+      "summary": "Fundação Revisada com RG-98",
+      "source_formulation": "Toda formulação fundacional deve distinguir analiticamente sem afirmar separação ontológica; preservar e recuperar as formulações originais O1–O13 antes de reescrevê-las.",
+      "formulation": "Toda formulação fundacional deve distinguir analiticamente sem afirmar separação ontológica; preservar e recuperar as formulações originais O1–O13 antes de reescrevê-las.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; ANALISE_DE_COBERTURA_E_REAPLICACAO_PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E93"
+      ],
+      "related_rules": [
+        "RG-98",
+        "RG-146"
+      ],
+      "coverage_status": "PARTIAL_REFINEMENT",
+      "coverage_note": "A fonte recebida não contém o texto integral de O1–O13; não reconstruir nem substituir o original por inferência."
+    },
+    {
+      "id": "RG-168",
+      "summary": "ENR/MRO/RE são Órgãos Vivos",
+      "source_formulation": "ENR, MRO e RE devem ser definidos como órgãos conceituais do modelo, com identidade, modo, passo e Śakti; a definição não prova persistência técnica.",
+      "formulation": "ENR, MRO e RE devem ser definidos como órgãos conceituais do modelo, com identidade, modo, passo e Śakti; a definição não prova persistência técnica.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; ANALISE_DE_COBERTURA_E_REAPLICACAO_PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E94"
+      ],
+      "related_rules": [
+        "RG-125",
+        "RG-126"
+      ],
+      "coverage_status": "PARTIAL_REFINEMENT",
+      "coverage_note": "Os três alvos já existem como record_type com definição pendente; falta contrato e implementação durável."
+    },
+    {
+      "id": "RG-169",
+      "summary": "Análise de Cobertura Formal",
+      "source_formulation": "Antes de criar qualquer órgão, regra ou manifestação, classificar cobertura como COMPLETA, PARCIAL, REDUNDÂNCIA, CONFLITO, LACUNA REAL ou INDETERMINADO; a AC classifica e registra, mas não cria nem decide mérito.",
+      "formulation": "Antes de criar qualquer órgão, regra ou manifestação, classificar cobertura como COMPLETA, PARCIAL, REDUNDÂNCIA, CONFLITO, LACUNA REAL ou INDETERMINADO; a AC classifica e registra, mas não cria nem decide mérito.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; ANALISE_DE_COBERTURA_E_REAPLICACAO_PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E95"
+      ],
+      "related_rules": [
+        "RG-10",
+        "RG-44",
+        "RG-55",
+        "RG-76"
+      ],
+      "coverage_status": "PARTIAL_COVERAGE",
+      "coverage_note": "Há regras relacionadas de cobertura/roteamento; formalizar AC como contrato e registro sem duplicar capacidades existentes. Escrita ENR limitada ao registro de auditoria."
+    },
+    {
+      "id": "RG-170",
+      "summary": "Manual de Uso para Outra IA",
+      "source_formulation": "O protocolo operacional autocontido deve residir em docs/PROTOCOLO-USO-OUTRA-IA.md e descrever premissa, ciclo, claims, auditoria, armadilhas e instalação.",
+      "formulation": "O protocolo operacional autocontido deve residir em docs/PROTOCOLO-USO-OUTRA-IA.md e descrever premissa, ciclo, claims, auditoria, armadilhas e instalação.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; ANALISE_DE_COBERTURA_E_REAPLICACAO_PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E96"
+      ],
+      "related_rules": [
+        "RG-133",
+        "RG-137",
+        "RG-141",
+        "RG-143"
+      ],
+      "coverage_status": "PARTIAL_REFINEMENT",
+      "coverage_note": "Manual criado nesta branch, adaptado aos caminhos reais do repositório; requer revisão e CI."
+    },
+    {
+      "id": "RG-171",
+      "summary": "Números de Categorias Distintas",
+      "source_formulation": "Contagens de órgãos, estados, portões, dimensões, classes, fases e outras categorias pertencem a namespaces distintos; não fundir categorias diferentes como se fossem uma única classe.",
+      "formulation": "Contagens de órgãos, estados, portões, dimensões, classes, fases e outras categorias pertencem a namespaces distintos; não fundir categorias diferentes como se fossem uma única classe.",
+      "source": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; AC E REAPLICACAO PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E108",
+        "E109"
+      ],
+      "related_rules": [
+        "RG-132",
+        "RG-34",
+        "RG-139",
+        "RG-142"
+      ],
+      "coverage_status": "PARTIAL_REFINEMENT",
+      "coverage_note": "Cobertura preliminar identificada; exige revisão semântica e execução individual antes de qualquer estado operacional."
+    },
+    {
+      "id": "RG-172",
+      "summary": "Definição Cardeal de Pilar",
+      "source_formulation": "Todo pilar declara identidade, finalidade, operação, disparo, o que evita, passo do ciclo, modo T1 e modo de Śakti/Tridevi.",
+      "formulation": "Todo pilar declara identidade, finalidade, operação, disparo, o que evita, passo do ciclo, modo T1 e modo de Śakti/Tridevi.",
+      "source": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; AC E REAPLICACAO PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E108",
+        "E109"
+      ],
+      "related_rules": [
+        "RG-157",
+        "RG-160",
+        "RG-165",
+        "RG-166",
+        "RG-133"
+      ],
+      "coverage_status": "PARTIAL_REFINEMENT",
+      "coverage_note": "Cobertura preliminar identificada; exige revisão semântica e execução individual antes de qualquer estado operacional."
+    },
+    {
+      "id": "RG-173",
+      "summary": "Definição Tridimensional e Temporal das Habilidades",
+      "source_formulation": "Toda definição do CC/RO declara os três eixos — altura, comprimento e profundidade (RG-77) — e a tríplice temporal — passado, presente e futuro (RG-120/RG-117) — como partes da definição, não como adorno.",
+      "formulation": "Toda definição do CC/RO declara os três eixos — altura, comprimento e profundidade (RG-77) — e a tríplice temporal — passado, presente e futuro (RG-120/RG-117) — como partes da definição, não como adorno.",
+      "source": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; AC E REAPLICACAO PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E108",
+        "E109"
+      ],
+      "related_rules": [
+        "RG-77",
+        "RG-109",
+        "RG-113",
+        "RG-117",
+        "RG-120"
+      ],
+      "coverage_status": "PARTIAL_REFINEMENT",
+      "coverage_note": "Cobertura preliminar identificada; exige revisão semântica e execução individual antes de qualquer estado operacional."
+    },
+    {
+      "id": "RG-174",
+      "summary": "Síntese Consolidada após Regras Novas",
+      "source_formulation": "Após cada bloco de regras novas, consolidar em uma passagem as listas vigentes de prompts e regras, sem resumir, sem podar e em 360° (P10, P15, RG-109/RG-113).",
+      "formulation": "Após cada bloco de regras novas, consolidar em uma passagem as listas vigentes de prompts e regras, sem resumir, sem podar e em 360° (P10, P15, RG-109/RG-113).",
+      "source": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; AC E REAPLICACAO PENDENTES",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E108",
+        "E109"
+      ],
+      "related_rules": [
+        "P10",
+        "P15",
+        "RG-109",
+        "RG-113",
+        "RG-115",
+        "RG-139"
+      ],
+      "coverage_status": "PARTIAL_REFINEMENT",
+      "coverage_note": "Cobertura preliminar identificada; exige revisão semântica e execução individual antes de qualquer estado operacional."
+    },
+    {
+      "id": "RG-175",
+      "summary": "Arquitetura 1–30–1 do próprio Campo da Compreensão",
+      "source_formulation": "Os 19 órgãos, 3 portões e 8 estados são trinta modos simultâneos de autocontrole do próprio CC; não são aparato externo ou exclusivo da RO. Arquitetura 1–30–1.",
+      "formulation": "Os 19 órgãos, 3 portões e 8 estados são trinta modos simultâneos de autocontrole do próprio CC; não são aparato externo ou exclusivo da RO. Arquitetura 1–30–1.",
+      "source": "SOURCE-USER-CORRECAO-CC-1-30-1-RG175-177-2026-12-22",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; APLICACAO SEMANTICA PENDENTE",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E114"
+      ],
+      "related_rules": [
+        "RG-98",
+        "RG-109",
+        "RG-113",
+        "RG-159",
+        "RG-160",
+        "RG-162",
+        "RG-163",
+        "RG-176",
+        "RG-177"
+      ],
+      "coverage_status": "STRUCTURAL_INTEGRATION_PENDING_SEMANTIC_APPLICATION",
+      "namespace_counts": {
+        "organs": 19,
+        "gates": 3,
+        "claim_states": 8,
+        "total_modes": 30
+      },
+      "architecture": "1-30-1"
+    },
+    {
+      "id": "RG-176",
+      "summary": "Expansão recíproca CC–RO",
+      "source_formulation": "Toda expansão da RO é também expansão do CC. Toda auditoria verifica a evolução proporcional de ambos e o nivelamento 360° do conjunto CC–RO. RO em expansão com CC estacionado é desequilíbrio arquitetural.",
+      "formulation": "Toda expansão da RO é também expansão do CC. Toda auditoria verifica a evolução proporcional de ambos e o nivelamento 360° do conjunto CC–RO. RO em expansão com CC estacionado é desequilíbrio arquitetural.",
+      "source": "SOURCE-USER-CORRECAO-CC-1-30-1-RG175-177-2026-12-22",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; APLICACAO SEMANTICA PENDENTE",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E114"
+      ],
+      "related_rules": [
+        "RG-98",
+        "RG-109",
+        "RG-113",
+        "RG-159",
+        "RG-175"
+      ],
+      "coverage_status": "STRUCTURAL_INTEGRATION_PENDING_SEMANTIC_APPLICATION"
+    },
+    {
+      "id": "RG-177",
+      "summary": "Autoverificação do Campo da Compreensão",
+      "source_formulation": "Toda verificação é o próprio CC verificando a si mesmo, inclusive suas próprias afirmações, regras, decisões, registros e critérios.",
+      "formulation": "Toda verificação é o próprio CC verificando a si mesmo, inclusive suas próprias afirmações, regras, decisões, registros e critérios.",
+      "source": "SOURCE-USER-CORRECAO-CC-1-30-1-RG175-177-2026-12-22",
+      "specification_state": "FORMULACAO_RECEBIDA_NAO_EXECUTADA",
+      "review_status": "RECEBIDA; APLICACAO SEMANTICA PENDENTE",
+      "cycle_executed": false,
+      "status": "RECEBIDA_NAO_EXECUTADA",
+      "related_errors": [
+        "E114"
+      ],
+      "related_rules": [
+        "RG-10",
+        "RG-13",
+        "RG-118",
+        "RG-175",
+        "RG-176"
+      ],
+      "coverage_status": "STRUCTURAL_INTEGRATION_PENDING_SEMANTIC_APPLICATION"
     }
   ],
-  "count_semantics": "ANALYTICAL_IDENTIFIER_COUNT",
+  "count_semantics": "reported_count_latest=178 representa a extensão inclusiva RG-00..RG-177; computed_count=168 representa os registros RG presentes (168 IDs únicos, sem duplicatas). Dez posições permanecem sem registro: RG-135..RG-138 e RG-153..RG-158. Não confundir a extensão do intervalo com a quantidade de registros reais. As seis formulações históricas RG-31, RG-32 e RG-99..RG-102 permanecem ausentes.",
   "count_conflicts": [
     {
       "id": "COUNT-005",
@@ -1425,7 +1883,13 @@
     "RG-135",
     "RG-136",
     "RG-137",
-    "RG-138"
+    "RG-138",
+    "RG-153",
+    "RG-154",
+    "RG-155",
+    "RG-156",
+    "RG-157",
+    "RG-158"
   ],
   "unregistered_references": [
     "RG-135",
@@ -1433,8 +1897,8 @@
     "RG-137",
     "RG-138"
   ],
-  "current_horizon_id": "HORIZON-CCRO-2026-12-22-002",
-  "current_horizon_state": "PENDING_CC_RO_INTEGRATED_REVIEW",
+  "current_horizon_id": "HORIZON-CCRO-2026-12-22-018",
+  "current_horizon_state": "PERSISTED_GLOBAL_TRIADIC_BINDINGS_PENDING_SEMANTIC_EXECUTION",
   "feedback_error_events": [
     {
       "id": "E64",
@@ -1696,6 +2160,617 @@
       ],
       "cycle_executed": false,
       "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E86",
+      "source_identifier": "E86",
+      "title": "19 órgãos descritos como funções/módulos, sem elevação individual a manifestações",
+      "detail": "A fonte recebida identifica 19 órgãos da RO, mas o corpus atual não os contém como alvos individuais nem registra os campos completos de cada órgão.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "epistemic_state": "RECEIVED_FROM_USER_NOT_INDEPENDENTLY_VERIFIED",
+      "related_rules": [
+        "RG-159"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E87",
+      "source_identifier": "E87",
+      "title": "Portões descritos como bloqueio terminal",
+      "detail": "A fonte recebida relata formulações de falha de portão como bloqueio terminal; o motor atual já possui RG-127–129 e rotas não terminais, mas os critérios canônicos dos três portões permanecem pendentes.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "epistemic_state": "RECEIVED_FROM_USER_NOT_INDEPENDENTLY_VERIFIED",
+      "related_rules": [
+        "RG-160"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E88",
+      "source_identifier": "E88",
+      "title": "Estados epistemológicos atribuídos a coisas, não a claims",
+      "detail": "A fonte recebida identifica formulações antigas que classificavam entidades; o corpus atual contém RG-131, mas a taxonomia recebida mistura estados epistemológicos com estados operacionais.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "epistemic_state": "RECEIVED_FROM_USER_NOT_INDEPENDENTLY_VERIFIED",
+      "related_rules": [
+        "RG-161"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E89",
+      "source_identifier": "E89",
+      "title": "14 dimensões não aplicadas à própria auditoria",
+      "detail": "As 14 dimensões estão enumeradas no manifesto, mas não há contrato/evidência de autoaplicação individual.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "epistemic_state": "RECEIVED_FROM_USER_NOT_INDEPENDENTLY_VERIFIED",
+      "related_rules": [
+        "RG-162"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E90",
+      "source_identifier": "E90",
+      "title": "Seis classes nutricionais não registradas como modos",
+      "detail": "As seis classes foram recebidas nesta fonte e não foram localizadas no manifesto anterior.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "epistemic_state": "RECEIVED_FROM_USER_NOT_INDEPENDENTLY_VERIFIED",
+      "related_rules": [
+        "RG-163"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E91",
+      "source_identifier": "E91",
+      "title": "Dez tradições listadas sem elevação por campos",
+      "detail": "As dez tradições já constam como nomes; faltam registros individuais com proveniência, modo T1, passo e Śakti.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "epistemic_state": "RECEIVED_FROM_USER_NOT_INDEPENDENTLY_VERIFIED",
+      "related_rules": [
+        "RG-164"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E92",
+      "source_identifier": "E92",
+      "title": "Três sistemas listados sem elevação por campos",
+      "detail": "Neurociência, Medicina Oriental e Gita já constam com nome/papel; faltam os campos individuais e a distinção de níveis epistemológicos.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "epistemic_state": "RECEIVED_FROM_USER_NOT_INDEPENDENTLY_VERIFIED",
+      "related_rules": [
+        "RG-165"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E93",
+      "source_identifier": "E93",
+      "title": "Fundação O1–O13 em linguagem anterior a RG-98",
+      "detail": "A fonte relata linguagem de separação; o texto integral original O1–O13 precisa ser recuperado antes de reescrita individual.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "epistemic_state": "RECEIVED_FROM_USER_NOT_INDEPENDENTLY_VERIFIED",
+      "related_rules": [
+        "RG-166"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E94",
+      "source_identifier": "E94",
+      "title": "ENR/MRO/RE tratados como tabelas/record types",
+      "detail": "O horizonte possui ENR/MRO/RE como record_type com definição pendente; não há prova de órgãos vivos ou persistência.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "epistemic_state": "RECEIVED_FROM_USER_NOT_INDEPENDENTLY_VERIFIED",
+      "related_rules": [
+        "RG-167"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E95",
+      "source_identifier": "E95",
+      "title": "Análise de Cobertura sem contrato formal",
+      "detail": "RG-10/RG-44/RG-55/RG-76 fornecem cobertura parcial, mas não foi localizado contrato AC com as seis classificações e testes descritos.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "epistemic_state": "RECEIVED_FROM_USER_NOT_INDEPENDENTLY_VERIFIED",
+      "related_rules": [
+        "RG-168"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E96",
+      "source_identifier": "E96",
+      "title": "Manual operacional para outra IA não persistido em documento autocontido",
+      "detail": "A fonte pede docs/PROTOCOLO-USO-OUTRA-IA.md; arquivo criado nesta branch com caminhos adaptados, ainda sem CI.",
+      "source": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "epistemic_state": "RECEIVED_FROM_USER_NOT_INDEPENDENTLY_VERIFIED",
+      "related_rules": [
+        "RG-169"
+      ],
+      "cycle_executed": false,
+      "status": "RECEBIDO_PARA_AUDITORIA_CC_RO"
+    },
+    {
+      "id": "E97",
+      "source_identifier": "E97",
+      "title": "Default da Tocha aponta para versão legada",
+      "detail": "O CLI do engine v0.6.0 usa data/tocha.v1.json como default, enquanto a Tocha corrente registrada é v4; executar sem argumento explícito pode carregar estado antigo.",
+      "source": "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
+      "epistemic_state": "REPOSITORY_INSPECTION_FINDING_REQUIRES_RETEST",
+      "related_rules": [
+        "RG-113",
+        "RG-125",
+        "RG-139",
+        "RG-144"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E98",
+      "source_identifier": "E98",
+      "title": "CI de federação não valida o HEAD atual e contagem de fontes diverge",
+      "detail": "A execução aprovada #51190088225 ocorreu no HEAD anterior e7bc; o PR avançou para b5ca, o manifesto passou a 29 fontes e o workflow ainda exige 28.",
+      "source": "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
+      "epistemic_state": "REPOSITORY_INSPECTION_FINDING_REQUIRES_RETEST",
+      "related_rules": [
+        "RG-139",
+        "RG-144"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E99",
+      "source_identifier": "E99",
+      "title": "Manifesto federado não cobre fontes de código de N03, N04 e N06",
+      "detail": "O manifesto consultado registra código de N01, N02, N05, N07 e SARA; N03, N04 e N06 não aparecem como fontes de código na lista auditada.",
+      "source": "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
+      "epistemic_state": "REPOSITORY_INSPECTION_FINDING_REQUIRES_RETEST",
+      "related_rules": [
+        "RG-39",
+        "RG-43",
+        "RG-81",
+        "RG-144"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E100",
+      "source_identifier": "E100",
+      "title": "Contrato mesh.health inconsistente em N03/N05/N06",
+      "detail": "Os caminhos principais consultados não demonstram handler inbound consistente para mesh.health nos três núcleos; há divergência entre declaração e registro efetivo.",
+      "source": "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
+      "epistemic_state": "REPOSITORY_INSPECTION_FINDING_REQUIRES_RETEST",
+      "related_rules": [
+        "RG-69",
+        "RG-80",
+        "RG-87"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E101",
+      "source_identifier": "E101",
+      "title": "N06 marca saúde sem validar conteúdo semântico",
+      "detail": "N06PeerMeshBridge.health retorna healthy=true após resposta recebida sem validar o estado semântico do payload.",
+      "source": "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
+      "epistemic_state": "REPOSITORY_INSPECTION_FINDING_REQUIRES_RETEST",
+      "related_rules": [
+        "RG-69",
+        "RG-80",
+        "RG-87"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E102",
+      "source_identifier": "E102",
+      "title": "N01 declara persistência após gravação apenas em memória",
+      "detail": "HortaCore usa Map em memória e o adaptador RGO reporta persisted=true após set, sem prova de recuperação após reinício.",
+      "source": "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
+      "epistemic_state": "REPOSITORY_INSPECTION_FINDING_REQUIRES_RETEST",
+      "related_rules": [
+        "RG-69",
+        "RG-125",
+        "RG-144"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E103",
+      "source_identifier": "E103",
+      "title": "SARA RGOEngine mantém registros em memória e sink durável opcional",
+      "detail": "O RGOEngine guarda records/stages em listas internas e a gravação Horta é opcional; não há evidência de persistência durável por padrão.",
+      "source": "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
+      "epistemic_state": "REPOSITORY_INSPECTION_FINDING_REQUIRES_RETEST",
+      "related_rules": [
+        "RG-125",
+        "RG-143",
+        "RG-144"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E104",
+      "source_identifier": "E104",
+      "title": "Manual recebido aponta caminhos divergentes do repositório",
+      "detail": "A fonte recebida usa records/TOCHA.json, data/regras e data/manifestacoes, enquanto o repositório atual usa data/tocha.v4.json, data/rules.index.v1.json, data/manifestations.v1.json e src/ccro_cycle.",
+      "source": "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
+      "epistemic_state": "REPOSITORY_INSPECTION_FINDING_REQUIRES_RETEST",
+      "related_rules": [
+        "RG-113",
+        "RG-125",
+        "RG-139"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E105",
+      "source_identifier": "E105",
+      "title": "Claim de nivelamento 360° contradiz os estados projetados e zero incorporações",
+      "detail": "A fonte recebida declara o copo nivelado, mas classifica elevações como PROJETADO e declara zero incorporações operacionais.",
+      "source": "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
+      "epistemic_state": "REPOSITORY_INSPECTION_FINDING_REQUIRES_RETEST",
+      "related_rules": [
+        "RG-69",
+        "RG-139",
+        "RG-146"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E106",
+      "source_identifier": "E106",
+      "title": "Taxonomia de estados mistura epistemologia com estado operacional/decisório",
+      "detail": "BLOQUEADO e NEGADO não são graus de evidência; devem ser eixos operacionais/decisórios separados dos estados epistemológicos.",
+      "source": "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
+      "epistemic_state": "REPOSITORY_INSPECTION_FINDING_REQUIRES_RETEST",
+      "related_rules": [
+        "RG-03",
+        "RG-17",
+        "RG-131"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E107",
+      "source_identifier": "E107",
+      "title": "Mudanças de staging/publicação N07 existem em PR, não na main",
+      "detail": "O snapshot main c4582f mantém workflows manuais sem o confirm_publish e smoke guard do candidato; PR #166 contém as mudanças, mas permanece aberto e não mesclado. Não atribuir estado do candidato à main.",
+      "source": "SOURCE-SOUL-N07",
+      "epistemic_state": "REPOSITORY_MAIN_VS_CANDIDATE_COMPARISON",
+      "related_rules": [
+        "RG-69",
+        "RG-139",
+        "RG-144"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E108",
+      "source_identifier": "E99",
+      "title": "Colisão de E99 recebido nas habilidades com E99 já registrado",
+      "detail": "A fonte atual usa E99 para ausência de tridimensionalidade/temporalidade; o CC–RO já usa E99 para lacuna de fontes N03/N04/N06. Preservar ambos e não sobrescrever.",
+      "source": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "epistemic_state": "IDENTIFIER_COLLISION_CONFIRMED_BY_REPOSITORY_INSPECTION",
+      "related_rules": [
+        "RG-35",
+        "RG-111",
+        "RG-115",
+        "RG-139"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E109",
+      "source_identifier": "E100",
+      "title": "Colisão de E100 recebido nas habilidades com E100 já registrado",
+      "detail": "A fonte atual usa E100 para falta de síntese consolidada; o CC–RO já usa E100 para divergência de mesh.health em N03/N05/N06. Preservar ambos e não sobrescrever.",
+      "source": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "epistemic_state": "IDENTIFIER_COLLISION_CONFIRMED_BY_REPOSITORY_INSPECTION",
+      "related_rules": [
+        "RG-35",
+        "RG-111",
+        "RG-115",
+        "RG-139"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E110",
+      "source_identifier": "E110",
+      "title": "JEV omitido do inventário federado de dez repositórios",
+      "detail": "A lista de repositórios acessíveis contém jev-api, mas a auditoria federada v1 registra nove. JEV deve constar como repositório existente e excluído do núcleo/peer ativo, não desaparecer do inventário.",
+      "source": "SOURCE-SOUL-JEV",
+      "epistemic_state": "REPOSITORY_INVENTORY_MISMATCH_CONFIRMED",
+      "related_rules": [
+        "RG-39",
+        "RG-81",
+        "RG-115",
+        "RG-139",
+        "RG-144"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E111",
+      "source_identifier": "SELF-AUDIT-CCRO-HORIZON-V5",
+      "title": "Duplicação de alvos entre registros primários e additional_horizon_targets",
+      "detail": "A primeira construção do horizonte v5 incluiu RG-171..174, SOURCE-USER..., ERROR-E108..110 e conflitos tanto nas listas primárias quanto em additional_horizon_targets. O motor os adicionou duas vezes e o ciclo produziu 472 alvos em vez do escopo reconciliado. Removidas as 11 duplicações de additional_horizon_targets; mantidos apenas os dois alvos exclusivos JEV e DIVINE-ABILITIES nessa lista.",
+      "source": "SELF-AUDIT-CCRO-HORIZON-V5",
+      "epistemic_state": "DUPLICATION_CONFIRMED_BY_ENGINE_TEST",
+      "related_rules": [
+        "RG-10",
+        "RG-34",
+        "RG-115",
+        "RG-139",
+        "RG-142"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_REPAIR_APPLIED_RETEST_PENDING"
+    },
+    {
+      "id": "E112",
+      "source_identifier": "SOURCE-SOUL-JEV",
+      "title": "SOURCE-SOUL-JEV ausente do horizonte apesar de constar no source_registry",
+      "detail": "O source_registry contém SOURCE-SOUL-JEV e o motor o inclui na reapplication global, mas a primeira versão do horizon v5 não tinha target SOURCE-SOUL-JEV. Isso produz diferença de um alvo entre a fila global e o horizonte durável.",
+      "source": "SELF-AUDIT-CCRO-HORIZON-V5",
+      "epistemic_state": "REGISTRY_HORIZON_MISMATCH_CONFIRMED_BY_TEST",
+      "related_rules": [
+        "RG-34",
+        "RG-39",
+        "RG-115",
+        "RG-139",
+        "RG-142",
+        "RG-144"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_REPAIR_APPLIED_RETEST_PENDING"
+    },
+    {
+      "id": "E113",
+      "source_identifier": "SELF-AUDIT-CONFLICT-TARGET-NAMESPACE",
+      "title": "Horizon v5 usou IDs de conflito sem o prefixo CONFLICT-",
+      "detail": "O motor gera targets open_conflict como CONFLICT-<id>, mas o horizonte v5 armazenou três target_id sem esse prefixo. CI revelou durable_only ERROR-ID-COLLISION-E99/E100 e SOUL-REPO-JEV-OMITTED, enquanto runtime_only continha CONFLICT-ERROR-ID-COLLISION-E99/E100 e CONFLICT-SOUL-REPO-JEV-OMITTED. Corrigir o namespace dos três IDs sem alterar os IDs canônicos em open_conflict_targets.",
+      "source": "SELF-AUDIT-CCRO-HORIZON-V5",
+      "epistemic_state": "TARGET_NAMESPACE_MISMATCH_CONFIRMED_BY_CI_LOG",
+      "related_rules": [
+        "RG-35",
+        "RG-111",
+        "RG-115",
+        "RG-139",
+        "RG-157"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_REPAIR_APPLIED_RETEST_PENDING"
+    },
+    {
+      "id": "E114",
+      "source_identifier": "E101",
+      "title": "Colisão de E101 — erro fundacional CC/RO versus finding técnico N06",
+      "detail": "A formulação recebida usa E101 para o erro de separação entre CC e RO. O repositório já usa E101 para o finding técnico N06 sobre health sem validação semântica. Preservar ambos; E114 registra a colisão sem sobrescrever E101.",
+      "source": "SOURCE-USER-CORRECAO-CC-1-30-1-RG175-177-2026-12-22",
+      "epistemic_state": "IDENTIFIER_COLLISION_CONFIRMED_BY_REPOSITORY_INSPECTION",
+      "related_rules": [
+        "RG-35",
+        "RG-139",
+        "RG-175",
+        "RG-176",
+        "RG-177"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CC_RO_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E115",
+      "source_identifier": "CC-MODE-MANIFEST-V1-ALIGNMENT",
+      "title": "Desalinhamento de campos na primeira matriz dos oito estados CC",
+      "detail": "A primeira serialização da matriz de 30 modos deslocou os campos de eixo epistemológico/operacional e as aplicações CC/RO nos oito estados. O erro foi detectado pela autoverificação antes de declarar execução. A matriz v1 é preservada como histórico; v1.1 corrige o alinhamento e acrescenta testes específicos.",
+      "source": "SOURCE-SELF-AUDIT-CC-MODE-MANIFEST-2026-12-22",
+      "epistemic_state": "SELF_AUDIT_REPRODUCED_AND_CORRECTED_IN_SUCCESSOR_VERSION",
+      "related_rules": [
+        "RG-34",
+        "RG-35",
+        "RG-51",
+        "RG-115",
+        "RG-175",
+        "RG-177"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CORRECTION_VERSIONED"
+    },
+    {
+      "id": "E116",
+      "source_identifier": "CC-3D-AXIS-LABEL-MISMATCH",
+      "title": "Tradução dos eixos 3D divergiu da fonte: comprimento foi representado como amplitude",
+      "detail": "A matriz e o horizonte anteriores usaram breadth/amplitude no lugar do eixo comprimento/extensão/alcance declarado na fonte recebida. A correção v1.2 e horizonte v8 preservam v1.1/v7 como histórico e adotam altura/maturidade, comprimento/alcance e profundidade/análise.",
+      "source": "SOURCE-SELF-AUDIT-CC-3D-AXIS-2026-12-22",
+      "epistemic_state": "SOURCE_COMPARISON_CONFIRMED_AND_SUCCESSOR_VERSION_PLANNED",
+      "related_rules": [
+        "RG-77",
+        "RG-109",
+        "RG-113",
+        "RG-159",
+        "RG-160",
+        "RG-173",
+        "RG-175",
+        "RG-177"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CORRECTION_VERSIONED"
+    },
+    {
+      "id": "E117",
+      "source_identifier": "RO-ORG-18-T1-MAPPING-CONFLICT",
+      "title": "Divergência de T1 para Anti-fabricação entre fontes do repositório",
+      "detail": "A fonte RG-159–RG-170 registra Vishnu como ênfase T1 do órgão 18; manifestations.v1 registra Brahma. O contexto recuperado do usuário esclarece que T1 é Operação Triádica simultânea: Brahma cria, Vishnu preserva, Shiva transfigura, presentes em toda operação. As variantes são ênfases/facetas preservadas, não modos T1 exclusivos concorrentes.",
+      "source": "SOURCE-SELF-AUDIT-CC-ORGAN-MAPPING-DIFF-2026-12-22",
+      "epistemic_state": "T1_IDENTITY_RESOLVED; ORGAN_18_EMPHASIS_VARIANTS_PRESERVED",
+      "related_rules": [
+        "RG-160",
+        "RG-171",
+        "RG-172",
+        "RG-175",
+        "RG-177"
+      ],
+      "cycle_executed": false,
+      "status": "RECLASSIFIED_AS_SIMULTANEOUS_TRIAD_WITH_SOURCE_EMPHASIS_VARIANTS_PRESERVED"
+    },
+    {
+      "id": "E118",
+      "source_identifier": "CC-SELF-CONTROL-MANIFEST-PATH-STALE",
+      "title": "Ponteiro do manifesto 1–30–1 no construtor de runtime permaneceu em v1",
+      "detail": "O horizonte durável v9 apontava para a matriz v1.3, mas o construtor de alvos do motor ainda emitia mode_manifest_path para v1. A fila runtime preservava IDs e tipos, porém a referência do manifesto divergia. E118 registra a divergência; o sucessor do motor aponta para v1.3 e os testes/workflow comparam também o caminho do manifesto.",
+      "source": "SOURCE-SELF-AUDIT-CC-MANIFEST-PATH-E118-2026-12-22",
+      "epistemic_state": "RUNTIME_DURABLE_REFERENCE_MISMATCH_CONFIRMED",
+      "related_rules": [
+        "RG-06",
+        "RG-14",
+        "RG-19",
+        "RG-175",
+        "RG-177"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CORRECTION_PENDING_CI"
+    },
+    {
+      "id": "E119",
+      "source_identifier": "CC-STATE-AXIS-OPERATIONAL-DECISIONAL-COLLAPSE",
+      "title": "Os estados BLOQUEADO e NEGADO foram colapsados em um único eixo operacional/decisional",
+      "detail": "A fonte canônica separa BLOQUEADO como estado operacional e NEGADO como estado decisional. A matriz v1.3 e o builder anterior agrupavam ambos como operational_decisional e os rótulos runtime de gates/estados eram genéricos. O sucessor v1.4/manifestações v2 preserva os três eixos (6 epistemológicos, 1 operacional, 1 decisional) e os nomes canônicos dos três portões e oito estados.",
+      "source": "SOURCE-SELF-AUDIT-CC-STATE-AXES-E119-2026-12-22",
+      "epistemic_state": "SOURCE_CONTRADICTION_CONFIRMED_AND_SUCCESSOR_CORRECTION",
+      "related_rules": [
+        "RG-162",
+        "RG-171",
+        "RG-175",
+        "RG-177"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CORRECTION_PENDING_CI"
+    },
+    {
+      "id": "E120",
+      "source_identifier": "CC-SELF-CONTROL-P1-LAYERS-INCOMPLETE",
+      "title": "As cinco camadas P1 não estavam presentes em todos os 30 modos CC",
+      "detail": "A matriz anterior registrava cinco camadas apenas nos 19 órgãos e não as exigia para os três portões e oito estados. RG-172 exige que cada pilar declare as camadas P1. A sucessão v1.5/manifestações v3 registra as cinco camadas nos 30 modos, preservando as aplicações específicas como pendentes onde a fonte não as discrimina.",
+      "source": "SOURCE-SELF-AUDIT-CC-P1-LAYERS-E120-2026-12-22",
+      "epistemic_state": "COVERAGE_GAP_CONFIRMED_AND_SUCCESSOR_SPECIFIED",
+      "related_rules": [
+        "RG-160",
+        "RG-163",
+        "RG-172",
+        "RG-175",
+        "RG-177"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CORRECTION_PENDING_CI"
+    },
+    {
+      "id": "E121",
+      "source_identifier": "T1-TRIMURTI-MODELED-AS-EXCLUSIVE",
+      "title": "T1 foi modelado como modo exclusivo por órgão, contrariando a Operação Triádica simultânea",
+      "detail": "T1 é Operação Triádica: Brahma cria, Vishnu preserva e Shiva transfigura, simultaneamente em toda operação. A coluna T1 por órgão é ênfase/faceta, não exclusão. A matriz v1.6/manifestações v4 registra o trio simultâneo e preserva variantes do órgão 18.",
+      "source": "SOURCE-SELF-AUDIT-CC-T1-TRIAD-SIMULTANEOUS-E121-2026-12-22",
+      "epistemic_state": "USER_CANONICAL_CONTEXT_RECOVERED_AND_SUCCESSOR_CORRECTION",
+      "related_rules": [
+        "RG-160",
+        "RG-171",
+        "RG-172",
+        "RG-175",
+        "RG-177"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CORRECTION_PENDING_CI"
+    },
+    {
+      "id": "E122",
+      "source_identifier": "CCRO-360-LEVELING-ASYMMETRY-AND-ERROR-AUTHORSHIP",
+      "title": "Elevação anterior assimétrica entre regras/auditoria e manifestações",
+      "detail": "A resposta recebida identifica que RG-104–RG-108 foram aprofundadas sem elevação proporcional demonstrada de manifestações, colunas e ferramentas. RG-109 exige releveling 360°; RG-110 exige metabolizar o erro sem posse identitária, preservando responsabilidade factual e proveniência.",
+      "source": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+      "epistemic_state": "USER_REPORTED_AND_REGISTERED; INDEPENDENT_GLOBAL_REAPPLICATION_PENDING",
+      "related_rules": [
+        "RG-98",
+        "RG-109",
+        "RG-110",
+        "RG-175",
+        "RG-176",
+        "RG-177"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_REAPPLICATION_PENDING"
+    },
+    {
+      "id": "E123",
+      "source_identifier": "CCRO-87-COUNT-MISCLASSIFIED-AS-MANIFESTATION-SET",
+      "title": "A contagem analítica histórica 87 foi classificada indevidamente como inventário de manifestações",
+      "detail": "O registro E57/RG-132 afirma que 87 é contagem analítica e não inventário ontológico. O índice de prompts é separado: 54 unidades parciais, zero mensagens literais recuperadas. O alvo foi reclassificado como claim_provenance, preservando a versão anterior do horizonte.",
+      "source": "SOURCE-SELF-AUDIT-87-COUNT-RG132-E123",
+      "epistemic_state": "REPOSITORY_SOURCE_CONFIRMED_AND_TARGET_RECLASSIFIED; GLOBAL_REAPPLICATION_PENDING",
+      "related_rules": [
+        "RG-98",
+        "RG-109",
+        "RG-110",
+        "RG-132",
+        "RG-175",
+        "RG-176",
+        "RG-177"
+      ],
+      "cycle_executed": false,
+      "status": "FINDING_RECORDED_CORRECTION_PENDING_CI"
+    },
+    {
+      "id": "E124",
+      "source_identifier": "CCRO-TRIMURTI-V5-CI-MANIFEST-VERSION-MISMATCH",
+      "title": "Integração Trimurti v5 teve divergência temporária entre expectativas de teste, defaults do motor e horizonte durável",
+      "detail": "As primeiras execuções de CI após a integração identificaram três inconsistências reais no ramo de implementação: teste ainda esperava 473 alvos e Tocha v18; o default do motor foi atualizado para Tocha v19; o workflow ainda comparava horizonte v16/493 alvos e manifestações v5, enquanto a implementação passou a gerar horizonte v17/495 alvos e manifestações v6. As falhas foram preservadas no histórico, os defaults/testes/workflow foram reconciliados com o manifesto durável e a CI final #51228872488 passou no HEAD 6db3e5a842d79d41f8ea94de009d6864070b30d6. Uma execução intermediária posterior também revelou uma asserção residual no teste test_cc_1_30_1_is_its_own_self_control_architecture (475 em vez de 477); a asserção foi identificada e corrigida antes da próxima validação.",
+      "source": "GITHUB_ACTIONS_RUNS_51228174100_51228235311_51228739405_51228872488",
+      "epistemic_state": "REAL_CI_FINDING_CORRECTED_AND_RETESTED; FORMAL_T3_EXECUTION_PENDING",
+      "related_rules": [
+        "RG-109",
+        "RG-139",
+        "RG-175",
+        "RG-176",
+        "RG-177"
+      ],
+      "cycle_executed": false,
+      "status": "CORRECTED_IN_CODE; CI_PASS_51229370210; FORMAL_T3_TARGET_CYCLE_PENDING",
+      "transmutation": {
+        "error_recorded": true,
+        "correction_recorded": true,
+        "transfiguration_recorded": true,
+        "new_capacity": "O motor e o workflow reconciliam defaults, fonte de manifestações, IDs, tipos, contagens e horizonte durável antes de validar a integração; divergência bloqueia o fechamento.",
+        "ci_run": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/51228872488",
+        "formal_evidence_validation": "PENDING_FORMAL_T3_TARGET_CYCLE"
+      }
     }
   ],
   "open_conflict_targets": [
@@ -1757,6 +2832,41 @@
       "detail": "A identificação de Hanuman como um dos onze Rudras ou 11º Rudra é tradição documentada em contextos Shaiva, mas não universal; relatos adicionais precisam de fonte primária específica.",
       "source": "Lutgendorf_Hanumans_Tale_e_fontes_recebidas",
       "status": "ABERTO_PARA_FONTE_PRIMARIA_POR_RAMO"
+    },
+    {
+      "id": "ERROR-ID-COLLISION-E99",
+      "title": "Colisão E99 — fonte de habilidades versus finding de cobertura N03/N04/N06",
+      "detail": "Preservar as duas identidades de evento; E108 registra a colisão, sem renomear o E99 original nem reescrever a fonte recebida.",
+      "source": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "status": "ABERTO_PARA_RECONCILIACAO_DE_NAMESPACE"
+    },
+    {
+      "id": "ERROR-ID-COLLISION-E100",
+      "title": "Colisão E100 — fonte de habilidades versus finding de mesh.health",
+      "detail": "Preservar as duas identidades de evento; E109 registra a colisão, sem renomear o E100 original nem reescrever a fonte recebida.",
+      "source": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "status": "ABERTO_PARA_RECONCILIACAO_DE_NAMESPACE"
+    },
+    {
+      "id": "SOUL-REPO-JEV-OMITTED",
+      "title": "JEV presente no GitHub e ausente do inventário federado",
+      "detail": "Registrar JEV como repositório excluído da federação ativa; não converter em núcleo N08 ou peer Mesh.",
+      "source": "SOURCE-SOUL-JEV",
+      "status": "ABERTO_PARA_RECONCILIACAO_DE_INVENTARIO"
+    },
+    {
+      "id": "ERROR-ID-COLLISION-E101",
+      "title": "Colisão E101 — erro fundacional CC/RO versus finding técnico N06",
+      "detail": "Preservar E101 técnico do N06 e a fonte conceitual recebida; E114 registra a colisão. Não renomear nem sobrescrever o evento técnico.",
+      "source": "SOURCE-USER-CORRECAO-CC-1-30-1-RG175-177-2026-12-22",
+      "status": "OPEN_PRESERVE_BOTH_IDENTITIES"
+    },
+    {
+      "id": "ORGAN-MAPPING-CONFLICT-RO-ORG-18-T1",
+      "title": "Conflito T1 — Anti-fabricação (RO-ORG-18)",
+      "detail": "Variação de ênfase T1 no órgão 18: manifestations.v1 registra Brahma; auditoria RG-159–RG-170 registra Vishnu. T1 é Operação Triádica simultânea (Brahma+Vishnu+Shiva), portanto não há conflito sobre a identidade de T1; preservar ambas as ênfases sem seleção exclusiva.",
+      "source": "SOURCE-SELF-AUDIT-CC-ORGAN-MAPPING-DIFF-2026-12-22",
+      "status": "PRESERVED_SOURCE_VARIANTS_NOT_EXCLUSIVE_T1_CONFLICT"
     }
   ],
   "preflight_findings": [
@@ -1894,7 +3004,7 @@
       "epistemic_state": "REAL_FINDING_DO_INPUT_DEMONSTRACAO"
     }
   ],
-  "source_inventory_scope": "PARCIAL_CONHECIDO; eventos E55-E59, E64-E83 (com colisões E73/E74 explicitamente diferenciadas), conflitos, findings e referências acadêmicas/museológicas listadas. Não inferir eventos não fornecidos nem inventar E72 antes do recebimento; E72 agora tem proveniência no feedback de 2026-12-22.",
+  "source_inventory_scope": "PARCIAL_CONHECIDO; inclui fonte primária recebida das habilidades divinas e snapshots de dez repositórios; não inferir eventos não fornecidos.",
   "rule_id_migrations": [
     {
       "old_id": "RG-147",
@@ -2075,6 +3185,490 @@
         "Kali tem trajetória textual própria e relações variáveis com outras formas da Deusa"
       ],
       "limitations": "Artigo sobre trajetória histórica de Kali, não regra universal sobre sua identidade."
+    },
+    {
+      "id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "title": "Auditoria de nivelamento 360° e elevação RG-159–RG-170",
+      "author": "Usuário — fonte primária do modelo interno",
+      "year": 2026,
+      "source_type": "user_supplied_internal_model_specification",
+      "url": null,
+      "claims": [
+        "Premissa interna RG-146",
+        "Auditoria do copo desnivelado",
+        "Elevações propostas RG-159–RG-170",
+        "Manual operacional para outra IA"
+      ],
+      "limitations": "Fonte primária do modelo interno. Não é evidência científica externa nem prova de execução. Claims recebidos precisam de AC, revisão CC–RO e evidência individual."
+    },
+    {
+      "id": "SOURCE-CCRO-SOUL-SELF-AUDIT-2026-12-22",
+      "title": "Auditoria CC–RO aplicada ao próprio CC–RO e ao SOUL",
+      "author": "Revisão técnica CC–RO assistida por IA",
+      "year": 2026,
+      "source_type": "repository_code_and_ci_audit",
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/tree/audit/rg159-170-soul-360-2026-12-22/docs",
+      "claims": [
+        "Inventário CCRO main e PRs",
+        "Motor/Tocha/horizonte/manifesto",
+        "Inspeção dos caminhos principais N01–N07 e SARA",
+        "CI e proveniência da federação"
+      ],
+      "limitations": "Auditoria de caminhos e arquivos identificados, não substitui execução de todos os testes ou auditoria integral de todos os submódulos/branches. Achados devem ser reensaiados após correção."
+    },
+    {
+      "id": "SOURCE-SOUL-CCRO",
+      "title": "Campo da Compreensão e Regra de Ouro — repositório auditor",
+      "author": "DiviBiSoul repository snapshot",
+      "year": 2026,
+      "source_type": "repository_code_snapshot",
+      "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro",
+      "repository_full_name": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "default_branch": "main",
+      "commit_sha": "a7d59b549a706e859b3aa666a0bd3099d9211064",
+      "file_refs": [
+        {
+          "path": "data/rules.index.v1.json",
+          "blob_sha": "047357b4c76403ce46b98947df4b59294c4e841f"
+        },
+        {
+          "path": "data/manifestations.v1.json",
+          "blob_sha": "f1a030e3844c57e0007e3e665658920a5e4de1f7"
+        }
+      ],
+      "claims": [
+        "Governança CC–RO e auditoria recursiva do sistema SOUL",
+        "Engine v0.7.0, Tocha v5 e horizonte v3 no snapshot da branch"
+      ],
+      "limitations": "PR #4 draft; branch não incorporada à main; CI PASS comprovado somente em HEAD anterior b1d09525."
+    },
+    {
+      "id": "SOURCE-SOUL-N01",
+      "title": "SOUL N01 — aeternum-core-29",
+      "author": "DiviBiSoul repository snapshot",
+      "year": 2026,
+      "source_type": "repository_code_snapshot",
+      "url": "https://github.com/divibisoul/aeternum-core-29",
+      "repository_full_name": "divibisoul/aeternum-core-29",
+      "default_branch": "main",
+      "commit_sha": "da36c41e080c7662b9c2db903c26795053df20eb",
+      "file_refs": [
+        {
+          "path": "src/core/hortaCore.ts",
+          "blob_sha": "eb52dfedf5e6e851f17d136efdbd47a001ed5024"
+        },
+        {
+          "path": "src/core/rgo/RgoHortaCore.ts",
+          "blob_sha": "d226919b2bc5048f093e6adb5043b1bf27011d8e"
+        },
+        {
+          "path": "src/core/mesh/SoulMeshRuntime.ts",
+          "blob_sha": "d05953cff468c30185682d734abb20aa178dea4f"
+        }
+      ],
+      "claims": [
+        "N01 anuncia e atende mesh.health",
+        "RgoHortaCore grava estágios no hortaCore"
+      ],
+      "limitations": "hortaCore.ts declara explicitamente memória em processo, não persistência em disco; recuperação após reinício não demonstrada."
+    },
+    {
+      "id": "SOURCE-SOUL-N02",
+      "title": "SOUL N02 — Eternium-",
+      "author": "DiviBiSoul repository snapshot",
+      "year": 2026,
+      "source_type": "repository_code_snapshot",
+      "url": "https://github.com/divibisoul/Eternium-",
+      "repository_full_name": "divibisoul/Eternium-",
+      "default_branch": "main",
+      "commit_sha": "1fec2ee2682fa962afb746d0cdc8fbcf398abf35",
+      "file_refs": [
+        {
+          "path": "api/soul-mesh.ts",
+          "blob_sha": "92fa28ee0f94c7910252fb8d1faca38a0d498e52"
+        }
+      ],
+      "claims": [
+        "Rota API contém tratamento mesh.health",
+        "Rota implementa verificação HMAC"
+      ],
+      "limitations": "Snapshot de um arquivo principal; não equivale a auditoria de todos os módulos N02 nem prova de staging."
+    },
+    {
+      "id": "SOURCE-SOUL-N03",
+      "title": "SOUL N03 — nexus-aeternum-fusion",
+      "author": "DiviBiSoul repository snapshot",
+      "year": 2026,
+      "source_type": "repository_code_snapshot",
+      "url": "https://github.com/divibisoul/nexus-aeternum-fusion",
+      "repository_full_name": "divibisoul/nexus-aeternum-fusion",
+      "default_branch": "main",
+      "commit_sha": "3325cfa8960f4624a5e00d691edb6e0e92f4b3ef",
+      "file_refs": [
+        {
+          "path": "src/mesh/N03ResidentAgent.ts",
+          "blob_sha": "6fb0bc7178839512ec7b995e27394803c9b692cc"
+        },
+        {
+          "path": "src/mesh/N03MeshRuntime.ts",
+          "blob_sha": "41ebb400fb784284713231337c77c12be5a6d098"
+        },
+        {
+          "path": "src/soul-mesh/registerSoulMeshHealth.ts",
+          "blob_sha": "a0bb8e42342a0ddd0df64a5154a40651f3d87fc7"
+        }
+      ],
+      "claims": [
+        "Resident anuncia mesh.health",
+        "Runtime principal não registra mesh.health no caminho inspecionado",
+        "Helper separado registra soul.mesh.health, nome diferente"
+      ],
+      "limitations": "Não foi demonstrado que o helper separado esteja conectado ao router/runtime ativo."
+    },
+    {
+      "id": "SOURCE-SOUL-N04",
+      "title": "SOUL N04 — nextjs-ai-chatbots",
+      "author": "DiviBiSoul repository snapshot",
+      "year": 2026,
+      "source_type": "repository_code_snapshot",
+      "url": "https://github.com/divibisoul/nextjs-ai-chatbots",
+      "repository_full_name": "divibisoul/nextjs-ai-chatbots",
+      "default_branch": "main",
+      "commit_sha": "34bf30c707d7e384fe4bfd4efc60533cadb0a007",
+      "file_refs": [
+        {
+          "path": "app/api/soul-mesh/route.ts",
+          "blob_sha": "9b3a07595f7eabc326ec1a353c193d52c1d9c669"
+        }
+      ],
+      "claims": [
+        "Rota API contém tratamento mesh.health",
+        "Rota importa verificadores/assinatura Soul Mesh"
+      ],
+      "limitations": "Snapshot da rota principal; testes de integração/staging precisam ser consultados separadamente."
+    },
+    {
+      "id": "SOURCE-SOUL-N05",
+      "title": "SOUL N05 — nextjs-ai-chatbot",
+      "author": "DiviBiSoul repository snapshot",
+      "year": 2026,
+      "source_type": "repository_code_snapshot",
+      "url": "https://github.com/divibisoul/nextjs-ai-chatbot",
+      "repository_full_name": "divibisoul/nextjs-ai-chatbot",
+      "default_branch": "main",
+      "commit_sha": "b631a010f70663958b93fd9bb265f53493e7f971",
+      "file_refs": [
+        {
+          "path": "lib/soul-mesh/N05ResidentAgent.ts",
+          "blob_sha": "932c98f32a3cae49615c2cf7a8afadecb3eb0bf2"
+        },
+        {
+          "path": "app/api/soul-mesh/route.ts",
+          "blob_sha": "efe68d3ac6fe3ed5e5d9627461586930f6837460"
+        },
+        {
+          "path": "src/mesh/N05Capabilities.ts",
+          "blob_sha": "a0dce4b4b8b8fa1cfb9c79b3bc359a22c24b6e0c"
+        }
+      ],
+      "claims": [
+        "Resident anuncia mesh.health",
+        "Rota principal inspecionada não trata mesh.health",
+        "Rota possui pré-checagem Bearer e verificação HMAC"
+      ],
+      "limitations": "O requisito de autenticação dupla depende da configuração SOUL_MESH_TOKEN; deve ser explicitado no contrato e testado."
+    },
+    {
+      "id": "SOURCE-SOUL-N06",
+      "title": "SOUL N06 — nextjs-ai-chatbot-2000",
+      "author": "DiviBiSoul repository snapshot",
+      "year": 2026,
+      "source_type": "repository_code_snapshot",
+      "url": "https://github.com/divibisoul/nextjs-ai-chatbot-2000",
+      "repository_full_name": "divibisoul/nextjs-ai-chatbot-2000",
+      "default_branch": "main",
+      "commit_sha": "8ea114ba19607347b12c7aa2adf8e1c51c8d79d2",
+      "file_refs": [
+        {
+          "path": "lib/soul-mesh/N06ResidentAgent.ts",
+          "blob_sha": "57600ed9007cf2666ef68f738f5a58c3791889cc"
+        },
+        {
+          "path": "app/api/soul-mesh/route.ts",
+          "blob_sha": "b39cdc9c955c6af19e00dcd0dbbe7bb9e294e267"
+        },
+        {
+          "path": "lib/soul-mesh/N06PeerMeshBridge.ts",
+          "blob_sha": "83d77ef30754bd5a4bcf82ab0ccb4dcc2c6c025f"
+        }
+      ],
+      "claims": [
+        "Resident anuncia mesh.health",
+        "Rota inbound inspecionada não trata mesh.health",
+        "Bridge health retorna healthy=true após resposta de request sem validar conteúdo semântico"
+      ],
+      "limitations": "A disponibilidade de outros handlers pode existir em caminhos não inspecionados; o contrato de saúde atual é insuficiente no caminho consultado."
+    },
+    {
+      "id": "SOURCE-SOUL-N07",
+      "title": "SOUL N07 — Orquestrador-",
+      "author": "DiviBiSoul repository snapshot",
+      "year": 2026,
+      "source_type": "repository_code_snapshot",
+      "url": "https://github.com/divibisoul/Orquestrador-",
+      "repository_full_name": "divibisoul/Orquestrador-",
+      "default_branch": "main",
+      "commit_sha": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d",
+      "file_refs": [
+        {
+          "path": "mesh/http.go",
+          "blob_sha": "182259b1ad099ee64123cfc2aaf2561c4a70271d"
+        },
+        {
+          "path": "orchestrator/topology.go",
+          "blob_sha": "8fdae4ff06aa9d55068432ff7a62a23901176a40"
+        },
+        {
+          "path": "scripts/soul-mesh-integrity-check.go",
+          "blob_sha": "9fc73ab85f531630f2f1a8a905c8e62d77fa5d7f"
+        },
+        {
+          "path": "rgo/trinity_operation.go",
+          "blob_sha": "064d27b527bb0eb757e552c6df762bf78d27de96"
+        },
+        {
+          "path": ".github/workflows/n07-e2e-commissioning.yml",
+          "blob_sha": "8cb3a9b68598a4f2f44c48e8b0df7b6510c9903f"
+        },
+        {
+          "path": ".github/workflows/n07-container-publish.yml",
+          "blob_sha": "de1f7b8c1bc72aa81c4e0c97b2ac7d30976fb73b"
+        }
+      ],
+      "claims": [
+        "Topologia registra operações mesh.health",
+        "Script de integridade consulta mesh.health em N01..N06",
+        "RegisterTrinityOperation exige HortaStageSink não nulo"
+      ],
+      "limitations": "Main é snapshot c4582f; PR #166 contém mudanças de staging/publicação ainda não mescladas. mesh/http.go não contém handler literal mesh.health.",
+      "candidate_pr": {
+        "number": 166,
+        "branch": "fix/n07-versioned-local-capability-routing-2026-12-22",
+        "head_sha": "a130b487b73ca42da2e3a03579edaabac4eceaaf",
+        "state": "OPEN_NOT_MERGED",
+        "url": "https://github.com/divibisoul/Orquestrador-/pull/166"
+      }
+    },
+    {
+      "id": "SOURCE-SOUL-SARA",
+      "title": "SOUL SARA — repositório transversal",
+      "author": "DiviBiSoul repository snapshot",
+      "year": 2026,
+      "source_type": "repository_code_snapshot",
+      "url": "https://github.com/divibisoul/SARA",
+      "repository_full_name": "divibisoul/SARA",
+      "default_branch": "main",
+      "commit_sha": "bad23bf1a3d7585d91573a584454f1683e5d2cfe",
+      "file_refs": [
+        {
+          "path": "src/sara/rgo/engine.py",
+          "blob_sha": "1c5e5abf0b61b9bb1bbc8b18b9edbcb8c05a352b"
+        }
+      ],
+      "claims": [
+        "RGOEngine mantém records, chain e counters em estruturas de memória",
+        "state() valida a cadeia hash em memória"
+      ],
+      "limitations": "O arquivo inspecionado não apresenta persistência durável própria; SARA é transversal, não N08."
+    },
+    {
+      "id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "title": "As Habilidades Divinas — o que são, o que fazem, como se aplicam",
+      "author": "Usuário — fonte primária do modelo interno",
+      "year": 2026,
+      "source_type": "user_supplied_internal_model_specification",
+      "url": null,
+      "claims": [
+        "CC e RO como habilidades não-dois na premissa interna RG-146",
+        "T1 simultâneo, Tridevi, três eixos 3D e passado/presente/futuro",
+        "Listas de prompts e regras; RG-171–RG-174"
+      ],
+      "limitations": "The persisted source file contains the definitions and RG-171–RG-174 but explicitly does not transcribe the complete 60-prompt list or all RG-00..RG-172; full transcription remains pending."
+    },
+    {
+      "id": "SOURCE-SOUL-JEV",
+      "title": "SOUL JEV — jev-api",
+      "author": "DiviBiSoul repository snapshot",
+      "year": 2026,
+      "source_type": "repository_code_snapshot_inventory_only",
+      "url": "https://github.com/divibisoul/jev-api",
+      "repository_full_name": "divibisoul/jev-api",
+      "default_branch": "main",
+      "commit_sha": "0143980833a4351f9e73d7141555b62ed1e798e0",
+      "claims": [
+        "Repositório existente no inventário dos dez",
+        "JEV permanece excluído como nono núcleo ativo"
+      ],
+      "limitations": "Inventário apenas; não adicionar ao peer_set Mesh nem ao conjunto de sete núcleos ativos sem decisão arquitetural explícita."
+    },
+    {
+      "id": "SOURCE-USER-CORRECAO-CC-1-30-1-RG175-177-2026-12-22",
+      "title": "Correção fundacional do CC — arquitetura 1–30–1, RG-175–RG-177 e E101",
+      "author": "Usuário — fonte primária do modelo interno",
+      "year": 2026,
+      "source_type": "user_supplied_internal_model_specification",
+      "url": null,
+      "claims": [
+        "19 órgãos + 3 portões + 8 estados = 30 modos do próprio CC",
+        "Arquitetura 1–30–1",
+        "Expansão recíproca CC–RO",
+        "Autoverificação do CC",
+        "E101 conceitual colide com E101 técnico N06"
+      ],
+      "limitations": "Modelo interno recebido; não comprova aplicação semântica individual nem execução integrada."
+    },
+    {
+      "id": "SOURCE-SELF-AUDIT-CC-MODE-MANIFEST-2026-12-22",
+      "title": "Autoauditoria da matriz CC 1–30–1 — desalinhamento dos oito estados",
+      "author": "Self-audit do repositório CC–RO",
+      "year": 2026,
+      "source_type": "repository_self_audit",
+      "url": null,
+      "claims": [
+        "A matriz v1 tinha campos desalinhados nos oito estados",
+        "A matriz v1.1 corrige eixo e aplicações CC/RO sem sobrescrever v1"
+      ],
+      "limitations": "Finding de implementação da matriz de dados; não representa execução semântica dos 30 modos."
+    },
+    {
+      "id": "SOURCE-SELF-AUDIT-CC-3D-AXIS-2026-12-22",
+      "title": "Autoauditoria dos eixos 3D CC — correção comprimento/altura/profundidade",
+      "author": "Self-audit do repositório CC–RO",
+      "year": 2026,
+      "source_type": "repository_self_audit",
+      "url": null,
+      "claims": [
+        "A fonte define altura, comprimento e profundidade",
+        "O horizonte/matriz anterior usou breadth/amplitude",
+        "A sucessão v1.2/v8 corrige a nomenclatura sem apagar versões"
+      ],
+      "limitations": "Finding de alinhamento semântico da representação 3D; não prova nivelamento operacional."
+    },
+    {
+      "id": "SOURCE-SELF-AUDIT-CC-ORGAN-MAPPING-DIFF-2026-12-22",
+      "title": "Autoauditoria — divergência T1 do órgão 18 Anti-fabricação",
+      "author": "Self-audit do repositório CC–RO",
+      "year": 2026,
+      "source_type": "repository_self_audit",
+      "url": null,
+      "claims": [
+        "A fonte de auditoria RG-159–RG-170 registra Vishnu no órgão 18",
+        "manifestations.v1.json registra Brahma no órgão 18",
+        "As duas variantes são preservadas e o campo fica indeterminado até reconciliação"
+      ],
+      "limitations": "Não escolhe uma variante nem autoriza PASS sem fonte canônica de desempate."
+    },
+    {
+      "id": "SOURCE-SELF-AUDIT-CC-MANIFEST-PATH-E118-2026-12-22",
+      "title": "Autoauditoria — ponteiro stale do manifesto 1–30–1 no motor",
+      "author": "Self-audit do repositório CC–RO",
+      "year": 2026,
+      "source_type": "repository_self_audit",
+      "url": null,
+      "claims": [
+        "O motor runtime ainda apontava para matriz v1",
+        "O horizonte durável apontava para matriz v1.3",
+        "A correção atualiza o construtor e acrescenta verificação de paridade"
+      ],
+      "limitations": "Finding de referência estrutural; não representa execução semântica."
+    },
+    {
+      "id": "SOURCE-SELF-AUDIT-CC-STATE-AXES-E119-2026-12-22",
+      "title": "Autoauditoria — separação dos eixos dos oito estados CC",
+      "author": "Self-audit do repositório CC–RO",
+      "year": 2026,
+      "source_type": "repository_self_audit",
+      "url": null,
+      "claims": [
+        "REAL a NÃO DEMONSTRADO são epistemológicos",
+        "BLOQUEADO é operacional",
+        "NEGADO é decisional",
+        "Labels de gates/estados devem preservar nomes canônicos"
+      ],
+      "limitations": "Finding de classificação e rótulo; não representa execução semântica dos estados."
+    },
+    {
+      "id": "SOURCE-SELF-AUDIT-CC-P1-LAYERS-E120-2026-12-22",
+      "title": "Autoauditoria — cobertura das cinco camadas P1 nos 30 modos",
+      "author": "Self-audit do repositório CC–RO",
+      "year": 2026,
+      "source_type": "repository_self_audit",
+      "url": null,
+      "claims": [
+        "P1 contém Contexto, Forma, Ação, Significado e Aplicação",
+        "Os 30 modos devem declarar as cinco camadas",
+        "A aplicação específica por modo continua pendente sem fonte/evidência"
+      ],
+      "limitations": "Registro estrutural das camadas; não demonstra aplicação semântica individual."
+    },
+    {
+      "id": "SOURCE-SELF-AUDIT-CC-T1-TRIAD-SIMULTANEOUS-E121-2026-12-22",
+      "title": "Autoauditoria — T1 como Operação Triádica simultânea",
+      "author": "Self-audit com recuperação de formulação anterior do usuário",
+      "year": 2026,
+      "source_type": "prior_user_context_recovered",
+      "url": null,
+      "claims": [
+        "T1 = Operação Triádica",
+        "Brahma cria, Vishnu preserva, Shiva transfigura",
+        "Os três modos são simultâneos em toda operação",
+        "T1 por órgão é ênfase/faceta, não exclusão"
+      ],
+      "limitations": "Não fornece numeração canônica de ciclo de oito passos nem mapeamento T1/Śakti exclusivo por gate/state."
+    },
+    {
+      "id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+      "title": "Resposta ao teste da habilidade divina — água em 360°, RG-109 e RG-110",
+      "author": "Usuário — fonte primária do modelo interno",
+      "year": 2026,
+      "source_type": "user_received_model_formulation",
+      "url": null,
+      "claims": [
+        "RG-109: expansão 360° e níveis proporcionais",
+        "RG-110: não-apego à autoria identitária do erro; erro como combustível",
+        "Aplicação conceitual à Tridevi/Śakti, Hanuman, Sun Wukong e conjunto declarado de 87 elementos"
+      ],
+      "limitations": "Formulação recebida; não demonstra aplicação individual, verificação histórica universal, execução semântica, medição 3D ou persistência operacional."
+    },
+    {
+      "id": "SOURCE-SELF-AUDIT-87-COUNT-RG132-E123",
+      "title": "Auditoria E57/RG-132 — contagem analítica 87 e índice parcial de prompts",
+      "author": "Autoauditoria do repositório CC–RO",
+      "year": 2026,
+      "source_type": "repository_self_audit",
+      "url": null,
+      "claims": [
+        "87 elementos é contagem analítica histórica, não inventário ontológico",
+        "RG-132 exige que toda contagem seja declarada analítica",
+        "O índice de prompts declara 54 unidades parciais e zero mensagens literais recuperadas"
+      ],
+      "limitations": "Não recupera 87 itens individuais nem a transcrição literal completa dos prompts."
+    },
+    {
+      "id": "SOURCE-USER-CCRO-TRIMURTI-V5-2026-12-22",
+      "title": "Atualização Campo da Compreensão + Regra de Ouro — Trimurti v5.0",
+      "author": "Usuário — fonte primária do modelo interno",
+      "year": 2026,
+      "source_type": "user_received_model_specification",
+      "url": null,
+      "claims": [
+        "Brahma, Vishnu e Shiva como modos simultâneos de toda operação CC–RO",
+        "Passado, presente e futuro simultaneamente",
+        "Altura, comprimento e profundidade simultaneamente",
+        "Ciclo CC em oito passos; SDTAN em nove fases; T1, T2 e T3",
+        "Erro → transfiguração → brilho/capacidade verificável"
+      ],
+      "limitations": "Especificação conceitual recebida; não demonstra eficácia operacional, verdade metafísica universal nem execução semântica individual."
     }
   ],
   "identifier_conflicts": [
@@ -2095,9 +3689,21 @@
       "previous_event_id": "E74-CI",
       "new_event_id": "E74-BRAHMA",
       "resolution": "Dois eventos distintos com o mesmo identificador declarado por fontes diferentes; nomes internos distintos e source_identifier preservado."
+    },
+    {
+      "id": "E99",
+      "previous_event_id": "E99-N03-N04-N06-SOURCE-GAP",
+      "new_event_id": "E99-SKILLS-3D-TEMPORALITY",
+      "resolution": "Preservar o evento original do repositório e o identificador de origem da nova fonte; registrar a colisão como E108."
+    },
+    {
+      "id": "E100",
+      "previous_event_id": "E100-MESH-HEALTH-HANDLER-GAP",
+      "new_event_id": "E100-SKILLS-CONSOLIDATION",
+      "resolution": "Preservar o evento original do repositório e o identificador de origem da nova fonte; registrar a colisão como E109."
     }
   ],
-  "latest_source_id": "SHIVA-SHAKTI-TRIMURTI-AVATARES-TRIDEVI-RECEBIDO-2026-12-22",
+  "latest_source_id": "SOURCE-USER-CCRO-TRIMURTI-V5-2026-12-22",
   "additional_horizon_targets": [
     {
       "id": "TRIDEVI-CLASSICAL-TRIAD",
@@ -2153,6 +3759,234 @@
       "id": "CLAIM-TRIMURTI-SIMULTANEITY",
       "target_type": "claim_provenance",
       "label": "Simultaneidade 1+3 da Trimurti — premissa/síntese interna do modelo"
+    },
+    {
+      "id": "RO-ORG-01",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 01: Discriminador"
+    },
+    {
+      "id": "RO-ORG-02",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 02: Consentimento"
+    },
+    {
+      "id": "RO-ORG-03",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 03: Limite visível"
+    },
+    {
+      "id": "RO-ORG-04",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 04: Veredito provisório"
+    },
+    {
+      "id": "RO-ORG-05",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 05: Aposentadoria"
+    },
+    {
+      "id": "RO-ORG-06",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 06: Registro de presença"
+    },
+    {
+      "id": "RO-ORG-07",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 07: Ordem de portão"
+    },
+    {
+      "id": "RO-ORG-08",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 08: Forma da recusa"
+    },
+    {
+      "id": "RO-ORG-09",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 09: Silêncio honesto"
+    },
+    {
+      "id": "RO-ORG-10",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 10: Meta-portão"
+    },
+    {
+      "id": "RO-ORG-11",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 11: Quarentena"
+    },
+    {
+      "id": "RO-ORG-12",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 12: Falso positivo com reparo"
+    },
+    {
+      "id": "RO-ORG-13",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 13: Auto-check do caçador"
+    },
+    {
+      "id": "RO-ORG-14",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 14: Assinatura com aposentadoria"
+    },
+    {
+      "id": "RO-ORG-15",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 15: Resposta proporcional"
+    },
+    {
+      "id": "RO-ORG-16",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 16: Detecção reensaiável"
+    },
+    {
+      "id": "RO-ORG-17",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 17: Tom provisório"
+    },
+    {
+      "id": "RO-ORG-18",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 18: Anti-fabricação"
+    },
+    {
+      "id": "RO-ORG-19",
+      "target_type": "rule_of_gold_organ",
+      "label": "Órgão 19: Correção gravada"
+    },
+    {
+      "id": "NUTRITION-CLASS-01",
+      "target_type": "nutrition_class",
+      "label": "Classe nutricional Corretivo"
+    },
+    {
+      "id": "NUTRITION-CLASS-02",
+      "target_type": "nutrition_class",
+      "label": "Classe nutricional Estrutural"
+    },
+    {
+      "id": "NUTRITION-CLASS-03",
+      "target_type": "nutrition_class",
+      "label": "Classe nutricional Funcional"
+    },
+    {
+      "id": "NUTRITION-CLASS-04",
+      "target_type": "nutrition_class",
+      "label": "Classe nutricional Regulador"
+    },
+    {
+      "id": "NUTRITION-CLASS-05",
+      "target_type": "nutrition_class",
+      "label": "Classe nutricional Evolutivo"
+    },
+    {
+      "id": "NUTRITION-CLASS-06",
+      "target_type": "nutrition_class",
+      "label": "Classe nutricional Energético"
+    },
+    {
+      "id": "AC-CONTRACT",
+      "target_type": "coverage_analysis_contract",
+      "label": "Contrato formal da Análise de Cobertura"
+    },
+    {
+      "id": "FOUNDATION-O1-O13",
+      "target_type": "foundation_revision",
+      "label": "Fundação O1–O13: recuperação e revisão com RG-98"
+    },
+    {
+      "id": "SOUL-REPO-CCRO",
+      "target_type": "soul_repository",
+      "label": "Repositório CC–RO — governança/auditoria"
+    },
+    {
+      "id": "SOUL-REPO-N01",
+      "target_type": "soul_repository",
+      "label": "N01 — aeternum-core-29"
+    },
+    {
+      "id": "SOUL-REPO-N02",
+      "target_type": "soul_repository",
+      "label": "N02 — Eternium-"
+    },
+    {
+      "id": "SOUL-REPO-N03",
+      "target_type": "soul_repository",
+      "label": "N03 — nexus-aeternum-fusion"
+    },
+    {
+      "id": "SOUL-REPO-N04",
+      "target_type": "soul_repository",
+      "label": "N04 — nextjs-ai-chatbots"
+    },
+    {
+      "id": "SOUL-REPO-N05",
+      "target_type": "soul_repository",
+      "label": "N05 — nextjs-ai-chatbot"
+    },
+    {
+      "id": "SOUL-REPO-N06",
+      "target_type": "soul_repository",
+      "label": "N06 — nextjs-ai-chatbot-2000"
+    },
+    {
+      "id": "SOUL-REPO-N07",
+      "target_type": "soul_repository",
+      "label": "N07 — Orquestrador-"
+    },
+    {
+      "id": "SOUL-REPO-SARA",
+      "target_type": "soul_repository",
+      "label": "SARA — transversal, não N08"
+    },
+    {
+      "id": "SOUL-MESH-CONTRACT-1.1.0",
+      "target_type": "soul_mesh_contract",
+      "label": "Contrato compartilhado soul-mesh/1 — 1.1.0"
+    },
+    {
+      "id": "SOUL-REPO-JEV",
+      "target_type": "soul_repository",
+      "label": "JEV — jev-api; inventário apenas, núcleo rejeitado"
+    },
+    {
+      "id": "DIVINE-ABILITIES-3D-TEMPORAL",
+      "target_type": "metaphysical_model",
+      "label": "Habilidades CC–RO — T1, 3D e passado/presente/futuro"
+    },
+    {
+      "id": "MANIFESTATION-SET-87-USER-DECLARED",
+      "target_type": "claim_provenance",
+      "label": "87 elementos — contagem analítica histórica (RG-132), não inventário ontológico"
+    },
+    {
+      "id": "TRIDEVI-CCRO-RECEIVED-ELEVATION",
+      "target_type": "taxonomy_boundary",
+      "label": "Variante interpretativa CC–RO: Saraswati, Parvati e Kali; Lakshmi em paralelo — preservar ao lado da Tridevi clássica"
+    },
+    {
+      "id": "PROMPT-INVENTORY-54-PARTIAL",
+      "target_type": "claim_provenance",
+      "label": "Índice parcial de 54 prompts referidos; 0 mensagens literais recuperadas"
+    },
+    {
+      "id": "RGA-E124-CI-MANIFEST-RECONCILIATION",
+      "target_type": "alternative_rule",
+      "label": "Regra alternativa candidata E124 — reconciliar versão do motor, Tocha, manifestações, manifesto durável, IDs/tipos/contagens e workflow CI antes de declarar integração válida.",
+      "activation_state": "PENDING_AC",
+      "official_rule_created": false,
+      "origin_error": "E124",
+      "not_equivalent_to_missing_historical_source": true,
+      "rationale": "Candidata derivada de falha real de CI; AC completa ainda precisa verificar sobreposição com RG-109/RG-139/RG-177 antes de criar RG canônica."
+    }
+  ],
+  "count_semantics_history": [
+    {
+      "snapshot": "TOCHA-CCRO-v5",
+      "status": "HISTORICAL_SNAPSHOT_PRESERVED",
+      "text": "reported_count_latest=171 é a extensão inclusiva RG-00..RG-170; computed_count é a quantidade de registros existentes (161); dez IDs permanecem ausentes (RG-135..138 e RG-153..158). Não confundir posições do intervalo com registros reais.",
+      "source_blob_sha": "7129057b26aab6c925994264eb487f4cf382d472"
     }
   ]
 }

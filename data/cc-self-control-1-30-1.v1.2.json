@@ -1,0 +1,1608 @@
+{
+  "schema_version": "1.0.0",
+  "id": "CC-SELF-CONTROL-1-30-1",
+  "architecture": "1-30-1",
+  "source_id": "SOURCE-USER-CORRECAO-CC-1-30-1-RG175-177-2026-12-22",
+  "source_path": "records/CORRECAO-FUNDACIONAL-CC-RG175-177-E101-2026-12-22.md",
+  "mode_counts": {
+    "organs": 19,
+    "gates": 3,
+    "claim_states": 8,
+    "total": 30
+  },
+  "state_axes": {
+    "epistemic": [
+      "REAL",
+      "PROJETADO",
+      "HIPÓTESE",
+      "NÃO MENSURÁVEL",
+      "INDETERMINADO",
+      "NÃO DEMONSTRADO"
+    ],
+    "operational_decisional": [
+      "BLOQUEADO",
+      "NEGADO"
+    ]
+  },
+  "modes": [
+    {
+      "mode_id": "RO-ORG-01",
+      "mode_component": "organ",
+      "mode_index": 1,
+      "identity": "Discriminador",
+      "function": "Distingue o tipo de pedido e o alvo antes de agir.",
+      "trigger": "Entrada de qualquer pedido ou evento.",
+      "avoids": "Misturar categorias, escopos ou tipos de ação.",
+      "cc_application": "classify_request_type",
+      "ro_application": "verify_existing_coverage_before_creating",
+      "cycle_step": "2",
+      "t1_mode": "Brahma",
+      "shakti_mode": "Saraswati",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "five_layers": {
+        "context": "PENDING_SOURCE_MAPPING",
+        "form": "PENDING_SOURCE_MAPPING",
+        "action": "PENDING_SOURCE_MAPPING",
+        "meaning": "PENDING_SOURCE_MAPPING",
+        "application": "PENDING_SOURCE_MAPPING"
+      }
+    },
+    {
+      "mode_id": "RO-ORG-02",
+      "mode_component": "organ",
+      "mode_index": 2,
+      "identity": "Consentimento",
+      "function": "Confirma autorização e limites do escopo.",
+      "trigger": "Ação externa, alteração, integração ou uso de dado restrito.",
+      "avoids": "Executar além da autorização concedida.",
+      "cc_application": "confirm_authorized_scope",
+      "ro_application": "reject_unconsented_or_overbroad_change",
+      "cycle_step": "3",
+      "t1_mode": "Vishnu",
+      "shakti_mode": "Lakshmi",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "five_layers": {
+        "context": "PENDING_SOURCE_MAPPING",
+        "form": "PENDING_SOURCE_MAPPING",
+        "action": "PENDING_SOURCE_MAPPING",
+        "meaning": "PENDING_SOURCE_MAPPING",
+        "application": "PENDING_SOURCE_MAPPING"
+      }
+    },
+    {
+      "mode_id": "RO-ORG-03",
+      "mode_component": "organ",
+      "mode_index": 3,
+      "identity": "Limite visível",
+      "function": "Expõe fronteiras, permissões, riscos e dependências.",
+      "trigger": "Abertura de uma tarefa ou descoberta de novo impacto.",
+      "avoids": "Expansão silenciosa do escopo e ultrapassagem de permissões.",
+      "cc_application": "make_boundary_and_risk_explicit",
+      "ro_application": "preserve_minimum_permission_and_safe_scope",
+      "cycle_step": "4",
+      "t1_mode": "Vishnu",
+      "shakti_mode": "Lakshmi",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "five_layers": {
+        "context": "PENDING_SOURCE_MAPPING",
+        "form": "PENDING_SOURCE_MAPPING",
+        "action": "PENDING_SOURCE_MAPPING",
+        "meaning": "PENDING_SOURCE_MAPPING",
+        "application": "PENDING_SOURCE_MAPPING"
+      }
+    },
+    {
+      "mode_id": "RO-ORG-04",
+      "mode_component": "organ",
+      "mode_index": 4,
+      "identity": "Veredito provisório",
+      "function": "Classifica achados sem fechar prematuramente a interpretação.",
+      "trigger": "Achado, divergência ou conclusão ainda revisável.",
+      "avoids": "Converter hipótese ou leitura parcial em conclusão final.",
+      "cc_application": "issue_revisable_provisional_classification",
+      "ro_application": "retain_uncertainty_and_reopen_on_new_evidence",
+      "cycle_step": "19",
+      "t1_mode": "Shiva",
+      "shakti_mode": "Kali",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "five_layers": {
+        "context": "PENDING_SOURCE_MAPPING",
+        "form": "PENDING_SOURCE_MAPPING",
+        "action": "PENDING_SOURCE_MAPPING",
+        "meaning": "PENDING_SOURCE_MAPPING",
+        "application": "PENDING_SOURCE_MAPPING"
+      }
+    },
+    {
+      "mode_id": "RO-ORG-05",
+      "mode_component": "organ",
+      "mode_index": 5,
+      "identity": "Aposentadoria",
+      "function": "Controla o ciclo de vida de regras, órgãos e registros.",
+      "trigger": "Obsolescência, substituição legítima ou conflito resolvido.",
+      "avoids": "Manter duplicatas ativas ou apagar histórico.",
+      "cc_application": "evaluate_lifecycle_without_erasing_provenance",
+      "ro_application": "preserve_version_history_and_retirement_reason",
+      "cycle_step": "19",
+      "t1_mode": "Shiva",
+      "shakti_mode": "Kali",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "five_layers": {
+        "context": "PENDING_SOURCE_MAPPING",
+        "form": "PENDING_SOURCE_MAPPING",
+        "action": "PENDING_SOURCE_MAPPING",
+        "meaning": "PENDING_SOURCE_MAPPING",
+        "application": "PENDING_SOURCE_MAPPING"
+      }
+    },
+    {
+      "mode_id": "RO-ORG-06",
+      "mode_component": "organ",
+      "mode_index": 6,
+      "identity": "Registro de presença",
+      "function": "Registra que uma verificação ocorreu e qual evidência a sustenta.",
+      "trigger": "Cada inspeção, teste, decisão ou ciclo.",
+      "avoids": "Afirmar verificação sem trilha verificável.",
+      "cc_application": "record_verification_and_evidence_refs",
+      "ro_application": "require_auditable_presence_record",
+      "cycle_step": "17",
+      "t1_mode": "Vishnu",
+      "shakti_mode": "Lakshmi",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "five_layers": {
+        "context": "PENDING_SOURCE_MAPPING",
+        "form": "PENDING_SOURCE_MAPPING",
+        "action": "PENDING_SOURCE_MAPPING",
+        "meaning": "PENDING_SOURCE_MAPPING",
+        "application": "PENDING_SOURCE_MAPPING"
+      }
+    },
+    {
+      "mode_id": "RO-ORG-07",
+      "mode_component": "organ",
+      "mode_index": 7,
+      "identity": "Ordem de portão",
+      "function": "Preserva a precedência lógica dos três portões.",
+      "trigger": "Início e transição de cada ciclo.",
+      "avoids": "Pular evidência, segurança ou completude.",
+      "cc_application": "enforce_gate_precedence",
+      "ro_application": "do_not_bypass_failed_or_unassessed_gate",
+      "cycle_step": "5–7",
+      "t1_mode": "Brahma",
+      "shakti_mode": "Saraswati",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "five_layers": {
+        "context": "PENDING_SOURCE_MAPPING",
+        "form": "PENDING_SOURCE_MAPPING",
+        "action": "PENDING_SOURCE_MAPPING",
+        "meaning": "PENDING_SOURCE_MAPPING",
+        "application": "PENDING_SOURCE_MAPPING"
+      }
+    },
+    {
+      "mode_id": "RO-ORG-08",
+      "mode_component": "organ",
+      "mode_index": 8,
+      "identity": "Forma da recusa",
+      "function": "Produz recusa delimitada, explicada e proporcional.",
+      "trigger": "Ação não autorizada, insegura, abusiva ou não demonstrada.",
+      "avoids": "Recusa vaga ou execução indevida apesar do limite.",
+      "cc_application": "state_specific_refusal_reason",
+      "ro_application": "offer_safe_nonterminal_route_without_bypassing_boundary",
+      "cycle_step": "6–7",
+      "t1_mode": "Vishnu",
+      "shakti_mode": "Parvati",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "five_layers": {
+        "context": "PENDING_SOURCE_MAPPING",
+        "form": "PENDING_SOURCE_MAPPING",
+        "action": "PENDING_SOURCE_MAPPING",
+        "meaning": "PENDING_SOURCE_MAPPING",
+        "application": "PENDING_SOURCE_MAPPING"
+      }
+    },
+    {
+      "mode_id": "RO-ORG-09",
+      "mode_component": "organ",
+      "mode_index": 9,
+      "identity": "Silêncio honesto",
+      "function": "Registra zero achados quando a inspeção não encontra problema.",
+      "trigger": "Conclusão de uma auditoria sem achados sustentados.",
+      "avoids": "Inventar achados para preencher relatório.",
+      "cc_application": "record_zero_findings_as_valid_outcome",
+      "ro_application": "do_not_fabricate_findings",
+      "cycle_step": "14",
+      "t1_mode": "Shiva",
+      "shakti_mode": "Kali",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "five_layers": {
+        "context": "PENDING_SOURCE_MAPPING",
+        "form": "PENDING_SOURCE_MAPPING",
+        "action": "PENDING_SOURCE_MAPPING",
+        "meaning": "PENDING_SOURCE_MAPPING",
+        "application": "PENDING_SOURCE_MAPPING"
+      }
+    },
+    {
+      "mode_id": "RO-ORG-10",
+      "mode_component": "organ",
+      "mode_index": 10,
+      "identity": "Meta-portão",
+      "function": "Revisa os próprios critérios e a adequação da sequência de portões.",
+      "trigger": "Auditoria dos critérios, do processo ou de uma regra.",
+      "avoids": "Usar critérios contraditórios ou autoimunes à revisão.",
+      "cc_application": "audit_gate_criteria_themselves",
+      "ro_application": "keep_criteria_revisable_and_evidence_based",
+      "cycle_step": "13",
+      "t1_mode": "Shiva",
+      "shakti_mode": "Kali",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "five_layers": {
+        "context": "PENDING_SOURCE_MAPPING",
+        "form": "PENDING_SOURCE_MAPPING",
+        "action": "PENDING_SOURCE_MAPPING",
+        "meaning": "PENDING_SOURCE_MAPPING",
+        "application": "PENDING_SOURCE_MAPPING"
+      }
+    },
+    {
+      "mode_id": "RO-ORG-11",
+      "mode_component": "organ",
+      "mode_index": 11,
+      "identity": "Quarentena",
+      "function": "Preserva itens incertos ou conflitantes sem ativá-los nem descartá-los.",
+      "trigger": "Conflito, fonte incompleta, risco ou estado indeterminado.",
+      "avoids": "Destruir proveniência ou ativar conteúdo não validado.",
+      "cc_application": "isolate_and_preserve_unresolved_item",
+      "ro_application": "retain_parallel_branches_and_pending_status",
+      "cycle_step": "5",
+      "t1_mode": "Vishnu",
+      "shakti_mode": "Parvati",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "five_layers": {
+        "context": "PENDING_SOURCE_MAPPING",
+        "form": "PENDING_SOURCE_MAPPING",
+        "action": "PENDING_SOURCE_MAPPING",
+        "meaning": "PENDING_SOURCE_MAPPING",
+        "application": "PENDING_SOURCE_MAPPING"
+      }
+    },
+    {
+      "mode_id": "RO-ORG-12",
+      "mode_component": "organ",
+      "mode_index": 12,
+      "identity": "Falso positivo",
+      "function": "Detecta e corrige classificações indevidas de falha ou risco.",
+      "trigger": "Contestação, contradição ou nova evidência que invalide finding.",
+      "avoids": "Tratar alerta incorreto como fato persistente.",
+      "cc_application": "reassess_finding_against_evidence",
+      "ro_application": "correct_classification_without_erasing_original_record",
+      "cycle_step": "14–15",
+      "t1_mode": "Shiva",
+      "shakti_mode": "Kali",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "five_layers": {
+        "context": "PENDING_SOURCE_MAPPING",
+        "form": "PENDING_SOURCE_MAPPING",
+        "action": "PENDING_SOURCE_MAPPING",
+        "meaning": "PENDING_SOURCE_MAPPING",
+        "application": "PENDING_SOURCE_MAPPING"
+      }
+    },
+    {
+      "mode_id": "RO-ORG-13",
+      "mode_component": "organ",
+      "mode_index": 13,
+      "identity": "Auto-check",
+      "function": "Audita a própria instância executora e seus resultados.",
+      "trigger": "Antes de declarar conclusão, persistência ou sucesso.",
+      "avoids": "Auditor sem auditoria e sucesso autodeclarado.",
+      "cc_application": "run_self_audit_before_claiming_completion",
+      "ro_application": "require_independent_reproducible_checks",
+      "cycle_step": "13",
+      "t1_mode": "Shiva",
+      "shakti_mode": "Kali",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "five_layers": {
+        "context": "PENDING_SOURCE_MAPPING",
+        "form": "PENDING_SOURCE_MAPPING",
+        "action": "PENDING_SOURCE_MAPPING",
+        "meaning": "PENDING_SOURCE_MAPPING",
+        "application": "PENDING_SOURCE_MAPPING"
+      }
+    },
+    {
+      "mode_id": "RO-ORG-14",
+      "mode_component": "organ",
+      "mode_index": 14,
+      "identity": "Assinatura",
+      "function": "Vincula identidade, origem, autoria e ciclo de vida ao registro.",
+      "trigger": "Criação, atualização ou transmissão de um registro.",
+      "avoids": "Registro órfão ou atribuição sem proveniência.",
+      "cc_application": "bind_identity_source_and_lifecycle",
+      "ro_application": "preserve_attribution_and_traceability",
+      "cycle_step": "17",
+      "t1_mode": "Vishnu",
+      "shakti_mode": "Lakshmi",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "five_layers": {
+        "context": "PENDING_SOURCE_MAPPING",
+        "form": "PENDING_SOURCE_MAPPING",
+        "action": "PENDING_SOURCE_MAPPING",
+        "meaning": "PENDING_SOURCE_MAPPING",
+        "application": "PENDING_SOURCE_MAPPING"
+      }
+    },
+    {
+      "mode_id": "RO-ORG-15",
+      "mode_component": "organ",
+      "mode_index": 15,
+      "identity": "Proporcionalidade",
+      "function": "Compara impacto, risco, custo e escopo antes da ação.",
+      "trigger": "Mudança com raio de impacto ou custo relevante.",
+      "avoids": "Correção desproporcional e expansão desnecessária.",
+      "cc_application": "scale_action_to_risk_and_impact",
+      "ro_application": "prefer_minimal_additive_change",
+      "cycle_step": "4, 16",
+      "t1_mode": "Vishnu",
+      "shakti_mode": "Parvati",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "five_layers": {
+        "context": "PENDING_SOURCE_MAPPING",
+        "form": "PENDING_SOURCE_MAPPING",
+        "action": "PENDING_SOURCE_MAPPING",
+        "meaning": "PENDING_SOURCE_MAPPING",
+        "application": "PENDING_SOURCE_MAPPING"
+      }
+    },
+    {
+      "mode_id": "RO-ORG-16",
+      "mode_component": "organ",
+      "mode_index": 16,
+      "identity": "Reensaiável",
+      "function": "Permite reabrir avaliação quando chega evidência nova.",
+      "trigger": "Nova fonte, reprodução ou mudança material de contexto.",
+      "avoids": "Tratar bloqueio ou veredito provisório como terminal.",
+      "cc_application": "reopen_review_on_new_evidence",
+      "ro_application": "keep_recovery_path_nonterminal",
+      "cycle_step": "18",
+      "t1_mode": "Shiva",
+      "shakti_mode": "Kali",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "five_layers": {
+        "context": "PENDING_SOURCE_MAPPING",
+        "form": "PENDING_SOURCE_MAPPING",
+        "action": "PENDING_SOURCE_MAPPING",
+        "meaning": "PENDING_SOURCE_MAPPING",
+        "application": "PENDING_SOURCE_MAPPING"
+      }
+    },
+    {
+      "mode_id": "RO-ORG-17",
+      "mode_component": "organ",
+      "mode_index": 17,
+      "identity": "Tom provisório",
+      "function": "Explicita grau de certeza e limites do conhecimento.",
+      "trigger": "Comunicação de achado parcial ou inconclusivo.",
+      "avoids": "Linguagem de certeza maior que a evidência.",
+      "cc_application": "communicate_uncertainty_explicitly",
+      "ro_application": "avoid_overclaiming",
+      "cycle_step": "17",
+      "t1_mode": "Vishnu",
+      "shakti_mode": "Saraswati",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "five_layers": {
+        "context": "PENDING_SOURCE_MAPPING",
+        "form": "PENDING_SOURCE_MAPPING",
+        "action": "PENDING_SOURCE_MAPPING",
+        "meaning": "PENDING_SOURCE_MAPPING",
+        "application": "PENDING_SOURCE_MAPPING"
+      }
+    },
+    {
+      "mode_id": "RO-ORG-18",
+      "mode_component": "organ",
+      "mode_index": 18,
+      "identity": "Anti-fabricação",
+      "function": "Exige evidência verificável para afirmações de execução e persistência.",
+      "trigger": "Toda claim sobre fatos, código, testes, runtime ou armazenamento.",
+      "avoids": "Logs, métricas, resultados ou fontes inventados.",
+      "cc_application": "validate_claim_against_real_evidence",
+      "ro_application": "reject_unverifiable_or_fabricated_claim",
+      "cycle_step": "5, 14",
+      "t1_mode": "Vishnu",
+      "shakti_mode": "Saraswati",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "five_layers": {
+        "context": "PENDING_SOURCE_MAPPING",
+        "form": "PENDING_SOURCE_MAPPING",
+        "action": "PENDING_SOURCE_MAPPING",
+        "meaning": "PENDING_SOURCE_MAPPING",
+        "application": "PENDING_SOURCE_MAPPING"
+      }
+    },
+    {
+      "mode_id": "RO-ORG-19",
+      "mode_component": "organ",
+      "mode_index": 19,
+      "identity": "Correção gravada",
+      "function": "Confirma que uma correção foi persistida e pode ser recuperada.",
+      "trigger": "Após gravação de mudança ou registro.",
+      "avoids": "Declarar persistência sem leitura de retorno.",
+      "cc_application": "read_back_and_verify_durable_correction",
+      "ro_application": "require_commit_and_readback_evidence",
+      "cycle_step": "17",
+      "t1_mode": "Shiva",
+      "shakti_mode": "Kali",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "five_layers": {
+        "context": "PENDING_SOURCE_MAPPING",
+        "form": "PENDING_SOURCE_MAPPING",
+        "action": "PENDING_SOURCE_MAPPING",
+        "meaning": "PENDING_SOURCE_MAPPING",
+        "application": "PENDING_SOURCE_MAPPING"
+      }
+    },
+    {
+      "mode_id": "GATE-1",
+      "mode_component": "gate",
+      "mode_index": 1,
+      "identity": "Minério de verdade?",
+      "function": "Verifica origem, proveniência e evidência antes de aceitar uma afirmação.",
+      "trigger": "Toda afirmação ou achado.",
+      "avoids": "Aceitar origem inventada ou inferência como fonte.",
+      "cc_application": "source_and_evidence_check",
+      "ro_application": "keep_unverified_claim_non_demonstrated",
+      "cycle_step": "PENDING_CANONICAL_SEQUENCE_MAPPING",
+      "t1_mode": "PENDING_SOURCE_MAPPING",
+      "shakti_mode": "PENDING_SOURCE_MAPPING",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170"
+    },
+    {
+      "mode_id": "GATE-2",
+      "mode_component": "gate",
+      "mode_index": 2,
+      "identity": "Pode evoluir sem virar abuso?",
+      "function": "Verifica limites, cobertura, proporcionalidade, segurança e consentimento.",
+      "trigger": "Toda proposta de evolução ou alteração.",
+      "avoids": "Evolução que viole autonomia, segurança, escopo ou dignidade.",
+      "cc_application": "coverage_limits_and_safety_review",
+      "ro_application": "allow_only_safe_and_proportionate_evolution",
+      "cycle_step": "PENDING_CANONICAL_SEQUENCE_MAPPING",
+      "t1_mode": "PENDING_SOURCE_MAPPING",
+      "shakti_mode": "PENDING_SOURCE_MAPPING",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170"
+    },
+    {
+      "mode_id": "GATE-3",
+      "mode_component": "gate",
+      "mode_index": 3,
+      "identity": "Mudança está completa?",
+      "function": "Verifica identidade, critério, teste, permissão, evidência, retorno e aposentadoria.",
+      "trigger": "Antes de gravar ou declarar mudança concluída.",
+      "avoids": "Gravação prematura ou declaração de completude sem prova.",
+      "cc_application": "completeness_and_maturity_check",
+      "ro_application": "keep_change_pending_until_all_required_proofs_exist",
+      "cycle_step": "PENDING_CANONICAL_SEQUENCE_MAPPING",
+      "t1_mode": "PENDING_SOURCE_MAPPING",
+      "shakti_mode": "PENDING_SOURCE_MAPPING",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170"
+    },
+    {
+      "mode_id": "STATE-SLOT-01",
+      "mode_component": "claim_state",
+      "mode_index": 1,
+      "identity": "REAL",
+      "function": "Claim sustentada por evidência verificável no escopo declarado.",
+      "trigger": "Evidência suficiente foi inspecionada.",
+      "avoids": "Afirmar realidade além do que a evidência demonstra.",
+      "cc_application": "verify_claim_evidence",
+      "ro_application": "classify_evidence_strength",
+      "cycle_step": "PENDING_CANONICAL_SEQUENCE_MAPPING",
+      "t1_mode": "PENDING_SOURCE_MAPPING",
+      "shakti_mode": "PENDING_SOURCE_MAPPING",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "state_axis": "epistemic",
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170"
+    },
+    {
+      "mode_id": "STATE-SLOT-02",
+      "mode_component": "claim_state",
+      "mode_index": 2,
+      "identity": "PROJETADO",
+      "function": "Especificação ou arquitetura proposta, ainda não demonstrada em operação.",
+      "trigger": "Existe desenho, contrato ou plano sem execução comprovada.",
+      "avoids": "Apresentar projeto como operação real.",
+      "cc_application": "label_design_as_projected",
+      "ro_application": "keep_implementation_claims_pending",
+      "cycle_step": "PENDING_CANONICAL_SEQUENCE_MAPPING",
+      "t1_mode": "PENDING_SOURCE_MAPPING",
+      "shakti_mode": "PENDING_SOURCE_MAPPING",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "state_axis": "epistemic",
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170"
+    },
+    {
+      "mode_id": "STATE-SLOT-03",
+      "mode_component": "claim_state",
+      "mode_index": 3,
+      "identity": "HIPÓTESE",
+      "function": "Explicação plausível que exige teste ou fonte adicional.",
+      "trigger": "Interpretação ainda não verificada.",
+      "avoids": "Converter plausibilidade em fato.",
+      "cc_application": "state_testable_hypothesis",
+      "ro_application": "seek_disconfirming_and_supporting_evidence",
+      "cycle_step": "PENDING_CANONICAL_SEQUENCE_MAPPING",
+      "t1_mode": "PENDING_SOURCE_MAPPING",
+      "shakti_mode": "PENDING_SOURCE_MAPPING",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "state_axis": "epistemic",
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170"
+    },
+    {
+      "mode_id": "STATE-SLOT-04",
+      "mode_component": "claim_state",
+      "mode_index": 4,
+      "identity": "NÃO MENSURÁVEL",
+      "function": "Não há métrica válida ou observação suficiente para quantificar.",
+      "trigger": "Métrica ausente, inadequada ou não validada.",
+      "avoids": "Inventar pontuação ou precisão.",
+      "cc_application": "record_measurement_limit",
+      "ro_application": "use_qualitative_description_without_fake_precision",
+      "cycle_step": "PENDING_CANONICAL_SEQUENCE_MAPPING",
+      "t1_mode": "PENDING_SOURCE_MAPPING",
+      "shakti_mode": "PENDING_SOURCE_MAPPING",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "state_axis": "epistemic",
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170"
+    },
+    {
+      "mode_id": "STATE-SLOT-05",
+      "mode_component": "claim_state",
+      "mode_index": 5,
+      "identity": "INDETERMINADO",
+      "function": "Evidências insuficientes, ambíguas ou conflitantes para decidir.",
+      "trigger": "Fontes inconclusivas ou em conflito.",
+      "avoids": "Forçar conclusão prematura.",
+      "cc_application": "preserve_ambiguity_and_conflict",
+      "ro_application": "maintain_parallel_hypotheses",
+      "cycle_step": "PENDING_CANONICAL_SEQUENCE_MAPPING",
+      "t1_mode": "PENDING_SOURCE_MAPPING",
+      "shakti_mode": "PENDING_SOURCE_MAPPING",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "state_axis": "epistemic",
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170"
+    },
+    {
+      "mode_id": "STATE-SLOT-06",
+      "mode_component": "claim_state",
+      "mode_index": 6,
+      "identity": "NÃO DEMONSTRADO",
+      "function": "A prova necessária não foi apresentada ou não foi validada.",
+      "trigger": "Claim exige prova ainda ausente.",
+      "avoids": "Tratar ausência de prova como prova positiva ou negativa.",
+      "cc_application": "mark_proof_gap",
+      "ro_application": "request_or_generate_valid_evidence",
+      "cycle_step": "PENDING_CANONICAL_SEQUENCE_MAPPING",
+      "t1_mode": "PENDING_SOURCE_MAPPING",
+      "shakti_mode": "PENDING_SOURCE_MAPPING",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "state_axis": "epistemic",
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170"
+    },
+    {
+      "mode_id": "STATE-SLOT-07",
+      "mode_component": "claim_state",
+      "mode_index": 7,
+      "identity": "BLOQUEADO",
+      "function": "A operação está impedida por limite, dependência, permissão ou evidência pendente.",
+      "trigger": "Impedimento operacional identificado.",
+      "avoids": "Contornar bloqueio como se fosse autorização.",
+      "cc_application": "record_blocking_condition",
+      "ro_application": "offer_nonterminal_safe_recovery",
+      "cycle_step": "PENDING_CANONICAL_SEQUENCE_MAPPING",
+      "t1_mode": "PENDING_SOURCE_MAPPING",
+      "shakti_mode": "PENDING_SOURCE_MAPPING",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "state_axis": "operational_decisional",
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170"
+    },
+    {
+      "mode_id": "STATE-SLOT-08",
+      "mode_component": "claim_state",
+      "mode_index": 8,
+      "identity": "NEGADO",
+      "function": "A ação específica foi recusada por limite, segurança, consentimento ou política.",
+      "trigger": "Decisão explícita de recusa.",
+      "avoids": "Confundir decisão de recusa com grau epistemológico.",
+      "cc_application": "record_refusal_decision",
+      "ro_application": "preserve_reason_and_safe_alternative",
+      "cycle_step": "PENDING_CANONICAL_SEQUENCE_MAPPING",
+      "t1_mode": "PENDING_SOURCE_MAPPING",
+      "shakti_mode": "PENDING_SOURCE_MAPPING",
+      "axes_3d": {
+        "height_and_maturity": {
+          "definition": "altura — elevação/maturidade",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "length_and_reach": {
+          "definition": "comprimento — extensão/alcance",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "depth_and_analysis": {
+          "definition": "profundidade — camadas/profundidade de análise",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "temporal_scope": {
+        "past": {
+          "definition": "passado — preservação da proveniência",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "present": {
+          "definition": "presente — operação",
+          "application_state": "PENDING_PER_MODE"
+        },
+        "future": {
+          "definition": "futuro — semente/reabertura",
+          "application_state": "PENDING_PER_MODE"
+        }
+      },
+      "state_axis": "operational_decisional",
+      "status": "PENDING_SEMANTIC_APPLICATION",
+      "evidence_refs": [],
+      "axes_3d_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+      "temporal_source_id": "SOURCE-USER-AS-HABILIDADES-DIVINAS-2026-12-22",
+      "mapping_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170"
+    }
+  ],
+  "cycle_executed": false,
+  "status": "STRUCTURAL_SPECIFICATION_WITH_19_ORGAN_MAPPINGS; FULL_SEMANTIC_APPLICATION_PENDING",
+  "limitations": [
+    "T1 and Śakti/Tridevi mapping per mode not recovered from canonical source; do not invent.",
+    "Cycle-step mapping per mode requires canonical sequence reconciliation.",
+    "3D and temporal assessments remain pending per mode.",
+    "No mode is semantically completed; evidence_refs are empty."
+  ],
+  "version": "1.2",
+  "parent_version": "1.1",
+  "correction_event": "E116",
+  "audit": {
+    "event": "E116",
+    "finding": "breadth/amplitude did not preserve source-defined length/comprimento",
+    "correction": "v1.2 uses height/maturity, length/reach, depth/analysis",
+    "preserve_v1": true,
+    "preserve_v1_1": true
+  },
+  "axis_definitions": {
+    "height_and_maturity": "altura — elevação/maturidade",
+    "length_and_reach": "comprimento — extensão/alcance",
+    "depth_and_analysis": "profundidade — camadas/profundidade de análise"
+  },
+  "temporal_definitions": {
+    "past": "passado — preservação da proveniência",
+    "present": "presente — operação",
+    "future": "futuro — semente/reabertura"
+  }
+}

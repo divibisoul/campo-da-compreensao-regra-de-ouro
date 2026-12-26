@@ -12,8 +12,25 @@ from pathlib import Path
 from typing import Any
 
 from .engine_v2 import verify_evidence_refs
+from .triadic import validate_triadic_operation
 
 PENDING = "PENDING_CC_RO_INTEGRATED_REVIEW"
+RG109_SOURCE_ID = "SOURCE-USER-RG109-RG110-360-2026-12-22"
+
+def pending_global_rule_bindings() -> dict[str, Any]:
+    """Bind received rules to every target without claiming semantic execution."""
+    return {
+        "RG-109": {
+            "required": True, "source_id": RG109_SOURCE_ID,
+            "scope": "360_DEGREE_PROPORTIONAL_RELEVELING",
+            "status": "PENDING_PER_TARGET_CC_RO_REVIEW", "cycle_executed": False,
+        },
+        "RG-110": {
+            "required": True, "source_id": RG109_SOURCE_ID,
+            "scope": "ERROR_AS_LEARNING_WITH_FACTUAL_ACCOUNTABILITY_AND_PROVENANCE",
+            "status": "PENDING_PER_TARGET_CC_RO_METABOLIZATION", "cycle_executed": False,
+        },
+    }
 
 
 def build_category_manifest(targets: list[dict[str, Any]]) -> dict[str, Any]:
@@ -63,8 +80,10 @@ def build_horizon_queue(
             "target_id": target["target_id"],
             "target_type": target.get("target_type", "UNCLASSIFIED"),
             "label": target.get("label", ""),
+            **{key: target[key] for key in ("cc_self_control_mode", "cc_self_control_architecture", "cc_mode_component", "cc_mode_index", "cc_mode_axis", "mode_manifest_path") if key in target},
             "horizon_id": horizon_id,
             "shared_scope": "FULL_HORIZON_NOT_ISOLATED",
+            "rule_bindings": pending_global_rule_bindings(),
             "cc": {"required": True, "status": "PENDING", "evidence_refs": []},
             "ro": {"required": True, "status": "PENDING", "evidence_refs": []},
             "reciprocal_return": {"required": True, "status": "PENDING"},
@@ -74,12 +93,21 @@ def build_horizon_queue(
                 "future": "PENDING_MARK_AS_PROJECTION",
             },
             "releveling_3d": {
-                "breadth": "PENDING",
-                "height_and_responsibility": "PENDING",
-                "depth_of_understanding": "PENDING",
+                "length_and_reach": "PENDING",
+                "height_and_maturity": "PENDING",
+                "depth_and_analysis": "PENDING",
                 "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC",
             },
             "horizon_update": {
+                "triadic_operation": {
+                    "status": "PENDING_T1_T2_T3_AND_1_3_3_REVIEW",
+                    "trimurti_modes": [], "simultaneous": False,
+                    "temporal_simultaneous": False, "spatial_simultaneous": False,
+                    "temporal_review": {}, "spatial_review": {}, "process_arc_review": {},
+                    "state_framing": {},
+                    "error_transmutation": {"status": "PENDING"},
+                    "cycle_executed": False,
+                },
                 "prior_horizon_preserved": True,
                 "what_remains": None,
                 "what_changes": None,
@@ -92,7 +120,7 @@ def build_horizon_queue(
             "status": PENDING,
         })
     return {
-        "schema_version": "1.0.0",
+        "schema_version": "1.1.0",
         "horizon_id": horizon_id,
         "source_cycle_id": cycle_result.get("cycle_id"),
         "reapplication_id": reapplication.get("reapplication_id"),
@@ -103,6 +131,11 @@ def build_horizon_queue(
             "reciprocal_return": "reopen_the_whole_horizon_with_updated_understanding",
             "relationship": "ANALYTICAL_DISTINCTION_WITH_OPERATIONAL_INSEPARABILITY",
             "each_rung_relevels_the_whole_system": True,
+            "trimurti": {"modes": ["Brahma", "Vishnu", "Shiva"], "simultaneous": True},
+            "temporal_axes": ["past", "present", "future"],
+            "spatial_axes": ["height_and_maturity", "length_and_reach", "depth_and_analysis"],
+            "process_arc": ["beginning", "middle", "end"],
+            "contracts": ["T1_TRIADIC_OPERATION", "T2_STATE_FRAMING_CHOICE", "T3_ERROR_TO_BRIGHTNESS"],
         },
         "manifest": manifest,
         "items": items,
@@ -137,6 +170,10 @@ def validate_target_completion(
     if not ok:
         findings.append(f"INTEGRATED_EVIDENCE_INVALID:{reason}")
 
+    triadic = validate_triadic_operation(horizon_update.get("triadic_operation"), evidence_dir)
+    if not triadic["valid"]:
+        findings.extend(triadic["findings"])
+
     if horizon_update.get("prior_horizon_preserved") is not True:
         findings.append("PRIOR_HORIZON_NOT_PRESERVED")
     for key in ("what_remains", "what_changes", "what_expands", "what_remains_indeterminate"):
@@ -150,7 +187,7 @@ def validate_target_completion(
         if time_review.get(key) != "REVIEWED":
             findings.append(f"TIME_REVIEW_INCOMPLETE:{key}")
     axes = horizon_update.get("releveling_3d", {})
-    for key in ("breadth", "height_and_responsibility", "depth_of_understanding"):
+    for key in ("length_and_reach", "height_and_maturity", "depth_and_analysis"):
         if axes.get(key) != "REVIEWED":
             findings.append(f"THREE_D_RELEVELING_INCOMPLETE:{key}")
 

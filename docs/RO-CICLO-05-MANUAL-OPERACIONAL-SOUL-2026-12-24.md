@@ -904,3 +904,18 @@ Atualização cumulativa do contrato descrito nas seções 18 e 19. O protótipo
 O primeiro degrau contém aplicações das cinco. `append_rung` exige avaliação das cinco em cada novo degrau. Quando uma nova regra for registrada, ela passa a integrar `mandatory_rule_ids`; cada degrau existente recebe uma finding de avaliação ausente até que a nova regra seja aplicada ou classificada como `NOT_APPLICABLE_WITH_REASON`, com P/F/Pu e mecanismo/efeito.
 
 CI #51880057643: 101 testes passaram após a inclusão das cinco regras e a exigência de avaliação por degrau. Isso valida o protótipo e seus contratos de teste, não a execução de 150 ciclos nem a integração federada.
+
+
+---
+
+## 21. Regra obrigatória de memória responsável e reintegração do esquecimento
+
+`CCRO-MEMORY-REINTEGRATION-01` passa a integrar o conjunto obrigatório do protótipo:
+
+- **P:** esquecimento, omissão, perda ou não reconhecimento é um achado a investigar, não prova automática de inexistência, irrelevância, cancelamento ou abandono de responsabilidade.
+- **F:** falhas de codificação, recuperação, contexto, fonte, sistema e cobertura podem produzir ausência de lembrança/registro; a ausência não prova nem inexistência nem ocorrência.
+- **Pu:** recuperar contexto e continuidade, reintegrar o que foi omitido e preservar responsabilidade sem fabricar evidência.
+- **Mecanismo:** abrir finding de lacuna; buscar contexto, histórico, arquivos, branches, logs e fontes; preservar o original; reintegrar com proveniência quando recuperado; caso contrário, registrar `UNRESOLVED_SOURCE` e limites.
+- **Efeito:** a falta de registro gera um ciclo de recuperação; não encerra automaticamente a tarefa nem autoriza alegar conclusão.
+
+A regra é aplicada à própria auditoria: se eu não encontrar uma ação anterior, devo procurar nos artefatos acessíveis antes de concluir que não ocorreu. Se não houver evidência suficiente, declaro o limite e mantenho a pendência. Nunca inventar o conteúdo que falta.

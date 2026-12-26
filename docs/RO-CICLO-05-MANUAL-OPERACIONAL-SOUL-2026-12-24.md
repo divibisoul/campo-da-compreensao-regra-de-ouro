@@ -919,3 +919,23 @@ CI #51880057643: 101 testes passaram após a inclusão das cinco regras e a exig
 - **Efeito:** a falta de registro gera um ciclo de recuperação; não encerra automaticamente a tarefa nem autoriza alegar conclusão.
 
 A regra é aplicada à própria auditoria: se eu não encontrar uma ação anterior, devo procurar nos artefatos acessíveis antes de concluir que não ocorreu. Se não houver evidência suficiente, declaro o limite e mantenho a pendência. Nunca inventar o conteúdo que falta.
+
+
+---
+
+## 22. Conjunto obrigatório atual — seis regras por degrau
+
+Atualização cumulativa das seções 18–21. O protótipo registra e exige agora seis regras em cada degrau:
+
+1. `CCRO-TRIAD-APPLICATION-01` — toda regra deve declarar Princípio, Fundamento e Propósito.
+2. `NOU-RGO-CORE` — acolher entradas e transmutar falhas em capacidade com proveniência.
+3. `RG-77` — evolução tridimensional: comprimento, altura e profundidade.
+4. `RG-109` — auditoria 360° e nivelamento proporcional.
+5. `RG-110` — não-apego identitário ao erro, preservando responsabilidade factual.
+6. `CCRO-MEMORY-REINTEGRATION-01` — esquecimento/omissão como finding de recuperação, não inexistência ou cancelamento.
+
+As seis possuem definição P/F/Pu e aplicação contextual ao primeiro degrau. Cada novo degrau precisa avaliar as seis; cada regra adicional registrada entra automaticamente na lista obrigatória e abre pendência de avaliação em todos os degraus já existentes. A não aplicabilidade exige razão explícita e a triad permanece completa.
+
+**Cobertura:** 36/168 regras RG têm P/F/Pu documental nos lotes 001–003; apenas RG-77, RG-109 e RG-110 dentre essas 36 estão registradas no motor. As duas regras transversais NOU-RGO-CORE e CCRO-TRIAD-APPLICATION-01 e a regra de memória são regras de governança fora da contagem RG-168. Os outros 33 RG documentados e os 132 RG pendentes ainda não foram registrados no protótipo.
+
+**Estado:** código em branch e testes do motor em execução nesta atualização; integração federada e execução global não reivindicadas.

@@ -297,3 +297,11 @@ O fruto pode revelar uma necessidade comunicacional, produzir uma nova interface
 A avaliação deve perguntar: qual relação produziu o fruto; que meio foi utilizado ou faltou; qual falha/necessidade foi observada; que evidência sustenta essa leitura; quem/que identidade foi afetada; quais efeitos ocorreram na relação e no campo; se a solução requer preservar, melhorar, combinar ou criar um meio; e se há justificativa suficiente para promover uma regra. Uma regra nova deve incluir finalidade, escopo, participantes, relação-alvo, meio de comunicação requerido, condições de aplicação, feedback, falhas/recuperação, critérios de avaliação e proveniência.
 
 Não criar regra automaticamente a partir de fruto. O fruto pode resultar em ferramenta, capacidade, relação, correção, descoberta, hipótese, pergunta, registro, ou nenhuma alteração. A decisão de promoção deve permanecer rastreável e reversível quando possível.
+
+
+
+## Frutos da integração Clareira–Omega–Vagus–Mesh
+
+A auditoria `SOUL-CLAREIRA-SOULETR-AUDITORIA-FORENSE-SOBREPOSICAO-2026-12-26.md` produz frutos tipados que não devem ser confundidos com a relação ou com uma regra nova: (a) finding de divergência de versão/topologia; (b) finding de telemetria modelada versus física; (c) finding de autoridade/owner distribuído; (d) contrato de integração candidato entre packet Clareira, VagusNerveBus e Soul Mesh; (e) requisito de AndroidAdapter por capacidade; (f) requisito de persistência e audit trail durável; (g) critérios de testes/benchmark.
+
+Esses frutos permanecem DOCUMENTADOS/PROPOSTOS, não promovidos automaticamente. Cada um deve manter origem, destino, relação, contexto, evidência, efeito, risco, confiança e rota de validação. A RO decide separadamente se algum fruto exige correção, ferramenta, contrato, habilidade ou regra candidata.

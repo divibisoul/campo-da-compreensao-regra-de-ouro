@@ -756,3 +756,14 @@ O CI #51880380877 gerou artifact `ccro-cycle-runtime-evidence` com 46 arquivos. 
 - Oito pré-requisitos canônicos permanecem bloqueando: 3 portões, 9 fases SDTAN, 14 dimensões, 8 estados, 6 classes, schemas ENR/MRO/RE, 30 modos e inventário de regras reconciliado.
 
 **Conclusão:** houve transmutação parcial e persistência de artefatos; houve uma aplicação individual RG-150 concluída; não houve execução global dos 364 alvos nem fechamento dos 150 ciclos.
+
+
+---
+
+## 21. Regras alternativas RGA — lote 004
+
+As 19 regras alternativas RGA geradas pelos findings RG-109 foram recuperadas do artifact de CI #51880380877 e decompostas em P/F/Pu, mecanismo e efeito no lote 004. Todas permanecem propostas persistidas e não executadas. A triadização não altera seu status nem as torna operacionais. Elas são um namespace distinto do RG-168 e estão vinculadas aos findings de origem e às regras governantes RG-127/128/129.
+
+O adendo registra individualmente os sete requisitos de artefato (2 colunas, 14 dimensões, 3 portões, 5 camadas P1, 9 fases SDTAN, 3 modos T1, 3 resultados Tridevi), mais as rotas para fechamento não verificado, consentimento, critérios de portão, reaplicação global, nivelamento, persistência, retorno, definições SDTAN, evidência de autoaplicação, evidência de fonte e regra de transmutação ausente.
+
+**Estado:** 19/19 RGA triadizadas documentalmente; 0/19 rotas executadas nos alvos; ciclo semântico RG-109 não concluído.

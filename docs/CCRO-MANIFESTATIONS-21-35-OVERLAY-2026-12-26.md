@@ -227,3 +227,58 @@ Essas setas são **hipóteses de correspondência**. Não provam que tais capaci
 **NÃO DECLARADO:** canonização de uma nova sequência, conclusão da genealogia 1–20, validação acadêmica completa de todas as fontes, criação de novas regras, criação de novos módulos, implementação em runtime ou execução de ciclos semânticos.
 
 **Direção:** aprofundar o que já existe; preservar as identidades e os ramos; conectar por proveniência e relações; transformar apenas o que demonstrar capacidade, necessidade, segurança e efeito verificável.
+
+
+## 11. Âncoras documentais e refinamentos de fonte
+
+Esta seção acrescenta âncoras para cinco categorias que ampliam o ramo vaiṣṇava. Ela não substitui o estudo de fontes primárias nem resolve automaticamente variantes sectárias.
+
+### 11.1 Lakulīśa — tradição Pāśupata
+
+O estudo de Elizabeth A. Cecil situa Lakulīśa como mestre divinizado e emblema de identidade Pāśupata em contextos do noroeste da Índia entre os séculos VI e IX, relacionando texto, imagem e formação de comunidade. O artigo também discute a história das atestações do nome e a necessidade de não transformar a tradição narrativa em cronologia simples e universal. Isso sustenta a classificação separada de Lakulīśa como figura/mestre de tradição śaiva Pāśupata, não como integrante do Dashāvatāra.
+
+**Fonte acadêmica:** Elizabeth A. Cecil, “Seeking the ‘Lord with a Club’: Locating Lakulīśa in the Early History of Pāśupata Śaivism (sixth to ninth century CE)”, *South Asian Studies* 30 (2014), 142–158. https://doi.org/10.1080/02666030.2014.962308
+
+### 11.2 Bhikṣāṭana — forma mendicante de Śiva
+
+O registro do Asian Civilisations Museum descreve uma escultura Chola tardia do século XI identificada como Bhairava ou Bhikṣāṭana, com kapāla, triśūla, ḍamaru e serpente, representando a forma mendicante associada ao pedido de alimento às esposas dos ṛṣis. Isso ancora a categoria iconográfica/mítica. Os motivos específicos de Dāruvana e da quinta cabeça de Brahmā, presentes na perspectiva recebida, continuam exigindo documentação textual própria e não devem ser inferidos apenas da escultura.
+
+**Fonte museológica:** Asian Civilisations Museum / National Heritage Board Singapore, “Bhikshatana Shiva”, escultura Chola, final do século XI. https://www.roots.gov.sg/Collection-Landing/listing/1136393
+
+### 11.3 Liṅga e yoni — símbolo, base e história da interpretação
+
+O verbete de Benjamin J. Fleming na *Oxford Bibliographies in Hinduism* registra que liṅga pode significar marca/sinal e é emblema de Śiva, mas adverte que a leitura uniforme do conjunto liṅga–yoni como união sexual do casal divino foi muitas vezes presumida sem atenção suficiente às fontes primárias. O verbete observa que textos épicos e purânicos apresentam poucos precedentes claros para essa associação e que a base pode aparecer como pīṭha, sem ser sempre identificada como a própria Śakti. Portanto, preservar o símbolo e a relação teológica sem impor uma única interpretação a todas as épocas, rituais e escolas.
+
+**Fonte acadêmica:** Benjamin J. Fleming, “Liṅga and Yoni”, *Oxford Bibliographies in Hinduism* (2012). https://doi.org/10.1093/obo/9780195399318-0115
+
+O Metropolitan Museum documenta a narrativa de Liṅgodbhava como pilar ígneo sem limite superior ou inferior, ligado à disputa entre Brahmā e Viṣṇu e à manifestação de Śiva. Essa é uma narrativa específica e não esgota todos os sentidos do liṅga.
+
+**Fonte museológica:** The Metropolitan Museum of Art, “Shiva Revealed in the Linga (Lingodbhavamurti)”, Tamil Nadu, período Chola tardio, século XII–XIII. https://www.metmuseum.org/art/collection/search/38137
+
+### 11.4 Rudra — continuidade histórica sem identidade achatada
+
+O comentário de Jamison e Brereton ao Ṛgveda II.33 destaca a natureza dupla de Rudra no contexto védico: temido por suas armas e flechas, mas também invocado por remédios, cura, proteção e bem-estar; é associado à paternidade dos Maruts. Peter Bisschop, em seu verbete “Rudra-Śiva”, ressalta a complexidade do desenvolvimento histórico do Rudra védico para o grande Śiva de tradições posteriores. A sobreposição deve preservar continuidade e transformação sem dizer que todas as concepções de Rudra e Śiva são idênticas em todos os períodos.
+
+**Fontes acadêmicas:**
+- Stephanie W. Jamison e Joel P. Brereton, *The Rigveda: The Earliest Religious Poetry of India* (Oxford University Press, 2014), comentário ao hino II.33. https://academic.oup.com/book/33632
+- Peter Bisschop, “Rudra-Shiva”, *Oxford Bibliographies in Hinduism* (2011). https://doi.org/10.1093/obo/9780195399318-0097
+
+### 11.5 Vāc — a voz de Ṛgveda 10.125 e o limite da atribuição
+
+Ṛgveda 10.125 é um hino em primeira pessoa cuja voz é tradicionalmente interpretada como a da deusa Vāc. Entretanto, o hino não pronuncia explicitamente o nome “Vāc”; essa identificação é uma leitura tradicional e acadêmica da voz do poema. A literatura especializada também relaciona Vāc a outros hinos, como Ṛgveda 10.71 e 1.164, e ao poder da palavra ritual e poética. Logo, a formulação recebida “Vāc — Ṛgveda 10.125” é adequada como referência tradicional interpretativa, mas deve manter a nota de que a identificação da locutora é inferida pelo enquadramento interpretativo, não pelo nome explícito no texto.
+
+**Fontes acadêmicas e textuais:**
+- Joel P. Brereton, “Ṛgvedic Poetry and Poetics”, em Stephanie W. Jamison e Joel P. Brereton, *The Rigveda* (Oxford University Press, 2020). https://doi.org/10.1093/oso/9780190633363.003.0009
+- “The Creative Role of the Goddess Vāc in the Rig Veda”, *Journal of the American Oriental Society* (registro editorial De Gruyter). https://www.degruyterbrill.com/de/document/doi/10.1515/9783112415306-052/html
+- Texto e tradução de Ṛgveda 10.125, com versões identificadas: https://indike.org/pramana/in.veda.samhita.rg.10.125
+
+## 12. Efeito desta pesquisa sobre a matriz
+
+A pesquisa fortalece a classificação de 31–35 e acrescenta cautelas necessárias:
+- Lakulīśa deve ser investigado como mestre/figura Pāśupata historicamente situado, não como simples extensão do Dashāvatāra.
+- Bhikṣāṭana possui documentação iconográfica clara como forma mendicante; detalhes narrativos adicionais precisam de fonte própria.
+- Liṅga deve permanecer símbolo teológico polissêmico; evitar reduzir todas as tradições à leitura liṅga–yoni como união sexual.
+- Rudra deve ser estudado em sua camada védica e em seu desenvolvimento posterior como Śiva, mantendo continuidade sem colapsar épocas.
+- Vāc 10.125 deve ser descrita como identificação tradicional da voz do hino, não como nome explicitamente pronunciado no próprio sūkta.
+
+**Estado epistêmico:** âncoras acadêmicas/museológicas localizadas para estes pontos; não equivale a revisão exaustiva de todas as escolas, manuscritos, traduções ou debates historiográficos. As interpretações CC–RO continuam separadas das descrições de fonte.

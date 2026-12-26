@@ -7,7 +7,21 @@ from unittest.mock import patch
 
 from ccro_cycle import horizon as horizon_module
 from ccro_cycle.horizon import apply_horizon_cycle, apply_ladder_step_cycle, persist_horizon_cycle
-from ccro_cycle.rung_ladder import append_rung, create_ladder, validate_ladder
+from ccro_cycle.rung_ladder import TRIAD_RULE_ID, append_rung, create_ladder, validate_ladder
+
+
+def rung_triad_application(source_ref="TEST_RUNG_SOURCE"):
+    return {
+        "rule_id": TRIAD_RULE_ID,
+        "principle": "Preservar a origem e declarar o que o novo degrau herda.",
+        "foundation": "A progressão é cumulativa e depende de fonte ou descoberta sustentada.",
+        "purpose": "Impedir saltos e manter a genealogia recuperável.",
+        "mechanism": "Registrar princípio, fundamento, propósito, aplicação e efeito em cada degrau.",
+        "effect": "O degrau novo amplia a escada sem apagar o anterior.",
+        "source_ref": source_ref,
+        "epistemic_status": "TEST_FIXTURE",
+        "application_status": "DOCUMENTED_CONCEPTUAL_APPLICATION",
+    }
 
 
 class SemanticCycleTests(unittest.TestCase):
@@ -627,6 +641,7 @@ class SemanticCycleTests(unittest.TestCase):
             source_id="SRC-JACOB-0001",
             source_text="Primeiro degrau simbólico: óvulo fecundado.",
             provenance="USER_SUPPLIED_CURRENT_CONVERSATION",
+            first_rung_rule_applications=[rung_triad_application("SRC-JACOB-0001")],
         )
         if second_rung:
             ladder = append_rung(
@@ -636,6 +651,7 @@ class SemanticCycleTests(unittest.TestCase):
                 source_id="SRC-JACOB-0002",
                 content="Uma descoberta sustentada permite somente o próximo degrau.",
                 provenance="TEST_SOURCE",
+                rule_applications=[rung_triad_application("SRC-JACOB-0002")],
             )
         return ladder
 
@@ -664,6 +680,7 @@ class SemanticCycleTests(unittest.TestCase):
             "relations_added": [],
             "frontier_before": frontier,
             "frontier_after": frontier_after,
+            "rule_applications": [rung_triad_application(f"SRC-{rung_id}-TRIAD")],
         }
 
     def test_ladder_step_completes_local_scope_without_reexecuting_global_horizon(self):

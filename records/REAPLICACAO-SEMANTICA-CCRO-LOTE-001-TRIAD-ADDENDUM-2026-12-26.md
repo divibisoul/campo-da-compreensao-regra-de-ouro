@@ -169,3 +169,22 @@ O próximo ciclo deve reaplicar P–F–Pu aos demais alvos com formulação rec
 - Nenhuma conclusão global, persistência contínua ou operação federada é declarada por este adendo.
 
 **Fechamento:** camada triádica aplicada documentalmente aos 12 alvos do lote 001; continuidade e reauditoria pendentes; nenhum histórico apagado.
+
+
+## 7. Proveniência específica das cinco regras RG aplicadas
+
+O índice candidato da PR #4 preserva, para cada uma das cinco regras numeradas deste adendo, os seguintes identificadores internos de origem e formulações auditadas:
+
+| Regra | Identificador `source` no registro | Estado de formulação no índice |
+|---|---|---|
+| RG-147 | `feedback_usuario_secao_6_E72_2026-12-22` | `source_formulation` e `formulation` presentes; distinção clássica/expansão auditada |
+| RG-148 | `feedback_usuario_secao_6_E73_2026-12-22` | `source_formulation` e `formulation` presentes; hierarquia de evidência refinada |
+| RG-149 | `feedback_usuario_secao_6_E74_2026-12-22` | `source_formulation` e `formulation` presentes; exceções textuais preservadas |
+| RG-150 | `feedback_usuario_secao_6_E75_2026-12-22` | `source_formulation` e `formulation` presentes; escopo tradicional delimitado |
+| RG-151 | `feedback_usuario_secao_6_E76_2026-12-22` | `source_formulation` e `formulation` presentes; categorias clássica e ampliada separadas |
+
+**Referência imutável do índice candidato:** commit `a17effa3ce14f0fba173525dc4b08298e3f1c455`, arquivo `data/rules.index.v1.json`, branch da PR #4.
+
+Esses identificadores `source` são referências internas de proveniência, não citações bibliográficas externas. O adendo P–F–Pu preserva o sentido das formulações auditadas e acrescenta uma camada de aplicação; não substitui nem reescreve `source_formulation`, `formulation` ou `summary`.
+
+A vinculação completa entre cada `source` e seu artefato original continua sujeita à reconciliação documental. Os cinco registros têm formulações textuais no índice, mas a existência de um identificador de origem não equivale, por si só, a uma referência externa verificável.

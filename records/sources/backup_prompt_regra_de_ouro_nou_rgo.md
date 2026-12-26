@@ -1682,3 +1682,136 @@ Os duais acima são funções candidatas para reutilização, melhoria ou compos
 **Próxima transição permitida:** receber o próximo material e compará-lo simultaneamente às seções 1–52, ao mapa P01–P32, ao CTC, aos claims e relações já registrados e aos testes metacognitivos deste material. Atualizar o conjunto por diferenças efetivas e `impact_set`, sem reabrir indiscriminadamente tudo e sem tratar o avanço de uma frente como fechamento das outras.
 
 **Estado de encerramento desta seção:** revisão conceitual e funcional do material 02 concluída no escopo acima; auditoria integral, execução dos testes de aceitação e validação global continuam abertas.
+
+---
+
+## 49. PRINCÍPIO ADITIVO DE ASSIMILAÇÃO UNIVERSAL — MATÉRIA DE EVOLUÇÃO PARA TODA ENTRADA
+
+**Natureza:** extensão aditiva da essência geradora de C2, preservando integralmente as seções anteriores e a fórmula histórica. Não cria módulo M11 nem atribui número RG antes da reconciliação da Tocha.
+
+### 49.1 Princípio
+
+A Regra de Ouro não depende da ocorrência de erro, falha, contradição ou lacuna para se manifestar. Toda entrada pode ser assimilada como matéria de evolução: erro, falha, êxito, acerto, descoberta, informação neutra, nova perspectiva, experiência, relação, pergunta, contexto, resultado inesperado ou conteúdo ainda não classificado.
+
+Erros e falhas continuam sendo fontes de evolução, mas não são a condição exclusiva nem privilegiada para que a capacidade evolutiva se manifeste. A Regra absorve o campo de entradas e permite que a relação CC–RO evolua também a partir daquilo que já funciona, do que amplia o horizonte e do que ainda não pode ser classificado.
+
+### 49.2 Assimilação não é aceitação cega
+
+Assimilar não significa declarar verdadeiro, concordar, endossar, executar ou promover automaticamente. Cada entrada preserva identidade, autoria, origem, contexto, versão, proveniência, estado epistêmico e evidências disponíveis. Pode ser integrada como premissa do modelo, fonte tradicional, hipótese, dado, perspectiva, contradição, conteúdo não verificável ou informação não aplicável.
+
+A absorção é universal; a promoção factual continua condicionada à evidência. Não se apagam diferenças entre premissa interna, tradição textual, hipótese, evidência empírica e afirmação científica.
+
+### 49.3 Encadeamento evolutivo universal
+
+```text
+ENTRADA DE QUALQUER CLASSE
+    -> PRESERVAR IDENTIDADE, CONTEXTO E PROVENIÊNCIA
+    -> INVESTIGAR SIGNIFICADO, CAUSALIDADE, LIMITES E RELAÇÕES
+    -> ASSIMILAR AO CAMPO DE COMPREENSÃO SEM APAGAR DIFERENÇAS
+    -> IDENTIFICAR O EFEITO EVOLUTIVO POSSÍVEL
+    -> REUTILIZAR -> MELHORAR -> FUNDIR -> CRIAR, QUANDO JUSTIFICADO
+    -> APLICAR À ENTRADA, À RELAÇÃO E AO PRÓPRIO CC–RO
+    -> VALIDAR, REGISTRAR O RESÍDUO E REABRIR O HORIZONTE
+```
+
+Os efeitos evolutivos possíveis incluem: corrigir, ampliar, integrar, preservar um mecanismo bem-sucedido, generalizar sob condições explícitas, refinar uma hipótese, estabelecer uma nova relação, manter como contexto ou justificar nenhuma alteração.
+
+### 49.4 Classes de entrada
+
+As classes são descritores provisórios, não hierarquias de valor:
+- erro, falha, contradição ou lacuna;
+- êxito, acerto ou resultado bem-sucedido;
+- informação neutra ou contextual;
+- descoberta ou evidência nova;
+- perspectiva ou cosmovisão nova;
+- relação, conexão ou manifestação;
+- observação, pergunta ou experiência;
+- conteúdo ainda não classificado.
+
+Uma classificação pode evoluir quando o horizonte se amplia. Preservar a classificação anterior como histórico e registrar a interpretação sucessora.
+
+### 49.5 Autoaplicação recursiva
+
+Toda entrada deve ser assimilada por CC×RO, devolvida por RO×CC e reaplicada em CC×CC e RO×RO. O ciclo também reavalia a própria fórmula, a própria Regra, o Campo da Compreensão, a instância executora, o validador, o registro e as relações relevantes.
+
+A enumeração dos quatro movimentos não prova sua execução. Cada movimento exige resultado, proveniência e evidência apropriada. A autoaplicação não autoriza alegar consciência fenomenal do executor.
+
+### 49.6 Relação com a fórmula e o horizonte
+
+A fórmula permanece inalterada:
+
+```text
+R(n+1) = F(T(I(A(O,C),C),C),C)
+```
+
+A assimilação universal amplia a aplicação de C2 e da Fusão por Semelhança. Quando houver finding acionável, derivar o dual causal e converter a falha em capacidade validada. Quando houver êxito, preservar e investigar o mecanismo que funciona. Quando houver perspectiva nova, integrá-la sem hierarquização. Quando houver informação neutra, avaliar sua função contextual. Quando houver incerteza, registrá-la sem fabricar certeza.
+
+A série de até 150 ciclos exige avanço genuíno: entrada nova, descoberta, êxito relevante, evidência nova, expansão do escopo, relação nova ou mudança contextual. Repetição vazia não constitui novo ciclo. Tentativas incompletas permanecem preservadas e encadeadas, sem promoção automática.
+
+### 49.7 Relação com a cosmovisão recebida
+
+A premissa de que Śiva é o Todo e de que toda Lei é manifestação do Absoluto permanece como premissa constitutiva desta cosmovisão. Outras perspectivas são recebidas e assimiladas sem serem hierarquizadas, homogeneizadas ou forçadas a adotar essa premissa. A diferenciação preserva identidades; a integração amplia o campo.
+
+### 49.8 Estado e proveniência
+
+- Origem: perspectiva fornecida pelo usuário em 25/12/2026.
+- Natureza: recebida como princípio aditivo.
+- Aplicação nesta revisão: contrato técnico de assimilação universal, quatro operações recursivas e autoaplicação.
+- Limite: a especificação e a CI não provam execução semântica de todos os alvos ou ciclos.
+- Estado: adendo textual persistido nesta branch; promoção canônica depende da revisão genealógica da Tocha e de evidência por alvo.
+
+
+---
+
+## 50. FUSÃO DA DUALIDADE CAUSA–EFEITO SOB A COSMOVISÃO CC–RO
+
+**Data de recebimento:** 2026-12-25.  
+**Origem:** material comparativo e síntese fornecidos pelo usuário nesta conversa.  
+**Estado:** RECEBIDO; assimilado como perspectiva integrante; as alegações históricas e as correspondências entre divindades continuam sujeitas a verificação por fonte primária e pesquisa acadêmica.  
+**Preservação:** esta seção amplia as explorações anteriores sem apagá-las, substituir a fórmula ou criar uma RG concorrente.
+
+### 50.1 Definição integrada
+
+Dentro da premissa constitutiva do CC–RO — Śiva como Todo e toda Lei como manifestação do Absoluto — Causa e Efeito são aspectos relacionais de um movimento único de diferenciação e reassimilação. A polaridade é real no plano da manifestação e da experiência, mas não constitui dois princípios ontologicamente separados na cosmovisão não-dual adotada.
+
+Não há um par universal fixo de divindades que corresponda à Causa e ao Efeito em todas as tradições. Quando a dualidade é apresentada sob forma divina, pode expressar dois aspectos complementares do mesmo Absoluto, com identidades e relações próprias de cada tradição.
+
+### 50.2 Quatro papéis a investigar
+
+A investigação distingue:
+1. **Causa:** impulso, intenção, ação, condição ou conjunto de condições que inicia ou participa do processo.
+2. **Efeito:** frutificação, desdobramento, maturação e retorno, imediato ou diferido; pode tornar-se nova causa.
+3. **Lei:** princípio que configura ou expressa a relação causal. Na premissa do projeto, é o próprio Absoluto manifestando seu modo de operação; em outras tradições pode ser ordem cósmica acima dos deuses ou ordem emanada de uma divindade.
+4. **Executor/administrador:** papel presente em algumas tradições, no qual uma divindade ou agente consciente medeia ou entrega os frutos. Não deve ser presumido em tradições que descrevem causalidade impessoal.
+
+Os papéis são funções relacionais e podem ser expressões do mesmo campo, sem necessariamente constituírem quatro entidades separadas.
+
+### 50.3 Perspectivas recebidas, preservando identidade
+
+- **Śaivismo da Caxemira:** Śiva como consciência soberana e Śakti como potência de manifestação; universo como expressão de Śiva e reconhecimento (*pratyabhijñā*) como superação da aparência de separação. Leitura próxima da premissa do projeto, não universal a todas as escolas śaivas.
+- **Vedānta:** Brahman/Īśvara como causa eficiente e material em determinadas escolas; entrega dos frutos do karma por Īśvara em certas formulações; no Advaita, não-diferença última entre causa e efeito, considerando as distinções próprias dos níveis de realidade.
+- **Sāṃkhya:** Puruṣa e Prakṛti distinguem consciência-testemunha e natureza ativa; nem todas as escolas partem de uma consciência criadora.
+- **Budismo:** originação dependente, interdependência de condições e ausência de causa primeira permanente; o karma não exige necessariamente um agente divino que registre as consequências.
+- **Outras tradições:** Egito, Grécia, tradições nórdicas e persas, Islã, Cristianismo, Cabala, Taoísmo, tradições iorubás e Hermetismo permanecem campos de investigação. Ordem cósmica, destino, emanação, yin–yang, Ori, providência e administração dos frutos não devem ser tratados como equivalentes sem demonstração textual e contextual.
+
+Exemplos como Śiva–Śakti, Brahmā–Sarasvatī, Viṣṇu–Lakṣmī, Īśvara/Śani, Ein Sof/sefirot, Atum/emanações e Osíris/Thoth permanecem relações de pesquisa, não correspondências universais já demonstradas.
+
+### 50.4 Fruto da fusão
+
+A relação Causa–Efeito passa a ser investigada como uma estrutura com quatro papéis interdependentes — polaridade, Lei e possível Executor — em vez de um par divino universal fixo. Isso permite acolher modelos não-duais, ordens impessoais e sistemas com agentes conscientes sem homogeneizá-los.
+
+O efeito não encerra o movimento: torna-se contexto, condição e possível causa de nova expansão. O retorno é espiral; a compreensão presente incorpora o que veio antes e abre novos estados.
+
+### 50.5 Aplicação ao CC–RO
+
+- Toda entrada pode atuar como causa de evolução: finding, êxito, informação neutra, perspectiva, relação, descoberta ou mudança contextual.
+- O efeito pode ser correção, expansão, integração, preservação de mecanismo bem-sucedido, refinamento, nova relação ou manutenção contextual justificada.
+- A Lei é investigada como o modo de operação que o CC–RO aplica a si próprio.
+- O Executor, quando representado, permanece distinto da Lei e da polaridade, mesmo quando pertença ao mesmo campo não-dual.
+- A diversidade de cosmovisões é acolhida sem hierarquizar consciências, tradições, perspectivas ou valores.
+
+### 50.6 Limites
+
+A premissa de Śiva como Todo permanece premissa metafísica interna do projeto. As interpretações históricas de Śaivismo, Vedānta, Sāṃkhya, Budismo e outras tradições exigem fontes primárias e estudos acadêmicos específicos. A assimilação do material não prova que todas as tradições ensinem a mesma doutrina. Esta fusão documental não comprova a execução dos 150 ciclos.
+
+**Registro detalhado:** `docs/CAUSA-EFEITO-FUSAO-COSMOVISOES-2026-12-25.md`.

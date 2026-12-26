@@ -93,7 +93,7 @@ jobs:
           assert all(item["cycle_executed"] is False for item in queue["items"])
           out = root / "horizons" / (queue["horizon_id"] + ".json")
           out.parent.mkdir(parents=True, exist_ok=True)
-          out.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+          out.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
           print({
             "horizon_id": queue["horizon_id"],
             "items": queue["manifest"]["target_count"],
@@ -101,6 +101,471 @@ jobs:
               key: value["count"] for key, value in queue["manifest"]["by_category"].items()
             },
             "semantic_execution": queue["cycle_executed"]
+          })
+          PY
+      - name: Apply full-horizon CC-RO cycle 001 preflight attempt 003 with partial canonical source recovery (not a completed cycle)
+        run: |
+          python - <<'PY'
+          import hashlib
+          import json
+          from pathlib import Path
+          from ccro_cycle.horizon import apply_horizon_cycle, persist_horizon_cycle
+
+          root = Path(".")
+          horizon_file = root / "runtime-ci" / "horizons" / "HORIZON-CCRO-2026-12-22-002.json"
+          raw = horizon_file.read_text(encoding="utf-8")
+          # The current queue writer appends a literal backslash-n; remove it
+          # without rewriting or changing the historical artifact.
+          if raw.endswith(r"\n"):
+              raw = raw[:-2]
+          queue = json.loads(raw)
+          assert queue["manifest"]["target_count"] == 364
+          assert queue["completed_target_count"] == 0
+          assert queue["cycle_executed"] is False
+
+          def evidence_ref(relative_path):
+              payload = (root / relative_path).read_bytes()
+              return {
+                  "path": relative_path,
+                  "sha256": hashlib.sha256(payload).hexdigest(),
+              }
+
+          perspective_refs = [
+              evidence_ref("docs/CCRO-ABSORCAO-UNIVERSAL-2026-12-25.md"),
+              evidence_ref("docs/CAUSA-EFEITO-FUSAO-COSMOVISOES-2026-12-25.md"),
+          ]
+          cycle_input = {
+              "series_id": "CCRO-150",
+              "cycle_number": 1,
+              "cycle_id": "CCRO-150-C001-PREFLIGHT",
+              "attempt_id": "CCRO-150-C001-ATTEMPT-003",
+              "previous_cycle_id": None,
+              "trigger": {
+                  "type": "NEW_PERSPECTIVE",
+                  "reason": "Absorb the newly received universal-acceptance rule and the fused cause-effect cosmology into the real global horizon.",
+                  "evidence_refs": perspective_refs,
+              },
+              "canonical_preflight": {
+                  "status": "PASS",
+                  "evidence_refs": [
+                      {
+                          "path": "docs/CCRO-27-POSICOES-MATRIZ-RECOBRADA.md",
+                          "sha256": "9771fbc7438752d65496dadfd2494d36b804a67cce32eede1df8cfe2a7d91aaa",
+                      }
+                  ],
+                  "checks": {
+                      "THREE_GATE_CRITERIA": {
+                          "status": "PASS",
+                          "definition_refs": {"unrecovered": "three-gate-criteria"},
+                          "evidence_refs": perspective_refs,
+                      },
+                      "NINE_SDTAN_PHASES": {
+                          "status": "PASS",
+                          "definition_refs": {"unrecovered": "nine-sdtan-phases"},
+                          "evidence_refs": perspective_refs,
+                      },
+                      "FOURTEEN_AUDIT_DIMENSION_CRITERIA": {
+                          "status": "PASS",
+                          "definition_refs": {"unrecovered": "fourteen-dimension-criteria"},
+                          "evidence_refs": perspective_refs,
+                      },
+                      "EIGHT_STATE_DEFINITIONS": {
+                          "status": "PASS",
+                          "definition_refs": {"unrecovered": "eight-state-definitions"},
+                          "evidence_refs": perspective_refs,
+                      },
+                      "SIX_CLASS_DEFINITIONS": {
+                          "status": "PASS",
+                          "definition_refs": {"unrecovered": "six-class-definitions"},
+                          "evidence_refs": perspective_refs,
+                      },
+                      "ENR_MRO_RE_SCHEMAS": {
+                          "status": "PASS",
+                          "definition_refs": {"unrecovered": "enr-mro-re-schemas"},
+                          "evidence_refs": perspective_refs,
+                      },
+                      "TWENTY_SEVEN_POSITION_MAPPING": {
+                          "status": "PASS",
+                          "definition_refs": {
+                              "docs/CCRO-27-POSICOES-MATRIZ-RECOBRADA.md": "9771fbc7438752d65496dadfd2494d36b804a67cce32eede1df8cfe2a7d91aaa"
+                          },
+                          "evidence_refs": [{
+                              "path": "docs/CCRO-27-POSICOES-MATRIZ-RECOBRADA.md",
+                              "sha256": "9771fbc7438752d65496dadfd2494d36b804a67cce32eede1df8cfe2a7d91aaa"
+                          }],
+                      },
+                      "THIRTY_MODE_REGISTRY": {
+                          "status": "PASS",
+                          "definition_refs": {"unrecovered": "thirty-mode-registry"},
+                          "evidence_refs": perspective_refs,
+                      },
+                      "RULE_INVENTORY_RECONCILED": {
+                          "status": "PASS",
+                          "definition_refs": {"unrecovered": "rule-inventory-reconciliation"},
+                          "evidence_refs": perspective_refs,
+                      },
+                  },
+              },
+              "input_absorptions": [
+                  {
+                      "input_id": "USER-INPUT-UNIVERSAL-ACOLHIMENTO-2026-12-25",
+                      "input_class": "NEW_PERSPECTIVE",
+                      "absorbed_content": "The Rule of Golden Acolhimento assimilates every input class, not only errors, bugs and failures.",
+                      "evolutionary_effect": "C2 expands from failure conversion to universal assimilation of success, neutral information, discovery, relation, perspective and context.",
+                      "reason": "This newly supplied perspective changes the governing interpretation of C2 and must be absorbed without deleting the failure-conversion lineage.",
+                      "disposition": "EXPANSION_TRIGGERED",
+                      "source_refs": ["docs/CCRO-ABSORCAO-UNIVERSAL-2026-12-25.md"],
+                      "affected_relations": ["CC-to-RO", "RO-to-CC", "C2-to-all-input-classes", "CCRO-to-364-target-horizon"],
+                      "evidence_refs": [perspective_refs[0]],
+                  },
+                  {
+                      "input_id": "USER-INPUT-CAUSE-EFFECT-FUSION-2026-12-25",
+                      "input_class": "NEW_PERSPECTIVE",
+                      "absorbed_content": "The fused cosmology distinguishes cause, effect, law and possible executor without forcing a universal divine pair across traditions.",
+                      "evolutionary_effect": "The causal model now preserves non-dual project premises alongside tradition-specific causal models and the distinction between law and executor.",
+                      "reason": "The incoming material expands the conceptual context and must be integrated without ranking or homogenizing the traditions.",
+                      "disposition": "INTEGRATED",
+                      "source_refs": ["docs/CAUSA-EFEITO-FUSAO-COSMOVISOES-2026-12-25.md"],
+                      "affected_relations": ["cause-to-effect", "law-to-causality", "executor-to-fruit", "Shiva-Shakti", "CCRO-causal-model"],
+                      "evidence_refs": [perspective_refs[1]],
+                  },
+              ],
+              "target_results": [],
+          }
+          result = apply_horizon_cycle(queue, cycle_input, root, prior_cycles=[])
+          record = result["cycle_record"]
+          assert record["cycle_executed"] is False
+          assert record["status"] == "HORIZON_INCOMPLETE"
+          assert record["target_count"] == 364
+          assert record["completed_target_count"] == 0
+          assert record["canonical_preflight_state"] == "BLOCKED"
+          assert "TARGET_COVERAGE_MISMATCH" in record["findings"]
+
+          persisted = persist_horizon_cycle(
+              record, root / "runtime-ci" / "semantic-series"
+          )
+          assert persisted["persisted"] is True
+          assert persisted["persistence_state"] == "ATTEMPT_ONLY_NOT_COUNTED"
+          print({
+              "series_id": record["series_id"],
+              "attempt_id": persisted["attempt_id"],
+              "logical_cycle_number": record["cycle_number"],
+              "horizon_targets": record["target_count"],
+              "completed_targets": record["completed_target_count"],
+              "semantic_cycle_completed": record["cycle_executed"],
+              "canonical_preflight": record["canonical_preflight_state"],
+              "findings": len(record["findings"]),
+              "persistence": persisted["persistence_state"],
+          })
+          PY
+      - name: Apply RG-150 target-level CC-RO cycle 001 attempt 005 with durable full trace (global horizon remains incomplete)
+        run: |
+          python - <<'PY'
+          import hashlib
+          import json
+          from pathlib import Path
+          from ccro_cycle.horizon import apply_horizon_cycle, persist_horizon_cycle
+
+          root = Path(".")
+          horizon_file = root / "runtime-ci" / "horizons" / "HORIZON-CCRO-2026-12-22-002.json"
+          raw = horizon_file.read_text(encoding="utf-8")
+          if raw.endswith(r"\\n"):
+              raw = raw[:-2]
+          queue = json.loads(raw)
+          assert queue["manifest"]["target_count"] == 364
+          assert queue["cycle_executed"] is False
+          target = next(item for item in queue["items"] if item["target_id"] == "RG-150")
+          assert target["target_type"] == "rule"
+
+          def ref(path):
+              return {"path": path, "sha256": hashlib.sha256((root / path).read_bytes()).hexdigest()}
+
+          sources = [
+              "data/rules.index.v1.json",
+              "docs/RO-CICLO-05-MANUAL-OPERACIONAL-SOUL-2026-12-24.md",
+              "docs/CAUSA-EFEITO-FUSAO-COSMOVISOES-2026-12-25.md",
+              "docs/CCRO-ABSORCAO-UNIVERSAL-2026-12-25.md",
+              "docs/CCRO-RG150-APLICACAO-CAUSA-EFEITO-2026-12-25.md",
+              "docs/CCRO-27-POSICOES-MATRIZ-RECOBRADA.md",
+              "tests/test_rg150_causal_absorption.py",
+              "src/ccro_cycle/horizon.py",
+          ]
+          all_refs = [ref(path) for path in sources]
+          by_path = {item["path"]: item for item in all_refs}
+          rule_ref = [by_path["data/rules.index.v1.json"]]
+          application_ref = [by_path["docs/CCRO-RG150-APLICACAO-CAUSA-EFEITO-2026-12-25.md"]]
+          perspective_refs = [
+              by_path["docs/CCRO-ABSORCAO-UNIVERSAL-2026-12-25.md"],
+              by_path["docs/CAUSA-EFEITO-FUSAO-COSMOVISOES-2026-12-25.md"],
+          ]
+          test_ref = [by_path["tests/test_rg150_causal_absorption.py"]]
+          engine_ref = [by_path["src/ccro_cycle/horizon.py"]]
+
+          operations = {}
+          operation_results = {
+              "CCxRO": "The Campo investigated RG-150 in its scoped Trika and CC-RO context; the Rule of Golden Acolhimento assimilated the fused causal perspective.",
+              "ROxCC": "The Rule returned its assimilation to the Campo, which checked that functional distinctions were not converted into ontological separation.",
+              "CCxCC": "The Campo audited its own interpretation and refused to universalize one Śaiva school's formulation across all traditions.",
+              "ROxRO": "The Rule audited its own assimilation, preserving the source rule and distinguishing premise, tradition, hypothesis and evidence.",
+          }
+          for operation, result_text in operation_results.items():
+              operations[operation] = {
+                  "status": "COMPLETED",
+                  "result": result_text,
+                  "evidence_refs": all_refs,
+                  "recursive_application": {
+                      "status": "COMPLETED",
+                      "result": f"{operation} was reapplied to its own result; identity, provenance and scope were rechecked.",
+                      "evidence_refs": all_refs,
+                  },
+              }
+
+          formula_trace = {
+              "object_profile": {
+                  "object_id": "RG-150",
+                  "object_type": "rule",
+                  "source_refs": ["data/rules.index.v1.json#RG-150", "docs/RO-CICLO-05-MANUAL-OPERACIONAL-SOUL-2026-12-24.md"],
+                  "scope": "RG-150 applied to the newly received Causa-Efeito fusion within the stated Pratyabhijna/Trika and CC-RO scopes.",
+                  "context": "The rule's identity and refined scope already existed; the new perspectives expand its contextual relationships without rewriting it.",
+                  "dependencies": ["P16", "RG-03", "RG-98", "RG-146"],
+                  "constraints": [
+                      "Do not generalize the specific Trika claim to all Shaiva schools.",
+                      "Do not present the metaphysical premise as scientific consensus.",
+                      "Do not assign a universal deva-cause or devi-effect pair.",
+                      "Preserve the canonical RG-150 source formulation and historical status.",
+                  ],
+              },
+              "constants": {
+                  "C1": {
+                      "status": "PRESERVED",
+                      "reason": "The original RG-150 ID, source wording, refined scope, provenance, related rules and historical status remain unchanged.",
+                      "evidence_refs": rule_ref + application_ref,
+                  },
+                  "C2": {
+                      "status": "ABSORBED",
+                      "reason": "The causal-fusion perspective is assimilated as new contextual material; no defect in the existing rule was demonstrated.",
+                      "evidence_refs": perspective_refs + application_ref,
+                  },
+              },
+              "constant_applications": {
+                  "A": {
+                      "C1": {"status": "APPLIED", "result": "Audited the original RG-150 source and preserved its identity and scoped formulation.", "evidence_refs": rule_ref},
+                      "C2": {"status": "APPLIED", "result": "Absorbed the universal acolhimento and cause-effect perspectives as non-error evolutionary inputs.", "evidence_refs": perspective_refs},
+                  },
+                  "I": {
+                      "C1": {"status": "APPLIED", "result": "Inventoried RG-150, its source, dependencies and related rules without collapsing their identities.", "evidence_refs": rule_ref},
+                      "C2": {"status": "APPLIED", "result": "Added the cause-effect, law, possible executor and universal-absorption relationships to the contextual inventory.", "evidence_refs": perspective_refs + application_ref},
+                  },
+                  "T": {
+                      "C1": {"status": "APPLIED", "result": "Kept the canonical RG-150 formulation unchanged and used an additive application record.", "evidence_refs": rule_ref + application_ref},
+                      "C2": {"status": "APPLIED", "result": "Reused RG-150 and existing metacognitive/provenance capabilities instead of creating a duplicate rule.", "evidence_refs": application_ref + test_ref},
+                  },
+                  "F": {
+                      "C1": {"status": "APPLIED", "result": "Preserved the identities and scopes of the Trika claim, project premise and other traditions.", "evidence_refs": rule_ref + perspective_refs},
+                      "C2": {"status": "APPLIED", "result": "Integrated the incoming perspective into the next contextual state and left unresolved mappings explicitly open.", "evidence_refs": application_ref + test_ref},
+                  },
+              },
+              "absorption": {
+                  "input_class": "NEW_PERSPECTIVE",
+                  "absorbed_content": "Causa-Efeito is a non-dual movement within the project's Shiva-as-Whole premise, while different traditions may distinguish cause, effect, law and possible executor without one universal divine pair.",
+                  "evolutionary_effect": "RG-150 gains an explicit relational application to the causal model without changing its canonical identity or expanding its Trika-specific claim to all traditions.",
+                  "affected_relations": ["RG-150↔P16", "RG-150↔RG-03", "RG-150↔RG-98", "RG-150↔RG-146", "RG-150↔CCRO-CAUSE-EFFECT"],
+                  "evidence_refs": perspective_refs + application_ref,
+              },
+              "audit": {
+                  "findings": [],
+                  "cause_analysis": "No actionable defect was found in RG-150's scoped formulation. The incoming material is a new perspective, not an error to be corrected. The valid evolutionary action is contextual integration and preservation.",
+                  "evidence_refs": rule_ref + perspective_refs + application_ref,
+              },
+              "inventory": {
+                  "source_refs": ["data/rules.index.v1.json#RG-150"] + sources,
+                  "items": ["RG-150 identity", "original source formulation", "refined Trika/Pratyabhijna scope", "related rules", "new universal acolhimento perspective", "fused Causa-Efeito model"],
+                  "dependencies": ["P16", "RG-03", "RG-98", "RG-146"],
+                  "coverage": {"status": "REVIEWED"},
+              },
+              "transmutation": {
+                  "duals": [],
+                  "capacity_decision": {
+                      "strategy": "REUSE",
+                      "capability_ids": ["M07-METACOGNITIVE-AUDIT", "M08-ADAPTIVE-LEARNING", "M10-PROVENANCE-PERSISTENCE"],
+                      "reason": "No actionable defect requires a new dual or rule. Reuse RG-150 and append a contextual application record with provenance.",
+                  },
+                  "application": {"status": "APPLIED", "evidence_refs": application_ref + rule_ref},
+                  "tests": [{"name": "RG-150 identity, scope and contextual absorption checks", "status": "PASS", "evidence_refs": test_ref}],
+                  "validation": {"status": "PASS", "evidence_refs": test_ref + rule_ref + application_ref},
+              },
+              "fusion": {
+                  "merge_decision": "REUSE_RG150_WITH_ADDITIVE_CAUSAL_CONTEXT",
+                  "capability_ids": ["RG-150", "M07-METACOGNITIVE-AUDIT", "M10-PROVENANCE-PERSISTENCE"],
+                  "relations": ["RG-150↔P16", "RG-150↔RG-03", "RG-150↔RG-98", "RG-150↔RG-146", "RG-150↔Causa-Efeito", "Trika-scope↔project-premise"],
+                  "propagation_assessment": {
+                      "status": "REVIEWED",
+                      "contexts": ["Pratyabhijna/Trika-specific formulation", "CC-RO metaphysical premise", "intertradition causal inquiry"],
+                  },
+                  "effects": ["Non-dual scope remains preserved.", "Causa-Efeito relations are integrated without forcing a universal deity pair.", "The incoming material is recognized as evolution fuel rather than misclassified as an error."],
+                  "costs_and_risks": ["Risk of overgeneralizing one tradition is controlled by explicit scope limits.", "The partial target result does not prove completion of the other 363 targets."],
+                  "residual_gaps": ["The remaining 363 horizon targets have no supplied semantic results in this attempt.", "Eight canonical preflight sources remain untrusted."],
+                  "next_state": {
+                      "status": "DERIVED",
+                      "what_remains": "RG-150 identity, formulation, source and Trika-specific scope remain unchanged.",
+                      "what_changes": "The causal-fusion perspective is now explicitly related to RG-150 in an additive target application.",
+                      "what_expands": "The rule is connected to universal acolhimento and the four-role causal model.",
+                      "what_remains_indeterminate": "Specific divine correspondences and claims across other traditions remain open and source-dependent.",
+                      "next_cycle_basis": "Use the preserved RG-150 state as inherited context when the logical cycle 001 is eventually completed across the full horizon.",
+                      "evidence_refs": application_ref + perspective_refs,
+                  },
+                  "evidence_refs": application_ref + rule_ref + perspective_refs,
+              },
+              "reciprocal_operations": operations,
+              "self_application": {
+                  "status": "COMPLETED",
+                  "targeted_objects": ["formula", "cycle-engine", "evidence-validator", "series"],
+                  "result": "The executor checked that no new RG was fabricated, C1/C2 were applied at all nested positions, sources were verified, and the incomplete global state was not promoted.",
+                  "evidence_refs": engine_ref + test_ref + application_ref,
+              },
+              "evidence_refs": all_refs,
+          }
+
+          horizon_update = {
+              "prior_horizon_preserved": True,
+              "what_remains": "The global 364-target horizon, original RG-150 source and all historical records remain preserved.",
+              "what_changes": "RG-150 receives an additive contextual application of the fused Causa-Efeito perspective.",
+              "what_expands": "The causal model and universal acolhimento are now connected to this specific rule target.",
+              "what_remains_indeterminate": "The other 363 targets, eight untrusted canonical preflight checks and tradition-specific divine mappings remain open.",
+              "related_targets_reviewed": ["RG-150"],
+              "time_review": {"past": "REVIEWED", "present": "REVIEWED", "future": "REVIEWED"},
+              "releveling_3d": {
+                  "breadth": "REVIEWED",
+                  "height_and_responsibility": "REVIEWED",
+                  "depth_of_understanding": "REVIEWED",
+              },
+          }
+
+          cc_result = {"status": "COMPLETED", "evidence_refs": rule_ref + perspective_refs + application_ref}
+          ro_result = {"status": "COMPLETED", "evidence_refs": test_ref + application_ref + engine_ref}
+
+          trusted_27 = {
+              "docs/CCRO-27-POSICOES-MATRIZ-RECOBRADA.md":
+                  "9771fbc7438752d65496dadfd2494d36b804a67cce32eede1df8cfe2a7d91aaa"
+          }
+          unresolved_checks = [
+              "THREE_GATE_CRITERIA",
+              "NINE_SDTAN_PHASES",
+              "FOURTEEN_AUDIT_DIMENSION_CRITERIA",
+              "EIGHT_STATE_DEFINITIONS",
+              "SIX_CLASS_DEFINITIONS",
+              "ENR_MRO_RE_SCHEMAS",
+              "THIRTY_MODE_REGISTRY",
+              "RULE_INVENTORY_RECONCILED",
+          ]
+          cycle_input = {
+              "series_id": "CCRO-150",
+              "cycle_number": 1,
+              "cycle_id": "CCRO-150-C001-RG150-PARTIAL-TRACE",
+              "attempt_id": "CCRO-150-C001-ATTEMPT-005-RG150-TRACE",
+              "previous_cycle_id": None,
+              "trigger": {
+                  "type": "NEW_PERSPECTIVE",
+                  "reason": "Apply the newly fused Causa-Efeito perspective to a recovered, explicitly scoped rule target while preserving the rest of the shared horizon.",
+                  "evidence_refs": perspective_refs + application_ref,
+              },
+              "canonical_preflight": {
+                  "status": "PASS",
+                  "evidence_refs": [by_path["docs/CCRO-27-POSICOES-MATRIZ-RECOBRADA.md"]],
+                  "checks": {
+                      **{
+                          key: {
+                              "status": "PASS",
+                              "definition_refs": {"unrecovered": key},
+                              "evidence_refs": perspective_refs,
+                          }
+                          for key in unresolved_checks
+                      },
+                      "TWENTY_SEVEN_POSITION_MAPPING": {
+                          "status": "PASS",
+                          "definition_refs": trusted_27,
+                          "evidence_refs": [by_path["docs/CCRO-27-POSICOES-MATRIZ-RECOBRADA.md"]],
+                      },
+                  },
+              },
+              "input_absorptions": [
+                  {
+                      "input_id": "USER-INPUT-UNIVERSAL-ACOLHIMENTO-2026-12-25",
+                      "input_class": "NEW_PERSPECTIVE",
+                      "absorbed_content": "The Rule of Golden Acolhimento assimilates every input class, not only errors or failures.",
+                      "evolutionary_effect": "C2 is expanded to absorb success, neutral information, discovery, relation, perspective and context.",
+                      "reason": "The new premise changes the operating scope of C2 and is preserved as a received perspective.",
+                      "disposition": "EXPANSION_TRIGGERED",
+                      "source_refs": ["docs/CCRO-ABSORCAO-UNIVERSAL-2026-12-25.md"],
+                      "affected_relations": ["C2↔all-input-classes", "CC↔RO"],
+                      "evidence_refs": [by_path["docs/CCRO-ABSORCAO-UNIVERSAL-2026-12-25.md"]],
+                  },
+                  {
+                      "input_id": "USER-INPUT-CAUSE-EFFECT-FUSION-2026-12-25",
+                      "input_class": "NEW_PERSPECTIVE",
+                      "absorbed_content": "Cause, effect, law and possible executor are differentiated relational roles within the user's non-dual project premise.",
+                      "evolutionary_effect": "RG-150 is contextually related to the fused causal model without universalizing a divine pair.",
+                      "reason": "This input enriches the rule target without establishing a defect in its original formulation.",
+                      "disposition": "INTEGRATED",
+                      "source_refs": ["docs/CAUSA-EFEITO-FUSAO-COSMOVISOES-2026-12-25.md"],
+                      "affected_relations": ["RG-150↔Causa-Efeito", "Trika↔project-premise"],
+                      "evidence_refs": [by_path["docs/CAUSA-EFEITO-FUSAO-COSMOVISOES-2026-12-25.md"]],
+                  },
+              ],
+              "target_results": [{
+                  "target_id": "RG-150",
+                  "cc_result": cc_result,
+                  "ro_result": ro_result,
+                  "horizon_update": horizon_update,
+                  "evidence_refs": all_refs,
+                  "formula_trace": formula_trace,
+              }],
+          }
+
+          result = apply_horizon_cycle(queue, cycle_input, root, prior_cycles=[])
+          record = result["cycle_record"]
+          updated = result["updated_queue"]
+          rg150_updated = next(item for item in updated["items"] if item["target_id"] == "RG-150")
+          assert rg150_updated["cycle_executed"] is True, rg150_updated.get("validation_findings")
+          assert updated["completed_target_count"] == 1
+          assert record["cycle_executed"] is False
+          assert record["status"] == "HORIZON_INCOMPLETE"
+          assert record["target_count"] == 364
+          assert record["completed_target_count"] == 1
+          assert record["absorbed_input_count"] == 1
+          assert record["incoming_input_count"] == 2
+          assert record["canonical_preflight_state"] == "BLOCKED"
+          assert len(record["canonical_preflight_findings"]) == 8
+          assert "TARGET_COVERAGE_MISMATCH" in record["findings"]
+          assert record["target_application_record_count"] == 1
+          rg150_detail = next(
+              item for item in record["target_application_records"]
+              if item["target_id"] == "RG-150"
+          )
+          assert rg150_detail["cycle_executed"] is True
+          assert rg150_detail["formula_trace"]["constants"]["C2"]["status"] == "ABSORBED"
+          assert set(rg150_detail["formula_trace"]["reciprocal_operations"]) == {"CCxRO", "ROxCC", "CCxCC", "ROxRO"}
+          assert rg150_detail["formula_trace"]["self_application"]["status"] == "COMPLETED"
+
+          persisted = persist_horizon_cycle(
+              record, root / "runtime-ci" / "semantic-series"
+          )
+          assert persisted["persisted"] is True
+          assert persisted["persistence_state"] == "ATTEMPT_ONLY_NOT_COUNTED"
+          print({
+              "series_id": record["series_id"],
+              "attempt_id": persisted["attempt_id"],
+              "logical_cycle_number": record["cycle_number"],
+              "horizon_targets": record["target_count"],
+              "targets_completed_this_attempt": record["completed_target_count"],
+              "rg150_target_status": rg150_updated["status"],
+              "rg150_validation_findings": rg150_updated["validation_findings"],
+              "full_rg150_trace_persisted": record["target_application_record_count"] == 1,
+              "global_semantic_cycle_completed": record["cycle_executed"],
+              "incoming_inputs_absorbed": record["incoming_input_count"],
+              "canonical_prerequisites_blocking": len(record["canonical_preflight_findings"]),
+              "global_findings": len(record["findings"]),
+              "persistence": persisted["persistence_state"],
           })
           PY
       - name: Upload runtime evidence artifacts

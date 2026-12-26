@@ -557,3 +557,14 @@ Cada aresta deve preservar: origem, destino, owner, propósito, contrato/versão
 Antes de promover qualquer integração: (a) consultar autoridade e owner; (b) confirmar a identidade de cada participante; (c) verificar se já existe canal/mecanismo; (d) distinguir simulação, observação, decisão, execução e verificação; (e) verificar efeitos no ambiente e nos próprios componentes; (f) registrar fruto e proveniência; (g) retornar às relações afetadas. A promoção pode resultar em preservar, corrigir, ampliar, combinar, manter como hipótese ou não alterar. Não há obrigação de criar ferramenta nova.
 
 **Estado:** sobreposição documental aditiva. Manifesto e fachada vagal foram lidos; não foram executados testes de runtime, CI, build Android ou deploy. A arquitetura permanece em reconciliação de contratos e owners.
+
+
+## 22. Integridade dos contratos e continuidade do fluxo de informação
+
+A comparação das interfaces `ClareiraMetrics` em `aeternum-core-29`, `nexus-aeternum-fusion` e `nextjs-ai-chatbot` encontrou deriva de schema sob o mesmo nome de contrato. N01 local exige `ingested/processed/dropped/errored/inFlight`; a cópia Nexus usa `ingested/forwarded/failed/inFlight` com outros contadores opcionais; a cópia Next.js também tem sua própria forma. Portanto, semelhança nominal não comprova compatibilidade. A correlação exige uma fonte canônica versionada, adaptadores explícitos, matriz de consumidores e testes de contrato — preservando os campos legados até migração comprovada.
+
+A rota HTTP do N01 no snapshot consultado declara `ingressOnly: true`, fila local limitada a 100 e `processed: 0`. A busca local encontrou entrada/push e métrica, mas não um consumidor que retire e encaminhe os pacotes dentro daquele servidor. Separadamente, `ClareiraBridge` local injeta pacotes no `ProjetoClareira` e mede eventos internos. São caminhos relacionados, mas não há evidência suficiente para afirmar que a fila HTTP é drenada pela bridge. Até teste ponta a ponta, aceitar/enfileirar deve permanecer distinto de processar.
+
+**Nova exigência da Vacina Recursiva:** percorrer a genealogia completa do dado, desde sua origem ambiental até o consumidor e o retorno; reconciliar schema em cada fronteira; verificar quem confirma cada transição; identificar onde a informação pode ficar retida, duplicada, perdida ou reinterpretada; e retornar a correção ao owner correto. O fruto dessa auditoria pode ser uma adaptação de schema, um consumidor de fila, um teste, uma métrica mais honesta ou a decisão de manter duas rotas separadas — não necessariamente um novo módulo.
+
+**Estado:** achados documentais F-011/F-012 e testes CRO-29–CRO-33 adicionados ao relatório. Nenhum build, teste ou execução de runtime foi realizado.

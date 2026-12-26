@@ -6,7 +6,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from ccro_cycle import horizon as horizon_module
-from ccro_cycle.horizon import apply_horizon_cycle, apply_ladder_step_cycle, persist_horizon_cycle
+from ccro_cycle.horizon import apply_horizon_cycle, apply_ladder_step_cycle, persist_horizon_cycle, validate_horizon_completion, validate_target_completion
 from ccro_cycle.rung_ladder import MEMORY_REINTEGRATION_RULE_ID, NOU_RGO_CORE_RULE_ID, RG77_RULE_ID, RG109_RULE_ID, RG110_RULE_ID, RG127_RULE_ID, RG128_RULE_ID, RG129_RULE_ID, TRIAD_RULE_ID, append_rung, create_ladder, validate_ladder
 
 
@@ -948,6 +948,52 @@ class SemanticCycleTests(unittest.TestCase):
             persisted["proposed_rung_state_snapshot"]["rungs"][0]["layers"][-1]["content"],
             cycle_input["rung_pass"]["layer_content"],
         )
+
+
+    def test_target_validator_fails_closed_on_malformed_nested_shapes(self):
+        result = validate_target_completion(
+            {"target_id": "TARGET-MALFORMED", "shared_scope": "FULL_HORIZON_NOT_ISOLATED"},
+            [],
+            None,
+            {
+                "time_review": [],
+                "releveling_3d": [],
+                "related_targets_reviewed": [{}],
+            },
+            [],
+            self.evidence,
+        )
+        self.assertFalse(result["cycle_executed"])
+        self.assertIn("CC_RESULT_INVALID", result["findings"])
+        self.assertIn("RO_RESULT_INVALID", result["findings"])
+        self.assertIn("TIME_REVIEW_INVALID", result["findings"])
+        self.assertIn("THREE_D_RELEVELING_INVALID", result["findings"])
+        self.assertIn("RECIPROCAL_TARGETS_INVALID", result["findings"])
+
+    def test_horizon_validator_reports_malformed_target_records_without_raising(self):
+        result = validate_horizon_completion(
+            {
+                "horizon_id": "HORIZON-MALFORMED",
+                "manifest": {"target_count": 2},
+                "items": [
+                    None,
+                    {"target_id": [], "horizon_id": "HORIZON-MALFORMED", "validation_findings": None},
+                ],
+            },
+            self.evidence,
+        )
+        self.assertFalse(result["cycle_executed"])
+        self.assertIn("HORIZON_TARGET_RECORD_INVALID:0", result["findings"])
+        self.assertIn("HORIZON_TARGET_ID_INVALID:1", result["findings"])
+
+    def test_apply_cycle_blocks_malformed_target_records_without_raising(self):
+        queue, cycle_input = self.valid_item()
+        queue["items"].append(None)
+        queue["manifest"]["target_count"] = 2
+        queue["manifest"]["unique_target_count"] = 1
+        result = apply_horizon_cycle(queue, cycle_input, self.evidence)
+        self.assertFalse(result["cycle_record"]["cycle_executed"])
+        self.assertTrue(any("HORIZON_TARGET_RECORD_INVALID" in finding for finding in result["cycle_record"]["findings"]))
 
 
 if __name__ == "__main__":

@@ -200,3 +200,182 @@ Critérios mínimos para avançar: recuperar fontes integrais; modelar relaçõe
 - Testes de runtime/CI: não executados por esta alteração documental.
 - C001: permanece EM ANÁLISE; nenhum ciclo integral é declarado concluído.
 
+
+
+---
+
+## 10. Terceira auditoria — sobreposição com a profundidade relacional (seção histórica 50.4)
+
+### 10.1 Fonte e reconciliação documental
+
+Foi recuperada a seção **50.4 — Profundidade de relacionamento — independente da compreensão do tópico**, no backup histórico `records/sources/backup_prompt_regra_de_ouro_nou_rgo.md`, commit de origem `7c28f70f889a8395facfb4969df7245d6ca6b73c`, linhas 1116–1129 (localização aproximada no arquivo integral; a seção foi recuperada diretamente pelo intervalo de linhas 1113–1132).
+
+A fonte estabelece uma distinção decisiva: compreender profundamente um tópico não significa compreender profundamente suas relações; do mesmo modo, acumular associações por analogia não demonstra compreensão dos mecanismos. A profundidade relacional é uma dimensão própria e independente da compreensão do tópico.
+
+A seção 50.4 contém **seis níveis, R0–R5**, e não apenas R0–R2. A leitura inicial parcial é, portanto, ampliada pela fonte integral. Os níveis são ordinais: não são escala física, nota de valor humano, soma, média nem prova automática de evolução.
+
+### 10.2 Escala relacional histórica preservada
+
+| Nível | Estado relacional | Critério mínimo da fonte |
+|---|---|---|
+| R0 | Sem relação mapeada | Não há vínculo registrado. |
+| R1 | Relação candidata | Há associação a investigar, sem mecanismo ou suporte suficiente. |
+| R2 | Relação explícita | Um vínculo entre elementos foi descrito, com natureza declarada. |
+| R3 | Interseção múltipla | Três ou mais elementos foram examinados em conjunto, preservando suas identidades. |
+| R4 | Rede dinâmica | Interfaces, mediações, causalidade, escalas, feedbacks e efeitos cruzados foram modelados coerentemente. |
+| R5 | Integração validada | Relação ou rede testada/validada no domínio, com evidência adequada e limites de generalização. |
+
+A escala original é mantida sem renomear níveis nem alterar seus critérios. Os mecanismos acrescentados abaixo são uma proposta de operacionalização para C001, não uma reescrita retroativa da fonte histórica.
+
+### 10.3 Síntese entre o 3×1 e a profundidade relacional
+
+O 3×1 define **a unidade que deve ser compreendida**: agente/polo de origem (A), outro/polo correlato (O) e relação (R), considerados conjuntamente como unidade U, preservando as identidades e sem reificar a relação.
+
+A seção 50.4 define **a profundidade alcançada na compreensão das relações**: de ausência de vínculo mapeado (R0) até integração validada no domínio (R5).
+
+Assim, são dimensões complementares, mas não intercambiáveis:
+
+- **3×1 responde:** quais polos e qual relação precisam ser considerados conjuntamente?
+- **R0–R5 responde:** quão desenvolvida e sustentada está a compreensão daquela relação ou rede?
+- **Expansividade responde:** que outras relações pertinentes devem ser procuradas a partir de cada polo e de cada fruto?
+- **RO responde:** a busca, a modelagem, a interpretação e a expansão estão preservando identidades, proveniência, coerência, limites e consequências?
+
+Uma unidade 3×1 pode conter relações em diferentes níveis de profundidade. Uma relação R5 não elimina a necessidade de examinar outras relações ainda em R0, R1 ou R2. A maturidade de uma aresta não deve ser transferida automaticamente às demais arestas nem aos tópicos conectados.
+
+### 10.4 Princípio candidato de expansividade relacional recursiva
+
+**Formulação de trabalho:** cada regra, preservando sua identidade, genealogia, escopo e singularidade, deve manter uma disposição intrínseca de buscar relações pertinentes com outras regras e manifestações. O sistema deve oferecer mecanismos para descobrir, representar, aprofundar, auditar e retroalimentar essas relações. Cada fruto produzido por uma relação deve conservar sua proveniência e poder tornar-se novo ponto de partida para a busca de outras relações.
+
+A busca é contínua como orientação do método; a existência, a natureza, a causalidade, a utilidade e a validade de cada vínculo permanecem condicionadas à investigação e à evidência. Portanto, **buscar relações é obrigatório; declarar relações sem sustentação não é permitido**.
+
+A expansão não é sinônimo de crescimento indiscriminado do número de arestas. Uma associação superficial, redundante, contraditória ou sem mecanismo não pode ser promovida apenas porque aumenta a conectividade do mapa.
+
+### 10.5 Mecanismo proposto — ciclo de expansão, profundidade e frutificação
+
+1. **Identificar a regra-núcleo:** registrar identificador provisório/canônico, texto-fonte, versão, proveniência, escopo, função, pré-condições, limites e estado epistemológico.
+2. **Gerar alvos relacionais:** procurar outras regras e manifestações por convergência definicional, complementaridade funcional, dependência, interface, pré-requisito, tensão, contradição, consequência ou contexto compartilhado. Analogias podem sugerir investigação, nunca provar equivalência.
+3. **Preservar a singularidade:** descrever cada polo em seus próprios termos antes de conectá-los. Não fundir regras, não apagar diferenças e não converter uma relação em entidade independente sem justificativa.
+4. **Construir a unidade 3×1:** identificar A, O e R; registrar direção, assimetria, mediações, contexto, temporalidade, escala, condições e efeitos recíprocos. Quando o objeto não for relacional, registrar não aplicabilidade.
+5. **Classificar a profundidade:** atribuir R0–R5 somente com base nos critérios da seção 50.4. Registrar separadamente a evidência e o estado epistêmico da relação.
+6. **Investigar o mecanismo:** distinguir vínculo textual/histórico, definicional, taxonômico, estrutural, analógico, correlacional, causal, dependência, interface/acoplamento, temporal, normativo, metodológico ou conflito/contradição.
+7. **Produzir e registrar o fruto:** descrever o que efetivamente emerge — nova capacidade, hipótese, regra candidata, artefato, mudança de comportamento ou consequência — e associá-lo às relações e fontes que o produziram. Se nenhum fruto foi observado, registrar isso sem fabricar um.
+8. **Reabrir a expansão:** tratar o fruto como novo nó candidato, procurando relações pertinentes com outras regras, sem perder o vínculo genealógico com seus antecedentes.
+9. **Aplicar a RO recursivamente:** auditar a regra, os polos, a relação, a classificação, o mecanismo de busca, o fruto, a nova rodada e os efeitos sobre o conjunto.
+10. **Revisitar quando houver mudança:** nova evidência, alteração de contexto, versão, escopo ou regra relacionada pode reabrir uma relação e exigir reclassificação. Preservar o histórico anterior, não sobrescrevê-lo.
+
+### 10.6 Contrato mínimo de cada aresta relacional
+
+A fonte histórica exige que toda aresta guarde origem, destino, tipo de relação, direção, mecanismo, contexto, condições, escala, temporalidade, feedback, evidência, confiança, contradições, consequências e estado. Para ligar esse contrato ao 3×1 e à expansão por frutos, C001 propõe os seguintes campos adicionais:
+
+| Campo | Conteúdo exigido |
+|---|---|
+| `edge_id` | Identificador estável da relação, sem reutilização ambígua. |
+| `source_node` / `target_node` | Polos relacionados, com identificadores e versões. |
+| `relation_type` / `direction` | Tipo e direção; registrar simetria ou assimetria quando pertinente. |
+| `mechanism` | Interface ou processo que explica como a relação pode operar; vazio/indeterminado quando desconhecido. |
+| `context` / `conditions` | Domínio, condições de validade e limites. |
+| `scale` / `temporality` | Escala e janela temporal investigadas. |
+| `feedback` / `effects` | Retornos, efeitos diretos, indiretos e cruzados. |
+| `evidence_refs` | Fontes e evidências localizáveis, com proveniência. |
+| `epistemic_status` | Um dos estados relacionais históricos: estabelecida no domínio, analogia explícita, candidata, desconhecida, não sustentada ou contraditória. |
+| `depth_level` | R0–R5, com justificativa explícita pelo critério mínimo. |
+| `confidence_basis` | Fundamentação qualitativa da confiança; não atribuir nota arbitrária. |
+| `contradictions` | Evidências e relações em tensão, sem apagamento. |
+| `consequences` | Consequências observadas ou previstas, distinguindo ambas. |
+| `fruit_refs` | Frutos derivados, cada qual com identidade e proveniência. |
+| `next_relation_candidates` | Relações que o fruto sugere investigar, ainda sem promoção automática. |
+| `audit_history` | Alterações de estado, motivo, fonte, autor/agente e data, preservando versões. |
+
+Aresta conceitual, analogia, mecanismo causal, correlação, dependência, relação histórica e regra normativa não são intercambiáveis. O estado da relação não promove automaticamente as afirmações de origem ou destino.
+
+### 10.7 Estados relacionais e tratamento do desconhecido
+
+Os estados da seção 50.4 são preservados exatamente:
+
+- `ESTABELECIDA_NO_DOMÍNIO`
+- `ANALOGIA_EXPLÍCITA`
+- `CANDIDATA`
+- `DESCONHECIDA`
+- `NÃO_SUSTENTADA`
+- `CONTRADITÓRIA`
+
+Regras de interpretação:
+
+- **DESCONHECIDA** significa que a relação ainda não foi determinada; não significa que inexista.
+- **NÃO_SUSTENTADA** significa que a hipótese de vínculo não obteve suporte suficiente no escopo investigado; não autoriza afirmar inexistência universal.
+- **CONTRADITÓRIA** exige preservar os polos, fontes, contextos e proposições em conflito; não apagar um lado para forçar integração.
+- **ANALOGIA_EXPLÍCITA** registra semelhança interpretativa, sem convertê-la em causalidade ou identidade.
+- **ESTABELECIDA_NO_DOMÍNIO** deve declarar o domínio e os limites em que a relação foi sustentada.
+- **CANDIDATA** permanece rota aberta de investigação, sem ser apresentada como fato.
+
+A ausência de relação encontrada é um resultado de busca delimitado, não prova de inexistência.
+
+### 10.8 Expansão sem recursão cega ou crescimento ilimitado
+
+A orientação expansiva não exige que o sistema execute buscas infinitas ou percorra todas as combinações possíveis. O mecanismo deve sustentar a continuidade por ciclos reentrantes, filas de investigação e reabertura por evidência, mantendo limites operacionais explícitos.
+
+Priorizar candidatos por pertinência ao escopo, plausibilidade de mecanismo, relevância, risco de omissão, novidade, custo de investigação e possibilidade de produzir evidência discriminante. Registrar candidatos adiados e o motivo. Evitar ciclos redundantes, explosão combinatória, associações por mera coincidência lexical e promoção baseada apenas em quantidade de conexões.
+
+O encerramento de uma rodada significa somente que seu escopo e orçamento foram percorridos; não significa que todas as relações possíveis foram descobertas. A fila pode ser reaberta por novos frutos, fontes, mudanças de contexto ou regras.
+
+### 10.9 Autoaplicação ao próprio mecanismo e à coordenação de ferramentas
+
+A própria arquitetura de expansão deve ser tratada como objeto 3×1 e auditada pela RO:
+
+- **A — mecanismo:** sua identidade, finalidade, regras de seleção, critérios, versões e limites;
+- **O — ambiente relacional:** regras candidatas, fontes, pessoas, sistemas, ferramentas e contexto de execução;
+- **R — coordenação:** interfaces, roteamento, dependências, chamadas, efeitos, retornos, conflitos e proveniência;
+- **U — experimento:** mecanismo, ambiente e coordenação considerados conjuntamente.
+
+Para cada ferramenta candidata, registrar: necessidade concreta; capacidade documentada; permissões; dados acessados; efeitos colaterais possíveis; evidência que pode produzir; limitações; custo/risco; decisão de chamar ou não; resultado real e vínculo ao objetivo. Ferramentas só são mobilizadas quando pertinentes. A não utilização pode ser a decisão correta e deve ser justificável. Um resultado de uma ferramenta não comprova a execução de outra.
+
+### 10.10 Aplicação demonstrativa à candidata 3×1
+
+| Polo | Identidade preservada | Relação a investigar |
+|---|---|---|
+| Candidata 3×1 | Unidade de análise A–O–R e critérios próprios. | Como a unidade relacional se conecta às regras triádicas já existentes. |
+| Seção 50.4 | Escala histórica independente de profundidade relacional R0–R5. | Como classificar o grau de maturidade das relações examinadas pela unidade 3×1. |
+| Regra de Ouro | Princípio de auditoria recursiva e coerência do conjunto. | Como auditar a busca, a classificação, os frutos e as novas conexões. |
+| Regras anteriores | Cada regra mantém texto, função, genealogia e versão próprias. | Quais relações são definicionais, complementares, dependentes, sobrepostas ou contraditórias. |
+| Frutos | Cada resultado tem identidade e fonte próprias. | Como o resultado abre novas relações sem ser confundido com sua origem. |
+
+**Fruto documental desta sobreposição:** uma arquitetura candidata composta por (a) unidade 3×1 para preservar os polos e a relação; (b) escala R0–R5 para expressar a profundidade relacional; (c) contrato de arestas e estados epistêmicos; (d) ciclo de expansão e frutificação; (e) reentrada dos frutos na busca; e (f) auditoria RO do próprio mecanismo.
+
+Essa composição é uma síntese de projeto. Não se declara que ela já exista no runtime, que tenha sido executada semanticamente ou que tenha alcançado R5.
+
+### 10.11 Genealogia e sobreposições a reconciliar
+
+A sobreposição com a seção 50.4 é documentalmente localizada no backup histórico. A genealogia da candidata continua exigindo comparação integral com RG-88 e com as regras já apontadas na seção 3 e na seção 9.5, especialmente RG-09, RG-27, RG-29, RG-41, RG-88, RG-97, RG-98, RG-103 e RG-132.
+
+Não atribuir novo número canônico à candidata ou ao mecanismo expansivo. Não declarar que a seção 50.4 é uma nova regra: ela é uma estrutura histórica de classificação relacional que passa a integrar a base de composição do C001.
+
+### 10.12 Estado epistemológico e próximos testes
+
+- **DOCUMENTADO:** a seção 50.4 no backup recuperado contém os níveis R0–R5 e o contrato mínimo de arestas.
+- **DOCUMENTADO:** a candidata CAND-3X1-001 já contém a formulação 3×1 e a expansividade relacional proposta nas seções anteriores.
+- **SÍNTESE PROPOSTA:** combinar unidade 3×1, profundidade R0–R5, contrato de arestas, frutificação e recursividade auditável.
+- **HIPÓTESE:** a combinação poderá produzir um mecanismo de expansão mais completo que cada componente isolado; isso precisa ser testado.
+- **DESCONHECIDO:** equivalência ou conflito integral com RG-88 e demais regras sem recuperar e comparar seus textos canônicos completos.
+- **NÃO EXECUTADO:** implementação no motor, execução semântica, testes automatizados, validação global e integração persistente.
+- **BLOQUEIO DE PROMOÇÃO:** reconciliação genealógica, teste de casos, verificação de evidências e auditoria de impactos ainda pendentes.
+
+Testes seguintes:
+1. Comparar integralmente RG-88 e as regras genealógicas prioritárias com a candidata e a seção 50.4.
+2. Construir casos de teste para R0, R1, R2, R3, R4 e R5, incluindo evidência insuficiente, analogia, contradição e desconhecido.
+3. Verificar se o sistema mantém profundidade do tópico separada da profundidade relacional.
+4. Testar se cada fruto preserva proveniência e pode abrir novas relações sem criar ciclos cegos.
+5. Testar controles negativos: associação lexical sem mecanismo; falsa causalidade; analogia confundida com identidade; ausência de busca confundida com inexistência.
+6. Testar a RO sobre o mecanismo de descoberta, priorização, classificação, roteamento, frutos e reentrada.
+7. Registrar diffs, evidências, resultados, limitações e impacto em cada regra afetada.
+
+### 10.13 Integridade e continuidade
+
+- Repositório: `divibisoul/campo-da-compreensao-regra-de-ouro`.
+- Branch autorizada: `c001/3x1-tripolar-candidate-20261225`.
+- Branch principal `main): não alterar.
+- Fonte histórica: backup identificado no commit `7c28f70f889a8395facfb4969df7245d6ca6b73c`; fonte original preservada.
+- Artefato: atualização aditiva deste documento; seções anteriores mantidas.
+- Índice oficial: não alterado.
+- Número canônico: não atribuído.
+- Runtime/CI: não executados nesta atualização documental.
+- C001: permanece EM ANÁLISE; nenhum ciclo integral é declarado concluído.

@@ -227,3 +227,27 @@ Esta é uma nova camada sobre os 12 alvos; não altera nem substitui as decompos
 - Fechamento do horizonte global: não.
 
 A transmutação acima está especificada como capacidade a implementar/testar; não declarar que os validadores, mecanismos ou testes já existem operacionalmente apenas porque foram descritos neste adendo.
+
+
+## 9. Aplicação de CCRO-MEMORY-REINTEGRATION-01 aos 12 alvos
+
+- **P:** omissão, esquecimento ou não reconhecimento é uma finding a investigar, não prova de inexistência, irrelevância ou cancelamento.
+- **F:** lacunas podem resultar de fonte, contexto, recuperação, memória ou cobertura; não preencher por imaginação nem abandonar responsabilidade.
+- **Pu:** recuperar e reintegrar a informação com proveniência, mantendo explícito o que continua desconhecido.
+
+| Alvo | Aplicação da regra de memória |
+|---|---|
+| RG-147 | A ausência de Lakshmi na enumeração não significa inexistência; recuperar a fonte e reintegrar a enumeração sem apagar versões anteriores. |
+| RG-148 | Relação Parvati–Vishnu sem fonte permanece não verificada; não converter ausência de fonte em negação nem em fato. |
+| RG-149 | Variações de genealogia permanecem paralelas até recuperação de fonte suficiente. |
+| RG-150 | Preservar texto, contexto e escopo da formulação não-dual; se a fonte não for recuperada, manter UNRESOLVED_SOURCE. |
+| RG-151 | A diferença entre tríade clássica e extensão não autoriza apagar categorias ainda não recuperadas. |
+| TRIDEVI-CLASSICAL-TRIAD | Membro omitido aciona busca e reintegração, não cancelamento. |
+| SHAKTI-EXTENDED-FOUR-MODES | Modo sem fonte/contexto permanece indeterminado, não inexistente. |
+| TRIDEVI-SARASWATI | Preservar identidade e fontes; não presumir ausência de relação por não recuperação imediata. |
+| TRIDEVI-LAKSHMI | Omissão gera finding de cobertura e reintegração documentada. |
+| TRIDEVI-PARVATI | Manter relação tradicional e analogia em registros separados, sem apagar nenhuma. |
+| SHAKTI-EXTENSION-KALI | Variação contextual sem fonte suficiente permanece aberta. |
+| HANUMAN-CLASSIFICATION | Divergência de fontes é preservada e investigada, sem fusão ou descarte. |
+
+**Estado:** regra aplicada documentalmente aos 12 alvos; recuperação de todas as fontes e testes preventivos ainda pendentes.

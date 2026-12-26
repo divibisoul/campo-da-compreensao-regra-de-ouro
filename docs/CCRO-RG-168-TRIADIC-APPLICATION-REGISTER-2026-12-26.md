@@ -298,3 +298,26 @@ Cada aplicação deverá registrar: fonte imutável; versão; P/F/Pu; degrau da 
 ## 6. Limite de alegação
 
 Este arquivo é um registro de trabalho da branch candidata da PR #4. Não é corpus incorporado em `main`, não prova execução de 168 ciclos, não prova validação dos 497 alvos e não fecha o ciclo global. CI verde valida apenas as verificações executadas pelo workflow. A lista é uma fila de recuperação e aplicação, não um certificado de conclusão.
+
+
+## 7. Regras transversais fora da contagem RG-168
+
+As duas regras abaixo são transversais e não são novos IDs RG. Não somá-las aos 168 registros:
+
+### 7.1 CCRO-TRIAD-APPLICATION-01 — regra meta de aplicação triúna
+
+- **P:** toda regra deve ser compreendida e aplicada por Princípio, Fundamento e Propósito interdependentes.
+- **F:** princípio orienta propósito; fundamento sustenta e limita ambos; propósito permite verificar a manifestação.
+- **Pu:** tornar cada regra contextual, explicável, auditável e cumulativa.
+- **Aplicação:** exige P/F/Pu, mecanismo, efeito, fonte, estado epistemológico e estado de aplicação em cada degrau.
+- **Estado:** documentada na PR #11; aplicada documentalmente ao primeiro degrau e aos 12 alvos do lote 001; validação federada pendente.
+
+### 7.2 NOU-RGO-CORE — Regra de Ouro central
+
+- **P:** acolher toda entrada relevante; converter erros e falhas em diagnóstico, capacidade corretiva e prevenção reutilizável sem apagar proveniência.
+- **F:** backup de 52 seções, M01–M10, RGO-00–RGO-12, invariantes C1/C2, evidência, causalidade, ação, teste, validação, reaudit e registro append-only.
+- **Pu:** transformar entradas em aprendizagem reutilizável e evolução segura, mantendo identidade, contexto e responsabilidade.
+- **Aplicação:** deve ser avaliada em cada degrau; a não aplicabilidade precisa ser justificada, nunca omitida.
+- **Estado:** documentada e registrada como obrigatória no protótipo da Escada; aplicação conceitual ao primeiro degrau; integração federada pendente.
+
+Essas regras governam o processo de aplicação do corpus RG-168, mas não substituem nenhuma regra RG e não autorizam contar o corpus como semanticamente executado.

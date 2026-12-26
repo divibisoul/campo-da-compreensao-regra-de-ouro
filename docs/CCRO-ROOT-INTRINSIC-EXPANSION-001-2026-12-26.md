@@ -279,3 +279,11 @@ O Manual descreve a RO como capacidade interna ao CC que metaboliza, audita e ev
 Hipótese articuladora (não canonizada): a RO mantém simultaneamente (a) autossustentação e continuidade, (b) mediação comunicacional das relações e (c) geração regulada de novas regras ou capacidades a partir dos frutos avaliados. Não são fases exclusivas nem uma sequência cronológica rígida. A promoção de fruto a regra depende de identidade, necessidade, evidência, efeitos, compatibilidade, reversibilidade e testes; fruto não é automaticamente regra.
 
 A ordem de construção permanece cumulativa: cada degrau incorpora os fundamentos anteriores, explicita novas dependências e só então especifica os mecanismos adicionais necessários. A metáfora do desenvolvimento do óvulo ao ser humano orienta gradualidade e dependência, não autoriza equivalências biológicas literais com o software.
+
+
+
+## Sobreposição com a auditoria Clareira e SoulETR Omega
+
+A auditoria `SOUL-CLAREIRA-SOULETR-AUDITORIA-FORENSE-SOBREPOSICAO-2026-12-26.md` acrescenta uma aplicação concreta da expansão intrínseca: antes de criar um novo órgão ou mecanismo, recuperar os já existentes em SARA, Clareira/N01, VagusNerveBus e Soul Mesh. A expansão não é proliferação de cópias; é aprofundamento das relações e dos contratos entre capacidades com identidade própria.
+
+Os achados mostram divergências entre o material recebido e o código encontrado (incluindo topologia 9 nós/11 canais versus 49/~150 declarados, ciclos e constantes diferentes, temperatura interna normalizada versus sensor físico). Essas divergências devem ser tratadas como findings de proveniência/versão. O princípio de expansão intrínseca exige ampliar a compreensão sem sobrescrever o artefato anterior nem promover metas a resultados.

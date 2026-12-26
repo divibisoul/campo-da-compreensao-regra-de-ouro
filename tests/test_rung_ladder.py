@@ -3,6 +3,9 @@ from copy import deepcopy
 
 from src.ccro_cycle.rung_ladder import (
     NOU_RGO_CORE_RULE_ID,
+    RG77_RULE_ID,
+    RG109_RULE_ID,
+    RG110_RULE_ID,
     TRIAD_RULE_ID,
     append_rung,
     create_ladder,
@@ -44,6 +47,58 @@ def core_rule_application(source_ref="TEST_NOU_RGO_SOURCE"):
     }
 
 
+def rg77_application(source_ref="RG77_SOURCE"):
+    return {
+        "rule_id": RG77_RULE_ID,
+        "principle": "Examinar comprimento, altura e profundidade simultaneamente.",
+        "foundation": "As três dimensões têm funções distintas, interdependentes e ordinais.",
+        "purpose": "Evitar confundir expansão, elevação e profundidade ou declarar limite prematuro.",
+        "mechanism": "Registrar evidência separada nas três dimensões e auditar o observador.",
+        "effect": "A evolução fica descrita em 3D sem média que esconda lacunas.",
+        "source_ref": source_ref,
+        "epistemic_status": "TEST_FIXTURE_CONCEPTUAL",
+        "application_status": "DOCUMENTED_CONCEPTUAL_APPLICATION",
+    }
+
+
+def rg109_application(source_ref="RG109_SOURCE"):
+    return {
+        "rule_id": RG109_RULE_ID,
+        "principle": "Auditar em 360° antes de declarar completude.",
+        "foundation": "CC investiga proporcionalidade e RO metaboliza desequilíbrio no horizonte comum.",
+        "purpose": "Impedir elevação unilateral.",
+        "mechanism": "Mapear polos pertinentes, medir cobertura e elevar o polo menos coberto.",
+        "effect": "Nenhum avanço local é apresentado como fechamento global.",
+        "source_ref": source_ref,
+        "epistemic_status": "TEST_FIXTURE_NORMATIVE",
+        "application_status": "DOCUMENTED_CONCEPTUAL_APPLICATION",
+    }
+
+
+def rg110_application(source_ref="RG110_SOURCE"):
+    return {
+        "rule_id": RG110_RULE_ID,
+        "principle": "Transmutar erro sem apego identitário e preservar responsabilidade factual.",
+        "foundation": "Erro é matéria de aprendizagem, não identidade nem licença para dano.",
+        "purpose": "Corrigir sem culpa identitária e sem apagar proveniência ou dever de reparação.",
+        "mechanism": "Separar evento, causa, agente, responsabilidade, reparação e prevenção.",
+        "effect": "A aprendizagem permanece rastreável e responsável.",
+        "source_ref": source_ref,
+        "epistemic_status": "TEST_FIXTURE_NORMATIVE",
+        "application_status": "DOCUMENTED_CONCEPTUAL_APPLICATION",
+    }
+
+
+def all_five_rule_applications(source_ref="TEST_ALL_RULES"):
+    return [
+        triad_application(source_ref=source_ref),
+        core_rule_application(source_ref=f"{source_ref}-NOU-RGO"),
+        rg77_application(source_ref=f"{source_ref}-RG77"),
+        rg109_application(source_ref=f"{source_ref}-RG109"),
+        rg110_application(source_ref=f"{source_ref}-RG110"),
+    ]
+
+
 class RungLadderTests(unittest.TestCase):
     def setUp(self):
         self.ladder = create_ladder(
@@ -58,6 +113,9 @@ class RungLadderTests(unittest.TestCase):
                     source_ref="USER_INSTRUCTION_2026-12-26_AND_ESCADA_SECTION_15",
                 ),
                 core_rule_application("USER_INSTRUCTION_2026-12-26_AND_NOU_RGO_CORE"),
+                rg77_application("RG77_SOURCE_WORKBOOK"),
+                rg109_application("SOURCE-USER-RG109-RG110-360-2026-12-22"),
+                rg110_application("SOURCE-USER-RG109-RG110-360-2026-12-22"),
             ],
         )
 
@@ -87,6 +145,9 @@ class RungLadderTests(unittest.TestCase):
                     source_ref="TEST_SOURCE_02",
                 ),
                 core_rule_application("TEST_SOURCE_02_NOU_RGO"),
+                rg77_application("TEST_SOURCE_02_RG77"),
+                rg109_application("TEST_SOURCE_02_RG109"),
+                rg110_application("TEST_SOURCE_02_RG110"),
             ],
         )
         before = deepcopy(advanced["rungs"][0])
@@ -104,11 +165,14 @@ class RungLadderTests(unittest.TestCase):
                     source_ref="TEST_REVISIT_01",
                 ),
                 core_rule_application("TEST_REVISIT_01_NOU_RGO"),
+                rg77_application("TEST_REVISIT_01_RG77"),
+                rg109_application("TEST_REVISIT_01_RG109"),
+                rg110_application("TEST_REVISIT_01_RG110"),
             ],
         )
         self.assertEqual(revisited["rungs"][0]["layers"][0], before["layers"][0])
         self.assertEqual(len(revisited["rungs"][0]["layers"]), 2)
-        self.assertEqual(len(revisited["rungs"][0]["rule_applications"]), 4)
+        self.assertEqual(len(revisited["rungs"][0]["rule_applications"]), 10)
         self.assertEqual(revisited["current_rung_id"], "JACOB-0002")
         self.assertEqual(revisited["known_rung_count"], 2)
         self.assertEqual(validate_ladder(revisited), [])
@@ -166,9 +230,9 @@ class RungLadderTests(unittest.TestCase):
             "status": "DOCUMENTED",
         }
         expanded = register_rule_definition(self.ladder, new_rule)
-        self.assertEqual(len(self.ladder["rule_definitions"]), 2)
-        self.assertEqual(len(expanded["rule_definitions"]), 3)
-        self.assertEqual(expanded["mandatory_rule_ids"], [TRIAD_RULE_ID, NOU_RGO_CORE_RULE_ID, "RG-TEST-001"])
+        self.assertEqual(len(self.ladder["rule_definitions"]), 5)
+        self.assertEqual(len(expanded["rule_definitions"]), 6)
+        self.assertEqual(expanded["mandatory_rule_ids"], [TRIAD_RULE_ID, NOU_RGO_CORE_RULE_ID, RG77_RULE_ID, RG109_RULE_ID, RG110_RULE_ID, "RG-TEST-001"])
         self.assertIn(
             "MANDATORY_RULE_NOT_APPLIED:JACOB-0001:RG-TEST-001",
             validate_ladder(expanded),

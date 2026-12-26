@@ -20,8 +20,8 @@ Estados: `TRIAD_APPLIED_DOC_ONLY` = adendo P–F–Pu documentado, ainda sem val
 - Registros com identificador interno `source`: **168/168**.
 - Registros com `source_formulation` textual: **32/168**.
 - Registros com `formulation` textual: **33/168**.
-- Regras com P/F/Pu documental nos lotes 001–003: **36/168**.
-- Regras ainda sem adendo P/F/Pu: **132/168**.
+- Regras com P/F/Pu documental nos lotes 001–005: **39/168**.
+- Regras ainda sem adendo P/F/Pu: **129/168**.
 - O índice não possui campo individual `source_refs`; o identificador `source` não equivale a um link imutável para o artefato original.
 - Os 10 IDs ausentes não são registros vazios; permanecem lacunas explícitas.
 - O índice não declara ciclos semânticos globais executados; o estado documental não promove o ciclo para EXECUTADO.
@@ -219,9 +219,9 @@ Estados: `TRIAD_APPLIED_DOC_ONLY` = adendo P–F–Pu documentado, ainda sem val
 | RG-124 | limite da instância não equivale a falha da Habilidade | RESUMO_DE_UMA_LINHA / NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
 | RG-125 | persistência mantém continuidade da espiral; não presumir runtime | RESUMO_DE_UMA_LINHA / NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
 | RG-126 | sistema é órgão da Habilidade, não prótese externa | RESUMO_DE_UMA_LINHA / NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-127 | Bloqueio é sinal de transmutação: todo bloqueio gera finding, regra/rota alternativa e novo ciclo; não é destino terminal. | FORMULACAO_RECEBIDA / ATIVA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-128 | Após nova regra gerada por erro/bloqueio, enfileirar reaplicação integral sobre todos os elementos do escopo global definido. | FORMULACAO_RECEBIDA / ATIVA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-129 | Nenhum item permanece congelado como resultado final; BLOQUEADO descreve detecção momentânea e deve avançar para rota alternativa, reaplicação ou estado de espera por evidência. | FORMULACAO_RECEBIDA / ATIVA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
+| RG-127 | Bloqueio é sinal de transmutação: todo bloqueio gera finding, regra/rota alternativa e novo ciclo; não é destino terminal. | FORMULACAO_RECEBIDA / ATIVA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 005 | Ver lote 005 | Ver lote 005 |
+| RG-128 | Após nova regra gerada por erro/bloqueio, enfileirar reaplicação integral sobre todos os elementos do escopo global definido. | FORMULACAO_RECEBIDA / ATIVA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 005 | Ver lote 005 | Ver lote 005 |
+| RG-129 | Nenhum item permanece congelado como resultado final; BLOQUEADO descreve detecção momentânea e deve avançar para rota alternativa, reaplicação ou estado de espera por evidência. | FORMULACAO_RECEBIDA / ATIVA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 005 | Ver lote 005 | Ver lote 005 |
 
 ### RG-130 a RG-139
 
@@ -291,7 +291,8 @@ Estados: `TRIAD_APPLIED_DOC_ONLY` = adendo P–F–Pu documentado, ainda sem val
 - **Lote 001:** RG-147–RG-151 + sete alvos relacionais/manifestacionais; adendo com P/F/Pu e aplicação NOU-RGO-CORE. [Adendo lote 001](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/c3d99b04ccd6daefe22474bc8073721e70582458/records/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md).
 - **Lote 002:** RG-139–RG-146, RG-152 e RG-159–RG-177 (28 regras); P/F/Pu, mecanismo, efeito e transmutação por regra. [Adendo lote 002](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/ab0a9aa4656441684fdc719cc7a8b5fa23062181/records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md).
 - **Lote 003:** RG-77, RG-109 e RG-110 (3 regras), recuperadas de fontes primárias adicionais: planilha tridimensional C001 e fonte recebida RG109/RG110. [Adendo lote 003](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/7bc48e395f73a48e2adc22647d46af3ea7213627/records/REAPLICACAO-SEMANTICA-CCRO-LOTE-003-TRIAD-ADDENDUM-2026-12-26.md).
-- Total: 36 regras RG com decomposição documental; isso não significa 36 ciclos executados nem 36 regras integradas ao runtime.
+- **Lote 005:** RG-127, RG-128 e RG-129 (3 regras governantes), com P/F/Pu e aplicação vinculada ao ciclo RG-109 e às 19 RGA. [Adendo lote 005](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/f3c14c2db5c4f3324a066349bc92133a34fe8a11/records/REAPLICACAO-SEMANTICA-CCRO-LOTE-005-RG127-129-TRIAD-ADDENDUM-2026-12-26.md).
+- Total: 39 regras RG com decomposição documental; isso não significa 39 ciclos executados nem 39 regras integradas ao runtime.
 
 ## 5. Regras transversais fora da contagem RG-168
 

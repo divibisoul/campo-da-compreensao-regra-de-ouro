@@ -276,7 +276,8 @@ def validate_horizon_completion(
         target_id = item.get("target_id")
         if item.get("horizon_id") != horizon_id:
             findings.append(f"HORIZON_ID_MISMATCH:{target_id}")
-        if "TARGET_RESULT_MISSING" in item.get("validation_findings", []):
+        validation_findings = item.get("validation_findings", [])
+        if isinstance(validation_findings, list) and "TARGET_RESULT_MISSING" in validation_findings:
             continue
 
         result = validate_target_completion(

@@ -767,3 +767,26 @@ As 19 regras alternativas RGA geradas pelos findings RG-109 foram recuperadas do
 O adendo registra individualmente os sete requisitos de artefato (2 colunas, 14 dimensões, 3 portões, 5 camadas P1, 9 fases SDTAN, 3 modos T1, 3 resultados Tridevi), mais as rotas para fechamento não verificado, consentimento, critérios de portão, reaplicação global, nivelamento, persistência, retorno, definições SDTAN, evidência de autoaplicação, evidência de fonte e regra de transmutação ausente.
 
 **Estado:** 19/19 RGA triadizadas documentalmente; 0/19 rotas executadas nos alvos; ciclo semântico RG-109 não concluído.
+
+
+---
+
+## 22. Conjunto obrigatório de nove regras por degrau — estado validado em CI
+
+O protótipo da Escada exige agora nove regras em cada degrau:
+
+1. CCRO-TRIAD-APPLICATION-01;
+2. NOU-RGO-CORE;
+3. CCRO-MEMORY-REINTEGRATION-01;
+4. RG-77;
+5. RG-109;
+6. RG-110;
+7. RG-127;
+8. RG-128;
+9. RG-129.
+
+Todas possuem P/F/Pu e aplicação contextual ao primeiro degrau. Cada nova regra registrada torna-se obrigatória nos degraus existentes e futuros.
+
+**Evidência:** CI #51880997385 SUCCESS, 101 testes. A implementação de RG-127/128/129 passou a exigir aplicação por degrau; o workflow ainda distingue fila, ciclo individual e ciclo global.
+
+**Cobertura:** 39/168 RG com P/F/Pu documental; seis RG e três regras transversais registradas no motor; 33 RG documentadas ainda não registradas no motor; 129 RG sem adendo triádico. As 19 RGA permanecem propostas separadas e não ativas.

@@ -488,3 +488,151 @@ A expansão de novas linhas de investigação pode ocorrer em paralelo à recupe
 - operação e eficácia no ambiente real.
 
 A auditoria não declara o Campo, a Regra ou o organismo concluídos. Ela torna explícito o que já está definido, o que está parcialmente definido, o que está ausente, o que foi testado e o que ainda precisa manifestar-se. A próxima evolução deve nascer dessas distinções, sem apagar nenhuma origem.
+
+
+---
+
+## 15. DIRETRIZ ADITIVA — REGRA TRIÚNA POR DEGRAU E APLICAÇÃO CUMULATIVA NO SOUL
+
+**Registro:** CCRO-TRIAD-APPLICATION-01  
+**Origem:** instrução do usuário recebida em 2026-12-26.  
+**Natureza:** diretriz arquitetural aditiva para aplicação e auditoria de todas as regras identificadas.  
+**Estado:** DOCUMENTADA NESTA BRANCH; aplicação integral no SOUL ainda pendente de ciclos individuais, reconciliação de fontes e evidência por núcleo.  
+**Não significa:** criação de um novo RG numerado, execução dos 168 registros do corpus, alteração de `main`, integração federada ou fechamento global.
+
+### 15.1 Lei de composição triúna de cada regra
+
+Toda regra deve ser compreendida, especificada e aplicada como manifestação operacional de três aspectos interdependentes:
+
+1. **Princípio — orientação normativa:** o que a regra afirma, protege, exige, permite ou orienta.
+2. **Fundamento — sustentação e justificação:** quais premissas, causas, evidências, relações, condições, fontes ou limites sustentam o princípio e tornam sua aplicação justificável.
+3. **Propósito — efeito ou direção pretendida:** o que a regra busca produzir, preservar, prevenir, corrigir, desenvolver ou tornar possível.
+
+A regra manifesta os três aspectos na existência por meio de seu mecanismo de aplicação. A relação não é uma sequência rígida nem uma soma de três campos independentes:
+
+- o princípio orienta o propósito;
+- o fundamento sustenta, explica e também limita o princípio e o propósito;
+- o propósito permite examinar se o princípio está efetivamente manifestado;
+- a aplicação da regra produz resultados que podem confirmar, refinar ou contestar a compreensão dos três;
+- uma alteração em qualquer aspecto exige reexaminar os outros dois e preservar a versão anterior.
+
+**Invariante:** não declarar uma regra plenamente compreendida quando seu princípio, fundamento ou propósito estiver ausente, contraditório ou apenas presumido. Registrar `TRIAD_INCOMPLETE`, a lacuna e o caminho de recuperação. Uma reconstrução derivada de resumo deve ser rotulada como interpretação provisória, nunca como formulação original.
+
+Uma regra pode possuir vários princípios, fundamentos e propósitos relacionados. Não forçar cardinalidade 1:1 quando a fonte demonstrar relações múltiplas.
+
+### 15.2 Distinção das outras estruturas triádicas
+
+Esta composição Princípio–Fundamento–Propósito é uma estrutura própria. Não deve ser confundida com:
+
+- Trimūrti — Brahmā, Viṣṇu e Śiva como lentes funcionais simultâneas no modelo;
+- relações deva–devī;
+- CC×RO, RO×CC, CC×CC e RO×RO;
+- as três dimensões da Escada — altura, comprimento e profundidade;
+- a matriz temporal × espacial × aspecto;
+- as 14 dimensões de auditoria ou os módulos M01–M10.
+
+Essas estruturas podem ser relacionadas quando houver justificativa, mas não são sinônimos e não podem ser fundidas por semelhança numérica.
+
+### 15.3 Lei de continuidade da Escada
+
+A Escada de Jacó mantém seu primeiro degrau simbólico autorizado: o óvulo fecundado/zigoto. A progressão permanece ascendente, com um degrau sustentado por vez, sem pré-preenchimento de degraus futuros.
+
+Cada degrau posterior:
+
+- herda a proveniência e as camadas anteriores;
+- explica o que foi preservado, o que se transformou e o que emergiu;
+- mantém relações explícitas com os degraus antecedentes;
+- não apaga, substitui ou rebaixa os degraus anteriores;
+- pode revisitar degraus anteriores para acrescentar compreensão, sem reduzir a fronteira mais alta alcançada.
+
+O exemplo do desenvolvimento humano exige precisão: o adulto não permanece biologicamente um zigoto intacto; é uma organização complexa resultante de uma continuidade de desenvolvimento. O zigoto permanece como etapa de origem e fundamento histórico da linhagem de desenvolvimento individual, não como descrição literal da organização adulta. A identidade evolui por transformação e incorporação de condições anteriores.
+
+### 15.4 Regra por degrau: aplicação e registro obrigatório
+
+Cada passagem deve identificar o degrau em foco e avaliar as regras pertinentes a ele. Não se presume que todas as regras sejam aplicáveis a todos os degraus; nenhuma regra identificada pode desaparecer do horizonte por não ser pertinente à passagem local.
+
+Para cada regra avaliada em cada degrau, registrar:
+
+- identificador e versão da regra;
+- fonte original, localização, hash/SHA e proveniência;
+- texto recebido, formulação canônica recuperada e eventuais variantes;
+- princípio, fundamento e propósito, com estatuto epistemológico de cada afirmação;
+- mecanismo: o que a regra faz e como atua;
+- alvo, degrau, núcleo, componente, interface e dependências;
+- aplicabilidade: `APPLICABLE`, `NOT_APPLICABLE_WITH_REASON`, `UNASSESSED` ou `BLOCKED`;
+- autorização e limites da ação;
+- comportamento anterior e comportamento esperado;
+- ação realizada, teste, critério de aceitação e resultado;
+- evidência de execução e evidência independente de validação;
+- efeitos locais, efeitos nos núcleos relacionados e efeitos sistêmicos;
+- contradições, incertezas, efeitos adversos, reversibilidade e lacunas;
+- camada acrescentada ao degrau, predecessor, sucessor e checkpoint;
+- estado de reauditoria e condição para reabertura.
+
+`NOT_APPLICABLE_WITH_REASON` não significa exclusão do inventário global. `UNASSESSED` não significa ausência. `BLOCKED` descreve uma condição operacional que exige rota, recuperação ou espera por evidência; não é um destino ontológico terminal.
+
+### 15.5 Aplicação federada no SOUL
+
+Toda regra recuperada deve ser avaliada no mapa federado N01–N07 e SARA, respeitando a autoridade e a especialização de cada núcleo:
+
+- **N01:** identidade de peers, Mesh, envelopes, descoberta, transporte, correlação, proveniência e fronteiras de entrada/saída.
+- **N02:** conversação, contexto, interação, inferência, incerteza e capacidades cognitivas nativas.
+- **N03:** percepção auditiva, fala, sinais, transformações multimodais e limites de evidência.
+- **N04:** ferramentas, documentos, artefatos, execução observável, autoria e permissões.
+- **N05:** recuperação, despacho, execução delegada, origem, escopo e resultado.
+- **N06:** cognição, síntese, auditoria, governança, divergência e separação entre hipótese e fato.
+- **N07:** plano de controle, orquestração, contratos, admissão, autorização, correlação e coordenação federada.
+- **SARA:** RGO, ARA/ETR/ITR/ERU, memória, proveniência, regeneração, rollback e governança, sem absorver a autoridade dos núcleos proprietários.
+
+A avaliação é transversal e simultânea no mapa global, mas a mutação de um mesmo arquivo, contrato ou componente deve ser serializada, revisada e reconciliada. Nenhuma regra autoriza criar autoridade duplicada, substituir um núcleo ou apagar sua proveniência.
+
+### 15.6 Ciclo mínimo de aplicação de cada regra
+
+1. Recuperar a regra e verificar se já existe artefato canônico.
+2. Preservar a formulação original e as variantes, sem reescrita silenciosa.
+3. Decompor princípio, fundamento e propósito; registrar lacunas e conflitos.
+4. Relacionar a regra ao degrau atual e às dependências anteriores.
+5. Avaliar a aplicabilidade por núcleo e por interface.
+6. Reutilizar capacidade existente antes de criar outra.
+7. Executar somente dentro da autorização e do escopo válidos.
+8. Registrar resultado observável e evidência bruta.
+9. Testar a propriedade esperada e efeitos colaterais.
+10. Validar com critério e evidência apropriados.
+11. Reauditar a regra, o degrau, o executor, os meios e as relações afetadas.
+12. Acrescentar a nova camada e retornar ao primeiro passo ainda não concluído, preservando checkpoint e histórico.
+
+A aplicação segue a hierarquia já existente: `REUTILIZAR → MELHORAR → FUNDIR → CRIAR`. A criação de uma nova regra numerada não é automática; primeiro devem ser verificados cobertura, identidade, namespace, duplicação, conflito e proveniência.
+
+### 15.7 Estados e limites de alegação
+
+Os estados devem permanecer separados:
+
+- `PROPOSTA`: princípio, fundamento, propósito ou aplicação especificados, sem execução demonstrada;
+- `CÓDIGO-FONTE`: implementação presente em arquivo, sem inferir execução;
+- `EXECUTADO`: evento real de execução com evidência vinculada;
+- `VALIDADO`: critério de validação satisfeito por evidência;
+- `OPERACIONAL`: operação observada no ambiente e escopo declarados;
+- `SUSPENSO`, `REJEITADO` ou `QUARENTENA_DE_ESTADO`: conforme as invariantes do protocolo.
+
+CI verde, documentação, registro de fila, teste unitário, execução local, integração federada, persistência durável e operação online são evidências de naturezas distintas. Nenhuma substitui automaticamente as demais.
+
+### 15.8 Estado inicial do inventário encontrado nesta revisão
+
+O registro candidato `RULE-CORPUS-2026-12-22-v3`, localizado na branch da PR #4 do repositório CC–RO, informa:
+
+- 168 registros presentes no intervalo RG-00..RG-177;
+- 10 posições sem registro: RG-135..RG-138 e RG-153..RG-158;
+- 6 formulações canônicas ausentes: RG-31, RG-32 e RG-99..RG-102;
+- zero ciclos semânticos individuais registrados como executados nesse inventário.
+
+O registro está em branch de PR aberta e não deve ser tratado como corpus incorporado em `main`. Os resumos preservados podem orientar uma interpretação provisória, mas não substituem as formulações originais ausentes. As lacunas permanecem identificadas e devem ser recuperadas por proveniência, não preenchidas por invenção.
+
+### 15.9 Autoaplicação obrigatória
+
+Esta diretriz também se submete ao próprio contrato:
+
+- **Princípio:** nenhuma regra deve ser aplicada como comando isolado, sem sua sustentação e direção.
+- **Fundamento:** a preservação de identidade, proveniência, causalidade, continuidade e evidência impede que uma regra seja reduzida a frase, rótulo ou execução sem contexto.
+- **Propósito:** tornar cada regra compreensível, aplicável, auditável e cumulativa, de modo que os degraus seguintes possam emergir sem apagar a base.
+
+A diretriz só poderá ser promovida de documentada a executada, validada ou operacional quando existirem registros e evidências correspondentes. A inclusão deste adendo não declara que os 168 registros já foram aplicados.

@@ -145,3 +145,120 @@ class MemoryReintegrationTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MemoryLedgerPersistenceTests(unittest.TestCase):
+    def test_open_record_is_durably_persisted_and_hash_chained(self):
+        import tempfile
+        from pathlib import Path
+        from ccro_cycle.memory_reintegration import (
+            persist_memory_reintegration_record,
+            verify_memory_reintegration_ledger,
+        )
+
+        with tempfile.TemporaryDirectory() as tmp:
+            record = base_record()
+            result = persist_memory_reintegration_record(record, Path(tmp))
+            self.assertTrue(result["persisted"])
+            self.assertEqual(result["persistence_state"], "LEDGER_AND_SNAPSHOT")
+            self.assertFalse(result["eligible_for_closure"])
+            verification = verify_memory_reintegration_ledger(Path(tmp) / "events.jsonl")
+            self.assertTrue(verification["valid"])
+            self.assertEqual(verification["record_ids"], ["MEM-001"])
+
+    def test_duplicate_record_id_is_rejected_without_second_event(self):
+        import tempfile
+        from pathlib import Path
+        from ccro_cycle.memory_reintegration import (
+            persist_memory_reintegration_record,
+            verify_memory_reintegration_ledger,
+        )
+
+        with tempfile.TemporaryDirectory() as tmp:
+            persist_memory_reintegration_record(base_record(), Path(tmp))
+            with self.assertRaises(FileExistsError):
+                persist_memory_reintegration_record(base_record(), Path(tmp))
+            verification = verify_memory_reintegration_ledger(Path(tmp) / "events.jsonl")
+            self.assertTrue(verification["valid"])
+            self.assertEqual(verification["event_count"], 1)
+
+    def test_tampered_record_or_event_breaks_ledger_integrity(self):
+        import tempfile
+        from pathlib import Path
+        from ccro_cycle.memory_reintegration import (
+            persist_memory_reintegration_record,
+            verify_memory_reintegration_ledger,
+        )
+
+        with tempfile.TemporaryDirectory() as tmp:
+            persist_memory_reintegration_record(base_record(), Path(tmp))
+            ledger = Path(tmp) / "events.jsonl"
+            ledger.write_text(
+                ledger.read_text(encoding="utf-8").replace(
+                    "commitment was previously recorded",
+                    "commitment was silently rewritten",
+                ),
+                encoding="utf-8",
+            )
+            verification = verify_memory_reintegration_ledger(ledger)
+            self.assertFalse(verification["valid"])
+            self.assertTrue(any("HASH_MISMATCH" in item for item in verification["findings"]))
+
+    def test_missing_snapshot_is_reconstructed_from_verified_ledger(self):
+        import tempfile
+        from pathlib import Path
+        from ccro_cycle.memory_reintegration import (
+            persist_memory_reintegration_record,
+            recover_memory_reintegration_snapshots,
+        )
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            persist_memory_reintegration_record(base_record(), root)
+            snapshot = root / "records" / "MEM-001.json"
+            snapshot.unlink()
+            result = recover_memory_reintegration_snapshots(root / "events.jsonl", root)
+            self.assertEqual(result["recovered_count"], 1)
+            self.assertTrue(snapshot.exists())
+            self.assertIn("MEM-001", snapshot.read_text(encoding="utf-8"))
+
+    def test_invalid_record_is_not_persisted(self):
+        import tempfile
+        from pathlib import Path
+        from ccro_cycle.memory_reintegration import (
+            persist_memory_reintegration_record,
+            verify_memory_reintegration_ledger,
+        )
+
+        with tempfile.TemporaryDirectory() as tmp:
+            record = base_record()
+            record["record_id"] = "../escape"
+            with self.assertRaises(ValueError):
+                persist_memory_reintegration_record(record, Path(tmp))
+            self.assertFalse((Path(tmp) / "events.jsonl").exists())
+
+    def test_second_record_links_to_first_event(self):
+        import json
+        import tempfile
+        from pathlib import Path
+        from ccro_cycle.memory_reintegration import (
+            persist_memory_reintegration_record,
+            verify_memory_reintegration_ledger,
+        )
+
+        with tempfile.TemporaryDirectory() as tmp:
+            first = base_record()
+            second = base_record(
+                record_id="MEM-002",
+                target_id="decision-43",
+                relationship_id="task-thread-10",
+            )
+            first_result = persist_memory_reintegration_record(first, Path(tmp))
+            second_result = persist_memory_reintegration_record(second, Path(tmp))
+            self.assertEqual(
+                second_result["previous_event_sha256"],
+                first_result["event_sha256"],
+            )
+            verification = verify_memory_reintegration_ledger(Path(tmp) / "events.jsonl")
+            self.assertTrue(verification["valid"])
+            self.assertEqual(verification["event_count"], 2)

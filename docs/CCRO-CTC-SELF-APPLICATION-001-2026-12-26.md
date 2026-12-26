@@ -493,3 +493,5 @@ Estas perguntas ampliam a autoaplicação, mas não declaram execução nem cobe
 O CTC deve examinar também a própria auditoria e as implementações que ela descreve. A autoaplicação exige perguntar: quem é o proprietário de cada capacidade? Qual é a fonte real de cada métrica? O meio de comunicação preserva identidade e correlação? O resultado é observado, simulado ou apenas especificado? A conclusão distingue código, teste presente, teste executado, build, dispositivo e produção?
 
 A auditoria identificou riscos de confusão entre telemetria simulada da Clareira e telemetria física Android, entre VagusNerveBus local e Soul Mesh federado, e entre presença de módulos Omega e administração Android. Esses findings devem ser reaplicados ao CTC, à RO e à própria sobreposição. Não se deve criar um mecanismo de auditoria concorrente; utilizar o contrato de fruto relacional e o horizonte existentes, preservando a proveniência.
+
+A fonte de findings e exemplos desta autoaplicação está em `docs/SOUL-CLAREIRA-SOULETR-AUDITORIA-FORENSE-SOBREPOSICAO-2026-12-26.md`, que deve ser lida em conjunto com esta camada, sem substituir os contratos CTC.

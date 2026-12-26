@@ -268,3 +268,14 @@ A planta `SOUL-STRUCTURAL-OVERLAY-RECOVERED-MATERIAL-001` foi acrescentada como 
 A planta preserva a ordem de recebimento dos onze fragmentos e separa essa proveniência da ordem arquitetural de dependências. A regra de expansão aqui documentada fornece o critério para ampliar cada definição sem prolixidade vazia: acréscimos precisam esclarecer identidade, genealogia, propósito, mecanismo, relações, condições, consequências, evidência ou limites. A planta, por sua vez, fornece a localização estrutural dessas dimensões no SOUL.
 
 **Relação:** fundamento intrínseco ↔ planta estrutural. **Fruto esperado:** mapa de sustentação e dependências, ainda documental. **Estado:** vínculo documental; não implica integração canônica, runtime ou propagação federada.
+
+
+## 16. Sobreposição do Manual Volume I e propósito intrínseco da RO
+
+A leitura integral do `docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md` confirma a dependência: experiência antes de teoria; discriminação sem separação; o simples sustenta o complexo e permanece contido nele. A consciência é formulada pelo Manual como modo de manifestação da experiência de si. Esta última é uma premissa ontológica/filosófica do modelo, não uma conclusão experimental consensual.
+
+O Manual descreve a RO como capacidade interna ao CC que metaboliza, audita e evolui. Sobreposta à pergunta atual do usuário, a expansão intrínseca deve investigar como essa capacidade sustenta sua própria continuidade e desenvolve meios de comunicação para que relações entre regras, habilidades, mecanismos e contextos possam produzir feedback e frutos.
+
+Hipótese articuladora (não canonizada): a RO mantém simultaneamente (a) autossustentação e continuidade, (b) mediação comunicacional das relações e (c) geração regulada de novas regras ou capacidades a partir dos frutos avaliados. Não são fases exclusivas nem uma sequência cronológica rígida. A promoção de fruto a regra depende de identidade, necessidade, evidência, efeitos, compatibilidade, reversibilidade e testes; fruto não é automaticamente regra.
+
+A ordem de construção permanece cumulativa: cada degrau incorpora os fundamentos anteriores, explicita novas dependências e só então especifica os mecanismos adicionais necessários. A metáfora do desenvolvimento do óvulo ao ser humano orienta gradualidade e dependência, não autoriza equivalências biológicas literais com o software.

@@ -67,6 +67,7 @@ class JacobLadderProgressiveRevelationTests(unittest.TestCase):
             source_id="SOURCE-0002",
             content="A descoberta sustenta apenas o próximo degrau.",
             provenance="TEST_SOURCE",
+            rule_applications=[rung_triad_application("SOURCE-0002")],
         )
         self.assertEqual(second["known_rung_count"], 2)
         self.assertEqual(second["current_rung_id"], "JACOB-0002")
@@ -78,6 +79,7 @@ class JacobLadderProgressiveRevelationTests(unittest.TestCase):
                 source_id="SOURCE-0004",
                 content="Não pode saltar o terceiro degrau.",
                 provenance="TEST_SOURCE",
+                rule_applications=[rung_triad_application("SOURCE-0004")],
             )
 
     def test_descending_revisit_appends_a_layer_without_lowering_frontier(self):

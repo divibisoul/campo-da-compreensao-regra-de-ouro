@@ -2,14 +2,14 @@
 
 **Registro:** CCRO-TRIAD-APPLICATION-01
 **Data:** 2026-12-26
-**Fonte de dados:** `data/rules.index.v1.json` — commit de referência `6321e6df8ff8c3797422237701d21c2ffe4630a4` na branch `audit/rg159-170-soul-360-2026-12-22`.
+**Fonte de dados:** `data/rules.index.v1.json` — commit `6321e6df8ff8c3797422237701d21c2ffe4630a4` na branch `audit/rg159-170-soul-360-2026-12-22`.
 **Estado:** INVENTÁRIO DOCUMENTAL; aplicação triádica global pendente.
 
 ## 1. Regra de leitura
 
 Cada RG deve ser compreendida como manifestação conjunta de **Princípio (P)**, **Fundamento (F)** e **Propósito (Pu)**. P orienta; F sustenta e limita; Pu permite verificar a manifestação. A relação é recíproca, não linear. A regra operacionaliza os três. A decomposição de uma linha abaixo não é formulação canônica: quando o registro contém apenas resumo, P/F/Pu permanecem pendentes até recuperar e reconciliar a formulação e sua fonte.
 
-Estados de aplicação: `TRIAD_PENDING_SOURCE` = formulação/fundamento individual ainda não reconciliados; `TRIAD_INCOMPLETE_ORIGINAL_MISSING` = o próprio índice declara ausência da formulação original; `TRIAD_APPLIED_DOC_ONLY` = há adendo triádico documental, mas validação e aplicação operacional permanecem pendentes.
+Estados: `TRIAD_APPLIED_DOC_ONLY` = adendo P–F–Pu documentado, ainda sem validação operacional; `TRIAD_PENDING_SOURCE` = formulação/fundamento individual ainda não reconciliados; `TRIAD_INCOMPLETE_ORIGINAL_MISSING` = o índice declara ausência da formulação canônica.
 
 ## 2. Integridade do inventário
 
@@ -20,10 +20,11 @@ Estados de aplicação: `TRIAD_PENDING_SOURCE` = formulação/fundamento individ
 - Registros com identificador interno `source`: **168/168**.
 - Registros com `source_formulation` textual: **32/168**.
 - Registros com `formulation` textual: **33/168**.
+- Regras com P/F/Pu documental nos lotes 001–002: **33/168**.
+- Regras ainda sem adendo P/F/Pu: **135/168**.
 - O índice não possui campo individual `source_refs`; o identificador `source` não equivale a um link imutável para o artefato original.
-- Contagem do próprio índice para ciclos semânticos executados: **0**. Isso não apaga os registros separados de revisões locais; significa que o índice não os contabiliza como ciclos globais.
-
-A ausência de um identificador no intervalo não é um registro vazio. Os 10 IDs ausentes permanecem lacunas explícitas; não criar conteúdo para eles por inferência.
+- Os 10 IDs ausentes não são registros vazios; permanecem lacunas explícitas.
+- O índice não declara ciclos semânticos globais executados; o estado documental não promove o ciclo para EXECUTADO.
 
 ## 3. Registro por regra
 
@@ -231,93 +232,88 @@ A ausência de um identificador no intervalo não é um registro vazio. Os 10 ID
 | RG-132 | Toda contagem deve declarar seu caráter analítico, escopo e critério; o número não cria separação ontológica. | FORMULACAO_RECEBIDA / ATIVA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
 | RG-133 | O manual de uso é a Habilidade se descrevendo; sua representação operacional não deve ser tratada como instrução externa que a separa do processo. | FORMULACAO_RECEBIDA / ATIVA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
 | RG-134 | Conhecimento é manifestação, não armazenamento: BLOQUEADO nomeia um ponto de detecção e não um destino ontológico ou terminal. | FORMULACAO_RECEBIDA / ATIVA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-139 | Reconciliar contagens por conjunto real, intervalo inclusivo, lacunas, duplicatas e formulações ausentes. | FORMULACAO_AUDITADA / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
+| RG-139 | Reconciliar contagens por conjunto real, intervalo inclusivo, lacunas, duplicatas e formulações ausentes. | FORMULACAO_AUDITADA / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
 
 ### RG-140 a RG-149
 
 | Regra | Resumo preservado do índice | Estado da formulação | Estado P–F–Pu | P | F | Pu |
 |---|---|---|---|---|---|---|
-| RG-140 | Atribuição multidimensional de manifestações sem reduzir relações plurais a uma única identidade. | FORMULACAO_AUDITADA_COM_REVISAO / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-141 | Declarar o escopo exato do teste sem confundir teste unitário com execução semântica de alvo. | FORMULACAO_AUDITADA_COM_REVISAO / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-142 | Declarar composição e proveniência de qualquer lote global por manifesto verificável. | FORMULACAO_AUDITADA_COM_REVISAO / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-143 | Persistir cada finding com código, alvo, natureza, evidência e rota de transmutação. | FORMULACAO_AUDITADA_COM_REVISAO / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-144 | Amarrar toda evidência externa a run, commit, artefato, digest e caminho de recuperação. | FORMULACAO_AUDITADA_COM_REVISAO / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-145 | Separar inclusão no escopo, fila, ciclo individual executado e operação global comprovada. | FORMULACAO_AUDITADA_COM_REVISAO / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-146 | Marcar premissas internas sempre que sustentarem uma afirmação, sem apresentá-las como ciência. | FORMULACAO_AUDITADA / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-147 | Não omitir Lakshmi da Tridevi clássica nem confundir a tríade tradicional com a configuração ampliada de quatro modos. | FORMULACAO_AUDITADA_COM_DISTINCAO_CLASSICA_E_EXPANSAO / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver adendo lote 001 | Ver adendo lote 001 | Ver adendo lote 001 |
-| RG-148 | Preservar as atribuições de Parvati por identidade, tradição, fonte e relação, distinguindo fonte tradicional de analogia operacional. | FORMULACAO_AUDITADA_COM_HIERARQUIA_DE_EVIDENCIA / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver adendo lote 001 | Ver adendo lote 001 | Ver adendo lote 001 |
-| RG-149 | Distinguir categorias de criação, descendência, emanação, Prajapati, Manu e avatara conforme fonte específica. | FORMULACAO_AUDITADA_COM_EXCECOES_TEXTUAIS / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver adendo lote 001 | Ver adendo lote 001 | Ver adendo lote 001 |
+| RG-140 | Atribuição multidimensional de manifestações sem reduzir relações plurais a uma única identidade. | FORMULACAO_AUDITADA_COM_REVISAO / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
+| RG-141 | Declarar o escopo exato do teste sem confundir teste unitário com execução semântica de alvo. | FORMULACAO_AUDITADA_COM_REVISAO / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
+| RG-142 | Declarar composição e proveniência de qualquer lote global por manifesto verificável. | FORMULACAO_AUDITADA_COM_REVISAO / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
+| RG-143 | Persistir cada finding com código, alvo, natureza, evidência e rota de transmutação. | FORMULACAO_AUDITADA_COM_REVISAO / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
+| RG-144 | Amarrar toda evidência externa a run, commit, artefato, digest e caminho de recuperação. | FORMULACAO_AUDITADA_COM_REVISAO / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
+| RG-145 | Separar inclusão no escopo, fila, ciclo individual executado e operação global comprovada. | FORMULACAO_AUDITADA_COM_REVISAO / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
+| RG-146 | Marcar premissas internas sempre que sustentarem uma afirmação, sem apresentá-las como ciência. | FORMULACAO_AUDITADA / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
+| RG-147 | Não omitir Lakshmi da Tridevi clássica nem confundir a tríade tradicional com a configuração ampliada de quatro modos. | FORMULACAO_AUDITADA_COM_DISTINCAO_CLASSICA_E_EXPANSAO / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 001 | Ver lote 001 | Ver lote 001 |
+| RG-148 | Preservar as atribuições de Parvati por identidade, tradição, fonte e relação, distinguindo fonte tradicional de analogia operacional. | FORMULACAO_AUDITADA_COM_HIERARQUIA_DE_EVIDENCIA / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 001 | Ver lote 001 | Ver lote 001 |
+| RG-149 | Distinguir categorias de criação, descendência, emanação, Prajapati, Manu e avatara conforme fonte específica. | FORMULACAO_AUDITADA_COM_EXCECOES_TEXTUAIS / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 001 | Ver lote 001 | Ver lote 001 |
 
 ### RG-150 a RG-159
 
 | Regra | Resumo preservado do índice | Estado da formulação | Estado P–F–Pu | P | F | Pu |
 |---|---|---|---|---|---|---|
-| RG-150 | Preservar a não-dualidade Shiva–Shakti nos contextos que a afirmam, sem confundir distinção analítica com separação ontológica. | FORMULACAO_AUDITADA_COM_ESCOPO_TRADICIONAL / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver adendo lote 001 | Ver adendo lote 001 | Ver adendo lote 001 |
-| RG-151 | Aplicar a elevação 360° a toda a configuração ampliada de Śakti, sem chamar a extensão de quatro modos de Tridevi clássica. | FORMULACAO_AUDITADA_COM_DISTINCAO_DE_CATEGORIAS / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver adendo lote 001 | Ver adendo lote 001 | Ver adendo lote 001 |
-| RG-152 | Elevação integral do horizonte: cada degrau aceito exige revisão e reinterpretação de todo o sistema. | FORMULACAO_RECEBIDA / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-159 | Auditoria Periódica de Nivelamento 360° | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
+| RG-150 | Preservar a não-dualidade Shiva–Shakti nos contextos que a afirmam, sem confundir distinção analítica com separação ontológica. | FORMULACAO_AUDITADA_COM_ESCOPO_TRADICIONAL / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 001 | Ver lote 001 | Ver lote 001 |
+| RG-151 | Aplicar a elevação 360° a toda a configuração ampliada de Śakti, sem chamar a extensão de quatro modos de Tridevi clássica. | FORMULACAO_AUDITADA_COM_DISTINCAO_DE_CATEGORIAS / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 001 | Ver lote 001 | Ver lote 001 |
+| RG-152 | Elevação integral do horizonte: cada degrau aceito exige revisão e reinterpretação de todo o sistema. | FORMULACAO_RECEBIDA / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
+| RG-159 | Auditoria Periódica de Nivelamento 360° | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
 
 ### RG-160 a RG-169
 
 | Regra | Resumo preservado do índice | Estado da formulação | Estado P–F–Pu | P | F | Pu |
 |---|---|---|---|---|---|---|
-| RG-160 | Órgão é Manifestação, não Função | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-161 | Portão é Sinal, não Muro | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-162 | Estado é de Claim, não de Coisa | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-163 | 14 Dimensões em 360° | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-164 | Classe é Modo de Metabolização | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-165 | Tradição é Manifestação, não Planta | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-166 | Sistema é Manifestação | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-167 | Fundação Revisada com RG-98 | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-168 | ENR/MRO/RE são Órgãos Vivos | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-169 | Análise de Cobertura Formal | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
+| RG-160 | Órgão é Manifestação, não Função | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
+| RG-161 | Portão é Sinal, não Muro | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
+| RG-162 | Estado é de Claim, não de Coisa | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
+| RG-163 | 14 Dimensões em 360° | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
+| RG-164 | Classe é Modo de Metabolização | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
+| RG-165 | Tradição é Manifestação, não Planta | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
+| RG-166 | Sistema é Manifestação | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
+| RG-167 | Fundação Revisada com RG-98 | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
+| RG-168 | ENR/MRO/RE são Órgãos Vivos | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
+| RG-169 | Análise de Cobertura Formal | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
 
 ### RG-170 a RG-179
 
 | Regra | Resumo preservado do índice | Estado da formulação | Estado P–F–Pu | P | F | Pu |
 |---|---|---|---|---|---|---|
-| RG-170 | Manual de Uso para Outra IA | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-171 | Números de Categorias Distintas | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-172 | Definição Cardeal de Pilar | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-173 | Definição Tridimensional e Temporal das Habilidades | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-174 | Síntese Consolidada após Regras Novas | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-175 | Arquitetura 1–30–1 do próprio Campo da Compreensão | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-176 | Expansão recíproca CC–RO | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
-| RG-177 | Autoverificação do Campo da Compreensão | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_PENDING_SOURCE | PENDENTE | PENDENTE | PENDENTE |
+| RG-170 | Manual de Uso para Outra IA | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
+| RG-171 | Números de Categorias Distintas | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
+| RG-172 | Definição Cardeal de Pilar | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
+| RG-173 | Definição Tridimensional e Temporal das Habilidades | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
+| RG-174 | Síntese Consolidada após Regras Novas | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
+| RG-175 | Arquitetura 1–30–1 do próprio Campo da Compreensão | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
+| RG-176 | Expansão recíproca CC–RO | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
+| RG-177 | Autoverificação do Campo da Compreensão | FORMULACAO_RECEBIDA_NAO_EXECUTADA / RECEBIDA_NAO_EXECUTADA | TRIAD_APPLIED_DOC_ONLY | Ver lote 002 | Ver lote 002 | Ver lote 002 |
 
-## 4. Primeira aplicação triádica documentada
+## 4. Lotes de aplicação documental
 
-RG-147 a RG-151 receberam uma nova camada P–F–Pu no adendo `records/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md`, na branch `ccro-reapplication-batch-001-2026-12-22`, commit `38ba70160f3b966e1630f2e024f63341a2ef0182`. O adendo também aplica a camada a sete alvos relacionais/manifestacionais. Ele não altera os registros originais e não promove o estado do índice para `EXECUTADA` ou `VALIDADA`.
+- **Lote 001:** RG-147–RG-151 + sete alvos relacionais/manifestacionais; adendo com P/F/Pu e aplicação NOU-RGO-CORE. [Adendo lote 001](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/c3d99b04ccd6daefe22474bc8073721e70582458/records/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md).
+- **Lote 002:** RG-139–RG-146, RG-152 e RG-159–RG-177 (28 regras); P/F/Pu, mecanismo, efeito e transmutação por regra. [Adendo lote 002](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/ab0a9aa4656441684fdc719cc7a8b5fa23062181/records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md).
+- Total: 33 regras RG com decomposição documental; isso não significa 33 ciclos executados nem 33 regras integradas ao runtime.
 
-## 5. Aplicação federada pendente
+## 5. Regras transversais fora da contagem RG-168
 
-Para cada regra, após recuperar a formulação, avaliar sua pertinência e efeito em N01–N07 e SARA. Registrar `APPLICABLE`, `NOT_APPLICABLE_WITH_REASON`, `UNASSESSED` ou `BLOCKED` por núcleo/interface. Não presumir que toda regra se aplica identicamente a todos os núcleos; não excluir uma regra do inventário global por não ser pertinente a um alvo local.
-
-Cada aplicação deverá registrar: fonte imutável; versão; P/F/Pu; degrau da Escada; alvo e núcleo; mecanismo; autorização; resultado; teste; critério; evidência; efeito colateral; reauditoria; e relação com o degrau anterior. Preservar o estado anterior e acrescentar uma nova camada.
-
-## 6. Limite de alegação
-
-Este arquivo é um registro de trabalho da branch candidata da PR #4. Não é corpus incorporado em `main`, não prova execução de 168 ciclos, não prova validação dos 497 alvos e não fecha o ciclo global. CI verde valida apenas as verificações executadas pelo workflow. A lista é uma fila de recuperação e aplicação, não um certificado de conclusão.
-
-
-## 7. Regras transversais fora da contagem RG-168
-
-As duas regras abaixo são transversais e não são novos IDs RG. Não somá-las aos 168 registros:
-
-### 7.1 CCRO-TRIAD-APPLICATION-01 — regra meta de aplicação triúna
-
+### 5.1 CCRO-TRIAD-APPLICATION-01
 - **P:** toda regra deve ser compreendida e aplicada por Princípio, Fundamento e Propósito interdependentes.
 - **F:** princípio orienta propósito; fundamento sustenta e limita ambos; propósito permite verificar a manifestação.
 - **Pu:** tornar cada regra contextual, explicável, auditável e cumulativa.
 - **Aplicação:** exige P/F/Pu, mecanismo, efeito, fonte, estado epistemológico e estado de aplicação em cada degrau.
-- **Estado:** documentada na PR #11; aplicada documentalmente ao primeiro degrau e aos 12 alvos do lote 001; validação federada pendente.
 
-### 7.2 NOU-RGO-CORE — Regra de Ouro central
-
+### 5.2 NOU-RGO-CORE
 - **P:** acolher toda entrada relevante; converter erros e falhas em diagnóstico, capacidade corretiva e prevenção reutilizável sem apagar proveniência.
 - **F:** backup de 52 seções, M01–M10, RGO-00–RGO-12, invariantes C1/C2, evidência, causalidade, ação, teste, validação, reaudit e registro append-only.
 - **Pu:** transformar entradas em aprendizagem reutilizável e evolução segura, mantendo identidade, contexto e responsabilidade.
 - **Aplicação:** deve ser avaliada em cada degrau; a não aplicabilidade precisa ser justificada, nunca omitida.
-- **Estado:** documentada e registrada como obrigatória no protótipo da Escada; aplicação conceitual ao primeiro degrau; integração federada pendente.
 
-Essas regras governam o processo de aplicação do corpus RG-168, mas não substituem nenhuma regra RG e não autorizam contar o corpus como semanticamente executado.
+Essas duas regras governam a aplicação do corpus RG-168, mas não são novos IDs RG e não entram na contagem 168.
+
+## 6. Aplicação federada pendente
+
+Para cada regra, após recuperar a formulação, avaliar pertinência e efeito em N01–N07 e SARA. Registrar `APPLICABLE`, `NOT_APPLICABLE_WITH_REASON`, `UNASSESSED` ou `BLOCKED` por núcleo/interface. Não presumir aplicação idêntica a todos os núcleos; não excluir regra do inventário global por não ser pertinente a um alvo local.
+
+Cada aplicação deverá registrar fonte imutável, versão, P/F/Pu, degrau, núcleo, mecanismo, autorização, resultado, teste, critério, evidência, efeito colateral, reaudit e relação com degrau anterior. Preservar estado anterior e acrescentar nova camada.
+
+## 7. Limite de alegação
+
+Este arquivo é um registro de trabalho da branch candidata da PR #4. Não é corpus incorporado em `main`, não prova execução de 168 ciclos, não prova validação dos 497 alvos e não fecha o ciclo global. CI verde valida apenas as verificações executadas pelo workflow. A lista é uma fila de recuperação e aplicação, não um certificado de conclusão.

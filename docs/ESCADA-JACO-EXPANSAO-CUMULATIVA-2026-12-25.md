@@ -257,3 +257,81 @@ A matriz recuperada é composta por Tempo (Passado, Presente, Futuro) × Dimens�
 Uma passagem pode registrar somente as tuplas que efetivamente examina, com estado ASSESSED, NOT_APPLICABLE justificado ou UNASSESSED. As posições omitidas continuam UNASSESSED; não são implicitamente avaliadas. A matriz global permanece preservada e não é percorrida integralmente em cada degrau.
 
 Os 14 domínios de auditoria e os 30 modos continuam preservados no horizonte global. O escopo de alvos de cada passagem deve conter apenas os elementos relacionados ao degrau atual; os demais permanecem intactos e pendentes. A falta de critérios canônicos de um domínio não autoriza inventá-los nem força a execução de uma varredura completa em cada degrau.
+
+
+---
+
+## 15. Aplicação triúna ao primeiro degrau — óvulo fecundado/zigoto e continuidade do desenvolvimento
+
+**Identificador do degrau:** `ESCADA-JACO-01-OVULO-FECUNDADO`  
+**Estado:** primeira camada triádica documentada; nenhum degrau posterior foi criado por este adendo.  
+**Natureza:** aplicação conceitual da diretriz Princípio–Fundamento–Propósito; não é um experimento biológico nem uma validação de software.
+
+### 15.1 Princípio (P)
+
+A origem de uma trajetória deve permanecer reconhecível na genealogia do que dela emerge. A complexidade posterior não apaga o degrau de origem; ela o incorpora como antecedente e o transforma em uma organização nova.
+
+Preservar o primeiro degrau não significa afirmar que a forma inicial permanece materialmente intacta. Significa preservar sua identidade histórica, sua proveniência e sua contribuição causal para o desenvolvimento subsequente.
+
+### 15.2 Fundamento (F)
+
+No desenvolvimento humano, o zigoto é a primeira célula formada após a fecundação. A trajetória de desenvolvimento envolve divisões celulares, diferenciação, organização de tecidos e sistemas e mudanças contínuas de estrutura e função. O adulto não é literalmente a mesma célula zigótica nem conserva a mesma organização material do primeiro estágio. A continuidade biológica refere-se à trajetória de desenvolvimento do mesmo organismo, não à imutabilidade da célula ou de todos os seus componentes.
+
+Portanto, a afirmação “sou e não sou mais o zigoto” precisa ser tipada por nível:
+
+- **Sou**, no sentido de continuidade do mesmo indivíduo ao longo de uma trajetória de desenvolvimento cuja origem está naquele primeiro estágio.
+- **Não sou**, no sentido de que a organização atual, a estrutura, os tecidos, os sistemas e a condição adulta não são a célula zigótica nem o estágio inicial.
+- **Permanece**, como fundamento histórico e causal, o primeiro estágio na genealogia do organismo; não permanece uma célula intacta escondida dentro do adulto.
+
+A analogia é válida para explicar continuidade com transformação, mas não deve converter a identidade histórica em identidade material literal.
+
+### 15.3 Propósito (Pu)
+
+Evitar duas falhas opostas:
+
+1. **Apagamento da origem:** tratar o adulto como se não dependesse do primeiro estágio e de todo o desenvolvimento anterior.
+2. **Congelamento da origem:** tratar o adulto como se ainda fosse literalmente o zigoto, sem transformação, diferenciação ou emergência de organização.
+
+O propósito é preservar simultaneamente continuidade, transformação, proveniência e diferença entre estados.
+
+### 15.4 Como a regra funciona neste degrau
+
+A regra Princípio–Fundamento–Propósito é aplicada ao degrau inicial e passa a ser herdada por qualquer degrau futuro que venha a ser legitimamente criado:
+
+- o princípio determina o que deve continuar reconhecível;
+- o fundamento delimita o que a evidência permite afirmar sobre a origem e a trajetória;
+- o propósito define por que preservar a origem e distinguir a forma atual;
+- a regra manifesta os três por meio do registro de continuidade e transformação;
+- o resultado observado pode refinar os três, mas não autoriza apagar a formulação anterior.
+
+Em cada passagem futura, registrar separadamente:
+
+- o que foi herdado do degrau anterior;
+- o que deixou de ser literal ou funcionalmente o mesmo;
+- o que se transformou;
+- o que emergiu;
+- quais relações causais e históricas permanecem;
+- quais afirmações são fatos biológicos, interpretações do modelo ou hipóteses;
+- qual evidência sustenta a passagem.
+
+### 15.5 O que isso faz na Escada e no SOUL
+
+Na Escada, o primeiro degrau permanece como origem e referência de proveniência. Os degraus seguintes não são pré-preenchidos por este adendo; só poderão ser criados quando uma entrada, descoberta ou fonte os sustentar. Uma revisitação do primeiro degrau acrescentará nova camada sem mover a fronteira evolutiva para baixo.
+
+No SOUL, a analogia orienta a preservação de genealogia entre versões, contratos, branches e núcleos: a versão atual não é literalmente a primeira versão, mas sua história deve continuar recuperável. Preservar uma versão anterior significa manter sua proveniência, suas decisões e o contexto de transformação; não exige manter toda implementação antiga ativa para sempre. Quando uma implementação for substituída, registrar `SUPERSEDED_WITH_PROVENANCE`, a razão, o sucessor e as evidências, sem apagar a origem.
+
+### 15.6 Invariante de continuidade
+
+**O degrau anterior não precisa permanecer materialmente idêntico para continuar sendo fundamento da trajetória.** Ele permanece como antecedente, condição histórica e camada de proveniência; a forma presente é uma manifestação transformada que deve explicar o que herdou e o que mudou.
+
+Este invariante aplica-se recursivamente à própria regra triúna: cada nova aplicação conserva a formulação e a evidência anteriores, acrescenta a nova camada e reexamina princípio, fundamento e propósito sem os reescrever silenciosamente.
+
+### 15.7 Limite desta passagem
+
+- Primeiro degrau: preservado.
+- Aplicação P–F–Pu ao primeiro degrau: documentada.
+- Próximo degrau: não criado.
+- Sequência futura: não pré-preenchida.
+- Validação biológica experimental: não reivindicada.
+- Integração operacional no motor federado: pendente.
+- Histórico anterior: preservado integralmente.

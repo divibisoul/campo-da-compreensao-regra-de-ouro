@@ -3,7 +3,7 @@
   "record_id": "CCRO-MEMORY-PERSISTENCE-CROSSWALK-001",
   "title": "Regra de Memória Persistente e Não Perda de Conhecimento",
   "recorded_at": "2026-12-26",
-  "status": "PROPOSED_ADDITIVE_CROSSWALK_API_IMPLEMENTED_ON_BRANCH_FEDERATED_RUNTIME_PENDING",
+  "status": "CROSSWALK_RECORDED_EXISTING_RUNTIME_IMPLEMENTATION_IN_OPEN_PR_STACK_NOT_MERGED_OR_DEPLOYED",
   "canonical_rg_id": null,
   "canonical_rg_id_reason": "Não alocar novo RG antes da Auditoria de Conflitos e da reconciliação do namespace/Tocha. O princípio já se relaciona a regras existentes.",
   "statement": "Toda regra, descoberta, decisão, relação, correção, evidência e responsabilidade relevante para a identidade, evolução ou operação do SOUL deve gerar ou atualizar um registro persistente e recuperável, preservando identidade, proveniência, versões, relações, estado e evidências. Nenhum conhecimento necessário à continuidade pode depender exclusivamente da memória transitória de uma conversa, agente, processo ou sessão.",
@@ -73,47 +73,57 @@
       "state": "EXISTING_IMPLEMENTATION_REQUIRES_RECONCILIATION"
     },
     {
-      "path": "N01/src/soul-fusion/SupabaseVectorMemory.ts",
-      "capability": "external semantic vector memory using Supabase soul_memories",
-      "state": "EXISTS_PROJECTION_NOT_CANONICAL_RULE_LEDGER"
+      "path": "src/ccro_cycle/memory_reintegration.py",
+      "capability": "validate caller-supplied memory reintegration records; no search or durable storage",
+      "state": "VALIDATOR_ONLY"
     },
     {
-      "path": "N01/src/core/rgo/RgoHortaCore.ts",
-      "capability": "RGO stage write through hortaCore.set",
-      "state": "IN_MEMORY_ONLY_BUT_HANDLER_CLAIMS_PERSISTED_TRUE"
+      "path": "SARA PR #47",
+      "capability": "explicit file-backed/process-local durability states and bootstrap evidence",
+      "state": "OPEN_DRAFT_BASE_MAIN"
     },
     {
-      "path": "SARA/src/sara/memory/temporal_vector_db.py",
-      "capability": "optional JSON persist/load and integrity checks",
-      "state": "EXISTS_OPTIONAL_SNAPSHOT_STORE_NOT_APPEND_ONLY_LEDGER"
+      "path": "SARA PR #48",
+      "capability": "append-only scoped ContinuityLedger over existing RegenerativeMemory with recovery API",
+      "state": "OPEN_DRAFT_BASE_PR47_191_PASS_3_KNOWN_BASE_FAILURES"
     },
     {
-      "path": "SARA/src/sara/memory/regenerative_memory.py",
-      "capability": "optional versioned JSON persist/load and integrity checks",
-      "state": "EXISTS_OPTIONAL_SNAPSHOT_STORE_NOT_APPEND_ONLY_LEDGER"
+      "path": "SARA PR #49",
+      "capability": "rate limiting for POST continuity and other service operations",
+      "state": "OPEN_DRAFT_BASE_PR48_CI_NOT_CONFIRMED"
     },
     {
-      "path": "SARA/src/sara/memory/lexical_retrieval.py",
-      "capability": "SQLite FTS5 lexical index",
-      "state": "DEFAULTS_TO_IN_MEMORY_DATABASE"
+      "path": "SARA PR #50",
+      "capability": "separate functional convergence from infrastructure durability; preserve release blocking",
+      "state": "OPEN_DRAFT_BASE_PR47_CI_SUCCESS_184_PASS_NOT_INCLUDES_PR48"
     },
     {
-      "path": "SARA/src/sara/rgo/engine.py",
-      "capability": "RGO finding/stage hash chains",
-      "state": "IN_MEMORY_LISTS_NOT_CONNECTED_TO_PERSISTENT_STORES"
+      "path": "N01 PR #111",
+      "capability": "single HortaCore authority and truthful process-local RGO receipt",
+      "state": "OPEN_DRAFT_BASE_MAIN_CI_SUCCESS_NO_DURABLE_RESTART_RECOVERY"
     },
     {
-      "path": "N07/rgo/trinity_operation.go",
-      "capability": "N01 Horta stage sink orchestration",
-      "state": "SINK_RPC_SUCCESS_NOT_DURABILITY_RECEIPT"
+      "path": "N07 PR #174",
+      "capability": "require explicit durable HortaCore receipt; block process-local/legacy receipts",
+      "state": "OPEN_DRAFT_BASE_MAIN_CI_AND_READBACK_PENDING"
+    },
+    {
+      "path": "N07 PR #175",
+      "capability": "SARA continuity proxy, paginated preflight recovery, optional postflight checkpoint",
+      "state": "OPEN_DRAFT_BASE_MAIN_CI_SUCCESS_POSTFLIGHT_REQUIRES_CONTINUITY_RECORD_JSON"
+    },
+    {
+      "path": "N07 PR #178",
+      "capability": "trusted deployment scope, anti-bypass, snapshot provenance",
+      "state": "OPEN_DRAFT_BASE_PR175_CI_SUCCESS_SINGLE_TENANT_MULTIUSER_BLOCKED"
     }
   ],
   "federation": [
     {
       "id": "N01",
       "repository": "divibisoul/aeternum-core-29",
-      "persistence_state": "SUPABASE_VECTOR_MEMORY_EXISTS_BUT_RGO_HORTA_STAGE_STORE_IS_IN_MEMORY_AND_FALSE_PERSISTED_FLAG",
-      "adapter_state": "PENDING"
+      "persistence_state": "PR111_OPEN_TRUTHFUL_PROCESS_LOCAL_RECEIPT_NO_DURABLE_HORTA_RECOVERY",
+      "adapter_state": "DURABLE_BACKEND_PENDING"
     },
     {
       "id": "N02",
@@ -151,14 +161,14 @@
     {
       "id": "N07",
       "repository": "divibisoul/Orquestrador-",
-      "persistence_state": "SINK_RPC_SUCCESS_NOT_DURABILITY_RECEIPT",
-      "adapter_state": "PENDING"
+      "persistence_state": "PR174_HORTA_DURABILITY_GATE_AND_PR175_PR178_CONTINUITY_LIFECYCLE_OPEN",
+      "adapter_state": "BRANCH_RECONCILIATION_AND_DEPLOYMENT_PENDING"
     },
     {
       "id": "SARA",
       "repository": "divibisoul/SARA",
-      "persistence_state": "PERSISTENT_CAPABLE_TEMPORAL_AND_REGENERATIVE_STORES_OPTIONAL_BUT_RGOENGINE_NOT_WIRED",
-      "adapter_state": "PENDING"
+      "persistence_state": "PR47_EXPLICIT_DURABILITY_AND_PR48_CONTINUITY_LEDGER_OPEN_FILE_PATH_REQUIRED",
+      "adapter_state": "PR48_RUNTIME_API_OPEN_NOT_DEPLOYED"
     },
     {
       "id": "CCRO",
@@ -169,38 +179,41 @@
   ],
   "unresolved_findings": [
     "RULE_INDEX_VS_TOCHA_COUNT_MISMATCH_127_VS_168",
-    "ENR_MRO_RE_DURABILITY_NOT_DEMONSTRATED",
-    "N01_HORTACORE_IN_MEMORY",
-    "SARA_RGOENGINE_IN_MEMORY",
+    "N01_HORTACORE_PROCESS_LOCAL_NO_RESTART_RECOVERY_PR111_OPEN",
+    "N01_SUPABASE_VECTOR_SCHEMA_AND_CONNECTED_PROJECT_NOT_VERIFIED",
+    "SARA_CONTINUITY_LEDGER_PR48_NOT_MERGED_OR_DEPLOYED",
+    "SARA_MEMORY_PERSIST_PATH_REQUIRED_FOR_DURABLE_CONTINUITY",
+    "SARA_PR50_BASES_ON_PR47_NOT_PR49_BRANCH_STACK_RECONCILIATION_REQUIRED",
+    "SARA_PR49_CI_NOT_CONFIRMED_FOR_STACKED_BASE",
+    "N07_PR175_POSTFLIGHT_CHECKPOINT_REQUIRES_CALLER_CONTINUITY_RECORD_JSON",
+    "N07_PR178_SINGLE_TENANT_DEPLOYMENT_SCOPE_ONLY_MULTIUSER_BLOCKED",
+    "N07_PR174_HORTA_RECEIPT_VALIDATES_DURABLE_BOOLEAN_NOT_FULL_ID_HASH_BACKEND_READBACK_RECEIPT",
+    "N07_PR174_AND_PR175_PR178_BRANCHES_REQUIRE_RECONCILIATION",
+    "NO_MERGE_OR_DEPLOY_OF_THESE_OPEN_PR_FRONTS",
     "N03_N05_N06_MESH_HEALTH_CONTRACT_GAPS",
     "N02_N04_STORE_DURABILITY_NOT_AUDITED",
     "N07_SIX_PEER_STAGING_NOT_EXECUTED",
-    "AUTOMATIC_RULE_DISCOVERY_TO_LEDGER_INTEGRATION_PENDING",
     "FEDERATED_BACKUP_RESTORE_NOT_TESTED",
-    "CURRENT_BRANCH_CI_NOT_RUN",
-    "N01_RGO_HORTA_HANDLER_RETURNS_PERSISTED_TRUE_FOR_IN_MEMORY_MAP_SET",
-    "N01_SUPABASE_VECTOR_MEMORY_IS_SEMANTIC_PROJECTION_NOT_CANONICAL_IMMUTABLE_RULE_LEDGER",
-    "SARA_TEMPORAL_AND_REGENERATIVE_STORES_OPTIONAL_NOT_WIRED_TO_RGOENGINE",
-    "SARA_LEXICAL_RETRIEVAL_DEFAULTS_TO_IN_MEMORY_SQLITE",
-    "N07_SINK_SUCCESS_DOES_NOT_VALIDATE_DURABILITY_RECEIPT"
+    "CURRENT_CCRO_CROSSWALK_PR13_IS_DRAFT_AND_NOT_MERGED"
   ],
   "acceptance_requirements": [
     "stable_rule_identity_and_provenance",
     "canonical_index_to_tocha_reconciliation",
-    "durable_append_only_event_for_each_relevant_rule_discovery",
+    "SARA_PR47_PR48_PR49_PR50_RECONCILED_AND_CI_PASSING",
+    "N01_PR111_TRUTHFUL_RECEIPT_AND_LATER_DURABLE_HORTA_STORE_WITH_REAL_RESTART_RECOVERY",
+    "N07_PR174_PR175_PR178_RECONCILED_AND_CI_PASSING",
+    "automatic_checkpoint_creation_for_each_relevant_rule_discovery",
+    "SARA_CONTINUITY_RECOVERY_BEFORE_COMPATIBLE_ACTIONS_WITH_COMPLETE_PAGINATION_AND_TRUSTED_SCOPE",
+    "durable_append_only_event_or_version_for_each_relevant_rule_discovery",
     "hash_chain_and_tamper_detection",
-    "snapshot_recovery_from_canonical_ledger",
-    "retrieval_and_reintegration_into_active_context",
-    "versioned_adapters_for_N01_to_N07_and_SARA",
-    "N07_authenticated_authorized_handoff_with_receipt",
+    "snapshot_recovery_from_canonical_memory_authority",
+    "versioned_adapters_for_N01_TO_N07_AND_SARA",
+    "N07_TARGET_RECEIPT_WITH_RECORD_ID_HASH_BACKEND_AND_READ_AFTER_WRITE_VERIFICATION",
     "tested_backup_and_restore",
     "resume_from_state_and_provenance",
-    "CI_on_exact_HEAD",
+    "CI_ON_EXACT_INTEGRATED_HEAD",
     "authorized_simultaneous_peer_staging_and_end_to_end_tests",
-    "external_evidence_before_continuity_claim",
-    "N01_RGO_HORTA_DURABILITY_CLAIM_REQUIRES_VERIFIED_DURABLE_RECEIPT",
-    "SARA_RGOENGINE_REUSES_EXISTING_PERSISTENT_MEMORY_STORES_WITH_EXPLICIT_DURABILITY_STATE",
-    "N07_REQUIRES_TARGET_RECEIPT_WITH_RECORD_ID_HASH_BACKEND_AND_READ_AFTER_WRITE_VERIFICATION"
+    "external_evidence_before_continuity_claim"
   ],
   "source_refs": [
     {
@@ -285,6 +298,103 @@
       "path": "rgo/trinity_operation.go",
       "sha": "064d27b527bb0eb757e552c6df762bf78d27de96",
       "observation": "N07 treats successful sink call as Horta success without validating a durability receipt."
+    },
+    {
+      "repository": "divibisoul/SARA",
+      "ref": "feat/sara-continuity-ledger-20261226",
+      "path": "src/sara/memory/continuity_ledger.py",
+      "sha": "0d56679d4f8de778437752c8073607323247374a",
+      "observation": "Append-only scoped continuity service over existing RegenerativeMemory; durable writes require SARA_MEMORY_PERSIST_PATH."
+    },
+    {
+      "repository": "divibisoul/SARA",
+      "ref": "feat/sara-continuity-ledger-20261226",
+      "path": "docs/SARA_CONTINUITY_LEDGER_V1.md",
+      "sha": "32d1ff21a1cacb10895feac3f376023398816aeb",
+      "observation": "Canonical service contract, record schema, pagination, scope, durability states and boundaries."
+    },
+    {
+      "repository": "divibisoul/aeternum-core-29",
+      "ref": "ro-ciclo-05/n01-horta-core-single-authority-truthful-state-2026-12-25",
+      "path": "src/core/rgo/RgoHortaCore.ts",
+      "sha": "3387d9893cd58de059af252c972591b953830795",
+      "observation": "PR #111 emits truthful PROCESS_LOCAL, durable=false receipt; no disk persistence."
+    },
+    {
+      "repository": "divibisoul/Orquestrador-",
+      "ref": "ro-ciclo-05/n07-hortacore-durability-receipt-2026-12-26",
+      "path": "rgo/trinity_operation.go",
+      "sha": "f9ad2ea66c9ac1eef78c3c1cc214a7a8df8013bb",
+      "observation": "PR #174 requires durable receipt and blocks process-local/legacy flags."
+    },
+    {
+      "repository": "divibisoul/Orquestrador-",
+      "ref": "feat/soul-field-continuity-discovery-20261226",
+      "path": "backend/sara_proxy.go",
+      "sha": "f931eec78610615544e594147c119f6ef250cad0",
+      "observation": "PR #175 proxies SARA continuity record/recover/status with paginated verification."
+    },
+    {
+      "repository": "divibisoul/Orquestrador-",
+      "ref": "feat/soul-field-continuity-discovery-20261226",
+      "path": "cmd/nexus/continuity_preflight.go",
+      "observation": "PR #175 preflight recovers open work; postflight persists only when continuity_record_json is supplied."
+    },
+    {
+      "repository": "divibisoul/Orquestrador-",
+      "ref": "fix/n07-trusted-continuity-scope-20261226",
+      "path": "docs/CONTINUITY_SCOPE_SECURITY.md",
+      "observation": "PR #178 enforces trusted deployment scope; multiuser remains blocked without authenticated principal."
+    }
+  ],
+  "integration_stack": [
+    {
+      "repo": "SARA",
+      "sequence": [
+        "PR47",
+        "PR48",
+        "PR49"
+      ],
+      "status": "STACKED_CHAIN_OPEN"
+    },
+    {
+      "repo": "SARA",
+      "sequence": [
+        "PR47",
+        "PR50"
+      ],
+      "status": "PARALLEL_BRANCH_REQUIRES_RECONCILIATION_WITH_PR48_PR49"
+    },
+    {
+      "repo": "N01",
+      "sequence": [
+        "PR111"
+      ],
+      "status": "OPEN_TRUTHFUL_PROCESS_LOCAL_NO_DURABLE_STORE"
+    },
+    {
+      "repo": "N07",
+      "sequence": [
+        "PR174"
+      ],
+      "status": "OPEN_HORTA_DURABILITY_GATE"
+    },
+    {
+      "repo": "N07",
+      "sequence": [
+        "PR175",
+        "PR178"
+      ],
+      "status": "STACKED_CONTINUITY_AND_TRUSTED_SCOPE_OPEN"
+    },
+    {
+      "repo": "CROSS_FEDERATION",
+      "sequence": [
+        "SARA_PR48",
+        "N07_PR175",
+        "N07_PR178"
+      ],
+      "status": "CONTRACT_COMPATIBLE_BY_DESIGN_NOT_DEPLOYED"
     }
   ]
 }

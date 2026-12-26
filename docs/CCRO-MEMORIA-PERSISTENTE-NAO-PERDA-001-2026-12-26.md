@@ -57,6 +57,22 @@ A formulação não deve receber imediatamente um novo número RG: o corpus já 
 
 Essas regras permanecem distintas. O crosswalk explica suas relações; não as funde nem altera suas formulações históricas.
 
+### 2.1 Inventário das 18 famílias conceituais
+
+A auditoria anterior agrupou as regras em 18 famílias: inclusão universal; autoraplicação; indissociabilidade CC–RO; dualidade/3×1; recursividade triúna; simultaneidade; preservação de identidade; acolhimento universal com discernimento; metabolização evolutiva; causalidade e consequências; vacina recursiva; escada cumulativa; reinterpretação retroativa; proveniência; manifestação obrigatória; continuidade e recuperação; perspectivas próprias; evolução do Campo.
+
+O arquivo `data/ccro-rule-family-inventory.v1.json` preserva essas 18 famílias e apresenta associações candidatas a RG existentes. **Família conceitual não é novo ID RG**, e associação candidata não significa equivalência canônica. Cada associação ainda exige AC, formulação original, proveniência e mapeamento a órgãos/componentes.
+
+### 2.2 Estado real do corpus de regras
+
+A auditoria dos dados encontrou uma lacuna mais profunda do que a contagem:
+
+- `data/rules.index.json`: 127 registros; todos os 127 estão com `cycle_executed=false`, `status=NAO_EXECUTADA` e `specification_state=RESUMO_DE_UMA_LINHA`.
+- Tocha v20: declara 168 registros RG, intervalo RG-00..RG-177, 10 posições sem registro, seis formulações canônicas ausentes e `cycle_executed_rule_count=0`.
+- A diferença entre 127 e 168 permanece bloqueada para reconciliação.
+
+Portanto, o inventário atual prova que existem resumos e relações candidatas; não prova que todas as regras estejam integralmente especificadas, instaladas ou executadas. A Escada Cumulativa exige preservar os registros disponíveis e completar as lacunas sem inventar formulações.
+
 ## 3. Relação com os órgãos e registros
 
 ### 3.1 Órgãos diretamente relacionados
@@ -206,6 +222,8 @@ A regra só pode ser declarada instalada globalmente quando:
 ## 9. Estado desta entrega
 
 - **REAL:** regras RG-21, 35, 60, 106, 111, 112, 113, 116, 120, 121, 122, 123, 125 e 126 foram encontradas no índice consultado.
+- **REAL:** as 18 famílias conceituais estão registradas em `data/ccro-rule-family-inventory.v1.json`, com associações candidatas, não equivalências canônicas.
+- **REAL:** o índice consultado contém 127 resumos e todos estão marcados `NAO_EXECUTADA`; Tocha v20 declara 168 registros e zero regras executadas.
 - **REAL:** RO-ORG-06, RO-ORG-19, ENR, MRO e RE foram encontrados no manifesto v6.
 - **REAL:** o módulo de reintegração valida registros fornecidos pelo chamador; o ledger de ciclos semânticos tem persistência hash-chained na branch de código consultada. A memória runtime de continuidade é responsabilidade do SARA ContinuityLedger, não de um ledger paralelo neste repositório.
 - **REAL:** a regra foi registrada nesta crosswalk e relacionada às regras RG existentes, sem criar número duplicado.

@@ -534,8 +534,10 @@ class ManifestationEvidenceBindingTests(unittest.TestCase):
         self.add_valid_test_bundle(record)
         self.runtime_bundle(record, "PRODUCTION")
         result = assess_manifestation(record, self.root)
-        self.assertEqual(result["state"], "OPERANTE")
-        self.assertTrue(result["runtime_operating_claim_allowed"])
+        self.assertEqual(result["state"], "OPERANTE_EM_OBSERVACAO_NAO_ATTESTADA")
+        self.assertFalse(result["runtime_operating_claim_allowed"])
+        self.assertEqual(result["runtime_attestation_state"], "NOT_CONFIGURED")
+        self.assertIn("RUNTIME_TRUSTED_ATTESTATION_NOT_CONFIGURED", result["findings"])
 
     def test_runtime_result_hash_mismatch_does_not_promote_operation(self):
         record = self.manifested_record()
@@ -663,6 +665,17 @@ class ManifestationEvidenceBindingTests(unittest.TestCase):
         result = assess_manifestation(record, self.root)
         self.assertEqual(result["state"], "MANIFESTADA")
         self.assertIn("EVIDENCE_PAYLOAD_MISMATCH", " ".join(result["findings"]))
+
+
+
+    def test_artifact_content_hash_does_not_claim_remote_commit_verification(self):
+        record = self.manifested_record()
+        result = assess_manifestation(record, self.root)
+        self.assertEqual(
+            result["artifact_provenance_state"],
+            "LOCAL_CONTENT_AND_GIT_BLOB_VERIFIED_REMOTE_COMMIT_NOT_CHECKED",
+        )
+        self.assertEqual(result["source_commit_verification"], "NOT_CHECKED")
 
 
 

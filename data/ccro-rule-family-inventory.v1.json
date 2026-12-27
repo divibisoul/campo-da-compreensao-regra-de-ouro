@@ -930,7 +930,7 @@
     "organs_identified": 19,
     "organs_semantically_reviewed": 19,
     "organs_cycle_executed": 0,
-    "five_layer_content_complete": 0,
+    "five_layer_content_complete": 19,
     "candidate_dependency_edges": 12,
     "candidate_edges_runtime_verified": 0,
     "source_conflicts_preserved": [
@@ -964,6 +964,11 @@
       "trimurti": "SIMULTANEOUS_IN_EVERY_PHASE_AND_CLASS"
     },
     "semantic_review_scope": "CONCEPTUAL_FUNCTION_RECOVERY_AND_ENGINEERING_CONTRACT_RECONSTRUCTION",
-    "proposed_functional_affinity_edges": 20
+    "proposed_functional_affinity_edges": 47,
+    "p1_five_layers_populated_conceptually": 19,
+    "p1_five_layers_runtime_verified": 0,
+    "proposed_functional_affinity_directed_relations": 81,
+    "manifestation_contract_file": "data/manifestations.v6.json",
+    "manifestation_contract_blob_sha1": "e46e36c0006cb82f5e84e3e1788c77db0d342f8b"
   }
 }

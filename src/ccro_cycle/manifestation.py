@@ -229,7 +229,7 @@ def _verify_evidence_bundle(
             return False, f"{field}: EVIDENCE_REF_NOT_OBJECT:{index}"
         required = ("path", "sha256", "evidence_kind", "artifact_id",
                     "capability_id", "repository", "source_commit", "captured_at")
-        if any(not _nonempty(ref.get(key)) for key in required):
+        if any(not isinstance(ref.get(key), str) or not ref[key].strip() for key in required):
             return False, f"{field}: EVIDENCE_REF_FIELDS_MISSING:{index}"
         if ref["evidence_kind"] != evidence_kind:
             return False, f"{field}: EVIDENCE_KIND_MISMATCH:{index}"
@@ -283,7 +283,7 @@ def _artifact_contract(
     if not isinstance(artifact_ref, dict):
         return False, "ARTIFACT_REF_REQUIRED", None
     required = ("artifact_id", "path", "sha256", "git_blob_sha1", "source_commit", "repository", "kind")
-    if any(not _nonempty(artifact_ref.get(key)) for key in required):
+    if any(not isinstance(artifact_ref.get(key), str) or not artifact_ref[key].strip() for key in required):
         return False, "ARTIFACT_REF_FIELDS_MISSING", None
     if artifact_ref["artifact_id"] != artifact_id:
         return False, "ARTIFACT_IDENTITY_MISMATCH", None
@@ -371,6 +371,13 @@ def create_capability_record(
     if capability_id is None:
         capability_id = f"CAP-{rule_id}"
     capability_id = _require_text(capability_id, "capability_id")
+    if primary_module is not None:
+        primary_module = _require_text(primary_module, "primary_module")
+    if secondary_modules is not None and (
+        not isinstance(secondary_modules, list)
+        or any(not isinstance(module, str) or not module.strip() for module in secondary_modules)
+    ):
+        raise ValueError("secondary_modules must be a list of non-empty strings")
     history = [_initial_event(capability_id)]
     return {
         "schema_version": SCHEMA_VERSION,
@@ -508,7 +515,7 @@ def _verify_test_contract(
         return False, "TEST_PASS_COUNT_INVALID"
     if type(tests.get("failed_count")) is not int or tests["failed_count"] != 0:
         return False, "TEST_FAILURES_PRESENT"
-    if not all(_nonempty(tests.get(key)) for key in ("test_run_id", "suite", "runner", "log_ref")):
+    if not all(isinstance(tests.get(key), str) and tests[key].strip() for key in ("test_run_id", "suite", "runner", "log_ref")):
         return False, "TEST_CONTRACT_INCOMPLETE"
     if not SHA256_RE.fullmatch(str(tests.get("log_sha256", ""))):
         return False, "TEST_LOG_HASH_INVALID"
@@ -562,7 +569,7 @@ def _verify_runtime_contract(
         return False, "RUNTIME_COMMIT_DOES_NOT_MATCH_ARTIFACT", None
     if not isinstance(runtime.get("scope"), str) or runtime.get("scope") not in RUNTIME_SCOPES:
         return False, "RUNTIME_SCOPE_INVALID", None
-    if not all(_nonempty(runtime.get(key)) for key in ("process_id", "environment", "trace_id", "peer_ref", "result_ref")):
+    if not all(isinstance(runtime.get(key), str) and runtime[key].strip() for key in ("process_id", "environment", "trace_id", "peer_ref", "result_ref")):
         return False, "RUNTIME_CONTRACT_INCOMPLETE", None
     if not SHA256_RE.fullmatch(str(runtime.get("result_sha256", ""))):
         return False, "RUNTIME_RESULT_HASH_INVALID", None

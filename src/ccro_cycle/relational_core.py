@@ -16,6 +16,15 @@ EXPECTED_NUCLEI = {
     "SHIVA_SHAKTI": {"SHIVA", "SHAKTI"},
 }
 
+# Shared domain contract: horizon.py consumes this same ordered set.
+# Ordering is for deterministic serialization only, never a chronology.
+RECURSIVE_MODE_CONTRACT = {
+    "CCxRO": ("CC", "RO", "CENTER_FIELD"),
+    "ROxCC": ("RO", "CC", "CENTER_FIELD"),
+    "CCxCC": ("CC", "CC", "SELF_REFLEXIVE"),
+    "ROxRO": ("RO", "RO", "SELF_REFLEXIVE"),
+}
+
 ALLOWED_RELATION_SCOPES = {
     "PAIR_INTERNAL",
     "CROSS_NUCLEUS",
@@ -292,12 +301,7 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
                                  f"Identities absent from relation records: {sorted(missing_identity_links)}."))
 
     recursive_mode_count = 0
-    required_modes = {
-        "CCxCC": ("CC", "CC", "SELF_REFLEXIVE"),
-        "ROxRO": ("RO", "RO", "SELF_REFLEXIVE"),
-        "CCxRO": ("CC", "RO", "CENTER_FIELD"),
-        "ROxCC": ("RO", "CC", "CENTER_FIELD"),
-    }
+    required_modes = RECURSIVE_MODE_CONTRACT
     allowed_mode_states = {"NOT_RUN", "PENDING", "ASSESSED", "BLOCKED", "NOT_APPLICABLE"}
     for center in cc_ro_centers:
         center_id = center.get("id")

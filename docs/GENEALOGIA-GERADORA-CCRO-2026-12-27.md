@@ -111,6 +111,8 @@ Cada transição exige evidências próprias. A passagem só pode avançar um es
 
 A reabertura de um estado anterior é permitida quando há nova evidência ou contradição, desde que exista motivo e proveniência. O histórico deve ser append-only. As funções puras `validate_knowledge_state_transition` e `validate_knowledge_state_reopening` verificam essas condições; não persistem eventos por conta própria.
 
+Os estados preservam a diferença entre reconhecer, assimilar e transmutar: `IDENTIFIED` reconhece sem assimilar; `INVESTIGATED` examina relações e condições; `ASSIMILATED` integra com coerência; `PROJECTED` desenha uma capacidade; `APPLIED` a utiliza em operação concreta; `TESTED` examina saídas contra critérios; `VALIDATED` sustenta somente o escopo delimitado pelas evidências. Não há salto de estado. Uma reabertura exige motivo, proveniência e histórico append-only.
+
 ### Auditoria recursiva e recíproca dos mecanismos
 
 Todos os mecanismos registrados devem entrar no escopo da auditoria, inclusive mecanismos de auditoria. A auditoria considera identidade, origem, propósito, entradas, pré-condições, operação, saídas, efeitos observados e não intencionais, modos de falha, proveniência, testes e rollback.

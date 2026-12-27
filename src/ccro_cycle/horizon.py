@@ -74,7 +74,7 @@ def _load_relational_core_preflight(model_path: Path | None = None) -> dict[str,
                     "message": str(exc),
                 })
                 continue
-            git_blob_payload = b"blob " + str(len(payload)).encode("ascii") + b"\\0" + payload
+            git_blob_payload = b"blob " + str(len(payload)).encode("ascii") + b"\0" + payload
             actual_blob = hashlib.sha1(git_blob_payload).hexdigest()
             if actual_blob != expected_blob:
                 source_findings.append({
@@ -1077,6 +1077,15 @@ def apply_horizon_cycle(
         "target_application_record_count": sum(
             1 for item in updated_items if isinstance(item.get("formula_trace"), dict)
         ),
+        "blocked_target_proposals": [
+            {
+                "target_id": item.get("target_id"),
+                "status": "NOT_APPLIED",
+                "formula_trace": item.get("proposed_formula_trace"),
+            }
+            for item in updated_items
+            if isinstance(item.get("proposed_formula_trace"), dict)
+        ],
         "target_application_records": [
             {
                 "target_id": item.get("target_id"),

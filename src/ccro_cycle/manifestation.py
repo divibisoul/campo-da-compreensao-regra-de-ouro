@@ -217,6 +217,7 @@ def _verify_evidence_bundle(
     artifact_id: str,
     capability_id: str,
     source_commit: str,
+    repository: str,
     expected_values: dict[str, Any],
 ) -> tuple[bool, str]:
     if not isinstance(refs, list) or not refs:
@@ -227,13 +228,15 @@ def _verify_evidence_bundle(
         if not isinstance(ref, dict):
             return False, f"{field}: EVIDENCE_REF_NOT_OBJECT:{index}"
         required = ("path", "sha256", "evidence_kind", "artifact_id",
-                    "capability_id", "source_commit", "captured_at")
+                    "capability_id", "repository", "source_commit", "captured_at")
         if any(not _nonempty(ref.get(key)) for key in required):
             return False, f"{field}: EVIDENCE_REF_FIELDS_MISSING:{index}"
         if ref["evidence_kind"] != evidence_kind:
             return False, f"{field}: EVIDENCE_KIND_MISMATCH:{index}"
         if ref["artifact_id"] != artifact_id or ref["capability_id"] != capability_id:
             return False, f"{field}: EVIDENCE_IDENTITY_MISMATCH:{index}"
+        if ref["repository"] != repository:
+            return False, f"{field}: EVIDENCE_REPOSITORY_MISMATCH:{index}"
         if ref["source_commit"] != source_commit:
             return False, f"{field}: EVIDENCE_SOURCE_COMMIT_MISMATCH:{index}"
         if not SHA256_RE.fullmatch(str(ref["sha256"])):
@@ -256,6 +259,7 @@ def _verify_evidence_bundle(
             "evidence_kind": evidence_kind,
             "artifact_id": artifact_id,
             "capability_id": capability_id,
+            "repository": repository,
             "source_commit": source_commit,
             "captured_at": ref["captured_at"],
             **expected_values,
@@ -278,7 +282,7 @@ def _artifact_contract(
         return False, "ARTIFACT_ID_REQUIRED", None
     if not isinstance(artifact_ref, dict):
         return False, "ARTIFACT_REF_REQUIRED", None
-    required = ("artifact_id", "path", "sha256", "git_blob_sha1", "source_commit", "kind")
+    required = ("artifact_id", "path", "sha256", "git_blob_sha1", "source_commit", "repository", "kind")
     if any(not _nonempty(artifact_ref.get(key)) for key in required):
         return False, "ARTIFACT_REF_FIELDS_MISSING", None
     if artifact_ref["artifact_id"] != artifact_id:
@@ -308,6 +312,8 @@ def _artifact_contract(
         "artifact_id": artifact_id,
         "capability_id": capability_id,
         "source_commit": artifact_ref["source_commit"],
+        "repository": artifact_ref["repository"],
+        "source_commit_verification": "NOT_CHECKED",
         "artifact_sha256": artifact_ref["sha256"],
         "artifact_git_blob_sha1": artifact_ref["git_blob_sha1"],
         "artifact_path": artifact_ref["path"],
@@ -480,6 +486,7 @@ def _verify_manifestation_evidence(
         artifact_id=artifact["artifact_id"],
         capability_id=artifact["capability_id"],
         source_commit=artifact["source_commit"],
+        repository=artifact["repository"],
         expected_values=expected,
     )
 
@@ -517,6 +524,7 @@ def _verify_test_contract(
     expected = {
         "test_run_id": tests["test_run_id"],
         "commit_sha": tests["commit_sha"],
+        "repository": artifact["repository"],
         "suite": tests["suite"],
         "status": "PASSED",
         "passed_count": tests["passed_count"],
@@ -534,6 +542,7 @@ def _verify_test_contract(
         artifact_id=artifact["artifact_id"],
         capability_id=artifact["capability_id"],
         source_commit=artifact["source_commit"],
+        repository=artifact["repository"],
         expected_values=expected,
     )
 
@@ -575,6 +584,7 @@ def _verify_runtime_contract(
         "result_sha256": runtime["result_sha256"],
         "scope": runtime["scope"],
         "observed_at": runtime["observed_at"],
+        "repository": artifact["repository"],
         "status": "OBSERVED",
     }
     verified, reason = _verify_evidence_bundle(
@@ -585,6 +595,7 @@ def _verify_runtime_contract(
         artifact_id=artifact["artifact_id"],
         capability_id=artifact["capability_id"],
         source_commit=artifact["source_commit"],
+        repository=artifact["repository"],
         expected_values=expected,
     )
     return verified, reason, runtime["scope"] if verified else None
@@ -759,6 +770,7 @@ def assess_manifestation(
         "acceptance_is_not_truth_or_execution": record.get("acceptance_is_not_truth_or_execution") is True,
         "history_integrity": "PASS",
         "history_event_count": len(record["history"]),
+        "source_commit_verification": artifact.get("source_commit_verification", "NOT_CHECKED") if artifact else "NOT_CHECKED",
         "persistence_owner": "SARA",
         "durability_state": "NOT_INTEGRATED",
     }

@@ -225,3 +225,10 @@ A fé foi acrescentada ao modelo como relação de primeira classe, sem ser conv
 - fruit_refs são referências independentes. O fruto atual permanece NOT_OBSERVED/INDETERMINATE.
 
 O núcleo relacional passa a schema_version 1.2.0 e inclui scope FAITH_RELATION. Isso não cria uma quarta divindade nem altera os seis membros dos três núcleos duais. A fé é um modo relacional que participa do campo CC–RO e pode ser associada a regras quando pertinente.
+
+
+## CC-1-30-1: estrutura preservada sem canonização
+
+A auditoria do inventário de órgãos confirmou 19 definições recebidas, mas não semanticamente revisadas, com as cinco camadas pendentes. O horizonte adiciona os 19 órgãos, três portões e oito estados de claim ao grupo CC-1-30-1; mantém T01–T14 separados de CTC-14 e seis classes sem nome como slots BLOCKED_SOURCE.
+
+A referência declarada data/manifestations.v6.json (SHA 0675e2190b39096b55ff97fc115ccaaca299bad1) não foi encontrada. O engine marca source_provenance_state=MISSING e cria uma rota de recuperação; não infere a fonte nem promove as definições a canônicas. A expansão estrutural adiciona 39 alvos; a rota de recuperação pode elevar a fila a 404 alvos, todos ainda não executados.

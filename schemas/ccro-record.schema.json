@@ -1,0 +1,264 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/main/schemas/ccro-record.schema.json",
+  "title": "CC–RO Ontological Record v2",
+  "description": "Aditive record contract for the internal 1≡2≡3≡6 model. The equation is symbolic simultaneity, not arithmetic equality or a scientific claim.",
+  "type": "object",
+  "required": [
+    "record_id",
+    "schema_version",
+    "epistemic_scope",
+    "ontological_matrix"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "schema_version": {
+      "const": "2.0.0"
+    },
+    "epistemic_scope": {
+      "const": "INTERNAL_CCRO_MODEL"
+    },
+    "ontological_matrix": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "equation",
+        "simultaneous",
+        "epistemic_status",
+        "aspects",
+        "field_topology",
+        "law_rule_topology",
+        "fruit_policy"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "2.0.0"
+        },
+        "equation": {
+          "const": "1≡2≡3≡6"
+        },
+        "equation_semantics": {
+          "const": "SYMBOLIC_SIMULTANEITY_NOT_ARITHMETIC_EQUALITY"
+        },
+        "simultaneous": {
+          "const": true
+        },
+        "epistemic_status": {
+          "enum": [
+            "USER_MODEL_PREMISE",
+            "MODEL_INTERPRETATION"
+          ]
+        },
+        "tradition_scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "aspects": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "$ref": "#/$defs/aspect"
+          },
+          "contains": {
+            "properties": {
+              "identity": {
+                "const": "BRAHMA"
+              }
+            },
+            "required": [
+              "identity"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "field_topology": {
+          "type": "object",
+          "required": [
+            "origin",
+            "field_is_external_container",
+            "field_is_relational_extension",
+            "member_aspects",
+            "origin_relation_refs"
+          ],
+          "properties": {
+            "origin": {
+              "const": "RELATIONAL_EXTENSION_OF_SIX_ASPECTS"
+            },
+            "field_is_external_container": {
+              "const": false
+            },
+            "field_is_relational_extension": {
+              "const": true
+            },
+            "member_aspects": {
+              "type": "array",
+              "minItems": 6,
+              "maxItems": 6,
+              "uniqueItems": true,
+              "items": {
+                "type": "string"
+              }
+            },
+            "origin_relation_refs": {
+              "type": "array",
+              "minItems": 3,
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "additionalProperties": true
+        },
+        "law_rule_topology": {
+          "type": "object",
+          "required": [
+            "law_categories",
+            "law_role",
+            "situated_rule_role",
+            "rule_is_external_imposition"
+          ],
+          "properties": {
+            "law_categories": {
+              "type": "array",
+              "minItems": 5,
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "RELATIONAL_REGULARITY",
+                  "NATURAL_PHYSICAL",
+                  "LOGICAL_MATHEMATICAL",
+                  "SYSTEMIC",
+                  "JURIDICAL_NORMATIVE"
+                ]
+              }
+            },
+            "law_role": {
+              "type": "string",
+              "minLength": 1
+            },
+            "situated_rule_role": {
+              "type": "string",
+              "minLength": 1
+            },
+            "rule_is_external_imposition": {
+              "const": false
+            }
+          },
+          "additionalProperties": true
+        },
+        "fruit_policy": {
+          "type": "object",
+          "required": [
+            "fruit_is_distinct_from_rule_and_relation",
+            "reuse_existing_contracts",
+            "default_status",
+            "default_classification"
+          ],
+          "properties": {
+            "fruit_is_distinct_from_rule_and_relation": {
+              "const": true
+            },
+            "reuse_existing_contracts": {
+              "const": [
+                "fusion",
+                "horizon_update"
+              ]
+            },
+            "default_status": {
+              "const": "NOT_OBSERVED"
+            },
+            "default_classification": {
+              "const": "INDETERMINATE"
+            }
+          },
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "$defs": {
+    "aspect": {
+      "type": "object",
+      "required": [
+        "identity",
+        "nucleus_ref",
+        "role",
+        "essence",
+        "self_relation",
+        "light",
+        "shadow",
+        "engineering_path",
+        "audit_question",
+        "relation_ref",
+        "epistemic_status"
+      ],
+      "properties": {
+        "identity": {
+          "enum": [
+            "BRAHMA",
+            "SARASWATI",
+            "VISHNU",
+            "LAKSHMI",
+            "SHIVA",
+            "SHAKTI"
+          ]
+        },
+        "nucleus_ref": {
+          "enum": [
+            "BRAHMA_SARASWATI",
+            "VISHNU_LAKSHMI",
+            "SHIVA_SHAKTI"
+          ]
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1
+        },
+        "essence": {
+          "type": "string",
+          "minLength": 1
+        },
+        "self_relation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "light": {
+          "type": "string",
+          "minLength": 1
+        },
+        "shadow": {
+          "type": "string",
+          "minLength": 1
+        },
+        "engineering_path": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_.]*$"
+        },
+        "audit_question": {
+          "type": "string",
+          "minLength": 1
+        },
+        "relation_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "epistemic_status": {
+          "enum": [
+            "USER_MODEL_PREMISE",
+            "MODEL_INTERPRETATION",
+            "TRADITION_SOURCE_SUPPORTED",
+            "HYPOTHESIS",
+            "INDETERMINATE"
+          ]
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

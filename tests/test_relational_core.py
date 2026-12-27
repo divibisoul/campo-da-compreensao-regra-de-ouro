@@ -47,9 +47,60 @@ def valid_domain_registry():
     }
 
 
+def valid_ontological_matrix():
+    aspects = [
+        ("BRAHMA", "BRAHMA_SARASWATI", "REL-BS"),
+        ("SARASWATI", "BRAHMA_SARASWATI", "REL-BS"),
+        ("VISHNU", "VISHNU_LAKSHMI", "REL-VL"),
+        ("LAKSHMI", "VISHNU_LAKSHMI", "REL-VL"),
+        ("SHIVA", "SHIVA_SHAKTI", "REL-SS"),
+        ("SHAKTI", "SHIVA_SHAKTI", "REL-SS"),
+    ]
+    return {
+        "schema_version": "2.0.0",
+        "equation": "1≡2≡3≡6",
+        "equation_semantics": "SYMBOLIC_SIMULTANEITY_NOT_ARITHMETIC_EQUALITY",
+        "simultaneous": True,
+        "epistemic_status": "USER_MODEL_PREMISE",
+        "aspects": [
+            {"identity": identity, "nucleus_ref": nucleus, "role": "role",
+             "essence": "essence", "self_relation": "self relation", "light": "light",
+             "shadow": "shadow", "engineering_path": "aspect.path",
+             "audit_question": "audit?", "relation_ref": relation,
+             "epistemic_status": "MODEL_INTERPRETATION"}
+            for identity, nucleus, relation in aspects
+        ],
+        "field_topology": {
+            "origin": "RELATIONAL_EXTENSION_OF_SIX_ASPECTS",
+            "field_is_external_container": False,
+            "field_is_relational_extension": True,
+            "member_aspects": [item[0] for item in aspects],
+            "origin_relation_refs": ["REL-BS", "REL-VL", "REL-SS", "REL-BSVL", "REL-VLSS", "REL-SSBS"],
+            "governance_center_ref": "CC_RO_GOVERNANCE",
+            "governance_center_is_fourth_divine_nucleus": False
+        },
+        "law_rule_topology": {
+            "law_categories": ["RELATIONAL_REGULARITY", "NATURAL_PHYSICAL", "LOGICAL_MATHEMATICAL", "SYSTEMIC", "JURIDICAL_NORMATIVE"],
+            "law_role": "Typed regularity or limit.",
+            "situated_rule_role": "Contextual expression.",
+            "rule_is_external_imposition": False,
+            "law_aspect_ref": "SHIVA",
+            "situated_execution_aspect_ref": "SHAKTI"
+        },
+        "fruit_policy": {
+            "fruit_is_distinct_from_rule_and_relation": True,
+            "reuse_existing_contracts": ["fusion", "horizon_update"],
+            "no_parallel_fruit_ledger": True,
+            "default_status": "NOT_OBSERVED",
+            "default_classification": "INDETERMINATE"
+        }
+    }
+
+
 def valid_model():
     return {
         "schema_version": "1.3.0",
+        "ontological_matrix": valid_ontological_matrix(),
         "domain_registry": valid_domain_registry(),
         "epistemic_scope": "INTERNAL_CCRO_MODEL",
         "source_refs": [
@@ -168,6 +219,32 @@ def valid_rule():
 
 
 class RelationalCoreTests(unittest.TestCase):
+    def test_six_aspect_ontological_matrix_is_valid_and_simultaneous(self):
+        result = validate_core_model(valid_model())
+        self.assertTrue(result["valid"], result["findings"])
+        self.assertEqual(len(valid_model()["ontological_matrix"]["aspects"]), 6)
+
+    def test_ontological_matrix_rejects_external_field_container_inversion(self):
+        model = valid_model()
+        model["ontological_matrix"]["field_topology"]["field_is_external_container"] = True
+        result = validate_core_model(model)
+        self.assertIn("ONTOLOGICAL_FIELD_CONTAINER_INVERSION",
+                      {item["code"] for item in result["findings"]})
+
+    def test_ontological_matrix_preserves_five_distinct_law_categories(self):
+        model = valid_model()
+        model["ontological_matrix"]["law_rule_topology"]["law_categories"] = ["SYSTEMIC"]
+        result = validate_core_model(model)
+        self.assertIn("ONTOLOGICAL_LAW_CATEGORIES_COLLAPSED",
+                      {item["code"] for item in result["findings"]})
+
+    def test_ontological_matrix_rejects_duplicate_identity(self):
+        model = valid_model()
+        model["ontological_matrix"]["aspects"][1]["identity"] = "BRAHMA"
+        result = validate_core_model(model)
+        self.assertIn("ONTOLOGICAL_ASPECT_IDENTITY_DUPLICATED",
+                      {item["code"] for item in result["findings"]})
+
     def test_valid_three_dual_nuclei_and_cross_relations(self):
         result = validate_core_model(valid_model())
         self.assertTrue(result["valid"], result["findings"])

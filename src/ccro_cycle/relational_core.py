@@ -251,6 +251,116 @@ def validate_domain_registry(registry: dict[str, Any], model: dict[str, Any] | N
     }
 
 
+def validate_ontological_matrix(matrix: Any, model: dict[str, Any] | None = None) -> dict[str, Any]:
+    """Validate the additive 1≡2≡3≡6 matrix without asserting metaphysical truth."""
+    findings: list[dict[str, str]] = []
+    if not isinstance(matrix, dict):
+        return {"valid": False, "aspect_count": 0, "findings": [
+            _finding("ONTOLOGICAL_MATRIX_REQUIRED", "ontological_matrix",
+                     "The internal six-aspect matrix must be explicit.")
+        ]}
+    if matrix.get("schema_version") != "2.0.0":
+        findings.append(_finding("ONTOLOGICAL_MATRIX_SCHEMA_UNSUPPORTED",
+                                 "ontological_matrix.schema_version", "Expected matrix schema 2.0.0."))
+    if matrix.get("equation") != "1≡2≡3≡6" or matrix.get("equation_semantics") != "SYMBOLIC_SIMULTANEITY_NOT_ARITHMETIC_EQUALITY":
+        findings.append(_finding("ONTOLOGICAL_EQUATION_SEMANTICS_INVALID",
+                                 "ontological_matrix.equation", "The equation is symbolic simultaneity, not arithmetic equality."))
+    if matrix.get("simultaneous") is not True:
+        findings.append(_finding("ONTOLOGICAL_MATRIX_NOT_SIMULTANEOUS",
+                                 "ontological_matrix.simultaneous", "The six aspects and three pairs are simultaneous in this model."))
+    if matrix.get("epistemic_status") not in {"USER_MODEL_PREMISE", "MODEL_INTERPRETATION"}:
+        findings.append(_finding("ONTOLOGICAL_MATRIX_EPISTEMIC_STATUS_INVALID",
+                                 "ontological_matrix.epistemic_status", "Keep the metaphysical mapping explicitly scoped as an internal premise or interpretation."))
+
+    expected_aspects = {
+        "BRAHMA": "BRAHMA_SARASWATI",
+        "SARASWATI": "BRAHMA_SARASWATI",
+        "VISHNU": "VISHNU_LAKSHMI",
+        "LAKSHMI": "VISHNU_LAKSHMI",
+        "SHIVA": "SHIVA_SHAKTI",
+        "SHAKTI": "SHIVA_SHAKTI",
+    }
+    aspects = matrix.get("aspects")
+    if not isinstance(aspects, list):
+        aspects = []
+        findings.append(_finding("ONTOLOGICAL_ASPECTS_NOT_LIST", "ontological_matrix.aspects",
+                                 "Exactly six individual aspect records are required."))
+    seen: set[str] = set()
+    relation_ids = {
+        item.get("id") for item in (model or {}).get("relations", [])
+        if isinstance(item, dict) and isinstance(item.get("id"), str)
+    }
+    for index, aspect in enumerate(aspects):
+        path = f"ontological_matrix.aspects[{index}]"
+        if not isinstance(aspect, dict):
+            findings.append(_finding("ONTOLOGICAL_ASPECT_NOT_OBJECT", path, "Aspect must be an object."))
+            continue
+        identity = aspect.get("identity")
+        if not isinstance(identity, str) or identity not in expected_aspects:
+            findings.append(_finding("ONTOLOGICAL_ASPECT_IDENTITY_INVALID", f"{path}.identity", "Unknown individual identity."))
+            continue
+        if identity in seen:
+            findings.append(_finding("ONTOLOGICAL_ASPECT_IDENTITY_DUPLICATED", f"{path}.identity", "Each of the six identities must occur exactly once."))
+        seen.add(identity)
+        if aspect.get("nucleus_ref") != expected_aspects[identity]:
+            findings.append(_finding("ONTOLOGICAL_ASPECT_NUCLEUS_MISMATCH", f"{path}.nucleus_ref", "Aspect must remain attached to its original dual nucleus."))
+        for field in ("role", "essence", "self_relation", "light", "shadow", "engineering_path", "audit_question", "relation_ref"):
+            value = aspect.get(field)
+            if not isinstance(value, str) or not value.strip():
+                findings.append(_finding("ONTOLOGICAL_ASPECT_FIELD_REQUIRED", f"{path}.{field}", f"{field} must be explicit."))
+        if aspect.get("relation_ref") not in relation_ids:
+            findings.append(_finding("ONTOLOGICAL_ASPECT_RELATION_UNRESOLVED", f"{path}.relation_ref", "Aspect must resolve to its existing pair relation."))
+        if aspect.get("epistemic_status") not in ALLOWED_DOMAIN_EPISTEMIC_STATES:
+            findings.append(_finding("ONTOLOGICAL_ASPECT_EPISTEMIC_STATUS_INVALID", f"{path}.epistemic_status", "Aspect epistemic status must be explicit and allowlisted."))
+    if seen != set(expected_aspects):
+        findings.append(_finding("SIX_ONTOLOGICAL_ASPECTS_REQUIRED", "ontological_matrix.aspects",
+                                 "All six identities must be represented exactly once."))
+
+    field = matrix.get("field_topology")
+    if not isinstance(field, dict):
+        findings.append(_finding("ONTOLOGICAL_FIELD_TOPOLOGY_REQUIRED", "ontological_matrix.field_topology", "Field containment topology is required."))
+    else:
+        if field.get("origin") != "RELATIONAL_EXTENSION_OF_SIX_ASPECTS" or field.get("field_is_relational_extension") is not True:
+            findings.append(_finding("ONTOLOGICAL_FIELD_ORIGIN_INVALID", "ontological_matrix.field_topology.origin", "Field must be modeled as a relational extension of the six aspects."))
+        if field.get("field_is_external_container") is not False:
+            findings.append(_finding("ONTOLOGICAL_FIELD_CONTAINER_INVERSION", "ontological_matrix.field_topology.field_is_external_container", "The field must not be modeled as an external container for the six aspects."))
+        members = field.get("member_aspects")
+        if not isinstance(members, list) or set(members) != set(expected_aspects) or len(members) != 6:
+            findings.append(_finding("ONTOLOGICAL_FIELD_MEMBERS_INVALID", "ontological_matrix.field_topology.member_aspects", "Field membership must preserve all six distinct aspects."))
+        refs = field.get("origin_relation_refs")
+        if not isinstance(refs, list) or len(refs) < 6 or any(value not in relation_ids for value in refs):
+            findings.append(_finding("ONTOLOGICAL_FIELD_RELATIONS_INVALID", "ontological_matrix.field_topology.origin_relation_refs", "Field origin must resolve to the three internal and three cross-nucleus relations."))
+        if field.get("governance_center_is_fourth_divine_nucleus") is not False:
+            findings.append(_finding("ONTOLOGICAL_GOVERNANCE_CENTER_INVERSION", "ontological_matrix.field_topology.governance_center_is_fourth_divine_nucleus", "CC–RO governance remains an operational center, not a fourth divine nucleus."))
+
+    topology = matrix.get("law_rule_topology")
+    if not isinstance(topology, dict):
+        findings.append(_finding("ONTOLOGICAL_LAW_RULE_TOPOLOGY_REQUIRED", "ontological_matrix.law_rule_topology", "Law and situated-rule topology is required."))
+    else:
+        categories = topology.get("law_categories")
+        if not isinstance(categories, list) or set(categories) != ALLOWED_LAW_KINDS or len(categories) != len(ALLOWED_LAW_KINDS):
+            findings.append(_finding("ONTOLOGICAL_LAW_CATEGORIES_COLLAPSED", "ontological_matrix.law_rule_topology.law_categories", "All five law categories must remain distinct and present."))
+        for field_name in ("law_role", "situated_rule_role"):
+            if not isinstance(topology.get(field_name), str) or not topology[field_name].strip():
+                findings.append(_finding("ONTOLOGICAL_LAW_RULE_FIELD_REQUIRED", f"ontological_matrix.law_rule_topology.{field_name}", f"{field_name} must be explicit."))
+        if topology.get("rule_is_external_imposition") is not False:
+            findings.append(_finding("ONTOLOGICAL_RULE_ORIGIN_INVALID", "ontological_matrix.law_rule_topology.rule_is_external_imposition", "Situated rule must be represented as contextual expression, not external imposition."))
+        if topology.get("law_aspect_ref") != "SHIVA" or topology.get("situated_execution_aspect_ref") != "SHAKTI":
+            findings.append(_finding("ONTOLOGICAL_LAW_RULE_ASPECT_MAPPING_INVALID", "ontological_matrix.law_rule_topology", "The model's law/limit and situated-execution mapping must remain explicit."))
+
+    fruit = matrix.get("fruit_policy")
+    if not isinstance(fruit, dict):
+        findings.append(_finding("ONTOLOGICAL_FRUIT_POLICY_REQUIRED", "ontological_matrix.fruit_policy", "Fruit policy is required."))
+    else:
+        if fruit.get("fruit_is_distinct_from_rule_and_relation") is not True or fruit.get("no_parallel_fruit_ledger") is not True:
+            findings.append(_finding("ONTOLOGICAL_FRUIT_SEPARATION_INVALID", "ontological_matrix.fruit_policy", "Fruit must remain separate and reuse existing result/feedback contracts."))
+        if fruit.get("reuse_existing_contracts") != ["fusion", "horizon_update"]:
+            findings.append(_finding("ONTOLOGICAL_FRUIT_CONTRACT_REUSE_INVALID", "ontological_matrix.fruit_policy.reuse_existing_contracts", "Reuse fusion and horizon_update; do not create a parallel fruit ledger."))
+        if fruit.get("default_status") != "NOT_OBSERVED" or fruit.get("default_classification") != "INDETERMINATE":
+            findings.append(_finding("ONTOLOGICAL_FRUIT_DEFAULT_STATE_INVALID", "ontological_matrix.fruit_policy", "Presence of a fruit reference does not assert an observed fruit."))
+    return {"valid": not findings, "aspect_count": len(seen), "findings": findings}
+
+
 def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
     """Validate divine dual nuclei and the operational CC–RO center contract."""
     findings: list[dict[str, str]] = []
@@ -268,6 +378,9 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
     if model.get("epistemic_scope") != "INTERNAL_CCRO_MODEL":
         findings.append(_finding("EPISTEMIC_SCOPE_REQUIRED", "epistemic_scope",
                                  "Metaphysical correspondence must be identified as an internal model premise."))
+
+    matrix_result = validate_ontological_matrix(model.get("ontological_matrix"), model)
+    findings.extend(matrix_result["findings"])
 
     nuclei = model.get("nuclei")
     if not isinstance(nuclei, list):

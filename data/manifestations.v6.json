@@ -5582,7 +5582,35 @@
     "relation_semantics": "FUNCTIONAL_AFFINITY_EDGES_ARE_PROPOSED; NO_RUNTIME_DEPENDENCY_CLAIM",
     "non_destructive": true,
     "provenance_preserved": true,
-    "execution_claims": "NONE"
+    "execution_claims": "NONE",
+    "relational_360_contract_ref": "data/relational-core.v1.json#domain_registry.generation_contract.relational_fruit_model",
+    "relational_360_semantics": {
+      "status": "CONCEPTUAL_CONTRACT_ADDED_RUNTIME_NOT_DEMONSTRATED",
+      "dual_nuclei": [
+        "BRAHMA_SARASWATI",
+        "VISHNU_LAKSHMI",
+        "SHIVA_SHAKTI"
+      ],
+      "identity_count": 6,
+      "internal_relations": 3,
+      "cross_nucleus_relations": 3,
+      "tri_nucleus_relations": 1,
+      "dimensions": [
+        "SPIRIT",
+        "MIND",
+        "BODY"
+      ],
+      "all_three_nuclei_participate_in_each_dimension": true,
+      "relation_is_distinct_from_participants": true,
+      "fruit_is_distinct_from_relation": true,
+      "depth_fruit_ref": "FRUIT-REF-VL-001",
+      "depth_claim_status": "HYPOTHESIS",
+      "depth_manifestation_status": "NOT_OBSERVED",
+      "derived_rule_candidates": 3,
+      "derived_rule_status": "PROPOSED_NOT_CANONIZED",
+      "provenance": "docs/CCRO-360-TRIADIC-RELATIONAL-FRUITS-2026-12-27.md",
+      "no_runtime_or_cycle_claim": true
+    }
   },
   "organ_functional_reconstruction_summary": {
     "organs_total": 19,
@@ -5594,6 +5622,13 @@
     "transformation_class_affinities_assigned": 19,
     "runtime_implemented": 0,
     "cycles_executed": 0,
-    "runtime_validated": 0
+    "runtime_validated": 0,
+    "relational_nuclei": 3,
+    "relational_identities": 6,
+    "internal_nucleus_relations": 3,
+    "cross_nucleus_relations": 3,
+    "tri_nucleus_relations": 1,
+    "dimensional_coverage": 3,
+    "derived_rule_candidates": 3
   }
 }

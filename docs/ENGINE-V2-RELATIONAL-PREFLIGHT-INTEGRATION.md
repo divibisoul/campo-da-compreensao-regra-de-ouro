@@ -45,3 +45,10 @@ Os testes foram adicionados, mas esta branch ainda não tem execução de CI reg
 ## Faith relation
 
 The shared relational model now validates a first-class FAITH_RELATION with separate faith_ref, relation_ref, subject_ref, object_ref, orientation, epistemic_status, epistemic_boundary and fruit_refs. FAITH_AS_REGRA_DE_OURO is preserved as a user-model premise, not an empirical hypothesis or automatic proof. Its fruit remains NOT_OBSERVED/INDETERMINATE.
+
+
+## Autoauditoria de código e suíte
+
+O preflight passou a verificar 13 sourceRefs do próprio repositório: modelo/documentação fundadores, engine_v2, horizon, relational_core, manifestation e suítes de testes. Os caminhos permitidos incluem data/, docs/, src/ e tests/, com traversal e escape por symlink bloqueados. O teste do engine exige source_ref_count=13.
+
+A autoauditoria é executada antes da escrita de runtime e da criação da fila. Ela prova que os arquivos atuais correspondem aos blobs declarados; não prova execução semântica de cada alvo nem autenticidade remota do source_commit.

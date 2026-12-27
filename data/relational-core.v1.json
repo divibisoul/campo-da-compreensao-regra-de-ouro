@@ -34,7 +34,7 @@
     },
     {
       "path": "src/ccro_cycle/relational_core.py",
-      "git_blob_sha1": "3b9a3f35f28adf1b61f7457a36aa06fdadb0e002",
+      "git_blob_sha1": "d4217fdc3acd41dea4c772df46f8e6012318c264",
       "role": "Dual-triune model and rule contract validator; self-audit source."
     },
     {
@@ -44,12 +44,12 @@
     },
     {
       "path": "tests/test_engine_v2.py",
-      "git_blob_sha1": "6954db3b89be5f647581c18a8e6d58c04538a9fc",
+      "git_blob_sha1": "2eea3cc2d2519cb1189f3282f0e161d2ed120e62",
       "role": "Engine preflight and no-side-effect tests."
     },
     {
       "path": "tests/test_relational_core.py",
-      "git_blob_sha1": "754885a3799d72f88dff52a34fcfbed529367e63",
+      "git_blob_sha1": "bc989c6d1d13ec4e516b67a0d118d749fa30096d",
       "role": "Dual-triune and faith relation validator tests."
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "path": "tests/test_horizon_semantic_cycles.py",
-      "git_blob_sha1": "6fcfb8ba88fb799693a3cea62f68ba5c2a841117",
+      "git_blob_sha1": "b191c586241311c6690542710c7288fb521e078a",
       "role": "Recursive self-application and semantic cycle tests."
     },
     {
@@ -69,7 +69,7 @@
     },
     {
       "path": "docs/MANIFESTATION-EVIDENCE-GATE.md",
-      "git_blob_sha1": "ec8ccce87e89f83bf51cca5e8b99702a3c18c27c",
+      "git_blob_sha1": "46d020f4673a51fec4e1d8013f5e1a0fb080d0e5",
       "role": "Manifestation state and evidence boundary specification."
     },
     {
@@ -81,6 +81,11 @@
       "path": "data/ccro-rule-family-inventory.v1.json",
       "git_blob_sha1": "39b9fcd12fd6b292964d4f418d1ebed40b347b73",
       "role": "Global horizon inventory source."
+    },
+    {
+      "path": "docs/CCRO-DOMAIN-REGISTRY-v1.0.md",
+      "git_blob_sha1": "0da2ab05399663499fa3299ad42cb1f9cf32093a",
+      "role": "Domain registry and recursive self-audit specification."
     }
   ],
   "nuclei": [

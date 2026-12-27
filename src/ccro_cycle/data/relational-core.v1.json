@@ -29,12 +29,12 @@
     },
     {
       "path": "src/ccro_cycle/horizon.py",
-      "git_blob_sha1": "d27898689ffbf9b8d1bda23c12db9cdbd177a907",
+      "git_blob_sha1": "146ad1fe54eeed49614c4f5a7ec1bfba5e679276",
       "role": "Shared relational preflight and semantic result validator; self-audit source."
     },
     {
       "path": "src/ccro_cycle/relational_core.py",
-      "git_blob_sha1": "5c28abdaf0dc008ae5758173f5be01f5e25967af",
+      "git_blob_sha1": "f946ffc214029f85d27a6208a105ff4b5b14524f",
       "role": "Dual-triune model and rule contract validator; self-audit source."
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "path": "tests/test_horizon_semantic_cycles.py",
-      "git_blob_sha1": "b191c586241311c6690542710c7288fb521e078a",
+      "git_blob_sha1": "dd65f83b82ebceeb8f11c9c01d3937c42ca9fb21",
       "role": "Recursive self-application and semantic cycle tests."
     },
     {
@@ -99,13 +99,33 @@
     },
     {
       "path": "tests/test_generative_genealogy.py",
-      "git_blob_sha1": "9cb13c4516e38be3e7e22c505a0c90e69c714f94",
+      "git_blob_sha1": "6672452bb79a396b9f7fef7e65ecaa5ab6aea889",
       "role": "Tests for generative genealogy, recursive mechanism audits and epistemic transitions."
     },
     {
       "path": "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
       "git_blob_sha1": "95cc6b9e56821bfded2a5d7d69ca74b57e547014",
       "role": "19-organ semantic audit, operational questions, candidate relational affinities and evidence boundaries"
+    },
+    {
+      "path": "docs/CCRO-FOUNDATION-GENEALOGY-2026-12-27.md",
+      "git_blob_sha1": "07c223f9ff722ea187e10e8834c700348b1bdeec",
+      "role": "recursive foundation genealogy and explicit blockers"
+    },
+    {
+      "path": "schemas/ccro-foundation-genealogy.v1.schema.json",
+      "git_blob_sha1": "63a1069543fae7ab5d753defa08a0b4dd9f7d46b",
+      "role": "recursive foundation genealogy JSON Schema"
+    },
+    {
+      "path": "src/ccro_cycle/__init__.py",
+      "git_blob_sha1": "0672bb8c3efa3bd2728f7d3a5879426437b47041",
+      "role": "public package resource loader"
+    },
+    {
+      "path": "tests/test_packaged_model.py",
+      "git_blob_sha1": "c9037a239ec22549ab6feb65eab9a8aead8800e2",
+      "role": "packaged model parity and validation tests"
     }
   ],
   "nuclei": [

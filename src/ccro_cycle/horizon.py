@@ -57,6 +57,14 @@ def _load_relational_core_preflight(model_path: Path | None = None) -> dict[str,
             expected_blob = source_ref.get("git_blob_sha1")
             if not isinstance(relative_path, str) or not relative_path:
                 continue
+            relative_parts = Path(relative_path).parts
+            if Path(relative_path).is_absolute() or ".." in relative_parts or not relative_parts or relative_parts[0] not in {"data", "docs"}:
+                source_findings.append({
+                    "code": "RELATIONAL_CORE_SOURCE_PATH_UNSAFE",
+                    "path": f"source_refs[{index}].path",
+                    "message": "Source references must stay within data/ or docs/ and cannot traverse directories.",
+                })
+                continue
             source_path = (repository_root / relative_path).resolve()
             if repository_root.resolve() not in source_path.parents:
                 source_findings.append({

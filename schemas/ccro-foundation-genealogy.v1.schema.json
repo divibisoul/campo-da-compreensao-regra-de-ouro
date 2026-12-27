@@ -1,0 +1,282 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://divibisoul.github.io/campo-da-compreensao-regra-de-ouro/schemas/ccro-foundation-genealogy.v1.schema.json",
+  "title": "CC–RO Recursive Foundation Genealogy Registry v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "registry_id",
+    "coverage_state",
+    "required_layers",
+    "unresolved_root_slots",
+    "records",
+    "cross_foundation_relations",
+    "containment_cycle_policy"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "registry_id": {
+      "const": "CCRO-FOUNDATION-GENEALOGY-001"
+    },
+    "coverage_state": {
+      "const": "PARTIAL_WITH_EXPLICIT_BLOCKERS"
+    },
+    "required_layers": {
+      "const": [
+        "foundations",
+        "principles",
+        "laws",
+        "situated_rules"
+      ]
+    },
+    "unresolved_root_slots": {
+      "type": "array",
+      "minItems": 13,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^CORE-[0-9]{2}$"
+      }
+    },
+    "records": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/foundationRecord"
+      }
+    },
+    "cross_foundation_relations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/crossRelation"
+      }
+    },
+    "containment_cycle_policy": {
+      "const": "FOUNDATION_CONTAINMENT_MUST_BE_ACYCLIC; RELATIONAL_EDGES_MAY_BE_RECURSIVE"
+    }
+  },
+  "$defs": {
+    "layer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "refs",
+        "coverage_state",
+        "unresolved_slots"
+      ],
+      "properties": {
+        "refs": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "coverage_state": {
+          "enum": [
+            "COMPLETE",
+            "REGISTERED_PARTIAL",
+            "BLOCKED_SOURCE",
+            "NOT_ASSESSED"
+          ]
+        },
+        "unresolved_slots": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "foundationRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "foundation_ref",
+        "internal_genealogy",
+        "relation_refs",
+        "relational_topology",
+        "provenance"
+      ],
+      "properties": {
+        "foundation_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "internal_genealogy": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "foundations",
+            "principles",
+            "laws",
+            "situated_rules"
+          ],
+          "properties": {
+            "foundations": {
+              "$ref": "#/$defs/layer"
+            },
+            "principles": {
+              "$ref": "#/$defs/layer"
+            },
+            "laws": {
+              "$ref": "#/$defs/layer"
+            },
+            "situated_rules": {
+              "$ref": "#/$defs/layer"
+            }
+          }
+        },
+        "relation_refs": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "relational_topology": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "nucleus_refs",
+            "dual_pair_refs",
+            "aspect_refs",
+            "simultaneous",
+            "preserve_pair_identity",
+            "preserve_all_six_identities",
+            "triune_participation"
+          ],
+          "properties": {
+            "nucleus_refs": {
+              "type": "array",
+              "minItems": 3,
+              "maxItems": 3,
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "BRAHMA_SARASWATI",
+                  "VISHNU_LAKSHMI",
+                  "SHIVA_SHAKTI"
+                ]
+              }
+            },
+            "dual_pair_refs": {
+              "type": "array",
+              "minItems": 3,
+              "maxItems": 3,
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "BRAHMA_SARASWATI",
+                  "VISHNU_LAKSHMI",
+                  "SHIVA_SHAKTI"
+                ]
+              }
+            },
+            "aspect_refs": {
+              "type": "array",
+              "minItems": 6,
+              "maxItems": 6,
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "BRAHMA",
+                  "SARASWATI",
+                  "VISHNU",
+                  "LAKSHMI",
+                  "SHIVA",
+                  "SHAKTI"
+                ]
+              }
+            },
+            "simultaneous": {
+              "const": true
+            },
+            "preserve_pair_identity": {
+              "const": true
+            },
+            "preserve_all_six_identities": {
+              "const": true
+            },
+            "triune_participation": {
+              "const": true
+            }
+          }
+        },
+        "provenance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "source_record_refs",
+            "epistemic_status"
+          ],
+          "properties": {
+            "source_record_refs": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string"
+              }
+            },
+            "epistemic_status": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    },
+    "crossRelation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "from_ref",
+        "to_ref",
+        "relation_kind",
+        "reciprocal",
+        "status",
+        "epistemic_status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "from_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "to_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "relation_kind": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reciprocal": {
+          "const": true
+        },
+        "status": {
+          "enum": [
+            "PROPOSED_NOT_VALIDATED",
+            "OBSERVED",
+            "VALIDATED",
+            "BLOCKED"
+          ]
+        },
+        "epistemic_status": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

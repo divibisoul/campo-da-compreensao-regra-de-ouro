@@ -684,6 +684,7 @@ def _validate_relational_fruit_model(contract: Any, relation_by_id: dict[str, di
         nucleus_ref = item.get("nucleus_ref")
         expected = expected_internal.get(nucleus_ref)
         relation = relation_by_id.get(item.get("relation_ref")) if isinstance(item.get("relation_ref"), str) else None
+        relation_participants = relation.get("participants", []) if isinstance(relation, dict) and isinstance(relation.get("participants"), list) else []
         if expected is None or nucleus_ref in seen_internal:
             findings.append(_finding("INTERNAL_NUCLEUS_REF_INVALID", f"{item_path}.nucleus_ref",
                                      "Each of the three dual nuclei must appear exactly once."))
@@ -695,7 +696,7 @@ def _validate_relational_fruit_model(contract: Any, relation_by_id: dict[str, di
             or item.get("fruit_ref") != expected_fruit
             or not isinstance(relation, dict)
             or relation.get("scope") != "PAIR_INTERNAL"
-            or set(relation.get("participants", [])) != expected_nuclei[nucleus_ref]
+            or set(relation_participants) != expected_nuclei[nucleus_ref]
             or relation.get("fruit_ref") != expected_fruit
             or item.get("fruit_status") not in {"HYPOTHESIS", "NOT_OBSERVED", "OBSERVED", "VALIDATED"}
             or not isinstance(item.get("predominant_fruit"), str) or not item["predominant_fruit"].strip()
@@ -744,13 +745,14 @@ def _validate_relational_fruit_model(contract: Any, relation_by_id: dict[str, di
         key = frozenset(refs) if isinstance(refs, list) and all(isinstance(value, str) for value in refs) else frozenset()
         expected = expected_cross.get(key)
         relation = relation_by_id.get(item.get("relation_ref")) if isinstance(item.get("relation_ref"), str) else None
+        relation_participants = relation.get("participants", []) if isinstance(relation, dict) and isinstance(relation.get("participants"), list) else []
         expected_participants = set().union(*(expected_nuclei[value] for value in key)) if expected else set()
         if (
             expected is None or key in seen_cross or not isinstance(refs, list) or len(refs) != 2
             or item.get("relation_ref") != expected[0] or item.get("fruit_ref") != expected[1]
             or not isinstance(relation, dict) or relation.get("scope") != "CROSS_NUCLEUS"
-            or set(relation.get("participants", [])) != expected_participants
-            or len(relation.get("participants", [])) != 4
+            or set(relation_participants) != expected_participants
+            or len(relation_participants) != 4
             or relation.get("fruit_ref") != expected[1]
             or item.get("simultaneous") is not True
             or item.get("fruit_status") not in {"HYPOTHESIS", "NOT_OBSERVED", "OBSERVED", "VALIDATED"}
@@ -766,6 +768,7 @@ def _validate_relational_fruit_model(contract: Any, relation_by_id: dict[str, di
 
     triad = contract.get("tri_nucleus_fruit")
     triad_relation = relation_by_id.get(triad.get("relation_ref")) if isinstance(triad, dict) and isinstance(triad.get("relation_ref"), str) else None
+    triad_participants = triad_relation.get("participants", []) if isinstance(triad_relation, dict) and isinstance(triad_relation.get("participants"), list) else []
     all_identities = set().union(*expected_nuclei.values())
     if (
         not isinstance(triad, dict)
@@ -773,8 +776,8 @@ def _validate_relational_fruit_model(contract: Any, relation_by_id: dict[str, di
         or triad.get("fruit_ref") != "FRUIT-REF-TRIMURTI-001"
         or not isinstance(triad_relation, dict)
         or triad_relation.get("scope") != "TRI_NUCLEUS"
-        or set(triad_relation.get("participants", [])) != all_identities
-        or len(triad_relation.get("participants", [])) != 6
+        or set(triad_participants) != all_identities
+        or len(triad_participants) != 6
         or triad_relation.get("fruit_ref") != "FRUIT-REF-TRIMURTI-001"
         or triad.get("fruit_status") not in {"HYPOTHESIS", "NOT_OBSERVED", "OBSERVED", "VALIDATED"}
         or not isinstance(triad.get("predominant_fruit"), str) or not triad["predominant_fruit"].strip()
@@ -1197,7 +1200,8 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
         findings.append(_finding("IDENTITY_WITHOUT_RELATION", "relations",
                                  f"Identities absent from relation records: {sorted(missing_identity_links)}."))
 
-    generation_contract = (model.get("domain_registry") or {}).get("generation_contract", {})
+    domain_registry = model.get("domain_registry")
+    generation_contract = domain_registry.get("generation_contract", {}) if isinstance(domain_registry, dict) else {}
     relational_fruit_result = _validate_relational_fruit_model(
         generation_contract.get("relational_fruit_model") if isinstance(generation_contract, dict) else None,
         relation_by_id,

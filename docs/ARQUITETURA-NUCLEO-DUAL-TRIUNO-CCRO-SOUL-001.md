@@ -164,6 +164,16 @@ As quatro passagens não formam uma fila cronológica nem substituem a simultane
 
 O módulo não realiza I/O, não grava memória, não autoriza chamadas externas e não substitui o motor de ciclos. É uma primeira capacidade de domínio, não a implantação total. O horizonte existente reutiliza o mesmo contrato ordenado de quatro modos por meio de RECIPROCAL_OPERATIONS; a validação de execução e evidências continua pertencendo ao horizonte, sem um executor paralelo.
 
+
+### 7.1 Preflight no horizonte semântico existente
+
+A validação do núcleo não fica apenas em uma função isolada: o horizonte semântico existente carrega o artefato declarativo data/relational-core.v1.json, valida o modelo e confere os Git blob SHA-1 das fontes referenciadas antes de aceitar qualquer conclusão de alvo. O registro do ciclo preserva o SHA-256 do próprio artefato, o resumo da validação e os findings.
+
+Se o artefato estiver ausente, malformado, estruturalmente inválido ou com fonte divergente, o ciclo global fica bloqueado: nenhum alvo é promovido a concluído. As propostas recebidas podem ser preservadas como NOT_APPLIED, sem serem apresentadas como execução.
+
+A etapa de escada reutiliza o mesmo preflight ao chamar o horizonte; não há um segundo executor. A verificação de efeitos, fusão, next_state e horizon_update permanece nos contratos existentes. Os fruit_ref desta primeira versão são referências pendentes, com status NOT_OBSERVED e classificação INDETERMINATE; não criam um ledger paralelo nem afirmam que frutos foram produzidos.
+
+
 ## 8. Estados e falhas
 
 - Contrato incompleto: `REQUIRE_REVIEW`, sem execução.

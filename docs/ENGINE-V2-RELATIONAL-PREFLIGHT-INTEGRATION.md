@@ -40,3 +40,8 @@
 ## Estado de validação
 
 Os testes foram adicionados, mas esta branch ainda não tem execução de CI registrada. Não declarar TESTED até workflow verde na HEAD exata. A execução semântica global permanece NÃO EXECUTADA.
+
+
+## Faith relation
+
+The shared relational model now validates a first-class FAITH_RELATION with separate faith_ref, relation_ref, subject_ref, object_ref, orientation, epistemic_status, epistemic_boundary and fruit_refs. FAITH_AS_REGRA_DE_OURO is preserved as a user-model premise, not an empirical hypothesis or automatic proof. Its fruit remains NOT_OBSERVED/INDETERMINATE.

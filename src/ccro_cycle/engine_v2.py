@@ -285,7 +285,31 @@ def validate_cycle_artifacts(cycle_input: dict[str, Any], config: dict[str, Any]
     return findings
 
 def cycle(item_id: str, tocha_path: Path, rules_path: Path, config_path: Path,
-          manifestations_path: Path, runtime_dir: Path, cycle_input_path: Path|None=None, evidence_dir: Path|None=None) -> dict[str, Any]:
+          manifestations_path: Path, runtime_dir: Path, cycle_input_path: Path|None=None,
+          evidence_dir: Path|None=None, relational_core_model_path: Path|None=None) -> dict[str, Any]:
+    # Lazy import avoids a module cycle: horizon reuses verify_evidence_refs from this engine.
+    from .horizon import load_relational_core_preflight
+    relational_preflight = load_relational_core_preflight(relational_core_model_path)
+    if relational_preflight.get("status") != "PASS":
+        cycle_id = "CYC-" + uuid.uuid4().hex
+        findings = relational_preflight.get("findings", [])
+        return {
+            "cycle_id": cycle_id,
+            "engine_version": ENGINE_VERSION,
+            "item_id": item_id,
+            "status": "BLOCKED_RELATIONAL_CORE_PREFLIGHT",
+            "detection_state": "PREFLIGHT_BLOCKED",
+            "finding_count": len(findings),
+            "findings": findings,
+            "relational_core_preflight": relational_preflight,
+            "alternative_routes_created": [],
+            "alternative_rules_created": [],
+            "global_reapplication_state": "NOT_ENQUEUED",
+            "cycle_executed": False,
+            "terminal_blocked": True,
+            "started_at": now(),
+            "finished_at": now(),
+        }
     tocha=load_json(tocha_path); rules_doc=load_json(rules_path); config=load_json(config_path)
     manifestations=load_json(manifestations_path)
     cycle_input=load_json(cycle_input_path) if cycle_input_path else {}
@@ -352,7 +376,8 @@ def cycle(item_id: str, tocha_path: Path, rules_path: Path, config_path: Path,
         "self_application":"rotas aplicadas aos registros de findings; aplicação semântica aos alvos aguarda entradas/evidências",
         "global_reapplication_id":reapply_id,"global_reapplication_target_count":len(targets),
         "global_reapplication_state":"ENQUEUED_NOT_EXECUTED",
-        "inventory_audit":inventory,"cycle_executed":False,"terminal_blocked":False,
+        "inventory_audit":inventory,"relational_core_preflight":relational_preflight,
+        "cycle_executed":False,"terminal_blocked":False,
         "started_at":now(),"finished_at":now(),"tocha_successor":str(runtime_dir/f"tocha.{successor['version']}.json")}
     write_json_atomic(runtime_dir/"cycles"/(cycle_id+".json"),result)
     append_jsonl(event_path,{"event_type":"CYCLE_TRANSMUTED_AND_REAPPLICATION_ENQUEUED",**result})
@@ -368,8 +393,9 @@ def main() -> int:
     p.add_argument("--input",type=Path,default=Path("data/rg109-demo.received.json"))
     p.add_argument("--runtime",type=Path,default=Path("runtime"))
     p.add_argument("--evidence-dir",type=Path,default=Path("evidence"))
+    p.add_argument("--relational-core-model",type=Path,default=Path("data/relational-core.v1.json"))
     a=p.parse_args()
-    result=cycle(a.item_id,a.tocha,a.rules,a.config,a.manifestations,a.runtime,a.input,a.evidence_dir)
+    result=cycle(a.item_id,a.tocha,a.rules,a.config,a.manifestations,a.runtime,a.input,a.evidence_dir,a.relational_core_model)
     print(json.dumps(result,ensure_ascii=False,indent=2))
     return 0 if result["status"]==NONTERMINAL_RECOVERY else 2
 

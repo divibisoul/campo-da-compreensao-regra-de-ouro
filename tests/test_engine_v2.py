@@ -37,6 +37,7 @@ class EngineV2Tests(unittest.TestCase):
             DATA/"engine-config.v1.json",DATA/"manifestations.v1.json",
             self.runtime,DATA/"rg109-demo.received.json",self.evidence)
         self.assertEqual(result["status"],"TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE")
+        self.assertEqual(result["relational_core_preflight"]["status"], "PASS")
         self.assertFalse(result["cycle_executed"])
         self.assertFalse(result["terminal_blocked"])
         self.assertEqual(result["finding_count"],19)
@@ -54,6 +55,24 @@ class EngineV2Tests(unittest.TestCase):
         route=json.loads(route_path.read_text(encoding="utf-8"))
         self.assertFalse(route["canonical_source_recovered"])
         self.assertTrue(route["rule_card"]["not_equivalent_to_missing_historical_source"])
+
+    def test_engine_cycle_blocks_before_side_effects_when_relational_model_is_outside_repository(self):
+        result=cycle("RG-109",DATA/"tocha.v1.json",DATA/"rules.index.v1.json",
+            DATA/"engine-config.v1.json",DATA/"manifestations.v1.json",
+            self.runtime,DATA/"rg109-demo.received.json",self.evidence,self.root/"outside-model.json")
+        self.assertEqual(result["status"],"BLOCKED_RELATIONAL_CORE_PREFLIGHT")
+        self.assertEqual(result["relational_core_preflight"]["status"],"BLOCKED")
+        self.assertFalse(result["cycle_executed"])
+        self.assertEqual(result["global_reapplication_state"],"NOT_ENQUEUED")
+        self.assertFalse(self.runtime.exists())
+
+    def test_engine_cycle_records_relational_preflight_pass(self):
+        result=cycle("RG-109",DATA/"tocha.v1.json",DATA/"rules.index.v1.json",
+            DATA/"engine-config.v1.json",DATA/"manifestations.v1.json",
+            self.runtime,DATA/"rg109-demo.received.json",self.evidence)
+        self.assertEqual(result["relational_core_preflight"]["status"],"PASS")
+        self.assertEqual(result["relational_core_preflight"]["nucleus_count"],3)
+
     def test_global_scope_contains_full_known_manifest_and_placeholder_slots(self):
         targets=build_global_reapplication_targets(self.load("rules.index.v1.json"),self.load("manifestations.v1.json"))
         ids={x["target_id"] for x in targets}

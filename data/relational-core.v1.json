@@ -86,6 +86,16 @@
       "path": "docs/CCRO-DOMAIN-REGISTRY-v1.0.md",
       "git_blob_sha1": "0da2ab05399663499fa3299ad42cb1f9cf32093a",
       "role": "Domain registry and recursive self-audit specification."
+    },
+    {
+      "path": "schemas/ccro-record.schema.json",
+      "git_blob_sha1": "f6e675c371f9e2074b5a995c188449574d289db6",
+      "role": "Versioned v2 record envelope for the six-aspect ontological matrix."
+    },
+    {
+      "path": "docs/CCRO-ONTOLOGIA-1-2-3-6-CAMPO-REGRA-2026-12-27.md",
+      "git_blob_sha1": "e130c2178b3448fe02899ad747d99f2312e184b3",
+      "role": "Internal ontological containment specification and epistemic boundaries."
     }
   ],
   "nuclei": [
@@ -936,6 +946,141 @@
     "fruit_policy": {
       "fruit_is_rule": false,
       "distinct_reference_required": true
+    }
+  },
+  "ontological_matrix": {
+    "schema_version": "2.0.0",
+    "equation": "1≡2≡3≡6",
+    "equation_semantics": "SYMBOLIC_SIMULTANEITY_NOT_ARITHMETIC_EQUALITY",
+    "simultaneous": true,
+    "epistemic_status": "USER_MODEL_PREMISE",
+    "tradition_scope": "User-defined comparative synthesis inspired by Vedānta, Śrī Vaiṣṇavism and Kashmir Śaivism; not a universal statement of Hindu theology.",
+    "aspects": [
+      {
+        "identity": "BRAHMA",
+        "nucleus_ref": "BRAHMA_SARASWATI",
+        "role": "Abertura de possibilidade; Hiraṇyagarbha como imagem interpretativa.",
+        "essence": "Condição de possibilidade e germinação de formas sem fragmentar a unidade.",
+        "self_relation": "Autodiferenciação criadora que pergunta o que pode vir a ser.",
+        "light": "Abertura, concepção, germinação de propósito.",
+        "shadow": "Não-sabido, vazio pré-formal e insuficiência ainda não articulada; acolhidos como espaço de investigação, não como falha moral.",
+        "engineering_path": "fundamento.brahma.abertura_possibilidade",
+        "audit_question": "Esta regra abre uma possibilidade legítima ou apenas reage mecanicamente?",
+        "relation_ref": "REL-BS-001",
+        "epistemic_status": "USER_MODEL_PREMISE"
+      },
+      {
+        "identity": "SARASWATI",
+        "nucleus_ref": "BRAHMA_SARASWATI",
+        "role": "Inteligibilidade, Vāc e discernimento.",
+        "essence": "Articulação inteligível que distingue, nomeia e comunica sem reduzir o indizível a falsa certeza.",
+        "self_relation": "Parā, Paśyantī, Madhyamā e Vaikharī como mapa tradicional interpretado para intenção, visão sintética, estruturação e expressão.",
+        "light": "Clareza epistêmica, linguagem precisa, discernimento e memória rastreável.",
+        "shadow": "Silêncio, ruído, paradoxo e incompreensão; preservados como limites do dizer.",
+        "engineering_path": "fundamento.sarasvati.inteligibilidade_vac",
+        "audit_question": "A definição é clara, sem ambiguidade evitável e fiel às fontes?",
+        "relation_ref": "REL-BS-001",
+        "epistemic_status": "MODEL_INTERPRETATION"
+      },
+      {
+        "identity": "VISHNU",
+        "nucleus_ref": "VISHNU_LAKSHMI",
+        "role": "Coerência, continuidade e sustentação; Antaryāmin como imagem interpretativa.",
+        "essence": "Coerência interna que relaciona parte e todo e preserva continuidade sem rigidez.",
+        "self_relation": "Autoexame de invariantes, dependências, continuidade e proporção.",
+        "light": "Dharma, integridade, estabilidade dinâmica e equanimidade.",
+        "shadow": "Adharma, assimetria, conflito e entropia relacional como sinais diagnósticos; não como estados a legitimar.",
+        "engineering_path": "principio.vishnu.coerencia_antaryamin",
+        "audit_question": "A regra mantém coerência entre a parte e o todo sem congelar a evolução?",
+        "relation_ref": "REL-VL-001",
+        "epistemic_status": "USER_MODEL_PREMISE"
+      },
+      {
+        "identity": "LAKSHMI",
+        "nucleus_ref": "VISHNU_LAKSHMI",
+        "role": "Nutrição relacional, plenitude e mediação compassiva; Śrī/Puruṣakāra como interpretação situada.",
+        "essence": "Distribuição proporcional de valor, recursos e cuidado que torna a continuidade fértil.",
+        "self_relation": "Homeostase nutritiva: observar carência, excesso, reciprocidade e distribuição.",
+        "light": "Nutrição mútua, reciprocidade, beleza funcional e frutificação justa.",
+        "shadow": "Escassez, avareza, retenção, desperdício e autossabotagem como sinais a compreender e corrigir.",
+        "engineering_path": "principio.lakshmi.nutricao_proporcional",
+        "audit_question": "Os efeitos e recursos nutrem as partes envolvidas com justiça e proporcionalidade?",
+        "relation_ref": "REL-VL-001",
+        "epistemic_status": "MODEL_INTERPRETATION"
+      },
+      {
+        "identity": "SHIVA",
+        "nucleus_ref": "SHIVA_SHAKTI",
+        "role": "Discernimento, testemunho e limite; Prakāśa na leitura comparativa adotada.",
+        "essence": "Clareza que reconhece limites, invariantes e formas esgotadas sem confundir desapego com destruição arbitrária.",
+        "self_relation": "Observação não-apegada e revisão dos limites quando a estrutura perde legitimidade.",
+        "light": "Discernimento, limite, clareza e proteção do essencial.",
+        "shadow": "Inércia, rigidez e estagnação reconhecidas para avaliação; não presumidas como essência de Śiva.",
+        "engineering_path": "lei_regra.shiva.limite_prakasha",
+        "audit_question": "Qual limite inegociável esta regra protege e o que interrompe com precisão e autorização?",
+        "relation_ref": "REL-SS-001",
+        "epistemic_status": "MODEL_INTERPRETATION"
+      },
+      {
+        "identity": "SHAKTI",
+        "nucleus_ref": "SHIVA_SHAKTI",
+        "role": "Potência manifestadora, ação situada; Vimarśa/Spanda na leitura comparativa adotada.",
+        "essence": "Potência de manifestação e transformação contextual, mantendo ligação com a consciência e o limite.",
+        "self_relation": "Expansão e contração como mapa interpretativo para agir, receber feedback e recalibrar.",
+        "light": "Ação situada, adaptação, transmutação e execução disciplinada.",
+        "shadow": "Caos destrutivo, reatividade e dispersão como falhas a conter, não combustível automaticamente benéfico.",
+        "engineering_path": "lei_regra.shakti.execucao_spanda",
+        "audit_question": "Como a regra age no contexto real, com qual autorização e como registra falhas e compensações?",
+        "relation_ref": "REL-SS-001",
+        "epistemic_status": "MODEL_INTERPRETATION"
+      }
+    ],
+    "field_topology": {
+      "origin": "RELATIONAL_EXTENSION_OF_SIX_ASPECTS",
+      "field_is_external_container": false,
+      "field_is_relational_extension": true,
+      "member_aspects": [
+        "BRAHMA",
+        "SARASWATI",
+        "VISHNU",
+        "LAKSHMI",
+        "SHIVA",
+        "SHAKTI"
+      ],
+      "origin_relation_refs": [
+        "REL-BS-001",
+        "REL-VL-001",
+        "REL-SS-001",
+        "REL-BS-VL-001",
+        "REL-VL-SS-001",
+        "REL-SS-BS-001"
+      ],
+      "governance_center_ref": "CC_RO_GOVERNANCE",
+      "governance_center_is_fourth_divine_nucleus": false
+    },
+    "law_rule_topology": {
+      "law_categories": [
+        "RELATIONAL_REGULARITY",
+        "NATURAL_PHYSICAL",
+        "LOGICAL_MATHEMATICAL",
+        "SYSTEMIC",
+        "JURIDICAL_NORMATIVE"
+      ],
+      "law_role": "Regularidade, limite ou norma explicitamente tipada e contextualizada; categorias permanecem distintas.",
+      "situated_rule_role": "Cristalização contextual, autorizada, rastreável e revisável de uma orientação/lei dentro da matriz relacional.",
+      "rule_is_external_imposition": false,
+      "law_aspect_ref": "SHIVA",
+      "situated_execution_aspect_ref": "SHAKTI"
+    },
+    "fruit_policy": {
+      "fruit_is_distinct_from_rule_and_relation": true,
+      "reuse_existing_contracts": [
+        "fusion",
+        "horizon_update"
+      ],
+      "no_parallel_fruit_ledger": true,
+      "default_status": "NOT_OBSERVED",
+      "default_classification": "INDETERMINATE"
     }
   }
 }

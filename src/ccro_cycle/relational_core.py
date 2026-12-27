@@ -6,6 +6,7 @@ side effects, infer metaphysical truth, or replace the existing cycle engine.
 """
 from __future__ import annotations
 
+import re
 from typing import Any
 
 SCHEMA_VERSION = "1.1.0"

@@ -85,6 +85,15 @@ class RelationalCoreTests(unittest.TestCase):
         self.assertFalse(result["valid"])
         self.assertIn("DUAL_MEMBERSHIP_MISMATCH", {x["code"] for x in result["findings"]})
 
+    def test_pair_relation_must_connect_both_distinct_identities(self):
+        model = valid_model()
+        model["relations"][0]["participants"] = ["BRAHMA", "BRAHMA"]
+        result = validate_core_model(model)
+        self.assertFalse(result["valid"])
+        codes = {x["code"] for x in result["findings"]}
+        self.assertIn("RELATION_PARTICIPANT_DUPLICATED", codes)
+        self.assertIn("PAIR_RELATION_MISSING", codes)
+
     def test_rejects_missing_cross_nucleus_relation(self):
         model = valid_model()
         model["relations"] = [r for r in model["relations"] if r["id"] != "R-SSBS"]

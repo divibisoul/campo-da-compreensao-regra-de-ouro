@@ -38,7 +38,7 @@ class EngineV2Tests(unittest.TestCase):
             self.runtime,DATA/"rg109-demo.received.json",self.evidence)
         self.assertEqual(result["status"],"TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE")
         self.assertEqual(result["relational_core_preflight"]["status"], "PASS")
-        self.assertEqual(result["relational_core_preflight"]["source_ref_count"], 16)
+        self.assertEqual(result["relational_core_preflight"]["source_ref_count"], 24)
         self.assertFalse(result["cycle_executed"])
         self.assertFalse(result["terminal_blocked"])
         self.assertEqual(result["finding_count"],20)

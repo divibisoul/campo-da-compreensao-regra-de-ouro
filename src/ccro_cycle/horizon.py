@@ -230,7 +230,7 @@ def build_horizon_queue(
             "regra_de_ouro": "universally_absorb_all_input_classes_and_metabolize_findings_without_hierarchizing_perspectives",
             "universal_assimilation": "errors_failures_successes_neutral_information_new_perspectives_relations_and_discoveries_are_all_evolutionary_inputs",
             "reciprocal_operations": ["CCxRO", "ROxCC", "CCxCC", "ROxRO"],
-            "recursive_self_application": ["formula", "CC", "RO", "executor", "evidence_validator", "horizon", "series"],
+            "recursive_self_application": ["formula", "CC", "RO", "executor", "evidence-validator", "horizon", "series"],
             "reciprocal_return": "append_new_understanding_to_the_affected_rung_and_relations_without_reexecuting_every_global_target",
             "relationship": "ANALYTICAL_DISTINCTION_WITH_OPERATIONAL_INSEPARABILITY",
             "progression": "ASCEND_ONE_RUNG_AT_A_TIME_IN_AN_INVERTED_PYRAMID",
@@ -758,7 +758,7 @@ def _validate_formula_trace(
     if not isinstance(self_application, dict) or self_application.get("status") != "COMPLETED":
         findings.append("SELF_APPLICATION_MISSING")
     else:
-        required_self_targets = {"formula", "cycle-engine", "evidence-validator", "series"}
+        required_self_targets = {"formula", "CC", "RO", "executor", "evidence-validator", "horizon", "series"}
         targets = set(self_application.get("targeted_objects", [])) if isinstance(self_application.get("targeted_objects"), list) else set()
         if not required_self_targets.issubset(targets):
             findings.append("SELF_APPLICATION_SCOPE_INCOMPLETE")

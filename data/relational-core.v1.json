@@ -79,7 +79,7 @@
     },
     {
       "path": "data/ccro-rule-family-inventory.v1.json",
-      "git_blob_sha1": "315b7c1e0ff9b4b280e8495a7f434986944563e0",
+      "git_blob_sha1": "e9e1e0fda6131f84ce9c20f33fecc245d5b9d415",
       "role": "Global horizon inventory source."
     },
     {
@@ -101,6 +101,11 @@
       "path": "tests/test_generative_genealogy.py",
       "git_blob_sha1": "9cb13c4516e38be3e7e22c505a0c90e69c714f94",
       "role": "Tests for generative genealogy, recursive mechanism audits and epistemic transitions."
+    },
+    {
+      "path": "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+      "git_blob_sha1": "95cc6b9e56821bfded2a5d7d69ca74b57e547014",
+      "role": "19-organ semantic audit, operational questions, candidate relational affinities and evidence boundaries"
     }
   ],
   "nuclei": [

@@ -925,7 +925,7 @@
   "semantic_audit": {
     "id": "CCRO-19-ORGAN-FUNCTIONAL-RECONSTRUCTION-2026-12-27",
     "document_ref": "docs/CCRO-19-ORGAN-FUNCTIONAL-RECONSTRUCTION-2026-12-27.md",
-    "document_blob_sha1": "c87d6863ee02ebb1c30945c5f632adcb4312d269",
+    "document_blob_sha1": "7d0002d257d0bc6c359e09599c0747f9b6f6f891",
     "state": "CONCEPTUAL_FUNCTIONS_RECOVERED_OPERATIONAL_CONTRACTS_PROPOSED",
     "organs_identified": 19,
     "organs_semantically_reviewed": 19,

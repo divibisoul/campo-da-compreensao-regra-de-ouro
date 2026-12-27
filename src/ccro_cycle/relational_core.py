@@ -80,6 +80,15 @@ def _finding(code: str, path: str, detail: str) -> dict[str, str]:
 
 
 KNOWLEDGE_STATE_ORDER = ("IDENTIFIED", "INVESTIGATED", "ASSIMILATED", "PROJECTED", "APPLIED", "TESTED", "VALIDATED")
+KNOWLEDGE_STATE_MEANINGS = {
+    "IDENTIFIED": "recognized_without_assimilation",
+    "INVESTIGATED": "relations_and_conditions_examined",
+    "ASSIMILATED": "integrated_with_coherence",
+    "PROJECTED": "capability_designed_not_yet_applied",
+    "APPLIED": "used_in_concrete_operation",
+    "TESTED": "outputs_examined_against_criteria",
+    "VALIDATED": "evidence_bounded",
+}
 KNOWLEDGE_TRANSITION_REQUIREMENTS = {
     ("IDENTIFIED", "INVESTIGATED"): ("identity", "origin", "provenance", "relations", "conditions", "limits", "possibilities", "effects", "history"),
     ("INVESTIGATED", "ASSIMILATED"): ("foundation_refs", "coherence_review", "unresolved_gaps"),
@@ -113,6 +122,14 @@ def validate_knowledge_state_transition(state_machine: Any, current_state: Any, 
     if not isinstance(states, list) or tuple(states) != KNOWLEDGE_STATE_ORDER:
         findings.append(_finding("KNOWLEDGE_STATE_ORDER_INVALID", f"{path}.states", "The seven epistemic states must remain in their declared order."))
         states = list(KNOWLEDGE_STATE_ORDER)
+    expected_transitions = [
+        {"from": source, "to": target, "required_evidence": list(requirements)}
+        for (source, target), requirements in KNOWLEDGE_TRANSITION_REQUIREMENTS.items()
+    ]
+    if state_machine.get("state_meanings") != KNOWLEDGE_STATE_MEANINGS:
+        findings.append(_finding("KNOWLEDGE_STATE_MEANINGS_INVALID", f"{path}.state_meanings", "Recognition, investigation, assimilation, projection, application, testing and scoped validation must remain distinct."))
+    if state_machine.get("transitions") != expected_transitions or state_machine.get("no_skipped_states") is not True or state_machine.get("validated_scope_bound") is not True or state_machine.get("validation_does_not_imply_global_truth") is not True:
+        findings.append(_finding("KNOWLEDGE_STATE_MACHINE_POLICY_INVALID", path, "The complete adjacent transition sequence and bounded-validation policy are required."))
     required: tuple[str, ...] = ()
     if current_state not in states or next_state not in states:
         findings.append(_finding("KNOWLEDGE_STATE_UNKNOWN", path, "Both transition states must belong to the declared state machine."))

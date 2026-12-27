@@ -513,5 +513,19 @@ class RelationalCoreTests(unittest.TestCase):
 
 
 
+    def test_foundation_or_principle_nucleus_reference_must_resolve(self):
+        registry = valid_domain_registry()
+        registry["foundations"][0]["nucleus_ref"] = "UNKNOWN_NUCLEUS"
+        result = validate_domain_registry(registry, valid_model())
+        self.assertIn("DOMAIN_NUCLEUS_REF_INVALID", {x["code"] for x in result["findings"]})
+
+    def test_layer_relation_id_cannot_collide_with_domain_record(self):
+        registry = valid_domain_registry()
+        registry["layer_relations"][0]["id"] = "F-PROVENANCE-001"
+        result = validate_domain_registry(registry, valid_model())
+        self.assertIn("DOMAIN_LAYER_RELATION_ID_INVALID", {x["code"] for x in result["findings"]})
+
+
+
 if __name__ == "__main__":
     unittest.main()

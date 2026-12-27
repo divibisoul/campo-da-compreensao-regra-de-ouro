@@ -936,6 +936,278 @@
     "fruit_policy": {
       "fruit_is_rule": false,
       "distinct_reference_required": true
+    },
+    "generation_contract": {
+      "schema_version": "1.0.0",
+      "contract_id": "CCRO-GENERATIVE-GENEALOGY-001",
+      "epistemic_status": "USER_MODEL_PREMISE_TRANSLATED_TO_SOFTWARE_CONTRACT",
+      "generative_operation": {
+        "id": "GEN-ACCEPTANCE-WELCOME-001",
+        "acceptance": "UNIVERSAL_ACCEPTANCE",
+        "welcome": "INFINITE_WELCOME",
+        "validation_implied": false,
+        "premature_discard": false,
+        "meaning": "Acolher abre investigação e geração; não valida automaticamente nem autoriza continuidade."
+      },
+      "genealogy": [
+        {
+          "id": "FOUNDATIONS",
+          "record_refs": [
+            "F-BS-001",
+            "F-IDENTITY-001",
+            "F-PROVENANCE-001"
+          ],
+          "meaning": "Sustentação reconhecida a partir do acolhimento e da investigação."
+        },
+        {
+          "id": "PRINCIPLES",
+          "record_refs": [
+            "P-VL-001",
+            "P-RECIPROCAL-001",
+            "P-ACCUMULATIVE-001",
+            "P-FAITH-001",
+            "P-FRUIT-001"
+          ],
+          "meaning": "Orientações que emergem das relações entre fundamentos."
+        },
+        {
+          "id": "LAWS",
+          "record_refs": [
+            "LAW-RELATIONAL-001",
+            "LAW-NATURAL-001",
+            "LAW-LOGICAL-001",
+            "LAW-SYSTEMIC-001",
+            "LAW-JURIDICAL-001"
+          ],
+          "meaning": "Regularidades e ordenações derivadas da relação entre princípios; categorias preservadas."
+        },
+        {
+          "id": "SITUATED_RULES",
+          "record_refs": [
+            "RULE-CCRO-RECURSIVE-001",
+            "RULE-FAIL-CLOSED-001",
+            "RULE-EVIDENCE-GATED-001",
+            "RULE-SARA-CONTINUITY-OWNER-001",
+            "RULE-FAITH-NONCOERCION-001",
+            "RULE-FRUIT-SEPARATION-001",
+            "RULE-NONDESTRUCTIVE-CHANGE-001"
+          ],
+          "meaning": "Delimitadores contextuais de passagem, autorização e limite."
+        },
+        {
+          "id": "MECHANISMS",
+          "record_refs": [
+            "MECH-CCRO-RECURSIVE-001",
+            "MECH-FAIL-CLOSED-001",
+            "MECH-EVIDENCE-001",
+            "MECH-CONTINUITY-001",
+            "MECH-FAITH-001",
+            "MECH-FRUIT-001",
+            "MECH-CHANGE-001"
+          ],
+          "meaning": "Capacidades preventivas e generativas necessárias para sustentar transmutação."
+        },
+        {
+          "id": "MANIFESTATION",
+          "record_refs": [],
+          "state": "PROPOSED_NOT_IMPLEMENTED",
+          "meaning": "Manifestação operacional futura; não inferida a partir da especificação."
+        },
+        {
+          "id": "FRUITS",
+          "record_refs": [],
+          "fruit_ref": "FRUIT-RELATIONAL-001",
+          "state": "NOT_OBSERVED",
+          "meaning": "Frutos distintos das relações e das regras, com efeitos e feedback rastreáveis."
+        }
+      ],
+      "stage_participation": [
+        {
+          "stage_id": "FOUNDATIONS",
+          "nucleus_refs": [
+            "BRAHMA_SARASWATI",
+            "VISHNU_LAKSHMI",
+            "SHIVA_SHAKTI"
+          ],
+          "roles": {
+            "BRAHMA_SARASWATI": "Abrir possibilidade, acolher, investigar e articular inteligibilidade.",
+            "VISHNU_LAKSHMI": "Sustentar identidade, continuidade, nutrição e coerência.",
+            "SHIVA_SHAKTI": "Discernir limites, transmutar e manifestar mudança sustentada."
+          }
+        },
+        {
+          "stage_id": "PRINCIPLES",
+          "nucleus_refs": [
+            "BRAHMA_SARASWATI",
+            "VISHNU_LAKSHMI",
+            "SHIVA_SHAKTI"
+          ],
+          "roles": {
+            "BRAHMA_SARASWATI": "Abrir possibilidade, acolher, investigar e articular inteligibilidade.",
+            "VISHNU_LAKSHMI": "Sustentar identidade, continuidade, nutrição e coerência.",
+            "SHIVA_SHAKTI": "Discernir limites, transmutar e manifestar mudança sustentada."
+          }
+        },
+        {
+          "stage_id": "LAWS",
+          "nucleus_refs": [
+            "BRAHMA_SARASWATI",
+            "VISHNU_LAKSHMI",
+            "SHIVA_SHAKTI"
+          ],
+          "roles": {
+            "BRAHMA_SARASWATI": "Abrir possibilidade, acolher, investigar e articular inteligibilidade.",
+            "VISHNU_LAKSHMI": "Sustentar identidade, continuidade, nutrição e coerência.",
+            "SHIVA_SHAKTI": "Discernir limites, transmutar e manifestar mudança sustentada."
+          }
+        },
+        {
+          "stage_id": "SITUATED_RULES",
+          "nucleus_refs": [
+            "BRAHMA_SARASWATI",
+            "VISHNU_LAKSHMI",
+            "SHIVA_SHAKTI"
+          ],
+          "roles": {
+            "BRAHMA_SARASWATI": "Abrir possibilidade, acolher, investigar e articular inteligibilidade.",
+            "VISHNU_LAKSHMI": "Sustentar identidade, continuidade, nutrição e coerência.",
+            "SHIVA_SHAKTI": "Discernir limites, transmutar e manifestar mudança sustentada."
+          }
+        },
+        {
+          "stage_id": "MECHANISMS",
+          "nucleus_refs": [
+            "BRAHMA_SARASWATI",
+            "VISHNU_LAKSHMI",
+            "SHIVA_SHAKTI"
+          ],
+          "roles": {
+            "BRAHMA_SARASWATI": "Abrir possibilidade, acolher, investigar e articular inteligibilidade.",
+            "VISHNU_LAKSHMI": "Sustentar identidade, continuidade, nutrição e coerência.",
+            "SHIVA_SHAKTI": "Discernir limites, transmutar e manifestar mudança sustentada."
+          }
+        },
+        {
+          "stage_id": "MANIFESTATION",
+          "nucleus_refs": [
+            "BRAHMA_SARASWATI",
+            "VISHNU_LAKSHMI",
+            "SHIVA_SHAKTI"
+          ],
+          "roles": {
+            "BRAHMA_SARASWATI": "Abrir possibilidade, acolher, investigar e articular inteligibilidade.",
+            "VISHNU_LAKSHMI": "Sustentar identidade, continuidade, nutrição e coerência.",
+            "SHIVA_SHAKTI": "Discernir limites, transmutar e manifestar mudança sustentada."
+          }
+        },
+        {
+          "stage_id": "FRUITS",
+          "nucleus_refs": [
+            "BRAHMA_SARASWATI",
+            "VISHNU_LAKSHMI",
+            "SHIVA_SHAKTI"
+          ],
+          "roles": {
+            "BRAHMA_SARASWATI": "Abrir possibilidade, acolher, investigar e articular inteligibilidade.",
+            "VISHNU_LAKSHMI": "Sustentar identidade, continuidade, nutrição e coerência.",
+            "SHIVA_SHAKTI": "Discernir limites, transmutar e manifestar mudança sustentada."
+          }
+        }
+      ],
+      "golden_rule_gate": {
+        "rule_ref": "RULE-FAIL-CLOSED-001",
+        "insufficient_support_action": "PAUSE_AFFECTED_OPERATION",
+        "resume_point": "SAME_CHECKPOINT_AFTER_REVIEW",
+        "bypass_allowed": false,
+        "required_work": [
+          "return_to_foundations",
+          "inspect_generating_relations",
+          "develop_preventive_and_generative_mechanisms",
+          "verify_support",
+          "resume_with_provenance"
+        ]
+      },
+      "mechanism_refs": {
+        "preventive": [
+          "MECH-FAIL-CLOSED-001",
+          "MECH-EVIDENCE-001"
+        ],
+        "generative": [
+          "MECH-CHANGE-001",
+          "MECH-CCRO-RECURSIVE-001"
+        ]
+      },
+      "drndo": {
+        "transversal": true,
+        "covers": [
+          "FOUNDATIONS",
+          "PRINCIPLES",
+          "LAWS",
+          "SITUATED_RULES",
+          "MECHANISMS",
+          "MANIFESTATION",
+          "FRUITS"
+        ],
+        "measurement_state": "PROPOSED_NOT_MEASURED",
+        "definition_boundary": "Operational designation for relational dimensions not directly observed; no equivalence to dark matter or claim of physical substance."
+      },
+      "fruit_relations": {
+        "fruit_is_relation": false,
+        "feedback_targets": [
+          "F-BS-001",
+          "P-VL-001",
+          "LAW-RELATIONAL-001",
+          "RULE-CCRO-RECURSIVE-001"
+        ],
+        "interactions": [
+          {
+            "id": "FRUIT-INTERACTION-001",
+            "fruit_ref": "FRUIT-RELATIONAL-001",
+            "target_ref": "F-BS-001",
+            "relation_kind": "FEEDBACK_TO_GENERATING_FOUNDATION",
+            "status": "NOT_OBSERVED"
+          },
+          {
+            "id": "FRUIT-INTERACTION-002",
+            "fruit_ref": "FRUIT-RELATIONAL-001",
+            "target_ref": "P-VL-001",
+            "relation_kind": "FEEDBACK_TO_SUSTAINING_PRINCIPLE",
+            "status": "NOT_OBSERVED"
+          },
+          {
+            "id": "FRUIT-INTERACTION-003",
+            "fruit_ref": "FRUIT-RELATIONAL-001",
+            "target_ref": "LAW-RELATIONAL-001",
+            "relation_kind": "FEEDBACK_TO_RELATIONAL_LAW",
+            "status": "NOT_OBSERVED"
+          },
+          {
+            "id": "FRUIT-INTERACTION-004",
+            "fruit_ref": "FRUIT-RELATIONAL-001",
+            "target_ref": "RULE-CCRO-RECURSIVE-001",
+            "relation_kind": "FEEDBACK_TO_GENERATING_RULE",
+            "status": "NOT_OBSERVED"
+          },
+          {
+            "id": "FRUIT-INTERACTION-005",
+            "fruit_ref": "FRUIT-RELATIONAL-001",
+            "target_ref": "FRUIT-RELATIONAL-002",
+            "relation_kind": "FRUIT_TO_FRUIT_INTERACTION",
+            "status": "HYPOTHESIS"
+          }
+        ],
+        "effects_tracking": "REQUIRED_BEFORE_PROMOTION",
+        "multiple_fruits_supported": true
+      },
+      "jacob_ladder": {
+        "first_rung_id": "JACOB-0001",
+        "first_rung_label": "Óvulo fecundado",
+        "append_only": true,
+        "future_rungs_prefilled": false,
+        "revisit_without_reversal": true,
+        "explore_upward_and_downward": true
+      },
+      "implementation_state": "CONCEPTUAL_CONTRACT_RECORDED_RUNTIME_INTEGRATION_PENDING"
     }
   }
 }

@@ -54,3 +54,10 @@ Cada capacidade tipa os elementos governados e mantém a distinção entre funda
 - Escopo PRODUCTION sem atestação confiável não produz estado OPERANTE.
 - Nenhuma autorização externa é concedida pelo módulo; N06 permanece owner do gate de capacidades.
 - Nenhum efeito externo é executado por assess_manifestation.
+
+
+## Autoauditoria do próprio núcleo
+
+O artefato relacional v1.2.0 mantém 13 sourceRefs verificados antes do ciclo: os três arquivos de modelo/documentação fundadores, engine_v2, horizon, relational_core, manifestation, quatro suítes de testes e esta especificação. O preflight confere os Git blob SHA-1 exatos e bloqueia o ciclo quando qualquer fonte diverge.
+
+Isso é uma verificação de integridade/proveniência do código e dos contratos declarados; não demonstra que o código executou semanticamente todos os alvos, nem prova que o source_commit remoto contém o blob. Essa verificação remota continua NOT_CHECKED.

@@ -397,7 +397,7 @@ def create_capability_record(
         "artifact_id": artifact_id,
         "artifact_ref": deepcopy(artifact_ref),
         "observed_behavior": observed_behavior,
-        "evidence_refs": deepcopy(refs),
+        "evidence_refs": deepcopy(evidence_refs or []),
         "tests": deepcopy(tests),
         "runtime_observation": deepcopy(runtime_observation),
         "history": history,
@@ -436,6 +436,16 @@ def append_manifestation_event(
     """Append an event using a compare-and-swap token from history_head_hash."""
     if not isinstance(record, dict):
         raise ValueError("record must be a mapping")
+    contract = record.get("history_contract")
+    if (
+        not isinstance(contract, dict)
+        or contract.get("append_only") is not True
+        or contract.get("compare_and_swap_required") is not True
+        or contract.get("persistence_owner") != "SARA"
+        or contract.get("hash_chain") != "SHA-256"
+        or contract.get("durability_state") not in {"NOT_INTEGRATED", "NOT_CONFIGURED"}
+    ):
+        raise ValueError("HISTORY_CONTRACT_INVALID")
     valid, reason, head = _validate_history(record.get("history"))
     if not valid or head is None:
         raise ValueError(reason)

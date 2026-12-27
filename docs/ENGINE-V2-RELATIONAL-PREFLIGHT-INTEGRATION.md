@@ -45,3 +45,13 @@ Os testes foram adicionados, mas esta branch ainda não tem execução de CI reg
 ## Faith relation
 
 The shared relational model now validates a first-class FAITH_RELATION with separate faith_ref, relation_ref, subject_ref, object_ref, orientation, epistemic_status, epistemic_boundary and fruit_refs. FAITH_AS_REGRA_DE_OURO is preserved as a user-model premise, not an empirical hypothesis or automatic proof. Its fruit remains NOT_OBSERVED/INDETERMINATE.
+
+
+## CI atual
+
+- Run 52058524629: SUCCESS.
+- HEAD validada: 71bb01478547d5b03993973265726c20051eb71e.
+- 150 testes passaram em 0.603s.
+- Smoke: horizonte com 364 alvos, zero conclusão global, oito pré-requisitos canônicos bloqueantes e uma tentativa de alvo RG-150 sem findings locais.
+- O receipt da tentativa RG-150 é ATTEMPT_ONLY_NOT_COUNTED. É fixture de CI, não execução de produção, nem prova de persistência durável.
+- A integração do preflight ao engine_v2 está TESTED nesta HEAD; execução semântica dos 364 alvos e adapters distribuídos permanecem NOT_RUN.

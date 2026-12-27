@@ -228,5 +228,21 @@ class GenerativeGenealogyTests(unittest.TestCase):
         self.assertIn("KNOWLEDGE_STATE_EVIDENCE_MISSING", {item["code"] for item in blocked["findings"]})
 
 
+    def test_knowledge_states_distinguish_recognition_assimilation_and_transmutation(self):
+        meanings = self.contract["knowledge_state_machine"]["state_meanings"]
+        self.assertIn("recognized_without_assimilation", meanings["IDENTIFIED"])
+        self.assertIn("integrated_with_coherence", meanings["ASSIMILATED"])
+        self.assertIn("concrete_operation", meanings["APPLIED"])
+        self.assertIn("evidence_bounded", meanings["VALIDATED"])
+
+    def test_transition_validator_rejects_unbounded_or_incomplete_state_machine(self):
+        machine = deepcopy(self.contract["knowledge_state_machine"])
+        machine["validated_scope_bound"] = False
+        evidence = {key: "evidence:" + key for key in machine["transitions"][0]["required_evidence"]}
+        result = validate_knowledge_state_transition(machine, "IDENTIFIED", "INVESTIGATED", evidence)
+        self.assertFalse(result["valid"])
+        self.assertIn("KNOWLEDGE_STATE_MACHINE_POLICY_INVALID", {item["code"] for item in result["findings"]})
+
+
 if __name__ == "__main__":
     unittest.main()

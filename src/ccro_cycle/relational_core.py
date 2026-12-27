@@ -42,6 +42,8 @@ ALLOWED_OPERATORS = {
 }
 
 ALLOWED_EFFECTS = {"ALLOW", "DENY", "REQUIRE_REVIEW"}
+ALLOWED_FRUIT_STATUSES = {"HYPOTHESIS", "OBSERVED", "VALIDATED", "UNSUPPORTED", "NOT_OBSERVED"}
+ALLOWED_FRUIT_CLASSIFICATIONS = {"BENEFICIAL", "ADVERSE", "MIXED", "NEUTRAL", "INDETERMINATE"}
 
 
 def _finding(code: str, path: str, detail: str) -> dict[str, str]:
@@ -228,6 +230,14 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
         elif isinstance(relation_id, str) and fruit_ref == relation_id:
             findings.append(_finding("FRUIT_RELATION_ID_COLLISION", f"{path}.fruit_ref",
                                      "A fruit must have an identity distinct from its relation."))
+        fruit_status = relation.get("fruit_status")
+        if not isinstance(fruit_status, str) or fruit_status not in ALLOWED_FRUIT_STATUSES:
+            findings.append(_finding("FRUIT_STATUS_INVALID", f"{path}.fruit_status",
+                                     "Fruit evidence maturity must be explicit and independent from its classification."))
+        fruit_classification = relation.get("fruit_classification")
+        if not isinstance(fruit_classification, str) or fruit_classification not in ALLOWED_FRUIT_CLASSIFICATIONS:
+            findings.append(_finding("FRUIT_CLASSIFICATION_INVALID", f"{path}.fruit_classification",
+                                     "Fruit effect classification must be explicit and independent from evidence maturity."))
 
         center_ref = relation.get("center_ref")
         mode_ref = relation.get("mode_ref")
@@ -361,6 +371,8 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
                     or mode_relation.get("mode_ref") != mode_id
                     or mode_relation.get("participants") != expected_participants
                     or mode.get("fruit_ref") != mode_relation.get("fruit_ref")
+                    or mode.get("fruit_status") != mode_relation.get("fruit_status")
+                    or mode.get("fruit_classification") != mode_relation.get("fruit_classification")
                 ):
                     findings.append(_finding("RECURSIVE_MODE_RELATION_MISMATCH", f"{mode_path}.relation_ref",
                                              "Mode, direction, relation, center and fruit references must agree."))
@@ -368,6 +380,12 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
             if not isinstance(mode.get("fruit_ref"), str) or not mode.get("fruit_ref"):
                 findings.append(_finding("RECURSIVE_MODE_FRUIT_MISSING", f"{mode_path}.fruit_ref",
                                          "Each recursive mode requires a distinct fruit reference."))
+            if mode.get("fruit_status") not in ALLOWED_FRUIT_STATUSES:
+                findings.append(_finding("RECURSIVE_MODE_FRUIT_STATUS_INVALID", f"{mode_path}.fruit_status",
+                                         "Recursive mode fruit status must be explicit."))
+            if mode.get("fruit_classification") not in ALLOWED_FRUIT_CLASSIFICATIONS:
+                findings.append(_finding("RECURSIVE_MODE_FRUIT_CLASSIFICATION_INVALID", f"{mode_path}.fruit_classification",
+                                         "Recursive mode fruit classification must be explicit."))
 
         missing_modes = set(required_modes) - seen_modes
         for missing in sorted(missing_modes):
@@ -377,6 +395,25 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
             findings.append(_finding("RECURSIVE_MODE_SET_MISMATCH", f"{center_path}.recursive_modes",
                                      "The CC–RO center requires exactly four recursive modes."))
         recursive_mode_count += len(seen_modes)
+
+    source_refs = model.get("source_refs")
+    if not isinstance(source_refs, list) or not source_refs:
+        findings.append(_finding("MODEL_SOURCE_REFS_REQUIRED", "source_refs",
+                                 "The model must preserve verifiable provenance for its source artifacts."))
+    else:
+        for index, source_ref in enumerate(source_refs):
+            source_path = f"source_refs[{index}]"
+            if not isinstance(source_ref, dict):
+                findings.append(_finding("MODEL_SOURCE_REF_INVALID", source_path,
+                                         "Source reference must be an object."))
+                continue
+            if not isinstance(source_ref.get("path"), str) or not source_ref["path"]:
+                findings.append(_finding("MODEL_SOURCE_PATH_REQUIRED", f"{source_path}.path",
+                                         "Source path is required."))
+            blob_sha = source_ref.get("git_blob_sha1")
+            if not isinstance(blob_sha, str) or not re.fullmatch(r"[0-9a-f]{40}", blob_sha):
+                findings.append(_finding("MODEL_SOURCE_BLOB_SHA_INVALID", f"{source_path}.git_blob_sha1",
+                                         "Source provenance requires a 40-character Git blob SHA-1."))
 
     if model.get("simultaneous") is not True:
         findings.append(_finding("SIMULTANEITY_NOT_DECLARED", "simultaneous",
@@ -390,6 +427,7 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
         "relation_count": len(relation_ids),
         "center_count": len(center_by_id),
         "recursive_mode_count": recursive_mode_count,
+        "source_ref_count": len(source_refs) if isinstance(source_refs, list) else 0,
         "findings": findings,
     }
 
@@ -403,6 +441,7 @@ def validate_rule_contract(contract: dict[str, Any]) -> dict[str, Any]:
         "inputs", "outputs", "invalid_states", "timeout_policy", "rollback_policy",
         "operational_mechanism", "tests", "epistemic_state", "engineering_state",
         "foundation_ref", "principle_ref", "law_ref", "situated_rule", "relation_refs", "fruit_ref",
+        "fruit_status", "fruit_classification",
     }
     findings = []
     for key in sorted(required):
@@ -426,6 +465,13 @@ def validate_rule_contract(contract: dict[str, Any]) -> dict[str, Any]:
     }:
         findings.append(_finding("ENGINEERING_STATE_INVALID", "engineering_state",
                                  "Engineering state must be explicit and separate from epistemic state."))
+
+    if contract.get("fruit_status") not in ALLOWED_FRUIT_STATUSES:
+        findings.append(_finding("FRUIT_STATUS_INVALID", "fruit_status",
+                                 "Fruit evidence maturity must be explicit."))
+    if contract.get("fruit_classification") not in ALLOWED_FRUIT_CLASSIFICATIONS:
+        findings.append(_finding("FRUIT_CLASSIFICATION_INVALID", "fruit_classification",
+                                 "Fruit effect classification must be explicit."))
 
     preconditions = contract.get("preconditions")
     if not isinstance(preconditions, list):

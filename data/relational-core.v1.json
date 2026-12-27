@@ -39,7 +39,7 @@
     },
     {
       "path": "src/ccro_cycle/manifestation.py",
-      "git_blob_sha1": "19189e656d8dd59a6610664d15a02f7fca5b71e6",
+      "git_blob_sha1": "7969ab88029ef23c38d6c6c01f22cb0b1e931cf1",
       "role": "Evidence-bound manifestation and hash-chain validator; self-audit source."
     },
     {
@@ -64,7 +64,7 @@
     },
     {
       "path": "tests/test_manifestation_capability.py",
-      "git_blob_sha1": "c44ff1daa7e15b67ba49cea7ecfb6bd22e7c9014",
+      "git_blob_sha1": "09c1bc20058f6282b8d79dca40968d02a502b558",
       "role": "Manifestation evidence, artifact, test and runtime binding tests."
     },
     {

@@ -72,3 +72,22 @@ A cadeia causal registrada é: contexto inicial → relação de interação →
 Os ciclos registrados estão em PROPOSED_NOT_OBSERVED: são modelos de trabalho, não eventos empiricamente demonstrados. O gate causal impede promover feedback não observado, exige proveniência e pausa a alegação causal afetada quando faltam evidências.
 
 A expansão cósmica observada permanece uma questão da cosmologia empírica. Finalidade espiritual, direção metafísica ou participação universal da consciência são interpretações distintas e não são derivadas automaticamente dos dados cosmológicos.
+
+
+## 10. Acolhimento infinito e expansão participativa
+
+O contrato `open_ended_inquiry` distingue abertura epistemológica de execução computacional. Aceitação universal significa que nenhum elemento é excluído antecipadamente do campo de investigação; acolhimento infinito significa que não se impõe um teto epistemológico arbitrário. Discernimento continua obrigatório: acolher não declara verdade. Absorção exige investigar, relacionar e assimilar, em vez de apenas acumular.
+
+**Infinito não significa loop computacional infinito.** Cada execução deve ter recursos e escopo operacionais delimitados, checkpoint, proveniência e condição de retomada. O horizonte de investigação permanece aberto; uma execução concreta é limitada, auditável e retomável.
+
+O contrato `causal_reciprocity.participatory_expansion` reconhece que participantes humanos e agentes funcionais estão dentro das relações que investigam. Respostas e ações são efeitos da interação e podem alterar condições futuras. A perspectiva do modelo não é a de um observador absolutamente externo.
+
+Esse reconhecimento é relacional e operacional. Não afirma que uma interação local cause a expansão cosmológica observada, nem transforma uma interpretação espiritual sobre participação universal em evidência física. Cosmologia observacional e interpretação metafísica permanecem camadas distintas.
+
+### Consequências de engenharia
+
+- Registrar causa, contexto, relação, resposta/efeito, feedback e condições futuras sem fundi-los em um único evento.
+- Não promover hipótese ou feedback não observado a fato.
+- Auditar também os efeitos produzidos pela resposta do próprio agente.
+- Preservar a agência dos demais participantes; feedback informa condições, não autoriza controle unilateral.
+- Manter investigação aberta por checkpoints versionados, sem laços infinitos nem descarte de contexto anterior.

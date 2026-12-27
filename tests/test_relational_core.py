@@ -527,5 +527,25 @@ class RelationalCoreTests(unittest.TestCase):
 
 
 
+    def test_malformed_registry_reference_types_return_findings_not_exceptions(self):
+        registry = valid_domain_registry()
+        registry["situated_rules"][0]["law_refs"] = [{}]
+        registry["fruit_feedback"]["status"] = {}
+        result = validate_domain_registry(registry, valid_model())
+        codes = {x["code"] for x in result["findings"]}
+        self.assertIn("SITUATED_RULE_LAW_REFS_INVALID", codes)
+        self.assertIn("DOMAIN_FRUIT_STATUS_INVALID", codes)
+
+    def test_malformed_rule_reference_types_return_findings_not_exceptions(self):
+        rule = valid_rule()
+        rule["relation_depth"] = {}
+        rule["mechanism_refs"] = [{}]
+        result = validate_rule_contract(rule, valid_model())
+        codes = {x["code"] for x in result["findings"]}
+        self.assertIn("RULE_RELATION_DEPTH_INVALID", codes)
+        self.assertIn("RULE_MECHANISM_REF_UNRESOLVED", codes)
+
+
+
 if __name__ == "__main__":
     unittest.main()

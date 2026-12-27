@@ -71,15 +71,22 @@ jobs:
           durable = json.loads(Path("data/horizon-cycle.v2.json").read_text(encoding="utf-8"))
           durable_ids = {item["target_id"] for item in durable["items"]}
           runtime_ids = {item["target_id"] for item in queue["items"]}
-          assert durable["manifest"]["target_count"] == len(durable_ids)
-          assert durable_ids == runtime_ids
-          assert {
-            item["target_id"]: item["target_type"] for item in durable["items"]
-          } == {
-            item["target_id"]: item["target_type"] for item in queue["items"]
-          }
+          assert durable["manifest"]["target_count"] == len(durable_ids) == 364
+          assert durable_ids.issubset(runtime_ids), "the v2 durable baseline must be preserved"
+          assert len(runtime_ids) == 404
+          added_ids = runtime_ids - durable_ids
+          assert len(added_ids) == 40, f"expected 39 structural additions plus one source recovery route, got {len(added_ids)}"
+          assert {f"RO-ORG-{i:02d}" for i in range(1, 20)}.issubset(added_ids)
+          assert {f"T{i:02d}" for i in range(1, 15)}.issubset(added_ids)
+          assert {f"CLASS-SLOT-{i:02d}" for i in range(1, 7)}.issubset(added_ids)
+          assert "ALT-RG-109-ORGAN-SOURCE-PROVENANCE-BLOCKED" in added_ids
+          durable_types = {item["target_id"]: item["target_type"] for item in durable["items"]}
+          runtime_types = {item["target_id"]: item["target_type"] for item in queue["items"]}
+          assert all(runtime_types[target_id] == target_type for target_id, target_type in durable_types.items())
           assert all(item["cycle_executed"] is False for item in durable["items"])
-          assert durable["manifest"]["category_count"] == queue["manifest"]["category_count"]
+          assert queue["manifest"]["category_count"] >= durable["manifest"]["category_count"]
+          for category, value in durable["manifest"]["by_category"].items():
+            assert queue["manifest"]["by_category"][category]["count"] >= value["count"]
           assert len([item for item in queue["items"] if item["target_type"] == "preflight_finding"]) == 19
           assert {f"ERROR-E{i}" for i in [64,65,66,67,68,69,70,71,72,75,76,77,78,79,80,81,82,83]}.issubset(runtime_ids)
           assert {"ERROR-E73-ENGINE","ERROR-E73-TRIDEVI","ERROR-E74-CI","ERROR-E74-BRAHMA"}.issubset(runtime_ids)

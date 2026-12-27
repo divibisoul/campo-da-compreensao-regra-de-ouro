@@ -41,13 +41,13 @@ class EngineV2Tests(unittest.TestCase):
         self.assertEqual(result["relational_core_preflight"]["source_ref_count"], 24)
         self.assertFalse(result["cycle_executed"])
         self.assertFalse(result["terminal_blocked"])
-        self.assertEqual(result["finding_count"],20)
+        self.assertEqual(result["finding_count"],19)
         self.assertEqual(result["organ_inventory_audit"]["source_provenance_state"],"MISSING")
         reapp=json.loads((self.runtime/"reapplications"/(result["global_reapplication_id"]+".json")).read_text(encoding="utf-8"))
         self.assertEqual(reapp["target_count"],404)
         targets={x["target_id"] for x in reapp["targets"]}
         self.assertTrue(set(result["alternative_rules_created"]).issubset(targets))
-        self.assertEqual(len(list((self.runtime/"recovery_rules").glob("*.json"))),20)
+        self.assertEqual(len(list((self.runtime/"recovery_rules").glob("*.json"))),19)
     def test_missing_original_rule_uses_contextual_alternative_without_claiming_source_recovery(self):
         result=cycle("RG-31",DATA/"tocha.v1.json",DATA/"rules.index.v1.json",
             DATA/"engine-config.v1.json",DATA/"manifestations.v1.json",

@@ -142,7 +142,9 @@ def validate_knowledge_state_reopening(state_machine: Any, current_state: Any, t
         return {"valid": False, "append_only_history_required": True,
                 "findings": [_finding("KNOWLEDGE_STATE_MACHINE_REQUIRED", path, "A state-machine contract is required.")]}
     states, policy = state_machine.get("states"), state_machine.get("reopening_policy")
-    if not isinstance(states, list) or current_state not in states or target_state not in states:
+    if not isinstance(states, list) or tuple(states) != KNOWLEDGE_STATE_ORDER:
+        findings.append(_finding("KNOWLEDGE_STATE_ORDER_INVALID", f"{path}.states", "Reopening requires the canonical seven-state order."))
+    elif current_state not in states or target_state not in states:
         findings.append(_finding("KNOWLEDGE_STATE_UNKNOWN", path, "Reopening states must belong to the declared state machine."))
     elif states.index(target_state) >= states.index(current_state):
         findings.append(_finding("KNOWLEDGE_STATE_REOPENING_DIRECTION_INVALID", path, "Reopening must return to an earlier state."))
@@ -179,6 +181,13 @@ def _validate_mechanism_recursivity_contract(contract: Any, registry: dict[str, 
         findings.append(_finding("MECHANISM_RULE_PREMATURELY_CANONIZED", f"{path}.proposal_status", "The derived rule must remain a non-canonized proposal."))
     if contract.get("audit_scope") != "ALL_REGISTERED_MECHANISMS" or contract.get("self_audit_required") is not True or contract.get("cross_audit_required") is not True or contract.get("no_mechanism_exempt_from_audit") is not True:
         findings.append(_finding("MECHANISM_RECURSIVITY_SCOPE_INVALID", path, "All mechanisms must audit themselves and each other; no audit mechanism is exempt."))
+    matrix = contract.get("reciprocal_audit_matrix")
+    required_matrix = {
+        "preventive_audits_preventive", "preventive_audits_generative",
+        "generative_audits_preventive", "generative_audits_generative",
+    }
+    if not isinstance(matrix, dict) or any(matrix.get(key) is not True for key in required_matrix):
+        findings.append(_finding("MECHANISM_RECIPROCAL_MATRIX_INCOMPLETE", f"{path}.reciprocal_audit_matrix", "Preventive and generative mechanisms must audit both their own class and the other class."))
     dimensions = contract.get("audit_dimensions")
     required_dimensions = {"IDENTITY", "ORIGIN", "PURPOSE", "INPUTS", "PRECONDITIONS", "OPERATION", "OUTPUTS", "OBSERVED_EFFECTS", "UNINTENDED_EFFECTS", "FAILURE_MODES", "PROVENANCE", "TESTS", "ROLLBACK"}
     if not isinstance(dimensions, list) or not all(isinstance(value, str) for value in dimensions) or not required_dimensions.issubset(set(dimensions)):
@@ -238,7 +247,7 @@ def _validate_generation_contract(contract: Any, registry: dict[str, Any], recor
     continuous_welcome = contract.get("continuous_welcome")
     reopen_triggers = continuous_welcome.get("reopen_triggers", []) if isinstance(continuous_welcome, dict) else []
     required_reopen_triggers = {"NEW_RELATION", "NEW_EVIDENCE", "NEW_EFFECT", "CONTRADICTION", "NEW_LIMIT"}
-    if not isinstance(continuous_welcome, dict) or not isinstance(reopen_triggers, list) or not all(isinstance(value, str) for value in reopen_triggers) or continuous_welcome.get("active_through_all_stages") is not True or continuous_welcome.get("reopen_on_new_relations") is not True or continuous_welcome.get("reopen_on_new_evidence") is not True or continuous_welcome.get("reopen_on_new_effects") is not True or continuous_welcome.get("investigation_does_not_end_at_intake") is not True or continuous_welcome.get("accumulation_without_investigation_allowed") is not False or not required_reopen_triggers.issubset(set(reopen_triggers)):
+    if not isinstance(continuous_welcome, dict) or not isinstance(reopen_triggers, list) or not all(isinstance(value, str) for value in reopen_triggers) or continuous_welcome.get("active_through_all_stages") is not True or continuous_welcome.get("reopen_on_new_relations") is not True or continuous_welcome.get("reopen_on_new_evidence") is not True or continuous_welcome.get("reopen_on_new_effects") is not True or continuous_welcome.get("investigation_does_not_end_at_intake") is not True or continuous_welcome.get("accumulation_without_investigation_allowed") is not False or continuous_welcome.get("history_preserved") is not True or continuous_welcome.get("no_final_inquiry_closure") is not True or not required_reopen_triggers.issubset(set(reopen_triggers)):
         findings.append(_finding("CONTINUOUS_WELCOME_INCOMPLETE", "generation_contract.continuous_welcome", "Welcome must remain active and reopen inquiry on new relations, evidence, effects, contradictions and limits."))
     elif continuous_welcome.get("stage_refs") != expected_stages:
         findings.append(_finding("CONTINUOUS_WELCOME_STAGE_COVERAGE_INVALID", "generation_contract.continuous_welcome.stage_refs", "Continuous welcome must cover all seven genealogical stages in order."))

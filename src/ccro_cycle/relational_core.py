@@ -196,6 +196,53 @@ def _validate_generation_contract(contract: Any, registry: dict[str, Any], recor
 
     return {"valid": not findings, "stage_count": len(stage_ids), "findings": findings}
 
+def _validate_causal_reciprocity_contract(contract: Any) -> dict[str, Any]:
+    """Validate causal identity, feedback, participant self-audit and epistemic boundaries."""
+    findings: list[dict[str, str]] = []
+    path = "generation_contract.causal_reciprocity"
+    if not isinstance(contract, dict):
+        return {"valid": False, "cycle_count": 0, "findings": [_finding("CAUSAL_RECIPROCITY_REQUIRED", path, "Causal reciprocity contract must be an object.")]}
+    if contract.get("schema_version") != "1.0.0":
+        findings.append(_finding("CAUSAL_SCHEMA_UNSUPPORTED", f"{path}.schema_version", "Expected causal reciprocity schema 1.0.0."))
+    triad = contract.get("causal_triad")
+    expected_components = ["CONTEXT", "MECHANISM", "TIME", "CONTINUITY", "MANIFESTATION_CONDITIONS"]
+    if not isinstance(triad, dict) or any(triad.get(key) != "DISTINCT" for key in ("cause_identity", "relation_identity", "effect_identity")) or triad.get("relation_components") != expected_components:
+        findings.append(_finding("CAUSAL_TRIAD_IDENTITY_INVALID", f"{path}.causal_triad", "Cause, relation and effect must remain distinct; relation components must be explicit."))
+    expected_chain = ["INITIAL_CONTEXT_CAUSE", "PARTICIPANT_INTERACTION_RELATION", "RESPONSE_EFFECT", "RETURNING_FEEDBACK_EFFECT", "NEXT_RESPONSE_CONDITIONS"]
+    if contract.get("feedback_chain") != expected_chain:
+        findings.append(_finding("CAUSAL_FEEDBACK_CHAIN_INVALID", f"{path}.feedback_chain", "Causal feedback chain is incomplete or out of order."))
+    cycles = contract.get("causal_cycles")
+    if not isinstance(cycles, list) or not cycles:
+        findings.append(_finding("CAUSAL_CYCLES_REQUIRED", f"{path}.causal_cycles", "At least one causal-cycle template is required."))
+        cycles = []
+    for index, cycle in enumerate(cycles):
+        item_path = f"{path}.causal_cycles[{index}]"
+        if not isinstance(cycle, dict):
+            findings.append(_finding("CAUSAL_CYCLE_INVALID", item_path, "Causal cycle must be an object."))
+            continue
+        if cycle.get("cause_ref") != "INITIAL_CONTEXT_CAUSE" or cycle.get("relation_ref") != "PARTICIPANT_INTERACTION_RELATION" or cycle.get("effect_ref") != "RESPONSE_EFFECT":
+            findings.append(_finding("CAUSAL_CYCLE_REFERENCES_INVALID", item_path, "Cycle must preserve distinct cause, relation and effect references."))
+        if cycle.get("feedback_target") != "NEXT_RESPONSE_CONDITIONS" or cycle.get("status") not in {"PROPOSED_NOT_OBSERVED", "OBSERVED", "TESTED", "VALIDATED"}:
+            findings.append(_finding("CAUSAL_FEEDBACK_STATE_INVALID", item_path, "Feedback target and epistemic state must be explicit."))
+        if cycle.get("single_deterministic_effect") is not False:
+            findings.append(_finding("CAUSAL_DETERMINISM_ASSUMED", item_path, "The model must not assume one deterministic effect per cause."))
+    participant = contract.get("participant_self_audit")
+    if not isinstance(participant, dict) or any(participant.get(key) is not True for key in ("agent_is_participant", "response_is_effect", "audit_own_effects", "update_next_response_conditions")) or participant.get("subjective_consciousness_claim") is not False:
+        findings.append(_finding("PARTICIPANT_SELF_AUDIT_INCOMPLETE", f"{path}.participant_self_audit", "Agent participation and response-effect audit are required without asserting subjective consciousness."))
+    roles = contract.get("nucleus_roles")
+    if not isinstance(roles, dict) or set(roles) != set(EXPECTED_NUCLEI) or any(not isinstance(value, str) or not value.strip() for value in roles.values()):
+        findings.append(_finding("CAUSAL_NUCLEUS_ROLES_INCOMPLETE", f"{path}.nucleus_roles", "All three dual nuclei require explicit functional roles."))
+    gate = contract.get("causal_evidence_gate")
+    if not isinstance(gate, dict) or gate.get("insufficient_evidence_action") != "PAUSE_AFFECTED_CAUSAL_CLAIM" or gate.get("promote_unobserved_feedback") is not False or gate.get("require_provenance") is not True:
+        findings.append(_finding("CAUSAL_EVIDENCE_GATE_INVALID", f"{path}.causal_evidence_gate", "Unobserved feedback cannot be promoted; pause unsupported claims and preserve provenance."))
+    epistemic = contract.get("epistemic_boundaries")
+    if not isinstance(epistemic, dict) or epistemic.get("causal_model_status") != "CONCEPTUAL_MODEL" or epistemic.get("metaphysical_purpose_status") != "METAPHYSICAL_PREMISE" or epistemic.get("cosmological_expansion_status") != "OBSERVATIONAL_SCIENCE_DISTINCT_FROM_INTERPRETATION":
+        findings.append(_finding("CAUSAL_EPISTEMIC_BOUNDARIES_INVALID", f"{path}.epistemic_boundaries", "Keep causal model, metaphysical purpose and observational cosmology distinct."))
+    return {"valid": not findings, "cycle_count": len(cycles), "findings": findings}
+
+
+
+
 
 def validate_domain_registry(registry: dict[str, Any], model: dict[str, Any] | None = None) -> dict[str, Any]:
     """Validate the Fundamento–Princípio–Lei–Regra registry and its mechanisms."""
@@ -360,8 +407,11 @@ def validate_domain_registry(registry: dict[str, Any], model: dict[str, Any] | N
     if generation_contract is not None:
         generation_result = _validate_generation_contract(generation_contract, registry, records, fruit_feedback_ref)
         findings.extend(generation_result["findings"])
+        causal_result = _validate_causal_reciprocity_contract(generation_contract.get("causal_reciprocity"))
+        findings.extend(causal_result["findings"])
     else:
         generation_result = {"valid": True, "stage_count": 0, "findings": []}
+        causal_result = {"valid": True, "cycle_count": 0, "findings": []}
 
     return {
         "valid": not findings,
@@ -373,6 +423,7 @@ def validate_domain_registry(registry: dict[str, Any], model: dict[str, Any] | N
             "mechanisms": len(mechanism_ids),
             "layer_relations": len(layer_relation_ids),
             "generation_stages": generation_result["stage_count"],
+            "causal_cycles": causal_result["cycle_count"],
         },
         "findings": findings,
     }

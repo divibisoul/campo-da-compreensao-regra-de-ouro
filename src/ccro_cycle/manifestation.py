@@ -654,7 +654,7 @@ def assess_manifestation(
 
     findings: list[str] = []
     history_contract = record.get("history_contract")
-    if not isinstance(history_contract, dict) or history_contract.get("append_only") is not True or history_contract.get("compare_and_swap_required") is not True or history_contract.get("persistence_owner") != "SARA" or history_contract.get("hash_chain") != "SHA-256":
+    if not isinstance(history_contract, dict) or history_contract.get("append_only") is not True or history_contract.get("compare_and_swap_required") is not True or history_contract.get("persistence_owner") != "SARA" or history_contract.get("hash_chain") != "SHA-256" or history_contract.get("durability_state") not in {"NOT_INTEGRATED", "NOT_CONFIGURED"}:
         return {
             "capability_id": record.get("capability_id"),
             "state": "BLOQUEADA",

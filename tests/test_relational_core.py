@@ -66,13 +66,13 @@ def valid_model():
             {"id": "R-CCRO", "scope": "CENTER_FIELD", "participants": ["CC", "RO"], "center_ref": "CC_RO_GOVERNANCE",
              "conditions": ["CC and RO remain distinct and operationally inseparable"], "fruit_ref": "F-CCRO", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE"},
             {"id": "R-CCxCC", "scope": "SELF_REFLEXIVE", "participants": ["CC"], "center_ref": "CC_RO_GOVERNANCE", "mode_ref": "CCxCC",
-             "conditions": ["CC audits its own definitions, sources and inferences"], "fruit_ref": "F-CCxCC"},
+             "conditions": ["CC audits its own definitions, sources and inferences"], "fruit_ref": "F-CCxCC", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE"},
             {"id": "R-ROxRO", "scope": "SELF_REFLEXIVE", "participants": ["RO"], "center_ref": "CC_RO_GOVERNANCE", "mode_ref": "ROxRO",
-             "conditions": ["RO audits its own reception, metabolization and correction"], "fruit_ref": "F-ROxRO"},
+             "conditions": ["RO audits its own reception, metabolization and correction"], "fruit_ref": "F-ROxRO", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE"},
             {"id": "R-CCxRO", "scope": "CENTER_FIELD", "participants": ["CC", "RO"], "center_ref": "CC_RO_GOVERNANCE", "mode_ref": "CCxRO",
-             "conditions": ["CC examines what RO metabolizes"], "fruit_ref": "F-CCxRO"},
+             "conditions": ["CC examines what RO metabolizes"], "fruit_ref": "F-CCxRO", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE"},
             {"id": "R-ROxCC", "scope": "CENTER_FIELD", "participants": ["RO", "CC"], "center_ref": "CC_RO_GOVERNANCE", "mode_ref": "ROxCC",
-             "conditions": ["RO metabolizes findings from CC and returns learning"], "fruit_ref": "F-ROxCC"},
+             "conditions": ["RO metabolizes findings from CC and returns learning"], "fruit_ref": "F-ROxCC", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE"},
         ],
     }
 

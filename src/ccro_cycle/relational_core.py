@@ -242,7 +242,7 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
 
         center_ref = relation.get("center_ref")
         mode_ref = relation.get("mode_ref")
-        if scope in {"CENTER_FIELD", "SELF_REFLEXIVE"}:
+        if isinstance(scope, str) and scope in {"CENTER_FIELD", "SELF_REFLEXIVE"}:
             if not isinstance(center_ref, str) or center_ref not in center_by_id:
                 findings.append(_finding("RELATION_CENTER_REF_INVALID", f"{path}.center_ref",
                                          "Center-scoped relations must reference a declared center field."))

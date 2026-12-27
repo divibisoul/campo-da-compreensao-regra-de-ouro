@@ -210,3 +210,18 @@ O avaliador é puro e determinístico. Timeout e rollback de operações externa
 - testes cobrem modelo válido, identidades ausentes, relações ausentes, simultaneidade, contrato incompleto, predicado válido, precondição falha e efeito proibido.
 
 **Não abrangido:** canonização teológica, validação científica de premissas metafísicas, execução de todas as 149 RG, integração distribuída SOUL, persistência runtime, deploy ou E2E. Os quatro modos estão modelados como contratos; permanecem NOT_RUN até receberem aplicação e evidência reais.
+
+
+## Fé como relação própria — schema do núcleo 1.2.0
+
+A fé foi acrescentada ao modelo como relação de primeira classe, sem ser convertida em uma modalidade de hipótese científica nem em prova empírica automática.
+
+- faith_ref identifica a capacidade relacional de fé;
+- relation_ref aponta para uma relação distinta;
+- subject_ref e object_ref preservam sujeito e objeto sem pressupor que terceiros compartilhem a crença;
+- orientation declara FAITH_AS_REGRA_DE_OURO;
+- epistemic_status preserva USER_MODEL_PREMISE;
+- epistemic_boundary explicita que a fé pode orientar confiança, ação e investigação diante do ainda não compreendido, sem justificar obediência cega, imposição ou conversão automática em fato empírico;
+- fruit_refs são referências independentes. O fruto atual permanece NOT_OBSERVED/INDETERMINATE.
+
+O núcleo relacional passa a schema_version 1.2.0 e inclui scope FAITH_RELATION. Isso não cria uma quarta divindade nem altera os seis membros dos três núcleos duais. A fé é um modo relacional que participa do campo CC–RO e pode ser associada a regras quando pertinente.

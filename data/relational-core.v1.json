@@ -49,7 +49,7 @@
     },
     {
       "path": "tests/test_relational_core.py",
-      "git_blob_sha1": "0f706adc8080f4cf29b73001b189d3801294846a",
+      "git_blob_sha1": "1058cb0117837ec65035f83557208d01e28c1860",
       "role": "Dual-triune and faith relation validator tests."
     },
     {

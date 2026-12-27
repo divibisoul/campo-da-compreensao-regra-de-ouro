@@ -104,10 +104,76 @@ def audit_inventory(tocha: dict[str, Any], rules_doc: dict[str, Any]) -> dict[st
             "all_rule_ids_unique":True,"cycle_executions_confirmed":sum(1 for r in rules if r.get("cycle_executed") is True),
             "issues":issues}
 
-def build_global_reapplication_targets(rules_doc: dict[str, Any], manifestations: dict[str, Any]) -> list[dict[str, Any]]:
+def audit_organ_inventory(
+    organ_inventory: dict[str, Any],
+    repository_root: Path | None = None,
+) -> dict[str, Any]:
+    if not isinstance(organ_inventory, dict):
+        raise ValueError("organ inventory must be a JSON object")
+    section = organ_inventory.get("organ_inventory")
+    if not isinstance(section, dict):
+        raise ValueError("organ inventory section is required")
+    organs = section.get("organs")
+    if not isinstance(organs, list) or len(organs) != 19:
+        raise ValueError("CC-1-30-1 requires exactly 19 organ entries")
+    seen: set[str] = set()
+    for index, organ in enumerate(organs):
+        if not isinstance(organ, list) or len(organ) < 3:
+            raise ValueError(f"organ entry {index} must preserve [id, name, definition]")
+        organ_id, organ_name, organ_definition = organ[:3]
+        if not all(isinstance(value, str) and value.strip() for value in (organ_id, organ_name, organ_definition)):
+            raise ValueError(f"organ entry {index} has malformed identity, name or definition")
+        if organ_id in seen:
+            raise ValueError(f"duplicate CC-1-30-1 organ ID: {organ_id}")
+        seen.add(organ_id)
+
+    source_ref = section.get("source_ref")
+    source_sha = section.get("source_sha")
+    source_state = "NOT_DECLARED"
+    if isinstance(source_ref, str) and source_ref.strip() and isinstance(source_sha, str) and re.fullmatch(r"[a-fA-F0-9]{40}", source_sha):
+        root = repository_root or Path(__file__).resolve().parents[2]
+        relative = Path(source_ref)
+        if relative.is_absolute() or ".." in relative.parts or not relative.parts or relative.parts[0] != "data":
+            source_state = "UNSAFE"
+        else:
+            candidate = (root / relative).resolve()
+            base = root.resolve()
+            if candidate != base and base not in candidate.parents:
+                source_state = "UNSAFE"
+            elif not candidate.is_file():
+                source_state = "MISSING"
+            else:
+                raw = candidate.read_bytes()
+                blob = f"blob {len(raw)}\0".encode("ascii") + raw
+                actual = hashlib.sha1(blob).hexdigest()
+                source_state = "VERIFIED" if actual.lower() == source_sha.lower() else "HASH_MISMATCH"
+    return {
+        "record_id": organ_inventory.get("record_id"),
+        "inventory_status": organ_inventory.get("status"),
+        "organ_count": len(organs),
+        "source_ref": source_ref,
+        "source_sha": source_sha,
+        "source_provenance_state": source_state,
+        "semantic_review_state": section.get("audit_state", "NOT_DECLARED"),
+        "five_layers_state": section.get("five_layers_state", "NOT_DECLARED"),
+        "cycle_executed_count": 0,
+        "canonicality": "BLOCKED_SOURCE",
+    }
+
+
+def build_global_reapplication_targets(
+    rules_doc: dict[str, Any],
+    manifestations: dict[str, Any],
+    organ_inventory: dict[str, Any] | None = None,
+) -> list[dict[str, Any]]:
+    if organ_inventory is None:
+        inventory_path = Path(__file__).resolve().parents[2] / "data" / "ccro-rule-family-inventory.v1.json"
+        organ_inventory = load_json(inventory_path)
+    organ_audit = audit_organ_inventory(organ_inventory)
+    organ_section = organ_inventory["organ_inventory"]
     targets: list[dict[str, Any]] = []
-    def add(target_id: str, target_type: str, label: str) -> None:
-        targets.append({"target_id":target_id,"target_type":target_type,"label":label})
+    def add(target_id: str, target_type: str, label: str, **metadata: Any) -> None:
+        targets.append({"target_id":target_id,"target_type":target_type,"label":label,**metadata})
     add("CC","core","Campo da Compreensão")
     add("RO","core","Regra de Ouro")
     add("HABILIDADE","metaphysical_model","Habilidade Divina — premissa interna do modelo")
@@ -165,8 +231,29 @@ def build_global_reapplication_targets(rules_doc: dict[str, Any], manifestations
     for extra in rules_doc.get("additional_horizon_targets", []):
         add(extra["id"],extra.get("target_type","additional_horizon_target"),extra.get("label",extra["id"]))
     add("CLAIM-STATUS-MODEL","epistemic_model","Classificação epistemológica aplicada a afirmações (claims), não a entidades")
-    for i in range(1,9): add(f"STATE-SLOT-{i:02d}","claim_state_slot","Estado epistemológico de claim; definição canônica pendente")
-    for i in range(1,4): add(f"GATE-{i}","gate","Critérios canônicos pendentes")
+    for i in range(1,9):
+        add(f"STATE-SLOT-{i:02d}","claim_state_slot","Estado epistemológico de claim; definição canônica pendente",
+            structure_id="CC-1-30-1",component_role="claim_state_slot",canonicality="BLOCKED_SOURCE",cycle_executed=False)
+    for i in range(1,4):
+        add(f"GATE-{i}","gate","Critérios canônicos pendentes",
+            structure_id="CC-1-30-1",component_role="gate",canonicality="BLOCKED_SOURCE",cycle_executed=False)
+    for organ in organ_section["organs"]:
+        organ_id, organ_name, organ_definition = organ[:3]
+        add(organ_id,"ccro_organ",organ_name,
+            structure_id="CC-1-30-1",component_role="organ",
+            source_definition=organ_definition,
+            source_ref=organ_audit["source_ref"],source_sha=organ_audit["source_sha"],
+            source_provenance_state=organ_audit["source_provenance_state"],
+            canonicality="BLOCKED_SOURCE",
+            semantic_review_state="RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+            five_layers_state="CONTENT_PENDING_FOR_ALL_19",cycle_executed=False)
+    for i in range(1,15):
+        add(f"T{i:02d}","original_dimension_slot",f"T{i:02d} — definição canônica original não recuperada",
+            namespace="T01-T14",canonicality="BLOCKED_SOURCE",cycle_executed=False)
+    for i in range(1,7):
+        add(f"CLASS-SLOT-{i:02d}","classification_class_slot",
+            f"Classe {i:02d} — nome e definição canônicos não recuperados",
+            namespace="SIX-CLASSES",canonicality="BLOCKED_SOURCE",cycle_executed=False)
     for i in range(1,10): add(f"SDTAN-PHASE-{i:02d}","sdtan_phase","Definição canônica pendente")
     return targets
 

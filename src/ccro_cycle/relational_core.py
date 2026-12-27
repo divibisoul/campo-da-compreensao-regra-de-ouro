@@ -9,7 +9,7 @@ from __future__ import annotations
 import re
 from typing import Any
 
-SCHEMA_VERSION = "1.2.0"
+SCHEMA_VERSION = "1.3.0"
 
 EXPECTED_NUCLEI = {
     "BRAHMA_SARASWATI": {"BRAHMA", "SARASWATI"},
@@ -52,8 +52,185 @@ ALLOWED_FAITH_STATUSES = {"DECLARED", "PROPOSED", "ACTIVE", "NOT_ASSESSED", "INC
 ALLOWED_FAITH_EPISTEMIC_STATUSES = {"USER_MODEL_PREMISE", "MODEL_INTERPRETATION", "HYPOTHESIS", "OBSERVED", "INDETERMINATE"}
 
 
+ALLOWED_DOMAIN_EPISTEMIC_STATES = {
+    "USER_MODEL_PREMISE", "MODEL_PREMISE", "MODEL_INTERPRETATION",
+    "TRADITION_SOURCE_SUPPORTED", "SCIENTIFIC_GENERALIZATION", "FORMAL_SYSTEM",
+    "USER_SUPPLIED_DEFINITION", "EMPIRICAL", "HYPOTHESIS", "UNMEASURABLE",
+    "OPEN_CONFLICT", "INDETERMINATE",
+}
+ALLOWED_LAW_KINDS = {
+    "RELATIONAL_REGULARITY", "NATURAL_PHYSICAL", "LOGICAL_MATHEMATICAL",
+    "SYSTEMIC", "JURIDICAL_NORMATIVE",
+}
+ALLOWED_RELATION_DEPTHS = {
+    "UNASSESSED", "LOCAL", "MULTI_PARTY", "CROSS_NUCLEUS", "RECURSIVE", "FEDERATED",
+}
+JURIDICAL_LAW_DEFINITION = (
+    "É uma norma obrigatória, escrita e formal, criada por uma autoridade competente. "
+    "Serve para garantir o cumprimento dos princípios na prática, prevendo punições para quem a descumprir."
+)
+
+
+
 def _finding(code: str, path: str, detail: str) -> dict[str, str]:
     return {"code": code, "path": path, "detail": detail}
+
+
+
+
+def validate_domain_registry(registry: dict[str, Any], model: dict[str, Any] | None = None) -> dict[str, Any]:
+    """Validate the Fundamento–Princípio–Lei–Regra registry and its mechanisms."""
+    findings: list[dict[str, str]] = []
+    if not isinstance(registry, dict):
+        return {"valid": False, "counts": {}, "findings": [_finding("DOMAIN_REGISTRY_NOT_OBJECT", "domain_registry", "Expected a domain registry object.")]}
+
+    if registry.get("schema_version") != "1.0.0":
+        findings.append(_finding("DOMAIN_REGISTRY_SCHEMA_UNSUPPORTED", "domain_registry.schema_version", "Expected domain registry schema 1.0.0."))
+
+    collections = ("foundations", "principles", "laws", "situated_rules", "mechanisms")
+    ids: dict[str, str] = {}
+    records: dict[str, dict[str, Any]] = {}
+    for collection in collections:
+        values = registry.get(collection)
+        if not isinstance(values, list) or not values:
+            findings.append(_finding("DOMAIN_REGISTRY_COLLECTION_REQUIRED", f"domain_registry.{collection}", f"{collection} must be a non-empty list."))
+            continue
+        for index, item in enumerate(values):
+            path = f"domain_registry.{collection}[{index}]"
+            if not isinstance(item, dict):
+                findings.append(_finding("DOMAIN_REGISTRY_RECORD_NOT_OBJECT", path, "Registry record must be an object."))
+                continue
+            record_id = item.get("id")
+            definition = item.get("definition")
+            if not isinstance(record_id, str) or not record_id.strip():
+                findings.append(_finding("DOMAIN_REGISTRY_ID_REQUIRED", f"{path}.id", "Stable record ID is required."))
+                continue
+            if record_id in ids:
+                findings.append(_finding("DOMAIN_REGISTRY_ID_DUPLICATED", f"{path}.id", f"ID already belongs to {ids[record_id]}."))
+            else:
+                ids[record_id] = collection
+                records[record_id] = item
+            if not isinstance(definition, str) or not definition.strip():
+                findings.append(_finding("DOMAIN_REGISTRY_DEFINITION_REQUIRED", f"{path}.definition", "A non-empty definition is required."))
+            epistemic = item.get("epistemic_status")
+            if not isinstance(epistemic, str) or epistemic not in ALLOWED_DOMAIN_EPISTEMIC_STATES:
+                findings.append(_finding("DOMAIN_REGISTRY_EPISTEMIC_STATUS_INVALID", f"{path}.epistemic_status", "Epistemic status must remain explicit."))
+            for key in ("name", "scope"):
+                if not isinstance(item.get(key), str) or not item[key].strip():
+                    findings.append(_finding("DOMAIN_REGISTRY_FIELD_REQUIRED", f"{path}.{key}", f"{key} must be a non-empty string."))
+
+    foundation_ids = {key for key, value in ids.items() if value == "foundations"}
+    principle_ids = {key for key, value in ids.items() if value == "principles"}
+    law_ids = {key for key, value in ids.items() if value == "laws"}
+    rule_ids = {key for key, value in ids.items() if value == "situated_rules"}
+    mechanism_ids = {key for key, value in ids.items() if value == "mechanisms"}
+
+    for index, law in enumerate(registry.get("laws", []) if isinstance(registry.get("laws"), list) else []):
+        if not isinstance(law, dict):
+            continue
+        path = f"domain_registry.laws[{index}]"
+        law_kind = law.get("law_kind")
+        if not isinstance(law_kind, str) or law_kind not in ALLOWED_LAW_KINDS:
+            findings.append(_finding("DOMAIN_LAW_KIND_INVALID", f"{path}.law_kind", "Unsupported law category."))
+        if law_kind == "JURIDICAL_NORMATIVE" and law.get("definition") != JURIDICAL_LAW_DEFINITION:
+            findings.append(_finding("JURIDICAL_LAW_DEFINITION_DRIFT", f"{path}.definition", "The formal juridical definition must be preserved exactly and remain distinct from natural/systemic law."))
+        nucleus_refs = law.get("nucleus_refs", [])
+        if not isinstance(nucleus_refs, list) or any(value not in EXPECTED_NUCLEI for value in nucleus_refs):
+            findings.append(_finding("DOMAIN_LAW_NUCLEUS_REFS_INVALID", f"{path}.nucleus_refs", "Law nucleus references must resolve to declared dual nuclei."))
+
+    for index, rule in enumerate(registry.get("situated_rules", []) if isinstance(registry.get("situated_rules"), list) else []):
+        if not isinstance(rule, dict):
+            continue
+        path = f"domain_registry.situated_rules[{index}]"
+        if rule.get("foundation_ref") not in foundation_ids:
+            findings.append(_finding("SITUATED_RULE_FOUNDATION_UNRESOLVED", f"{path}.foundation_ref", "Situated rule must resolve to a registered foundation."))
+        if rule.get("principle_ref") not in principle_ids:
+            findings.append(_finding("SITUATED_RULE_PRINCIPLE_UNRESOLVED", f"{path}.principle_ref", "Situated rule must resolve to a registered principle."))
+        law_refs = rule.get("law_refs")
+        if not isinstance(law_refs, list) or not law_refs or any(value not in law_ids for value in law_refs):
+            findings.append(_finding("SITUATED_RULE_LAW_REFS_INVALID", f"{path}.law_refs", "Situated rule must resolve to one or more registered laws."))
+        mechanism_refs = rule.get("mechanism_refs")
+        if not isinstance(mechanism_refs, list) or not mechanism_refs or any(value not in mechanism_ids for value in mechanism_refs):
+            findings.append(_finding("SITUATED_RULE_MECHANISM_REFS_INVALID", f"{path}.mechanism_refs", "Situated rule must resolve to registered mechanisms."))
+        if rule.get("relation_depth") not in ALLOWED_RELATION_DEPTHS:
+            findings.append(_finding("SITUATED_RULE_RELATION_DEPTH_INVALID", f"{path}.relation_depth", "Relation depth must be explicit."))
+        faith_ref = rule.get("faith_relation_ref")
+        if faith_ref is not None:
+            faith_ids = {
+                item.get("faith_ref") for item in (model or {}).get("faith_relations", [])
+                if isinstance(item, dict)
+            }
+            if faith_ref not in faith_ids:
+                findings.append(_finding("SITUATED_RULE_FAITH_REF_UNRESOLVED", f"{path}.faith_relation_ref", "Faith rule must resolve to a declared faith relation."))
+
+    for index, mechanism in enumerate(registry.get("mechanisms", []) if isinstance(registry.get("mechanisms"), list) else []):
+        if not isinstance(mechanism, dict):
+            continue
+        path = f"domain_registry.mechanisms[{index}]"
+        for key in ("inputs", "preconditions", "outputs", "failure_modes", "tests"):
+            value = mechanism.get(key)
+            if not isinstance(value, list) or not value or not all(isinstance(item, str) and item.strip() for item in value):
+                findings.append(_finding("DOMAIN_MECHANISM_LIST_REQUIRED", f"{path}.{key}", f"{key} must be a non-empty list of statements."))
+        for key in ("operation", "owner", "authorization", "timeout_policy", "rollback_policy"):
+            value = mechanism.get(key)
+            if not isinstance(value, str) or not value.strip():
+                findings.append(_finding("DOMAIN_MECHANISM_FIELD_REQUIRED", f"{path}.{key}", f"{key} must be explicit."))
+
+    layer_relations = registry.get("layer_relations")
+    if not isinstance(layer_relations, list) or not layer_relations:
+        findings.append(_finding("DOMAIN_LAYER_RELATIONS_REQUIRED", "domain_registry.layer_relations", "Relations among the four layers must be explicit."))
+        layer_relations = []
+    layer_relation_ids: set[str] = set()
+    fruit_feedback = registry.get("fruit_feedback")
+    fruit_feedback_ref = fruit_feedback.get("fruit_ref") if isinstance(fruit_feedback, dict) else None
+    for index, relation in enumerate(layer_relations):
+        path = f"domain_registry.layer_relations[{index}]"
+        if not isinstance(relation, dict):
+            findings.append(_finding("DOMAIN_LAYER_RELATION_NOT_OBJECT", path, "Layer relation must be an object."))
+            continue
+        relation_id = relation.get("id")
+        if not isinstance(relation_id, str) or not relation_id or relation_id in layer_relation_ids:
+            findings.append(_finding("DOMAIN_LAYER_RELATION_ID_INVALID", f"{path}.id", "Layer relation ID must be unique."))
+        else:
+            layer_relation_ids.add(relation_id)
+        if relation.get("from_ref") not in records:
+            findings.append(_finding("DOMAIN_LAYER_FROM_UNRESOLVED", f"{path}.from_ref", "Source layer reference is unresolved."))
+        if relation.get("to_ref") not in records and relation.get("to_ref") != fruit_feedback_ref:
+            findings.append(_finding("DOMAIN_LAYER_TO_UNRESOLVED", f"{path}.to_ref", "Target must resolve to a layer record or the separate fruit feedback identity."))
+        if not isinstance(relation.get("relation_kind"), str) or not relation["relation_kind"].strip():
+            findings.append(_finding("DOMAIN_LAYER_RELATION_KIND_REQUIRED", f"{path}.relation_kind", "Relation kind must be explicit."))
+        if relation.get("simultaneous") is not True:
+            findings.append(_finding("DOMAIN_LAYER_RELATION_NOT_SIMULTANEOUS", f"{path}.simultaneous", "Layer relations are simultaneous/recursive, not a fixed chronology."))
+
+    if not isinstance(fruit_feedback, dict):
+        findings.append(_finding("DOMAIN_FRUIT_FEEDBACK_REQUIRED", "domain_registry.fruit_feedback", "Fruit feedback contract is required."))
+    else:
+        if not isinstance(fruit_feedback_ref, str) or not fruit_feedback_ref or fruit_feedback_ref in records:
+            findings.append(_finding("DOMAIN_FRUIT_IDENTITY_INVALID", "domain_registry.fruit_feedback.fruit_ref", "Fruit must have a distinct identity, separate from all domain layers."))
+        feeds_back = fruit_feedback.get("feeds_back_to")
+        if not isinstance(feeds_back, list) or not feeds_back or any(value not in records for value in feeds_back):
+            findings.append(_finding("DOMAIN_FRUIT_FEEDBACK_TARGETS_INVALID", "domain_registry.fruit_feedback.feeds_back_to", "Fruit feedback must reference registered layers without becoming a layer."))
+        if fruit_feedback.get("status") not in ALLOWED_FRUIT_STATUSES:
+            findings.append(_finding("DOMAIN_FRUIT_STATUS_INVALID", "domain_registry.fruit_feedback.status", "Fruit status must be explicit."))
+        if fruit_feedback.get("classification") not in ALLOWED_FRUIT_CLASSIFICATIONS:
+            findings.append(_finding("DOMAIN_FRUIT_CLASSIFICATION_INVALID", "domain_registry.fruit_feedback.classification", "Fruit classification must be explicit."))
+
+    fruit_policy = registry.get("fruit_policy")
+    if not isinstance(fruit_policy, dict) or fruit_policy.get("fruit_is_rule") is not False or fruit_policy.get("distinct_reference_required") is not True:
+        findings.append(_finding("DOMAIN_FRUIT_POLICY_INVALID", "domain_registry.fruit_policy", "Fruit must remain distinct from rules and require its own reference."))
+
+    return {
+        "valid": not findings,
+        "counts": {
+            "foundations": len(foundation_ids),
+            "principles": len(principle_ids),
+            "laws": len(law_ids),
+            "situated_rules": len(rule_ids),
+            "mechanisms": len(mechanism_ids),
+            "layer_relations": len(layer_relation_ids),
+        },
+        "findings": findings,
+    }
 
 
 def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
@@ -495,6 +672,9 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
                 findings.append(_finding("MODEL_SOURCE_BLOB_SHA_INVALID", f"{source_path}.git_blob_sha1",
                                          "Source provenance requires a 40-character Git blob SHA-1."))
 
+    domain_result = validate_domain_registry(model.get("domain_registry"), model)
+    findings.extend(domain_result["findings"])
+
     if model.get("simultaneous") is not True:
         findings.append(_finding("SIMULTANEITY_NOT_DECLARED", "simultaneous",
                                  "The three divine nuclei must be represented as co-present, not a fixed chronology."))
@@ -508,10 +688,11 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
         "center_count": len(center_by_id),
         "recursive_mode_count": recursive_mode_count,
         "source_ref_count": len(source_refs) if isinstance(source_refs, list) else 0,
+        "domain_registry_counts": domain_result["counts"],
         "findings": findings,
     }
 
-def validate_rule_contract(contract: dict[str, Any]) -> dict[str, Any]:
+def validate_rule_contract(contract: dict[str, Any], model: dict[str, Any] | None = None) -> dict[str, Any]:
     """Require the full semantic + engineering specification of a rule."""
     if not isinstance(contract, dict):
         return {"valid": False, "findings": [_finding("RULE_NOT_OBJECT", "$", "Rule must be an object.")]}
@@ -520,7 +701,8 @@ def validate_rule_contract(contract: dict[str, Any]) -> dict[str, Any]:
         "id", "kind", "definition", "source_refs", "scope", "preconditions",
         "inputs", "outputs", "invalid_states", "timeout_policy", "rollback_policy",
         "operational_mechanism", "tests", "epistemic_state", "engineering_state",
-        "foundation_ref", "principle_ref", "law_ref", "situated_rule", "relation_refs", "fruit_ref",
+        "foundation_ref", "principle_ref", "law_ref", "situated_rule", "situated_rule_ref",
+        "relation_refs", "relation_depth", "mechanism_refs", "fruit_ref",
         "fruit_status", "fruit_classification",
     }
     findings = []
@@ -569,6 +751,54 @@ def validate_rule_contract(contract: dict[str, Any]) -> dict[str, Any]:
     ):
         findings.append(_finding("RULE_FRUIT_ID_COLLISION", "fruit_ref",
                                  "A fruit reference must remain distinct from the rule and its relation references."))
+
+
+    for key in ("id", "definition", "scope", "foundation_ref", "principle_ref", "law_ref", "situated_rule", "situated_rule_ref"):
+        if not isinstance(contract.get(key), str) or not contract[key].strip():
+            findings.append(_finding("RULE_TEXT_FIELD_INVALID", key, f"{key} must be a non-empty string."))
+
+    if contract.get("relation_depth") not in ALLOWED_RELATION_DEPTHS:
+        findings.append(_finding("RULE_RELATION_DEPTH_INVALID", "relation_depth", "Relation depth must be explicit."))
+
+    mechanism_refs = contract.get("mechanism_refs")
+    if not isinstance(mechanism_refs, list) or not mechanism_refs or not all(
+        isinstance(value, str) and value.strip() for value in mechanism_refs
+    ):
+        findings.append(_finding("RULE_MECHANISM_REFS_INVALID", "mechanism_refs", "Rule must reference one or more explicit mechanisms."))
+
+    source_refs = contract.get("source_refs")
+    if not isinstance(source_refs, list) or not source_refs or not all(
+        isinstance(value, str) and value.strip() for value in source_refs
+    ):
+        findings.append(_finding("RULE_SOURCE_REFS_INVALID", "source_refs", "Rule provenance must be a non-empty list of source references."))
+
+    if model is not None:
+        registry = model.get("domain_registry") if isinstance(model, dict) else None
+        if not isinstance(registry, dict):
+            findings.append(_finding("RULE_DOMAIN_REGISTRY_MISSING", "model.domain_registry", "Rule reference resolution requires the domain registry."))
+        else:
+            def ids(collection: str) -> set[str]:
+                values = registry.get(collection, [])
+                return {item.get("id") for item in values if isinstance(item, dict) and isinstance(item.get("id"), str)}
+            if contract.get("foundation_ref") not in ids("foundations"):
+                findings.append(_finding("RULE_FOUNDATION_REF_UNRESOLVED", "foundation_ref", "Foundation reference does not resolve."))
+            if contract.get("principle_ref") not in ids("principles"):
+                findings.append(_finding("RULE_PRINCIPLE_REF_UNRESOLVED", "principle_ref", "Principle reference does not resolve."))
+            if contract.get("law_ref") not in ids("laws"):
+                findings.append(_finding("RULE_LAW_REF_UNRESOLVED", "law_ref", "Law reference does not resolve."))
+            if contract.get("situated_rule_ref") not in ids("situated_rules"):
+                findings.append(_finding("RULE_SITUATED_RULE_REF_UNRESOLVED", "situated_rule_ref", "Situated rule reference does not resolve."))
+            if any(value not in ids("mechanisms") for value in mechanism_refs if isinstance(value, str)):
+                findings.append(_finding("RULE_MECHANISM_REF_UNRESOLVED", "mechanism_refs", "One or more mechanism references do not resolve."))
+            relation_ids = {
+                item.get("id") for item in model.get("relations", [])
+                if isinstance(item, dict) and isinstance(item.get("id"), str)
+            }
+            if isinstance(relation_refs, list) and any(value not in relation_ids for value in relation_refs):
+                findings.append(_finding("RULE_RELATION_REF_UNRESOLVED", "relation_refs", "One or more relation references do not resolve."))
+            registry_ids = set().union(*(ids(key) for key in ("foundations", "principles", "laws", "situated_rules", "mechanisms")))
+            if isinstance(fruit_ref, str) and fruit_ref in registry_ids:
+                findings.append(_finding("RULE_FRUIT_DOMAIN_ID_COLLISION", "fruit_ref", "Fruit identity must remain distinct from every domain-layer and mechanism identity."))
 
     preconditions = contract.get("preconditions")
     if not isinstance(preconditions, list):

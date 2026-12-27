@@ -75,6 +75,7 @@ jobs:
           assert durable_ids.issubset(runtime_ids), "the v2 durable baseline must be preserved"
           assert len(runtime_ids) == 404
           added_ids = runtime_ids - durable_ids
+          print({"added_target_ids": sorted(added_ids), "runtime_target_count": len(runtime_ids), "durable_target_count": len(durable_ids)})
           assert len(added_ids) == 40, f"expected 39 structural additions plus one source recovery route, got {len(added_ids)}"
           assert {f"RO-ORG-{i:02d}" for i in range(1, 20)}.issubset(added_ids)
           assert {f"T{i:02d}" for i in range(1, 15)}.issubset(added_ids)

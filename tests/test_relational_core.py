@@ -64,6 +64,8 @@ def valid_rule():
         "principle_ref": "P-PROVENANCE",
         "law_ref": "L-INTEGRITY",
         "situated_rule": "Require source_id for change requests.",
+        "relation_refs": ["REL-CHANGE-PROVENANCE"],
+        "fruit_ref": "FRUIT-CHANGE-DECISION",
         "effect": "ALLOW",
         "on_precondition_failure": "REQUIRE_REVIEW",
     }
@@ -90,6 +92,13 @@ class RelationalCoreTests(unittest.TestCase):
         self.assertFalse(result["valid"])
         self.assertIn("CROSS_NUCLEUS_RELATION_MISSING",
                       {x["code"] for x in result["findings"]})
+
+    def test_malformed_member_type_returns_findings_not_exception(self):
+        model = valid_model()
+        model["nuclei"][0]["members"] = 7
+        result = validate_core_model(model)
+        self.assertFalse(result["valid"])
+        self.assertIn("DUAL_MEMBERSHIP_MISMATCH", {x["code"] for x in result["findings"]})
 
     def test_rejects_non_simultaneous_model(self):
         model = valid_model()

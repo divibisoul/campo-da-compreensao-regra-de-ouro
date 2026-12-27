@@ -248,11 +248,14 @@ class ManifestationEvidenceBindingTests(unittest.TestCase):
         return create_capability_record(**values)
 
     def artifact_ref(self):
-        path, digest = self.write_bytes("artifacts/ccro-relation.py", b"artifact-source-snapshot-v1")
+        artifact_bytes = b"artifact-source-snapshot-v1"
+        path, digest = self.write_bytes("artifacts/ccro-relation.py", artifact_bytes)
+        git_blob_payload = f"blob {len(artifact_bytes)}\\0".encode("ascii") + artifact_bytes
         return {
             "artifact_id": ARTIFACT_ID,
             "path": path,
             "sha256": digest,
+            "git_blob_sha1": hashlib.sha1(git_blob_payload).hexdigest(),
             "source_commit": SOURCE_COMMIT,
             "kind": "PYTHON_SOURCE",
             "version": "1.2.0",
@@ -268,6 +271,7 @@ class ManifestationEvidenceBindingTests(unittest.TestCase):
             "captured_at": CAPTURED_AT,
             "artifact_path": artifact["path"],
             "artifact_sha256": artifact["sha256"],
+            "artifact_git_blob_sha1": artifact["git_blob_sha1"],
             "observed_behavior_sha256": _test_sha256(observed_behavior.encode("utf-8")),
         }
         payload.update(overrides or {})
@@ -583,6 +587,46 @@ class ManifestationEvidenceBindingTests(unittest.TestCase):
         self.assertIn("HISTORY_INVALID", result["findings"])
         with self.assertRaises(ValueError):
             history_head_hash(record)
+
+
+
+    def test_artifact_git_blob_sha1_mismatch_prevents_manifestation(self):
+        record = self.manifested_record()
+        record["artifact_ref"]["git_blob_sha1"] = "0" * 40
+        result = assess_manifestation(record, self.root)
+        self.assertEqual(result["state"], "PROJETADA")
+        self.assertIn("ARTIFACT_GIT_BLOB_SHA1_MISMATCH", result["findings"])
+
+    def test_input_acceptance_invariant_cannot_be_weakened(self):
+        record = self.base_record()
+        record["accepted_input_classes"].remove("failure")
+        result = assess_manifestation(record, self.root)
+        self.assertEqual(result["state"], "BLOQUEADA")
+        self.assertIn("INPUT_ACCEPTANCE_INVARIANT_BROKEN", result["findings"])
+
+    def test_history_owner_and_cas_contract_cannot_be_replaced(self):
+        record = self.base_record()
+        record["history_contract"]["persistence_owner"] = "LOCAL"
+        result = assess_manifestation(record, self.root)
+        self.assertEqual(result["state"], "BLOQUEADA")
+        self.assertIn("HISTORY_CONTRACT_INVALID", result["findings"])
+
+    def test_runtime_scope_malformed_type_returns_finding_not_exception(self):
+        record = self.manifested_record()
+        self.add_valid_test_bundle(record)
+        record["runtime_observation"] = {"status": "OBSERVED", "scope": []}
+        result = assess_manifestation(record, self.root)
+        self.assertEqual(result["state"], "VERIFICADA")
+        self.assertIn("RUNTIME_CONTRACT_INCOMPLETE", result["findings"])
+
+    def test_boolean_pass_count_is_not_accepted_as_integer_evidence(self):
+        record = self.manifested_record()
+        self.add_valid_test_bundle(record)
+        record["tests"]["passed_count"] = True
+        result = assess_manifestation(record, self.root)
+        self.assertEqual(result["state"], "MANIFESTADA")
+        self.assertEqual(result["engineering_state"], "INDETERMINATE")
+        self.assertIn("TEST_PASS_COUNT_INVALID", result["findings"])
 
 
 

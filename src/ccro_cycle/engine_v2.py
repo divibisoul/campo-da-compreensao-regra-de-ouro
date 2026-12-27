@@ -212,9 +212,9 @@ def build_global_reapplication_targets(
     for i,item in enumerate(manifestations.get("systems", []),1): add(f"SYSTEM-{i:02d}","system",item.get("name",str(item)))
     for i,item in enumerate(manifestations.get("families", []),1): add(f"FAMILY-{i:02d}","family",item)
     for i,label in enumerate(manifestations.get("audit_dimensions", []),1):
-        add(f"AUDIT-DIMENSION-{i:02d}","audit_dimension",label)
+        add(f"AUDIT-DIMENSION-{i:02d}","audit_dimension",label,namespace="CTC-14")
     for i in range(len(manifestations.get("audit_dimensions", []))+1,15):
-        add(f"AUDIT-DIMENSION-SLOT-{i:02d}","audit_dimension_slot","Definição canônica pendente")
+        add(f"AUDIT-DIMENSION-SLOT-{i:02d}","audit_dimension_slot","Definição canônica pendente",namespace="CTC-14",canonicality="BLOCKED_SOURCE")
     for mode in manifestations.get("consciousness_modes", []):
         add("CONSCIOUSNESS-MODE-"+re.sub(r"[^A-Z0-9]+","-",mode["id"].upper()).strip("-"),"consciousness_mode",mode["label"])
     add("MANUAL-VOLUME-I-BRAHMA","foundational_manual","Manual de Estruturação — Volume I: O Início (Brahma)")

@@ -257,5 +257,16 @@ class RelationalCoreTests(unittest.TestCase):
         self.assertIn("CENTER_FIELD_NOT_OBJECT", {item["code"] for item in result["findings"]})
 
 
+    def test_malformed_cc_ro_center_participants_return_findings(self):
+        model = valid_model()
+        model["center_fields"][0]["participants"] = None
+        result = validate_core_model(model)
+        self.assertFalse(result["valid"])
+        self.assertIn("CENTER_FIELD_PARTICIPANTS_INVALID",
+                      {item["code"] for item in result["findings"]})
+        self.assertIn("CC_RO_CENTER_MEMBERSHIP_INVALID",
+                      {item["code"] for item in result["findings"]})
+
+
 if __name__ == "__main__":
     unittest.main()

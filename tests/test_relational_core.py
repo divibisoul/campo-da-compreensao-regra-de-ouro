@@ -13,6 +13,11 @@ def valid_model():
     return {
         "schema_version": "1.1.0",
         "epistemic_scope": "INTERNAL_CCRO_MODEL",
+        "source_refs": [
+            {"path": "data/manifestations.v1.json", "git_blob_sha1": "c42ff182a95fb273ee20a4816210055be801c2f2", "role": "manifestation identities"},
+            {"path": "data/shiva-shakti-trimurti-tridevi.v1.json", "git_blob_sha1": "b28edab1466e36507d98b0e01a52ccbd6d1e8b54", "role": "dual-nucleus identity crosswalk"},
+            {"path": "docs/CCRO-RELACAO-POLARIDADE-RESSONANCIA-SINGULARIDADE-FRUTOS-2026-12-26.md", "git_blob_sha1": "a193b98440f1bc497bc73f9ed8d82dc55e95faa8", "role": "internal relational interpretation"},
+        ],
         "simultaneous": True,
         "nuclei": [
             {"id": "BRAHMA_SARASWATI", "members": ["BRAHMA", "SARASWATI"],
@@ -39,27 +44,27 @@ def valid_model():
             "relation_ref": "R-CCRO",
             "simultaneous": True,
             "recursive_modes": [
-                {"id": "CCxCC", "source": "CC", "target": "CC", "relation_ref": "R-CCxCC", "fruit_ref": "F-CCxCC", "status": "NOT_RUN"},
-                {"id": "ROxRO", "source": "RO", "target": "RO", "relation_ref": "R-ROxRO", "fruit_ref": "F-ROxRO", "status": "NOT_RUN"},
-                {"id": "CCxRO", "source": "CC", "target": "RO", "relation_ref": "R-CCxRO", "fruit_ref": "F-CCxRO", "status": "NOT_RUN"},
-                {"id": "ROxCC", "source": "RO", "target": "CC", "relation_ref": "R-ROxCC", "fruit_ref": "F-ROxCC", "status": "NOT_RUN"},
+                {"id": "CCxCC", "source": "CC", "target": "CC", "relation_ref": "R-CCxCC", "fruit_ref": "F-CCxCC", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE", "status": "NOT_RUN"},
+                {"id": "ROxRO", "source": "RO", "target": "RO", "relation_ref": "R-ROxRO", "fruit_ref": "F-ROxRO", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE", "status": "NOT_RUN"},
+                {"id": "CCxRO", "source": "CC", "target": "RO", "relation_ref": "R-CCxRO", "fruit_ref": "F-CCxRO", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE", "status": "NOT_RUN"},
+                {"id": "ROxCC", "source": "RO", "target": "CC", "relation_ref": "R-ROxCC", "fruit_ref": "F-ROxCC", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE", "status": "NOT_RUN"},
             ],
         }],
         "relations": [
             {"id": "R-BS", "scope": "PAIR_INTERNAL", "participants": ["BRAHMA", "SARASWATI"],
-             "conditions": ["identity and expression are linked"], "fruit_ref": "F-BS"},
+             "conditions": ["identity and expression are linked"], "fruit_ref": "F-BS", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE"},
             {"id": "R-VL", "scope": "PAIR_INTERNAL", "participants": ["VISHNU", "LAKSHMI"],
-             "conditions": ["continuity and sustenance are linked"], "fruit_ref": "F-VL"},
+             "conditions": ["continuity and sustenance are linked"], "fruit_ref": "F-VL", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE"},
             {"id": "R-SS", "scope": "PAIR_INTERNAL", "participants": ["SHIVA", "SHAKTI"],
-             "conditions": ["transformation and manifestation are linked"], "fruit_ref": "F-SS"},
+             "conditions": ["transformation and manifestation are linked"], "fruit_ref": "F-SS", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE"},
             {"id": "R-BSVL", "scope": "CROSS_NUCLEUS", "participants": ["BRAHMA", "LAKSHMI"],
-             "conditions": ["constitution requires sustaining conditions"], "fruit_ref": "F-BSVL"},
+             "conditions": ["constitution requires sustaining conditions"], "fruit_ref": "F-BSVL", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE"},
             {"id": "R-VLSS", "scope": "CROSS_NUCLEUS", "participants": ["VISHNU", "SHAKTI"],
-             "conditions": ["continuity must permit transformation"], "fruit_ref": "F-VLSS"},
+             "conditions": ["continuity must permit transformation"], "fruit_ref": "F-VLSS", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE"},
             {"id": "R-SSBS", "scope": "CROSS_NUCLEUS", "participants": ["SHIVA", "SARASWATI"],
-             "conditions": ["manifestation must be intelligible and traceable"], "fruit_ref": "F-SSBS"},
+             "conditions": ["manifestation must be intelligible and traceable"], "fruit_ref": "F-SSBS", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE"},
             {"id": "R-CCRO", "scope": "CENTER_FIELD", "participants": ["CC", "RO"], "center_ref": "CC_RO_GOVERNANCE",
-             "conditions": ["CC and RO remain distinct and operationally inseparable"], "fruit_ref": "F-CCRO"},
+             "conditions": ["CC and RO remain distinct and operationally inseparable"], "fruit_ref": "F-CCRO", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE"},
             {"id": "R-CCxCC", "scope": "SELF_REFLEXIVE", "participants": ["CC"], "center_ref": "CC_RO_GOVERNANCE", "mode_ref": "CCxCC",
              "conditions": ["CC audits its own definitions, sources and inferences"], "fruit_ref": "F-CCxCC"},
             {"id": "R-ROxRO", "scope": "SELF_REFLEXIVE", "participants": ["RO"], "center_ref": "CC_RO_GOVERNANCE", "mode_ref": "ROxRO",
@@ -95,6 +100,8 @@ def valid_rule():
         "situated_rule": "Require source_id for change requests.",
         "relation_refs": ["REL-CHANGE-PROVENANCE"],
         "fruit_ref": "FRUIT-CHANGE-DECISION",
+        "fruit_status": "NOT_OBSERVED",
+        "fruit_classification": "INDETERMINATE",
         "effect": "ALLOW",
         "on_precondition_failure": "REQUIRE_REVIEW",
     }
@@ -272,6 +279,33 @@ class RelationalCoreTests(unittest.TestCase):
 
     def test_horizon_reuses_the_canonical_recursive_mode_contract(self):
         self.assertEqual(RECIPROCAL_OPERATIONS, tuple(RECURSIVE_MODE_CONTRACT))
+
+
+    def test_fruit_status_and_classification_are_independent(self):
+        model = valid_model()
+        model["relations"][0]["fruit_status"] = "OBSERVED"
+        model["relations"][0]["fruit_classification"] = "ADVERSE"
+        result = validate_core_model(model)
+        self.assertTrue(result["valid"], result["findings"])
+
+    def test_invalid_fruit_status_is_rejected(self):
+        model = valid_model()
+        model["relations"][0]["fruit_status"] = "GOOD"
+        result = validate_core_model(model)
+        self.assertIn("FRUIT_STATUS_INVALID", {item["code"] for item in result["findings"]})
+
+    def test_model_source_refs_require_git_blob_provenance(self):
+        model = valid_model()
+        model["source_refs"][0]["git_blob_sha1"] = "not-a-git-sha"
+        result = validate_core_model(model)
+        self.assertIn("MODEL_SOURCE_BLOB_SHA_INVALID",
+                      {item["code"] for item in result["findings"]})
+
+    def test_rule_contract_requires_explicit_fruit_state(self):
+        rule = valid_rule()
+        rule.pop("fruit_status")
+        result = validate_rule_contract(rule)
+        self.assertIn("RULE_FIELD_REQUIRED", {item["code"] for item in result["findings"]})
 
 
 if __name__ == "__main__":

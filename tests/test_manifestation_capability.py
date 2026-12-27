@@ -71,7 +71,7 @@ class ManifestationCapabilityTests(unittest.TestCase):
         )
         result = assess_manifestation(record)
         self.assertEqual(result["state"], "FORMULADA")
-        self.assertTrue(result["capability_claim_allowed"])
+        self.assertFalse(result["capability_claim_allowed"])
         self.assertFalse(result["runtime_operating_claim_allowed"])
 
     def test_operating_claim_requires_runtime_evidence(self):
@@ -92,7 +92,7 @@ class ManifestationCapabilityTests(unittest.TestCase):
         )
         result = assess_manifestation(record)
         self.assertEqual(result["state"], "FORMULADA")
-        self.assertTrue(result["runtime_operating_claim_allowed"])
+        self.assertFalse(result["runtime_operating_claim_allowed"])
 
     def test_all_input_classes_are_accepted_without_equating_acceptance_to_truth(self):
         self.assertIn("success", INPUT_CLASSES)
@@ -162,7 +162,7 @@ class ManifestationCapabilityTests(unittest.TestCase):
         )
         assessment = assess_manifestation(engine_record)
         self.assertEqual(assessment["state"], "COMPREENDIDA")
-        self.assertTrue(assessment["capability_claim_allowed"])
+        self.assertFalse(assessment["capability_claim_allowed"])
         self.assertFalse(assessment["runtime_operating_claim_allowed"])
 
 

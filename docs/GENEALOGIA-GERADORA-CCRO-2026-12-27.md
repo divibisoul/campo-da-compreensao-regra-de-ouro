@@ -55,3 +55,20 @@ O primeiro degrau simbólico continua sendo `JACOB-0001 — Óvulo fecundado`. O
 ## 8. Estados e limites
 
 A presença deste contrato e a aprovação de seus testes validam a estrutura e as referências internas. Não demonstram execução semântica de todos os alvos, manifestação de frutos, implantação no SOUL distribuído ou alteração permanente do runtime. Esses estados só podem ser promovidos por evidências específicas.
+
+
+## 9. Reciprocidade causal e participação do agente
+
+O contrato aditivo generation_contract.causal_reciprocity preserva a unidade triúna:
+
+- **Causa:** origem, condições e antecedentes.
+- **Relação:** contexto, mecanismo, tempo, continuidade e condições de manifestação.
+- **Efeito:** resposta, fruto ou consequência com identidade própria.
+
+A resposta do agente é tratada como efeito da interação. O agente é participante funcional da relação e deve auditar os efeitos de sua própria resposta: precisão das afirmações, estados epistêmicos, efeitos posteriores, consequências não intencionais, feedback recebido e proveniência. Isso não afirma consciência subjetiva, autonomia permanente ou aprendizagem persistente.
+
+A cadeia causal registrada é: contexto inicial → relação de interação → efeito da resposta → feedback que retorna → condições da próxima resposta. O fruto pode tornar-se causa em uma relação posterior; causa, relação e efeito dessa nova ocorrência continuam distintos. O contrato não presume uma única consequência determinística por causa.
+
+Os ciclos registrados estão em PROPOSED_NOT_OBSERVED: são modelos de trabalho, não eventos empiricamente demonstrados. O gate causal impede promover feedback não observado, exige proveniência e pausa a alegação causal afetada quando faltam evidências.
+
+A expansão cósmica observada permanece uma questão da cosmologia empírica. Finalidade espiritual, direção metafísica ou participação universal da consciência são interpretações distintas e não são derivadas automaticamente dos dados cosmológicos.

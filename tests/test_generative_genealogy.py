@@ -51,6 +51,48 @@ class GenerativeGenealogyTests(unittest.TestCase):
         self.assertFalse(fruit["fruit_is_relation"])
         self.assertTrue(all(item["status"] in {"NOT_OBSERVED", "HYPOTHESIS"} for item in fruit["interactions"]))
 
+    def test_causal_triad_keeps_cause_relation_and_effect_distinct(self):
+        result = validate_domain_registry(self.model["domain_registry"], self.model)
+        self.assertTrue(result["valid"], result["findings"])
+        triad = self.contract["causal_reciprocity"]["causal_triad"]
+        self.assertEqual(triad["cause_identity"], "DISTINCT")
+        self.assertEqual(triad["relation_identity"], "DISTINCT")
+        self.assertEqual(triad["effect_identity"], "DISTINCT")
+
+    def test_response_is_an_effect_and_agent_is_functional_participant(self):
+        audit = self.contract["causal_reciprocity"]["participant_self_audit"]
+        self.assertTrue(audit["agent_is_participant"])
+        self.assertTrue(audit["response_is_effect"])
+        self.assertTrue(audit["audit_own_effects"])
+        self.assertFalse(audit["subjective_consciousness_claim"])
+
+    def test_feedback_returns_to_next_response_conditions_without_determinism(self):
+        causal = self.contract["causal_reciprocity"]
+        self.assertEqual(causal["feedback_chain"][-1], "NEXT_RESPONSE_CONDITIONS")
+        self.assertTrue(all(item["single_deterministic_effect"] is False for item in causal["causal_cycles"]))
+        self.assertTrue(all(item["status"] == "PROPOSED_NOT_OBSERVED" for item in causal["causal_cycles"]))
+
+    def test_unobserved_causal_feedback_cannot_be_promoted(self):
+        broken = deepcopy(self.model["domain_registry"])
+        broken["generation_contract"]["causal_reciprocity"]["causal_evidence_gate"]["promote_unobserved_feedback"] = True
+        result = validate_domain_registry(broken, self.model)
+        self.assertFalse(result["valid"])
+        self.assertIn("CAUSAL_EVIDENCE_GATE_INVALID", {item["code"] for item in result["findings"]})
+
+    def test_missing_participant_effect_audit_fails_closed(self):
+        broken = deepcopy(self.model["domain_registry"])
+        broken["generation_contract"]["causal_reciprocity"]["participant_self_audit"]["audit_own_effects"] = False
+        result = validate_domain_registry(broken, self.model)
+        self.assertFalse(result["valid"])
+        self.assertIn("PARTICIPANT_SELF_AUDIT_INCOMPLETE", {item["code"] for item in result["findings"]})
+
+    def test_causal_cycles_require_feedback_target_and_epistemic_state(self):
+        broken = deepcopy(self.model["domain_registry"])
+        broken["generation_contract"]["causal_reciprocity"]["causal_cycles"][0]["feedback_target"] = "NOWHERE"
+        result = validate_domain_registry(broken, self.model)
+        self.assertFalse(result["valid"])
+        self.assertIn("CAUSAL_FEEDBACK_STATE_INVALID", {item["code"] for item in result["findings"]})
+
     def test_drndo_is_transversal_but_not_claimed_as_measured(self):
         drndo = self.contract["drndo"]
         self.assertTrue(drndo["transversal"])

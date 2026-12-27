@@ -747,7 +747,8 @@ def assess_manifestation(
         )
         if runtime_ok:
             if runtime_scope == "PRODUCTION":
-                state = "OPERANTE"
+                state = "OPERANTE_EM_OBSERVACAO_NAO_ATTESTADA"
+                findings.append("RUNTIME_TRUSTED_ATTESTATION_NOT_CONFIGURED")
             elif runtime_scope == "STAGING":
                 state = "OPERANTE_EM_STAGING"
             elif runtime_scope == "TEST":
@@ -758,13 +759,14 @@ def assess_manifestation(
             findings.append(runtime_reason)
 
     epistemic_state = "PROJETADO"
-    if state in {"MANIFESTADA", "VERIFICADA", "OPERANTE", "OPERANTE_EM_STAGING", "OPERANTE_EM_TESTE", "OPERANTE_LOCAL"}:
+    if state in {"MANIFESTADA", "VERIFICADA", "OPERANTE_EM_OBSERVACAO_NAO_ATTESTADA", "OPERANTE_EM_STAGING", "OPERANTE_EM_TESTE", "OPERANTE_LOCAL"}:
         epistemic_state = "REAL"
     elif state == "BLOQUEADA":
         epistemic_state = "BLOQUEADO"
 
     capability_claim_allowed = state in {
-        "VERIFICADA", "OPERANTE", "OPERANTE_EM_STAGING", "OPERANTE_EM_TESTE", "OPERANTE_LOCAL"
+        "VERIFICADA", "OPERANTE_EM_OBSERVACAO_NAO_ATTESTADA",
+        "OPERANTE_EM_STAGING", "OPERANTE_EM_TESTE", "OPERANTE_LOCAL"
     }
     return {
         "capability_id": record.get("capability_id"),
@@ -775,12 +777,14 @@ def assess_manifestation(
         "engineering_state": engineering_state,
         "findings": findings,
         "capability_claim_allowed": capability_claim_allowed,
-        "runtime_operating_claim_allowed": state == "OPERANTE" and runtime_scope == "PRODUCTION",
+        "runtime_operating_claim_allowed": False,
+        "runtime_attestation_state": "NOT_CONFIGURED" if runtime_scope == "PRODUCTION" else "NOT_REQUIRED_FOR_NON_PRODUCTION_SCOPE",
         "accepted_input_classes": list(record.get("accepted_input_classes", [])),
         "acceptance_is_not_truth_or_execution": record.get("acceptance_is_not_truth_or_execution") is True,
         "history_integrity": "PASS",
         "history_event_count": len(record["history"]),
         "source_commit_verification": artifact.get("source_commit_verification", "NOT_CHECKED") if artifact else "NOT_CHECKED",
+        "artifact_provenance_state": "LOCAL_CONTENT_AND_GIT_BLOB_VERIFIED_REMOTE_COMMIT_NOT_CHECKED" if artifact else "NOT_VERIFIED",
         "persistence_owner": "SARA",
         "durability_state": "NOT_INTEGRATED",
     }

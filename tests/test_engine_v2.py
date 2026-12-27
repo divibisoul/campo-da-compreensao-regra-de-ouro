@@ -42,7 +42,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertFalse(result["cycle_executed"])
         self.assertFalse(result["terminal_blocked"])
         self.assertEqual(result["finding_count"],19)
-        self.assertEqual(result["organ_inventory_audit"]["source_provenance_state"],"MISSING")
+        self.assertEqual(result["organ_inventory_audit"]["source_provenance_state"],"VERIFIED")
         reapp=json.loads((self.runtime/"reapplications"/(result["global_reapplication_id"]+".json")).read_text(encoding="utf-8"))
         self.assertEqual(reapp["target_count"],404)
         targets={x["target_id"] for x in reapp["targets"]}

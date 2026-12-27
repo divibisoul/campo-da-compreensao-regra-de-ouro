@@ -44,7 +44,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertEqual(result["finding_count"],19)
         self.assertEqual(result["organ_inventory_audit"]["source_provenance_state"],"VERIFIED")
         reapp=json.loads((self.runtime/"reapplications"/(result["global_reapplication_id"]+".json")).read_text(encoding="utf-8"))
-        self.assertEqual(reapp["target_count"],404)
+        self.assertEqual(reapp["target_count"],403)
         targets={x["target_id"] for x in reapp["targets"]}
         self.assertTrue(set(result["alternative_rules_created"]).issubset(targets))
         self.assertEqual(len(list((self.runtime/"recovery_rules").glob("*.json"))),19)

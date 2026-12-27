@@ -96,6 +96,12 @@ def _validate_generation_contract(contract: Any, registry: dict[str, Any], recor
         if operation.get("validation_implied") is not False or operation.get("premature_discard") is not False:
             findings.append(_finding("GENERATION_OPERATION_BOUNDARY_INVALID", "generation_contract.generative_operation", "Welcome must not imply validation and must prohibit premature discard."))
 
+    inquiry = contract.get("open_ended_inquiry")
+    if not isinstance(inquiry, dict) or inquiry.get("universal_acceptance") != "NO_ELEMENT_PRECLUDED_FROM_INVESTIGATION_IN_ADVANCE" or inquiry.get("infinite_welcome") != "NO_ARBITRARY_FINAL_EPISTEMIC_CEILING" or inquiry.get("discernment") != "WELCOME_DOES_NOT_ASSERT_TRUTH" or inquiry.get("absorption") != "INVESTIGATE_RELATE_AND_ASSIMILATE_INTO_POSSIBLE_NEW_FOUNDATIONS":
+        findings.append(_finding("OPEN_INQUIRY_CONTRACT_INCOMPLETE", "generation_contract.open_ended_inquiry", "Universal acceptance, infinite welcome, discernment and absorption must remain distinct and explicit."))
+    if not isinstance(inquiry, dict) or inquiry.get("runtime_execution_is_bounded") is not True or inquiry.get("continuation_requires_checkpoint_and_resources") is not True or inquiry.get("no_infinite_runtime_loop") is not True:
+        findings.append(_finding("OPEN_INQUIRY_EXECUTION_BOUNDARY_INVALID", "generation_contract.open_ended_inquiry", "Epistemic openness must not create unbounded execution; require bounded runs and resumable checkpoints."))
+
     expected_stages = ["FOUNDATIONS", "PRINCIPLES", "LAWS", "SITUATED_RULES", "MECHANISMS", "MANIFESTATION", "FRUITS"]
     stages = contract.get("genealogy")
     if not isinstance(stages, list):

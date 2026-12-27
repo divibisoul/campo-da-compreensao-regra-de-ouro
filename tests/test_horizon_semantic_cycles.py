@@ -1103,5 +1103,28 @@ class SemanticCycleTests(unittest.TestCase):
         )
 
 
+    def test_relational_core_model_path_outside_repository_is_rejected(self):
+        queue, cycle_input = self.valid_item()
+        result = apply_horizon_cycle(
+            queue, cycle_input, self.evidence, relational_core_model_path=self.root / "outside-model.json"
+        )
+        self.assertFalse(result["cycle_record"]["cycle_executed"])
+        self.assertIn(
+            "RELATIONAL_CORE_PREFLIGHT:RELATIONAL_CORE_MODEL_PATH_UNSAFE",
+            result["cycle_record"]["findings"],
+        )
+
+    def test_relational_core_model_path_traversal_is_rejected(self):
+        queue, cycle_input = self.valid_item()
+        result = apply_horizon_cycle(
+            queue, cycle_input, self.evidence, relational_core_model_path=Path("../data/relational-core.v1.json")
+        )
+        self.assertFalse(result["cycle_record"]["cycle_executed"])
+        self.assertIn(
+            "RELATIONAL_CORE_PREFLIGHT:RELATIONAL_CORE_MODEL_PATH_UNSAFE",
+            result["cycle_record"]["findings"],
+        )
+
+
 if __name__ == "__main__":
     unittest.main()

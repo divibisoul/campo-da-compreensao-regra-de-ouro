@@ -202,9 +202,9 @@ def build_horizon_queue(
                 "future": "PENDING_MARK_AS_PROJECTION",
             },
             "releveling_3d": {
-                "breadth": "PENDING",
-                "height_and_responsibility": "PENDING",
-                "depth_of_understanding": "PENDING",
+                "length": "PENDING",
+                "height_responsibility": "PENDING",
+                "depth": "PENDING",
                 "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC",
             },
             "horizon_update": {
@@ -329,7 +329,7 @@ def validate_target_completion(
         if not isinstance(axes, dict):
             findings.append("THREE_D_RELEVELING_INVALID")
             axes = {}
-        for key in ("breadth", "height_and_responsibility", "depth_of_understanding"):
+        for key in ("length", "height_responsibility", "depth"):
             if axes.get(key) != "REVIEWED":
                 findings.append(f"THREE_D_RELEVELING_INCOMPLETE:{key}")
 

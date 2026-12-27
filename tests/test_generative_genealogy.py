@@ -308,5 +308,21 @@ class GenerativeGenealogyTests(unittest.TestCase):
         self.assertTrue(all(item["status"] == "PROPOSED_NOT_CANONIZED" for item in candidates))
 
 
+    def test_cross_nucleus_relation_fails_closed_when_one_pair_polarity_is_omitted(self):
+        broken = deepcopy(self.model)
+        relation = next(record for record in broken["relations"] if record["id"] == "REL-BS-VL-001")
+        relation["participants"].remove("SARASWATI")
+        result = validate_core_model(broken)
+        self.assertFalse(result["valid"])
+        self.assertIn("CROSS_NUCLEUS_FRUIT_MISMATCH", {item["code"] for item in result["findings"]})
+
+    def test_depth_cannot_be_promoted_to_exclusive_nucleus_property(self):
+        broken = deepcopy(self.model)
+        broken["domain_registry"]["generation_contract"]["relational_fruit_model"]["depth_fruit"]["depth_is_exclusive_to_one_nucleus"] = True
+        result = validate_core_model(broken)
+        self.assertFalse(result["valid"])
+        self.assertIn("DEPTH_FRUIT_CONTRACT_INVALID", {item["code"] for item in result["findings"]})
+
+
 if __name__ == "__main__":
     unittest.main()

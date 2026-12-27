@@ -250,7 +250,7 @@ class ManifestationEvidenceBindingTests(unittest.TestCase):
     def artifact_ref(self):
         artifact_bytes = b"artifact-source-snapshot-v1"
         path, digest = self.write_bytes("artifacts/ccro-relation.py", artifact_bytes)
-        git_blob_payload = f"blob {len(artifact_bytes)}\\0".encode("ascii") + artifact_bytes
+        git_blob_payload = f"blob {len(artifact_bytes)}\0".encode("ascii") + artifact_bytes
         return {
             "artifact_id": ARTIFACT_ID,
             "path": path,

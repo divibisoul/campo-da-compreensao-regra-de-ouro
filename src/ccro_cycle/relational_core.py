@@ -80,7 +80,7 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
         seen_nuclei.add(nucleus_id)
         expected = EXPECTED_NUCLEI[nucleus_id]
         actual = set(members) if isinstance(members, list) and all(isinstance(x, str) for x in members) else set()
-        if actual != expected or len(members or []) != 2:
+        if actual != expected or not isinstance(members, list) or len(members) != 2:
             findings.append(_finding("DUAL_MEMBERSHIP_MISMATCH", f"{path}.members",
                                      f"Expected exactly {sorted(expected)}."))
         for identity in actual:
@@ -139,7 +139,7 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
             findings.append(_finding("RELATIONAL_FRUIT_MISSING", f"{path}.fruit_ref",
                                      "The fruit is a separate result, not the rule or relation itself."))
 
-        known = [p for p in participants if p in identity_to_nucleus]
+        known = [p for p in participants if isinstance(p, str) and p in identity_to_nucleus]
         linked_identities.update(known)
         if scope == "PAIR_INTERNAL" and len(known) == 2:
             pair = identity_to_nucleus[known[0]]
@@ -198,7 +198,7 @@ def validate_rule_contract(contract: dict[str, Any]) -> dict[str, Any]:
         "id", "kind", "definition", "source_refs", "scope", "preconditions",
         "inputs", "outputs", "invalid_states", "timeout_policy", "rollback_policy",
         "operational_mechanism", "tests", "epistemic_state", "engineering_state",
-        "foundation_ref", "principle_ref", "law_ref", "situated_rule",
+        "foundation_ref", "principle_ref", "law_ref", "situated_rule", "relation_refs", "fruit_ref",
     }
     findings = []
     for key in sorted(required):

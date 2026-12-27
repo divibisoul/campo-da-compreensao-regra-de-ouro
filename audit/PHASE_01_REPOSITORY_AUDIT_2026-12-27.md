@@ -1,0 +1,94 @@
+# Phase 01 — Repository and contract audit (2026-12-27)
+
+## Scope and evidence boundary
+
+This is a repository-source audit based on files fetched from the GitHub `main` branches during this session. It is not a live deployment, runtime, CI, or production audit. No test suite or service endpoint was executed by this audit. Statements below distinguish source evidence from unverified operational state.
+
+## Repositories visible to the connected GitHub account
+
+The organization listing returned these ten repositories:
+- nextjs-ai-chatbot
+- nextjs-ai-chatbot-2000
+- nextjs-ai-chatbots
+- nexus-aeternum-fusion
+- Eternium-
+- aeternum-core-29
+- Orquestrador-
+- SARA
+- jev-api
+- campo-da-compreensao-regra-de-ouro
+
+The listing did not expose distinct repositories named N01 through N06. This does not prove they do not exist elsewhere; it means their current source heads could not be audited through the repositories visible in this account listing. N01–N06 remain BLOCKED_FOR_AUDIT until their canonical repository locations/permissions are established.
+
+## Confirmed N07 source facts
+
+Repository: `divibisoul/Orquestrador-`, branch `main`.
+
+Fetched files and blob SHAs:
+- `README.md`: `ce8917bf6b87474eaad212ba13f4a5ba417b7821`
+- `mesh/adapter.go`: `abf616aced7a119ed2992e4fabab35df58a1febc`
+- `scripts/validate-soul-blueprint.mjs`: `786b1d354b9f38839929861a15ab8f0d97f3e648`
+- `N07_PARALLEL_FRONT_HANDOFF.md`: `48c7ef1afae6792479fe55a5fc7bbe3ad34399fe`
+- `protocol/mesh.go`: fetched from main; source defines MeshEnvelope, validation, HMAC signing/verification, timestamp window and nonce replay tracking.
+- `mesh/http.go`: fetched from main; source implements an HTTP Mesh gateway, authentication paths, canonical wire normalization and structured SARA payload handling.
+- `contracts/soul-mesh/envelope.schema.json`: `6e28997b0451663a45395553064116e2ca43e74a`
+- `contracts/soul-mesh/capability-registration.schema.json`: `3b3b1b47dc29e4a57d87c7eefa229bb4754c5ecf`
+- `docs/SARA_INTEGRATION.md`: `c65e19e5c3bbd1c1db08a9be154f5df392332afe`
+- `SOUL_EXECUTION_QUEUE.md`: `c0fc97af8a1954e1be441849b3fd24ab8dc95612`
+- `RELEASE_GATES_V1.md`: `2f23de22f7a0483c35c1404df97fc5827cc1a3f2`
+
+Source-grounded observations:
+1. N07 declares itself the orchestration/federated-compute control plane; peer nuclei own their native capabilities and remain independently deployable.
+2. The documented Mesh contract is version 1.1.0. The envelope schema requires version, contractVersion, messageId, source, target, timestamp, nonce, correlationId, type and payload; the schema declares a 2 MiB payload limit and correlation preservation across hops.
+3. Capability registration distinguishes declared/configured/available/executable/degraded/blocked and carries evidence state and provenance. This is a useful existing foundation for capability governance.
+4. N07's blueprint validator requires architecture, infrastructure, Mesh, registry, observability, deployment, local development, E2E, runbook, schemas, OpenAPI, config and local compose artifacts.
+5. The N07 handoff explicitly says live bidirectional commissioning with N01–N06, response-signature reconciliation, composed capability E2E, and live provider commissioning remain outstanding.
+6. The release gates distinguish STRUCTURAL, VALIDATED, INTEGRATED and ONLINE; only ONLINE is final v1 completion.
+7. The Mesh adapter requires an HMAC secret unless the explicit unauthenticated-local option is enabled. The source also has HMAC timestamp validation and replay nonce tracking. Replay tracking is process-memory state in the inspected protocol source; persistence/distributed replay protection was not established by this source audit.
+8. The HTTP gateway supports both canonicalized wire fields and the protocol envelope, so cross-peer response-shape reconciliation remains an explicit test requirement rather than an assumed property.
+
+## Confirmed SARA source facts
+
+Repository: `divibisoul/SARA`, branch `main`.
+
+Fetched files:
+- `README.md`: `ee7798dac6caf722c87112c2760134bdeae5ea5a`
+- `pyproject.toml`: `5cc0ebf34f2cd2ce5451cf5c0e08f095fa062b16`
+- `docs/SARA_FEDERATION_BLUEPRINT.md`: fetched successfully.
+- `src/sara/regeneration/regenerative_loop.py`: `efdd5cfec998df6378ce9b62818a9bdd430d1551`
+- `src/sara/core/connected_runtime.py`: `996068b7790202162ead9cfc890a7d8c1071f412`
+
+Source-grounded observations:
+1. SARA is documented as the regenerative specialized service, with ARA/ETR/ITR, memory, safety, regeneration, monitoring and governance layers.
+2. SARA documents a 12-phase cycle: INGESTION, AUDIT, REGENERATION, IDENTITY, ETHICS, STRATEGY, EXECUTION, VALIDATION, PERSISTENCE, SNAPSHOT, MONITORING and GOVERNANCE.
+3. Its federation blueprint assigns orchestration, discovery, routing, correlation and Mesh to N07; SARA retains authority over audit, ethics, strategy, regeneration, memory, provenance, rollback and internal governance.
+4. The regenerative loop source declares preflight invariant validation, registry validation, trace/provenance integrity checks, bounded cycles, snapshots and rollback paths. Constructor dependencies include TrinitySynergy, ConnectedRuntime and WorkingMemory as optional integrations.
+5. ConnectedRuntime's module documentation says modules marked PENDING_INFRASTRUCTURE must not be treated as active and modules without explicit operational handlers are observable but not counted as executed.
+6. SARA documents an HTTP service with bearer-protected /v1 endpoints and a basic /health endpoint. This audit did not start the service or verify a live endpoint.
+7. SARA's package metadata declares Python >=3.10, numpy as its base dependency and pytest as a development extra.
+
+## Initial gaps and risks to resolve
+
+- N01–N06 canonical repositories/SHAs are not visible in the current repository listing; peer ownership and exact response signatures cannot yet be reconciled.
+- No CI run, test command, live runtime, deployed endpoint, credentials, or seven-nucleus E2E result was executed/verified in this audit.
+- The existing Mesh anti-replay state inspected here is in-memory; distributed deployment and restart behavior need explicit review and tests.
+- N07 has a compatibility gateway that accepts more than one wire representation; the canonical response contract must be pinned and tested against each peer.
+- The CC–EA–RO semantics are not yet proven to be implemented in N07 or SARA merely because related concepts or modules exist. SARA's TrinitySynergy is an existing integration point to inspect, not proof that the Trimurti model is fully represented.
+- SARA's optional ConnectedRuntime modules and external infrastructure must be inventoried by actual module status and handlers before any capability is labelled executable.
+- The visible repository listing includes several additional projects; their role in the canonical N01–N07/SARA architecture is not established by this audit and must not be inferred from names.
+
+## Phase 01 status
+
+**PARTIAL — source audit of N07 and SARA completed to the extent of the files listed above.**
+
+**BLOCKED — complete federation audit** pending authoritative N01–N06 repository locations and access.
+
+**NOT RUN** — test execution, CI verification, runtime health checks, deployment inspection, and end-to-end federation.
+
+## Next actions
+
+1. Establish authoritative N01–N06 repository names, access and current main SHAs.
+2. Inspect SARA service entrypoint, HTTP auth, trace/provenance implementations, module registry and test coverage.
+3. Inspect N07 protocol tests, response adapters, registry, timeout/cancellation, replay protection and runtime configuration.
+4. Produce a cross-nucleus ownership/contract matrix with exact source references.
+5. Only after those gates, define the minimal additive CC–EA–RO contracts and first vertical slice.

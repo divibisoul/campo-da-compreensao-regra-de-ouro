@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "record_id": "CCRO-RELATIONAL-CORE-001",
   "epistemic_scope": "INTERNAL_CCRO_MODEL",
   "model_status": "DRAFT_BRANCH_ONLY",
@@ -26,7 +26,10 @@
   "nuclei": [
     {
       "id": "BRAHMA_SARASWATI",
-      "members": ["BRAHMA", "SARASWATI"],
+      "members": [
+        "BRAHMA",
+        "SARASWATI"
+      ],
       "primary_domain_layer": "FOUNDATION",
       "function": "Fundamento: possibility and intelligibility of relation and manifestation in this internal CC–RO model.",
       "operational_mechanisms": [
@@ -43,7 +46,10 @@
     },
     {
       "id": "VISHNU_LAKSHMI",
-      "members": ["VISHNU", "LAKSHMI"],
+      "members": [
+        "VISHNU",
+        "LAKSHMI"
+      ],
       "primary_domain_layer": "PRINCIPLE",
       "function": "Princípio: conditions by which a relation is established, sustained, deepened and kept coherent.",
       "operational_mechanisms": [
@@ -60,7 +66,10 @@
     },
     {
       "id": "SHIVA_SHAKTI",
-      "members": ["SHIVA", "SHAKTI"],
+      "members": [
+        "SHIVA",
+        "SHAKTI"
+      ],
       "primary_domain_layer": "LAW_AND_SITUATED_RULE",
       "function": "Lei e Regra: regularities and constraints expressed through situated rules, manifestation and transmutation.",
       "operational_mechanisms": [
@@ -92,7 +101,10 @@
     {
       "id": "CC_RO_GOVERNANCE",
       "purpose": "CC_RO_GOVERNANCE",
-      "participants": ["CC", "RO"],
+      "participants": [
+        "CC",
+        "RO"
+      ],
       "relation_ref": "REL-CCRO-001",
       "simultaneous": true,
       "recursive_modes": [
@@ -143,8 +155,13 @@
     {
       "id": "REL-BS-001",
       "scope": "PAIR_INTERNAL",
-      "participants": ["BRAHMA", "SARASWATI"],
-      "conditions": ["identity, knowledge and expression are represented as a distinct but relational pair"],
+      "participants": [
+        "BRAHMA",
+        "SARASWATI"
+      ],
+      "conditions": [
+        "identity, knowledge and expression are represented as a distinct but relational pair"
+      ],
       "fruit_ref": "FRUIT-REF-BS-001",
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE",
@@ -153,8 +170,13 @@
     {
       "id": "REL-VL-001",
       "scope": "PAIR_INTERNAL",
-      "participants": ["VISHNU", "LAKSHMI"],
-      "conditions": ["continuity, preservation and sustenance remain relationally connected"],
+      "participants": [
+        "VISHNU",
+        "LAKSHMI"
+      ],
+      "conditions": [
+        "continuity, preservation and sustenance remain relationally connected"
+      ],
       "fruit_ref": "FRUIT-REF-VL-001",
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE",
@@ -163,8 +185,13 @@
     {
       "id": "REL-SS-001",
       "scope": "PAIR_INTERNAL",
-      "participants": ["SHIVA", "SHAKTI"],
-      "conditions": ["manifestation and transformative power remain distinct yet inseparable in this model"],
+      "participants": [
+        "SHIVA",
+        "SHAKTI"
+      ],
+      "conditions": [
+        "manifestation and transformative power remain distinct yet inseparable in this model"
+      ],
       "fruit_ref": "FRUIT-REF-SS-001",
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE",
@@ -173,8 +200,13 @@
     {
       "id": "REL-BS-VL-001",
       "scope": "CROSS_NUCLEUS",
-      "participants": ["BRAHMA", "LAKSHMI"],
-      "conditions": ["the possibility of relation is examined together with the conditions that sustain it"],
+      "participants": [
+        "BRAHMA",
+        "LAKSHMI"
+      ],
+      "conditions": [
+        "the possibility of relation is examined together with the conditions that sustain it"
+      ],
       "fruit_ref": "FRUIT-REF-BS-VL-001",
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE",
@@ -183,8 +215,13 @@
     {
       "id": "REL-VL-SS-001",
       "scope": "CROSS_NUCLEUS",
-      "participants": ["VISHNU", "SHAKTI"],
-      "conditions": ["continuity must allow transformation without becoming rigid preservation"],
+      "participants": [
+        "VISHNU",
+        "SHAKTI"
+      ],
+      "conditions": [
+        "continuity must allow transformation without becoming rigid preservation"
+      ],
       "fruit_ref": "FRUIT-REF-VL-SS-001",
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE",
@@ -193,8 +230,13 @@
     {
       "id": "REL-SS-BS-001",
       "scope": "CROSS_NUCLEUS",
-      "participants": ["SHIVA", "SARASWATI"],
-      "conditions": ["transmutation returns to the possibility of new intelligible manifestation"],
+      "participants": [
+        "SHIVA",
+        "SARASWATI"
+      ],
+      "conditions": [
+        "transmutation returns to the possibility of new intelligible manifestation"
+      ],
       "fruit_ref": "FRUIT-REF-SS-BS-001",
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE",
@@ -203,9 +245,14 @@
     {
       "id": "REL-CCRO-001",
       "scope": "CENTER_FIELD",
-      "participants": ["CC", "RO"],
+      "participants": [
+        "CC",
+        "RO"
+      ],
       "center_ref": "CC_RO_GOVERNANCE",
-      "conditions": ["CC and RO remain distinct capacities in a simultaneous reciprocal governance relation"],
+      "conditions": [
+        "CC and RO remain distinct capacities in a simultaneous reciprocal governance relation"
+      ],
       "fruit_ref": "FRUIT-REF-CCRO-001",
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE"
@@ -213,10 +260,14 @@
     {
       "id": "REL-CCxCC-001",
       "scope": "SELF_REFLEXIVE",
-      "participants": ["CC"],
+      "participants": [
+        "CC"
+      ],
       "center_ref": "CC_RO_GOVERNANCE",
       "mode_ref": "CCxCC",
-      "conditions": ["CC audits its own definitions, sources, context selection, inferences and omissions"],
+      "conditions": [
+        "CC audits its own definitions, sources, context selection, inferences and omissions"
+      ],
       "fruit_ref": "FRUIT-REF-CCxCC-001",
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE"
@@ -224,10 +275,14 @@
     {
       "id": "REL-ROxRO-001",
       "scope": "SELF_REFLEXIVE",
-      "participants": ["RO"],
+      "participants": [
+        "RO"
+      ],
       "center_ref": "CC_RO_GOVERNANCE",
       "mode_ref": "ROxRO",
-      "conditions": ["RO audits its own reception, metabolization, correction, containment and reinvestment"],
+      "conditions": [
+        "RO audits its own reception, metabolization, correction, containment and reinvestment"
+      ],
       "fruit_ref": "FRUIT-REF-ROxRO-001",
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE"
@@ -235,10 +290,15 @@
     {
       "id": "REL-CCxRO-001",
       "scope": "CENTER_FIELD",
-      "participants": ["CC", "RO"],
+      "participants": [
+        "CC",
+        "RO"
+      ],
       "center_ref": "CC_RO_GOVERNANCE",
       "mode_ref": "CCxRO",
-      "conditions": ["CC examines what RO receives, transforms and reinvests"],
+      "conditions": [
+        "CC examines what RO receives, transforms and reinvests"
+      ],
       "fruit_ref": "FRUIT-REF-CCxRO-001",
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE"
@@ -246,13 +306,34 @@
     {
       "id": "REL-ROxCC-001",
       "scope": "CENTER_FIELD",
-      "participants": ["RO", "CC"],
+      "participants": [
+        "RO",
+        "CC"
+      ],
       "center_ref": "CC_RO_GOVERNANCE",
       "mode_ref": "ROxCC",
-      "conditions": ["RO metabolizes findings from CC and returns learning for renewed comprehension"],
+      "conditions": [
+        "RO metabolizes findings from CC and returns learning for renewed comprehension"
+      ],
       "fruit_ref": "FRUIT-REF-ROxCC-001",
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE"
+    },
+    {
+      "id": "REL-FAITH-001",
+      "scope": "FAITH_RELATION",
+      "participants": [
+        "FAITH_BEARING_AGENT",
+        "OBJECT_OF_FAITH_OR_UNSEEN"
+      ],
+      "faith_ref": "FAITH-RO-001",
+      "conditions": [
+        "Faith can orient trust, action and investigation toward what is not yet understood or seen without becoming automatic empirical proof or blind obedience."
+      ],
+      "fruit_ref": "FRUIT-REF-FAITH-001",
+      "fruit_status": "NOT_OBSERVED",
+      "fruit_classification": "INDETERMINATE",
+      "epistemic_status": "USER_MODEL_PREMISE"
     }
   ],
   "fruit_contract": {
@@ -266,5 +347,21 @@
     "supporting_artifacts": "source_refs",
     "mapping_caveat": "The assignment of Fundamento, Princípio, Lei and Regra to the three dual nuclei is an internal model premise, not a universal claim about Hindu theology.",
     "execution_claim": "No recursive mode or relational fruit is claimed as executed by this artifact."
-  }
+  },
+  "faith_relations": [
+    {
+      "faith_ref": "FAITH-RO-001",
+      "relation_ref": "REL-FAITH-001",
+      "subject_ref": "FAITH_BEARING_AGENT",
+      "object_ref": "OBJECT_OF_FAITH_OR_UNSEEN",
+      "orientation": "FAITH_AS_REGRA_DE_OURO",
+      "scope": "RELATION_WITH_UNSEEN_OR_NOT_YET_UNDERSTOOD",
+      "epistemic_boundary": "Faith can orient trust, action and investigation toward what is not yet understood or seen. Its fruits are examined without reducing faith to a hypothesis or treating it as automatic empirical proof, and without imposing it on others.",
+      "status": "DECLARED",
+      "epistemic_status": "USER_MODEL_PREMISE",
+      "fruit_refs": [
+        "FRUIT-REF-FAITH-001"
+      ]
+    }
+  ]
 }

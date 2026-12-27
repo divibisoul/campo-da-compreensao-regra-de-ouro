@@ -3,7 +3,12 @@ import unittest
 from pathlib import Path
 from copy import deepcopy
 
-from ccro_cycle.relational_core import validate_core_model, validate_domain_registry
+from ccro_cycle.relational_core import (
+    validate_core_model,
+    validate_domain_registry,
+    validate_knowledge_state_reopening,
+    validate_knowledge_state_transition,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -136,6 +141,69 @@ class GenerativeGenealogyTests(unittest.TestCase):
         result = validate_domain_registry(broken, self.model)
         self.assertFalse(result["valid"])
         self.assertIn("PARTICIPATORY_EXPANSION_BOUNDARY_INVALID", {item["code"] for item in result["findings"]})
+
+
+    def test_welcome_remains_active_across_all_genealogical_stages(self):
+        welcome = self.contract["continuous_welcome"]
+        self.assertTrue(welcome["active_through_all_stages"])
+        self.assertEqual(welcome["stage_refs"], [item["id"] for item in self.contract["genealogy"]])
+        self.assertTrue(welcome["reopen_on_new_relations"])
+        self.assertTrue(welcome["reopen_on_new_evidence"])
+        self.assertTrue(welcome["reopen_on_new_effects"])
+        self.assertTrue(welcome["investigation_does_not_end_at_intake"])
+
+    def test_every_registered_mechanism_is_in_recursive_audit_scope(self):
+        audit = self.contract["mechanism_recursivity"]
+        mechanism_ids = [item["id"] for item in self.model["domain_registry"]["mechanisms"]]
+        self.assertEqual(set(audit["audited_mechanism_refs"]), set(mechanism_ids))
+        self.assertEqual(len(audit["audited_mechanism_refs"]), len(mechanism_ids))
+        self.assertTrue(audit["self_audit_required"])
+        self.assertTrue(audit["cross_audit_required"])
+        self.assertTrue(audit["no_mechanism_exempt_from_audit"])
+
+    def test_preventive_and_generative_mechanisms_audit_their_distinct_failure_modes(self):
+        audit = self.contract["mechanism_recursivity"]
+        self.assertIn("OVERRESTRICTION", audit["preventive_failure_checks"])
+        self.assertIn("LEGITIMATE_POSSIBILITY_SUPPRESSION", audit["preventive_failure_checks"])
+        self.assertIn("UNSUSTAINED_CHANGE", audit["generative_failure_checks"])
+        self.assertIn("INSTABILITY", audit["generative_failure_checks"])
+        self.assertEqual(audit["proposal_status"], "PROPOSED_NOT_CANONIZED")
+
+    def test_recursive_mechanism_audit_fails_closed_when_a_mechanism_is_uncovered(self):
+        broken = deepcopy(self.model["domain_registry"])
+        broken["generation_contract"]["mechanism_recursivity"]["audited_mechanism_refs"].pop()
+        result = validate_domain_registry(broken, self.model)
+        self.assertFalse(result["valid"])
+        self.assertIn("MECHANISM_AUDIT_COVERAGE_INCOMPLETE", {item["code"] for item in result["findings"]})
+
+    def test_knowledge_state_transition_requires_all_evidence_and_only_advances_one_state(self):
+        machine = self.contract["knowledge_state_machine"]
+        evidence = {key: "evidence:" + key for key in machine["transitions"][0]["required_evidence"]}
+        result = validate_knowledge_state_transition(machine, "IDENTIFIED", "INVESTIGATED", evidence)
+        self.assertTrue(result["valid"], result["findings"])
+        self.assertFalse(result["validation_scope_unbounded"])
+
+    def test_knowledge_state_transition_rejects_skipped_states(self):
+        machine = self.contract["knowledge_state_machine"]
+        result = validate_knowledge_state_transition(machine, "IDENTIFIED", "ASSIMILATED", {"all": "present"})
+        self.assertFalse(result["valid"])
+        self.assertIn("KNOWLEDGE_STATE_TRANSITION_NOT_ADJACENT", {item["code"] for item in result["findings"]})
+
+    def test_knowledge_state_transition_rejects_missing_provenance(self):
+        machine = self.contract["knowledge_state_machine"]
+        evidence = {key: "evidence:" + key for key in machine["transitions"][0]["required_evidence"] if key != "provenance"}
+        result = validate_knowledge_state_transition(machine, "IDENTIFIED", "INVESTIGATED", evidence)
+        self.assertFalse(result["valid"])
+        self.assertIn("KNOWLEDGE_STATE_EVIDENCE_MISSING", {item["code"] for item in result["findings"]})
+
+    def test_knowledge_state_reopening_requires_reason_and_provenance(self):
+        machine = self.contract["knowledge_state_machine"]
+        result = validate_knowledge_state_reopening(machine, "VALIDATED", "INVESTIGATED", "new contradiction", ["source:revision-1"])
+        self.assertTrue(result["valid"], result["findings"])
+        self.assertTrue(result["append_only_history_required"])
+        blocked = validate_knowledge_state_reopening(machine, "VALIDATED", "INVESTIGATED", "", [])
+        self.assertFalse(blocked["valid"])
+        self.assertIn("KNOWLEDGE_STATE_REOPENING_UNSUPPORTED", {item["code"] for item in blocked["findings"]})
 
 
 if __name__ == "__main__":

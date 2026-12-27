@@ -557,7 +557,8 @@
         "mechanism_refs": [
           "MECH-CCRO-RECURSIVE-001"
         ],
-        "epistemic_status": "MODEL_INTERPRETATION"
+        "epistemic_status": "MODEL_INTERPRETATION",
+        "scope": "CCRO_OPERATIONAL_GOVERNANCE"
       },
       {
         "id": "RULE-FAIL-CLOSED-001",
@@ -572,7 +573,8 @@
         "mechanism_refs": [
           "MECH-FAIL-CLOSED-001"
         ],
-        "epistemic_status": "MODEL_INTERPRETATION"
+        "epistemic_status": "MODEL_INTERPRETATION",
+        "scope": "CCRO_OPERATIONAL_GOVERNANCE"
       },
       {
         "id": "RULE-EVIDENCE-GATED-001",
@@ -587,7 +589,8 @@
         "mechanism_refs": [
           "MECH-EVIDENCE-001"
         ],
-        "epistemic_status": "MODEL_INTERPRETATION"
+        "epistemic_status": "MODEL_INTERPRETATION",
+        "scope": "CCRO_OPERATIONAL_GOVERNANCE"
       },
       {
         "id": "RULE-SARA-CONTINUITY-OWNER-001",
@@ -602,7 +605,8 @@
         "mechanism_refs": [
           "MECH-CONTINUITY-001"
         ],
-        "epistemic_status": "MODEL_INTERPRETATION"
+        "epistemic_status": "MODEL_INTERPRETATION",
+        "scope": "CCRO_OPERATIONAL_GOVERNANCE"
       },
       {
         "id": "RULE-FAITH-NONCOERCION-001",
@@ -618,7 +622,8 @@
           "MECH-FAITH-001"
         ],
         "faith_relation_ref": "FAITH-RO-001",
-        "epistemic_status": "USER_MODEL_PREMISE"
+        "epistemic_status": "USER_MODEL_PREMISE",
+        "scope": "FAITH_RELATION_GOVERNANCE"
       },
       {
         "id": "RULE-FRUIT-SEPARATION-001",
@@ -633,7 +638,8 @@
         "mechanism_refs": [
           "MECH-FRUIT-001"
         ],
-        "epistemic_status": "MODEL_INTERPRETATION"
+        "epistemic_status": "MODEL_INTERPRETATION",
+        "scope": "CCRO_OPERATIONAL_GOVERNANCE"
       },
       {
         "id": "RULE-NONDESTRUCTIVE-CHANGE-001",
@@ -648,7 +654,8 @@
         "mechanism_refs": [
           "MECH-CHANGE-001"
         ],
-        "epistemic_status": "MODEL_INTERPRETATION"
+        "epistemic_status": "MODEL_INTERPRETATION",
+        "scope": "CCRO_OPERATIONAL_GOVERNANCE"
       }
     ],
     "mechanisms": [
@@ -680,7 +687,10 @@
         "tests": [
           "test_valid_three_dual_nuclei_and_cross_relations",
           "test_all_four_recursive_modes_are_present"
-        ]
+        ],
+        "definition": "Executar a revisão recursiva dos quatro modos CC–RO.",
+        "scope": "CCRO_RECURSIVE_GOVERNANCE",
+        "epistemic_status": "MODEL_INTERPRETATION"
       },
       {
         "id": "MECH-FAIL-CLOSED-001",
@@ -710,7 +720,10 @@
         "authorization": "N06 autoriza capacidades externas.",
         "tests": [
           "test_engine_cycle_blocks_before_runtime_write"
-        ]
+        ],
+        "definition": "Bloquear entradas inválidas antes de efeitos externos.",
+        "scope": "SOFTWARE_SAFETY_GATE",
+        "epistemic_status": "MODEL_INTERPRETATION"
       },
       {
         "id": "MECH-EVIDENCE-001",
@@ -741,7 +754,10 @@
         "tests": [
           "test_artifact_hash_mismatch_prevents_manifestation",
           "test_valid_test_bundle_verifies_capability"
-        ]
+        ],
+        "definition": "Vincular artefatos, testes, logs e observações por identidade e hash.",
+        "scope": "EVIDENCE_GOVERNANCE",
+        "epistemic_status": "MODEL_INTERPRETATION"
       },
       {
         "id": "MECH-CONTINUITY-001",
@@ -771,7 +787,10 @@
         "authorization": "N07 coordena escopo; SARA mantém ownership da continuidade.",
         "tests": [
           "SARA write-readback-restart-restore integration tests"
-        ]
+        ],
+        "definition": "Persistir e recuperar continuidade sob ownership de SARA.",
+        "scope": "DURABLE_CONTINUITY",
+        "epistemic_status": "MODEL_INTERPRETATION"
       },
       {
         "id": "MECH-FAITH-001",
@@ -800,7 +819,10 @@
         "authorization": "Não autoriza impor crenças nem ações a terceiros.",
         "tests": [
           "test_faith_is_a_first_class_relation"
-        ]
+        ],
+        "definition": "Preservar fé como relação sem coerção ou conversão empírica automática.",
+        "scope": "FAITH_RELATION_GOVERNANCE",
+        "epistemic_status": "MODEL_INTERPRETATION"
       },
       {
         "id": "MECH-FRUIT-001",
@@ -829,7 +851,10 @@
         "authorization": "Não executa efeitos externos.",
         "tests": [
           "test_rule_fruit_reference_cannot_alias_rule_or_relation"
-        ]
+        ],
+        "definition": "Separar fruto, regra e relação e registrar feedback.",
+        "scope": "RELATIONAL_FRUIT_GOVERNANCE",
+        "epistemic_status": "MODEL_INTERPRETATION"
       },
       {
         "id": "MECH-CHANGE-001",
@@ -861,7 +886,10 @@
         "authorization": "Mudanças em sistemas externos exigem aprovação e gates próprios.",
         "tests": [
           "brownfield regression and rollback tests"
-        ]
+        ],
+        "definition": "Executar mudanças aditivas, rastreáveis e recuperáveis.",
+        "scope": "SOFTWARE_CHANGE_GOVERNANCE",
+        "epistemic_status": "MODEL_INTERPRETATION"
       }
     ],
     "layer_relations": [

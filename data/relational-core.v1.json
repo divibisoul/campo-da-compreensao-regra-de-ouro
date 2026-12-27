@@ -21,6 +21,56 @@
       "path": "docs/CCRO-RELACAO-POLARIDADE-RESSONANCIA-SINGULARIDADE-FRUTOS-2026-12-26.md",
       "git_blob_sha1": "a193b98440f1bc497bc73f9ed8d82dc55e95faa8",
       "role": "internal relational interpretation and current synthesis"
+    },
+    {
+      "path": "src/ccro_cycle/engine_v2.py",
+      "git_blob_sha1": "412491d05864f2ed4fd4a4ae357e19dd0d4d9aa7",
+      "role": "Existing global cycle owner and CLI; self-audit source."
+    },
+    {
+      "path": "src/ccro_cycle/horizon.py",
+      "git_blob_sha1": "d27898689ffbf9b8d1bda23c12db9cdbd177a907",
+      "role": "Shared relational preflight and semantic result validator; self-audit source."
+    },
+    {
+      "path": "src/ccro_cycle/relational_core.py",
+      "git_blob_sha1": "3b9a3f35f28adf1b61f7457a36aa06fdadb0e002",
+      "role": "Dual-triune model and rule contract validator; self-audit source."
+    },
+    {
+      "path": "src/ccro_cycle/manifestation.py",
+      "git_blob_sha1": "4904eeeb716c9006d661551408f0ee8a2498927f",
+      "role": "Evidence-bound manifestation and hash-chain validator; self-audit source."
+    },
+    {
+      "path": "tests/test_engine_v2.py",
+      "git_blob_sha1": "a3f4ee3cebd61dc301a0e2679742286dd24ef291",
+      "role": "Engine preflight and no-side-effect tests."
+    },
+    {
+      "path": "tests/test_relational_core.py",
+      "git_blob_sha1": "754885a3799d72f88dff52a34fcfbed529367e63",
+      "role": "Dual-triune and faith relation validator tests."
+    },
+    {
+      "path": "tests/test_horizon.py",
+      "git_blob_sha1": "2ba6ecca0669c10b364619322dabe80004f537d7",
+      "role": "Horizon completion and axis tests."
+    },
+    {
+      "path": "tests/test_horizon_semantic_cycles.py",
+      "git_blob_sha1": "dbd087f3f2d96a62d3d8c5f3b2cfa639aa4c4188",
+      "role": "Recursive self-application and semantic cycle tests."
+    },
+    {
+      "path": "tests/test_manifestation_capability.py",
+      "git_blob_sha1": "c44ff1daa7e15b67ba49cea7ecfb6bd22e7c9014",
+      "role": "Manifestation evidence, artifact, test and runtime binding tests."
+    },
+    {
+      "path": "docs/MANIFESTATION-EVIDENCE-GATE.md",
+      "git_blob_sha1": "58c1dec3ea850db4cbf9c1af8b88ac828453dc6a",
+      "role": "Manifestation state and evidence boundary specification."
     }
   ],
   "nuclei": [

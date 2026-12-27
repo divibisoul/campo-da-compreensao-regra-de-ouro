@@ -58,6 +58,13 @@ Cada capacidade tipa os elementos governados e mantém a distinção entre funda
 
 ## Autoauditoria do próprio núcleo
 
-O artefato relacional v1.2.0 mantém 13 sourceRefs verificados antes do ciclo: os três arquivos de modelo/documentação fundadores, engine_v2, horizon, relational_core, manifestation, quatro suítes de testes e esta especificação. O preflight confere os Git blob SHA-1 exatos e bloqueia o ciclo quando qualquer fonte diverge.
+O artefato relacional v1.2.0 mantém 15 sourceRefs verificados antes do ciclo: os três arquivos de modelo/documentação fundadores, engine_v2, horizon, relational_core, manifestation, quatro suítes de testes e esta especificação. O preflight confere os Git blob SHA-1 exatos e bloqueia o ciclo quando qualquer fonte diverge.
 
 Isso é uma verificação de integridade/proveniência do código e dos contratos declarados; não demonstra que o código executou semanticamente todos os alvos, nem prova que o source_commit remoto contém o blob. Essa verificação remota continua NOT_CHECKED.
+
+
+## Expansão do horizonte CC-1-30-1
+
+O horizonte agora preserva os 19 órgãos, três portões e oito slots de estado como 30 componentes estruturais do CC-1-30-1. Também mantém separados T01–T14 (14 slots originais) e seis slots de classes sem nome. A expansão adiciona 39 alvos à base anterior.
+
+A fonte declarada para os 19 órgãos continua sendo data/manifestations.v6.json, SHA 0675e2190b39096b55ff97fc115ccaaca299bad1, mas o arquivo não foi encontrado na branch consultada. Os 19 registros permanecem RECEIVED_NOT_SEMANTICALLY_REVIEWED, cinco camadas pendentes e ciclo não executado. Cada alvo registra source_provenance_state=MISSING e canonicality=BLOCKED_SOURCE. O engine cria rota de recuperação para a fonte ausente; não reconstrói nem canoniza o conteúdo.

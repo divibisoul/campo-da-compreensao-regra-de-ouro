@@ -106,6 +106,16 @@ class RelationalCoreTests(unittest.TestCase):
         result = validate_core_model(model)
         self.assertIn("SIMULTANEITY_NOT_DECLARED", {x["code"] for x in result["findings"]})
 
+    def test_malformed_nucleus_and_relation_types_return_findings(self):
+        model = valid_model()
+        model["nuclei"][0]["id"] = []
+        model["relations"][0]["scope"] = {}
+        result = validate_core_model(model)
+        self.assertFalse(result["valid"])
+        codes = {x["code"] for x in result["findings"]}
+        self.assertIn("UNKNOWN_NUCLEUS", codes)
+        self.assertIn("RELATION_SCOPE_INVALID", codes)
+
     def test_rule_contract_requires_all_four_domain_layers(self):
         rule = valid_rule()
         for field in ("foundation_ref", "principle_ref", "law_ref", "situated_rule"):
@@ -126,6 +136,13 @@ class RelationalCoreTests(unittest.TestCase):
         result = evaluate_rule(valid_rule(), {"provenance": {}})
         self.assertEqual(result["decision"], "REQUIRE_REVIEW")
         self.assertEqual(result["status"], "PRECONDITION_FAILED")
+
+    def test_malformed_effect_type_requires_review(self):
+        rule = valid_rule()
+        rule["effect"] = {}
+        result = evaluate_rule(rule, {"provenance": {"source_id": "SRC-001"}})
+        self.assertEqual(result["decision"], "REQUIRE_REVIEW")
+        self.assertEqual(result["status"], "EFFECT_UNSUPPORTED")
 
     def test_unsupported_effect_cannot_be_executed(self):
         rule = valid_rule()

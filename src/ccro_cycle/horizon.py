@@ -57,7 +57,7 @@ def _load_relational_core_preflight(model_path: Path | None = None) -> dict[str,
             expected_blob = source_ref.get("git_blob_sha1")
             if not isinstance(relative_path, str) or not relative_path:
                 continue
-            if "\\x00" in relative_path:
+            if "\x00" in relative_path:
                 source_findings.append({
                     "code": "RELATIONAL_CORE_SOURCE_PATH_UNSAFE",
                     "path": f"source_refs[{index}].path",

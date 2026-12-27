@@ -308,5 +308,13 @@ class RelationalCoreTests(unittest.TestCase):
         self.assertIn("RULE_FIELD_REQUIRED", {item["code"] for item in result["findings"]})
 
 
+    def test_invalid_fruit_classification_is_rejected(self):
+        model = valid_model()
+        model["relations"][0]["fruit_classification"] = "GOOD"
+        result = validate_core_model(model)
+        self.assertIn("FRUIT_CLASSIFICATION_INVALID",
+                      {item["code"] for item in result["findings"]})
+
+
 if __name__ == "__main__":
     unittest.main()

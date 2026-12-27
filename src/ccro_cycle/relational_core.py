@@ -474,6 +474,20 @@ def validate_rule_contract(contract: dict[str, Any]) -> dict[str, Any]:
         findings.append(_finding("FRUIT_CLASSIFICATION_INVALID", "fruit_classification",
                                  "Fruit effect classification must be explicit."))
 
+    relation_refs = contract.get("relation_refs")
+    if not isinstance(relation_refs, list) or not relation_refs or not all(
+        isinstance(value, str) and value for value in relation_refs
+    ):
+        findings.append(_finding("RULE_RELATION_REFS_INVALID", "relation_refs",
+                                 "A rule must reference one or more explicit relations."))
+    fruit_ref = contract.get("fruit_ref")
+    if isinstance(fruit_ref, str) and (
+        fruit_ref == contract.get("rule_id")
+        or (isinstance(relation_refs, list) and fruit_ref in relation_refs)
+    ):
+        findings.append(_finding("RULE_FRUIT_ID_COLLISION", "fruit_ref",
+                                 "A fruit reference must remain distinct from the rule and its relation references."))
+
     preconditions = contract.get("preconditions")
     if not isinstance(preconditions, list):
         findings.append(_finding("PREDICATES_NOT_LIST", "preconditions",

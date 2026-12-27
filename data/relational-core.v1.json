@@ -79,8 +79,8 @@
     },
     {
       "path": "data/ccro-rule-family-inventory.v1.json",
-      "git_blob_sha1": "f551fe2ea401410915869a1389b4c74a31718e6a",
-      "role": "global horizon inventory and functional reconstruction status"
+      "git_blob_sha1": "34ba04bc76708b7e08ae583abcd418e5d0f53afc",
+      "role": "global horizon inventory and updated conceptual organ reconstruction status"
     },
     {
       "path": "docs/CCRO-DOMAIN-REGISTRY-v1.0.md",
@@ -121,6 +121,11 @@
       "path": "docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md",
       "git_blob_sha1": "258ac73583695a4340408692fd2e79e76b0f106c",
       "role": "foundational manual: CC–RO non-duality, simultaneous Trimurti, organ 01, cycle and implementation protocol"
+    },
+    {
+      "path": "data/manifestations.v6.json",
+      "git_blob_sha1": "e46e36c0006cb82f5e84e3e1788c77db0d342f8b",
+      "role": "19-organ functional contracts, five P1 layers, gate/SDTAN/class affinities and proposed typed relations"
     }
   ],
   "nuclei": [

@@ -31,10 +31,10 @@ def valid_domain_registry():
             {"id": "LAW-JURIDICAL-001", "name": "Lei jurídico-formal", "law_kind": "JURIDICAL_NORMATIVE", "definition": JURIDICAL_LAW_DEFINITION, "scope": "JURIDICAL_DOMAIN", "epistemic_status": "USER_SUPPLIED_DEFINITION"}
         ],
         "situated_rules": [
-            {"id": "RULE-NONDESTRUCTIVE-001", "name": "Mudança não destrutiva", "definition": "Preserve history and provenance.", "foundation_ref": "F-PROVENANCE-001", "principle_ref": "P-ACCUMULATIVE-001", "law_refs": ["LAW-SYSTEMIC-001"], "relation_depth": "LOCAL", "mechanism_refs": ["MECH-CHANGE-001"], "epistemic_status": "MODEL_INTERPRETATION"}
+            {"id": "RULE-NONDESTRUCTIVE-001", "name": "Mudança não destrutiva", "definition": "Preserve history and provenance.", "foundation_ref": "F-PROVENANCE-001", "principle_ref": "P-ACCUMULATIVE-001", "law_refs": ["LAW-SYSTEMIC-001"], "relation_depth": "LOCAL", "mechanism_refs": ["MECH-CHANGE-001"], "epistemic_status": "MODEL_INTERPRETATION", "scope": "SOFTWARE_GOVERNANCE"}
         ],
         "mechanisms": [
-            {"id": "MECH-CHANGE-001", "name": "Mudança aditiva", "inputs": ["branch", "contract"], "preconditions": ["brownfield audit"], "operation": "Apply additive change.", "outputs": ["commit"], "failure_modes": ["regression"], "timeout_policy": "Stop and report.", "rollback_policy": "Compensate reversible changes only.", "owner": "ENGINEERING", "authorization": "Explicit owner approval.", "tests": ["test_change"]}
+            {"id": "MECH-CHANGE-001", "name": "Mudança aditiva", "definition": "Apply additive changes with provenance.", "scope": "SOFTWARE_GOVERNANCE", "epistemic_status": "MODEL_INTERPRETATION", "inputs": ["branch", "contract"], "preconditions": ["brownfield audit"], "operation": "Apply additive change.", "outputs": ["commit"], "failure_modes": ["regression"], "timeout_policy": "Stop and report.", "rollback_policy": "Compensate reversible changes only.", "owner": "ENGINEERING", "authorization": "Explicit owner approval.", "tests": ["test_change"]}
         ],
         "layer_relations": [
             {"id": "LREL-FP", "from_ref": "F-PROVENANCE-001", "to_ref": "P-ACCUMULATIVE-001", "relation_kind": "MUTUAL_CONDITIONING", "simultaneous": True},

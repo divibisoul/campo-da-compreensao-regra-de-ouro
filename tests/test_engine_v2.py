@@ -41,7 +41,7 @@ class EngineV2Tests(unittest.TestCase):
         self.assertFalse(result["terminal_blocked"])
         self.assertEqual(result["finding_count"],19)
         reapp=json.loads((self.runtime/"reapplications"/(result["global_reapplication_id"]+".json")).read_text(encoding="utf-8"))
-        self.assertEqual(reapp["target_count"],364)
+        self.assertEqual(reapp["target_count"],403)
         targets={x["target_id"] for x in reapp["targets"]}
         self.assertTrue(set(result["alternative_rules_created"]).issubset(targets))
         self.assertEqual(len(list((self.runtime/"recovery_rules").glob("*.json"))),19)
@@ -59,10 +59,13 @@ class EngineV2Tests(unittest.TestCase):
         ids={x["target_id"] for x in targets}
         self.assertTrue({f"RG-{i:02d}" for i in range(135)}.issubset(ids))
         self.assertTrue({f"STATE-SLOT-{i:02d}" for i in range(1,9)}.issubset(ids))
+        self.assertTrue({f"RO-ORG-{i:02d}" for i in range(1,20)}.issubset(ids))
+        self.assertTrue({f"T{i:02d}" for i in range(1,15)}.issubset(ids))
+        self.assertTrue({f"CLASS-SLOT-{i:02d}" for i in range(1,7)}.issubset(ids))
         self.assertTrue({"CC","RO","INSTANCE-EXECUTOR","INSTANCE-OBSERVER","HABILIDADE","ENR","MRO","RE","CCRO-HORIZON-360"}.issubset(ids))
         self.assertTrue({f"RG-{i}" for i in range(135,139)}.issubset(ids))
         self.assertTrue({f"RG-{i}" for i in range(139,148)}.issubset(ids))
-        self.assertEqual(len(targets),345)
+        self.assertEqual(len(targets),384)
         self.assertTrue({f"AUDIT-DIMENSION-{i:02d}" for i in range(1,15)}.issubset(ids))
         self.assertTrue({"CONSCIOUSNESS-MODE-PHENOMENAL","CONSCIOUSNESS-MODE-ACCESS","CONSCIOUSNESS-MODE-SELF-AWARENESS","CONSCIOUSNESS-MODE-META","MANUAL-VOLUME-I-BRAHMA","CLAIM-STATUS-MODEL"}.issubset(ids))
         self.assertTrue({f"ERROR-E{i}" for i in range(55,60)}.issubset(ids))

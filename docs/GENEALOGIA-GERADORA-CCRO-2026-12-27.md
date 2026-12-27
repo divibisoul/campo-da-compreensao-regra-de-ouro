@@ -34,11 +34,15 @@ Essas referências identificam mecanismos já registrados; não afirmam que toda
 
 ## 4. Três núcleos duais em todos os estágios
 
-- **Brahmā–Sarasvatī:** abertura, acolhimento, investigação e inteligibilidade.
-- **Viṣṇu–Lakṣmī:** sustentação, continuidade, nutrição e coerência.
-- **Śiva–Śakti:** discernimento, limite, transmutação e manifestação sustentada.
+- **Brahmā–Sarasvatī:** Brahmā abre, cria e diferencia possibilidades; Sarasvatī torna o concebido inteligível por palavra, conhecimento, fluxo e discernimento. O fruto interno predominante proposto é a possibilidade inteligível de relação.
+- **Viṣṇu–Lakṣmī:** Viṣṇu pervade e sustenta a continuidade; Lakṣmī nutre, faz florescer e permite que o valor circule. O fruto interno predominante proposto é a profundidade relacional, como integração em camadas, coerência, reciprocidade e florescimento — não mera duração.
+- **Śiva–Śakti:** Śiva testemunha, discerne e dissolve formas concluídas; Śakti é potência e eficácia pela qual o movimento, a transmutação e a manifestação acontecem. O fruto interno predominante proposto é a potência consciente de transmutação e manifestação.
 
-O contrato exige os três núcleos em cada estágio e preserva as seis identidades. Os papéis são a interpretação operacional deste modelo, não uma equivalência universal de todas as escolas hindus.
+Nenhum núcleo possui a relação exclusivamente. Brahmā–Sarasvatī abre e torna inteligível a possibilidade; a relação efetiva emerge como terceiro termo do encontro de identidades distintas em campo/contexto compartilhado, com reconhecimento, interação e condições de manifestação. Viṣṇu–Lakṣmī sustenta e aprofunda; Śiva–Śakti transforma e manifesta. Os três participam simultaneamente, preservando as seis identidades. Krishna é tratado como manifestação/avatāra de Viṣṇu dentro do núcleo Viṣṇu–Lakṣmī, não como quarto núcleo.
+
+Os frutos internos não encerram a genealogia. As relações entre núcleos completos também geram frutos: Brahmā–Sarasvatī ↔ Viṣṇu–Lakṣmī gera possibilidade orientada e sustentada; Viṣṇu–Lakṣmī ↔ Śiva–Śakti gera transformação sustentada e renovação; Śiva–Śakti ↔ Brahmā–Sarasvatī gera novo fundamento inteligível. A relação simultânea das seis identidades gera como fruto composto proposto uma manifestação integrada, sustentada e evolutiva.
+
+O contrato exige os três núcleos em cada estágio e preserva as seis identidades. As correspondências são a interpretação interna do modelo do usuário, não equivalências universais de todas as escolas hindus nem afirmações científicas.
 
 ## 5. Frutos e relações posteriores
 
@@ -126,3 +130,21 @@ Todos os mecanismos registrados devem entrar no escopo da auditoria, inclusive m
 ### Limites de implementação
 
 O contrato JSON, os validadores estáticos e as interfaces puras foram adicionados à branch de trabalho. Os testes foram escritos, mas sua execução ainda não foi confirmada. Não existe, por esta alteração, ledger persistente de transições, telemetria de efeitos, auto-modificação em runtime ou implantação distribuída. Portanto, a regra permanece proposta e a capacidade operacional em runtime permanece **PROJETADA / NÃO DEMONSTRADA**.
+
+
+## 12. Relação como terceiro emergente e cobertura 360°
+
+A relação não pertence exclusivamente a Brahmā–Sarasvatī. Esse núcleo abre a possibilidade inteligível, mas a relação efetiva emerge do encontro entre participantes distintos, campo/contexto compartilhado, reconhecimento, interação e condições de manifestação. A relação é um terceiro distinto dos participantes; o fruto é outro terceiro, distinto da relação.
+
+A profundidade é o fruto predominante proposto da relação interna Viṣṇu–Lakṣmī. Não significa apenas duração: envolve continuidade nutrida, coerência, reciprocidade, abundância circulante e florescimento. O contrato mantém a alegação como HIPÓTESE e a manifestação como NÃO OBSERVADA.
+
+A cobertura 360° inclui:
+- três relações internas, uma por núcleo;
+- três relações cruzadas entre núcleos completos, cada uma incluindo as quatro identidades dos dois pares;
+- uma relação triúna com as seis identidades;
+- participação simultânea dos três núcleos em espírito, mente e corpo;
+- revisão ascendente e descendente da Escada de Jacó, além dos eixos interno/externo, temporal, ético e micro/macro.
+
+As três ramificações de regra derivadas estão registradas como PROPOSTAS NÃO CANONIZADAS: relação como terceiro distinto; profundidade como fruto; e cobertura dual-triuna 360°. A especificação integral está em docs/CCRO-360-TRIADIC-RELATIONAL-FRUITS-2026-12-27.md.
+
+A relação pode produzir múltiplos frutos; um fruto pode participar de múltiplas relações. Os frutos retroalimentam elementos, relações, fundamentos, princípios, leis, regras e mecanismos. Nenhuma hipótese é promovida a manifestação sem evidência, e nenhuma relação é confundida com seu fruto.

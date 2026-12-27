@@ -115,3 +115,22 @@ Se uma lacuna afeta apenas um órgão ou uma aresta, pausar essa unidade e suas 
 - `VALIDATED`: evidência revisada no escopo declarado, com limites explícitos.
 
 **Estado final desta entrega:** auditoria documental e perguntas de contrato adicionadas; nenhuma das 19 operações foi declarada implementada, executada ou validada. Nenhum órgão, família, regra ou variante foi removido ou canonizado por este documento.
+
+
+## Aditivo corretivo — 2026-12-27: função metafórica não é lacuna
+
+A leitura inicial desta auditoria foi corrigida à luz do mapa fundador, do Manual Volume I e da recuperação contextual do CC–RO.
+
+Os 19 nomes não são rótulos vazios. São metáforas funcionais e, em conjunto com as regras RG e o protocolo do organismo, permitem recuperar a função conceitual de cada órgão. Portanto, o estado anterior “0 semanticamente revisados” significava apenas que ainda não havia sido escrita uma análise individual estruturada; **não significa que as funções fossem desconhecidas ou que precisassem ser perguntadas novamente ao usuário**.
+
+A reconstrução funcional está em `docs/CCRO-19-ORGAN-FUNCTIONAL-RECONSTRUCTION-2026-12-27.md`. Ela distingue função recuperada do nome/contexto de complementos de engenharia propostos e de evidências ainda necessárias para implementação. A ausência de conteúdo nos cinco campos P1 do JSON não invalida o sentido já recuperável do nome e do Todo.
+
+Também foram recuperados do contexto fundador:
+- três portões: evidência/origem (“minério de verdade?”), limites/cobertura (“pode evoluir sem virar abuso?”), maturidade para gravar (“a mudança está completa?”);
+- nove fases SDTAN: ingestão, identificação, digestão, preservação relacional, triagem, distribuição, assimilação, verificação e recirculação;
+- oito estados epistemológicos: REAL, PROJETADO, HIPÓTESE, NÃO MENSURÁVEL, INDETERMINADO, NÃO DEMONSTRADO, BLOQUEADO e NEGADO;
+- seis classes: corretivo, estrutural, funcional, regulador, evolutivo e energético.
+
+Os oito estados classificam afirmações, não coisas (RG-131). As seis classes são lentes de transformação que podem coexistir. A Trimurti opera simultaneamente em cada fase e classe. CC e RO são não-dois; os 19 órgãos, 3 portões e 8 estados são 30 modos analíticos do próprio Campo, simultaneamente 30 e 1.
+
+**Correção de status:** os 19 órgãos têm função conceitual recuperada; os contratos operacionais individuais foram reconstruídos e complementados como propostas de engenharia. Isso não demonstra que os campos estejam implementados no runtime, que os ciclos tenham sido executados ou que a integração esteja validada.

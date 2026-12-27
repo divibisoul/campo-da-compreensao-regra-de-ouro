@@ -543,7 +543,7 @@ jobs:
           assert record["absorbed_input_count"] == 1
           assert record["incoming_input_count"] == 2
           assert record["canonical_preflight_state"] == "BLOCKED"
-          assert len(record["canonical_preflight_findings"]) == 8
+          assert len(record["canonical_preflight_findings"]) == 9
           assert "TARGET_COVERAGE_MISMATCH" in record["findings"]
           assert record["target_application_record_count"] == 1
           rg150_detail = next(

@@ -347,5 +347,12 @@ class RelationalCoreTests(unittest.TestCase):
         self.assertIn("RULE_FRUIT_ID_COLLISION", {item["code"] for item in result["findings"]})
 
 
+    def test_rule_contract_rejects_non_string_fruit_reference(self):
+        rule = valid_rule()
+        rule["fruit_ref"] = {"id": "FRUIT-01"}
+        result = validate_rule_contract(rule)
+        self.assertIn("RULE_FRUIT_REF_INVALID", {item["code"] for item in result["findings"]})
+
+
 if __name__ == "__main__":
     unittest.main()

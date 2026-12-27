@@ -485,7 +485,7 @@ def validate_rule_contract(contract: dict[str, Any]) -> dict[str, Any]:
         findings.append(_finding("RULE_FRUIT_REF_INVALID", "fruit_ref",
                                  "A rule must reference a distinct relational fruit."))
     if isinstance(fruit_ref, str) and (
-        fruit_ref == contract.get("rule_id")
+        fruit_ref == contract.get("id")
         or (isinstance(relation_refs, list) and fruit_ref in relation_refs)
     ):
         findings.append(_finding("RULE_FRUIT_ID_COLLISION", "fruit_ref",

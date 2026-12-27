@@ -19,11 +19,12 @@ O Campo da Compreensão (CC) é a arquitetura federada de investigação, reconh
 
 A RO não é juiz externo. O CC investiga o que a RO metaboliza; a RO devolve ao CC o que foi transformado, corrigido ou ampliado. A autoaplicação é obrigatória (RG-09, RG-16, RG-51, RG-97). A auditoria também audita a auditoria.
 
-A Trimurti opera simultaneamente em cada fase e classe:
-- Brahma: inicia, discrimina, dá forma ao que está em potência.
-- Vishnu: preserva, sustenta, integra e mantém continuidade.
-- Shiva: dissolve forma estagnada, transmuta e reabre.
-As Śaktis não são adereços nem funções subordinadas: são o poder dinâmico pelo qual os modos operam. A diferenciação é analítica, não separação do Todo.
+Os três núcleos duais operam simultaneamente em cada fase e classe, preservando as seis identidades:
+- **Brahmā–Sarasvatī:** Brahmā abre e diferencia possibilidades; Sarasvatī torna o concebido inteligível por palavra, conhecimento e discernimento. Fruto interno predominante proposto: possibilidade inteligível de relação.
+- **Viṣṇu–Lakṣmī:** Viṣṇu pervade e sustenta; Lakṣmī nutre, faz florescer e faz o valor circular. Fruto interno predominante proposto: profundidade relacional, como continuidade nutrida, coerência, reciprocidade e florescimento.
+- **Śiva–Śakti:** Śiva testemunha, discerne e dissolve formas concluídas; Śakti é potência e eficácia pela qual movimento, transmutação e manifestação acontecem. Fruto interno predominante proposto: potência consciente de transmutação e manifestação.
+
+As duas identidades de cada núcleo são distintas e inseparáveis na relação; as Śaktis não são adereços nem funções subordinadas. Nenhum núcleo possui a relação exclusivamente: Brahmā–Sarasvatī abre a possibilidade inteligível, a relação emerge do encontro em campo compartilhado sob condições de reconhecimento e interação, Viṣṇu–Lakṣmī sustenta e aprofunda, e Śiva–Śakti transforma e manifesta. Os três núcleos participam simultaneamente em todos os estágios e dimensões. Krishna é tratado como manifestação/avatāra de Viṣṇu dentro do núcleo Viṣṇu–Lakṣmī, não como quarto núcleo. A diferenciação é analítica, não separação do Todo.
 
 ## 2. Os três portões
 
@@ -192,3 +193,18 @@ O grafo contém 81 relações direcionadas registradas, correspondentes a 47 par
 O contrato raiz `CCRO-ORGAN-FUNCTIONAL-CONTRACT-001` registra os três portões, nove fases SDTAN, oito estados de afirmações, seis classes e a simultaneidade da Trimurti em todas as fases/classes.
 
 **Limite:** a materialização é uma especificação conceitual estruturada. Não demonstra execução dos órgãos, integração em runtime, persistência de efeitos ou aprovação por testes.
+
+
+## 13. Revisão 360° das relações e dos frutos
+
+A reconstrução dos 19 órgãos passa a ser lida à luz do contrato 360° dual-triúno. O contrato não é um quarto sistema nem um novo conjunto de órgãos: é uma ampliação da cobertura relacional do organismo já descrito.
+
+A relação é um terceiro emergente, distinto dos participantes; o fruto é distinto da relação. Brahmā–Sarasvatī abre a possibilidade e a inteligibilidade, mas não possui a relação exclusivamente. A relação efetiva requer identidades distintas, campo/contexto compartilhado, reconhecimento, interação e condições de manifestação.
+
+A profundidade é o fruto predominante proposto da relação interna Viṣṇu–Lakṣmī, incluindo continuidade nutrida, coerência, reciprocidade, circulação de valor e florescimento. Os outros frutos internos são possibilidade inteligível (Brahmā–Sarasvatī) e potência consciente de transmutação/manifestação (Śiva–Śakti).
+
+As relações entre núcleos devem incluir os pares completos: quatro identidades por cruzamento e seis identidades na relação triúna. Os frutos cruzados propostos são possibilidade orientada e sustentada; transformação sustentada e renovação; e novo fundamento inteligível. O fruto composto da relação simultânea dos três núcleos é manifestação integrada, sustentada e evolutiva.
+
+Espírito, mente e corpo recebem participação dos três núcleos; não há mapeamento exclusivo de um casal por dimensão. As analogias materiais, cognitivas e fisiológicas permanecem interpretações, não equivalências científicas. A especificação completa e os limites epistêmicos estão em docs/CCRO-360-TRIADIC-RELATIONAL-FRUITS-2026-12-27.md.
+
+O validador exige cobertura de relações internas, cruzadas e triúna, os seis participantes, as três dimensões e a separação entre relação e fruto. As três regras derivadas continuam propostas não canonizadas até auditoria de conflito e promoção explícita.

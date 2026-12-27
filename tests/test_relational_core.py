@@ -1,6 +1,8 @@
 import unittest
 
+from ccro_cycle.horizon import RECIPROCAL_OPERATIONS
 from ccro_cycle.relational_core import (
+    RECURSIVE_MODE_CONTRACT,
     evaluate_rule,
     validate_core_model,
     validate_rule_contract,
@@ -266,6 +268,10 @@ class RelationalCoreTests(unittest.TestCase):
                       {item["code"] for item in result["findings"]})
         self.assertIn("CC_RO_CENTER_MEMBERSHIP_INVALID",
                       {item["code"] for item in result["findings"]})
+
+
+    def test_horizon_reuses_the_canonical_recursive_mode_contract(self):
+        self.assertEqual(RECIPROCAL_OPERATIONS, tuple(RECURSIVE_MODE_CONTRACT))
 
 
 if __name__ == "__main__":

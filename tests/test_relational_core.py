@@ -5,13 +5,52 @@ from ccro_cycle.relational_core import (
     RECURSIVE_MODE_CONTRACT,
     evaluate_rule,
     validate_core_model,
+    validate_domain_registry,
     validate_rule_contract,
 )
 
 
+
+JURIDICAL_LAW_DEFINITION = (
+    "É uma norma obrigatória, escrita e formal, criada por uma autoridade competente. "
+    "Serve para garantir o cumprimento dos princípios na prática, prevendo punições para quem a descumprir."
+)
+
+
+def valid_domain_registry():
+    return {
+        "schema_version": "1.0.0",
+        "foundations": [
+            {"id": "F-PROVENANCE-001", "name": "Proveniência", "definition": "Claims preserve source and evidence.", "scope": "SOFTWARE_GOVERNANCE", "epistemic_status": "MODEL_INTERPRETATION"}
+        ],
+        "principles": [
+            {"id": "P-ACCUMULATIVE-001", "name": "Acumulação", "definition": "New layers preserve prior identity and provenance.", "scope": "SOFTWARE_GOVERNANCE", "epistemic_status": "MODEL_INTERPRETATION"}
+        ],
+        "laws": [
+            {"id": "LAW-SYSTEMIC-001", "name": "Dependência sistêmica", "law_kind": "SYSTEMIC", "definition": "System constraints must be demonstrated in contracts.", "scope": "SOFTWARE_SYSTEM", "epistemic_status": "MODEL_INTERPRETATION"},
+            {"id": "LAW-JURIDICAL-001", "name": "Lei jurídico-formal", "law_kind": "JURIDICAL_NORMATIVE", "definition": JURIDICAL_LAW_DEFINITION, "scope": "JURIDICAL_DOMAIN", "epistemic_status": "USER_SUPPLIED_DEFINITION"}
+        ],
+        "situated_rules": [
+            {"id": "RULE-NONDESTRUCTIVE-001", "name": "Mudança não destrutiva", "definition": "Preserve history and provenance.", "foundation_ref": "F-PROVENANCE-001", "principle_ref": "P-ACCUMULATIVE-001", "law_refs": ["LAW-SYSTEMIC-001"], "relation_depth": "LOCAL", "mechanism_refs": ["MECH-CHANGE-001"], "epistemic_status": "MODEL_INTERPRETATION"}
+        ],
+        "mechanisms": [
+            {"id": "MECH-CHANGE-001", "name": "Mudança aditiva", "inputs": ["branch", "contract"], "preconditions": ["brownfield audit"], "operation": "Apply additive change.", "outputs": ["commit"], "failure_modes": ["regression"], "timeout_policy": "Stop and report.", "rollback_policy": "Compensate reversible changes only.", "owner": "ENGINEERING", "authorization": "Explicit owner approval.", "tests": ["test_change"]}
+        ],
+        "layer_relations": [
+            {"id": "LREL-FP", "from_ref": "F-PROVENANCE-001", "to_ref": "P-ACCUMULATIVE-001", "relation_kind": "MUTUAL_CONDITIONING", "simultaneous": True},
+            {"id": "LREL-PL", "from_ref": "P-ACCUMULATIVE-001", "to_ref": "LAW-SYSTEMIC-001", "relation_kind": "ORIENTATION_AND_CONSTRAINT", "simultaneous": True},
+            {"id": "LREL-LR", "from_ref": "LAW-SYSTEMIC-001", "to_ref": "RULE-NONDESTRUCTIVE-001", "relation_kind": "SITUATED_MANIFESTATION", "simultaneous": True},
+            {"id": "LREL-RF", "from_ref": "RULE-NONDESTRUCTIVE-001", "to_ref": "FRUIT-RELATIONAL-001", "relation_kind": "MANIFESTATION_RESULT", "simultaneous": True}
+        ],
+        "fruit_feedback": {"fruit_ref": "FRUIT-RELATIONAL-001", "feeds_back_to": ["F-PROVENANCE-001", "P-ACCUMULATIVE-001", "LAW-SYSTEMIC-001", "RULE-NONDESTRUCTIVE-001"], "status": "NOT_OBSERVED", "classification": "INDETERMINATE"},
+        "fruit_policy": {"fruit_is_rule": False, "distinct_reference_required": True}
+    }
+
+
 def valid_model():
     return {
-        "schema_version": "1.2.0",
+        "schema_version": "1.3.0",
+        "domain_registry": valid_domain_registry(),
         "epistemic_scope": "INTERNAL_CCRO_MODEL",
         "source_refs": [
             {"path": "data/manifestations.v1.json", "git_blob_sha1": "c42ff182a95fb273ee20a4816210055be801c2f2", "role": "manifestation identities"},
@@ -101,7 +140,7 @@ def valid_rule():
         "kind": "RULE",
         "definition": "Allow a change only when its origin is recorded.",
         "source_refs": ["SRC-001"],
-        "scope": ["change_request"],
+        "scope": "change_request",
         "preconditions": [{"path": "provenance.source_id", "op": "exists"}],
         "inputs": ["change_request"],
         "outputs": ["decision"],
@@ -112,11 +151,14 @@ def valid_rule():
         "tests": ["test_rule_allows_when_source_exists"],
         "epistemic_state": "MODEL_INTERPRETATION",
         "engineering_state": "TESTED",
-        "foundation_ref": "F-IDENTITY",
-        "principle_ref": "P-PROVENANCE",
-        "law_ref": "L-INTEGRITY",
+        "foundation_ref": "F-PROVENANCE-001",
+        "principle_ref": "P-ACCUMULATIVE-001",
+        "law_ref": "LAW-SYSTEMIC-001",
         "situated_rule": "Require source_id for change requests.",
-        "relation_refs": ["REL-CHANGE-PROVENANCE"],
+        "situated_rule_ref": "RULE-NONDESTRUCTIVE-001",
+        "relation_refs": ["R-BS"],
+        "relation_depth": "LOCAL",
+        "mechanism_refs": ["MECH-CHANGE-001"],
         "fruit_ref": "FRUIT-CHANGE-DECISION",
         "fruit_status": "NOT_OBSERVED",
         "fruit_classification": "INDETERMINATE",
@@ -402,6 +444,72 @@ class RelationalCoreTests(unittest.TestCase):
         self.assertIn("FAITH_REF_REQUIRED", codes)
         self.assertIn("FAITH_RELATION_REF_UNRESOLVED", codes)
         self.assertIn("FAITH_ORIENTATION_INVALID", codes)
+
+
+
+    def test_domain_registry_validates_four_layers_and_mechanisms(self):
+        result = validate_domain_registry(valid_domain_registry(), valid_model())
+        self.assertTrue(result["valid"], result["findings"])
+        self.assertEqual(result["counts"]["foundations"], 1)
+        self.assertEqual(result["counts"]["principles"], 1)
+        self.assertEqual(result["counts"]["laws"], 2)
+        self.assertEqual(result["counts"]["situated_rules"], 1)
+        self.assertEqual(result["counts"]["mechanisms"], 1)
+
+    def test_core_model_requires_domain_registry(self):
+        model = valid_model()
+        del model["domain_registry"]
+        result = validate_core_model(model)
+        self.assertFalse(result["valid"])
+        self.assertIn("DOMAIN_REGISTRY_NOT_OBJECT", {x["code"] for x in result["findings"]})
+
+    def test_juridical_law_definition_must_remain_exact(self):
+        registry = valid_domain_registry()
+        registry["laws"][1]["definition"] = "A law is any natural regularity."
+        result = validate_domain_registry(registry, valid_model())
+        self.assertIn("JURIDICAL_LAW_DEFINITION_DRIFT", {x["code"] for x in result["findings"]})
+
+    def test_law_categories_remain_distinct(self):
+        registry = valid_domain_registry()
+        registry["laws"][0]["law_kind"] = "NATURAL_PHYSICAL"
+        result = validate_domain_registry(registry, valid_model())
+        self.assertNotIn("DOMAIN_LAW_KIND_INVALID", {x["code"] for x in result["findings"]})
+        self.assertEqual(registry["laws"][0]["id"], "LAW-SYSTEMIC-001")
+
+    def test_layer_relation_must_be_simultaneous(self):
+        registry = valid_domain_registry()
+        registry["layer_relations"][0]["simultaneous"] = False
+        result = validate_domain_registry(registry, valid_model())
+        self.assertIn("DOMAIN_LAYER_RELATION_NOT_SIMULTANEOUS", {x["code"] for x in result["findings"]})
+
+    def test_situated_rule_must_resolve_foundation_principle_law_and_mechanism(self):
+        registry = valid_domain_registry()
+        registry["situated_rules"][0]["foundation_ref"] = "MISSING"
+        result = validate_domain_registry(registry, valid_model())
+        self.assertIn("SITUATED_RULE_FOUNDATION_UNRESOLVED", {x["code"] for x in result["findings"]})
+
+    def test_fruit_feedback_cannot_become_a_domain_layer(self):
+        registry = valid_domain_registry()
+        registry["fruit_feedback"]["fruit_ref"] = "RULE-NONDESTRUCTIVE-001"
+        result = validate_domain_registry(registry, valid_model())
+        self.assertIn("DOMAIN_FRUIT_IDENTITY_INVALID", {x["code"] for x in result["findings"]})
+
+    def test_rule_contract_resolves_against_domain_registry(self):
+        result = validate_rule_contract(valid_rule(), valid_model())
+        self.assertTrue(result["valid"], result["findings"])
+
+    def test_rule_contract_rejects_unresolved_domain_reference(self):
+        rule = valid_rule()
+        rule["foundation_ref"] = "F-MISSING"
+        result = validate_rule_contract(rule, valid_model())
+        self.assertIn("RULE_FOUNDATION_REF_UNRESOLVED", {x["code"] for x in result["findings"]})
+
+    def test_rule_contract_requires_relation_depth(self):
+        rule = valid_rule()
+        del rule["relation_depth"]
+        result = validate_rule_contract(rule)
+        self.assertIn("RULE_FIELD_REQUIRED", {x["code"] for x in result["findings"]})
+        self.assertIn("RULE_RELATION_DEPTH_INVALID", {x["code"] for x in result["findings"]})
 
 
 

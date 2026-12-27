@@ -211,6 +211,7 @@ class ManifestationEvidenceBindingTests(unittest.TestCase):
             "evidence_kind": payload["evidence_kind"],
             "artifact_id": payload["artifact_id"],
             "capability_id": payload["capability_id"],
+            "repository": payload["repository"],
             "source_commit": payload["source_commit"],
             "captured_at": payload["captured_at"],
         }
@@ -257,6 +258,7 @@ class ManifestationEvidenceBindingTests(unittest.TestCase):
             "sha256": digest,
             "git_blob_sha1": hashlib.sha1(git_blob_payload).hexdigest(),
             "source_commit": SOURCE_COMMIT,
+            "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
             "kind": "PYTHON_SOURCE",
             "version": "1.2.0",
         }
@@ -267,6 +269,7 @@ class ManifestationEvidenceBindingTests(unittest.TestCase):
             "evidence_kind": "MANIFESTATION",
             "artifact_id": ARTIFACT_ID,
             "capability_id": CAPABILITY_ID,
+            "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
             "source_commit": SOURCE_COMMIT,
             "captured_at": CAPTURED_AT,
             "artifact_path": artifact["path"],
@@ -335,6 +338,7 @@ class ManifestationEvidenceBindingTests(unittest.TestCase):
             "evidence_kind": "RUNTIME_OBSERVATION",
             "artifact_id": ARTIFACT_ID,
             "capability_id": CAPABILITY_ID,
+            "repository": artifact["repository"],
             "source_commit": artifact["source_commit"],
             "captured_at": observed,
             "process_id": "process-001",

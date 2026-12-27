@@ -32,6 +32,7 @@ ALLOWED_RELATION_SCOPES = {
     "CENTER_FIELD",
     "SELF_REFLEXIVE",
     "FAITH_RELATION",
+    "TRI_NUCLEUS",
 }
 
 
@@ -626,6 +627,232 @@ def validate_domain_registry(registry: dict[str, Any], model: dict[str, Any] | N
     }
 
 
+
+def _validate_relational_fruit_model(contract: Any, relation_by_id: dict[str, dict[str, Any]]) -> dict[str, Any]:
+    """Validate 360-degree dual/triune relations and their distinct, evidence-bounded fruits."""
+    findings: list[dict[str, str]] = []
+    path = "generation_contract.relational_fruit_model"
+    if not isinstance(contract, dict):
+        return {"valid": False, "relation_count": 0, "findings": [
+            _finding("RELATIONAL_FRUIT_MODEL_REQUIRED", path, "The 360-degree relational-fruit model must be explicit.")
+        ]}
+
+    if contract.get("schema_version") != "1.0.0":
+        findings.append(_finding("RELATIONAL_FRUIT_SCHEMA_UNSUPPORTED", f"{path}.schema_version",
+                                 "Expected relational-fruit model schema 1.0.0."))
+
+    emergence = contract.get("relation_emergence")
+    required_conditions = {
+        "DISTINCT_IDENTITIES", "SHARED_FIELD_OR_CONTEXT", "MUTUAL_RECOGNITION_OR_ORIENTATION",
+        "INTERACTION_OR_CONTACT", "MANIFESTATION_CONDITIONS", "CONTINUITY_OR_SUSTAINABILITY"
+    }
+    if (
+        not isinstance(emergence, dict)
+        or emergence.get("relation_is_third_term") is not True
+        or emergence.get("relation_is_distinct_from_participants") is not True
+        or emergence.get("fruit_is_distinct_from_relation") is not True
+        or emergence.get("exclusive_nucleus_owner") is not None
+        or emergence.get("primary_possibility_nucleus_ref") != "BRAHMA_SARASWATI"
+        or emergence.get("all_three_nuclei_participate") is not True
+        or not isinstance(emergence.get("necessary_conditions"), list)
+        or not required_conditions.issubset(set(emergence.get("necessary_conditions", [])))
+    ):
+        findings.append(_finding("RELATION_EMERGENCE_CONTRACT_INCOMPLETE", path + ".relation_emergence",
+                                 "Relation must emerge as a distinct third term from participants and conditions; no nucleus owns relation exclusively."))
+
+    expected_nuclei = {
+        "BRAHMA_SARASWATI": {"BRAHMA", "SARASWATI"},
+        "VISHNU_LAKSHMI": {"VISHNU", "LAKSHMI"},
+        "SHIVA_SHAKTI": {"SHIVA", "SHAKTI"},
+    }
+    expected_internal = {
+        "BRAHMA_SARASWATI": ("REL-BS-001", "FRUIT-REF-BS-001"),
+        "VISHNU_LAKSHMI": ("REL-VL-001", "FRUIT-REF-VL-001"),
+        "SHIVA_SHAKTI": ("REL-SS-001", "FRUIT-REF-SS-001"),
+    }
+    internal = contract.get("internal_nucleus_fruits")
+    seen_internal: set[str] = set()
+    if not isinstance(internal, list) or len(internal) != 3:
+        findings.append(_finding("INTERNAL_NUCLEUS_FRUITS_INCOMPLETE", path + ".internal_nucleus_fruits",
+                                 "Each dual nucleus must have its own internal relation and distinct fruit."))
+        internal = []
+    for index, item in enumerate(internal):
+        item_path = f"{path}.internal_nucleus_fruits[{index}]"
+        if not isinstance(item, dict):
+            findings.append(_finding("INTERNAL_NUCLEUS_FRUIT_INVALID", item_path, "Internal nucleus fruit must be an object."))
+            continue
+        nucleus_ref = item.get("nucleus_ref")
+        expected = expected_internal.get(nucleus_ref)
+        relation = relation_by_id.get(item.get("relation_ref")) if isinstance(item.get("relation_ref"), str) else None
+        if expected is None or nucleus_ref in seen_internal:
+            findings.append(_finding("INTERNAL_NUCLEUS_REF_INVALID", f"{item_path}.nucleus_ref",
+                                     "Each of the three dual nuclei must appear exactly once."))
+            continue
+        seen_internal.add(nucleus_ref)
+        expected_relation, expected_fruit = expected
+        if (
+            item.get("relation_ref") != expected_relation
+            or item.get("fruit_ref") != expected_fruit
+            or not isinstance(relation, dict)
+            or relation.get("scope") != "PAIR_INTERNAL"
+            or set(relation.get("participants", [])) != expected_nuclei[nucleus_ref]
+            or relation.get("fruit_ref") != expected_fruit
+            or item.get("fruit_status") not in {"HYPOTHESIS", "NOT_OBSERVED", "OBSERVED", "VALIDATED"}
+            or not isinstance(item.get("predominant_fruit"), str) or not item["predominant_fruit"].strip()
+            or item.get("simultaneous") is not True
+        ):
+            findings.append(_finding("INTERNAL_NUCLEUS_FRUIT_MISMATCH", item_path,
+                                     "Internal relation, both identities, distinct fruit, status and simultaneous participation must agree."))
+    if seen_internal != set(expected_internal):
+        findings.append(_finding("INTERNAL_NUCLEUS_COVERAGE_INCOMPLETE", path + ".internal_nucleus_fruits",
+                                 "All three internal dual relations and fruits are required."))
+
+    depth = contract.get("depth_fruit")
+    depth_relation = relation_by_id.get(depth.get("relation_ref")) if isinstance(depth, dict) and isinstance(depth.get("relation_ref"), str) else None
+    if (
+        not isinstance(depth, dict)
+        or depth.get("nucleus_ref") != "VISHNU_LAKSHMI"
+        or depth.get("relation_ref") != "REL-VL-001"
+        or depth.get("fruit_ref") != "FRUIT-REF-VL-001"
+        or not isinstance(depth_relation, dict)
+        or depth_relation.get("fruit_ref") != "FRUIT-REF-VL-001"
+        or depth.get("claim_status") != "HYPOTHESIS"
+        or depth.get("manifestation_status") != "NOT_OBSERVED"
+        or depth.get("depth_is_exclusive_to_one_nucleus") is not False
+        or not isinstance(depth.get("definition"), str) or not depth["definition"].strip()
+    ):
+        findings.append(_finding("DEPTH_FRUIT_CONTRACT_INVALID", path + ".depth_fruit",
+                                 "Depth is the proposed internal fruit of Vishnu–Lakshmi, without exclusive ownership or an unobserved manifestation claim."))
+
+    expected_cross = {
+        frozenset({"BRAHMA_SARASWATI", "VISHNU_LAKSHMI"}): ("REL-BS-VL-001", "FRUIT-REF-BS-VL-001"),
+        frozenset({"VISHNU_LAKSHMI", "SHIVA_SHAKTI"}): ("REL-VL-SS-001", "FRUIT-REF-VL-SS-001"),
+        frozenset({"SHIVA_SHAKTI", "BRAHMA_SARASWATI"}): ("REL-SS-BS-001", "FRUIT-REF-SS-BS-001"),
+    }
+    cross = contract.get("cross_nucleus_fruits")
+    seen_cross: set[frozenset[str]] = set()
+    if not isinstance(cross, list) or len(cross) != 3:
+        findings.append(_finding("CROSS_NUCLEUS_FRUITS_INCOMPLETE", path + ".cross_nucleus_fruits",
+                                 "All three pairwise relations among the dual nuclei must be represented."))
+        cross = []
+    for index, item in enumerate(cross):
+        item_path = f"{path}.cross_nucleus_fruits[{index}]"
+        if not isinstance(item, dict):
+            findings.append(_finding("CROSS_NUCLEUS_FRUIT_INVALID", item_path, "Cross-nucleus fruit must be an object."))
+            continue
+        refs = item.get("nucleus_refs")
+        key = frozenset(refs) if isinstance(refs, list) and all(isinstance(value, str) for value in refs) else frozenset()
+        expected = expected_cross.get(key)
+        relation = relation_by_id.get(item.get("relation_ref")) if isinstance(item.get("relation_ref"), str) else None
+        expected_participants = set().union(*(expected_nuclei[value] for value in key)) if expected else set()
+        if (
+            expected is None or key in seen_cross or not isinstance(refs, list) or len(refs) != 2
+            or item.get("relation_ref") != expected[0] or item.get("fruit_ref") != expected[1]
+            or not isinstance(relation, dict) or relation.get("scope") != "CROSS_NUCLEUS"
+            or set(relation.get("participants", [])) != expected_participants
+            or len(relation.get("participants", [])) != 4
+            or relation.get("fruit_ref") != expected[1]
+            or item.get("simultaneous") is not True
+            or item.get("fruit_status") not in {"HYPOTHESIS", "NOT_OBSERVED", "OBSERVED", "VALIDATED"}
+            or not isinstance(item.get("predominant_fruit"), str) or not item["predominant_fruit"].strip()
+        ):
+            findings.append(_finding("CROSS_NUCLEUS_FRUIT_MISMATCH", item_path,
+                                     "A cross-nucleus relation must include both complete dual pairs and a distinct, explicit fruit."))
+        else:
+            seen_cross.add(key)
+    if seen_cross != set(expected_cross):
+        findings.append(_finding("CROSS_NUCLEUS_FRUIT_COVERAGE_INCOMPLETE", path + ".cross_nucleus_fruits",
+                                 "The three pairwise nucleus combinations must all be represented."))
+
+    triad = contract.get("tri_nucleus_fruit")
+    triad_relation = relation_by_id.get(triad.get("relation_ref")) if isinstance(triad, dict) and isinstance(triad.get("relation_ref"), str) else None
+    all_identities = set().union(*expected_nuclei.values())
+    if (
+        not isinstance(triad, dict)
+        or triad.get("relation_ref") != "REL-TRIMURTI-001"
+        or triad.get("fruit_ref") != "FRUIT-REF-TRIMURTI-001"
+        or not isinstance(triad_relation, dict)
+        or triad_relation.get("scope") != "TRI_NUCLEUS"
+        or set(triad_relation.get("participants", [])) != all_identities
+        or len(triad_relation.get("participants", [])) != 6
+        or triad_relation.get("fruit_ref") != "FRUIT-REF-TRIMURTI-001"
+        or triad.get("fruit_status") not in {"HYPOTHESIS", "NOT_OBSERVED", "OBSERVED", "VALIDATED"}
+        or not isinstance(triad.get("predominant_fruit"), str) or not triad["predominant_fruit"].strip()
+    ):
+        findings.append(_finding("TRI_NUCLEUS_FRUIT_INVALID", path + ".tri_nucleus_fruit",
+                                 "The simultaneous relation of all six identities must have its own distinct fruit."))
+
+    dimensions = contract.get("dimensional_participation")
+    expected_dimensions = {"SPIRIT", "MIND", "BODY"}
+    seen_dimensions: set[str] = set()
+    if not isinstance(dimensions, list) or len(dimensions) != 3:
+        findings.append(_finding("DIMENSIONAL_PARTICIPATION_INCOMPLETE", path + ".dimensional_participation",
+                                 "Spirit, mind and body must each represent all three dual nuclei."))
+        dimensions = []
+    for index, item in enumerate(dimensions):
+        item_path = f"{path}.dimensional_participation[{index}]"
+        if not isinstance(item, dict):
+            findings.append(_finding("DIMENSIONAL_PARTICIPATION_INVALID", item_path, "Dimensional participation must be an object."))
+            continue
+        dimension = item.get("dimension")
+        refs = item.get("nucleus_refs")
+        if (
+            dimension not in expected_dimensions or dimension in seen_dimensions
+            or not isinstance(refs, list) or len(refs) != 3 or set(refs) != set(EXPECTED_NUCLEI)
+            or not isinstance(item.get("mapping_status"), str)
+            or not isinstance(item.get("epistemic_boundary"), str) or not item["epistemic_boundary"].strip()
+        ):
+            findings.append(_finding("DIMENSIONAL_NUCLEUS_COVERAGE_INVALID", item_path,
+                                     "Every dimension must include all three nuclei without exclusive one-to-one assignment."))
+        else:
+            seen_dimensions.add(dimension)
+    if seen_dimensions != expected_dimensions:
+        findings.append(_finding("DIMENSIONAL_COVERAGE_INCOMPLETE", path + ".dimensional_participation",
+                                 "SPIRIT, MIND and BODY must all be present."))
+
+    crosswalks = contract.get("manifestation_crosswalks")
+    krishna = next((item for item in crosswalks if isinstance(item, dict) and item.get("manifestation") == "KRISHNA"), None) if isinstance(crosswalks, list) else None
+    if (
+        not isinstance(krishna, dict)
+        or krishna.get("nucleus_ref") != "VISHNU_LAKSHMI"
+        or krishna.get("is_new_nucleus") is not False
+        or krishna.get("epistemic_status") != "USER_MODEL_PREMISE"
+        or not isinstance(krishna.get("relational_role"), str) or not krishna["relational_role"].strip()
+    ):
+        findings.append(_finding("KRISHNA_MANIFESTATION_CROSSWALK_INVALID", path + ".manifestation_crosswalks",
+                                 "Krishna must be represented as a Vishnu manifestation/crosswalk, not as a fourth nucleus."))
+
+    symbolic = contract.get("symbolic_structure")
+    if (
+        not isinstance(symbolic, dict)
+        or symbolic.get("dual_identity_preserved") is not True
+        or symbolic.get("third_term_emerges") is not True
+        or symbolic.get("three_nuclei_simultaneous") is not True
+        or symbolic.get("notation") != "1(2)x3(1)"
+        or symbolic.get("notation_is_symbolic_not_arithmetic") is not True
+    ):
+        findings.append(_finding("DUAL_TRIUNE_SYMBOLIC_STRUCTURE_INVALID", path + ".symbolic_structure",
+                                 "The symbolic dual/triune notation and simultaneous three-nucleus structure must be explicit."))
+
+    candidates = contract.get("derived_rule_candidates")
+    if not isinstance(candidates, list) or len(candidates) < 3 or any(
+        not isinstance(item, dict) or item.get("status") != "PROPOSED_NOT_CANONIZED"
+        or not isinstance(item.get("meaning"), str) or not item["meaning"].strip()
+        for item in candidates
+    ):
+        findings.append(_finding("DERIVED_RULE_CANDIDATES_INVALID", path + ".derived_rule_candidates",
+                                 "New rule branches must remain explicit, sourced proposals until their genealogy and conflicts are audited."))
+
+    return {
+        "valid": not findings,
+        "relation_count": len(internal) + len(cross) + (1 if isinstance(triad, dict) else 0),
+        "internal_nucleus_count": len(seen_internal),
+        "cross_nucleus_pair_count": len(seen_cross),
+        "dimensional_count": len(seen_dimensions),
+        "findings": findings,
+    }
+
+
 def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
     """Validate divine dual nuclei and the operational CC–RO center contract."""
     findings: list[dict[str, str]] = []
@@ -845,6 +1072,16 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
                 cross_scopes.add(frozenset(nuclei_in_relation))
                 linked_identities.update(known)
 
+        elif scope == "TRI_NUCLEUS":
+            expected_identities = set().union(*EXPECTED_NUCLEI.values())
+            known = [value for value in participants if value in identity_to_nucleus]
+            nuclei_in_relation = {identity_to_nucleus[value] for value in known}
+            if set(known) != expected_identities or len(known) != 6 or len(participants) != 6 or len(nuclei_in_relation) != 3:
+                findings.append(_finding("TRI_NUCLEUS_RELATION_INCOMPLETE", f"{path}.participants",
+                                         "TRI_NUCLEUS must relate all six identities across all three dual nuclei exactly once."))
+            else:
+                linked_identities.update(known)
+
         elif scope == "CENTER_FIELD":
             if len(participants) < 2 or any(value not in actor_ids for value in participants):
                 findings.append(_finding("CENTER_RELATION_PARTICIPANTS_INVALID", f"{path}.participants",
@@ -959,6 +1196,13 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
     if missing_identity_links:
         findings.append(_finding("IDENTITY_WITHOUT_RELATION", "relations",
                                  f"Identities absent from relation records: {sorted(missing_identity_links)}."))
+
+    generation_contract = (model.get("domain_registry") or {}).get("generation_contract", {})
+    relational_fruit_result = _validate_relational_fruit_model(
+        generation_contract.get("relational_fruit_model") if isinstance(generation_contract, dict) else None,
+        relation_by_id,
+    )
+    findings.extend(relational_fruit_result["findings"])
 
     recursive_mode_count = 0
     required_modes = RECURSIVE_MODE_CONTRACT
@@ -1080,6 +1324,12 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
         "relation_count": len(relation_ids),
         "center_count": len(center_by_id),
         "recursive_mode_count": recursive_mode_count,
+        "relational_fruit_counts": {
+            "total": relational_fruit_result["relation_count"],
+            "internal_nuclei": relational_fruit_result["internal_nucleus_count"],
+            "cross_nucleus_pairs": relational_fruit_result["cross_nucleus_pair_count"],
+            "dimensions": relational_fruit_result["dimensional_count"],
+        },
         "source_ref_count": len(source_refs) if isinstance(source_refs, list) else 0,
         "domain_registry_counts": domain_result["counts"],
         "findings": findings,

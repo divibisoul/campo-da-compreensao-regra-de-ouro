@@ -151,6 +151,47 @@ def validate_knowledge_state_reopening(state_machine: Any, current_state: Any, t
     return {"valid": not findings, "from_state": current_state, "to_state": target_state, "append_only_history_required": True, "findings": findings}
 
 
+
+def _validate_mechanism_recursivity_contract(contract: Any, registry: dict[str, Any]) -> dict[str, Any]:
+    """Require recursive, reciprocal audit coverage for every registered mechanism."""
+    findings: list[dict[str, str]] = []
+    path = "generation_contract.mechanism_recursivity"
+    if not isinstance(contract, dict):
+        return {"valid": False, "audited_mechanism_count": 0,
+                "findings": [_finding("MECHANISM_RECURSIVITY_REQUIRED", path, "Recursive mechanism audit contract is required.")]}
+    mechanisms = registry.get("mechanisms", [])
+    expected_ids = {item.get("id") for item in mechanisms if isinstance(item, dict) and isinstance(item.get("id"), str)} if isinstance(mechanisms, list) else set()
+    refs = contract.get("audited_mechanism_refs")
+    if not isinstance(refs, list) or len(refs) != len(set(refs)) or set(refs) != expected_ids:
+        findings.append(_finding("MECHANISM_AUDIT_COVERAGE_INCOMPLETE", f"{path}.audited_mechanism_refs", "Every registered mechanism, including audit mechanisms, must be covered exactly once."))
+        refs = refs if isinstance(refs, list) else []
+    if contract.get("proposal_status") != "PROPOSED_NOT_CANONIZED":
+        findings.append(_finding("MECHANISM_RULE_PREMATURELY_CANONIZED", f"{path}.proposal_status", "The derived rule must remain a non-canonized proposal."))
+    if contract.get("audit_scope") != "ALL_REGISTERED_MECHANISMS" or contract.get("self_audit_required") is not True or contract.get("cross_audit_required") is not True or contract.get("no_mechanism_exempt_from_audit") is not True:
+        findings.append(_finding("MECHANISM_RECURSIVITY_SCOPE_INVALID", path, "All mechanisms must audit themselves and each other; no audit mechanism is exempt."))
+    dimensions = contract.get("audit_dimensions")
+    required_dimensions = {"IDENTITY", "ORIGIN", "PURPOSE", "INPUTS", "PRECONDITIONS", "OPERATION", "OUTPUTS", "OBSERVED_EFFECTS", "UNINTENDED_EFFECTS", "FAILURE_MODES", "PROVENANCE", "TESTS", "ROLLBACK"}
+    if not isinstance(dimensions, list) or not required_dimensions.issubset(set(dimensions)):
+        findings.append(_finding("MECHANISM_AUDIT_DIMENSIONS_INCOMPLETE", f"{path}.audit_dimensions", "Audit dimensions must include identity, origin, purpose, operation, effects, evidence and rollback."))
+    preventive = contract.get("preventive_failure_checks")
+    if not isinstance(preventive, list) or not {"OVERRESTRICTION", "FALSE_POSITIVE", "LEGITIMATE_POSSIBILITY_SUPPRESSION"}.issubset(set(preventive)):
+        findings.append(_finding("PREVENTIVE_MECHANISM_AUDIT_INCOMPLETE", f"{path}.preventive_failure_checks", "Preventive mechanisms must test rigidity, false positives and suppression of legitimate possibilities."))
+    generative = contract.get("generative_failure_checks")
+    if not isinstance(generative, list) or not {"UNSUSTAINED_CHANGE", "INSTABILITY", "SEMANTIC_DRIFT", "UNBOUNDED_MUTATION"}.issubset(set(generative)):
+        findings.append(_finding("GENERATIVE_MECHANISM_AUDIT_INCOMPLETE", f"{path}.generative_failure_checks", "Generative mechanisms must test unsupported change, instability, drift and unbounded mutation."))
+    resume = contract.get("resume_requires")
+    required_resume = {"ROOT_CAUSE_REVIEW", "REVISED_CONDITIONS", "REGRESSION_TESTS", "EVIDENCE_REVIEW", "PROVENANCE"}
+    if contract.get("pause_affected_mechanism_on_unsupported_or_harmful_effect") is not True or not isinstance(resume, list) or not required_resume.issubset(set(resume)):
+        findings.append(_finding("MECHANISM_PAUSE_RESUME_GATE_INVALID", path, "Affected mechanisms pause and resume only after cause review, revised conditions, tests, evidence and provenance."))
+    feedback = contract.get("fruit_feedback_targets")
+    required_feedback = {"MECHANISM", "FOUNDATIONS", "PRINCIPLES", "SITUATED_RULES", "RELATED_FRUITS"}
+    if not isinstance(feedback, list) or not required_feedback.issubset(set(feedback)) or contract.get("fruit_feedback_reopens_audit") is not True:
+        findings.append(_finding("MECHANISM_FRUIT_FEEDBACK_INCOMPLETE", path, "Mechanism fruits must reopen audits of mechanisms and sustaining layers."))
+    if contract.get("no_unbounded_self_modification") is not True:
+        findings.append(_finding("MECHANISM_SELF_MODIFICATION_UNBOUNDED", path, "Recursive evolution must remain bounded, authorized and evidence-gated."))
+    return {"valid": not findings, "audited_mechanism_count": len(refs), "findings": findings}
+
+
 def _validate_generation_contract(contract: Any, registry: dict[str, Any], records: dict[str, dict[str, Any]], fruit_ref: Any) -> dict[str, Any]:
     """Validate the generative genealogy, pause gate, triadic participation and transversal DRNDO."""
     findings: list[dict[str, str]] = []

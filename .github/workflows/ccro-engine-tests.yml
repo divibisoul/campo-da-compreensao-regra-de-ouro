@@ -435,9 +435,9 @@ jobs:
               "related_targets_reviewed": ["RG-150"],
               "time_review": {"past": "REVIEWED", "present": "REVIEWED", "future": "REVIEWED"},
               "releveling_3d": {
-                  "breadth": "REVIEWED",
-                  "height_and_responsibility": "REVIEWED",
-                  "depth_of_understanding": "REVIEWED",
+                  "length": "REVIEWED",
+                  "height_responsibility": "REVIEWED",
+                  "depth": "REVIEWED",
               },
           }
 

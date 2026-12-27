@@ -104,10 +104,11 @@ def audit_inventory(tocha: dict[str, Any], rules_doc: dict[str, Any]) -> dict[st
             "all_rule_ids_unique":True,"cycle_executions_confirmed":sum(1 for r in rules if r.get("cycle_executed") is True),
             "issues":issues}
 
-def build_global_reapplication_targets(rules_doc: dict[str, Any], manifestations: dict[str, Any]) -> list[dict[str, Any]]:
+def build_global_reapplication_targets(rules_doc: dict[str, Any], manifestations: dict[str, Any],
+                                       organ_inventory: dict[str, Any] | None = None) -> list[dict[str, Any]]:
     targets: list[dict[str, Any]] = []
-    def add(target_id: str, target_type: str, label: str) -> None:
-        targets.append({"target_id":target_id,"target_type":target_type,"label":label})
+    def add(target_id: str, target_type: str, label: str, **metadata: Any) -> None:
+        targets.append({"target_id":target_id,"target_type":target_type,"label":label,**metadata})
     add("CC","core","Campo da Compreensão")
     add("RO","core","Regra de Ouro")
     add("HABILIDADE","metaphysical_model","Habilidade Divina — premissa interna do modelo")
@@ -145,9 +146,18 @@ def build_global_reapplication_targets(rules_doc: dict[str, Any], manifestations
     for i,item in enumerate(manifestations.get("systems", []),1): add(f"SYSTEM-{i:02d}","system",item.get("name",str(item)))
     for i,item in enumerate(manifestations.get("families", []),1): add(f"FAMILY-{i:02d}","family",item)
     for i,label in enumerate(manifestations.get("audit_dimensions", []),1):
-        add(f"AUDIT-DIMENSION-{i:02d}","audit_dimension",label)
+        add(f"AUDIT-DIMENSION-{i:02d}","ctc_dimension",label,
+            namespace="CTC-14",canonicality="CANDIDATE_DIMENSION_NOT_T01_T14")
     for i in range(len(manifestations.get("audit_dimensions", []))+1,15):
-        add(f"AUDIT-DIMENSION-SLOT-{i:02d}","audit_dimension_slot","Definição canônica pendente")
+        add(f"AUDIT-DIMENSION-SLOT-{i:02d}","ctc_dimension_slot","Definição canônica pendente",
+            namespace="CTC-14",canonicality="SOURCE_CONTENT_PENDING")
+    for i in range(1,15):
+        add(f"T{i:02d}","original_dimension_slot",f"T{i:02d} — definição canônica original não recuperada",
+            namespace="T01-T14",canonicality="BLOCKED_SOURCE",cycle_executed=False)
+    for i in range(1,7):
+        add(f"CLASS-SLOT-{i:02d}","classification_class_slot",
+            f"Classe {i:02d} — nome e definição canônicos não recuperados",
+            namespace="SIX-CLASSES",canonicality="BLOCKED_SOURCE",cycle_executed=False)
     for mode in manifestations.get("consciousness_modes", []):
         add("CONSCIOUSNESS-MODE-"+re.sub(r"[^A-Z0-9]+","-",mode["id"].upper()).strip("-"),"consciousness_mode",mode["label"])
     add("MANUAL-VOLUME-I-BRAHMA","foundational_manual","Manual de Estruturação — Volume I: O Início (Brahma)")
@@ -165,8 +175,32 @@ def build_global_reapplication_targets(rules_doc: dict[str, Any], manifestations
     for extra in rules_doc.get("additional_horizon_targets", []):
         add(extra["id"],extra.get("target_type","additional_horizon_target"),extra.get("label",extra["id"]))
     add("CLAIM-STATUS-MODEL","epistemic_model","Classificação epistemológica aplicada a afirmações (claims), não a entidades")
-    for i in range(1,9): add(f"STATE-SLOT-{i:02d}","claim_state_slot","Estado epistemológico de claim; definição canônica pendente")
-    for i in range(1,4): add(f"GATE-{i}","gate","Critérios canônicos pendentes")
+    for i in range(1,9):
+        add(f"STATE-SLOT-{i:02d}","claim_state_slot","Estado epistemológico de claim; definição canônica pendente",
+            structure_id="CC-1-30-1",component_role="claim_state_slot",canonicality="BLOCKED_SOURCE")
+    for i in range(1,4):
+        add(f"GATE-{i}","gate","Critérios canônicos pendentes",
+            structure_id="CC-1-30-1",component_role="gate",canonicality="BLOCKED_SOURCE")
+    organ_doc = organ_inventory or {}
+    organ_section = organ_doc.get("organ_inventory", {})
+    organs = organ_section.get("organs", [])
+    if not isinstance(organs, list) or len(organs) != 19:
+        raise ValueError("CC-1-30-1 requires the source inventory of exactly 19 organs")
+    seen_organ_ids: set[str] = set()
+    for organ in organs:
+        if not isinstance(organ, list) or len(organ) < 3:
+            raise ValueError("Each organ inventory entry must preserve [id, name, definition]")
+        organ_id, organ_name, organ_definition = organ[:3]
+        if not all(isinstance(value, str) and value.strip() for value in (organ_id, organ_name, organ_definition)):
+            raise ValueError("Organ identity, name and source definition must be non-empty strings")
+        if organ_id in seen_organ_ids:
+            raise ValueError(f"Duplicate CC-1-30-1 organ ID: {organ_id}")
+        seen_organ_ids.add(organ_id)
+        add(organ_id,"ccro_organ",organ_name,
+            structure_id="CC-1-30-1",component_role="organ",
+            source_definition=organ_definition,
+            semantic_review_state="RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+            five_layers_state="CONTENT_PENDING_FOR_ALL_19",cycle_executed=False)
     for i in range(1,10): add(f"SDTAN-PHASE-{i:02d}","sdtan_phase","Definição canônica pendente")
     return targets
 
@@ -285,13 +319,15 @@ def validate_cycle_artifacts(cycle_input: dict[str, Any], config: dict[str, Any]
     return findings
 
 def cycle(item_id: str, tocha_path: Path, rules_path: Path, config_path: Path,
-          manifestations_path: Path, runtime_dir: Path, cycle_input_path: Path|None=None, evidence_dir: Path|None=None) -> dict[str, Any]:
+          manifestations_path: Path, runtime_dir: Path, cycle_input_path: Path|None=None,
+          evidence_dir: Path|None=None, organ_inventory_path: Path|None=None) -> dict[str, Any]:
     tocha=load_json(tocha_path); rules_doc=load_json(rules_path); config=load_json(config_path)
     manifestations=load_json(manifestations_path)
+    organ_inventory=load_json(organ_inventory_path) if organ_inventory_path else {}
     cycle_input=load_json(cycle_input_path) if cycle_input_path else {}
     rules_by_id={r["id"]:r for r in rules_doc.get("rules",[])}
     inventory=audit_inventory(tocha,rules_doc)
-    targets=build_global_reapplication_targets(rules_doc,manifestations)
+    targets=build_global_reapplication_targets(rules_doc,manifestations,organ_inventory)
     cycle_id="CYC-"+uuid.uuid4().hex
     findings=[]
     if item_id not in rules_by_id:
@@ -365,11 +401,12 @@ def main() -> int:
     p.add_argument("--rules",type=Path,default=Path("data/rules.index.v1.json"))
     p.add_argument("--config",type=Path,default=Path("data/engine-config.v1.json"))
     p.add_argument("--manifestations",type=Path,default=Path("data/manifestations.v1.json"))
+    p.add_argument("--organ-inventory",type=Path,default=Path("data/ccro-rule-family-inventory.v1.json"))
     p.add_argument("--input",type=Path,default=Path("data/rg109-demo.received.json"))
     p.add_argument("--runtime",type=Path,default=Path("runtime"))
     p.add_argument("--evidence-dir",type=Path,default=Path("evidence"))
     a=p.parse_args()
-    result=cycle(a.item_id,a.tocha,a.rules,a.config,a.manifestations,a.runtime,a.input,a.evidence_dir)
+    result=cycle(a.item_id,a.tocha,a.config if False else a.rules,a.config,a.manifestations,a.runtime,a.input,a.evidence_dir,a.organ_inventory)
     print(json.dumps(result,ensure_ascii=False,indent=2))
     return 0 if result["status"]==NONTERMINAL_RECOVERY else 2
 

@@ -34,7 +34,7 @@
     },
     {
       "path": "src/ccro_cycle/relational_core.py",
-      "git_blob_sha1": "0c1f366c1d8189a8ebcb5defd81f2c6e8598b516",
+      "git_blob_sha1": "5c28abdaf0dc008ae5758173f5be01f5e25967af",
       "role": "Dual-triune model and rule contract validator; self-audit source."
     },
     {
@@ -99,7 +99,7 @@
     },
     {
       "path": "tests/test_generative_genealogy.py",
-      "git_blob_sha1": "3f5dc3c96b4d62354e5c0b365213379a36b5485b",
+      "git_blob_sha1": "9cb13c4516e38be3e7e22c505a0c90e69c714f94",
       "role": "Tests for generative genealogy, recursive mechanism audits and epistemic transitions."
     }
   ],
@@ -1448,7 +1448,16 @@
           "requires_provenance": true,
           "history_policy": "APPEND_ONLY"
         },
-        "implementation_state": "PURE_TRANSITION_AND_REOPENING_VALIDATORS_ADDED_TEST_EXECUTION_PENDING_APPEND_ONLY_RUNTIME_LEDGER_NOT_IMPLEMENTED"
+        "implementation_state": "PURE_TRANSITION_AND_REOPENING_VALIDATORS_ADDED_TEST_EXECUTION_PENDING_APPEND_ONLY_RUNTIME_LEDGER_NOT_IMPLEMENTED",
+        "state_meanings": {
+          "IDENTIFIED": "recognized_without_assimilation",
+          "INVESTIGATED": "relations_and_conditions_examined",
+          "ASSIMILATED": "integrated_with_coherence",
+          "PROJECTED": "capability_designed_not_yet_applied",
+          "APPLIED": "used_in_concrete_operation",
+          "TESTED": "outputs_examined_against_criteria",
+          "VALIDATED": "evidence_bounded"
+        }
       },
       "mechanism_recursivity": {
         "id": "CCRO-MECHANISM-RECURSIVITY-001",

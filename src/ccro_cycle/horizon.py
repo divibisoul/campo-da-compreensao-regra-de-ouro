@@ -16,10 +16,95 @@ from pathlib import Path
 from typing import Any
 
 from .engine_v2 import verify_evidence_refs
-from .relational_core import RECURSIVE_MODE_CONTRACT
+from .relational_core import RECURSIVE_MODE_CONTRACT, validate_core_model
 from .rung_ladder import append_rung, enrich_rung, validate_ladder
 
 PENDING = "PENDING_CC_RO_INTEGRATED_REVIEW"
+
+
+def _load_relational_core_preflight(model_path: Path | None = None) -> dict[str, Any]:
+    """Load, validate and provenance-check the shared relational-core artifact."""
+    repository_root = Path(__file__).resolve().parents[2]
+    candidate = Path(model_path) if model_path is not None else repository_root / "data" / "relational-core.v1.json"
+    if not candidate.is_absolute():
+        candidate = repository_root / candidate
+    try:
+        raw = candidate.read_bytes()
+    except OSError as exc:
+        return {
+            "status": "BLOCKED",
+            "source_ref": {"path": str(candidate), "sha256": None},
+            "findings": [{"code": "RELATIONAL_CORE_MODEL_UNREADABLE", "path": str(candidate), "message": str(exc)}],
+        }
+
+    try:
+        model = json.loads(raw.decode("utf-8"))
+    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+        return {
+            "status": "BLOCKED",
+            "source_ref": {"path": str(candidate), "sha256": hashlib.sha256(raw).hexdigest()},
+            "findings": [{"code": "RELATIONAL_CORE_MODEL_MALFORMED", "path": str(candidate), "message": str(exc)}],
+        }
+
+    validation = validate_core_model(model)
+    source_findings: list[dict[str, str]] = []
+    source_refs = model.get("source_refs") if isinstance(model, dict) else None
+    if isinstance(source_refs, list):
+        for index, source_ref in enumerate(source_refs):
+            if not isinstance(source_ref, dict):
+                continue
+            relative_path = source_ref.get("path")
+            expected_blob = source_ref.get("git_blob_sha1")
+            if not isinstance(relative_path, str) or not relative_path:
+                continue
+            source_path = (repository_root / relative_path).resolve()
+            if repository_root.resolve() not in source_path.parents:
+                source_findings.append({
+                    "code": "RELATIONAL_CORE_SOURCE_PATH_ESCAPE",
+                    "path": f"source_refs[{index}].path",
+                    "message": "Source reference escapes the repository root.",
+                })
+                continue
+            try:
+                payload = source_path.read_bytes()
+            except OSError as exc:
+                source_findings.append({
+                    "code": "RELATIONAL_CORE_SOURCE_MISSING",
+                    "path": relative_path,
+                    "message": str(exc),
+                })
+                continue
+            git_blob_payload = b"blob " + str(len(payload)).encode("ascii") + b"\\0" + payload
+            actual_blob = hashlib.sha1(git_blob_payload).hexdigest()
+            if actual_blob != expected_blob:
+                source_findings.append({
+                    "code": "RELATIONAL_CORE_SOURCE_HASH_MISMATCH",
+                    "path": relative_path,
+                    "message": f"Expected {expected_blob}; found {actual_blob}.",
+                })
+
+    validation_findings = validation.get("findings", []) if isinstance(validation, dict) else []
+    findings = list(validation_findings) + source_findings
+    valid = isinstance(validation, dict) and validation.get("valid") is True and not source_findings
+    try:
+        model_path_label = str(candidate.resolve().relative_to(repository_root.resolve()))
+    except ValueError:
+        model_path_label = str(candidate.resolve())
+    return {
+        "status": "PASS" if valid else "BLOCKED",
+        "source_ref": {
+            "path": model_path_label,
+            "sha256": hashlib.sha256(raw).hexdigest(),
+        },
+        "schema_version": validation.get("schema_version") if isinstance(validation, dict) else None,
+        "nucleus_count": validation.get("nucleus_count", 0) if isinstance(validation, dict) else 0,
+        "identity_count": validation.get("identity_count", 0) if isinstance(validation, dict) else 0,
+        "relation_count": validation.get("relation_count", 0) if isinstance(validation, dict) else 0,
+        "center_count": validation.get("center_count", 0) if isinstance(validation, dict) else 0,
+        "recursive_mode_count": validation.get("recursive_mode_count", 0) if isinstance(validation, dict) else 0,
+        "source_ref_count": validation.get("source_ref_count", 0) if isinstance(validation, dict) else 0,
+        "findings": findings,
+    }
 
 
 def build_category_manifest(targets: list[dict[str, Any]]) -> dict[str, Any]:
@@ -730,6 +815,7 @@ def apply_horizon_cycle(
     cycle_input: dict[str, Any],
     evidence_dir: Path,
     prior_cycles: list[dict[str, Any]] | None = None,
+    relational_core_model_path: Path | None = None,
 ) -> dict[str, Any]:
     """Apply the full CC–RO formula to every target in one shared horizon.
 
@@ -742,6 +828,15 @@ def apply_horizon_cycle(
     findings: list[str] = []
     if not isinstance(queue, dict) or not isinstance(cycle_input, dict):
         raise TypeError("queue and cycle_input must be dictionaries")
+
+    relational_core_preflight = _load_relational_core_preflight(relational_core_model_path)
+    relational_core_passed = relational_core_preflight.get("status") == "PASS"
+    if not relational_core_passed:
+        findings.extend(
+            f"RELATIONAL_CORE_PREFLIGHT:{item.get('code', 'UNKNOWN')}"
+            for item in relational_core_preflight.get("findings", [])
+            if isinstance(item, dict)
+        )
 
     series_id = cycle_input.get("series_id")
     cycle_number = cycle_input.get("cycle_number")
@@ -864,6 +959,15 @@ def apply_horizon_cycle(
             continue
         target_id = item.get("target_id")
         target_result = by_id.get(target_id)
+        if not relational_core_passed:
+            pending = dict(item)
+            pending["cycle_executed"] = False
+            pending["status"] = PENDING
+            pending["validation_findings"] = ["RELATIONAL_CORE_PREFLIGHT_BLOCKED"]
+            if isinstance(target_result, dict) and isinstance(target_result.get("formula_trace"), dict):
+                pending["proposed_formula_trace"] = target_result.get("formula_trace")
+            updated_items.append(pending)
+            continue
         if target_result is None:
             pending = dict(item)
             pending["cycle_executed"] = False
@@ -947,6 +1051,8 @@ def apply_horizon_cycle(
         "canonical_preflight_checks": list(CANONICAL_PREFLIGHT_CHECKS),
         "canonical_preflight_state": "PASS" if not canonical_preflight_findings else "BLOCKED",
         "canonical_preflight_findings": canonical_preflight_findings,
+        "relational_core_preflight_state": relational_core_preflight.get("status"),
+        "relational_core_preflight": relational_core_preflight,
         "reciprocal_operations": list(RECIPROCAL_OPERATIONS),
         "universal_absorption": True,
         "incoming_input_count": sum(cycle_input_classes.values()),
@@ -1001,6 +1107,7 @@ def apply_ladder_step_cycle(
     cycle_input: dict[str, Any],
     evidence_dir: Path,
     prior_cycles: list[dict[str, Any]] | None = None,
+    relational_core_model_path: Path | None = None,
 ) -> dict[str, Any]:
     """Apply one complete CC–RO pass to one rung and its explicitly related targets.
 
@@ -1235,6 +1342,7 @@ def apply_ladder_step_cycle(
         local_cycle_input,
         evidence_dir,
         prior_cycles=prior_cycles,
+        relational_core_model_path=relational_core_model_path,
     )
     cycle_record = dict(local_result["cycle_record"])
     step_completed = cycle_record.get("cycle_executed") is True

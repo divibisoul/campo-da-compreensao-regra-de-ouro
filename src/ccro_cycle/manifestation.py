@@ -151,7 +151,7 @@ def history_head_hash(record: dict[str, Any]) -> str:
     if not isinstance(record, dict):
         raise ValueError("record must be a mapping")
     contract = record.get("history_contract")
-    if not isinstance(contract, dict) or contract.get("append_only") is not True or contract.get("compare_and_swap_required") is not True or contract.get("persistence_owner") != "SARA" or contract.get("hash_chain") != "SHA-256":
+    if not isinstance(contract, dict) or contract.get("append_only") is not True or contract.get("compare_and_swap_required") is not True or contract.get("persistence_owner") != "SARA" or contract.get("hash_chain") != "SHA-256" or contract.get("durability_state") not in {"NOT_INTEGRATED", "NOT_CONFIGURED"}:
         raise ValueError("HISTORY_CONTRACT_INVALID")
     valid, reason, head = _validate_history(record.get("history"))
     if not valid or head is None:
@@ -384,7 +384,7 @@ def create_capability_record(
         "artifact_id": artifact_id,
         "artifact_ref": deepcopy(artifact_ref),
         "observed_behavior": observed_behavior,
-        "evidence_refs": deepcopy(evidence_refs or []),
+        "evidence_refs": deepcopy(refs),
         "tests": deepcopy(tests),
         "runtime_observation": deepcopy(runtime_observation),
         "history": history,
@@ -428,6 +428,14 @@ def append_manifestation_event(
         raise ValueError(reason)
     if not isinstance(expected_previous_hash, str) or expected_previous_hash != head:
         raise ValueError("HISTORY_HEAD_CONFLICT_OR_CAS_TOKEN_REQUIRED")
+    refs = evidence_refs if evidence_refs is not None else []
+    if not isinstance(refs, list) or any(
+        not isinstance(ref, dict)
+        or not _nonempty(ref.get("path"))
+        or not SHA256_RE.fullmatch(str(ref.get("sha256", "")))
+        for ref in refs
+    ):
+        raise ValueError("HISTORY_EVIDENCE_REFS_INVALID")
     result = deepcopy(record)
     history = result["history"]
     sequence = len(history) + 1
@@ -514,6 +522,7 @@ def _verify_test_contract(
         "passed_count": tests["passed_count"],
         "failed_count": 0,
         "runner": tests["runner"],
+        "captured_at": tests["captured_at"],
         "log_ref": tests["log_ref"],
         "log_sha256": tests["log_sha256"],
     }
@@ -751,6 +760,5 @@ def assess_manifestation(
         "history_integrity": "PASS",
         "history_event_count": len(record["history"]),
         "persistence_owner": "SARA",
-        "durability_state": record.get("history_contract", {}).get("durability_state", "UNKNOWN")
-        if isinstance(record.get("history_contract"), dict) else "UNKNOWN",
+        "durability_state": "NOT_INTEGRATED",
     }

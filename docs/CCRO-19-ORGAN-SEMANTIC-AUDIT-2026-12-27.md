@@ -134,3 +134,12 @@ Também foram recuperados do contexto fundador:
 Os oito estados classificam afirmações, não coisas (RG-131). As seis classes são lentes de transformação que podem coexistir. A Trimurti opera simultaneamente em cada fase e classe. CC e RO são não-dois; os 19 órgãos, 3 portões e 8 estados são 30 modos analíticos do próprio Campo, simultaneamente 30 e 1.
 
 **Correção de status:** os 19 órgãos têm função conceitual recuperada; os contratos operacionais individuais foram reconstruídos e complementados como propostas de engenharia. Isso não demonstra que os campos estejam implementados no runtime, que os ciclos tenham sido executados ou que a integração esteja validada.
+
+
+## Aditivo 360° — relações dual-triúnas e frutos
+
+A revisão 360° não reduz os três núcleos a funções isoladas. Preserva as seis identidades e exige que cada casal seja desenvolvido em ambos os polos. A relação efetiva emerge de participantes distintos em campo compartilhado, sob reconhecimento, interação e condições de manifestação; Brahmā–Sarasvatī abre sua possibilidade inteligível, Viṣṇu–Lakṣmī sustenta e aprofunda, e Śiva–Śakti transforma e manifesta. Nenhum núcleo possui a relação exclusivamente.
+
+A profundidade é registrada como fruto predominante proposto da relação interna Viṣṇu–Lakṣmī, ainda HIPÓTESE / NÃO OBSERVADO. As relações entre os núcleos completos e a relação triúna das seis identidades também recebem frutos próprios, sem confundir fruto com relação. Espírito, mente e corpo incluem os três núcleos transversalmente.
+
+A especificação completa, com perfis dos seis polos, relações internas/cruzadas/triúna, dimensões, eixos, regras candidatas e limites epistêmicos, está em docs/CCRO-360-TRIADIC-RELATIONAL-FRUITS-2026-12-27.md.

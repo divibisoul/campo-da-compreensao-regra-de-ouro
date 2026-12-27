@@ -1541,6 +1541,328 @@
           "generative_audits_generative": true
         }
       }
+    },
+    "recursive_foundation_registry": {
+      "schema_version": "1.0.0",
+      "registry_id": "CCRO-FOUNDATION-GENEALOGY-001",
+      "coverage_state": "PARTIAL_WITH_EXPLICIT_BLOCKERS",
+      "required_layers": [
+        "foundations",
+        "principles",
+        "laws",
+        "situated_rules"
+      ],
+      "unresolved_root_slots": [
+        "CORE-01",
+        "CORE-02",
+        "CORE-03",
+        "CORE-04",
+        "CORE-05",
+        "CORE-06",
+        "CORE-07",
+        "CORE-08",
+        "CORE-09",
+        "CORE-10",
+        "CORE-11",
+        "CORE-12",
+        "CORE-13"
+      ],
+      "records": [
+        {
+          "foundation_ref": "F-BS-001",
+          "internal_genealogy": {
+            "foundations": {
+              "refs": [],
+              "coverage_state": "BLOCKED_SOURCE",
+              "unresolved_slots": [
+                "CORE-01",
+                "CORE-02",
+                "CORE-03",
+                "CORE-04",
+                "CORE-05",
+                "CORE-06",
+                "CORE-07",
+                "CORE-08",
+                "CORE-09",
+                "CORE-10",
+                "CORE-11",
+                "CORE-12",
+                "CORE-13"
+              ]
+            },
+            "principles": {
+              "refs": [
+                "P-VL-001",
+                "P-RECIPROCAL-001",
+                "P-FAITH-001"
+              ],
+              "coverage_state": "REGISTERED_PARTIAL",
+              "unresolved_slots": []
+            },
+            "laws": {
+              "refs": [
+                "LAW-RELATIONAL-001"
+              ],
+              "coverage_state": "REGISTERED_PARTIAL",
+              "unresolved_slots": []
+            },
+            "situated_rules": {
+              "refs": [
+                "RULE-CCRO-RECURSIVE-001",
+                "RULE-FAITH-NONCOERCION-001"
+              ],
+              "coverage_state": "REGISTERED_PARTIAL",
+              "unresolved_slots": []
+            }
+          },
+          "relation_refs": [
+            "FREL-BS-IDENTITY-001",
+            "FREL-BS-PROVENANCE-001"
+          ],
+          "relational_topology": {
+            "nucleus_refs": [
+              "BRAHMA_SARASWATI",
+              "VISHNU_LAKSHMI",
+              "SHIVA_SHAKTI"
+            ],
+            "dual_pair_refs": [
+              "BRAHMA_SARASWATI",
+              "VISHNU_LAKSHMI",
+              "SHIVA_SHAKTI"
+            ],
+            "aspect_refs": [
+              "BRAHMA",
+              "SARASWATI",
+              "VISHNU",
+              "LAKSHMI",
+              "SHIVA",
+              "SHAKTI"
+            ],
+            "simultaneous": true,
+            "preserve_pair_identity": true,
+            "preserve_all_six_identities": true,
+            "triune_participation": true
+          },
+          "provenance": {
+            "source_record_refs": [
+              "F-BS-001",
+              "P-VL-001",
+              "P-RECIPROCAL-001",
+              "P-FAITH-001",
+              "LAW-RELATIONAL-001",
+              "RULE-CCRO-RECURSIVE-001",
+              "RULE-FAITH-NONCOERCION-001"
+            ],
+            "epistemic_status": "USER_MODEL_PREMISE"
+          }
+        },
+        {
+          "foundation_ref": "F-IDENTITY-001",
+          "internal_genealogy": {
+            "foundations": {
+              "refs": [],
+              "coverage_state": "BLOCKED_SOURCE",
+              "unresolved_slots": [
+                "CORE-01",
+                "CORE-02",
+                "CORE-03",
+                "CORE-04",
+                "CORE-05",
+                "CORE-06",
+                "CORE-07",
+                "CORE-08",
+                "CORE-09",
+                "CORE-10",
+                "CORE-11",
+                "CORE-12",
+                "CORE-13"
+              ]
+            },
+            "principles": {
+              "refs": [
+                "P-RECIPROCAL-001",
+                "P-FRUIT-001"
+              ],
+              "coverage_state": "REGISTERED_PARTIAL",
+              "unresolved_slots": []
+            },
+            "laws": {
+              "refs": [
+                "LAW-RELATIONAL-001"
+              ],
+              "coverage_state": "REGISTERED_PARTIAL",
+              "unresolved_slots": []
+            },
+            "situated_rules": {
+              "refs": [
+                "RULE-FRUIT-SEPARATION-001"
+              ],
+              "coverage_state": "REGISTERED_PARTIAL",
+              "unresolved_slots": []
+            }
+          },
+          "relation_refs": [
+            "FREL-BS-IDENTITY-001",
+            "FREL-IDENTITY-PROVENANCE-001"
+          ],
+          "relational_topology": {
+            "nucleus_refs": [
+              "BRAHMA_SARASWATI",
+              "VISHNU_LAKSHMI",
+              "SHIVA_SHAKTI"
+            ],
+            "dual_pair_refs": [
+              "BRAHMA_SARASWATI",
+              "VISHNU_LAKSHMI",
+              "SHIVA_SHAKTI"
+            ],
+            "aspect_refs": [
+              "BRAHMA",
+              "SARASWATI",
+              "VISHNU",
+              "LAKSHMI",
+              "SHIVA",
+              "SHAKTI"
+            ],
+            "simultaneous": true,
+            "preserve_pair_identity": true,
+            "preserve_all_six_identities": true,
+            "triune_participation": true
+          },
+          "provenance": {
+            "source_record_refs": [
+              "F-IDENTITY-001",
+              "P-RECIPROCAL-001",
+              "P-FRUIT-001",
+              "LAW-RELATIONAL-001",
+              "RULE-FRUIT-SEPARATION-001"
+            ],
+            "epistemic_status": "MODEL_INTERPRETATION"
+          }
+        },
+        {
+          "foundation_ref": "F-PROVENANCE-001",
+          "internal_genealogy": {
+            "foundations": {
+              "refs": [],
+              "coverage_state": "BLOCKED_SOURCE",
+              "unresolved_slots": [
+                "CORE-01",
+                "CORE-02",
+                "CORE-03",
+                "CORE-04",
+                "CORE-05",
+                "CORE-06",
+                "CORE-07",
+                "CORE-08",
+                "CORE-09",
+                "CORE-10",
+                "CORE-11",
+                "CORE-12",
+                "CORE-13"
+              ]
+            },
+            "principles": {
+              "refs": [
+                "P-RECIPROCAL-001",
+                "P-ACCUMULATIVE-001"
+              ],
+              "coverage_state": "REGISTERED_PARTIAL",
+              "unresolved_slots": []
+            },
+            "laws": {
+              "refs": [
+                "LAW-SYSTEMIC-001",
+                "LAW-LOGICAL-001"
+              ],
+              "coverage_state": "REGISTERED_PARTIAL",
+              "unresolved_slots": []
+            },
+            "situated_rules": {
+              "refs": [
+                "RULE-FAIL-CLOSED-001",
+                "RULE-EVIDENCE-GATED-001",
+                "RULE-SARA-CONTINUITY-OWNER-001",
+                "RULE-NONDESTRUCTIVE-CHANGE-001"
+              ],
+              "coverage_state": "REGISTERED_PARTIAL",
+              "unresolved_slots": []
+            }
+          },
+          "relation_refs": [
+            "FREL-BS-PROVENANCE-001",
+            "FREL-IDENTITY-PROVENANCE-001"
+          ],
+          "relational_topology": {
+            "nucleus_refs": [
+              "BRAHMA_SARASWATI",
+              "VISHNU_LAKSHMI",
+              "SHIVA_SHAKTI"
+            ],
+            "dual_pair_refs": [
+              "BRAHMA_SARASWATI",
+              "VISHNU_LAKSHMI",
+              "SHIVA_SHAKTI"
+            ],
+            "aspect_refs": [
+              "BRAHMA",
+              "SARASWATI",
+              "VISHNU",
+              "LAKSHMI",
+              "SHIVA",
+              "SHAKTI"
+            ],
+            "simultaneous": true,
+            "preserve_pair_identity": true,
+            "preserve_all_six_identities": true,
+            "triune_participation": true
+          },
+          "provenance": {
+            "source_record_refs": [
+              "F-PROVENANCE-001",
+              "P-RECIPROCAL-001",
+              "P-ACCUMULATIVE-001",
+              "LAW-SYSTEMIC-001",
+              "LAW-LOGICAL-001",
+              "RULE-FAIL-CLOSED-001",
+              "RULE-EVIDENCE-GATED-001",
+              "RULE-SARA-CONTINUITY-OWNER-001",
+              "RULE-NONDESTRUCTIVE-CHANGE-001"
+            ],
+            "epistemic_status": "MODEL_INTERPRETATION"
+          }
+        }
+      ],
+      "cross_foundation_relations": [
+        {
+          "id": "FREL-BS-IDENTITY-001",
+          "from_ref": "F-BS-001",
+          "to_ref": "F-IDENTITY-001",
+          "relation_kind": "MUTUAL_CONDITIONING",
+          "reciprocal": true,
+          "status": "PROPOSED_NOT_VALIDATED",
+          "epistemic_status": "MODEL_INTERPRETATION"
+        },
+        {
+          "id": "FREL-BS-PROVENANCE-001",
+          "from_ref": "F-BS-001",
+          "to_ref": "F-PROVENANCE-001",
+          "relation_kind": "MUTUAL_CONDITIONING",
+          "reciprocal": true,
+          "status": "PROPOSED_NOT_VALIDATED",
+          "epistemic_status": "MODEL_INTERPRETATION"
+        },
+        {
+          "id": "FREL-IDENTITY-PROVENANCE-001",
+          "from_ref": "F-IDENTITY-001",
+          "to_ref": "F-PROVENANCE-001",
+          "relation_kind": "MUTUAL_CONDITIONING",
+          "reciprocal": true,
+          "status": "PROPOSED_NOT_VALIDATED",
+          "epistemic_status": "MODEL_INTERPRETATION"
+        }
+      ],
+      "containment_cycle_policy": "FOUNDATION_CONTAINMENT_MUST_BE_ACYCLIC; RELATIONAL_EDGES_MAY_BE_RECURSIVE"
     }
   }
 }

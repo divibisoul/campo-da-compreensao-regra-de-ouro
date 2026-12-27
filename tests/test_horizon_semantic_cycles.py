@@ -739,6 +739,7 @@ class SemanticCycleTests(unittest.TestCase):
 
         second = dict(result["cycle_record"])
         second.update({
+            "attempt_id": "CCRO-150-A002",
             "cycle_number": 2,
             "cycle_id": "CCRO-150-C002",
             "previous_cycle_id": "CCRO-150-C001",
@@ -764,6 +765,7 @@ class SemanticCycleTests(unittest.TestCase):
         ledger.write_text("\\n".join(events) + "\\n", encoding="utf-8")
         third = dict(result["cycle_record"])
         third.update({
+            "attempt_id": "CCRO-150-A003",
             "cycle_number": 3,
             "cycle_id": "CCRO-150-C003",
             "previous_cycle_id": "CCRO-150-C002",

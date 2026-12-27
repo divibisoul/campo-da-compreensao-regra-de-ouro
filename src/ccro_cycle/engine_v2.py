@@ -181,7 +181,10 @@ def build_global_reapplication_targets(rules_doc: dict[str, Any], manifestations
     for i in range(1,4):
         add(f"GATE-{i}","gate","Critérios canônicos pendentes",
             structure_id="CC-1-30-1",component_role="gate",canonicality="BLOCKED_SOURCE",cycle_executed=False)
-    organ_doc = organ_inventory or {}
+    if organ_inventory is None:
+        inventory_path = Path(__file__).resolve().parents[2] / "data" / "ccro-rule-family-inventory.v1.json"
+        organ_inventory = load_json(inventory_path)
+    organ_doc = organ_inventory
     organ_section = organ_doc.get("organ_inventory", {})
     organs = organ_section.get("organs", [])
     if not isinstance(organs, list) or len(organs) != 19:

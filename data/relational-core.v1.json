@@ -79,7 +79,7 @@
     },
     {
       "path": "data/ccro-rule-family-inventory.v1.json",
-      "git_blob_sha1": "e9e1e0fda6131f84ce9c20f33fecc245d5b9d415",
+      "git_blob_sha1": "2a17b777d5f19a4644c07f4ec59060a194c66600",
       "role": "Global horizon inventory source."
     },
     {
@@ -104,8 +104,13 @@
     },
     {
       "path": "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
-      "git_blob_sha1": "95cc6b9e56821bfded2a5d7d69ca74b57e547014",
+      "git_blob_sha1": "49539f0e804fc7ada176ed1270e62cf3f9a0f46a",
       "role": "19-organ semantic audit, operational questions, candidate relational affinities and evidence boundaries"
+    },
+    {
+      "path": "docs/CCRO-19-ORGAN-FUNCTIONAL-RECONSTRUCTION-2026-12-27.md",
+      "git_blob_sha1": "",
+      "role": "CCRO organ functional reconstruction and semantic audit"
     }
   ],
   "nuclei": [

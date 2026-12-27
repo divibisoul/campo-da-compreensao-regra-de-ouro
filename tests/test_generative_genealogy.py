@@ -106,5 +106,37 @@ class GenerativeGenealogyTests(unittest.TestCase):
         self.assertFalse(ladder["future_rungs_prefilled"])
 
 
+    def test_infinite_welcome_keeps_inquiry_open_without_unbounded_runtime(self):
+        inquiry = self.contract["open_ended_inquiry"]
+        self.assertEqual(inquiry["universal_acceptance"], "NO_ELEMENT_PRECLUDED_FROM_INVESTIGATION_IN_ADVANCE")
+        self.assertEqual(inquiry["infinite_welcome"], "NO_ARBITRARY_FINAL_EPISTEMIC_CEILING")
+        self.assertTrue(inquiry["welcome_does_not_assert_truth"] if "welcome_does_not_assert_truth" in inquiry else inquiry["discernment"] == "WELCOME_DOES_NOT_ASSERT_TRUTH")
+        self.assertTrue(inquiry["runtime_execution_is_bounded"])
+        self.assertTrue(inquiry["continuation_requires_checkpoint_and_resources"])
+        self.assertTrue(inquiry["no_infinite_runtime_loop"])
+
+    def test_open_inquiry_contract_fails_closed_if_runtime_is_unbounded(self):
+        broken = deepcopy(self.model["domain_registry"])
+        broken["generation_contract"]["open_ended_inquiry"]["no_infinite_runtime_loop"] = False
+        result = validate_domain_registry(broken, self.model)
+        self.assertFalse(result["valid"])
+        self.assertIn("OPEN_INQUIRY_EXECUTION_BOUNDARY_INVALID", {item["code"] for item in result["findings"]})
+
+    def test_participatory_expansion_is_not_promoted_to_cosmological_causation(self):
+        expansion = self.contract["causal_reciprocity"]["participatory_expansion"]
+        self.assertEqual(expansion["participant_position"], "WITHIN_TRANSFORMING_REALITY")
+        self.assertFalse(expansion["external_observer_assumption"])
+        self.assertTrue(expansion["feedback_changes_future_conditions"])
+        self.assertFalse(expansion["cosmological_causation_claim"])
+        self.assertTrue(expansion["metaphysical_interpretation_is_separate"])
+
+    def test_participatory_expansion_boundary_fails_closed(self):
+        broken = deepcopy(self.model["domain_registry"])
+        broken["generation_contract"]["causal_reciprocity"]["participatory_expansion"]["cosmological_causation_claim"] = True
+        result = validate_domain_registry(broken, self.model)
+        self.assertFalse(result["valid"])
+        self.assertIn("PARTICIPATORY_EXPANSION_BOUNDARY_INVALID", {item["code"] for item in result["findings"]})
+
+
 if __name__ == "__main__":
     unittest.main()

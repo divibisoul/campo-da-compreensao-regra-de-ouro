@@ -48,3 +48,20 @@ Manter cada mecanismo — preventivo, generativo ou de outra classe registrada �
 4. O acolhimento cobre todos os sete estágios e não termina na entrada.
 5. Cada mecanismo registrado está incluído na cobertura auditável.
 6. Documentação distingue contrato/validador de execução persistente.
+
+
+## Semântica dos estados
+
+- `IDENTIFIED`: elemento reconhecido, ainda não assimilado.
+- `INVESTIGATED`: relações, condições, limites, possibilidades, efeitos e proveniência examinados.
+- `ASSIMILATED`: elemento integrado com coerência a fundamentos e relações existentes.
+- `PROJECTED`: capacidade desenhada, ainda não aplicada.
+- `APPLIED`: capacidade usada em operação concreta.
+- `TESTED`: saídas examinadas contra critérios definidos.
+- `VALIDATED`: evidência suficiente somente dentro do escopo declarado.
+
+A transição é adjacente e evidence-gated. Reabertura para estado anterior requer motivo, proveniência e histórico append-only.
+
+## Matriz recíproca
+
+A auditoria é quatro vias: preventivo audita preventivo; preventivo audita generativo; generativo audita preventivo; generativo audita generativo. O próprio mecanismo de auditoria está incluído no conjunto de mecanismos auditados.

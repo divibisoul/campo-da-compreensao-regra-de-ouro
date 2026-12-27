@@ -27,7 +27,29 @@ def _load_relational_core_preflight(model_path: Path | None = None) -> dict[str,
     repository_root = Path(__file__).resolve().parents[2]
     candidate = Path(model_path) if model_path is not None else repository_root / "data" / "relational-core.v1.json"
     if not candidate.is_absolute():
+        if ".." in candidate.parts:
+            return {
+                "status": "BLOCKED",
+                "source_ref": {"path": str(candidate), "sha256": None},
+                "findings": [{"code": "RELATIONAL_CORE_MODEL_PATH_UNSAFE", "path": str(candidate), "message": "Model path cannot traverse directories."}],
+            }
         candidate = repository_root / candidate
+    try:
+        resolved_candidate = candidate.resolve()
+        relative_candidate = resolved_candidate.relative_to(repository_root.resolve())
+        if not relative_candidate.parts or relative_candidate.parts[0] != "data":
+            return {
+                "status": "BLOCKED",
+                "source_ref": {"path": str(resolved_candidate), "sha256": None},
+                "findings": [{"code": "RELATIONAL_CORE_MODEL_PATH_UNSAFE", "path": str(resolved_candidate), "message": "Relational core model must resolve inside repository data/."}],
+            }
+    except (OSError, RuntimeError, ValueError) as exc:
+        return {
+            "status": "BLOCKED",
+            "source_ref": {"path": str(candidate), "sha256": None},
+            "findings": [{"code": "RELATIONAL_CORE_MODEL_PATH_UNSAFE", "path": str(candidate), "message": str(exc)}],
+        }
+    candidate = resolved_candidate
     try:
         raw = candidate.read_bytes()
     except (OSError, ValueError) as exc:
@@ -823,6 +845,11 @@ def _validate_canonical_preflight(preflight: Any, evidence_dir: Path) -> list[st
         _verify_refs(item.get("evidence_refs"), evidence_dir, f"canonical-preflight:{check_id}:audit", findings)
     _verify_refs(preflight.get("evidence_refs"), evidence_dir, "canonical-preflight:integrated", findings)
     return findings
+
+
+def load_relational_core_preflight(model_path: Path | None = None) -> dict[str, Any]:
+    """Public preflight entry point shared by the existing engine and horizon validators."""
+    return _load_relational_core_preflight(model_path)
 
 
 def apply_horizon_cycle(

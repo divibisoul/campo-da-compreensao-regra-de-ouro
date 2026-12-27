@@ -923,10 +923,10 @@
     }
   ],
   "semantic_audit": {
-    "id": "CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27",
-    "document_ref": "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+    "id": "CCRO-19-ORGAN-FUNCTIONAL-RECONSTRUCTION-2026-12-27",
+    "document_ref": "docs/CCRO-19-ORGAN-FUNCTIONAL-RECONSTRUCTION-2026-12-27.md",
     "document_blob_sha1": "95cc6b9e56821bfded2a5d7d69ca74b57e547014",
-    "state": "DOCUMENTED_AUDIT_AND_OPERATIONAL_QUESTIONS_ADDED",
+    "state": "CONCEPTUAL_FUNCTIONS_RECOVERED_OPERATIONAL_CONTRACTS_PROPOSED",
     "organs_identified": 19,
     "organs_semantically_reviewed": 0,
     "organs_cycle_executed": 0,
@@ -936,14 +936,32 @@
     "source_conflicts_preserved": [
       "RO-ORG-18:T1_BRAHMA_VISHNU"
     ],
-    "scope": "DOCUMENTARY_AUDIT_ONLY_NO_RUNTIME_ORGAN_BEHAVIOR_CLAIMED",
+    "scope": "CONCEPTUAL_RECONSTRUCTION_AND_PROPOSED_ENGINEERING_CONTRACTS_NO_RUNTIME_BEHAVIOR_CLAIMED",
     "next_required_work": [
-      "recover_original_formulations_and_specific_subsources",
-      "complete_context_form_action_meaning_application_per_organ",
-      "audit_candidate_edges_and_missing_affinities",
-      "reconcile_source_variants_without_discard",
-      "execute_coverage_analysis_for_18_families",
-      "integrate_only_after_contract_and_runtime_evidence"
-    ]
+      "recover_original_full_sources_and_map_provenance",
+      "encode_organ_contracts_and_typed_affinity_edges",
+      "connect_organs_to_gates_sdtan_states_classes_and_rules",
+      "run_coverage_analysis_before_reuse_improve_fuse_create",
+      "implement_and_test_components_in_existing_runtime",
+      "verify_effects_persistence_and_recovery"
+    ],
+    "prior_audit_addendum": "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+    "organs_functionally_recovered": 19,
+    "organs_functionally_explained": 19,
+    "engineering_contracts_proposed": 19,
+    "organs_runtime_implemented": 0,
+    "organs_runtime_validated": 0,
+    "p1_schema_fields_previously_empty": true,
+    "empty_p1_fields_meaning": "STRUCTURED_FIELDS_NOT_POPULATED; DOES_NOT_MEAN_METAPHORICAL_FUNCTION_UNKNOWN",
+    "relations_runtime_verified": 0,
+    "candidate_affinity_graph_expanded_in_document": true,
+    "transversal_recovered": {
+      "gates": 3,
+      "sdtan_phases": 9,
+      "epistemic_states": 8,
+      "transformation_classes": 6,
+      "cc_ro_relation": "NON_DUAL_NOT_TWO",
+      "trimurti": "SIMULTANEOUS_IN_EVERY_PHASE_AND_CLASS"
+    }
   }
 }

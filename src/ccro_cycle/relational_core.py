@@ -144,14 +144,17 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
                                      "A fruit must have an identity distinct from its relation."))
 
         known = [p for p in participants if isinstance(p, str) and p in identity_to_nucleus]
+        if len(known) != len(set(known)):
+            findings.append(_finding("RELATION_PARTICIPANT_DUPLICATED", f"{path}.participants",
+                                     "A participant may appear only once in a relation record."))
         linked_identities.update(known)
-        if scope == "PAIR_INTERNAL" and len(known) == 2:
+        if scope == "PAIR_INTERNAL" and len(known) == 2 and len(set(known)) == 2:
             pair = identity_to_nucleus[known[0]]
-            if identity_to_nucleus[known[1]] == pair:
+            if identity_to_nucleus[known[1]] == pair and set(known) == EXPECTED_NUCLEI[pair]:
                 pair_scopes.add(pair)
             else:
-                findings.append(_finding("PAIR_RELATION_CROSSES_NUCLEI", path,
-                                         "PAIR_INTERNAL participants must belong to the same nucleus."))
+                findings.append(_finding("PAIR_RELATION_MEMBERSHIP_INVALID", path,
+                                         "PAIR_INTERNAL must connect exactly the two distinct identities of one nucleus."))
         if scope == "CROSS_NUCLEUS" and len(known) >= 2:
             pair = frozenset(identity_to_nucleus[p] for p in known)
             if len(pair) >= 2:
@@ -284,9 +287,9 @@ def evaluate_rule(contract: dict[str, Any], context: dict[str, Any]) -> dict[str
             "not_equals": exists and actual != expected,
             "in": exists and isinstance(expected, list) and actual in expected,
             "gte": exists and isinstance(actual, (int, float)) and not isinstance(actual, bool)
-                   and isinstance(expected, (int, float)) and actual >= expected,
+                   and isinstance(expected, (int, float)) and not isinstance(expected, bool) and actual >= expected,
             "lte": exists and isinstance(actual, (int, float)) and not isinstance(actual, bool)
-                   and isinstance(expected, (int, float)) and actual <= expected,
+                   and isinstance(expected, (int, float)) and not isinstance(expected, bool) and actual <= expected,
         }[op]
         record = {"index": index, "path": predicate["path"], "operator": op, "matched": bool(ok)}
         (matched if ok else failed).append(record)

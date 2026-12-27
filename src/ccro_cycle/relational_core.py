@@ -78,6 +78,79 @@ def _finding(code: str, path: str, detail: str) -> dict[str, str]:
 
 
 
+
+KNOWLEDGE_STATE_ORDER = ("IDENTIFIED", "INVESTIGATED", "ASSIMILATED", "PROJECTED", "APPLIED", "TESTED", "VALIDATED")
+KNOWLEDGE_TRANSITION_REQUIREMENTS = {
+    ("IDENTIFIED", "INVESTIGATED"): ("identity", "origin", "provenance", "relations", "conditions", "limits", "possibilities", "effects", "history"),
+    ("INVESTIGATED", "ASSIMILATED"): ("foundation_refs", "coherence_review", "unresolved_gaps"),
+    ("ASSIMILATED", "PROJECTED"): ("design_scope", "failure_modes", "acceptance_criteria"),
+    ("PROJECTED", "APPLIED"): ("owner", "authorization", "preconditions", "rollback_plan"),
+    ("APPLIED", "TESTED"): ("test_definition", "observed_outputs", "test_results"),
+    ("TESTED", "VALIDATED"): ("test_results", "evidence_refs", "validation_scope", "limitations", "independent_review"),
+}
+
+
+def _has_nonempty_evidence(value: Any) -> bool:
+    if isinstance(value, str):
+        return bool(value.strip())
+    if isinstance(value, (list, tuple, set, dict)):
+        return bool(value)
+    if isinstance(value, bool):
+        return value
+    return value is not None
+
+
+def validate_knowledge_state_transition(state_machine: Any, current_state: Any, next_state: Any, evidence: Any) -> dict[str, Any]:
+    """Validate one evidence-backed adjacent epistemic-state transition."""
+    findings: list[dict[str, str]] = []
+    path = "generation_contract.knowledge_state_machine"
+    if not isinstance(state_machine, dict):
+        return {"valid": False, "from_state": current_state, "to_state": next_state, "validation_scope_unbounded": False,
+                "findings": [_finding("KNOWLEDGE_STATE_MACHINE_REQUIRED", path, "A state-machine contract is required.")]}
+    states = state_machine.get("states")
+    if not isinstance(states, list) or tuple(states) != KNOWLEDGE_STATE_ORDER:
+        findings.append(_finding("KNOWLEDGE_STATE_ORDER_INVALID", f"{path}.states", "The seven epistemic states must remain in their declared order."))
+        states = list(KNOWLEDGE_STATE_ORDER)
+    required: tuple[str, ...] = ()
+    if current_state not in states or next_state not in states:
+        findings.append(_finding("KNOWLEDGE_STATE_UNKNOWN", path, "Both transition states must belong to the declared state machine."))
+    elif states.index(next_state) != states.index(current_state) + 1:
+        findings.append(_finding("KNOWLEDGE_STATE_TRANSITION_NOT_ADJACENT", path, "A transition may advance exactly one state; skipped states are forbidden."))
+    else:
+        required = KNOWLEDGE_TRANSITION_REQUIREMENTS.get((current_state, next_state), ())
+    transitions = state_machine.get("transitions")
+    declared = next((item for item in transitions if isinstance(item, dict) and item.get("from") == current_state and item.get("to") == next_state), None) if isinstance(transitions, list) else None
+    if declared is None or declared.get("required_evidence") != list(required) or not required:
+        findings.append(_finding("KNOWLEDGE_STATE_TRANSITION_CONTRACT_INVALID", path, "The transition must resolve to its exact declared evidence gate."))
+    if not isinstance(evidence, dict):
+        findings.append(_finding("KNOWLEDGE_STATE_EVIDENCE_REQUIRED", f"{path}.evidence", "Transition evidence must be an object."))
+        evidence = {}
+    for key in required:
+        if not _has_nonempty_evidence(evidence.get(key)):
+            findings.append(_finding("KNOWLEDGE_STATE_EVIDENCE_MISSING", f"{path}.evidence.{key}", f"Required evidence '{key}' is missing or empty."))
+    return {"valid": not findings, "from_state": current_state, "to_state": next_state, "required_evidence": list(required),
+            "validation_scope_unbounded": False, "findings": findings}
+
+
+def validate_knowledge_state_reopening(state_machine: Any, current_state: Any, target_state: Any, reason: Any, provenance: Any) -> dict[str, Any]:
+    """Reopen a prior epistemic state without erasing its history."""
+    findings: list[dict[str, str]] = []
+    path = "generation_contract.knowledge_state_machine.reopening_policy"
+    if not isinstance(state_machine, dict):
+        return {"valid": False, "append_only_history_required": True,
+                "findings": [_finding("KNOWLEDGE_STATE_MACHINE_REQUIRED", path, "A state-machine contract is required.")]}
+    states, policy = state_machine.get("states"), state_machine.get("reopening_policy")
+    if not isinstance(states, list) or current_state not in states or target_state not in states:
+        findings.append(_finding("KNOWLEDGE_STATE_UNKNOWN", path, "Reopening states must belong to the declared state machine."))
+    elif states.index(target_state) >= states.index(current_state):
+        findings.append(_finding("KNOWLEDGE_STATE_REOPENING_DIRECTION_INVALID", path, "Reopening must return to an earlier state."))
+    if not isinstance(policy, dict) or policy.get("allowed") is not True or policy.get("requires_reason") is not True or policy.get("requires_provenance") is not True or policy.get("history_policy") != "APPEND_ONLY":
+        findings.append(_finding("KNOWLEDGE_STATE_REOPENING_POLICY_INVALID", path, "Reopening requires reason, provenance and append-only history."))
+    if not _has_nonempty_evidence(reason) or not _has_nonempty_evidence(provenance):
+        findings.append(_finding("KNOWLEDGE_STATE_REOPENING_UNSUPPORTED", path, "Reopening requires an explicit reason and provenance."))
+    return {"valid": not findings, "from_state": current_state, "to_state": target_state, "append_only_history_required": True, "findings": findings}
+
+
 def _validate_generation_contract(contract: Any, registry: dict[str, Any], records: dict[str, dict[str, Any]], fruit_ref: Any) -> dict[str, Any]:
     """Validate the generative genealogy, pause gate, triadic participation and transversal DRNDO."""
     findings: list[dict[str, str]] = []

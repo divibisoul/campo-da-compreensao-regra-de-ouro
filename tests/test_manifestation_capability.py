@@ -436,6 +436,7 @@ class ManifestationEvidenceBindingTests(unittest.TestCase):
             "observed_behavior_sha256": _test_sha256(observed.encode("utf-8")),
         }
         ref = self.make_evidence_ref("evidence/mismatch.json", payload)
+        ref["artifact_id"] = ARTIFACT_ID
         record = self.base_record(
             artifact_id=ARTIFACT_ID,
             artifact_ref=artifact,

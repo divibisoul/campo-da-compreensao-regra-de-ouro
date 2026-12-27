@@ -87,7 +87,7 @@ def _load_relational_core_preflight(model_path: Path | None = None) -> dict[str,
                 })
                 continue
             relative_parts = Path(relative_path).parts
-            if Path(relative_path).is_absolute() or ".." in relative_parts or not relative_parts or relative_parts[0] not in {"data", "docs", "src", "tests"}:
+            if Path(relative_path).is_absolute() or ".." in relative_parts or not relative_parts or relative_parts[0] not in {"data", "docs", "schemas", "src", "tests"}:
                 source_findings.append({
                     "code": "RELATIONAL_CORE_SOURCE_PATH_UNSAFE",
                     "path": f"source_refs[{index}].path",

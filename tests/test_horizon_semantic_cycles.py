@@ -172,6 +172,17 @@ class SemanticCycleTests(unittest.TestCase):
         self.trusted_patch.start()
         self.addCleanup(self.trusted_patch.stop)
 
+
+    def write_model_in_repo_data(self, model, prefix="ccro-test-model"):
+        repository_root = Path(__file__).resolve().parents[1]
+        with tempfile.NamedTemporaryFile(
+            mode="w", encoding="utf-8", suffix=".json", prefix=prefix + "-", dir=repository_root / "data", delete=False
+        ) as handle:
+            json.dump(model, handle)
+            path = Path(handle.name)
+        self.addCleanup(lambda: path.unlink(missing_ok=True))
+        return path
+
     def tearDown(self):
         self.tmp.cleanup()
 
@@ -1016,8 +1027,7 @@ class SemanticCycleTests(unittest.TestCase):
         model["center_fields"][0]["recursive_modes"] = [
             mode for mode in model["center_fields"][0]["recursive_modes"] if mode["id"] != "ROxCC"
         ]
-        invalid_path = self.root / "relational-core-invalid.json"
-        invalid_path.write_text(json.dumps(model), encoding="utf-8")
+        invalid_path = self.write_model_in_repo_data(model, "relational-core-invalid")
 
         result = apply_horizon_cycle(
             queue, cycle_input, self.evidence, relational_core_model_path=invalid_path
@@ -1039,8 +1049,7 @@ class SemanticCycleTests(unittest.TestCase):
         model_path = repository_root / "data" / "relational-core.v1.json"
         model = json.loads(model_path.read_text(encoding="utf-8"))
         model["source_refs"][0]["git_blob_sha1"] = "0" * 40
-        invalid_path = self.root / "relational-core-source-drift.json"
-        invalid_path.write_text(json.dumps(model), encoding="utf-8")
+        invalid_path = self.write_model_in_repo_data(model, "relational-core-source-drift")
 
         result = apply_horizon_cycle(
             queue, cycle_input, self.evidence, relational_core_model_path=invalid_path
@@ -1053,7 +1062,8 @@ class SemanticCycleTests(unittest.TestCase):
 
     def test_missing_relational_core_model_fails_closed(self):
         queue, cycle_input = self.valid_item()
-        missing_path = self.root / "missing-relational-core.json"
+        repository_root = Path(__file__).resolve().parents[1]
+        missing_path = repository_root / "data" / "missing-relational-core-test.json"
         result = apply_horizon_cycle(
             queue, cycle_input, self.evidence, relational_core_model_path=missing_path
         )
@@ -1071,8 +1081,7 @@ class SemanticCycleTests(unittest.TestCase):
         model_path = repository_root / "data" / "relational-core.v1.json"
         model = json.loads(model_path.read_text(encoding="utf-8"))
         model["source_refs"][0]["path"] = "../README.md"
-        invalid_path = self.root / "relational-core-path-escape.json"
-        invalid_path.write_text(json.dumps(model), encoding="utf-8")
+        invalid_path = self.write_model_in_repo_data(model, "relational-core-path-escape")
 
         result = apply_horizon_cycle(
             queue, cycle_input, self.evidence, relational_core_model_path=invalid_path
@@ -1090,8 +1099,7 @@ class SemanticCycleTests(unittest.TestCase):
         model_path = repository_root / "data" / "relational-core.v1.json"
         model = json.loads(model_path.read_text(encoding="utf-8"))
         model["source_refs"][0]["path"] = "data/bad\u0000.json"
-        invalid_path = self.root / "relational-core-null-path.json"
-        invalid_path.write_text(json.dumps(model), encoding="utf-8")
+        invalid_path = self.write_model_in_repo_data(model, "relational-core-null-path")
 
         result = apply_horizon_cycle(
             queue, cycle_input, self.evidence, relational_core_model_path=invalid_path

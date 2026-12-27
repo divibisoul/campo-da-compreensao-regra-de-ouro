@@ -11,7 +11,7 @@ from ccro_cycle.relational_core import (
 
 def valid_model():
     return {
-        "schema_version": "1.1.0",
+        "schema_version": "1.2.0",
         "epistemic_scope": "INTERNAL_CCRO_MODEL",
         "source_refs": [
             {"path": "data/manifestations.v1.json", "git_blob_sha1": "c42ff182a95fb273ee20a4816210055be801c2f2", "role": "manifestation identities"},
@@ -33,6 +33,18 @@ def valid_model():
              "operational_mechanisms": ["policy evaluation", "versioned change"],
              "outputs": ["manifested_change"]},
         ],
+        "faith_relations": [{
+            "faith_ref": "FAITH-RO-001",
+            "relation_ref": "R-FAITH",
+            "subject_ref": "FAITH_BEARING_AGENT",
+            "object_ref": "OBJECT_OF_FAITH_OR_UNSEEN",
+            "orientation": "FAITH_AS_REGRA_DE_OURO",
+            "scope": "RELATION_WITH_UNSEEN_OR_NOT_YET_UNDERSTOOD",
+            "epistemic_boundary": "Faith can orient trust, action and investigation toward what is not yet understood or seen without becoming automatic empirical proof or blind obedience.",
+            "status": "DECLARED",
+            "epistemic_status": "USER_MODEL_PREMISE",
+            "fruit_refs": ["FRUIT-FAITH-001"]
+        }],
         "relational_actors": [
             {"id": "CC", "kind": "CAPABILITY"},
             {"id": "RO", "kind": "CAPABILITY"},
@@ -73,6 +85,12 @@ def valid_model():
              "conditions": ["CC examines what RO metabolizes"], "fruit_ref": "F-CCxRO", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE"},
             {"id": "R-ROxCC", "scope": "CENTER_FIELD", "participants": ["RO", "CC"], "center_ref": "CC_RO_GOVERNANCE", "mode_ref": "ROxCC",
              "conditions": ["RO metabolizes findings from CC and returns learning"], "fruit_ref": "F-ROxCC", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE"},
+            {"id": "R-FAITH", "scope": "FAITH_RELATION",
+             "participants": ["FAITH_BEARING_AGENT", "OBJECT_OF_FAITH_OR_UNSEEN"],
+             "faith_ref": "FAITH-RO-001",
+             "conditions": ["Faith orients trust and investigation toward the unseen without becoming automatic empirical proof."],
+             "fruit_ref": "FRUIT-FAITH-001", "fruit_status": "NOT_OBSERVED",
+             "fruit_classification": "INDETERMINATE", "epistemic_status": "USER_MODEL_PREMISE"},
         ],
     }
 
@@ -352,6 +370,39 @@ class RelationalCoreTests(unittest.TestCase):
         rule["fruit_ref"] = {"id": "FRUIT-01"}
         result = validate_rule_contract(rule)
         self.assertIn("RULE_FRUIT_REF_INVALID", {item["code"] for item in result["findings"]})
+
+
+    def test_faith_is_a_distinct_regra_de_ouro_relation_not_an_empirical_claim(self):
+        model = valid_model()
+        result = validate_core_model(model)
+        self.assertTrue(result["valid"], result["findings"])
+        faith = model["faith_relations"][0]
+        self.assertEqual(faith["orientation"], "FAITH_AS_REGRA_DE_OURO")
+        self.assertEqual(faith["epistemic_status"], "USER_MODEL_PREMISE")
+        self.assertNotEqual(faith["faith_ref"], faith["relation_ref"])
+        self.assertEqual(model["relations"][11]["fruit_status"], "NOT_OBSERVED")
+
+    def test_missing_faith_relation_is_rejected(self):
+        model = valid_model()
+        model.pop("faith_relations")
+        result = validate_core_model(model)
+        self.assertIn("FAITH_RELATIONS_REQUIRED", {item["code"] for item in result["findings"]})
+
+    def test_faith_relation_must_resolve_to_matching_relation(self):
+        model = valid_model()
+        model["faith_relations"][0]["relation_ref"] = "REL-MISSING"
+        result = validate_core_model(model)
+        self.assertIn("FAITH_RELATION_REF_UNRESOLVED", {item["code"] for item in result["findings"]})
+
+    def test_malformed_faith_relation_types_return_findings_not_exception(self):
+        model = valid_model()
+        model["faith_relations"][0] = {"faith_ref": {}, "relation_ref": [], "orientation": []}
+        result = validate_core_model(model)
+        codes = {item["code"] for item in result["findings"]}
+        self.assertIn("FAITH_REF_REQUIRED", codes)
+        self.assertIn("FAITH_RELATION_REF_UNRESOLVED", codes)
+        self.assertIn("FAITH_ORIENTATION_INVALID", codes)
+
 
 
 if __name__ == "__main__":

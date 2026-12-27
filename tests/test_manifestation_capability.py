@@ -630,5 +630,34 @@ class ManifestationEvidenceBindingTests(unittest.TestCase):
 
 
 
+    def test_durability_state_cannot_be_promoted_without_sara_proof(self):
+        record = self.base_record()
+        record["history_contract"]["durability_state"] = "DURABLE_VERIFIED"
+        result = assess_manifestation(record, self.root)
+        self.assertEqual(result["state"], "BLOQUEADA")
+        self.assertIn("HISTORY_CONTRACT_INVALID", result["findings"])
+
+    def test_append_rejects_untyped_evidence_references(self):
+        record = self.base_record()
+        with self.assertRaisesRegex(ValueError, "HISTORY_EVIDENCE_REFS_INVALID"):
+            append_manifestation_event(
+                record,
+                event_type="OBSERVATION",
+                content="A relation was observed.",
+                provenance="TEST",
+                expected_previous_hash=history_head_hash(record),
+                evidence_refs=["label-only"],
+            )
+
+    def test_test_capture_timestamp_must_match_evidence_bundle(self):
+        record = self.manifested_record()
+        self.add_valid_test_bundle(record)
+        record["tests"]["captured_at"] = "2026-12-28T12:00:00+00:00"
+        result = assess_manifestation(record, self.root)
+        self.assertEqual(result["state"], "MANIFESTADA")
+        self.assertIn("EVIDENCE_PAYLOAD_MISMATCH", " ".join(result["findings"]))
+
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -9,7 +9,7 @@ from ccro_cycle.relational_core import (
 
 def valid_model():
     return {
-        "schema_version": "1.0.0",
+        "schema_version": "1.1.0",
         "epistemic_scope": "INTERNAL_CCRO_MODEL",
         "simultaneous": True,
         "nuclei": [
@@ -26,6 +26,23 @@ def valid_model():
              "operational_mechanisms": ["policy evaluation", "versioned change"],
              "outputs": ["manifested_change"]},
         ],
+        "relational_actors": [
+            {"id": "CC", "kind": "CAPABILITY"},
+            {"id": "RO", "kind": "CAPABILITY"},
+        ],
+        "center_fields": [{
+            "id": "CC_RO_GOVERNANCE",
+            "purpose": "CC_RO_GOVERNANCE",
+            "participants": ["CC", "RO"],
+            "relation_ref": "R-CCRO",
+            "simultaneous": True,
+            "recursive_modes": [
+                {"id": "CCxCC", "source": "CC", "target": "CC", "relation_ref": "R-CCxCC", "fruit_ref": "F-CCxCC", "status": "NOT_RUN"},
+                {"id": "ROxRO", "source": "RO", "target": "RO", "relation_ref": "R-ROxRO", "fruit_ref": "F-ROxRO", "status": "NOT_RUN"},
+                {"id": "CCxRO", "source": "CC", "target": "RO", "relation_ref": "R-CCxRO", "fruit_ref": "F-CCxRO", "status": "NOT_RUN"},
+                {"id": "ROxCC", "source": "RO", "target": "CC", "relation_ref": "R-ROxCC", "fruit_ref": "F-ROxCC", "status": "NOT_RUN"},
+            ],
+        }],
         "relations": [
             {"id": "R-BS", "scope": "PAIR_INTERNAL", "participants": ["BRAHMA", "SARASWATI"],
              "conditions": ["identity and expression are linked"], "fruit_ref": "F-BS"},
@@ -39,6 +56,16 @@ def valid_model():
              "conditions": ["continuity must permit transformation"], "fruit_ref": "F-VLSS"},
             {"id": "R-SSBS", "scope": "CROSS_NUCLEUS", "participants": ["SHIVA", "SARASWATI"],
              "conditions": ["manifestation must be intelligible and traceable"], "fruit_ref": "F-SSBS"},
+            {"id": "R-CCRO", "scope": "CENTER_FIELD", "participants": ["CC", "RO"], "center_ref": "CC_RO_GOVERNANCE",
+             "conditions": ["CC and RO remain distinct and operationally inseparable"], "fruit_ref": "F-CCRO"},
+            {"id": "R-CCxCC", "scope": "SELF_REFLEXIVE", "participants": ["CC"], "center_ref": "CC_RO_GOVERNANCE", "mode_ref": "CCxCC",
+             "conditions": ["CC audits its own definitions, sources and inferences"], "fruit_ref": "F-CCxCC"},
+            {"id": "R-ROxRO", "scope": "SELF_REFLEXIVE", "participants": ["RO"], "center_ref": "CC_RO_GOVERNANCE", "mode_ref": "ROxRO",
+             "conditions": ["RO audits its own reception, metabolization and correction"], "fruit_ref": "F-ROxRO"},
+            {"id": "R-CCxRO", "scope": "CENTER_FIELD", "participants": ["CC", "RO"], "center_ref": "CC_RO_GOVERNANCE", "mode_ref": "CCxRO",
+             "conditions": ["CC examines what RO metabolizes"], "fruit_ref": "F-CCxRO"},
+            {"id": "R-ROxCC", "scope": "CENTER_FIELD", "participants": ["RO", "CC"], "center_ref": "CC_RO_GOVERNANCE", "mode_ref": "ROxCC",
+             "conditions": ["RO metabolizes findings from CC and returns learning"], "fruit_ref": "F-ROxCC"},
         ],
     }
 
@@ -166,6 +193,68 @@ class RelationalCoreTests(unittest.TestCase):
         result = evaluate_rule(rule, {"provenance": {"source_id": "SRC-001"}})
         self.assertEqual(result["decision"], "REQUIRE_REVIEW")
         self.assertEqual(result["status"], "EFFECT_UNSUPPORTED")
+
+
+    def test_cc_ro_center_requires_all_four_recursive_modes(self):
+        result = validate_core_model(valid_model())
+        self.assertTrue(result["valid"], result["findings"])
+        self.assertEqual(result["center_count"], 1)
+        self.assertEqual(result["recursive_mode_count"], 4)
+        self.assertEqual(result["nucleus_count"], 3)
+
+    def test_missing_recursive_mode_is_not_assumed(self):
+        model = valid_model()
+        model["center_fields"][0]["recursive_modes"] = [
+            mode for mode in model["center_fields"][0]["recursive_modes"] if mode["id"] != "ROxCC"
+        ]
+        result = validate_core_model(model)
+        codes = {item["code"] for item in result["findings"]}
+        self.assertIn("RECURSIVE_MODE_MISSING", codes)
+        self.assertIn("RECURSIVE_MODE_SET_MISMATCH", codes)
+
+    def test_recursive_mode_direction_must_be_preserved(self):
+        model = valid_model()
+        mode = next(item for item in model["center_fields"][0]["recursive_modes"] if item["id"] == "CCxRO")
+        mode["source"], mode["target"] = "RO", "CC"
+        result = validate_core_model(model)
+        self.assertIn("RECURSIVE_MODE_DIRECTION_INVALID", {item["code"] for item in result["findings"]})
+
+    def test_center_is_not_a_fourth_divine_nucleus(self):
+        model = valid_model()
+        model["nuclei"].append({
+            "id": "CC_RO_GOVERNANCE",
+            "members": ["CC", "RO"],
+            "function": "governance",
+            "operational_mechanisms": ["reciprocal audit"],
+            "outputs": ["learning"],
+        })
+        result = validate_core_model(model)
+        codes = {item["code"] for item in result["findings"]}
+        self.assertIn("UNKNOWN_NUCLEUS", codes)
+        self.assertEqual(result["nucleus_count"], 3)
+
+    def test_self_reflexive_relation_requires_one_actor(self):
+        model = valid_model()
+        relation = next(item for item in model["relations"] if item["id"] == "R-CCxCC")
+        relation["participants"] = ["CC", "RO"]
+        result = validate_core_model(model)
+        self.assertIn("SELF_REFLEXIVE_PARTICIPANT_INVALID",
+                      {item["code"] for item in result["findings"]})
+
+    def test_assessed_recursive_mode_requires_evidence_reference(self):
+        model = valid_model()
+        mode = next(item for item in model["center_fields"][0]["recursive_modes"] if item["id"] == "CCxCC")
+        mode["status"] = "ASSESSED"
+        result = validate_core_model(model)
+        self.assertIn("RECURSIVE_MODE_EVIDENCE_MISSING",
+                      {item["code"] for item in result["findings"]})
+
+    def test_invalid_center_shape_returns_findings_not_exception(self):
+        model = valid_model()
+        model["center_fields"] = [None]
+        result = validate_core_model(model)
+        self.assertFalse(result["valid"])
+        self.assertIn("CENTER_FIELD_NOT_OBJECT", {item["code"] for item in result["findings"]})
 
 
 if __name__ == "__main__":

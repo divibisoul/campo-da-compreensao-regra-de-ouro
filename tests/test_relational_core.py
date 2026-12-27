@@ -316,5 +316,24 @@ class RelationalCoreTests(unittest.TestCase):
                       {item["code"] for item in result["findings"]})
 
 
+    def test_malformed_fruit_state_types_return_findings(self):
+        model = valid_model()
+        model["relations"][0]["fruit_status"] = []
+        model["relations"][0]["fruit_classification"] = {}
+        result = validate_core_model(model)
+        codes = {item["code"] for item in result["findings"]}
+        self.assertIn("FRUIT_STATUS_INVALID", codes)
+        self.assertIn("FRUIT_CLASSIFICATION_INVALID", codes)
+
+    def test_malformed_rule_fruit_state_types_return_findings(self):
+        rule = valid_rule()
+        rule["fruit_status"] = []
+        rule["fruit_classification"] = {}
+        result = validate_rule_contract(rule)
+        codes = {item["code"] for item in result["findings"]}
+        self.assertIn("FRUIT_STATUS_INVALID", codes)
+        self.assertIn("FRUIT_CLASSIFICATION_INVALID", codes)
+
+
 if __name__ == "__main__":
     unittest.main()

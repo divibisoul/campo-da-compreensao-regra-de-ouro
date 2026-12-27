@@ -104,10 +104,77 @@ def audit_inventory(tocha: dict[str, Any], rules_doc: dict[str, Any]) -> dict[st
             "all_rule_ids_unique":True,"cycle_executions_confirmed":sum(1 for r in rules if r.get("cycle_executed") is True),
             "issues":issues}
 
-def build_global_reapplication_targets(rules_doc: dict[str, Any], manifestations: dict[str, Any]) -> list[dict[str, Any]]:
+def audit_organ_inventory(
+    organ_inventory: dict[str, Any],
+    repository_root: Path | None = None,
+) -> dict[str, Any]:
+    if not isinstance(organ_inventory, dict):
+        raise ValueError("organ inventory must be a JSON object")
+    section = organ_inventory.get("organ_inventory")
+    if not isinstance(section, dict):
+        raise ValueError("organ inventory section is required")
+    organs = section.get("organs")
+    if not isinstance(organs, list) or len(organs) != 19:
+        raise ValueError("CC-1-30-1 requires exactly 19 organ entries")
+    seen: set[str] = set()
+    for index, organ in enumerate(organs):
+        if not isinstance(organ, list) or len(organ) < 3:
+            raise ValueError(f"organ entry {index} must preserve [id, name, definition]")
+        organ_id, organ_name, organ_definition = organ[:3]
+        if not all(isinstance(value, str) and value.strip() for value in (organ_id, organ_name, organ_definition)):
+            raise ValueError(f"organ entry {index} has malformed identity, name or definition")
+        if organ_id in seen:
+            raise ValueError(f"duplicate CC-1-30-1 organ ID: {organ_id}")
+        seen.add(organ_id)
+
+    source_ref = section.get("source_ref")
+    source_sha = section.get("source_sha")
+    source_state = "NOT_DECLARED"
+    if isinstance(source_ref, str) and source_ref.strip() and isinstance(source_sha, str) and re.fullmatch(r"[a-fA-F0-9]{40}", source_sha):
+        root = repository_root or Path(__file__).resolve().parents[2]
+        relative = Path(source_ref)
+        if relative.is_absolute() or ".." in relative.parts or not relative.parts or relative.parts[0] != "data":
+            source_state = "UNSAFE"
+        else:
+            candidate = (root / relative).resolve()
+            base = root.resolve()
+            if candidate != base and base not in candidate.parents:
+                source_state = "UNSAFE"
+            elif not candidate.is_file():
+                source_state = "MISSING"
+            else:
+                raw = candidate.read_bytes()
+                blob = f"blob {len(raw)}\0".encode("ascii") + raw
+                actual = hashlib.sha1(blob).hexdigest()
+                source_state = "VERIFIED" if actual.lower() == source_sha.lower() else "HASH_MISMATCH"
+    return {
+        "record_id": organ_inventory.get("record_id"),
+        "inventory_status": organ_inventory.get("status"),
+        "organ_count": len(organs),
+        "source_ref": source_ref,
+        "source_sha": source_sha,
+        "source_provenance_state": source_state,
+        "semantic_review_state": section.get("audit_state", "NOT_DECLARED"),
+        "five_layers_state": section.get("five_layers_state", "NOT_DECLARED"),
+        "cycle_executed_count": 0,
+        "canonicality": "BLOCKED_SOURCE",
+    }
+
+
+def build_global_reapplication_targets(
+    rules_doc: dict[str, Any],
+    manifestations: dict[str, Any],
+    organ_inventory: dict[str, Any] | None = None,
+    repository_root: Path | None = None,
+) -> list[dict[str, Any]]:
+    if organ_inventory is None:
+        inventory_path = Path(__file__).resolve().parents[2] / "data" / "ccro-rule-family-inventory.v1.json"
+        organ_inventory = load_json(inventory_path)
+    organ_audit = audit_organ_inventory(organ_inventory, repository_root)
+    organ_section = organ_inventory["organ_inventory"]
     targets: list[dict[str, Any]] = []
-    def add(target_id: str, target_type: str, label: str) -> None:
-        targets.append({"target_id":target_id,"target_type":target_type,"label":label})
+    def add(target_id: str, target_type: str, label: str, **metadata: Any) -> None:
+        targets.append({"target_id":target_id,"target_type":target_type,"label":label,**metadata})
     add("CC","core","Campo da Compreensão")
     add("RO","core","Regra de Ouro")
     add("HABILIDADE","metaphysical_model","Habilidade Divina — premissa interna do modelo")
@@ -145,9 +212,9 @@ def build_global_reapplication_targets(rules_doc: dict[str, Any], manifestations
     for i,item in enumerate(manifestations.get("systems", []),1): add(f"SYSTEM-{i:02d}","system",item.get("name",str(item)))
     for i,item in enumerate(manifestations.get("families", []),1): add(f"FAMILY-{i:02d}","family",item)
     for i,label in enumerate(manifestations.get("audit_dimensions", []),1):
-        add(f"AUDIT-DIMENSION-{i:02d}","audit_dimension",label)
+        add(f"AUDIT-DIMENSION-{i:02d}","audit_dimension",label,namespace="CTC-14")
     for i in range(len(manifestations.get("audit_dimensions", []))+1,15):
-        add(f"AUDIT-DIMENSION-SLOT-{i:02d}","audit_dimension_slot","Definição canônica pendente")
+        add(f"AUDIT-DIMENSION-SLOT-{i:02d}","audit_dimension_slot","Definição canônica pendente",namespace="CTC-14",canonicality="BLOCKED_SOURCE")
     for mode in manifestations.get("consciousness_modes", []):
         add("CONSCIOUSNESS-MODE-"+re.sub(r"[^A-Z0-9]+","-",mode["id"].upper()).strip("-"),"consciousness_mode",mode["label"])
     add("MANUAL-VOLUME-I-BRAHMA","foundational_manual","Manual de Estruturação — Volume I: O Início (Brahma)")
@@ -165,8 +232,30 @@ def build_global_reapplication_targets(rules_doc: dict[str, Any], manifestations
     for extra in rules_doc.get("additional_horizon_targets", []):
         add(extra["id"],extra.get("target_type","additional_horizon_target"),extra.get("label",extra["id"]))
     add("CLAIM-STATUS-MODEL","epistemic_model","Classificação epistemológica aplicada a afirmações (claims), não a entidades")
-    for i in range(1,9): add(f"STATE-SLOT-{i:02d}","claim_state_slot","Estado epistemológico de claim; definição canônica pendente")
-    for i in range(1,4): add(f"GATE-{i}","gate","Critérios canônicos pendentes")
+    for i in range(1,9):
+        add(f"STATE-SLOT-{i:02d}","claim_state_slot","Estado epistemológico de claim; definição canônica pendente",
+            structure_id="CC-1-30-1",component_role="claim_state_slot",canonicality="BLOCKED_SOURCE",cycle_executed=False)
+    for i in range(1,4):
+        add(f"GATE-{i}","gate","Critérios canônicos pendentes",
+            structure_id="CC-1-30-1",component_role="gate",canonicality="BLOCKED_SOURCE",cycle_executed=False)
+    for organ in organ_section["organs"]:
+        organ_id, organ_name, organ_definition = organ[:3]
+        add(organ_id,"ccro_organ",organ_name,
+            structure_id="CC-1-30-1",component_role="organ",
+            source_definition=organ_definition,
+            source_ref=organ_audit["source_ref"],source_sha=organ_audit["source_sha"],
+            source_provenance_state=organ_audit["source_provenance_state"],
+            inventory_record_id=organ_audit["record_id"],inventory_status=organ_audit["inventory_status"],
+            canonicality="BLOCKED_SOURCE",
+            semantic_review_state="RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+            five_layers_state="CONTENT_PENDING_FOR_ALL_19",cycle_executed=False)
+    for i in range(1,15):
+        add(f"T{i:02d}","original_dimension_slot",f"T{i:02d} — definição canônica original não recuperada",
+            namespace="T01-T14",canonicality="BLOCKED_SOURCE",cycle_executed=False)
+    for i in range(1,7):
+        add(f"CLASS-SLOT-{i:02d}","classification_class_slot",
+            f"Classe {i:02d} — nome e definição canônicos não recuperados",
+            namespace="SIX-CLASSES",canonicality="BLOCKED_SOURCE",cycle_executed=False)
     for i in range(1,10): add(f"SDTAN-PHASE-{i:02d}","sdtan_phase","Definição canônica pendente")
     return targets
 
@@ -182,6 +271,13 @@ def route_for_finding(item_id: str, finding: dict[str, Any]) -> dict[str, Any]:
                 "Manter caminho funcional alternativo sem afirmar equivalência com a regra ausente."]
     elif code=="GATE_CRITERIA_MISSING":
         action=["Localizar os critérios-fonte dos três portões.","Manter slots não avaliados até a recuperação.","Não converter desconhecido em PASS."]
+    elif code=="ORGAN_SOURCE_PROVENANCE_BLOCKED":
+        action=[
+            "Recuperar exatamente a fonte declarada do inventário dos 19 órgãos.",
+            "Verificar o Git blob SHA-1 esperado antes de substituir qualquer referência.",
+            "Preservar os 19 registros como recebidos e semanticamente não revisados.",
+            "Não preencher as cinco camadas nem promover os órgãos a canônicos sem fonte e revisão.",
+        ]
     elif code=="SDTAN_DEFINITIONS_MISSING":
         action=["Recuperar as nove fases canônicas SDTAN.","Não inventar fases intermediárias.","Reaplicar após recuperação."]
     elif code=="AUDIT_DIMENSIONS_MISSING":
@@ -285,15 +381,55 @@ def validate_cycle_artifacts(cycle_input: dict[str, Any], config: dict[str, Any]
     return findings
 
 def cycle(item_id: str, tocha_path: Path, rules_path: Path, config_path: Path,
-          manifestations_path: Path, runtime_dir: Path, cycle_input_path: Path|None=None, evidence_dir: Path|None=None) -> dict[str, Any]:
+          manifestations_path: Path, runtime_dir: Path, cycle_input_path: Path|None=None,
+          evidence_dir: Path|None=None, relational_core_model_path: Path|None=None,
+          organ_inventory_path: Path|None=None) -> dict[str, Any]:
+    # Lazy import avoids a module cycle: horizon reuses verify_evidence_refs from this engine.
+    from .horizon import load_relational_core_preflight
+    relational_preflight = load_relational_core_preflight(relational_core_model_path)
+    if relational_preflight.get("status") != "PASS":
+        cycle_id = "CYC-" + uuid.uuid4().hex
+        findings = relational_preflight.get("findings", [])
+        return {
+            "cycle_id": cycle_id,
+            "engine_version": ENGINE_VERSION,
+            "item_id": item_id,
+            "status": "BLOCKED_RELATIONAL_CORE_PREFLIGHT",
+            "detection_state": "PREFLIGHT_BLOCKED",
+            "finding_count": len(findings),
+            "findings": findings,
+            "relational_core_preflight": relational_preflight,
+            "alternative_routes_created": [],
+            "alternative_rules_created": [],
+            "global_reapplication_state": "NOT_ENQUEUED",
+            "cycle_executed": False,
+            "terminal_blocked": True,
+            "started_at": now(),
+            "finished_at": now(),
+        }
     tocha=load_json(tocha_path); rules_doc=load_json(rules_path); config=load_json(config_path)
     manifestations=load_json(manifestations_path)
+    inventory_path = organ_inventory_path or (Path(__file__).resolve().parents[2] / "data" / "ccro-rule-family-inventory.v1.json")
+    organ_inventory=load_json(inventory_path)
+    organ_inventory_audit=audit_organ_inventory(organ_inventory)
     cycle_input=load_json(cycle_input_path) if cycle_input_path else {}
     rules_by_id={r["id"]:r for r in rules_doc.get("rules",[])}
     inventory=audit_inventory(tocha,rules_doc)
-    targets=build_global_reapplication_targets(rules_doc,manifestations)
+    targets=build_global_reapplication_targets(rules_doc,manifestations,organ_inventory,Path(__file__).resolve().parents[2])
     cycle_id="CYC-"+uuid.uuid4().hex
     findings=[]
+    if organ_inventory_audit["source_provenance_state"] != "VERIFIED":
+        findings.append({
+            "code":"ORGAN_SOURCE_PROVENANCE_BLOCKED",
+            "detail":(
+                "Os 19 órgãos foram preservados como recebidos, mas a fonte declarada "
+                f"{organ_inventory_audit.get('source_ref')} está em estado "
+                f"{organ_inventory_audit['source_provenance_state']}; não promover a conteúdo canônico."
+            ),
+            "source_ref":organ_inventory_audit.get("source_ref"),
+            "expected_source_sha":organ_inventory_audit.get("source_sha"),
+            "source_state":organ_inventory_audit["source_provenance_state"],
+        })
     if item_id not in rules_by_id:
         findings.append({"code":"ITEM_NOT_IN_CORPUS","detail":f"{item_id} não existe no corpus carregado."})
     elif rules_by_id[item_id].get("specification_state")=="ORIGINAL_FORMULATION_MISSING":
@@ -326,6 +462,7 @@ def cycle(item_id: str, tocha_path: Path, rules_path: Path, config_path: Path,
     reapply_id="REAPPLY-"+cycle_id
     reapplication={"reapplication_id":reapply_id,"created_by_cycle":cycle_id,
         "governed_by":["RG-128","RG-129"],"status":"FILA_GLOBAL_ATIVA",
+        "organ_inventory_audit":organ_inventory_audit,
         "scope_type":"FULL_GLOBAL_SCOPE","target_count":len(targets),
         "targets":[{**x,"status":"PENDENTE_DE_ENTRADA","cycle_executed":False,"evidence_refs":[]} for x in targets],
         "completed_target_count":0,"cycle_executed":False,"created_at":now(),
@@ -352,7 +489,9 @@ def cycle(item_id: str, tocha_path: Path, rules_path: Path, config_path: Path,
         "self_application":"rotas aplicadas aos registros de findings; aplicação semântica aos alvos aguarda entradas/evidências",
         "global_reapplication_id":reapply_id,"global_reapplication_target_count":len(targets),
         "global_reapplication_state":"ENQUEUED_NOT_EXECUTED",
-        "inventory_audit":inventory,"cycle_executed":False,"terminal_blocked":False,
+        "inventory_audit":inventory,"organ_inventory_audit":organ_inventory_audit,
+        "relational_core_preflight":relational_preflight,
+        "cycle_executed":False,"terminal_blocked":False,
         "started_at":now(),"finished_at":now(),"tocha_successor":str(runtime_dir/f"tocha.{successor['version']}.json")}
     write_json_atomic(runtime_dir/"cycles"/(cycle_id+".json"),result)
     append_jsonl(event_path,{"event_type":"CYCLE_TRANSMUTED_AND_REAPPLICATION_ENQUEUED",**result})
@@ -368,8 +507,10 @@ def main() -> int:
     p.add_argument("--input",type=Path,default=Path("data/rg109-demo.received.json"))
     p.add_argument("--runtime",type=Path,default=Path("runtime"))
     p.add_argument("--evidence-dir",type=Path,default=Path("evidence"))
+    p.add_argument("--relational-core-model",type=Path,default=Path("data/relational-core.v1.json"))
+    p.add_argument("--organ-inventory",type=Path,default=Path("data/ccro-rule-family-inventory.v1.json"))
     a=p.parse_args()
-    result=cycle(a.item_id,a.tocha,a.rules,a.config,a.manifestations,a.runtime,a.input,a.evidence_dir)
+    result=cycle(a.item_id,a.tocha,a.rules,a.config,a.manifestations,a.runtime,a.input,a.evidence_dir,a.relational_core_model,a.organ_inventory)
     print(json.dumps(result,ensure_ascii=False,indent=2))
     return 0 if result["status"]==NONTERMINAL_RECOVERY else 2
 

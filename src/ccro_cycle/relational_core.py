@@ -228,9 +228,9 @@ def validate_domain_registry(registry: dict[str, Any], model: dict[str, Any] | N
             or any(value not in records for value in feeds_back)
         ):
             findings.append(_finding("DOMAIN_FRUIT_FEEDBACK_TARGETS_INVALID", "domain_registry.fruit_feedback.feeds_back_to", "Fruit feedback must reference registered layers without becoming a layer."))
-        if fruit_feedback.get("status") not in ALLOWED_FRUIT_STATUSES:
+        if not isinstance(fruit_feedback.get("status"), str) or fruit_feedback.get("status") not in ALLOWED_FRUIT_STATUSES:
             findings.append(_finding("DOMAIN_FRUIT_STATUS_INVALID", "domain_registry.fruit_feedback.status", "Fruit status must be explicit."))
-        if fruit_feedback.get("classification") not in ALLOWED_FRUIT_CLASSIFICATIONS:
+        if not isinstance(fruit_feedback.get("classification"), str) or fruit_feedback.get("classification") not in ALLOWED_FRUIT_CLASSIFICATIONS:
             findings.append(_finding("DOMAIN_FRUIT_CLASSIFICATION_INVALID", "domain_registry.fruit_feedback.classification", "Fruit classification must be explicit."))
 
     fruit_policy = registry.get("fruit_policy")

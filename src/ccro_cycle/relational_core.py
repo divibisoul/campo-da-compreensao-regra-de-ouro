@@ -152,7 +152,7 @@ def validate_knowledge_state_reopening(state_machine: Any, current_state: Any, t
 
 
 
-def _validate_mechanism_recursivity_contract(contract: Any, registry: dict[str, Any]) -> dict[str, Any]:
+def _validate_mechanism_recursivity_contract(contract: Any, registry: dict[str, Any], mechanism_refs: Any) -> dict[str, Any]:
     """Require recursive, reciprocal audit coverage for every registered mechanism."""
     findings: list[dict[str, str]] = []
     path = "generation_contract.mechanism_recursivity"
@@ -165,6 +165,13 @@ def _validate_mechanism_recursivity_contract(contract: Any, registry: dict[str, 
     if not isinstance(refs, list) or len(refs) != len(set(refs)) or set(refs) != expected_ids:
         findings.append(_finding("MECHANISM_AUDIT_COVERAGE_INCOMPLETE", f"{path}.audited_mechanism_refs", "Every registered mechanism, including audit mechanisms, must be covered exactly once."))
         refs = refs if isinstance(refs, list) else []
+    if not isinstance(mechanism_refs, dict):
+        mechanism_refs = {}
+    for category, key in (("preventive", "preventive_mechanism_refs"), ("generative", "generative_mechanism_refs")):
+        declared = contract.get(key)
+        expected = mechanism_refs.get(category)
+        if not isinstance(declared, list) or not isinstance(expected, list) or declared != expected or any(value not in expected_ids for value in declared):
+            findings.append(_finding("MECHANISM_AUDIT_CATEGORY_REFS_INVALID", f"{path}.{key}", f"{category} audit references must match the registered generation-contract category."))
     if contract.get("proposal_status") != "PROPOSED_NOT_CANONIZED":
         findings.append(_finding("MECHANISM_RULE_PREMATURELY_CANONIZED", f"{path}.proposal_status", "The derived rule must remain a non-canonized proposal."))
     if contract.get("audit_scope") != "ALL_REGISTERED_MECHANISMS" or contract.get("self_audit_required") is not True or contract.get("cross_audit_required") is not True or contract.get("no_mechanism_exempt_from_audit") is not True:
@@ -315,7 +322,7 @@ def _validate_generation_contract(contract: Any, registry: dict[str, Any], recor
             if not isinstance(values, list) or not values or any(value not in valid_mechanisms for value in values):
                 findings.append(_finding("GENERATION_MECHANISM_REF_INVALID", f"generation_contract.mechanism_refs.{key}", "Each mechanism category must resolve to registered mechanisms."))
 
-    mechanism_audit = _validate_mechanism_recursivity_contract(contract.get("mechanism_recursivity"), registry)
+    mechanism_audit = _validate_mechanism_recursivity_contract(contract.get("mechanism_recursivity"), registry, contract.get("mechanism_refs"))
     findings.extend(mechanism_audit["findings"])
 
     drndo = contract.get("drndo")
@@ -568,7 +575,7 @@ def validate_domain_registry(registry: dict[str, Any], model: dict[str, Any] | N
         causal_result = _validate_causal_reciprocity_contract(generation_contract.get("causal_reciprocity"))
         findings.extend(causal_result["findings"])
     else:
-        generation_result = {"valid": True, "stage_count": 0, "findings": []}
+        generation_result = {"valid": True, "stage_count": 0, "continuous_welcome_stage_count": 0, "knowledge_transition_count": 0, "mechanism_audit_count": 0, "findings": []}
         causal_result = {"valid": True, "cycle_count": 0, "findings": []}
 
     return {
@@ -581,6 +588,9 @@ def validate_domain_registry(registry: dict[str, Any], model: dict[str, Any] | N
             "mechanisms": len(mechanism_ids),
             "layer_relations": len(layer_relation_ids),
             "generation_stages": generation_result["stage_count"],
+            "continuous_welcome_stages": generation_result.get("continuous_welcome_stage_count", 0),
+            "knowledge_state_transitions": generation_result.get("knowledge_transition_count", 0),
+            "audited_mechanisms": generation_result.get("mechanism_audit_count", 0),
             "causal_cycles": causal_result["cycle_count"],
         },
         "findings": findings,

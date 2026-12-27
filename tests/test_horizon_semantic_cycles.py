@@ -444,6 +444,26 @@ class SemanticCycleTests(unittest.TestCase):
         self.assertEqual(result["cycle_record"]["canonical_preflight_state"], "BLOCKED")
         self.assertFalse(result["cycle_record"]["cycle_executed"])
 
+    def test_blocked_canonical_preflight_preserves_each_unrecovered_check(self):
+        queue, cycle_input = self.valid_item()
+        preflight = cycle_input["canonical_preflight"]
+        preflight["status"] = "BLOCKED"
+        unresolved = [
+            check_id for check_id in horizon_module.CANONICAL_PREFLIGHT_CHECKS
+            if check_id != "TWENTY_SEVEN_POSITION_MAPPING"
+        ]
+        for check_id in unresolved:
+            preflight["checks"][check_id]["status"] = "BLOCKED"
+            preflight["checks"][check_id]["definition_refs"] = {"unrecovered": check_id}
+
+        result = apply_horizon_cycle(queue, cycle_input, self.evidence)
+        findings = result["cycle_record"]["canonical_preflight_findings"]
+        self.assertEqual(len(findings), len(unresolved) + 1)
+        self.assertIn("CANONICAL_PREFLIGHT_BLOCKED", findings)
+        for check_id in unresolved:
+            self.assertIn(f"CANONICAL_DEFINITION_UNRECOVERED:{check_id}", findings)
+        self.assertFalse(result["cycle_record"]["cycle_executed"])
+
     def test_production_default_blocks_untrusted_canonical_claims(self):
         queue, cycle_input = self.valid_item()
         with patch.dict(horizon_module.TRUSTED_CANONICAL_DEFINITION_SHAS, {}, clear=True):

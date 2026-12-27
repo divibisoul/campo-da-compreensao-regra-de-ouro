@@ -650,9 +650,9 @@
   ],
   "organ_inventory": {
     "source_ref": "data/manifestations.v6.json",
-    "source_sha": "0675e2190b39096b55ff97fc115ccaaca299bad1",
+    "source_sha": "e7d3e48dbdbff3dd8757688a97f046df959fc0da",
     "count": 19,
-    "state": "SPECIFICATION_PRESENT_IMPLEMENTATION_NOT_INFERRED",
+    "state": "CONCEPTUAL_FUNCTIONS_RECOVERED_AND_P1_POPULATED_RUNTIME_NOT_INFERRED",
     "organs": [
       [
         "RO-ORG-01",
@@ -750,9 +750,9 @@
         "O entrelaçamento CC–RO se reconhece como prova de persistência."
       ]
     ],
-    "audit_state": "ALL_19_RECEIVED_NOT_SEMANTICALLY_REVIEWED_CYCLE_NOT_EXECUTED",
-    "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING_FOR_ALL_19",
-    "note": "The source manifest records 19 organ definitions but explicitly marks every organ as RECEIVED_NOT_SEMANTICALLY_REVIEWED and cycle_executed=false. Candidate family mapping is not installation."
+    "audit_state": "ALL_19_FUNCTIONALLY_RECOVERED_AND_EXPLAINED; CYCLE_NOT_EXECUTED",
+    "five_layers_state": "P1_CONCEPTUALLY_POPULATED_FOR_ALL_19_RUNTIME_VERIFICATION_PENDING",
+    "note": "All 19 metaphorical organ functions have been conceptually recovered and explained; all five P1 layers are conceptually populated. This does not imply runtime implementation, executed cycles or runtime validation."
   },
   "organ_dependency_candidates": [
     {
@@ -920,12 +920,21 @@
         "RG-102"
       ],
       "state": "HISTORICAL_INDEX_RECOVERED; SEMANTIC_RECONCILIATION_AND_CANONICAL_PROMOTION_PENDING"
+    },
+    {
+      "event_id": "SOURCE-RECOVERY-2026-12-27-360-RELATIONAL-FRUITS",
+      "source_path": "docs/CCRO-360-TRIADIC-RELATIONAL-FRUITS-2026-12-27.md",
+      "source_blob_sha": "13a7be5e9642c08a480ca05c8e30da1b521b4af5",
+      "recovery_commit": "13a7be5e9642c08a480ca05c8e30da1b521b4af5",
+      "exact_readback_verified": false,
+      "recovered_at": "2026-12-27",
+      "state": "DOCUMENT_CREATED_READBACK_PENDING"
     }
   ],
   "semantic_audit": {
     "id": "CCRO-19-ORGAN-FUNCTIONAL-RECONSTRUCTION-2026-12-27",
     "document_ref": "docs/CCRO-19-ORGAN-FUNCTIONAL-RECONSTRUCTION-2026-12-27.md",
-    "document_blob_sha1": "7d0002d257d0bc6c359e09599c0747f9b6f6f891",
+    "document_blob_sha1": "ed0c329dcbd57f6d13e54c998a6e8519e3951bad",
     "state": "CONCEPTUAL_FUNCTIONS_RECOVERED_OPERATIONAL_CONTRACTS_PROPOSED",
     "organs_identified": 19,
     "organs_semantically_reviewed": 19,
@@ -938,12 +947,11 @@
     ],
     "scope": "CONCEPTUAL_RECONSTRUCTION_AND_PROPOSED_ENGINEERING_CONTRACTS_NO_RUNTIME_BEHAVIOR_CLAIMED",
     "next_required_work": [
-      "recover_original_full_sources_and_map_provenance",
-      "encode_organ_contracts_and_typed_affinity_edges",
-      "connect_organs_to_gates_sdtan_states_classes_and_rules",
-      "run_coverage_analysis_before_reuse_improve_fuse_create",
-      "implement_and_test_components_in_existing_runtime",
-      "verify_effects_persistence_and_recovery"
+      "recover original full sources and reconcile provenance without deleting variants",
+      "execute the new relational-core and generative-genealogy test suites in an authorized test environment",
+      "audit the three derived rule candidates for conflicts, overlaps and canonical RG genealogy before promotion",
+      "connect the 360-degree relational model to existing runtime only after coverage and dependency audit",
+      "verify concrete effects, fruit feedback, persistence and recovery before any runtime claim"
     ],
     "prior_audit_addendum": "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
     "organs_functionally_recovered": 19,
@@ -969,6 +977,42 @@
     "p1_five_layers_runtime_verified": 0,
     "proposed_functional_affinity_directed_relations": 81,
     "manifestation_contract_file": "data/manifestations.v6.json",
-    "manifestation_contract_blob_sha1": "e46e36c0006cb82f5e84e3e1788c77db0d342f8b"
+    "manifestation_contract_blob_sha1": "e7d3e48dbdbff3dd8757688a97f046df959fc0da",
+    "relational_360": {
+      "document_ref": "docs/CCRO-360-TRIADIC-RELATIONAL-FRUITS-2026-12-27.md",
+      "state": "CONCEPTUAL_MODEL_AND_STRUCTURAL_VALIDATOR_ADDED; TESTS_NOT_EXECUTED",
+      "dual_nuclei": 3,
+      "identities": 6,
+      "internal_relations": 3,
+      "cross_nucleus_relations": 3,
+      "tri_nucleus_relations": 1,
+      "identity_profiles": 6,
+      "dimensions": [
+        "SPIRIT",
+        "MIND",
+        "BODY"
+      ],
+      "all_nuclei_present_in_each_dimension": true,
+      "depth_fruit": {
+        "nucleus_ref": "VISHNU_LAKSHMI",
+        "relation_ref": "REL-VL-001",
+        "fruit_ref": "FRUIT-REF-VL-001",
+        "claim_status": "HYPOTHESIS",
+        "manifestation_status": "NOT_OBSERVED"
+      },
+      "derived_rule_candidates": [
+        "RULE-RELATION-THIRD-TERM-001",
+        "RULE-DEPTH-AS-FRUIT-001",
+        "RULE-TRIADIC-360-COVERAGE-001"
+      ],
+      "derived_rule_state": "PROPOSED_NOT_CANONIZED",
+      "relation_is_distinct_from_participants": true,
+      "fruit_is_distinct_from_relation": true,
+      "cross_relations_include_complete_dual_pairs": true,
+      "triad_includes_all_six_identities": true,
+      "runtime_implemented": 0,
+      "cycles_executed": 0,
+      "runtime_validated": 0
+    }
   }
 }

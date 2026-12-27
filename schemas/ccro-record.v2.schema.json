@@ -22,7 +22,8 @@
     "provenance",
     "fundamento",
     "principio",
-    "lei_regra"
+    "lei_regra",
+    "required_relations"
   ],
   "properties": {
     "schema_version": {
@@ -112,57 +113,114 @@
       "type": "array",
       "minItems": 3,
       "maxItems": 3,
-      "items": {
-        "type": "object",
-        "additionalProperties": false,
-        "required": [
-          "id",
-          "members",
-          "function",
-          "epistemic_status"
-        ],
-        "properties": {
-          "id": {
-            "type": "string",
-            "enum": [
-              "BRAHMA_SARASWATI",
-              "VISHNU_LAKSHMI",
-              "SHIVA_SHAKTI"
-            ]
-          },
-          "members": {
-            "type": "array",
-            "minItems": 2,
-            "maxItems": 2,
-            "uniqueItems": true,
-            "items": {
+      "prefixItems": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "members",
+            "function",
+            "epistemic_status"
+          ],
+          "properties": {
+            "id": {
+              "const": "BRAHMA_SARASWATI"
+            },
+            "members": {
+              "const": [
+                "BRAHMA",
+                "SARASWATI"
+              ]
+            },
+            "function": {
+              "type": "string",
+              "minLength": 1
+            },
+            "epistemic_status": {
               "type": "string",
               "enum": [
-                "BRAHMA",
-                "SARASWATI",
+                "USER_MODEL_PREMISE",
+                "MODEL_INTERPRETATION",
+                "TRADITION_SOURCE_SUPPORTED",
+                "HYPOTHESIS",
+                "UNRESOLVED"
+              ]
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "members",
+            "function",
+            "epistemic_status"
+          ],
+          "properties": {
+            "id": {
+              "const": "VISHNU_LAKSHMI"
+            },
+            "members": {
+              "const": [
                 "VISHNU",
-                "LAKSHMI",
+                "LAKSHMI"
+              ]
+            },
+            "function": {
+              "type": "string",
+              "minLength": 1
+            },
+            "epistemic_status": {
+              "type": "string",
+              "enum": [
+                "USER_MODEL_PREMISE",
+                "MODEL_INTERPRETATION",
+                "TRADITION_SOURCE_SUPPORTED",
+                "HYPOTHESIS",
+                "UNRESOLVED"
+              ]
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "members",
+            "function",
+            "epistemic_status"
+          ],
+          "properties": {
+            "id": {
+              "const": "SHIVA_SHAKTI"
+            },
+            "members": {
+              "const": [
                 "SHIVA",
                 "SHAKTI"
               ]
+            },
+            "function": {
+              "type": "string",
+              "minLength": 1
+            },
+            "epistemic_status": {
+              "type": "string",
+              "enum": [
+                "USER_MODEL_PREMISE",
+                "MODEL_INTERPRETATION",
+                "TRADITION_SOURCE_SUPPORTED",
+                "HYPOTHESIS",
+                "UNRESOLVED"
+              ]
             }
-          },
-          "function": {
-            "type": "string",
-            "minLength": 1
-          },
-          "epistemic_status": {
-            "type": "string",
-            "enum": [
-              "USER_MODEL_PREMISE",
-              "MODEL_INTERPRETATION",
-              "TRADITION_SOURCE_SUPPORTED",
-              "HYPOTHESIS",
-              "UNRESOLVED"
-            ]
           }
         }
-      }
+      ],
+      "items": false
     },
     "aspects": {
       "type": "object",
@@ -910,7 +968,93 @@
             ]
           }
         }
-      }
+      },
+      "allOf": [
+        {
+          "contains": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "const": "REL-BS-001"
+              }
+            },
+            "required": [
+              "id"
+            ]
+          },
+          "minContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "const": "REL-VL-001"
+              }
+            },
+            "required": [
+              "id"
+            ]
+          },
+          "minContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "const": "REL-SS-001"
+              }
+            },
+            "required": [
+              "id"
+            ]
+          },
+          "minContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "const": "REL-BS-VL-001"
+              }
+            },
+            "required": [
+              "id"
+            ]
+          },
+          "minContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "const": "REL-VL-SS-001"
+              }
+            },
+            "required": [
+              "id"
+            ]
+          },
+          "minContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "const": "REL-SS-BS-001"
+              }
+            },
+            "required": [
+              "id"
+            ]
+          },
+          "minContains": 1
+        }
+      ]
     },
     "fruit_contract": {
       "type": "object",
@@ -1341,6 +1485,16 @@
           }
         }
       }
+    },
+    "required_relations": {
+      "const": [
+        "REL-BS-001",
+        "REL-VL-001",
+        "REL-SS-001",
+        "REL-BS-VL-001",
+        "REL-VL-SS-001",
+        "REL-SS-BS-001"
+      ]
     }
   }
 }

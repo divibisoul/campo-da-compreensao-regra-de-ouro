@@ -91,3 +91,36 @@ Esse reconhecimento é relacional e operacional. Não afirma que uma interação
 - Auditar também os efeitos produzidos pela resposta do próprio agente.
 - Preservar a agência dos demais participantes; feedback informa condições, não autoriza controle unilateral.
 - Manter investigação aberta por checkpoints versionados, sem laços infinitos nem descarte de contexto anterior.
+
+
+## 11. Recursividade dos mecanismos e auditoria dos estados
+
+A proposta `CCRO-MECHANISM-RECURSIVITY-001` permanece **PROPOSTA NÃO CANONIZADA**. Ela acrescenta auditoria aos mecanismos existentes, sem criar uma categoria de mecanismo imune à própria Regra de Ouro.
+
+### Acolhimento contínuo
+
+O acolhimento permanece ativo nos sete estágios da genealogia. A investigação reabre diante de novas relações, evidências, efeitos, contradições ou limites. A entrada de um elemento não encerra sua investigação e o acúmulo sem investigação é explicitamente vedado.
+
+### Progressão epistemológica
+
+O contrato distingue os estados:
+
+`IDENTIFIED → INVESTIGATED → ASSIMILATED → PROJECTED → APPLIED → TESTED → VALIDATED`
+
+Cada transição exige evidências próprias. A passagem só pode avançar um estado por vez. A validação permanece limitada ao escopo e às evidências declaradas; não representa verdade universal nem eficácia fora do escopo testado.
+
+A reabertura de um estado anterior é permitida quando há nova evidência ou contradição, desde que exista motivo e proveniência. O histórico deve ser append-only. As funções puras `validate_knowledge_state_transition` e `validate_knowledge_state_reopening` verificam essas condições; não persistem eventos por conta própria.
+
+### Auditoria recursiva e recíproca dos mecanismos
+
+Todos os mecanismos registrados devem entrar no escopo da auditoria, inclusive mecanismos de auditoria. A auditoria considera identidade, origem, propósito, entradas, pré-condições, operação, saídas, efeitos observados e não intencionais, modos de falha, proveniência, testes e rollback.
+
+- **Preventivos:** examinar excesso de restrição, falsos positivos e supressão de possibilidades legítimas.
+- **Generativos:** examinar mudança sem sustentação, instabilidade, deriva semântica e mutação sem limites.
+- **Reciprocidade:** cada classe examina seus próprios efeitos e os efeitos da outra classe.
+- **Pausa e retomada:** efeitos nocivos ou não sustentados pausam o mecanismo afetado. A retomada exige análise da causa, condições revisadas, testes de regressão, revisão de evidências e proveniência.
+- **Frutos:** podem reabrir a auditoria do mecanismo e dos fundamentos, princípios, regras e frutos relacionados.
+
+### Limites de implementação
+
+O contrato JSON, os validadores estáticos e as interfaces puras foram adicionados à branch de trabalho. Os testes foram escritos, mas sua execução ainda não foi confirmada. Não existe, por esta alteração, ledger persistente de transições, telemetria de efeitos, auto-modificação em runtime ou implantação distribuída. Portanto, a regra permanece proposta e a capacidade operacional em runtime permanece **PROJETADA / NÃO DEMONSTRADA**.

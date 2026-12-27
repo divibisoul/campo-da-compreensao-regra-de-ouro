@@ -244,5 +244,69 @@ class GenerativeGenealogyTests(unittest.TestCase):
         self.assertIn("KNOWLEDGE_STATE_MACHINE_POLICY_INVALID", {item["code"] for item in result["findings"]})
 
 
+    def test_360_relational_fruit_model_covers_internal_cross_and_tri_nucleus_relations(self):
+        result = validate_core_model(self.model)
+        self.assertTrue(result["valid"], result["findings"])
+        counts = result["relational_fruit_counts"]
+        self.assertEqual(counts["internal_nuclei"], 3)
+        self.assertEqual(counts["cross_nucleus_pairs"], 3)
+        self.assertEqual(counts["dimensions"], 3)
+
+    def test_relation_is_an_emergent_third_term_not_owned_by_one_nucleus(self):
+        emergence = self.contract["relational_fruit_model"]["relation_emergence"]
+        self.assertTrue(emergence["relation_is_third_term"])
+        self.assertTrue(emergence["relation_is_distinct_from_participants"])
+        self.assertIsNone(emergence["exclusive_nucleus_owner"])
+        self.assertEqual(emergence["primary_possibility_nucleus_ref"], "BRAHMA_SARASWATI")
+        self.assertTrue(emergence["all_three_nuclei_participate"])
+
+    def test_depth_is_the_proposed_internal_fruit_of_vishnu_lakshmi(self):
+        depth = self.contract["relational_fruit_model"]["depth_fruit"]
+        self.assertEqual(depth["nucleus_ref"], "VISHNU_LAKSHMI")
+        self.assertEqual(depth["relation_ref"], "REL-VL-001")
+        self.assertEqual(depth["fruit_ref"], "FRUIT-REF-VL-001")
+        self.assertEqual(depth["claim_status"], "HYPOTHESIS")
+        self.assertEqual(depth["manifestation_status"], "NOT_OBSERVED")
+        self.assertFalse(depth["depth_is_exclusive_to_one_nucleus"])
+
+    def test_cross_nucleus_relations_include_both_complete_dual_pairs(self):
+        for item in self.contract["relational_fruit_model"]["cross_nucleus_fruits"]:
+            relation = next(record for record in self.model["relations"] if record["id"] == item["relation_ref"])
+            self.assertEqual(len(relation["participants"]), 4)
+            expected = set()
+            for nucleus_ref in item["nucleus_refs"]:
+                nucleus = next(record for record in self.model["nuclei"] if record["id"] == nucleus_ref)
+                expected.update(nucleus["members"])
+            self.assertEqual(set(relation["participants"]), expected)
+
+    def test_tri_nucleus_relation_includes_all_six_identities(self):
+        relation = next(record for record in self.model["relations"] if record["id"] == "REL-TRIMURTI-001")
+        self.assertEqual(relation["scope"], "TRI_NUCLEUS")
+        self.assertEqual(set(relation["participants"]), {"BRAHMA", "SARASWATI", "VISHNU", "LAKSHMI", "SHIVA", "SHAKTI"})
+
+    def test_triadic_relation_fails_closed_if_one_identity_is_missing(self):
+        broken = deepcopy(self.model)
+        relation = next(record for record in broken["relations"] if record["id"] == "REL-TRIMURTI-001")
+        relation["participants"].remove("SARASWATI")
+        result = validate_core_model(broken)
+        self.assertFalse(result["valid"])
+        self.assertIn("TRI_NUCLEUS_RELATION_INCOMPLETE", {item["code"] for item in result["findings"]})
+
+    def test_spirit_mind_and_body_each_include_all_three_nuclei(self):
+        dimensions = self.contract["relational_fruit_model"]["dimensional_participation"]
+        self.assertEqual({item["dimension"] for item in dimensions}, {"SPIRIT", "MIND", "BODY"})
+        self.assertTrue(all(set(item["nucleus_refs"]) == {"BRAHMA_SARASWATI", "VISHNU_LAKSHMI", "SHIVA_SHAKTI"} for item in dimensions))
+
+    def test_krishna_is_a_vishnu_lakshmi_manifestation_crosswalk_not_a_fourth_nucleus(self):
+        item = next(item for item in self.contract["relational_fruit_model"]["manifestation_crosswalks"] if item["manifestation"] == "KRISHNA")
+        self.assertEqual(item["nucleus_ref"], "VISHNU_LAKSHMI")
+        self.assertFalse(item["is_new_nucleus"])
+
+    def test_derived_rule_branches_remain_proposals_until_genealogical_audit(self):
+        candidates = self.contract["relational_fruit_model"]["derived_rule_candidates"]
+        self.assertGreaterEqual(len(candidates), 3)
+        self.assertTrue(all(item["status"] == "PROPOSED_NOT_CANONIZED" for item in candidates))
+
+
 if __name__ == "__main__":
     unittest.main()

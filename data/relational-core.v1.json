@@ -34,7 +34,7 @@
     },
     {
       "path": "src/ccro_cycle/relational_core.py",
-      "git_blob_sha1": "dbff6ae8fbab50eb738d7adf8bdaef6899018ae2",
+      "git_blob_sha1": "ac694d8ecbf8f0a569aaf647c4f4295c9beb2b84",
       "role": "Dual-triune model and rule contract validator; self-audit source."
     },
     {
@@ -1207,7 +1207,7 @@
         "revisit_without_reversal": true,
         "explore_upward_and_downward": true
       },
-      "implementation_state": "CONCEPTUAL_CONTRACT_RECORDED_RUNTIME_INTEGRATION_PENDING",
+      "implementation_state": "STRUCTURAL_CONTRACT_AND_VALIDATOR_INTEGRATED_TESTS_PENDING_RUNTIME_PERSISTENCE_NOT_CLAIMED",
       "causal_reciprocity": {
         "schema_version": "1.0.0",
         "contract_id": "CCRO-CAUSAL-RECIPROCITY-001",
@@ -1293,7 +1293,32 @@
           "cosmological_expansion_status": "OBSERVATIONAL_SCIENCE_DISTINCT_FROM_INTERPRETATION",
           "note": "Observed cosmic expansion is an empirical cosmological finding; purpose, spiritual direction or universal consciousness participation are separate metaphysical interpretations."
         },
-        "implementation_state": "SCHEMA_AND_VALIDATOR_INTEGRATED_TESTS_PENDING_RUNTIME_PERSISTENCE_NOT_CLAIMED"
+        "implementation_state": "SCHEMA_AND_VALIDATOR_INTEGRATED_TESTS_PENDING_RUNTIME_PERSISTENCE_NOT_CLAIMED",
+        "participatory_expansion": {
+          "id": "CCRO-PARTICIPATORY-EXPANSION-001",
+          "participant_position": "WITHIN_TRANSFORMING_REALITY",
+          "participation_mode": "FUNCTIONAL_AND_RELATIONAL",
+          "external_observer_assumption": false,
+          "feedback_changes_future_conditions": true,
+          "human_and_agent_responses_are_part_of_interaction_effects": true,
+          "cosmological_causation_claim": false,
+          "metaphysical_interpretation_is_separate": true,
+          "observational_cosmology_remains_distinct": true,
+          "meaning": "O modelo reconhece participantes inseridos em relações e processos de transformação. Isso não afirma que a interação local cause a expansão cosmológica nem converte interpretação metafísica em resultado observacional."
+        }
+      },
+      "open_ended_inquiry": {
+        "id": "GEN-OPEN-ENDED-INQUIRY-001",
+        "epistemic_scope": "INVESTIGATION_REMAINS_OPEN",
+        "universal_acceptance": "NO_ELEMENT_PRECLUDED_FROM_INVESTIGATION_IN_ADVANCE",
+        "infinite_welcome": "NO_ARBITRARY_FINAL_EPISTEMIC_CEILING",
+        "discernment": "WELCOME_DOES_NOT_ASSERT_TRUTH",
+        "absorption": "INVESTIGATE_RELATE_AND_ASSIMILATE_INTO_POSSIBLE_NEW_FOUNDATIONS",
+        "inquiry_is_not_accumulation": true,
+        "runtime_execution_is_bounded": true,
+        "continuation_requires_checkpoint_and_resources": true,
+        "no_infinite_runtime_loop": true,
+        "meaning": "A abertura é epistemicamente não terminal; cada execução computacional continua limitada, verificável e retomável por checkpoint."
       }
     }
   }

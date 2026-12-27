@@ -34,7 +34,7 @@
     },
     {
       "path": "src/ccro_cycle/relational_core.py",
-      "git_blob_sha1": "95e155ce4bbfb87df75f3aa908b1c2f5b7594344",
+      "git_blob_sha1": "9660bddf231fccee8be67263dc0d150374023ec4",
       "role": "Dual-triune model and rule contract validator; self-audit source."
     },
     {

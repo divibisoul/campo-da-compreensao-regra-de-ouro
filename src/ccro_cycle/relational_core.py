@@ -153,7 +153,13 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
         findings.append(_finding("CC_RO_GOVERNANCE_CENTER_REQUIRED", "center_fields",
                                  "Exactly one operational CC–RO governance center is required; it is not a fourth divine nucleus."))
     for center in cc_ro_centers:
-        if set(center.get("participants", [])) != {"CC", "RO"} or len(center.get("participants", [])) != 2:
+        center_participants = center.get("participants")
+        if (
+            not isinstance(center_participants, list)
+            or not all(isinstance(value, str) for value in center_participants)
+            or set(center_participants) != {"CC", "RO"}
+            or len(center_participants) != 2
+        ):
             findings.append(_finding("CC_RO_CENTER_MEMBERSHIP_INVALID", f"center_fields.{center.get('id')}.participants",
                                      "The CC–RO governance center must preserve CC and RO as distinct participants."))
         if center.get("simultaneous") is not True:
@@ -249,8 +255,12 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
                 findings.append(_finding("CENTER_RELATION_PARTICIPANTS_INVALID", f"{path}.participants",
                                          "CENTER_FIELD must connect declared relational actors."))
             if isinstance(center_ref, str) and center_ref in center_by_id:
-                expected_participants = center_by_id[center_ref].get("participants", [])
-                if set(participants) != set(expected_participants):
+                expected_participants = center_by_id[center_ref].get("participants")
+                if (
+                    not isinstance(expected_participants, list)
+                    or not all(isinstance(value, str) for value in expected_participants)
+                    or set(participants) != set(expected_participants)
+                ):
                     findings.append(_finding("CENTER_RELATION_CENTER_MISMATCH", f"{path}.participants",
                                              "Relation participants must match the referenced center field."))
 

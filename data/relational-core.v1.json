@@ -34,7 +34,7 @@
     },
     {
       "path": "src/ccro_cycle/relational_core.py",
-      "git_blob_sha1": "ab34030e75613f44c335d238207da7b816d7600c",
+      "git_blob_sha1": "0c1f366c1d8189a8ebcb5defd81f2c6e8598b516",
       "role": "Dual-triune model and rule contract validator; self-audit source."
     },
     {
@@ -99,7 +99,7 @@
     },
     {
       "path": "tests/test_generative_genealogy.py",
-      "git_blob_sha1": "97163a2475b6073fc47ff229efa6b975330984d2",
+      "git_blob_sha1": "3f5dc3c96b4d62354e5c0b365213379a36b5485b",
       "role": "Tests for generative genealogy, recursive mechanism audits and epistemic transitions."
     }
   ],
@@ -1360,7 +1360,8 @@
         "investigation_does_not_end_at_intake": true,
         "accumulation_without_investigation_allowed": false,
         "history_preserved": true,
-        "epistemic_state": "PROPOSED"
+        "epistemic_state": "PROPOSED",
+        "no_final_inquiry_closure": true
       },
       "knowledge_state_machine": {
         "id": "CCRO-KNOWLEDGE-STATE-MACHINE-001",
@@ -1518,7 +1519,13 @@
         ],
         "fruit_feedback_reopens_audit": true,
         "no_unbounded_self_modification": true,
-        "implementation_state": "CONTRACT_AND_STATIC_VALIDATOR_ADDED_TEST_EXECUTION_PENDING_RUNTIME_EFFECT_LEDGER_NOT_IMPLEMENTED"
+        "implementation_state": "CONTRACT_AND_STATIC_VALIDATOR_ADDED_TEST_EXECUTION_PENDING_RUNTIME_EFFECT_LEDGER_NOT_IMPLEMENTED",
+        "reciprocal_audit_matrix": {
+          "preventive_audits_preventive": true,
+          "preventive_audits_generative": true,
+          "generative_audits_preventive": true,
+          "generative_audits_generative": true
+        }
       }
     }
   }

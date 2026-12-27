@@ -257,3 +257,73 @@ The Trimurti lifecycle and dual mechanism now operate recursively through this s
 RECEIVE WITHOUT ERASURE → PRESERVE BOTH POLES AND PROVENANCE → INVESTIGATE RELATIONS AND EFFECTS → DISCERN AND CONTAIN RISK → GENERATE ALTERNATIVES → TEST → EVOLVE UNDER GOVERNANCE → VERIFY → INHERIT AND FEED BACK.
 
 This cycle is subordinate to no single nucleus. N01–N07 and SARA may implement distinct parts according to audited ownership, while shared contracts preserve the same semantics across the federation.
+
+## 14. Dual–triune immune memory and recurrence-prevention ledger
+
+### Foundational requirement
+
+A self-immune system must not merely detect, block, or repair a failure. It must preserve a durable, queryable record of what happened, what weakness allowed it, what protective response was created, and how future recurrence will be detected across dimensions and scales.
+
+The record is simultaneously **dual and triune**:
+
+- **Dual:** every incident is linked to its countermeasure. The incident/failure pattern and the protective response remain distinct identities, connected by an explicit relation. Neither side may be stored without the other once a response is proposed. The record also preserves the possibility that a countermeasure can itself fail or cause harm.
+- **Triune:** the record lives through three inseparable lifecycle dimensions:
+  1. **Beginning — Brahmā–Sarasvatī:** recognize, create and articulate the incident record; preserve evidence, context, identity, scope and the first hypothesis.
+  2. **Middle — Viṣṇu–Lakṣmī:** sustain protection; contain the exposure, deploy safeguards, monitor their operation and preserve continuity.
+  3. **End / transformation — Śiva–Śakti:** transform the failure into durable learning; validate the correction, add regression coverage, revise invariants and feed the learning into future cycles.
+- **Duality inside each dimension:** each lifecycle dimension records both the phenomenon and the corresponding response, including their relation and observed effects. The three dimensions are not three disconnected databases or sequential tickets; they are one linked record with a lifecycle.
+
+### Required record structure
+
+Each immune-memory entry MUST include, where applicable:
+
+1. Stable incident identifier and append-only revision identifier.
+2. Time, source, originating nucleus/agent/tool, software and contract versions.
+3. Scope and scale: function, module, nucleus, federation, user-facing workflow, data domain or infrastructure.
+4. Failure/weakness identity: observed behavior, reproducible signature, triggering conditions, affected invariants and evidence references.
+5. Epistemic status: observed fact, inference, hypothesis, unknown, or disproven hypothesis.
+6. Impact and exposure: affected assets, dependencies, users, severity, duration and propagation path.
+7. Root-cause analysis with confidence and alternative explanations; never mark a hypothesis as proven merely because a patch appears to work.
+8. Countermeasure identity: containment, mitigation, correction, prevention and recovery actions, with owners and permissions.
+9. Explicit relation between failure and countermeasure: which weakness each control addresses, what it does not address, and residual risk.
+10. Verification evidence: reproduction test, regression test, property/contract test, security test, runtime observation and exact version/environment where each was performed.
+11. Recurrence detector: signature or invariant, matching scope, thresholds, false-positive handling and escalation route.
+12. Inheritance links to affected nuclei and related incidents, including generalized patterns that may apply at other scales.
+13. Countermeasure health: last validation, drift, expiry/revalidation trigger, rollback procedure and known ways the defense itself can fail.
+14. Learning state: OPEN, CONTAINED, ROOT_CAUSE_HYPOTHESIS, CORRECTED, VERIFIED, INHERITED, REOPENED, or RETIRED_WITH_SUCCESSOR. Status changes append revisions; they never erase history.
+
+### Operational protocol
+
+On detection:
+1. Capture the event and evidence before mutable state is changed, where safe and lawful.
+2. Assign or correlate an incident identifier; search prior immune-memory records for exact and generalized recurrence patterns.
+3. If a known pattern matches, apply only its currently validated, scope-appropriate control; otherwise contain proportionately and open investigation.
+4. Link the incident to the control, its owner, affected invariants and residual risks.
+5. Investigate root cause and alternatives; distinguish symptom suppression from causal correction.
+6. Create or update prevention controls and regression tests.
+7. Verify the control and test the control itself against false positives, bypasses and self-inflicted damage.
+8. Propagate the learning to relevant nuclei through versioned inheritance links; do not blindly copy a local fix into unrelated components.
+9. Monitor for recurrence and reopen the record if the failure returns or the control drifts.
+10. Preserve the full history, including failed mitigations, rollbacks and superseded defenses.
+
+### Cross-scale recurrence prevention
+
+The system MUST support matching at multiple levels:
+- exact recurrence: same signature and trigger;
+- variant recurrence: same underlying cause with a changed surface signature;
+- analogous recurrence: same failure mechanism in another module, nucleus, data domain or operational scale.
+
+Generalization must be evidence-based. Similarity alone may suggest investigation but must not automatically trigger a disruptive control. Controls must be scoped, tested and approved proportionately to impact. A local failure should produce a candidate systemic lesson, not an unsupported global rule.
+
+### Non-negotiable invariants
+
+- No known incident is silently discarded or overwritten.
+- No mitigation is labelled a verified prevention without a passing regression or equivalent evidence.
+- No control is trusted indefinitely: controls themselves require monitoring and revalidation.
+- No failure record is considered complete without a linked response, residual-risk statement and recurrence strategy, unless the response is explicitly blocked or not yet known.
+- No system may promise that recurrence is impossible. It must demonstrate reduced susceptibility, detection, containment and recovery, and keep uncertainty visible.
+- A record can be universally received and investigated while the corresponding action remains blocked by the Regra de Ouro, safety, privacy, consent or law.
+
+### Initial implementation boundary
+
+The first implementation should be an append-only, versioned immune-memory contract and a local registry with deterministic identifiers/fingerprints, provenance links, recurrence queries and regression-test references. Federation, distributed storage, automated cross-nucleus propagation and autonomous remediation are later gates. Do not claim cross-scale immunity until these behaviors are tested across the actual connected nuclei.

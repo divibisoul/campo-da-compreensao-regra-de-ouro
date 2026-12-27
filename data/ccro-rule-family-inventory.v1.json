@@ -866,6 +866,60 @@
       "snapshot_kind": "METADATA_AND_COUNTS_ONLY",
       "record_level_rule_array_present": false,
       "state": "SOURCE_PATH_RECOVERED; RULE_RECORD_RECONCILIATION_STILL_BLOCKED"
+    },
+    {
+      "event_id": "SOURCE-RECOVERY-2026-12-27-RULE-INDEX-168",
+      "original_source_ref": "audit/rg159-170-soul-360-2026-12-22:data/rules.index.v1.json",
+      "recovered_path": "data/recovered/rules.index.v1.audit-168.json",
+      "source_blob_sha": "6321e6df8ff8c3797422237701d21c2ffe4630a4",
+      "recovery_commit": "b443467df600d183da62cdba3dda8a2d460887dd",
+      "exact_readback_verified": true,
+      "recovered_at": "2026-12-27",
+      "record_count": 168,
+      "current_branch_index_count": 149,
+      "additional_records": [
+        "RG-159",
+        "RG-160",
+        "RG-161",
+        "RG-162",
+        "RG-163",
+        "RG-164",
+        "RG-165",
+        "RG-166",
+        "RG-167",
+        "RG-168",
+        "RG-169",
+        "RG-170",
+        "RG-171",
+        "RG-172",
+        "RG-173",
+        "RG-174",
+        "RG-175",
+        "RG-176",
+        "RG-177"
+      ],
+      "current_branch_ids_are_subset": true,
+      "gaps": [
+        "RG-135",
+        "RG-136",
+        "RG-137",
+        "RG-138",
+        "RG-153",
+        "RG-154",
+        "RG-155",
+        "RG-156",
+        "RG-157",
+        "RG-158"
+      ],
+      "missing_canonical_formulations": [
+        "RG-31",
+        "RG-32",
+        "RG-99",
+        "RG-100",
+        "RG-101",
+        "RG-102"
+      ],
+      "state": "HISTORICAL_INDEX_RECOVERED; SEMANTIC_RECONCILIATION_AND_CANONICAL_PROMOTION_PENDING"
     }
   ]
 }

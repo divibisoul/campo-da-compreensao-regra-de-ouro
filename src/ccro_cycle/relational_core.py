@@ -72,7 +72,7 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
             continue
         nucleus_id = nucleus.get("id")
         members = nucleus.get("members")
-        if nucleus_id not in EXPECTED_NUCLEI:
+        if not isinstance(nucleus_id, str) or nucleus_id not in EXPECTED_NUCLEI:
             findings.append(_finding("UNKNOWN_NUCLEUS", f"{path}.id", "Unknown nucleus identifier."))
             continue
         if nucleus_id in seen_nuclei:
@@ -126,7 +126,7 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
 
         scope = relation.get("scope")
         participants = relation.get("participants")
-        if scope not in ALLOWED_RELATION_SCOPES:
+        if not isinstance(scope, str) or scope not in ALLOWED_RELATION_SCOPES:
             findings.append(_finding("RELATION_SCOPE_INVALID", f"{path}.scope", "Unsupported relation scope."))
         if not isinstance(participants, list) or len(participants) < 2:
             findings.append(_finding("RELATION_PARTICIPANTS_INVALID", f"{path}.participants",
@@ -135,9 +135,13 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
         if not relation.get("conditions"):
             findings.append(_finding("RELATION_CONDITIONS_MISSING", f"{path}.conditions",
                                      "Relation conditions must be specified."))
-        if not relation.get("fruit_ref"):
+        fruit_ref = relation.get("fruit_ref")
+        if not isinstance(fruit_ref, str) or not fruit_ref:
             findings.append(_finding("RELATIONAL_FRUIT_MISSING", f"{path}.fruit_ref",
                                      "The fruit is a separate result, not the rule or relation itself."))
+        elif fruit_ref == relation_id:
+            findings.append(_finding("FRUIT_RELATION_ID_COLLISION", f"{path}.fruit_ref",
+                                     "A fruit must have an identity distinct from its relation."))
 
         known = [p for p in participants if isinstance(p, str) and p in identity_to_nucleus]
         linked_identities.update(known)
@@ -206,17 +210,17 @@ def validate_rule_contract(contract: dict[str, Any]) -> dict[str, Any]:
         if value is None or value == "" or value == [] or value == {}:
             findings.append(_finding("RULE_FIELD_REQUIRED", key, f"Required field '{key}' is missing."))
 
-    if contract.get("kind") not in {"FOUNDATION", "PRINCIPLE", "LAW", "RULE", "SKILL", "MECHANISM"}:
+    if not isinstance(contract.get("kind"), str) or contract.get("kind") not in {"FOUNDATION", "PRINCIPLE", "LAW", "RULE", "SKILL", "MECHANISM"}:
         findings.append(_finding("RULE_KIND_INVALID", "kind", "Unsupported domain element kind."))
 
-    if contract.get("epistemic_state") not in {
+    if not isinstance(contract.get("epistemic_state"), str) or contract.get("epistemic_state") not in {
         "TRADITION_SOURCE_SUPPORTED", "MODEL_PREMISE", "MODEL_INTERPRETATION",
         "EMPIRICAL", "HYPOTHESIS", "UNMEASURABLE", "OPEN_CONFLICT",
     }:
         findings.append(_finding("EPISTEMIC_STATE_INVALID", "epistemic_state",
                                  "Epistemic state must be explicit."))
 
-    if contract.get("engineering_state") not in {
+    if not isinstance(contract.get("engineering_state"), str) or contract.get("engineering_state") not in {
         "DOCUMENTED", "SPECIFIED", "IMPLEMENTED", "TESTED", "INTEGRATED", "OPERATIONAL",
         "BLOCKED", "NOT_RUN",
     }:
@@ -224,9 +228,12 @@ def validate_rule_contract(contract: dict[str, Any]) -> dict[str, Any]:
                                  "Engineering state must be explicit and separate from epistemic state."))
 
     preconditions = contract.get("preconditions")
-    if isinstance(preconditions, list):
+    if not isinstance(preconditions, list):
+        findings.append(_finding("PREDICATES_NOT_LIST", "preconditions",
+                                 "Preconditions must be a list of declarative predicates."))
+    else:
         for index, condition in enumerate(preconditions):
-            if not isinstance(condition, dict) or condition.get("op") not in ALLOWED_OPERATORS:
+            if not isinstance(condition, dict) or not isinstance(condition.get("op"), str) or condition.get("op") not in ALLOWED_OPERATORS:
                 findings.append(_finding("PREDICATE_INVALID", f"preconditions[{index}]",
                                          "Predicate must use an explicitly supported operator."))
             elif not isinstance(condition.get("path"), str) or not condition["path"]:
@@ -297,7 +304,7 @@ def evaluate_rule(contract: dict[str, Any], context: dict[str, Any]) -> dict[str
         }
 
     effect = contract.get("effect")
-    if effect not in ALLOWED_EFFECTS:
+    if not isinstance(effect, str) or effect not in ALLOWED_EFFECTS:
         return {
             "rule_id": contract["id"],
             "decision": "REQUIRE_REVIEW",

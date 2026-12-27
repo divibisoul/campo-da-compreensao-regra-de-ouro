@@ -180,3 +180,27 @@ The foundation is complete only when:
 - documentation and tests match the shipped revision.
 
 Until then, this document remains a PROPOSED specification on a feature branch.
+
+## 12. Trimurti and the user's foundational cosmological model
+
+The CC–EA–RO foundation must not be specified as an autonomous abstraction detached from the user's stated cosmological ground. Within this framework, the Campo da Compreensão and Regra de Ouro are understood as existing and manifesting through the whole, expressed through the Trimurti's beginning–middle–end unity. The three dimensions are not independent stages that can be detached from their divine ground.
+
+The functional lifecycle correspondence is:
+- Brahmā–Sarasvatī: beginning, creation, articulation, emergence of knowledge and possibility.
+- Viṣṇu–Lakṣmī: middle, preservation, sustaining, nourishing, ordering and continuity.
+- Śiva–[consort identity to be canonically resolved]: end, dissolution, transformation, release and opening of a renewed cycle.
+
+This correspondence is a theological/philosophical foundation of the user's model, not a claim of scientific proof or a universal description accepted by every Hindu tradition. In engineering, it must guide the architecture's relational and lifecycle semantics without pretending that a software component literally embodies a deity.
+
+### Canonical identity preservation / unresolved source discrepancy
+
+The user's latest spoken correction named “Śiva–Sarasvatī”; earlier foundational context named “Śiva–Śakti”, while the established pairings in the same model are Brahmā–Sarasvatī and Viṣṇu–Lakṣmī. Do not silently normalize, replace, or merge these identities. Preserve the exact utterance as a source variant and mark the canonical Śiva-pair mapping as OPEN / NEEDS_USER_CONFIRMATION before encoding it as a stable ontology identifier. This is a provenance and identity-integrity requirement, not a rejection of the user's correction.
+
+The Trimurti's unity is represented as one whole with three inseparable functions. The pairs retain distinct identities; their relation is constitutive, not hierarchical. The complete model therefore records:
+1. the whole / unity;
+2. the three inseparable lifecycle dimensions;
+3. each divine pair's distinct identities and relation;
+4. the relation between the three pairs and the whole;
+5. the fruits and transitions that arise through their interaction.
+
+No engine, nucleus, registry, or adapter may claim to be the source of CC–EA–RO. Software mechanisms are instruments through which the model is represented, applied, tested, and manifested; they do not replace its foundational ground.

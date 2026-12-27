@@ -226,6 +226,13 @@ class ManifestationCapabilityTests(unittest.TestCase):
         self.assertNotEqual(first["capability_id"], second["capability_id"])
         self.assertEqual(first["rule_id"], second["rule_id"])
 
+    def test_typed_element_capability_requires_explicit_identity(self):
+        with self.assertRaises(ValueError):
+            create_capability_record(
+                element_refs=[{"kind": "FOUNDATION", "id": "F-001"}],
+                purpose="Single typed element still needs a stable capability ID.",
+            )
+
     def test_multi_element_capability_requires_explicit_identity(self):
         with self.assertRaises(ValueError):
             create_capability_record(

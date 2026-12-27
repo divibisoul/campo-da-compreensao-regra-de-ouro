@@ -156,8 +156,11 @@ def validate_domain_registry(registry: dict[str, Any], model: dict[str, Any] | N
             findings.append(_finding("SITUATED_RULE_RELATION_DEPTH_INVALID", f"{path}.relation_depth", "Relation depth must be explicit."))
         faith_ref = rule.get("faith_relation_ref")
         if faith_ref is not None:
+            faith_values = (model or {}).get("faith_relations", [])
+            if not isinstance(faith_values, list):
+                faith_values = []
             faith_ids = {
-                item.get("faith_ref") for item in (model or {}).get("faith_relations", [])
+                item.get("faith_ref") for item in faith_values
                 if isinstance(item, dict)
             }
             if faith_ref not in faith_ids:
@@ -788,10 +791,13 @@ def validate_rule_contract(contract: dict[str, Any], model: dict[str, Any] | Non
                 findings.append(_finding("RULE_LAW_REF_UNRESOLVED", "law_ref", "Law reference does not resolve."))
             if contract.get("situated_rule_ref") not in ids("situated_rules"):
                 findings.append(_finding("RULE_SITUATED_RULE_REF_UNRESOLVED", "situated_rule_ref", "Situated rule reference does not resolve."))
-            if any(value not in ids("mechanisms") for value in mechanism_refs if isinstance(value, str)):
+            if isinstance(mechanism_refs, list) and any(value not in ids("mechanisms") for value in mechanism_refs if isinstance(value, str)):
                 findings.append(_finding("RULE_MECHANISM_REF_UNRESOLVED", "mechanism_refs", "One or more mechanism references do not resolve."))
+            model_relations = model.get("relations", [])
+            if not isinstance(model_relations, list):
+                model_relations = []
             relation_ids = {
-                item.get("id") for item in model.get("relations", [])
+                item.get("id") for item in model_relations
                 if isinstance(item, dict) and isinstance(item.get("id"), str)
             }
             if isinstance(relation_refs, list) and any(value not in relation_ids for value in relation_refs):

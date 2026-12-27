@@ -119,7 +119,7 @@ def _validate_generation_contract(contract: Any, registry: dict[str, Any], recor
         if not isinstance(refs, list) or any(not isinstance(value, str) for value in refs):
             findings.append(_finding("GENEALOGY_STAGE_REFS_INVALID", f"{path}.record_refs", "Stage references must be a list of IDs."))
             refs = []
-        collection = collection_map.get(stage_id)
+        collection = collection_map.get(stage_id) if isinstance(stage_id, str) else None
         if collection:
             valid_ids = {item.get("id") for item in registry.get(collection, []) if isinstance(item, dict)}
             if not refs or any(value not in valid_ids for value in refs):
@@ -142,10 +142,11 @@ def _validate_generation_contract(contract: Any, registry: dict[str, Any], recor
             continue
         stage_id = item.get("stage_id")
         refs = item.get("nucleus_refs")
-        if stage_id not in expected_stages or stage_id in seen_participation:
+        if not isinstance(stage_id, str) or stage_id not in expected_stages or stage_id in seen_participation:
             findings.append(_finding("TRIAD_STAGE_ID_INVALID", f"{path}.stage_id", "Stage participation ID must be unique and known."))
-        seen_participation.add(stage_id)
-        if not isinstance(refs, list) or set(refs) != expected_nuclei or len(refs) != 3:
+        else:
+            seen_participation.add(stage_id)
+        if not isinstance(refs, list) or any(not isinstance(value, str) for value in refs) or set(refs) != expected_nuclei or len(refs) != 3:
             findings.append(_finding("TRIAD_NUCLEI_NOT_SIMULTANEOUS", f"{path}.nucleus_refs", "All three dual nuclei must remain present at every stage."))
         roles = item.get("roles")
         if not isinstance(roles, dict) or set(roles) != expected_nuclei or any(not isinstance(value, str) or not value.strip() for value in roles.values()):
@@ -176,7 +177,9 @@ def _validate_generation_contract(contract: Any, registry: dict[str, Any], recor
         findings.append(_finding("DRNDO_NOT_TRANSVERSAL", "generation_contract.drndo", "DRNDO must traverse every stage and preserve its measurement boundary."))
 
     fruit = contract.get("fruit_relations")
-    if not isinstance(fruit, dict) or fruit.get("fruit_is_relation") is not False or fruit.get("feedback_targets") != (registry.get("fruit_feedback") or {}).get("feeds_back_to"):
+    feedback_record = registry.get("fruit_feedback")
+    expected_feedback_targets = feedback_record.get("feeds_back_to") if isinstance(feedback_record, dict) else None
+    if not isinstance(fruit, dict) or fruit.get("fruit_is_relation") is not False or fruit.get("feedback_targets") != expected_feedback_targets:
         findings.append(_finding("FRUIT_RELATION_CONTRACT_INVALID", "generation_contract.fruit_relations", "Fruit must remain distinct from relation and preserve explicit feedback targets."))
     else:
         interactions = fruit.get("interactions")

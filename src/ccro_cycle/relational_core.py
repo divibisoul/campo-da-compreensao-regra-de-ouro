@@ -78,6 +78,122 @@ def _finding(code: str, path: str, detail: str) -> dict[str, str]:
 
 
 
+def _validate_generation_contract(contract: Any, registry: dict[str, Any], records: dict[str, dict[str, Any]], fruit_ref: Any) -> dict[str, Any]:
+    """Validate the generative genealogy, pause gate, triadic participation and transversal DRNDO."""
+    findings: list[dict[str, str]] = []
+    if not isinstance(contract, dict):
+        return {"valid": False, "stage_count": 0, "findings": [_finding("GENERATION_CONTRACT_REQUIRED", "domain_registry.generation_contract", "The generative genealogy contract must be an object.")]}
+
+    if contract.get("schema_version") != "1.0.0":
+        findings.append(_finding("GENERATION_SCHEMA_UNSUPPORTED", "generation_contract.schema_version", "Expected generation contract schema 1.0.0."))
+
+    operation = contract.get("generative_operation")
+    if not isinstance(operation, dict):
+        findings.append(_finding("GENERATION_OPERATION_REQUIRED", "generation_contract.generative_operation", "Acceptance and welcome must be declared as the generating operation."))
+    else:
+        if operation.get("acceptance") != "UNIVERSAL_ACCEPTANCE" or operation.get("welcome") != "INFINITE_WELCOME":
+            findings.append(_finding("GENERATION_OPERATION_INCOMPLETE", "generation_contract.generative_operation", "The generating operation must preserve universal acceptance and infinite welcome."))
+        if operation.get("validation_implied") is not False or operation.get("premature_discard") is not False:
+            findings.append(_finding("GENERATION_OPERATION_BOUNDARY_INVALID", "generation_contract.generative_operation", "Welcome must not imply validation and must prohibit premature discard."))
+
+    expected_stages = ["FOUNDATIONS", "PRINCIPLES", "LAWS", "SITUATED_RULES", "MECHANISMS", "MANIFESTATION", "FRUITS"]
+    stages = contract.get("genealogy")
+    if not isinstance(stages, list):
+        stages = []
+        findings.append(_finding("GENEALOGY_STAGES_REQUIRED", "generation_contract.genealogy", "Genealogy must be an ordered list of stages."))
+    stage_ids = [item.get("id") for item in stages if isinstance(item, dict)]
+    if stage_ids != expected_stages:
+        findings.append(_finding("GENEALOGY_ORDER_INVALID", "generation_contract.genealogy", "Required order: foundations, principles, laws, situated rules, mechanisms, manifestation and fruits."))
+
+    collection_map = {
+        "FOUNDATIONS": "foundations", "PRINCIPLES": "principles", "LAWS": "laws",
+        "SITUATED_RULES": "situated_rules", "MECHANISMS": "mechanisms",
+    }
+    for index, stage in enumerate(stages):
+        path = f"generation_contract.genealogy[{index}]"
+        if not isinstance(stage, dict):
+            findings.append(_finding("GENEALOGY_STAGE_INVALID", path, "Stage must be an object."))
+            continue
+        stage_id = stage.get("id")
+        refs = stage.get("record_refs", [])
+        if not isinstance(refs, list) or any(not isinstance(value, str) for value in refs):
+            findings.append(_finding("GENEALOGY_STAGE_REFS_INVALID", f"{path}.record_refs", "Stage references must be a list of IDs."))
+            refs = []
+        collection = collection_map.get(stage_id)
+        if collection:
+            valid_ids = {item.get("id") for item in registry.get(collection, []) if isinstance(item, dict)}
+            if not refs or any(value not in valid_ids for value in refs):
+                findings.append(_finding("GENEALOGY_STAGE_REF_UNRESOLVED", f"{path}.record_refs", f"Every reference must resolve in {collection}."))
+        if stage_id == "MANIFESTATION" and stage.get("state") not in {"PROPOSED_NOT_IMPLEMENTED", "IMPLEMENTED_UNVERIFIED", "TESTED", "VALIDATED"}:
+            findings.append(_finding("MANIFESTATION_STATE_INVALID", f"{path}.state", "Manifestation state must distinguish proposal, implementation and validation."))
+        if stage_id == "FRUITS" and stage.get("fruit_ref") != fruit_ref:
+            findings.append(_finding("GENEALOGY_FRUIT_REF_MISMATCH", f"{path}.fruit_ref", "Fruit stage must reference the distinct fruit identity."))
+
+    expected_nuclei = set(EXPECTED_NUCLEI)
+    participation = contract.get("stage_participation")
+    if not isinstance(participation, list) or len(participation) != len(expected_stages):
+        findings.append(_finding("TRIAD_PARTICIPATION_INCOMPLETE", "generation_contract.stage_participation", "Every genealogical stage must include all three dual nuclei."))
+        participation = []
+    seen_participation: set[str] = set()
+    for index, item in enumerate(participation):
+        path = f"generation_contract.stage_participation[{index}]"
+        if not isinstance(item, dict):
+            findings.append(_finding("TRIAD_PARTICIPATION_INVALID", path, "Participation record must be an object."))
+            continue
+        stage_id = item.get("stage_id")
+        refs = item.get("nucleus_refs")
+        if stage_id not in expected_stages or stage_id in seen_participation:
+            findings.append(_finding("TRIAD_STAGE_ID_INVALID", f"{path}.stage_id", "Stage participation ID must be unique and known."))
+        seen_participation.add(stage_id)
+        if not isinstance(refs, list) or set(refs) != expected_nuclei or len(refs) != 3:
+            findings.append(_finding("TRIAD_NUCLEI_NOT_SIMULTANEOUS", f"{path}.nucleus_refs", "All three dual nuclei must remain present at every stage."))
+        roles = item.get("roles")
+        if not isinstance(roles, dict) or set(roles) != expected_nuclei or any(not isinstance(value, str) or not value.strip() for value in roles.values()):
+            findings.append(_finding("TRIAD_STAGE_ROLES_INCOMPLETE", f"{path}.roles", "Each nucleus requires a distinct functional role at every stage."))
+
+    gate = contract.get("golden_rule_gate")
+    if not isinstance(gate, dict):
+        findings.append(_finding("GOLDEN_RULE_GATE_REQUIRED", "generation_contract.golden_rule_gate", "The passage delimiter must be explicit."))
+    else:
+        rule_ref = gate.get("rule_ref")
+        if rule_ref not in records or records.get(rule_ref, {}).get("id") != rule_ref:
+            findings.append(_finding("GOLDEN_RULE_REF_UNRESOLVED", "generation_contract.golden_rule_gate.rule_ref", "Pause gate must reference a registered situated rule."))
+        if gate.get("insufficient_support_action") != "PAUSE_AFFECTED_OPERATION" or gate.get("resume_point") != "SAME_CHECKPOINT_AFTER_REVIEW" or gate.get("bypass_allowed") is not False:
+            findings.append(_finding("GOLDEN_RULE_GATE_BYPASS", "generation_contract.golden_rule_gate", "Insufficient support must pause the affected operation and resume from the same checkpoint; bypass is forbidden."))
+
+    mechanism_refs = contract.get("mechanism_refs")
+    if not isinstance(mechanism_refs, dict):
+        findings.append(_finding("GENERATION_MECHANISMS_REQUIRED", "generation_contract.mechanism_refs", "Preventive and generative mechanisms must be distinguished."))
+    else:
+        valid_mechanisms = {item.get("id") for item in registry.get("mechanisms", []) if isinstance(item, dict)}
+        for key in ("preventive", "generative"):
+            values = mechanism_refs.get(key)
+            if not isinstance(values, list) or not values or any(value not in valid_mechanisms for value in values):
+                findings.append(_finding("GENERATION_MECHANISM_REF_INVALID", f"generation_contract.mechanism_refs.{key}", "Each mechanism category must resolve to registered mechanisms."))
+
+    drndo = contract.get("drndo")
+    if not isinstance(drndo, dict) or drndo.get("transversal") is not True or drndo.get("covers") != expected_stages or drndo.get("measurement_state") not in {"PROPOSED_NOT_MEASURED", "MEASURED_WITH_EVIDENCE"}:
+        findings.append(_finding("DRNDO_NOT_TRANSVERSAL", "generation_contract.drndo", "DRNDO must traverse every stage and preserve its measurement boundary."))
+
+    fruit = contract.get("fruit_relations")
+    if not isinstance(fruit, dict) or fruit.get("fruit_is_relation") is not False or fruit.get("feedback_targets") != (registry.get("fruit_feedback") or {}).get("feeds_back_to"):
+        findings.append(_finding("FRUIT_RELATION_CONTRACT_INVALID", "generation_contract.fruit_relations", "Fruit must remain distinct from relation and preserve explicit feedback targets."))
+    else:
+        interactions = fruit.get("interactions")
+        if not isinstance(interactions, list) or not interactions:
+            findings.append(_finding("FRUIT_INTERACTIONS_REQUIRED", "generation_contract.fruit_relations.interactions", "Fruit-to-element and fruit-to-fruit interactions must be represented, even when unobserved."))
+        else:
+            for index, interaction in enumerate(interactions):
+                if not isinstance(interaction, dict) or interaction.get("status") not in {"NOT_OBSERVED", "HYPOTHESIS", "OBSERVED", "VALIDATED"}:
+                    findings.append(_finding("FRUIT_INTERACTION_STATE_INVALID", f"generation_contract.fruit_relations.interactions[{index}]", "Each fruit interaction requires an explicit epistemic state."))
+
+    ladder = contract.get("jacob_ladder")
+    if not isinstance(ladder, dict) or ladder.get("first_rung_id") != "JACOB-0001" or ladder.get("first_rung_label") != "Óvulo fecundado" or ladder.get("append_only") is not True or ladder.get("future_rungs_prefilled") is not False or ladder.get("revisit_without_reversal") is not True:
+        findings.append(_finding("JACOB_LADDER_CUMULATIVE_CONTRACT_INVALID", "generation_contract.jacob_ladder", "Preserve the first symbolic rung, append-only growth and revisitation without reversing progression."))
+
+    return {"valid": not findings, "stage_count": len(stage_ids), "findings": findings}
+
+
 def validate_domain_registry(registry: dict[str, Any], model: dict[str, Any] | None = None) -> dict[str, Any]:
     """Validate the Fundamento–Princípio–Lei–Regra registry and its mechanisms."""
     findings: list[dict[str, str]] = []
@@ -237,6 +353,13 @@ def validate_domain_registry(registry: dict[str, Any], model: dict[str, Any] | N
     if not isinstance(fruit_policy, dict) or fruit_policy.get("fruit_is_rule") is not False or fruit_policy.get("distinct_reference_required") is not True:
         findings.append(_finding("DOMAIN_FRUIT_POLICY_INVALID", "domain_registry.fruit_policy", "Fruit must remain distinct from rules and require its own reference."))
 
+    generation_contract = registry.get("generation_contract")
+    if generation_contract is not None:
+        generation_result = _validate_generation_contract(generation_contract, registry, records, fruit_feedback_ref)
+        findings.extend(generation_result["findings"])
+    else:
+        generation_result = {"valid": True, "stage_count": 0, "findings": []}
+
     return {
         "valid": not findings,
         "counts": {
@@ -246,6 +369,7 @@ def validate_domain_registry(registry: dict[str, Any], model: dict[str, Any] | N
             "situated_rules": len(rule_ids),
             "mechanisms": len(mechanism_ids),
             "layer_relations": len(layer_relation_ids),
+            "generation_stages": generation_result["stage_count"],
         },
         "findings": findings,
     }

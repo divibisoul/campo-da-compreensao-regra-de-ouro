@@ -481,6 +481,9 @@ def validate_rule_contract(contract: dict[str, Any]) -> dict[str, Any]:
         findings.append(_finding("RULE_RELATION_REFS_INVALID", "relation_refs",
                                  "A rule must reference one or more explicit relations."))
     fruit_ref = contract.get("fruit_ref")
+    if not isinstance(fruit_ref, str) or not fruit_ref:
+        findings.append(_finding("RULE_FRUIT_REF_INVALID", "fruit_ref",
+                                 "A rule must reference a distinct relational fruit."))
     if isinstance(fruit_ref, str) and (
         fruit_ref == contract.get("rule_id")
         or (isinstance(relation_refs, list) and fruit_ref in relation_refs)

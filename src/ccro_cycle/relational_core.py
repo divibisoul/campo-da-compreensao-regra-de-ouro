@@ -225,6 +225,29 @@ def _validate_generation_contract(contract: Any, registry: dict[str, Any], recor
     if stage_ids != expected_stages:
         findings.append(_finding("GENEALOGY_ORDER_INVALID", "generation_contract.genealogy", "Required order: foundations, principles, laws, situated rules, mechanisms, manifestation and fruits."))
 
+    continuous_welcome = contract.get("continuous_welcome")
+    reopen_triggers = continuous_welcome.get("reopen_triggers", []) if isinstance(continuous_welcome, dict) else []
+    required_reopen_triggers = {"NEW_RELATION", "NEW_EVIDENCE", "NEW_EFFECT", "CONTRADICTION", "NEW_LIMIT"}
+    if not isinstance(continuous_welcome, dict) or continuous_welcome.get("active_through_all_stages") is not True or continuous_welcome.get("reopen_on_new_relations") is not True or continuous_welcome.get("reopen_on_new_evidence") is not True or continuous_welcome.get("reopen_on_new_effects") is not True or continuous_welcome.get("investigation_does_not_end_at_intake") is not True or continuous_welcome.get("accumulation_without_investigation_allowed") is not False or not required_reopen_triggers.issubset(set(reopen_triggers)):
+        findings.append(_finding("CONTINUOUS_WELCOME_INCOMPLETE", "generation_contract.continuous_welcome", "Welcome must remain active and reopen inquiry on new relations, evidence, effects, contradictions and limits."))
+    elif continuous_welcome.get("stage_refs") != expected_stages:
+        findings.append(_finding("CONTINUOUS_WELCOME_STAGE_COVERAGE_INVALID", "generation_contract.continuous_welcome.stage_refs", "Continuous welcome must cover all seven genealogical stages in order."))
+
+    knowledge_machine = contract.get("knowledge_state_machine")
+    if not isinstance(knowledge_machine, dict) or knowledge_machine.get("states") != list(KNOWLEDGE_STATE_ORDER):
+        findings.append(_finding("KNOWLEDGE_STATE_MACHINE_INCOMPLETE", "generation_contract.knowledge_state_machine", "The seven epistemic states must be explicit and ordered."))
+    else:
+        expected_transitions = [
+            {"from": source, "to": target, "required_evidence": list(requirements)}
+            for (source, target), requirements in KNOWLEDGE_TRANSITION_REQUIREMENTS.items()
+        ]
+        if knowledge_machine.get("transitions") != expected_transitions or knowledge_machine.get("no_skipped_states") is not True or knowledge_machine.get("validated_scope_bound") is not True or knowledge_machine.get("validation_does_not_imply_global_truth") is not True:
+            findings.append(_finding("KNOWLEDGE_STATE_TRANSITIONS_INVALID", "generation_contract.knowledge_state_machine.transitions", "Each adjacent transition requires its exact evidence gate; validation remains scope-bound."))
+        reopen_policy = knowledge_machine.get("reopening_policy")
+        if not isinstance(reopen_policy, dict) or reopen_policy.get("allowed") is not True or reopen_policy.get("requires_reason") is not True or reopen_policy.get("requires_provenance") is not True or reopen_policy.get("history_policy") != "APPEND_ONLY":
+            findings.append(_finding("KNOWLEDGE_STATE_REOPENING_POLICY_INVALID", "generation_contract.knowledge_state_machine.reopening_policy", "Reassessment must preserve history and require reason plus provenance."))
+
+
     collection_map = {
         "FOUNDATIONS": "foundations", "PRINCIPLES": "principles", "LAWS": "laws",
         "SITUATED_RULES": "situated_rules", "MECHANISMS": "mechanisms",
@@ -292,6 +315,9 @@ def _validate_generation_contract(contract: Any, registry: dict[str, Any], recor
             if not isinstance(values, list) or not values or any(value not in valid_mechanisms for value in values):
                 findings.append(_finding("GENERATION_MECHANISM_REF_INVALID", f"generation_contract.mechanism_refs.{key}", "Each mechanism category must resolve to registered mechanisms."))
 
+    mechanism_audit = _validate_mechanism_recursivity_contract(contract.get("mechanism_recursivity"), registry)
+    findings.extend(mechanism_audit["findings"])
+
     drndo = contract.get("drndo")
     if not isinstance(drndo, dict) or drndo.get("transversal") is not True or drndo.get("covers") != expected_stages or drndo.get("measurement_state") not in {"PROPOSED_NOT_MEASURED", "MEASURED_WITH_EVIDENCE"}:
         findings.append(_finding("DRNDO_NOT_TRANSVERSAL", "generation_contract.drndo", "DRNDO must traverse every stage and preserve its measurement boundary."))
@@ -314,7 +340,14 @@ def _validate_generation_contract(contract: Any, registry: dict[str, Any], recor
     if not isinstance(ladder, dict) or ladder.get("first_rung_id") != "JACOB-0001" or ladder.get("first_rung_label") != "Óvulo fecundado" or ladder.get("append_only") is not True or ladder.get("future_rungs_prefilled") is not False or ladder.get("revisit_without_reversal") is not True:
         findings.append(_finding("JACOB_LADDER_CUMULATIVE_CONTRACT_INVALID", "generation_contract.jacob_ladder", "Preserve the first symbolic rung, append-only growth and revisitation without reversing progression."))
 
-    return {"valid": not findings, "stage_count": len(stage_ids), "findings": findings}
+    return {
+        "valid": not findings,
+        "stage_count": len(stage_ids),
+        "continuous_welcome_stage_count": len(continuous_welcome.get("stage_refs", [])) if isinstance(continuous_welcome, dict) and isinstance(continuous_welcome.get("stage_refs"), list) else 0,
+        "knowledge_transition_count": len(knowledge_machine.get("transitions", [])) if isinstance(knowledge_machine, dict) and isinstance(knowledge_machine.get("transitions"), list) else 0,
+        "mechanism_audit_count": mechanism_audit["audited_mechanism_count"],
+        "findings": findings,
+    }
 
 def _validate_causal_reciprocity_contract(contract: Any) -> dict[str, Any]:
     """Validate causal identity, feedback, participant self-audit and epistemic boundaries."""

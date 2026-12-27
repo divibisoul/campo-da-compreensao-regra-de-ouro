@@ -381,10 +381,10 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
             if not isinstance(mode.get("fruit_ref"), str) or not mode.get("fruit_ref"):
                 findings.append(_finding("RECURSIVE_MODE_FRUIT_MISSING", f"{mode_path}.fruit_ref",
                                          "Each recursive mode requires a distinct fruit reference."))
-            if mode.get("fruit_status") not in ALLOWED_FRUIT_STATUSES:
+            if not isinstance(mode.get("fruit_status"), str) or mode.get("fruit_status") not in ALLOWED_FRUIT_STATUSES:
                 findings.append(_finding("RECURSIVE_MODE_FRUIT_STATUS_INVALID", f"{mode_path}.fruit_status",
                                          "Recursive mode fruit status must be explicit."))
-            if mode.get("fruit_classification") not in ALLOWED_FRUIT_CLASSIFICATIONS:
+            if not isinstance(mode.get("fruit_classification"), str) or mode.get("fruit_classification") not in ALLOWED_FRUIT_CLASSIFICATIONS:
                 findings.append(_finding("RECURSIVE_MODE_FRUIT_CLASSIFICATION_INVALID", f"{mode_path}.fruit_classification",
                                          "Recursive mode fruit classification must be explicit."))
 
@@ -467,10 +467,10 @@ def validate_rule_contract(contract: dict[str, Any]) -> dict[str, Any]:
         findings.append(_finding("ENGINEERING_STATE_INVALID", "engineering_state",
                                  "Engineering state must be explicit and separate from epistemic state."))
 
-    if contract.get("fruit_status") not in ALLOWED_FRUIT_STATUSES:
+    if not isinstance(contract.get("fruit_status"), str) or contract.get("fruit_status") not in ALLOWED_FRUIT_STATUSES:
         findings.append(_finding("FRUIT_STATUS_INVALID", "fruit_status",
                                  "Fruit evidence maturity must be explicit."))
-    if contract.get("fruit_classification") not in ALLOWED_FRUIT_CLASSIFICATIONS:
+    if not isinstance(contract.get("fruit_classification"), str) or contract.get("fruit_classification") not in ALLOWED_FRUIT_CLASSIFICATIONS:
         findings.append(_finding("FRUIT_CLASSIFICATION_INVALID", "fruit_classification",
                                  "Fruit effect classification must be explicit."))
 

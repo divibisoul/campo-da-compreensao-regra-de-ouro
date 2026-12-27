@@ -33,7 +33,7 @@ class GlobalHorizonInventoryTests(unittest.TestCase):
         targets = build_global_reapplication_targets(
             self.rules, self.manifestations, self.inventory
         )
-        ctc = [item for item in targets if item["target_type"] == "ctc_dimension"]
+        ctc = [item for item in targets if item["target_type"] == "audit_dimension"]
         original = [item for item in targets if item["target_type"] == "original_dimension_slot"]
         self.assertEqual(len(ctc), 14)
         self.assertTrue(all(item["namespace"] == "CTC-14" for item in ctc))

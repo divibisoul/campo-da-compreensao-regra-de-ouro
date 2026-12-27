@@ -3,7 +3,7 @@
   "record_id": "CCRO-RELATIONAL-CORE-001",
   "epistemic_scope": "INTERNAL_CCRO_MODEL",
   "model_status": "DRAFT_BRANCH_ONLY",
-  "implementation_state": "STRUCTURAL_ONLY_NOT_EXECUTED",
+  "implementation_state": "STRUCTURAL_CONTRACT_EXTENDED_NOT_EXECUTED",
   "theological_scope": "USER_DEFINED_SYNTHESIS_NOT_UNIVERSAL_HINDU_CANON",
   "simultaneous": true,
   "source_refs": [
@@ -136,18 +136,57 @@
         "SARASWATI"
       ],
       "primary_domain_layer": "FOUNDATION",
-      "function": "Fundamento: possibility and intelligibility of relation and manifestation in this internal CC–RO model.",
+      "function": "Possibility, creation, differentiation and intelligibility of what can enter relation. Brahma–Sarasvati opens and names relational possibility; it does not exclusively own every actual relation.",
       "operational_mechanisms": [
-        "preserve the identity and provenance of each participant",
-        "declare the conditions under which a relation can be represented",
-        "distinguish source-supported identity from internal interpretation"
+        "open possibilities without prematurely fixing outcomes",
+        "differentiate identities without severing their shared field",
+        "make what is conceived intelligible through word, knowledge, symbol and expression",
+        "preserve source and distinguish tradition, model interpretation and empirical claim"
       ],
       "outputs": [
-        "typed foundation reference",
-        "explicit relation-possibility conditions",
-        "provenance-preserving identity crosswalk"
+        "intelligible possibility",
+        "typed and provenance-preserving foundation",
+        "conditions under which a relation may be recognized and named"
       ],
-      "epistemic_status": "USER_MODEL_PREMISE"
+      "epistemic_status": "USER_MODEL_PREMISE",
+      "relational_structure": "Two distinct identities, Brahma and Sarasvati, form one dual nucleus; their internal relation yields a third relational fruit without erasing either identity.",
+      "identity_profiles": [
+        {
+          "id": "BRAHMA",
+          "role": "Opening and creative differentiation; origin, conception, naming the possible, fourfold perspective.",
+          "traditional_symbols": [
+            "four faces and four directions",
+            "four Vedas",
+            "cosmic egg",
+            "cyclical time"
+          ],
+          "material_analogy": "seed, embryo, differentiating pattern",
+          "existential_analogy": "founding a project, family, institution or language",
+          "personal_analogy": "conceiving, naming, planning and beginning",
+          "excess": "proliferation of beginnings without meaning or continuity; attachment to authorship",
+          "absence": "fear of beginning or practical sterility",
+          "ethical_inversion": "create without possessing; release the work to be sustained and transformed",
+          "epistemic_status": "USER_MODEL_PREMISE"
+        },
+        {
+          "id": "SARASWATI",
+          "role": "Intelligibility, word, knowledge, flow and discernment; makes possibility communicable and examinable.",
+          "traditional_symbols": [
+            "river and flow",
+            "Vāc and speech",
+            "vīṇā",
+            "haṃsa as discernment"
+          ],
+          "material_analogy": "river, spring, ordered sound",
+          "existential_analogy": "school, library, clarifying dialogue and educative art",
+          "personal_analogy": "voice, memory, language and revision before expression",
+          "excess": "cold intellectualism or eloquence disconnected from life",
+          "absence": "confused expression and inability to name experience",
+          "ethical_inversion": "teach clearly without humiliating those who know less",
+          "epistemic_status": "USER_MODEL_PREMISE"
+        }
+      ],
+      "symbolic_duality": "TWO_DISTINCT_IDENTITIES_ONE_RELATIONAL_NUCLEUS_WITH_EMERGENT_THIRD"
     },
     {
       "id": "VISHNU_LAKSHMI",
@@ -156,18 +195,60 @@
         "LAKSHMI"
       ],
       "primary_domain_layer": "PRINCIPLE",
-      "function": "Princípio: conditions by which a relation is established, sustained, deepened and kept coherent.",
+      "function": "Pervasive sustaining, continuity, nourishment, abundance, coherence and depth. Vishnu–Lakshmi establishes and deepens relation through preservation that allows flourishing, not static conservation.",
       "operational_mechanisms": [
-        "preserve continuity and prior valid state",
-        "check integrity, version and dependency continuity",
-        "feed observed effects back without erasing earlier layers"
+        "preserve continuity and prior valid state without protecting abuse",
+        "nourish relations through value, care, resources and reciprocal participation",
+        "maintain integrity, rhythm, repair and coherent dependencies",
+        "return observed effects to the relation without erasing earlier layers"
       ],
       "outputs": [
-        "typed principle reference",
-        "continuity and coherence conditions",
-        "preserved prior-state and feedback references"
+        "typed sustaining principle",
+        "relational depth and coherence conditions",
+        "preserved continuity and feedback references",
+        "conditions for abundance to circulate rather than accumulate destructively"
       ],
-      "epistemic_status": "USER_MODEL_PREMISE"
+      "epistemic_status": "USER_MODEL_PREMISE",
+      "relational_structure": "Two distinct identities, Vishnu and Lakshmi, form one dual nucleus; depth is the proposed fruit of their internal relation, not an exclusive property of this nucleus.",
+      "identity_profiles": [
+        {
+          "id": "VISHNU",
+          "role": "The all-pervading sustainer who enters and maintains the world from within; preservation includes correction and restorative descent when dharma declines.",
+          "traditional_symbols": [
+            "Śeṣa and cyclical continuity",
+            "avatāras",
+            "cakra",
+            "conch",
+            "mace",
+            "lotus"
+          ],
+          "material_analogy": "homeostasis, orbital regularities and self-regulating ecosystems",
+          "existential_analogy": "promises, institutions, justice and maintenance of bonds",
+          "personal_analogy": "sleep, rhythm, constancy and repair before rupture",
+          "excess": "order that suffocates or preserves abuse in the name of peace",
+          "absence": "neglect until collapse",
+          "ethical_inversion": "sustain in service, including unseen maintenance",
+          "epistemic_status": "USER_MODEL_PREMISE"
+        },
+        {
+          "id": "LAKSHMI",
+          "role": "Śrī: auspiciousness, flourishing, beauty, fertility, prosperity and circulation of material and spiritual value.",
+          "traditional_symbols": [
+            "coins in circulation",
+            "elephants and fertility",
+            "four hands",
+            "dharma, artha, kāma and mokṣa"
+          ],
+          "material_analogy": "fertile soil, seasonal rain, harvest and provision",
+          "existential_analogy": "fairly paid work, shared table and generosity without humiliation",
+          "personal_analogy": "nourishment, rest, recognizing value, administering and giving",
+          "excess": "greed, ostentation and hoarding until value stagnates",
+          "absence": "scarcity as identity and shame in receiving",
+          "ethical_inversion": "true abundance circulates and is shared",
+          "epistemic_status": "USER_MODEL_PREMISE"
+        }
+      ],
+      "symbolic_duality": "TWO_DISTINCT_IDENTITIES_ONE_RELATIONAL_NUCLEUS_WITH_EMERGENT_THIRD"
     },
     {
       "id": "SHIVA_SHAKTI",
@@ -176,18 +257,57 @@
         "SHAKTI"
       ],
       "primary_domain_layer": "LAW_AND_SITUATED_RULE",
-      "function": "Lei e Regra: regularities and constraints expressed through situated rules, manifestation and transmutation.",
+      "function": "Consciousness and potency, discernment, dissolution, movement, transformation and manifestation. Their relation makes change operative while preserving the conditions for renewal.",
       "operational_mechanisms": [
-        "evaluate declared conditions and constraints",
+        "discern what must be preserved, transformed or ended",
         "apply authorized and bounded transitions",
-        "record reversibility, compensation and resulting state"
+        "convert potency into manifestation under sustaining conditions",
+        "record reversibility, compensation, consequences and renewed foundations"
       ],
       "outputs": [
-        "typed law reference",
-        "contextual rule reference",
-        "versioned manifestation and transition record"
+        "typed relational law and situated rule references",
+        "bounded manifestation and transmutation conditions",
+        "versioned transition and consequence records"
       ],
-      "epistemic_status": "USER_MODEL_PREMISE"
+      "epistemic_status": "USER_MODEL_PREMISE",
+      "relational_structure": "Two distinct identities, Shiva and Shakti, form one dual nucleus; consciousness and potency are inseparable in the model, and their relation yields a distinct fruit of transformative manifestation.",
+      "identity_profiles": [
+        {
+          "id": "SHIVA",
+          "role": "Consciousness that witnesses, discerns and dissolves forms whose cycle has ended; also yogi, spouse, parent and cosmic dancer.",
+          "traditional_symbols": [
+            "third eye",
+            "ash and impermanence",
+            "mountain and silence",
+            "blue-throat containment of poison",
+            "Ganges held and released"
+          ],
+          "material_analogy": "mountain, ice, fire, decomposition and silence after a storm",
+          "existential_analogy": "recognizing an ending, sustaining grief and not bargaining with what has ended",
+          "personal_analogy": "witnessing thought without confusing it with the self; enduring without anesthesia",
+          "excess": "coldness, isolation and destruction through pride",
+          "absence": "attachment to forms whose life has ended",
+          "ethical_inversion": "the capacity to destroy is restrained to protect life",
+          "epistemic_status": "USER_MODEL_PREMISE"
+        },
+        {
+          "id": "SHAKTI",
+          "role": "Power, capacity and efficacy through which possibility moves and manifests; will, knowledge, action, desire, sound, heat, birth and cutting.",
+          "traditional_symbols": [
+            "will, knowledge and action",
+            "desire and sound",
+            "heat, birth and transformative force"
+          ],
+          "material_analogy": "electricity, germination, tides and storms",
+          "existential_analogy": "desire that moves, speech that persuades, care that generates and courage that protects",
+          "personal_analogy": "vitality, impulse, creative energy and the power to begin",
+          "excess": "compulsion and domination",
+          "absence": "learned helplessness and blocked efficacy",
+          "ethical_inversion": "the greatest strength protects, nourishes and cuts only what must be cut",
+          "epistemic_status": "USER_MODEL_PREMISE"
+        }
+      ],
+      "symbolic_duality": "TWO_DISTINCT_IDENTITIES_ONE_RELATIONAL_NUCLEUS_WITH_EMERGENT_THIRD"
     }
   ],
   "relational_actors": [
@@ -265,12 +385,15 @@
         "SARASWATI"
       ],
       "conditions": [
-        "identity, knowledge and expression are represented as a distinct but relational pair"
+        "Brahma opens creative possibility and Sarasvati makes it intelligible through word, knowledge and discernment",
+        "both identities remain distinct and inseparable in the dual nucleus"
       ],
       "fruit_ref": "FRUIT-REF-BS-001",
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE",
-      "epistemic_status": "USER_MODEL_PREMISE"
+      "epistemic_status": "USER_MODEL_PREMISE",
+      "nucleus_ref": "BRAHMA_SARASWATI",
+      "simultaneous": true
     },
     {
       "id": "REL-VL-001",
@@ -280,12 +403,15 @@
         "LAKSHMI"
       ],
       "conditions": [
-        "continuity, preservation and sustenance remain relationally connected"
+        "Vishnu sustains continuity and Lakshmi nourishes, enriches and circulates value",
+        "depth arises through continuity, nourishment, coherence, reciprocity and flourishing rather than duration alone"
       ],
       "fruit_ref": "FRUIT-REF-VL-001",
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE",
-      "epistemic_status": "USER_MODEL_PREMISE"
+      "epistemic_status": "USER_MODEL_PREMISE",
+      "nucleus_ref": "VISHNU_LAKSHMI",
+      "simultaneous": true
     },
     {
       "id": "REL-SS-001",
@@ -295,57 +421,84 @@
         "SHAKTI"
       ],
       "conditions": [
-        "manifestation and transformative power remain distinct yet inseparable in this model"
+        "Shiva contributes witnessing consciousness and discernment while Shakti contributes potency and efficacy",
+        "dissolution, movement and manifestation remain distinct yet inseparable"
       ],
       "fruit_ref": "FRUIT-REF-SS-001",
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE",
-      "epistemic_status": "USER_MODEL_PREMISE"
+      "epistemic_status": "USER_MODEL_PREMISE",
+      "nucleus_ref": "SHIVA_SHAKTI",
+      "simultaneous": true
     },
     {
       "id": "REL-BS-VL-001",
       "scope": "CROSS_NUCLEUS",
       "participants": [
         "BRAHMA",
+        "SARASWATI",
+        "VISHNU",
         "LAKSHMI"
       ],
       "conditions": [
-        "the possibility of relation is examined together with the conditions that sustain it"
+        "the complete Brahma–Sarasvati dual nucleus opens and articulates possibility while the complete Vishnu–Lakshmi dual nucleus sustains, nourishes and deepens it",
+        "both dual nuclei participate simultaneously without reducing either pair to one selected identity"
       ],
       "fruit_ref": "FRUIT-REF-BS-VL-001",
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE",
-      "epistemic_status": "MODEL_INTERPRETATION"
+      "epistemic_status": "MODEL_INTERPRETATION",
+      "nucleus_refs": [
+        "BRAHMA_SARASWATI",
+        "VISHNU_LAKSHMI"
+      ],
+      "simultaneous": true
     },
     {
       "id": "REL-VL-SS-001",
       "scope": "CROSS_NUCLEUS",
       "participants": [
         "VISHNU",
+        "LAKSHMI",
+        "SHIVA",
         "SHAKTI"
       ],
       "conditions": [
-        "continuity must allow transformation without becoming rigid preservation"
+        "the complete Vishnu–Lakshmi dual nucleus sustains continuity and abundance while the complete Shiva–Shakti dual nucleus transforms and manifests",
+        "sustaining continuity must allow renewal without becoming rigid preservation"
       ],
       "fruit_ref": "FRUIT-REF-VL-SS-001",
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE",
-      "epistemic_status": "MODEL_INTERPRETATION"
+      "epistemic_status": "MODEL_INTERPRETATION",
+      "nucleus_refs": [
+        "VISHNU_LAKSHMI",
+        "SHIVA_SHAKTI"
+      ],
+      "simultaneous": true
     },
     {
       "id": "REL-SS-BS-001",
       "scope": "CROSS_NUCLEUS",
       "participants": [
         "SHIVA",
+        "SHAKTI",
+        "BRAHMA",
         "SARASWATI"
       ],
       "conditions": [
-        "transmutation returns to the possibility of new intelligible manifestation"
+        "the complete Shiva–Shakti dual nucleus transmutes and releases completed forms while the complete Brahma–Sarasvati dual nucleus opens and articulates renewed possibility",
+        "transmutation returns to a new intelligible foundation without erasing the prior genealogy"
       ],
       "fruit_ref": "FRUIT-REF-SS-BS-001",
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE",
-      "epistemic_status": "MODEL_INTERPRETATION"
+      "epistemic_status": "MODEL_INTERPRETATION",
+      "nucleus_refs": [
+        "SHIVA_SHAKTI",
+        "BRAHMA_SARASWATI"
+      ],
+      "simultaneous": true
     },
     {
       "id": "REL-CCRO-001",
@@ -439,6 +592,33 @@
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE",
       "epistemic_status": "USER_MODEL_PREMISE"
+    },
+    {
+      "id": "REL-TRIMURTI-001",
+      "scope": "TRI_NUCLEUS",
+      "participants": [
+        "BRAHMA",
+        "SARASWATI",
+        "VISHNU",
+        "LAKSHMI",
+        "SHIVA",
+        "SHAKTI"
+      ],
+      "nucleus_refs": [
+        "BRAHMA_SARASWATI",
+        "VISHNU_LAKSHMI",
+        "SHIVA_SHAKTI"
+      ],
+      "conditions": [
+        "all three dual nuclei and all six identities participate simultaneously in a shared relational field",
+        "creation and intelligibility, sustaining abundance and depth, and consciousness-potency-transmutation remain mutually conditioning",
+        "the triadic relation is distinct from each identity and from the fruit it may generate"
+      ],
+      "fruit_ref": "FRUIT-REF-TRIMURTI-001",
+      "fruit_status": "NOT_OBSERVED",
+      "fruit_classification": "INDETERMINATE",
+      "epistemic_status": "USER_MODEL_PREMISE",
+      "simultaneous": true
     }
   ],
   "fruit_contract": {
@@ -493,6 +673,13 @@
         "definition": "Toda afirmação operacional deve preservar fonte, escopo, versão, estado e evidência; declaração, intenção ou rótulo não podem ser promovidos automaticamente a execução.",
         "scope": "SOFTWARE_GOVERNANCE",
         "epistemic_status": "MODEL_INTERPRETATION"
+      },
+      {
+        "id": "F-RELATION-DIFFERENCE-001",
+        "name": "Diferença reconhecível em campo compartilhado",
+        "definition": "A relação requer identidades distinguíveis, um campo/contexto compartilhado e condições de reconhecimento e interação; distinção não exige separação ontológica. Esta é uma formulação interna do modelo CC–RO.",
+        "scope": "CCRO_RELATIONAL_GOVERNANCE",
+        "epistemic_status": "MODEL_INTERPRETATION"
       }
     ],
     "principles": [
@@ -531,6 +718,13 @@
         "definition": "O fruto é resultado de uma relação e fonte de retroalimentação; não é idêntico à regra, à lei ou à própria relação.",
         "scope": "CCRO_RELATIONAL_GOVERNANCE",
         "epistemic_status": "MODEL_INTERPRETATION"
+      },
+      {
+        "id": "P-RELATION-EMERGENCE-001",
+        "name": "Relação como terceiro emergente",
+        "definition": "A relação emerge do encontro e da interação entre participantes distintos sob condições compartilhadas; é distinta dos participantes e do fruto que pode gerar. Nenhum núcleo possui a relação exclusivamente.",
+        "scope": "INTERNAL_CCRO_RELATIONAL_MODEL",
+        "epistemic_status": "MODEL_INTERPRETATION"
       }
     ],
     "laws": [
@@ -538,9 +732,10 @@
         "id": "LAW-RELATIONAL-001",
         "name": "Regularidade relacional no modelo CC–RO",
         "law_kind": "RELATIONAL_REGULARITY",
-        "definition": "No modelo interno CC–RO, regularidades das relações podem ser expressas como leis; regras situadas manifestam essas regularidades em contexto. Esta categoria não é apresentada como lei física universal.",
+        "definition": "No modelo interno CC–RO, relações entre fundamentos e princípios produzem regularidades relacionais; essas regularidades são expressas em leis e situadas por regras. A relação é um terceiro distinto dos participantes; pode gerar múltiplos frutos, que retroalimentam elementos e relações. Não se apresenta como lei física universal.",
         "scope": "INTERNAL_METAPHYSICAL_MODEL",
         "nucleus_refs": [
+          "BRAHMA_SARASWATI",
           "VISHNU_LAKSHMI",
           "SHIVA_SHAKTI"
         ],
@@ -696,6 +891,60 @@
         ],
         "epistemic_status": "MODEL_INTERPRETATION",
         "scope": "CCRO_OPERATIONAL_GOVERNANCE"
+      },
+      {
+        "id": "RULE-RELATION-THIRD-TERM-001",
+        "name": "Relação como terceiro distinto",
+        "definition": "Não atribuir a relação exclusivamente a um núcleo nem confundir participantes, relação e fruto. Verificar identidades, campo/contexto, reconhecimento, interação e condições de manifestação.",
+        "foundation_ref": "F-RELATION-DIFFERENCE-001",
+        "principle_ref": "P-RELATION-EMERGENCE-001",
+        "law_refs": [
+          "LAW-RELATIONAL-001"
+        ],
+        "relation_depth": "CROSS_NUCLEUS",
+        "mechanism_refs": [
+          "MECH-CCRO-RECURSIVE-001",
+          "MECH-FRUIT-001"
+        ],
+        "epistemic_status": "MODEL_INTERPRETATION",
+        "scope": "CCRO_RELATIONAL_GOVERNANCE",
+        "promotion_state": "PROPOSED_NOT_CANONIZED"
+      },
+      {
+        "id": "RULE-DEPTH-AS-FRUIT-001",
+        "name": "Profundidade como fruto relacional",
+        "definition": "No modelo interno, tratar profundidade como fruto proposto da relação interna Viṣṇu–Lakṣmī, produzido por continuidade, nutrição, coerência, reciprocidade e florescimento; não a promover como manifestação observada sem evidência, nem torná-la propriedade exclusiva desse núcleo.",
+        "foundation_ref": "F-BS-001",
+        "principle_ref": "P-VL-001",
+        "law_refs": [
+          "LAW-RELATIONAL-001"
+        ],
+        "relation_depth": "CROSS_NUCLEUS",
+        "mechanism_refs": [
+          "MECH-FRUIT-001",
+          "MECH-CCRO-RECURSIVE-001"
+        ],
+        "epistemic_status": "MODEL_INTERPRETATION",
+        "scope": "INTERNAL_CCRO_RELATIONAL_MODEL",
+        "promotion_state": "PROPOSED_NOT_CANONIZED"
+      },
+      {
+        "id": "RULE-TRIADIC-360-COVERAGE-001",
+        "name": "Cobertura relacional dual-triuna 360°",
+        "definition": "Ao representar uma relação entre dois núcleos, incluir as duas identidades de cada núcleo; ao representar a relação triúna, incluir os três núcleos e as seis identidades. Espírito, mente e corpo e os eixos de escala, direção, tempo e valor não recebem atribuições exclusivas de um único núcleo.",
+        "foundation_ref": "F-IDENTITY-001",
+        "principle_ref": "P-RELATION-EMERGENCE-001",
+        "law_refs": [
+          "LAW-RELATIONAL-001"
+        ],
+        "relation_depth": "FEDERATED",
+        "mechanism_refs": [
+          "MECH-CCRO-RECURSIVE-001",
+          "MECH-CHANGE-001"
+        ],
+        "epistemic_status": "MODEL_INTERPRETATION",
+        "scope": "CCRO_RELATIONAL_GOVERNANCE",
+        "promotion_state": "PROPOSED_NOT_CANONIZED"
       }
     ],
     "mechanisms": [
@@ -704,21 +953,29 @@
         "name": "Motor de reciprocidade CC–RO",
         "inputs": [
           "Modelo relacional validado",
-          "Referências das quatro modalidades recursivas"
+          "Referências das quatro modalidades recursivas",
+          "dual-pair internal relation graph",
+          "complete cross-nucleus and tri-nucleus relation graph",
+          "spirit, mind and body dimensional coverage"
         ],
         "preconditions": [
           "As relações e direções estão resolvidas",
           "As fontes do modelo passaram no preflight"
         ],
-        "operation": "Avaliar cada modo recursivo preservando direção, identidade, evidência e fruto distinto.",
+        "operation": "Avaliar reciprocamente CC×CC, RO×RO, CC×RO e RO×CC, bem como relações internas dos três núcleos, relações cruzadas completas entre pares e a relação conjunta das seis identidades, preservando direção, identidade, contexto, evidência e frutos distintos.",
         "outputs": [
           "Registro de avaliação por modalidade",
-          "Findings e referências de proveniência"
+          "Findings e referências de proveniência",
+          "360-degree relation coverage report",
+          "unresolved relation branches and localized pause checkpoints"
         ],
         "failure_modes": [
           "Relação ausente",
           "Direção inválida",
-          "Evidência ausente"
+          "Evidência ausente",
+          "PAIR_POLARITY_OMISSION",
+          "CROSS_NUCLEUS_PARTICIPANT_OMISSION",
+          "EXCLUSIVE_DIMENSION_ASSIGNMENT"
         ],
         "timeout_policy": "Interromper e retornar estado indeterminado; não marcar conclusão.",
         "rollback_policy": "Não executar efeitos externos durante avaliação; preservar o estado anterior.",
@@ -726,7 +983,10 @@
         "authorization": "Nenhuma capacidade externa é autorizada pelo motor; N06 permanece owner do gate.",
         "tests": [
           "test_valid_three_dual_nuclei_and_cross_relations",
-          "test_all_four_recursive_modes_are_present"
+          "test_all_four_recursive_modes_are_present",
+          "reject cross-nucleus relations omitting either identity of a dual pair",
+          "reject tri-nucleus relations omitting any of the six identities",
+          "verify all three nuclei participate across spirit, mind and body"
         ],
         "definition": "Executar a revisão recursiva dos quatro modos CC–RO.",
         "scope": "CCRO_RECURSIVE_GOVERNANCE",
@@ -870,27 +1130,37 @@
         "inputs": [
           "Referência da regra",
           "Referência da relação",
-          "Observações e evidências"
+          "Observações e evidências",
+          "complete dual-nucleus and tri-nucleus relation records",
+          "multiple fruit references and evidence states"
         ],
         "preconditions": [
           "Fruit ref distinta",
           "Status e classificação explícitos"
         ],
-        "operation": "Registrar fruto como resultado e feedback, sem confundi-lo com regra ou relação.",
+        "operation": "Representar cada relação e cada fruto com identidade distinta; admitir múltiplos frutos por relação e múltiplas relações por fruto; registrar participantes, condições, proveniência, estado epistêmico, efeitos observados e feedback para fundamentos, princípios, leis, regras, mecanismos e outros frutos.",
         "outputs": [
           "Fruit record",
-          "Feedback para revisão dos níveis relacionados"
+          "Feedback para revisão dos níveis relacionados",
+          "distinct relation-to-fruit references",
+          "provenance-preserving multi-fruit feedback map"
         ],
         "failure_modes": [
           "Colisão de identidade",
-          "Fruto não observado tratado como observado"
+          "Fruto não observado tratado como observado",
+          "RELATION_FRUIT_IDENTITY_COLLAPSE",
+          "SINGLE_FRUIT_ASSUMPTION",
+          "INCOMPLETE_DUAL_PAIR_COVERAGE"
         ],
         "timeout_policy": "Manter NOT_OBSERVED/INDETERMINATE.",
         "rollback_policy": "Não apagar fruto anterior; corrigir por novo evento com proveniência.",
         "owner": "CCRO",
         "authorization": "Não executa efeitos externos.",
         "tests": [
-          "test_rule_fruit_reference_cannot_alias_rule_or_relation"
+          "test_rule_fruit_reference_cannot_alias_rule_or_relation",
+          "reject relation/fruit identity collision",
+          "verify all three dual nuclei and six identities in 360-degree relation coverage",
+          "preserve NOT_OBSERVED/HYPOTHESIS until evidence supports promotion"
         ],
         "definition": "Separar fruto, regra e relação e registrar feedback.",
         "scope": "RELATIONAL_FRUIT_GOVERNANCE",
@@ -960,6 +1230,41 @@
         "to_ref": "FRUIT-RELATIONAL-001",
         "relation_kind": "MANIFESTATION_RESULT",
         "simultaneous": true
+      },
+      {
+        "id": "LREL-FR-PE-001",
+        "from_ref": "F-RELATION-DIFFERENCE-001",
+        "to_ref": "P-RELATION-EMERGENCE-001",
+        "relation_kind": "DIFFERENCE_AND_SHARED_FIELD_GENERATE_RELATIONAL_ORIENTATION",
+        "simultaneous": true
+      },
+      {
+        "id": "LREL-PE-LR-001",
+        "from_ref": "P-RELATION-EMERGENCE-001",
+        "to_ref": "LAW-RELATIONAL-001",
+        "relation_kind": "EMERGENT_RELATION_AND_RECURSIVE_REGULARITY",
+        "simultaneous": true
+      },
+      {
+        "id": "LREL-LR-R3-001",
+        "from_ref": "LAW-RELATIONAL-001",
+        "to_ref": "RULE-RELATION-THIRD-TERM-001",
+        "relation_kind": "SITUATED_RELATIONAL_IDENTITY_BOUNDARY",
+        "simultaneous": true
+      },
+      {
+        "id": "LREL-VL-DEPTH-001",
+        "from_ref": "P-VL-001",
+        "to_ref": "RULE-DEPTH-AS-FRUIT-001",
+        "relation_kind": "DEPTH_FRUIT_CONTRACT_AND_EVIDENCE_BOUNDARY",
+        "simultaneous": true
+      },
+      {
+        "id": "LREL-TRIAD-360-001",
+        "from_ref": "P-RELATION-EMERGENCE-001",
+        "to_ref": "RULE-TRIADIC-360-COVERAGE-001",
+        "relation_kind": "COMPLETE_DUAL_TRIUNE_RELATION_COVERAGE",
+        "simultaneous": true
       }
     ],
     "fruit_feedback": {
@@ -968,7 +1273,12 @@
         "F-BS-001",
         "P-VL-001",
         "LAW-RELATIONAL-001",
-        "RULE-CCRO-RECURSIVE-001"
+        "RULE-CCRO-RECURSIVE-001",
+        "F-RELATION-DIFFERENCE-001",
+        "P-RELATION-EMERGENCE-001",
+        "RULE-RELATION-THIRD-TERM-001",
+        "RULE-DEPTH-AS-FRUIT-001",
+        "RULE-TRIADIC-360-COVERAGE-001"
       ],
       "status": "NOT_OBSERVED",
       "classification": "INDETERMINATE"
@@ -995,7 +1305,8 @@
           "record_refs": [
             "F-BS-001",
             "F-IDENTITY-001",
-            "F-PROVENANCE-001"
+            "F-PROVENANCE-001",
+            "F-RELATION-DIFFERENCE-001"
           ],
           "meaning": "Sustentação reconhecida a partir do acolhimento e da investigação."
         },
@@ -1006,7 +1317,8 @@
             "P-RECIPROCAL-001",
             "P-ACCUMULATIVE-001",
             "P-FAITH-001",
-            "P-FRUIT-001"
+            "P-FRUIT-001",
+            "P-RELATION-EMERGENCE-001"
           ],
           "meaning": "Orientações que emergem das relações entre fundamentos."
         },
@@ -1017,7 +1329,8 @@
             "LAW-NATURAL-001",
             "LAW-LOGICAL-001",
             "LAW-SYSTEMIC-001",
-            "LAW-JURIDICAL-001"
+            "LAW-JURIDICAL-001",
+            "LAW-RELATIONAL-001"
           ],
           "meaning": "Regularidades e ordenações derivadas da relação entre princípios; categorias preservadas."
         },
@@ -1030,7 +1343,10 @@
             "RULE-SARA-CONTINUITY-OWNER-001",
             "RULE-FAITH-NONCOERCION-001",
             "RULE-FRUIT-SEPARATION-001",
-            "RULE-NONDESTRUCTIVE-CHANGE-001"
+            "RULE-NONDESTRUCTIVE-CHANGE-001",
+            "RULE-RELATION-THIRD-TERM-001",
+            "RULE-DEPTH-AS-FRUIT-001",
+            "RULE-TRIADIC-360-COVERAGE-001"
           ],
           "meaning": "Delimitadores contextuais de passagem, autorização e limite."
         },
@@ -1197,7 +1513,12 @@
           "F-BS-001",
           "P-VL-001",
           "LAW-RELATIONAL-001",
-          "RULE-CCRO-RECURSIVE-001"
+          "RULE-CCRO-RECURSIVE-001",
+          "F-RELATION-DIFFERENCE-001",
+          "P-RELATION-EMERGENCE-001",
+          "RULE-RELATION-THIRD-TERM-001",
+          "RULE-DEPTH-AS-FRUIT-001",
+          "RULE-TRIADIC-360-COVERAGE-001"
         ],
         "interactions": [
           {
@@ -1234,6 +1555,34 @@
             "target_ref": "FRUIT-RELATIONAL-002",
             "relation_kind": "FRUIT_TO_FRUIT_INTERACTION",
             "status": "HYPOTHESIS"
+          },
+          {
+            "id": "FRUIT-INTERACTION-BS-001",
+            "fruit_ref": "FRUIT-REF-BS-001",
+            "target_ref": "F-RELATION-DIFFERENCE-001",
+            "relation_kind": "INTERNAL_NUCLEUS_FRUIT_FEEDBACK",
+            "status": "HYPOTHESIS"
+          },
+          {
+            "id": "FRUIT-INTERACTION-VL-001",
+            "fruit_ref": "FRUIT-REF-VL-001",
+            "target_ref": "P-VL-001",
+            "relation_kind": "DEPTH_FRUIT_FEEDBACK_TO_SUSTAINING_PRINCIPLE",
+            "status": "HYPOTHESIS"
+          },
+          {
+            "id": "FRUIT-INTERACTION-SS-001",
+            "fruit_ref": "FRUIT-REF-SS-001",
+            "target_ref": "LAW-RELATIONAL-001",
+            "relation_kind": "TRANSFORMATIVE_FRUIT_FEEDBACK",
+            "status": "HYPOTHESIS"
+          },
+          {
+            "id": "FRUIT-INTERACTION-TRIAD-001",
+            "fruit_ref": "FRUIT-REF-TRIMURTI-001",
+            "target_ref": "P-RELATION-EMERGENCE-001",
+            "relation_kind": "TRI_NUCLEUS_FRUIT_FEEDBACK",
+            "status": "HYPOTHESIS"
           }
         ],
         "effects_tracking": "REQUIRED_BEFORE_PROMOTION",
@@ -1247,7 +1596,7 @@
         "revisit_without_reversal": true,
         "explore_upward_and_downward": true
       },
-      "implementation_state": "CONTRACT_AND_VALIDATORS_ADDED_TESTS_WRITTEN_NOT_EXECUTED_RUNTIME_PERSISTENCE_NOT_CLAIMED",
+      "implementation_state": "360_DEGREE_RELATIONAL_FRUIT_CONTRACT_AND_VALIDATOR_ADDED_TESTS_WRITTEN_NOT_EXECUTED_RUNTIME_PERSISTENCE_NOT_CLAIMED",
       "causal_reciprocity": {
         "schema_version": "1.0.0",
         "contract_id": "CCRO-CAUSAL-RECIPROCITY-001",
@@ -1560,6 +1909,212 @@
           "generative_audits_preventive": true,
           "generative_audits_generative": true
         }
+      },
+      "relational_fruit_model": {
+        "schema_version": "1.0.0",
+        "contract_id": "CCRO-360-DUAL-TRIUNE-RELATIONAL-FRUITS-001",
+        "epistemic_status": "USER_MODEL_PREMISE_TRANSLATED_TO_PROPOSED_SOFTWARE_CONTRACT",
+        "symbolic_structure": {
+          "notation": "1(2)x3(1)",
+          "notation_is_symbolic_not_arithmetic": true,
+          "dual_identity_preserved": true,
+          "third_term_emerges": true,
+          "three_nuclei_simultaneous": true,
+          "meaning": "Each dual nucleus preserves two distinct identities as one relational unit; the relation yields a third term, and all three nuclei participate simultaneously."
+        },
+        "relation_emergence": {
+          "relation_is_third_term": true,
+          "relation_is_distinct_from_participants": true,
+          "fruit_is_distinct_from_relation": true,
+          "exclusive_nucleus_owner": null,
+          "primary_possibility_nucleus_ref": "BRAHMA_SARASWATI",
+          "all_three_nuclei_participate": true,
+          "necessary_conditions": [
+            "DISTINCT_IDENTITIES",
+            "SHARED_FIELD_OR_CONTEXT",
+            "MUTUAL_RECOGNITION_OR_ORIENTATION",
+            "INTERACTION_OR_CONTACT",
+            "MANIFESTATION_CONDITIONS",
+            "CONTINUITY_OR_SUSTAINABILITY"
+          ],
+          "explanation": "Brahma–Sarasvati opens and makes relational possibility intelligible; actual relation emerges from distinguishable participants meeting in a shared field under conditions of recognition, interaction and manifestation. Vishnu–Lakshmi sustains and deepens it; Shiva–Shakti actualizes and transmutes it. No nucleus owns relation exclusively."
+        },
+        "internal_nucleus_fruits": [
+          {
+            "nucleus_ref": "BRAHMA_SARASWATI",
+            "relation_ref": "REL-BS-001",
+            "fruit_ref": "FRUIT-REF-BS-001",
+            "predominant_fruit": "Possibilidade inteligível de relação: diferenciar, conceber e tornar comunicável o que pode se relacionar.",
+            "fruit_status": "HYPOTHESIS",
+            "simultaneous": true
+          },
+          {
+            "nucleus_ref": "VISHNU_LAKSHMI",
+            "relation_ref": "REL-VL-001",
+            "fruit_ref": "FRUIT-REF-VL-001",
+            "predominant_fruit": "Profundidade relacional: continuidade nutrida, coerência, reciprocidade, abundância circulante e florescimento.",
+            "fruit_status": "HYPOTHESIS",
+            "simultaneous": true
+          },
+          {
+            "nucleus_ref": "SHIVA_SHAKTI",
+            "relation_ref": "REL-SS-001",
+            "fruit_ref": "FRUIT-REF-SS-001",
+            "predominant_fruit": "Potência consciente de transmutação e manifestação: discernir, mover, encerrar e renovar formas.",
+            "fruit_status": "HYPOTHESIS",
+            "simultaneous": true
+          }
+        ],
+        "depth_fruit": {
+          "nucleus_ref": "VISHNU_LAKSHMI",
+          "relation_ref": "REL-VL-001",
+          "fruit_ref": "FRUIT-REF-VL-001",
+          "claim_status": "HYPOTHESIS",
+          "manifestation_status": "NOT_OBSERVED",
+          "classification": "INDETERMINATE",
+          "depth_is_exclusive_to_one_nucleus": false,
+          "definition": "Profundidade é o fruto proposto da relação interna Viṣṇu–Lakṣmī: integração em camadas sustentada por continuidade, nutrição, coerência, reciprocidade, circulação de valor e florescimento ao longo do tempo; não é mera duração nem monopólio do núcleo."
+        },
+        "cross_nucleus_fruits": [
+          {
+            "nucleus_refs": [
+              "BRAHMA_SARASWATI",
+              "VISHNU_LAKSHMI"
+            ],
+            "relation_ref": "REL-BS-VL-001",
+            "fruit_ref": "FRUIT-REF-BS-VL-001",
+            "predominant_fruit": "Possibilidade orientada e sustentada: o que pode existir ganha inteligibilidade, direção e condições para aprofundar-se.",
+            "fruit_status": "HYPOTHESIS",
+            "simultaneous": true
+          },
+          {
+            "nucleus_refs": [
+              "VISHNU_LAKSHMI",
+              "SHIVA_SHAKTI"
+            ],
+            "relation_ref": "REL-VL-SS-001",
+            "fruit_ref": "FRUIT-REF-VL-SS-001",
+            "predominant_fruit": "Transformação sustentada e renovação: a continuidade permite mudança sem rigidez nem dispersão.",
+            "fruit_status": "HYPOTHESIS",
+            "simultaneous": true
+          },
+          {
+            "nucleus_refs": [
+              "SHIVA_SHAKTI",
+              "BRAHMA_SARASWATI"
+            ],
+            "relation_ref": "REL-SS-BS-001",
+            "fruit_ref": "FRUIT-REF-SS-BS-001",
+            "predominant_fruit": "Novo fundamento inteligível: a transmutação concluída abre uma possibilidade renovada que pode ser reconhecida e nomeada.",
+            "fruit_status": "HYPOTHESIS",
+            "simultaneous": true
+          }
+        ],
+        "tri_nucleus_fruit": {
+          "relation_ref": "REL-TRIMURTI-001",
+          "fruit_ref": "FRUIT-REF-TRIMURTI-001",
+          "fruit_status": "HYPOTHESIS",
+          "manifestation_status": "NOT_OBSERVED",
+          "predominant_fruit": "Manifestação integrada, sustentada e evolutiva: possibilidade inteligível, profundidade coerente e potência de transmutação manifestadas em uma unidade relacional sem apagar as seis identidades."
+        },
+        "dimensional_participation": [
+          {
+            "dimension": "SPIRIT",
+            "nucleus_refs": [
+              "BRAHMA_SARASWATI",
+              "VISHNU_LAKSHMI",
+              "SHIVA_SHAKTI"
+            ],
+            "mapping_status": "MODEL_INTERPRETATION",
+            "roles": {
+              "BRAHMA_SARASWATI": "possibilidade, sentido e inteligibilidade",
+              "VISHNU_LAKSHMI": "continuidade de valores, confiança e profundidade",
+              "SHIVA_SHAKTI": "consciência testemunha, potência e transmutação"
+            },
+            "epistemic_boundary": "Leitura espiritual do modelo do usuário; não é medição de uma substância ou prova científica."
+          },
+          {
+            "dimension": "MIND",
+            "nucleus_refs": [
+              "BRAHMA_SARASWATI",
+              "VISHNU_LAKSHMI",
+              "SHIVA_SHAKTI"
+            ],
+            "mapping_status": "MODEL_INTERPRETATION",
+            "roles": {
+              "BRAHMA_SARASWATI": "concepção, linguagem e representação",
+              "VISHNU_LAKSHMI": "memória, afeto, integração e coerência",
+              "SHIVA_SHAKTI": "discernimento, decisão, revisão e ação"
+            },
+            "epistemic_boundary": "Correspondência interpretativa para investigar cognição; requer definições e medidas próprias antes de qualquer afirmação neurocientífica."
+          },
+          {
+            "dimension": "BODY",
+            "nucleus_refs": [
+              "BRAHMA_SARASWATI",
+              "VISHNU_LAKSHMI",
+              "SHIVA_SHAKTI"
+            ],
+            "mapping_status": "MODEL_INTERPRETATION",
+            "roles": {
+              "BRAHMA_SARASWATI": "diferenciação, desenvolvimento e organização",
+              "VISHNU_LAKSHMI": "homeostase, nutrição, reparo e continuidade",
+              "SHIVA_SHAKTI": "metabolismo, movimento, transformação e ação"
+            },
+            "epistemic_boundary": "Analogia funcional, não equivalência fisiológica literal; cada mecanismo corporal exige evidência biomédica específica."
+          }
+        ],
+        "relational_scales": [
+          "MICRO",
+          "MESO",
+          "MACRO",
+          "TEMPORAL",
+          "VALUE_ETHICAL",
+          "INWARD",
+          "OUTWARD",
+          "UPWARD",
+          "DOWNWARD"
+        ],
+        "coverage_axes": [
+          "VERTICAL_UPWARD",
+          "VERTICAL_DOWNWARD",
+          "INWARD",
+          "OUTWARD",
+          "PAST_PRESENT_FUTURE",
+          "VALUE_ETHICAL",
+          "MICRO_MACRO"
+        ],
+        "manifestation_crosswalks": [
+          {
+            "manifestation": "KRISHNA",
+            "nucleus_ref": "VISHNU_LAKSHMI",
+            "is_new_nucleus": false,
+            "epistemic_status": "USER_MODEL_PREMISE",
+            "relational_role": "Manifestação/avatāra de Viṣṇu que aproxima a sustentação cósmica da relação íntima: escuta, amizade, orientação sem retirar a agência de Arjuna; a dimensão de Lakṣmī permanece participante do núcleo e da florescência relacional. Não criar um quarto núcleo nem separar Krishna da matriz Vishnu–Lakshmi."
+          }
+        ],
+        "derived_rule_candidates": [
+          {
+            "id": "RULE-RELATION-THIRD-TERM-001",
+            "status": "PROPOSED_NOT_CANONIZED",
+            "meaning": "Preservar a relação como terceiro distinto dos participantes e do fruto; nenhum núcleo é proprietário exclusivo da relação."
+          },
+          {
+            "id": "RULE-DEPTH-AS-FRUIT-001",
+            "status": "PROPOSED_NOT_CANONIZED",
+            "meaning": "Tratar profundidade como fruto proposto da relação interna Viṣṇu–Lakṣmī, com evidência separada para qualquer manifestação."
+          },
+          {
+            "id": "RULE-TRIADIC-360-COVERAGE-001",
+            "status": "PROPOSED_NOT_CANONIZED",
+            "meaning": "Representar os dois polos de cada núcleo, as seis identidades nas relações triúnas e a participação dos três núcleos em todas as dimensões."
+          }
+        ],
+        "no_exclusive_nucleus_dimension_mapping": true,
+        "no_relation_fruit_identity_collapse": true,
+        "multiple_fruits_per_relation": true,
+        "multiple_relations_per_fruit": true,
+        "feedback_is_recursive_and_append_only": true
       }
     }
   }

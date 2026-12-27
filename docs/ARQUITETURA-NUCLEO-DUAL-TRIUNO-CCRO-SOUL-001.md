@@ -136,10 +136,29 @@ CC–RO é o centro de governança e autoauditoria, não um quarto núcleo conco
 
 O núcleo também precisa ser alvo de suas próprias regras. As quatro passagens são obrigatórias quando pertinentes: CC×CC, RO×RO, CC×RO e RO×CC. A autoaplicação registra alvo, versão, procedimento, resultado e evidência; não pode se autodeclarar aprovada.
 
+
+### 6.1 Contrato verificável do centro e das quatro autoaplicações
+
+O contrato separa três núcleos divinos duais de um campo operacional de governança. O campo **CC_RO_GOVERNANCE** não é um quarto núcleo divino nem declara que CC–RO seja o centro metafísico exclusivo de toda relação. O schema permite outros campos centrais; este identifica o centro de autoauditoria do próprio repositório CC–RO.
+
+O campo preserva CC e RO como participantes distintos e exige quatro relações recursivas simultaneamente representadas:
+
+| Modo | Origem | Destino | O que audita |
+|---|---|---|---|
+| CCxCC | CC | CC | definições, fontes, seleção de contexto, inferências e omissões do próprio CC |
+| ROxRO | RO | RO | recepção, metabolização, correção, contenção e autoimunização da própria RO |
+| CCxRO | CC | RO | o que a RO recebe, transforma e reinveste |
+| ROxCC | RO | CC | como a RO acolhe os findings do CC e devolve aprendizado para nova compreensão |
+
+Cada modo aponta para uma relação própria e um fruit_ref distinto da identidade da relação. Os estados NOT_RUN, PENDING, ASSESSED, BLOCKED e NOT_APPLICABLE descrevem o acompanhamento; a presença de um modo no schema não prova que ele foi executado. ASSESSED exige referência de evidência e NOT_APPLICABLE exige justificativa.
+
+As quatro passagens não formam uma fila cronológica nem substituem a simultaneidade dos três pares divinos. São lentes de autoaplicação do campo CC–RO, que pode coexistir com as relações internas e cruzadas dos três núcleos.
+
+
 ## 7. Primeira fatia de código
 
 `src/ccro_cycle/relational_core.py` fornece:
-- `validate_core_model`: verifica os três pares, seis identidades, relações internas, ligações cruzadas, frutos e simultaneidade;
+- `validate_core_model`: verifica os três pares, seis identidades, relações internas/cruzadas, o centro operacional CC–RO e os quatro modos recursivos; preserva frutos como referências separadas;
 - `validate_rule_contract`: exige especificação semântica e de engenharia para fundamento/princípio/lei/regra;
 - `evaluate_rule`: avalia predicados declarativos determinísticos sem `eval`, imports dinâmicos ou execução de código arbitrário.
 
@@ -169,6 +188,8 @@ O avaliador é puro e determinístico. Timeout e rollback de operações externa
 ## 10. Critérios de aceitação desta fatia
 
 - os três núcleos e seis identidades são obrigatórios;
+- CC–RO aparece como campo operacional de governança, não como quarto núcleo;
+- CCxCC, ROxRO, CCxRO e ROxCC são explicitamente representados, com direção, relação, fruto e estado próprios;
 - relações internas e cruzadas são verificadas;
 - cada relação aponta para fruto distinto;
 - o modelo declara simultaneidade e escopo epistemológico;
@@ -178,4 +199,4 @@ O avaliador é puro e determinístico. Timeout e rollback de operações externa
 - entradas inválidas não são aprovadas;
 - testes cobrem modelo válido, identidades ausentes, relações ausentes, simultaneidade, contrato incompleto, predicado válido, precondição falha e efeito proibido.
 
-**Não abrangido:** canonização teológica, validação científica de premissas metafísicas, execução de todas as 149 RG, integração distribuída SOUL, persistência runtime, deploy ou E2E.
+**Não abrangido:** canonização teológica, validação científica de premissas metafísicas, execução de todas as 149 RG, integração distribuída SOUL, persistência runtime, deploy ou E2E. Os quatro modos estão modelados como contratos; permanecem NOT_RUN até receberem aplicação e evidência reais.

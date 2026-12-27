@@ -822,5 +822,28 @@
       "rationale": "Quarentena preserva sem descarte; aposentadoria encerra ciclo de vida de forma controlada."
     }
   ],
-  "organ_dependency_state": "CANDIDATE_GRAPH_REQUIRES_VALIDATION_AGAINST_FULL_ORGAN_CONTRACTS_AND_RUNTIME"
+  "organ_dependency_state": "CANDIDATE_GRAPH_REQUIRES_VALIDATION_AGAINST_FULL_ORGAN_CONTRACTS_AND_RUNTIME",
+  "source_recovery_events": [
+    {
+      "event_id": "SOURCE-RECOVERY-2026-12-27-MANIFESTATIONS-V6",
+      "source_path": "data/manifestations.v6.json",
+      "source_blob_sha": "0675e2190b39096b55ff97fc115ccaaca299bad1",
+      "recovery_commit": "0ab7426daa477277caf8d31da138932f79c11e63",
+      "exact_readback_verified": true,
+      "recovered_at": "2026-12-27",
+      "state": "SOURCE_RECOVERED; ORGAN_SEMANTIC_REVIEW_STILL_PENDING"
+    },
+    {
+      "event_id": "SOURCE-RECOVERY-2026-12-27-TOCHA-V20",
+      "original_source_ref": "audit/rg159-170-soul-360-2026-12-22:data/tocha.v20.json",
+      "recovered_copy_path": "data/recovered/tocha.v20.json",
+      "source_blob_sha": "f59d61b1641ad8a02cc0ad7d4a34f4b422a019bd",
+      "recovery_commit": "d324f525239849f3e0c39f321c0929ff2afdde23",
+      "exact_readback_verified": true,
+      "recovered_at": "2026-12-27",
+      "snapshot_kind": "METADATA_AND_COUNTS_ONLY",
+      "record_level_rule_array_present": false,
+      "state": "SNAPSHOT_RECOVERED; 168_RULE_RECORD_RECONCILIATION_STILL_BLOCKED"
+    }
+  ]
 }

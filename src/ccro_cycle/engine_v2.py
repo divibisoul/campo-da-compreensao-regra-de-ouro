@@ -146,7 +146,7 @@ def build_global_reapplication_targets(rules_doc: dict[str, Any], manifestations
     for i,item in enumerate(manifestations.get("systems", []),1): add(f"SYSTEM-{i:02d}","system",item.get("name",str(item)))
     for i,item in enumerate(manifestations.get("families", []),1): add(f"FAMILY-{i:02d}","family",item)
     for i,label in enumerate(manifestations.get("audit_dimensions", []),1):
-        add(f"AUDIT-DIMENSION-{i:02d}","ctc_dimension",label,
+        add(f"AUDIT-DIMENSION-{i:02d}","audit_dimension",label,
             namespace="CTC-14",canonicality="CANDIDATE_DIMENSION_NOT_T01_T14")
     for i in range(len(manifestations.get("audit_dimensions", []))+1,15):
         add(f"AUDIT-DIMENSION-SLOT-{i:02d}","ctc_dimension_slot","Definição canônica pendente",
@@ -177,10 +177,10 @@ def build_global_reapplication_targets(rules_doc: dict[str, Any], manifestations
     add("CLAIM-STATUS-MODEL","epistemic_model","Classificação epistemológica aplicada a afirmações (claims), não a entidades")
     for i in range(1,9):
         add(f"STATE-SLOT-{i:02d}","claim_state_slot","Estado epistemológico de claim; definição canônica pendente",
-            structure_id="CC-1-30-1",component_role="claim_state_slot",canonicality="BLOCKED_SOURCE")
+            structure_id="CC-1-30-1",component_role="claim_state_slot",canonicality="BLOCKED_SOURCE",cycle_executed=False)
     for i in range(1,4):
         add(f"GATE-{i}","gate","Critérios canônicos pendentes",
-            structure_id="CC-1-30-1",component_role="gate",canonicality="BLOCKED_SOURCE")
+            structure_id="CC-1-30-1",component_role="gate",canonicality="BLOCKED_SOURCE",cycle_executed=False)
     organ_doc = organ_inventory or {}
     organ_section = organ_doc.get("organ_inventory", {})
     organs = organ_section.get("organs", [])

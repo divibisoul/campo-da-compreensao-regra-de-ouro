@@ -165,11 +165,12 @@ def build_global_reapplication_targets(
     rules_doc: dict[str, Any],
     manifestations: dict[str, Any],
     organ_inventory: dict[str, Any] | None = None,
+    repository_root: Path | None = None,
 ) -> list[dict[str, Any]]:
     if organ_inventory is None:
         inventory_path = Path(__file__).resolve().parents[2] / "data" / "ccro-rule-family-inventory.v1.json"
         organ_inventory = load_json(inventory_path)
-    organ_audit = audit_organ_inventory(organ_inventory)
+    organ_audit = audit_organ_inventory(organ_inventory, repository_root)
     organ_section = organ_inventory["organ_inventory"]
     targets: list[dict[str, Any]] = []
     def add(target_id: str, target_type: str, label: str, **metadata: Any) -> None:
@@ -244,6 +245,7 @@ def build_global_reapplication_targets(
             source_definition=organ_definition,
             source_ref=organ_audit["source_ref"],source_sha=organ_audit["source_sha"],
             source_provenance_state=organ_audit["source_provenance_state"],
+            inventory_record_id=organ_audit["record_id"],inventory_status=organ_audit["inventory_status"],
             canonicality="BLOCKED_SOURCE",
             semantic_review_state="RECEIVED_NOT_SEMANTICALLY_REVIEWED",
             five_layers_state="CONTENT_PENDING_FOR_ALL_19",cycle_executed=False)
@@ -413,7 +415,7 @@ def cycle(item_id: str, tocha_path: Path, rules_path: Path, config_path: Path,
     cycle_input=load_json(cycle_input_path) if cycle_input_path else {}
     rules_by_id={r["id"]:r for r in rules_doc.get("rules",[])}
     inventory=audit_inventory(tocha,rules_doc)
-    targets=build_global_reapplication_targets(rules_doc,manifestations,organ_inventory)
+    targets=build_global_reapplication_targets(rules_doc,manifestations,organ_inventory,Path(__file__).resolve().parents[2])
     cycle_id="CYC-"+uuid.uuid4().hex
     findings=[]
     if organ_inventory_audit["source_provenance_state"] != "VERIFIED":
@@ -460,6 +462,7 @@ def cycle(item_id: str, tocha_path: Path, rules_path: Path, config_path: Path,
     reapply_id="REAPPLY-"+cycle_id
     reapplication={"reapplication_id":reapply_id,"created_by_cycle":cycle_id,
         "governed_by":["RG-128","RG-129"],"status":"FILA_GLOBAL_ATIVA",
+        "organ_inventory_audit":organ_inventory_audit,
         "scope_type":"FULL_GLOBAL_SCOPE","target_count":len(targets),
         "targets":[{**x,"status":"PENDENTE_DE_ENTRADA","cycle_executed":False,"evidence_refs":[]} for x in targets],
         "completed_target_count":0,"cycle_executed":False,"created_at":now(),

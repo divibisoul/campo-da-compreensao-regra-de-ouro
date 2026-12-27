@@ -419,7 +419,7 @@ jobs:
               "reciprocal_operations": operations,
               "self_application": {
                   "status": "COMPLETED",
-                  "targeted_objects": ["formula", "cycle-engine", "evidence-validator", "series"],
+                  "targeted_objects": ["formula", "CC", "RO", "executor", "evidence-validator", "horizon", "series"],
                   "result": "The executor checked that no new RG was fabricated, C1/C2 were applied at all nested positions, sources were verified, and the incomplete global state was not promoted.",
                   "evidence_refs": engine_ref + test_ref + application_ref,
               },

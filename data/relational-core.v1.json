@@ -34,7 +34,7 @@
     },
     {
       "path": "src/ccro_cycle/relational_core.py",
-      "git_blob_sha1": "72919341954a2f789ddae1ab8e55ff0f3c30e72f",
+      "git_blob_sha1": "ff132492216cc1eabe39088080658e2545d6975c",
       "role": "Dual-triune model and rule contract validator; self-audit source."
     },
     {
@@ -86,6 +86,16 @@
       "path": "docs/CCRO-DOMAIN-REGISTRY-v1.0.md",
       "git_blob_sha1": "0da2ab05399663499fa3299ad42cb1f9cf32093a",
       "role": "Domain registry and recursive self-audit specification."
+    },
+    {
+      "path": "docs/CCRO-RECURSIVE-MECHANISM-AUDIT-2026-12-27.md",
+      "git_blob_sha1": "6e290ede9e63e0bd0de31b18bab0ff81692158e9",
+      "role": "specification of proposed recursive mechanism rule and epistemic state transitions"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-12-27-mechanism-recursivity.md",
+      "git_blob_sha1": "dbc4ec475cbf08bb5f99780ec4ef3bc6e548b927",
+      "role": "implementation plan and acceptance criteria"
     }
   ],
   "nuclei": [
@@ -1207,7 +1217,7 @@
         "revisit_without_reversal": true,
         "explore_upward_and_downward": true
       },
-      "implementation_state": "STRUCTURAL_CONTRACT_AND_VALIDATOR_INTEGRATED_TESTS_PENDING_RUNTIME_PERSISTENCE_NOT_CLAIMED",
+      "implementation_state": "CONTRACT_AND_VALIDATORS_ADDED_TESTS_NOT_EXECUTED_RUNTIME_PERSISTENCE_NOT_CLAIMED",
       "causal_reciprocity": {
         "schema_version": "1.0.0",
         "contract_id": "CCRO-CAUSAL-RECIPROCITY-001",
@@ -1319,6 +1329,191 @@
         "continuation_requires_checkpoint_and_resources": true,
         "no_infinite_runtime_loop": true,
         "meaning": "A abertura é epistemicamente não terminal; cada execução computacional continua limitada, verificável e retomável por checkpoint."
+      },
+      "continuous_welcome": {
+        "id": "CCRO-CONTINUOUS-WELCOME-001",
+        "active_through_all_stages": true,
+        "stage_refs": [
+          "FOUNDATIONS",
+          "PRINCIPLES",
+          "LAWS",
+          "SITUATED_RULES",
+          "MECHANISMS",
+          "MANIFESTATION",
+          "FRUITS"
+        ],
+        "reopen_on_new_relations": true,
+        "reopen_on_new_evidence": true,
+        "reopen_on_new_effects": true,
+        "reopen_triggers": [
+          "NEW_RELATION",
+          "NEW_EVIDENCE",
+          "NEW_EFFECT",
+          "CONTRADICTION",
+          "NEW_LIMIT"
+        ],
+        "investigation_does_not_end_at_intake": true,
+        "accumulation_without_investigation_allowed": false,
+        "history_preserved": true,
+        "epistemic_state": "PROPOSED"
+      },
+      "knowledge_state_machine": {
+        "id": "CCRO-KNOWLEDGE-STATE-MACHINE-001",
+        "states": [
+          "IDENTIFIED",
+          "INVESTIGATED",
+          "ASSIMILATED",
+          "PROJECTED",
+          "APPLIED",
+          "TESTED",
+          "VALIDATED"
+        ],
+        "transitions": [
+          {
+            "from": "IDENTIFIED",
+            "to": "INVESTIGATED",
+            "required_evidence": [
+              "identity",
+              "origin",
+              "provenance",
+              "relations",
+              "conditions",
+              "limits",
+              "possibilities",
+              "effects",
+              "history"
+            ]
+          },
+          {
+            "from": "INVESTIGATED",
+            "to": "ASSIMILATED",
+            "required_evidence": [
+              "foundation_refs",
+              "coherence_review",
+              "unresolved_gaps"
+            ]
+          },
+          {
+            "from": "ASSIMILATED",
+            "to": "PROJECTED",
+            "required_evidence": [
+              "design_scope",
+              "failure_modes",
+              "acceptance_criteria"
+            ]
+          },
+          {
+            "from": "PROJECTED",
+            "to": "APPLIED",
+            "required_evidence": [
+              "owner",
+              "authorization",
+              "preconditions",
+              "rollback_plan"
+            ]
+          },
+          {
+            "from": "APPLIED",
+            "to": "TESTED",
+            "required_evidence": [
+              "test_definition",
+              "observed_outputs",
+              "test_results"
+            ]
+          },
+          {
+            "from": "TESTED",
+            "to": "VALIDATED",
+            "required_evidence": [
+              "test_results",
+              "evidence_refs",
+              "validation_scope",
+              "limitations",
+              "independent_review"
+            ]
+          }
+        ],
+        "no_skipped_states": true,
+        "validated_scope_bound": true,
+        "validation_does_not_imply_global_truth": true,
+        "reopening_policy": {
+          "allowed": true,
+          "requires_reason": true,
+          "requires_provenance": true,
+          "history_policy": "APPEND_ONLY"
+        },
+        "implementation_state": "PURE_VALIDATOR_ADDED_RUNTIME_LEDGER_NOT_IMPLEMENTED"
+      },
+      "mechanism_recursivity": {
+        "id": "CCRO-MECHANISM-RECURSIVITY-001",
+        "version": "0.1.0",
+        "proposal_status": "PROPOSED_NOT_CANONIZED",
+        "owner": "CCRO_GOVERNANCE",
+        "audit_scope": "ALL_REGISTERED_MECHANISMS",
+        "audited_mechanism_refs": [
+          "MECH-CCRO-RECURSIVE-001",
+          "MECH-FAIL-CLOSED-001",
+          "MECH-EVIDENCE-001",
+          "MECH-CONTINUITY-001",
+          "MECH-FAITH-001",
+          "MECH-FRUIT-001",
+          "MECH-CHANGE-001"
+        ],
+        "preventive_mechanism_refs": [
+          "MECH-FAIL-CLOSED-001",
+          "MECH-EVIDENCE-001"
+        ],
+        "generative_mechanism_refs": [
+          "MECH-CHANGE-001",
+          "MECH-CCRO-RECURSIVE-001"
+        ],
+        "self_audit_required": true,
+        "cross_audit_required": true,
+        "no_mechanism_exempt_from_audit": true,
+        "audit_dimensions": [
+          "IDENTITY",
+          "ORIGIN",
+          "PURPOSE",
+          "INPUTS",
+          "PRECONDITIONS",
+          "OPERATION",
+          "OUTPUTS",
+          "OBSERVED_EFFECTS",
+          "UNINTENDED_EFFECTS",
+          "FAILURE_MODES",
+          "PROVENANCE",
+          "TESTS",
+          "ROLLBACK"
+        ],
+        "preventive_failure_checks": [
+          "OVERRESTRICTION",
+          "FALSE_POSITIVE",
+          "LEGITIMATE_POSSIBILITY_SUPPRESSION"
+        ],
+        "generative_failure_checks": [
+          "UNSUSTAINED_CHANGE",
+          "INSTABILITY",
+          "SEMANTIC_DRIFT",
+          "UNBOUNDED_MUTATION"
+        ],
+        "pause_affected_mechanism_on_unsupported_or_harmful_effect": true,
+        "resume_requires": [
+          "ROOT_CAUSE_REVIEW",
+          "REVISED_CONDITIONS",
+          "REGRESSION_TESTS",
+          "EVIDENCE_REVIEW",
+          "PROVENANCE"
+        ],
+        "fruit_feedback_targets": [
+          "MECHANISM",
+          "FOUNDATIONS",
+          "PRINCIPLES",
+          "SITUATED_RULES",
+          "RELATED_FRUITS"
+        ],
+        "fruit_feedback_reopens_audit": true,
+        "no_unbounded_self_modification": true,
+        "implementation_state": "CONTRACT_AND_STATIC_VALIDATOR_ADDED_RUNTIME_EFFECT_LEDGER_NOT_IMPLEMENTED"
       }
     }
   }

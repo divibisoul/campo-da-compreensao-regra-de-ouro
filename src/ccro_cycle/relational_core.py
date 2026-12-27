@@ -277,7 +277,7 @@ def _validate_generation_contract(contract: Any, registry: dict[str, Any], recor
             {"from": source, "to": target, "required_evidence": list(requirements)}
             for (source, target), requirements in KNOWLEDGE_TRANSITION_REQUIREMENTS.items()
         ]
-        if knowledge_machine.get("transitions") != expected_transitions or knowledge_machine.get("no_skipped_states") is not True or knowledge_machine.get("validated_scope_bound") is not True or knowledge_machine.get("validation_does_not_imply_global_truth") is not True:
+        if knowledge_machine.get("state_meanings") != KNOWLEDGE_STATE_MEANINGS or knowledge_machine.get("transitions") != expected_transitions or knowledge_machine.get("no_skipped_states") is not True or knowledge_machine.get("validated_scope_bound") is not True or knowledge_machine.get("validation_does_not_imply_global_truth") is not True:
             findings.append(_finding("KNOWLEDGE_STATE_TRANSITIONS_INVALID", "generation_contract.knowledge_state_machine.transitions", "Each adjacent transition requires its exact evidence gate; validation remains scope-bound."))
         reopen_policy = knowledge_machine.get("reopening_policy")
         if not isinstance(reopen_policy, dict) or reopen_policy.get("allowed") is not True or reopen_policy.get("requires_reason") is not True or reopen_policy.get("requires_provenance") is not True or reopen_policy.get("history_policy") != "APPEND_ONLY":

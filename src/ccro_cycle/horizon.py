@@ -820,18 +820,42 @@ def _validate_cycle_input_absorptions(
 
 
 def _validate_canonical_preflight(preflight: Any, evidence_dir: Path) -> list[str]:
-    """Prevent a local target pass from bypassing unresolved global definitions."""
+    """Expose every blocked canonical definition instead of collapsing the gate to one opaque finding."""
     findings: list[str] = []
-    if not isinstance(preflight, dict) or preflight.get("status") != "PASS":
-        return ["CANONICAL_PREFLIGHT_MISSING_OR_BLOCKED"]
+    if not isinstance(preflight, dict):
+        return ["CANONICAL_PREFLIGHT_MISSING"]
+    status = preflight.get("status")
+    if status not in {"PASS", "BLOCKED"}:
+        return ["CANONICAL_PREFLIGHT_STATUS_INVALID"]
     checks = preflight.get("checks")
     if not isinstance(checks, dict):
         return ["CANONICAL_PREFLIGHT_CHECKS_MISSING"]
+
+    expected_checks = set(CANONICAL_PREFLIGHT_CHECKS)
+    if set(checks) != expected_checks:
+        findings.append("CANONICAL_PREFLIGHT_CHECK_SET_MISMATCH")
+    blocked_count = 0
+    if status == "BLOCKED":
+        findings.append("CANONICAL_PREFLIGHT_BLOCKED")
+
     for check_id in CANONICAL_PREFLIGHT_CHECKS:
         item = checks.get(check_id)
-        if not isinstance(item, dict) or item.get("status") != "PASS":
+        if not isinstance(item, dict):
             findings.append(f"CANONICAL_DEFINITION_UNRECOVERED:{check_id}")
+            blocked_count += 1
             continue
+
+        if item.get("status") != "PASS":
+            findings.append(f"CANONICAL_DEFINITION_UNRECOVERED:{check_id}")
+            blocked_count += 1
+            _verify_refs(
+                item.get("evidence_refs"),
+                evidence_dir,
+                f"canonical-preflight:{check_id}:blocked-evidence",
+                findings,
+            )
+            continue
+
         trusted = TRUSTED_CANONICAL_DEFINITION_SHAS.get(check_id)
         if not isinstance(trusted, dict) or not trusted:
             findings.append(f"CANONICAL_SOURCE_NOT_TRUSTED:{check_id}")
@@ -843,9 +867,13 @@ def _validate_canonical_preflight(preflight: Any, evidence_dir: Path) -> list[st
         refs = [{"path": path, "sha256": digest} for path, digest in trusted.items()]
         _verify_refs(refs, evidence_dir, f"canonical-preflight:{check_id}", findings)
         _verify_refs(item.get("evidence_refs"), evidence_dir, f"canonical-preflight:{check_id}:audit", findings)
-    _verify_refs(preflight.get("evidence_refs"), evidence_dir, "canonical-preflight:integrated", findings)
-    return findings
 
+    _verify_refs(preflight.get("evidence_refs"), evidence_dir, "canonical-preflight:integrated", findings)
+    if status == "PASS" and blocked_count:
+        findings.append("CANONICAL_PREFLIGHT_STATUS_CONTRADICTS_CHECKS")
+    if status == "BLOCKED" and blocked_count == 0:
+        findings.append("CANONICAL_PREFLIGHT_BLOCKED_WITHOUT_BLOCKERS")
+    return sorted(set(findings))
 
 def load_relational_core_preflight(model_path: Path | None = None) -> dict[str, Any]:
     """Public preflight entry point shared by the existing engine and horizon validators."""

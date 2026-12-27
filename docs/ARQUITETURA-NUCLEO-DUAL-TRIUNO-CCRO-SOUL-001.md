@@ -162,7 +162,7 @@ As quatro passagens não formam uma fila cronológica nem substituem a simultane
 - `validate_rule_contract`: exige especificação semântica e de engenharia para fundamento/princípio/lei/regra;
 - `evaluate_rule`: avalia predicados declarativos determinísticos sem `eval`, imports dinâmicos ou execução de código arbitrário.
 
-O módulo não realiza I/O, não grava memória, não autoriza chamadas externas e não substitui o motor de ciclos. É uma primeira capacidade de domínio, não a implantação total.
+O módulo não realiza I/O, não grava memória, não autoriza chamadas externas e não substitui o motor de ciclos. É uma primeira capacidade de domínio, não a implantação total. O horizonte existente reutiliza o mesmo contrato ordenado de quatro modos por meio de RECIPROCAL_OPERATIONS; a validação de execução e evidências continua pertencendo ao horizonte, sem um executor paralelo.
 
 ## 8. Estados e falhas
 
@@ -180,7 +180,7 @@ O avaliador é puro e determinístico. Timeout e rollback de operações externa
 1. **Esta branch:** contrato dual-triuno e avaliador determinístico de predicados; testes unitários.
 2. **Próximo incremento:** reconciliar os contratos de fruto/fusion/horizon_update das PRs #11 e #14; não duplicar.
 3. **Depois:** mapear RG existentes aos campos e predicados executáveis; manter bloqueadas as formulações históricas ausentes.
-4. **Depois:** integrar o módulo ao `engine_v2` por uma chamada explícita de validação/preflight.
+4. **Depois:** integrar a validação do modelo ao preflight do horizonte existente, com fonte declarativa e evidência; não criar uma fila ou executor paralelo. `engine_v2` permanece responsável pelo ciclo de recuperação e pelo inventário.
 5. **Depois:** ligar a camada de continuidade à autoridade SARA por contrato existente; não criar ledger paralelo.
 6. **Depois:** adaptadores por núcleo SOUL e testes de integração N01–N07/SARA.
 7. **Por último:** executar lotes semânticos com evidência individual e reauditoria global.

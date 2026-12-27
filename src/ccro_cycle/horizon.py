@@ -16,6 +16,7 @@ from pathlib import Path
 from typing import Any
 
 from .engine_v2 import verify_evidence_refs
+from .relational_core import RECURSIVE_MODE_CONTRACT
 from .rung_ladder import append_rung, enrich_rung, validate_ladder
 
 PENDING = "PENDING_CC_RO_INTEGRATED_REVIEW"
@@ -356,7 +357,7 @@ def apply_target_completion(
 # condition that makes a cycle meaningful.
 MAX_SEMANTIC_CYCLES = 150
 FORMULA_STAGES = ("object_profile", "constants", "audit", "inventory", "transmutation", "fusion")
-RECIPROCAL_OPERATIONS = ("CCxRO", "ROxCC", "CCxCC", "ROxRO")
+RECIPROCAL_OPERATIONS = tuple(RECURSIVE_MODE_CONTRACT)
 ABSORPTION_CLASSES = {
     "ERROR", "FAILURE", "CONTRADICTION", "GAP", "SUCCESS", "NEUTRAL",
     "NEW_PERSPECTIVE", "RELATION", "OBSERVATION", "DISCOVERY", "CONTEXT", "OTHER",

@@ -133,6 +133,13 @@ class RelationalCoreTests(unittest.TestCase):
         self.assertFalse(result["valid"])
         self.assertGreaterEqual(len(result["findings"]), 4)
 
+    def test_empty_preconditions_are_not_promoted_to_executable_rule(self):
+        rule = valid_rule()
+        rule["preconditions"] = []
+        result = evaluate_rule(rule, {"provenance": {"source_id": "SRC-001"}})
+        self.assertEqual(result["decision"], "REQUIRE_REVIEW")
+        self.assertEqual(result["status"], "INVALID_CONTRACT")
+
     def test_rule_evaluation_is_deterministic_and_allows_valid_context(self):
         rule = valid_rule()
         context = {"provenance": {"source_id": "SRC-001"}}

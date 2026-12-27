@@ -121,6 +121,15 @@ def validate_domain_registry(registry: dict[str, Any], model: dict[str, Any] | N
 
     foundation_ids = {key for key, value in ids.items() if value == "foundations"}
     principle_ids = {key for key, value in ids.items() if value == "principles"}
+    for collection in ("foundations", "principles"):
+        values = registry.get(collection, [])
+        if isinstance(values, list):
+            for index, item in enumerate(values):
+                if not isinstance(item, dict):
+                    continue
+                nucleus_ref = item.get("nucleus_ref")
+                if nucleus_ref is not None and nucleus_ref not in EXPECTED_NUCLEI:
+                    findings.append(_finding("DOMAIN_NUCLEUS_REF_INVALID", f"domain_registry.{collection}[{index}].nucleus_ref", "Nucleus reference must resolve to one of the three declared dual nuclei."))
     law_ids = {key for key, value in ids.items() if value == "laws"}
     rule_ids = {key for key, value in ids.items() if value == "situated_rules"}
     mechanism_ids = {key for key, value in ids.items() if value == "mechanisms"}
@@ -192,7 +201,7 @@ def validate_domain_registry(registry: dict[str, Any], model: dict[str, Any] | N
             findings.append(_finding("DOMAIN_LAYER_RELATION_NOT_OBJECT", path, "Layer relation must be an object."))
             continue
         relation_id = relation.get("id")
-        if not isinstance(relation_id, str) or not relation_id or relation_id in layer_relation_ids:
+        if not isinstance(relation_id, str) or not relation_id or relation_id in layer_relation_ids or relation_id in records:
             findings.append(_finding("DOMAIN_LAYER_RELATION_ID_INVALID", f"{path}.id", "Layer relation ID must be unique."))
         else:
             layer_relation_ids.add(relation_id)
@@ -208,10 +217,10 @@ def validate_domain_registry(registry: dict[str, Any], model: dict[str, Any] | N
     if not isinstance(fruit_feedback, dict):
         findings.append(_finding("DOMAIN_FRUIT_FEEDBACK_REQUIRED", "domain_registry.fruit_feedback", "Fruit feedback contract is required."))
     else:
-        if not isinstance(fruit_feedback_ref, str) or not fruit_feedback_ref or fruit_feedback_ref in records:
+        if not isinstance(fruit_feedback_ref, str) or not fruit_feedback_ref or fruit_feedback_ref in records or fruit_feedback_ref in layer_relation_ids:
             findings.append(_finding("DOMAIN_FRUIT_IDENTITY_INVALID", "domain_registry.fruit_feedback.fruit_ref", "Fruit must have a distinct identity, separate from all domain layers."))
         feeds_back = fruit_feedback.get("feeds_back_to")
-        if not isinstance(feeds_back, list) or not feeds_back or any(value not in records for value in feeds_back):
+        if not isinstance(feeds_back, list) or not feeds_back or len(feeds_back) != len(set(feeds_back)) or any(value not in records for value in feeds_back):
             findings.append(_finding("DOMAIN_FRUIT_FEEDBACK_TARGETS_INVALID", "domain_registry.fruit_feedback.feeds_back_to", "Fruit feedback must reference registered layers without becoming a layer."))
         if fruit_feedback.get("status") not in ALLOWED_FRUIT_STATUSES:
             findings.append(_finding("DOMAIN_FRUIT_STATUS_INVALID", "domain_registry.fruit_feedback.status", "Fruit status must be explicit."))

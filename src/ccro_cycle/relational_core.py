@@ -93,8 +93,10 @@ KNOWLEDGE_TRANSITION_REQUIREMENTS = {
 def _has_nonempty_evidence(value: Any) -> bool:
     if isinstance(value, str):
         return bool(value.strip())
-    if isinstance(value, (list, tuple, set, dict)):
-        return bool(value)
+    if isinstance(value, (list, tuple, set)):
+        return bool(value) and all(_has_nonempty_evidence(item) for item in value)
+    if isinstance(value, dict):
+        return bool(value) and all(_has_nonempty_evidence(item) for item in value.values())
     if isinstance(value, bool):
         return value
     return value is not None
@@ -162,7 +164,8 @@ def _validate_mechanism_recursivity_contract(contract: Any, registry: dict[str, 
     mechanisms = registry.get("mechanisms", [])
     expected_ids = {item.get("id") for item in mechanisms if isinstance(item, dict) and isinstance(item.get("id"), str)} if isinstance(mechanisms, list) else set()
     refs = contract.get("audited_mechanism_refs")
-    if not isinstance(refs, list) or len(refs) != len(set(refs)) or set(refs) != expected_ids:
+    refs_valid = isinstance(refs, list) and all(isinstance(value, str) and value for value in refs)
+    if not refs_valid or len(refs) != len(set(refs)) or set(refs) != expected_ids:
         findings.append(_finding("MECHANISM_AUDIT_COVERAGE_INCOMPLETE", f"{path}.audited_mechanism_refs", "Every registered mechanism, including audit mechanisms, must be covered exactly once."))
         refs = refs if isinstance(refs, list) else []
     if not isinstance(mechanism_refs, dict):
@@ -170,7 +173,7 @@ def _validate_mechanism_recursivity_contract(contract: Any, registry: dict[str, 
     for category, key in (("preventive", "preventive_mechanism_refs"), ("generative", "generative_mechanism_refs")):
         declared = contract.get(key)
         expected = mechanism_refs.get(category)
-        if not isinstance(declared, list) or not isinstance(expected, list) or declared != expected or any(value not in expected_ids for value in declared):
+        if not isinstance(declared, list) or not all(isinstance(value, str) for value in declared) or not isinstance(expected, list) or declared != expected or any(value not in expected_ids for value in declared):
             findings.append(_finding("MECHANISM_AUDIT_CATEGORY_REFS_INVALID", f"{path}.{key}", f"{category} audit references must match the registered generation-contract category."))
     if contract.get("proposal_status") != "PROPOSED_NOT_CANONIZED":
         findings.append(_finding("MECHANISM_RULE_PREMATURELY_CANONIZED", f"{path}.proposal_status", "The derived rule must remain a non-canonized proposal."))
@@ -178,21 +181,21 @@ def _validate_mechanism_recursivity_contract(contract: Any, registry: dict[str, 
         findings.append(_finding("MECHANISM_RECURSIVITY_SCOPE_INVALID", path, "All mechanisms must audit themselves and each other; no audit mechanism is exempt."))
     dimensions = contract.get("audit_dimensions")
     required_dimensions = {"IDENTITY", "ORIGIN", "PURPOSE", "INPUTS", "PRECONDITIONS", "OPERATION", "OUTPUTS", "OBSERVED_EFFECTS", "UNINTENDED_EFFECTS", "FAILURE_MODES", "PROVENANCE", "TESTS", "ROLLBACK"}
-    if not isinstance(dimensions, list) or not required_dimensions.issubset(set(dimensions)):
+    if not isinstance(dimensions, list) or not all(isinstance(value, str) for value in dimensions) or not required_dimensions.issubset(set(dimensions)):
         findings.append(_finding("MECHANISM_AUDIT_DIMENSIONS_INCOMPLETE", f"{path}.audit_dimensions", "Audit dimensions must include identity, origin, purpose, operation, effects, evidence and rollback."))
     preventive = contract.get("preventive_failure_checks")
-    if not isinstance(preventive, list) or not {"OVERRESTRICTION", "FALSE_POSITIVE", "LEGITIMATE_POSSIBILITY_SUPPRESSION"}.issubset(set(preventive)):
+    if not isinstance(preventive, list) or not all(isinstance(value, str) for value in preventive) or not {"OVERRESTRICTION", "FALSE_POSITIVE", "LEGITIMATE_POSSIBILITY_SUPPRESSION"}.issubset(set(preventive)):
         findings.append(_finding("PREVENTIVE_MECHANISM_AUDIT_INCOMPLETE", f"{path}.preventive_failure_checks", "Preventive mechanisms must test rigidity, false positives and suppression of legitimate possibilities."))
     generative = contract.get("generative_failure_checks")
-    if not isinstance(generative, list) or not {"UNSUSTAINED_CHANGE", "INSTABILITY", "SEMANTIC_DRIFT", "UNBOUNDED_MUTATION"}.issubset(set(generative)):
+    if not isinstance(generative, list) or not all(isinstance(value, str) for value in generative) or not {"UNSUSTAINED_CHANGE", "INSTABILITY", "SEMANTIC_DRIFT", "UNBOUNDED_MUTATION"}.issubset(set(generative)):
         findings.append(_finding("GENERATIVE_MECHANISM_AUDIT_INCOMPLETE", f"{path}.generative_failure_checks", "Generative mechanisms must test unsupported change, instability, drift and unbounded mutation."))
     resume = contract.get("resume_requires")
     required_resume = {"ROOT_CAUSE_REVIEW", "REVISED_CONDITIONS", "REGRESSION_TESTS", "EVIDENCE_REVIEW", "PROVENANCE"}
-    if contract.get("pause_affected_mechanism_on_unsupported_or_harmful_effect") is not True or not isinstance(resume, list) or not required_resume.issubset(set(resume)):
+    if contract.get("pause_affected_mechanism_on_unsupported_or_harmful_effect") is not True or not isinstance(resume, list) or not all(isinstance(value, str) for value in resume) or not required_resume.issubset(set(resume)):
         findings.append(_finding("MECHANISM_PAUSE_RESUME_GATE_INVALID", path, "Affected mechanisms pause and resume only after cause review, revised conditions, tests, evidence and provenance."))
     feedback = contract.get("fruit_feedback_targets")
     required_feedback = {"MECHANISM", "FOUNDATIONS", "PRINCIPLES", "SITUATED_RULES", "RELATED_FRUITS"}
-    if not isinstance(feedback, list) or not required_feedback.issubset(set(feedback)) or contract.get("fruit_feedback_reopens_audit") is not True:
+    if not isinstance(feedback, list) or not all(isinstance(value, str) for value in feedback) or not required_feedback.issubset(set(feedback)) or contract.get("fruit_feedback_reopens_audit") is not True:
         findings.append(_finding("MECHANISM_FRUIT_FEEDBACK_INCOMPLETE", path, "Mechanism fruits must reopen audits of mechanisms and sustaining layers."))
     if contract.get("no_unbounded_self_modification") is not True:
         findings.append(_finding("MECHANISM_SELF_MODIFICATION_UNBOUNDED", path, "Recursive evolution must remain bounded, authorized and evidence-gated."))
@@ -235,7 +238,7 @@ def _validate_generation_contract(contract: Any, registry: dict[str, Any], recor
     continuous_welcome = contract.get("continuous_welcome")
     reopen_triggers = continuous_welcome.get("reopen_triggers", []) if isinstance(continuous_welcome, dict) else []
     required_reopen_triggers = {"NEW_RELATION", "NEW_EVIDENCE", "NEW_EFFECT", "CONTRADICTION", "NEW_LIMIT"}
-    if not isinstance(continuous_welcome, dict) or continuous_welcome.get("active_through_all_stages") is not True or continuous_welcome.get("reopen_on_new_relations") is not True or continuous_welcome.get("reopen_on_new_evidence") is not True or continuous_welcome.get("reopen_on_new_effects") is not True or continuous_welcome.get("investigation_does_not_end_at_intake") is not True or continuous_welcome.get("accumulation_without_investigation_allowed") is not False or not required_reopen_triggers.issubset(set(reopen_triggers)):
+    if not isinstance(continuous_welcome, dict) or not isinstance(reopen_triggers, list) or not all(isinstance(value, str) for value in reopen_triggers) or continuous_welcome.get("active_through_all_stages") is not True or continuous_welcome.get("reopen_on_new_relations") is not True or continuous_welcome.get("reopen_on_new_evidence") is not True or continuous_welcome.get("reopen_on_new_effects") is not True or continuous_welcome.get("investigation_does_not_end_at_intake") is not True or continuous_welcome.get("accumulation_without_investigation_allowed") is not False or not required_reopen_triggers.issubset(set(reopen_triggers)):
         findings.append(_finding("CONTINUOUS_WELCOME_INCOMPLETE", "generation_contract.continuous_welcome", "Welcome must remain active and reopen inquiry on new relations, evidence, effects, contradictions and limits."))
     elif continuous_welcome.get("stage_refs") != expected_stages:
         findings.append(_finding("CONTINUOUS_WELCOME_STAGE_COVERAGE_INVALID", "generation_contract.continuous_welcome.stage_refs", "Continuous welcome must cover all seven genealogical stages in order."))

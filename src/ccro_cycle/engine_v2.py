@@ -323,7 +323,7 @@ def cycle(item_id: str, tocha_path: Path, rules_path: Path, config_path: Path,
           evidence_dir: Path|None=None, organ_inventory_path: Path|None=None) -> dict[str, Any]:
     tocha=load_json(tocha_path); rules_doc=load_json(rules_path); config=load_json(config_path)
     manifestations=load_json(manifestations_path)
-    organ_inventory=load_json(organ_inventory_path) if organ_inventory_path else {}
+    organ_inventory=load_json(organ_inventory_path or Path("data/ccro-rule-family-inventory.v1.json"))
     cycle_input=load_json(cycle_input_path) if cycle_input_path else {}
     rules_by_id={r["id"]:r for r in rules_doc.get("rules",[])}
     inventory=audit_inventory(tocha,rules_doc)
@@ -406,7 +406,7 @@ def main() -> int:
     p.add_argument("--runtime",type=Path,default=Path("runtime"))
     p.add_argument("--evidence-dir",type=Path,default=Path("evidence"))
     a=p.parse_args()
-    result=cycle(a.item_id,a.tocha,a.config if False else a.rules,a.config,a.manifestations,a.runtime,a.input,a.evidence_dir,a.organ_inventory)
+    result=cycle(a.item_id,a.tocha,a.rules,a.config,a.manifestations,a.runtime,a.input,a.evidence_dir,a.organ_inventory)
     print(json.dumps(result,ensure_ascii=False,indent=2))
     return 0 if result["status"]==NONTERMINAL_RECOVERY else 2
 

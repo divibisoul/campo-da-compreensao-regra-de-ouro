@@ -1597,14 +1597,18 @@
                 "P-FAITH-001"
               ],
               "coverage_state": "REGISTERED_PARTIAL",
-              "unresolved_slots": []
+              "unresolved_slots": [
+                "UNRECONCILED_PRINCIPLES_INVENTORY"
+              ]
             },
             "laws": {
               "refs": [
                 "LAW-RELATIONAL-001"
               ],
               "coverage_state": "REGISTERED_PARTIAL",
-              "unresolved_slots": []
+              "unresolved_slots": [
+                "UNRECONCILED_LAWS_INVENTORY"
+              ]
             },
             "situated_rules": {
               "refs": [
@@ -1612,7 +1616,9 @@
                 "RULE-FAITH-NONCOERCION-001"
               ],
               "coverage_state": "REGISTERED_PARTIAL",
-              "unresolved_slots": []
+              "unresolved_slots": [
+                "UNRECONCILED_SITUATED_RULES_INVENTORY"
+              ]
             }
           },
           "relation_refs": [
@@ -1684,21 +1690,27 @@
                 "P-FRUIT-001"
               ],
               "coverage_state": "REGISTERED_PARTIAL",
-              "unresolved_slots": []
+              "unresolved_slots": [
+                "UNRECONCILED_PRINCIPLES_INVENTORY"
+              ]
             },
             "laws": {
               "refs": [
                 "LAW-RELATIONAL-001"
               ],
               "coverage_state": "REGISTERED_PARTIAL",
-              "unresolved_slots": []
+              "unresolved_slots": [
+                "UNRECONCILED_LAWS_INVENTORY"
+              ]
             },
             "situated_rules": {
               "refs": [
                 "RULE-FRUIT-SEPARATION-001"
               ],
               "coverage_state": "REGISTERED_PARTIAL",
-              "unresolved_slots": []
+              "unresolved_slots": [
+                "UNRECONCILED_SITUATED_RULES_INVENTORY"
+              ]
             }
           },
           "relation_refs": [
@@ -1768,7 +1780,9 @@
                 "P-ACCUMULATIVE-001"
               ],
               "coverage_state": "REGISTERED_PARTIAL",
-              "unresolved_slots": []
+              "unresolved_slots": [
+                "UNRECONCILED_PRINCIPLES_INVENTORY"
+              ]
             },
             "laws": {
               "refs": [
@@ -1776,7 +1790,9 @@
                 "LAW-LOGICAL-001"
               ],
               "coverage_state": "REGISTERED_PARTIAL",
-              "unresolved_slots": []
+              "unresolved_slots": [
+                "UNRECONCILED_LAWS_INVENTORY"
+              ]
             },
             "situated_rules": {
               "refs": [
@@ -1786,7 +1802,9 @@
                 "RULE-NONDESTRUCTIVE-CHANGE-001"
               ],
               "coverage_state": "REGISTERED_PARTIAL",
-              "unresolved_slots": []
+              "unresolved_slots": [
+                "UNRECONCILED_SITUATED_RULES_INVENTORY"
+              ]
             }
           },
           "relation_refs": [

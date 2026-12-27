@@ -226,6 +226,11 @@ def _validate_causal_reciprocity_contract(contract: Any) -> dict[str, Any]:
             findings.append(_finding("CAUSAL_FEEDBACK_STATE_INVALID", item_path, "Feedback target and epistemic state must be explicit."))
         if cycle.get("single_deterministic_effect") is not False:
             findings.append(_finding("CAUSAL_DETERMINISM_ASSUMED", item_path, "The model must not assume one deterministic effect per cause."))
+    expansion = contract.get("participatory_expansion")
+    if not isinstance(expansion, dict) or expansion.get("participant_position") != "WITHIN_TRANSFORMING_REALITY" or expansion.get("participation_mode") != "FUNCTIONAL_AND_RELATIONAL" or expansion.get("cosmological_causation_claim") is not False or expansion.get("metaphysical_interpretation_is_separate") is not True:
+        findings.append(_finding("PARTICIPATORY_EXPANSION_BOUNDARY_INVALID", f"{path}.participatory_expansion", "Participation must be represented as a functional/relational model perspective without asserting unsupported cosmological causation."))
+    if not isinstance(expansion, dict) or expansion.get("feedback_changes_future_conditions") is not True or expansion.get("external_observer_assumption") is not False:
+        findings.append(_finding("PARTICIPATORY_FEEDBACK_INCOMPLETE", f"{path}.participatory_expansion", "The model must represent feedback as changing future conditions and reject an exclusively external-observer framing."))
     participant = contract.get("participant_self_audit")
     if not isinstance(participant, dict) or any(participant.get(key) is not True for key in ("agent_is_participant", "response_is_effect", "audit_own_effects", "update_next_response_conditions")) or participant.get("subjective_consciousness_claim") is not False:
         findings.append(_finding("PARTICIPANT_SELF_AUDIT_INCOMPLETE", f"{path}.participant_self_audit", "Agent participation and response-effect audit are required without asserting subjective consciousness."))

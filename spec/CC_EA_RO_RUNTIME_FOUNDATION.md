@@ -1,0 +1,182 @@
+# CC–EA–RO Runtime Foundation
+Status: PROPOSED / SPECIFICATION
+Version: 0.1.0
+Branch: feat/cc-ea-ro-runtime-foundation
+
+## 1. Purpose and boundary
+
+This document defines the first additive engineering foundation for making Campo da Compreensão (CC), Regra de Ouro (RO), and their dual/triune relationship operational across SOUL. It is a specification, not proof that runtime behavior already exists. Implementation status must be established by code, tests, and runtime evidence.
+
+The foundation is transversal: it is not a new SOUL nucleus and does not take ownership away from N01–N07 or SARA. Existing owners remain authoritative for their native capabilities. CC–EA–RO supplies shared reasoning, evaluation, provenance, and evolution contracts that nuclei can invoke through adapters.
+
+## 2. Ontological and architectural invariants
+
+### 2.1 Duality
+
+Every governed capability is modeled as a relation between two distinct, mutually relevant poles. The poles must not be collapsed into one another, ranked as inherently subordinate, or treated as interchangeable.
+
+The relation record must identify:
+- pole A: identity, nature, responsibilities, inputs, constraints;
+- pole B: identity, nature, responsibilities, inputs, constraints;
+- relation: complementarity, cooperation, tension, dependency, exchange, or another explicitly named relation;
+- interaction: how A and B affect one another;
+- fruit: the observable or reasoned outcome produced by the relation;
+- boundaries: where the analogy or relation does not apply;
+- evidence and epistemic status.
+
+The user's symbolic foundation includes Śiva–Śakti, Brahmā–Sarasvatī, and Viṣṇu–Lakṣmī as relational pairs. In software, these are treated as architectural inspiration for preserving distinction-with-relation, not as literal claims that software modules are deities or that one mapping is scientifically proven.
+
+### 2.2 Triune structure
+
+Every capability must also describe three inseparable lifecycle dimensions:
+- beginning: emergence, intent, initialization, or creation;
+- middle: operation, interaction, maintenance, or transformation;
+- end: result, closure, persistence, inheritance, or transition.
+
+The three dimensions form one lifecycle, not three isolated services. The lifecycle is recursive: an outcome may become input or a new beginning in a later cycle. The triune lifecycle does not erase the dual relation; each of its three dimensions must preserve and evaluate the relevant pairwise relations.
+
+### 2.3 Dual and triune together
+
+A capability is complete only when both views can be represented:
+- dual view: which distinct poles relate, how, and with what fruit;
+- triune view: how the capability begins, operates, and yields an outcome that can be inherited.
+
+Do not force a one-to-one mapping between the named spiritual pairs and software modules. Map by explicit function, relation, and evidence. Record uncertainty rather than inventing equivalence.
+
+## 3. Campo da Compreensão: ordered operational cycle
+
+The Campo da Compreensão is implemented as an ordered, repeatable process. A later stage cannot silently skip or overwrite an earlier stage.
+
+1. RECONHECER — identify the subject and its context; receive the available facts without prematurely excluding relevant parts.
+2. INVESTIGAR — inspect identity, function, dependencies, relations, effects, contradictions, gaps, alternatives, and provenance.
+3. ASSIMILAR — connect new findings to retained prior knowledge and existing architecture; preserve distinctions and source lineage.
+4. DISCERNIR — classify evidence, inference, hypothesis, proposal, unknowns, and limits; resolve contradictions or explicitly leave them open.
+5. EVOLUIR — derive a bounded improvement, capability, or next experiment from the understood state.
+6. VERIFICAR — test the proposed change against contracts, regressions, safety, and actual runtime behavior.
+7. HERDAR E RETROALIMENTAR — persist the result, provenance, evidence, and unresolved questions; make the validated result available to future cycles without deleting prior states.
+
+The sequence is a control flow, not merely a checklist. Each stage emits a typed artifact and a status. A failed or blocked stage prevents downstream claims of completion. Re-entry is allowed with a new cycle identifier and links to prior cycles.
+
+## 4. Regra de Ouro: evaluation and manifestation
+
+RO evaluates whether a proposed action or change is coherent with the understood whole and whether its effects respect affected parties, components, data, and future maintainability.
+
+For software operations, the evaluator must:
+- identify all affected actors, components, interfaces, data, and dependencies;
+- estimate intended benefits and foreseeable harms;
+- check symmetry and reciprocity where applicable, without assuming identical treatment where roles differ;
+- protect identity, autonomy, integrity, privacy, and least privilege;
+- reject local optimization that creates unexamined systemic harm;
+- require evidence proportional to impact;
+- provide a reasoned decision: ALLOW, ALLOW_WITH_GUARDS, DEFER, or BLOCK;
+- record conditions, dissent, uncertainty, and appeal/review path.
+
+RO is not an instruction to execute every proposed rule automatically. A rule must first be sourced, interpreted, checked for conflicts, scoped, tested, and versioned. High-impact, destructive, security-sensitive, privacy-sensitive, or externally consequential actions require explicit authorization and appropriate human review.
+
+## 5. Genealogy and epistemic states
+
+Every principle, rule, decision, and capability must preserve its lineage:
+
+FORMULADA → COMPREENDIDA → PROJETADA → MANIFESTADA → VERIFICADA → HERDADA
+
+These states are not interchangeable:
+- FORMULADA: source wording exists and is attributed.
+- COMPREENDIDA: meaning, scope, relations, and limitations are documented.
+- PROJETADA: a design or contract exists.
+- MANIFESTADA: implementation exists in a named revision.
+- VERIFICADA: required tests and runtime evidence pass.
+- HERDADA: a later component or cycle explicitly references and consumes the verified artifact.
+
+Additional operational labels: REAL, PROJETADO, HIPÓTESE, BLOQUEADO, NÃO MENSURÁVEL, DEPRECATED_WITH_SUCCESSOR. Never label an item REAL or VERIFIED based only on prose or a proposed design.
+
+Every artifact records source, author/agent, timestamp, version, parent artifact, repository, commit, test evidence, and supersession links. Historical records are append-only; corrections create a new version and preserve the old one.
+
+## 6. Shared runtime contracts
+
+The following logical interfaces are required. They may be implemented inside existing nuclei or SARA; they must not become competing duplicate services.
+
+- ComprehensionCycle: starts and advances the ordered CC process.
+- RelationModel: records dual poles, relation type, interaction, fruit, and boundaries.
+- TriuneLifecycle: records beginning, middle, end, and recursive transition.
+- GoldenRuleDecision: records impact scope, evaluation, decision, guards, and rationale.
+- ProvenanceRecord: links every claim, rule, code change, and test to its source.
+- EvolutionProposal: describes additive change, compatibility, rollback, and acceptance criteria.
+- EvidenceBundle: stores test output, runtime observations, trace IDs, and limitations.
+- InheritanceLink: links a validated artifact to a consuming capability without copying ownership.
+
+Canonical IDs must be stable and namespaced. All requests and results must carry correlation_id, cycle_id, contract_version, source_nucleus, target_nucleus, and provenance references where applicable. Validate schemas at boundaries. Reject unknown contract versions deterministically.
+
+## 7. Capability inheritance profile
+
+Every SOUL nucleus and SARA service should declare how it inherits and applies CC–EA–RO. This is a capability profile, not a demand that every nucleus reimplement the engines.
+
+Required profile fields:
+- nucleus_id and owner;
+- native responsibilities and capabilities;
+- CC stages invoked and emitted artifacts;
+- dual relations relevant to its function;
+- triune lifecycle mapping;
+- RO policy profile and approval requirements;
+- upstream/downstream contracts;
+- provenance and evidence endpoints;
+- failure behavior and rollback strategy;
+- current epistemic/implementation status.
+
+Proposed responsibility alignment, subject to repository audit:
+- N01 Mesh: transport, discovery, correlation, relation routing; does not own other nuclei's domain logic.
+- N02 model/provider integration: model capability selection and normalized provider boundaries.
+- N03 audio/speech: audio and speech capabilities with modality provenance and temporal alignment.
+- N04 interface/documentation: operator visibility, human review, and trace presentation.
+- N05 retrieval: evidence retrieval, indexing, source lineage, and freshness.
+- N06 cognition: planning, comprehension-cycle coordination, and evaluation composition.
+- N07 control plane: policy enforcement, authorization, orchestration, state, and audit aggregation.
+- SARA: regenerative cycles, decision trace, governance, snapshots, and specialized services.
+These mappings are hypotheses until confirmed against current source code and contracts.
+
+## 8. Safe integration rules
+
+1. Preserve existing repositories, branches, commits, contracts, and working behavior.
+2. Add through adapters and versioned contracts; do not silently replace an owner.
+3. One authoritative owner per capability; consumers reference rather than fork ownership.
+4. Avoid circular dependencies; represent relations in a graph, not runtime import cycles.
+5. Keep domain logic out of transport and UI layers.
+6. Apply least privilege, secret isolation, input validation, bounded execution, timeouts, and deterministic failure.
+7. Every write path must be idempotent where feasible and carry correlation/provenance.
+8. Every migration must be additive, reversible, and tested against a frozen baseline.
+9. No mocks, fabricated logs, or simulated success may be reported as live behavior.
+10. Never merge to main or change frozen SHAs as part of this specification step.
+
+## 9. Minimum validation gates
+
+- Schema validation: all contracts accept valid examples and reject invalid/unknown versions.
+- Unit tests: each stage, relation model, triune lifecycle, and RO decision.
+- Property tests: stage ordering, provenance preservation, append-only history, deterministic decisions for fixed inputs.
+- Integration tests: at least one real N01↔N07 path and one N07↔SARA path, using actual identities and correlation IDs.
+- Regression tests: existing Mesh, orchestration, and SARA workflows remain intact.
+- Security tests: authentication, authorization, replay protection, secret handling, and bounded execution.
+- Runtime evidence: trace IDs, timestamps, environment identity, commit SHA, and raw test outcome.
+- Human review: required for policy changes and consequential actions.
+
+A PASS is valid only when the relevant test actually ran and its evidence is attached to the exact revision. Otherwise use PENDING, BLOCKED, or NOT_RUN.
+
+## 10. Implementation sequence
+
+Phase A — baseline: inventory current contracts and owners in N01–N07 and SARA; record default branches and SHAs.
+Phase B — compatibility: map existing envelopes, registries, decision traces, provenance, and governance to the logical contracts above.
+Phase C — adapters: implement only missing interfaces in the existing owner repositories, each on a new feature branch.
+Phase D — first vertical slice: execute one end-to-end CC cycle over a real capability, with dual relation, triune lifecycle, RO decision, provenance, and evidence.
+Phase E — federation: add nucleus inheritance profiles and integrate progressively.
+Phase F — verification: run regression, integration, security, and runtime tests; publish evidence.
+Phase G — adoption: propose pull requests; merge only after review and explicit authorization.
+
+## 11. Definition of done
+
+The foundation is complete only when:
+- all required contracts are represented in machine-readable schemas;
+- each existing nucleus has an audited inheritance profile or an explicit BLOCKED reason;
+- a real end-to-end cycle passes with traceable evidence;
+- no existing contract or frozen history was silently replaced;
+- failures, unknowns, and limitations remain visible;
+- documentation and tests match the shipped revision.
+
+Until then, this document remains a PROPOSED specification on a feature branch.

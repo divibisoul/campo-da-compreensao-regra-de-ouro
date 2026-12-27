@@ -92,3 +92,42 @@ Source-grounded observations:
 3. Inspect N07 protocol tests, response adapters, registry, timeout/cancellation, replay protection and runtime configuration.
 4. Produce a cross-nucleus ownership/contract matrix with exact source references.
 5. Only after those gates, define the minimal additive CC–EA–RO contracts and first vertical slice.
+
+## Additional SARA and N07 inspection
+
+Additional SARA files fetched from `main`:
+- `src/sara/service/main.py`: `f7f9f911a7667cb0817039eeb23d1cfccdf1d899`
+- `src/sara/service/http_api.py`: `41241cf0f61aded785836aef2ccf231d699ce5a3`
+- `src/sara/contracts/invariants.py`: `09358da085079da5c136e8661de2046257cd554c`
+- `src/sara/monitoring/decision_trace.py`: `fc2fe165351326ac384a49b47a039f78f7f6e39a`
+- `src/sara/core/provenance.py`: `047b9df76ae3625d5895ec4dc5cb1d8357839a54`
+- `src/sara/security/identity_core.py`: `d618f607c20d806a66470d8233441c70aac06506`
+- `src/sara/security/safe_sandbox.py`: `fa9ca60cb05d5afa3ff81d7af4c78de9631d415d`
+- `src/sara/core/trinity_synergy.py`: `8b58413d088f7bd6ed14cbf4fe835612e7381ada`
+- `tests/test_integrity_foundations.py`: `589185c9f3369193133e679932ba91066b01b2c2`
+
+Additional source-grounded observations:
+1. SARA HTTP uses Python stdlib HTTP server. The protected API fails closed when `SARA_API_TOKEN` is missing; `/health` is exempted. Request bodies are capped at 1 MiB and the inspected handler has an in-process IP rate limiter.
+2. Health reports readiness, invariant status, trace integrity, provenance integrity, rollback-chain integrity, module count and pending infrastructure. This is source behavior, not a live health result.
+3. SARA exposes additional RGO-related operations in the service implementation, including `rgo.ingest`, `rgo.state`, `rgo.trinity.process` and `sara.grce.hooks`. These require explicit ownership and schema reconciliation with N07; do not assume they are all registered or executable in every deployment.
+4. InvariantValidator checks registry non-emptiness, dependency resolution, module metadata, acyclic dependency order, phase validity, pending infrastructure status, canonical 12-phase order, monotonic phase order, abort reasons, and execution/persistence/snapshot relationships.
+5. DecisionTrace is described as implemented for a local thread-safe hash chain and pending for IPFS. ProvenanceTracker also maintains a local hash chain. Durable cross-process persistence was not established by these source files.
+6. SafeSandbox explicitly reports static analysis as available but isolated execution as PENDING_INFRASTRUCTURE unless an isolation backend is supplied. Its static AST checks are not equivalent to a hardened execution sandbox.
+7. IdentityCore preserves historical ethical boundaries and labels its intent-aware interpretation as inferred. This should be retained as provenance, not treated as proof of universal semantic coverage.
+8. TrinitySynergy is an existing SARA component, but its own documentation defines its “Trinity” as ARA + ETR + ITR. It is not evidence that the Trimūrti pairs Brahmā–Sarasvatī, Viṣṇu–Lakṣmī and Śiva–Śakti are already represented as the user's foundational ontology. Integration must preserve both meanings without conflating them.
+9. The fetched TrinitySynergy source's `audit_mirror` computes `calculated` and `expected` from the same payload, then compares that result to a fused hash created from a payload that also includes ERU state. This appears internally inconsistent and merits a focused test/review before relying on mirror integrity. No patch was made.
+10. The fetched DecisionTrace `publish_to_ipfs` source appears to reference `payload` in the local CLI branch before the visible assignment later in the function. This merits a focused test/review for the IPFS CLI path. No patch was made.
+
+Additional N07 source:
+- `protocol/mesh_test.go`: `750656326de988b70b5d6874853858d407bf7b29`.
+It includes tests for canonical contract version, unknown nucleus rejection, Mesh round-trip, HMAC tampering, invalid envelopes and concurrent replay rejection. These tests were inspected, not executed in this session.
+
+## Updated Phase 01 disposition
+
+**PARTIAL — N07 and SARA source-level inspection expanded.**
+
+**REVIEW REQUIRED — two SARA code paths identified above need focused tests and maintainers' review before changes.**
+
+**BLOCKED — complete federation audit remains blocked by missing authoritative N01–N06 repository locations/access.**
+
+**NOT RUN — tests, CI, runtime health, deployment and cross-nucleus E2E remain unverified.**

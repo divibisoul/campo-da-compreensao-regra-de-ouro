@@ -24,7 +24,7 @@
     },
     {
       "path": "src/ccro_cycle/engine_v2.py",
-      "git_blob_sha1": "bba3fe4a1f31df12020940ef864d96cfb581d6e8",
+      "git_blob_sha1": "3ae22c19499a1dd731b46175156dca635e47b0e6",
       "role": "Existing global cycle owner and CLI; self-audit source."
     },
     {
@@ -39,7 +39,7 @@
     },
     {
       "path": "src/ccro_cycle/manifestation.py",
-      "git_blob_sha1": "4904eeeb716c9006d661551408f0ee8a2498927f",
+      "git_blob_sha1": "19189e656d8dd59a6610664d15a02f7fca5b71e6",
       "role": "Evidence-bound manifestation and hash-chain validator; self-audit source."
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "path": "tests/test_horizon_semantic_cycles.py",
-      "git_blob_sha1": "dbd087f3f2d96a62d3d8c5f3b2cfa639aa4c4188",
+      "git_blob_sha1": "6fcfb8ba88fb799693a3cea62f68ba5c2a841117",
       "role": "Recursive self-application and semantic cycle tests."
     },
     {

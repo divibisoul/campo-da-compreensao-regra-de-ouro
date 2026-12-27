@@ -119,7 +119,7 @@ jobs:
           if raw.endswith(r"\n"):
               raw = raw[:-2]
           queue = json.loads(raw)
-          assert queue["manifest"]["target_count"] == 364
+          assert queue["manifest"]["target_count"] == 404
           assert queue["completed_target_count"] == 0
           assert queue["cycle_executed"] is False
 
@@ -215,7 +215,7 @@ jobs:
                       "reason": "This newly supplied perspective changes the governing interpretation of C2 and must be absorbed without deleting the failure-conversion lineage.",
                       "disposition": "EXPANSION_TRIGGERED",
                       "source_refs": ["docs/CCRO-ABSORCAO-UNIVERSAL-2026-12-25.md"],
-                      "affected_relations": ["CC-to-RO", "RO-to-CC", "C2-to-all-input-classes", "CCRO-to-364-target-horizon"],
+                      "affected_relations": ["CC-to-RO", "RO-to-CC", "C2-to-all-input-classes", "CCRO-to-404-target-horizon"],
                       "evidence_refs": [perspective_refs[0]],
                   },
                   {
@@ -236,7 +236,7 @@ jobs:
           record = result["cycle_record"]
           assert record["cycle_executed"] is False
           assert record["status"] == "HORIZON_INCOMPLETE"
-          assert record["target_count"] == 364
+          assert record["target_count"] == 404
           assert record["completed_target_count"] == 0
           assert record["canonical_preflight_state"] == "BLOCKED"
           assert "TARGET_COVERAGE_MISMATCH" in record["findings"]
@@ -272,7 +272,7 @@ jobs:
           if raw.endswith(r"\\n"):
               raw = raw[:-2]
           queue = json.loads(raw)
-          assert queue["manifest"]["target_count"] == 364
+          assert queue["manifest"]["target_count"] == 404
           assert queue["cycle_executed"] is False
           target = next(item for item in queue["items"] if item["target_id"] == "RG-150")
           assert target["target_type"] == "rule"
@@ -428,7 +428,7 @@ jobs:
 
           horizon_update = {
               "prior_horizon_preserved": True,
-              "what_remains": "The global 364-target horizon, original RG-150 source and all historical records remain preserved.",
+              "what_remains": "The global 404-target horizon, original RG-150 source and all historical records remain preserved.",
               "what_changes": "RG-150 receives an additive contextual application of the fused Causa-Efeito perspective.",
               "what_expands": "The causal model and universal acolhimento are now connected to this specific rule target.",
               "what_remains_indeterminate": "The other 363 targets, eight untrusted canonical preflight checks and tradition-specific divine mappings remain open.",
@@ -530,7 +530,7 @@ jobs:
           assert updated["completed_target_count"] == 1
           assert record["cycle_executed"] is False
           assert record["status"] == "HORIZON_INCOMPLETE"
-          assert record["target_count"] == 364
+          assert record["target_count"] == 404
           assert record["completed_target_count"] == 1
           assert record["absorbed_input_count"] == 1
           assert record["incoming_input_count"] == 2

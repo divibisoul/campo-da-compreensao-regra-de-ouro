@@ -65,3 +65,23 @@ A transição é adjacente e evidence-gated. Reabertura para estado anterior req
 ## Matriz recíproca
 
 A auditoria é quatro vias: preventivo audita preventivo; preventivo audita generativo; generativo audita preventivo; generativo audita generativo. O próprio mecanismo de auditoria está incluído no conjunto de mecanismos auditados.
+
+
+## Cobertura 360° dos mecanismos relacionais
+
+A auditoria recursiva deve verificar não apenas se os três núcleos aparecem em cada estágio, mas se as relações que os conectam preservam todas as identidades e seus frutos.
+
+Novas classes de falha a examinar:
+- omissão de um dos dois polos de um núcleo em uma relação cruzada;
+- relação triúna sem uma ou mais das seis identidades;
+- atribuição exclusiva de espírito, mente ou corpo a apenas um núcleo;
+- confusão entre possibilidade de relação, relação efetivamente constituída e fruto;
+- profundidade reduzida a duração, sem continuidade nutrida, coerência, reciprocidade e florescimento;
+- fruto único imposto a uma relação que pode produzir múltiplos frutos;
+- fruto tratado como se fosse a própria relação ou como se não pudesse entrar em novas relações.
+
+O mecanismo de cobertura deve preservar três relações internas, três cruzamentos entre pares completos e uma relação conjunta das seis identidades. A relação emerge como terceiro termo sob condições de distinção, campo compartilhado, reconhecimento, interação e manifestação; nenhum núcleo a possui exclusivamente.
+
+A autoimunização precisa detectar cobertura incompleta sem congelar a investigação. A autoevolução deve admitir ramificações e múltiplos frutos sem promover hipótese a fato. Diante de omissão, contradição ou incompreensão, pausa-se apenas a operação afetada, retorna-se à genealogia e preserva-se o checkpoint.
+
+A especificação 360° está em docs/CCRO-360-TRIADIC-RELATIONAL-FRUITS-2026-12-27.md. Os contratos e testes foram adicionados à branch; execução de testes, CI e runtime persistente ainda não foram demonstrados.

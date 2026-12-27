@@ -843,6 +843,7 @@ class SemanticCycleTests(unittest.TestCase):
         result = apply_ladder_step_cycle(queue, ladder, cycle_input, self.evidence)
 
         record = result["cycle_record"]
+        self.assertEqual(record["relational_core_preflight_state"], "PASS")
         self.assertTrue(record["cycle_executed"])
         self.assertEqual(record["status"], "LADDER_STEP_CC_RO_COMPLETED")
         self.assertEqual(record["target_count"], 1)

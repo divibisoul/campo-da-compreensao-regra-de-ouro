@@ -9,7 +9,7 @@ from __future__ import annotations
 import re
 from typing import Any
 
-SCHEMA_VERSION = "1.1.0"
+SCHEMA_VERSION = "1.2.0"
 
 EXPECTED_NUCLEI = {
     "BRAHMA_SARASWATI": {"BRAHMA", "SARASWATI"},
@@ -31,7 +31,9 @@ ALLOWED_RELATION_SCOPES = {
     "CROSS_NUCLEUS",
     "CENTER_FIELD",
     "SELF_REFLEXIVE",
+    "FAITH_RELATION",
 }
+
 
 ALLOWED_OPERATORS = {
     "exists",
@@ -45,6 +47,9 @@ ALLOWED_OPERATORS = {
 ALLOWED_EFFECTS = {"ALLOW", "DENY", "REQUIRE_REVIEW"}
 ALLOWED_FRUIT_STATUSES = {"HYPOTHESIS", "OBSERVED", "VALIDATED", "UNSUPPORTED", "NOT_OBSERVED"}
 ALLOWED_FRUIT_CLASSIFICATIONS = {"BENEFICIAL", "ADVERSE", "MIXED", "NEUTRAL", "INDETERMINATE"}
+ALLOWED_FAITH_ORIENTATIONS = {"TRUST_IN_UNSEEN", "FAITH_AS_REGRA_DE_OURO", "FAITH_AS_RELATIONAL_CAPACITY", "OTHER"}
+ALLOWED_FAITH_STATUSES = {"DECLARED", "PROPOSED", "ACTIVE", "NOT_ASSESSED", "INCONCLUSIVE", "BLOCKED"}
+ALLOWED_FAITH_EPISTEMIC_STATUSES = {"USER_MODEL_PREMISE", "MODEL_INTERPRETATION", "HYPOTHESIS", "OBSERVED", "INDETERMINATE"}
 
 
 def _finding(code: str, path: str, detail: str) -> dict[str, str]:
@@ -291,6 +296,80 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
             if not isinstance(mode_ref, str) or mode_ref not in {"CCxCC", "ROxRO"}:
                 findings.append(_finding("SELF_REFLEXIVE_MODE_INVALID", f"{path}.mode_ref",
                                          "Self-reflexive relations must declare CCxCC or ROxRO."))
+        elif scope == "FAITH_RELATION":
+            if len(participants) != 2:
+                findings.append(_finding("FAITH_RELATION_PARTICIPANTS_INVALID", f"{path}.participants",
+                                         "Faith relation must preserve a distinct subject and object." ))
+            faith_ref = relation.get("faith_ref")
+            if not isinstance(faith_ref, str) or not faith_ref:
+                findings.append(_finding("FAITH_RELATION_REF_REQUIRED", f"{path}.faith_ref",
+                                         "Faith relation must reference its separate faith identity."))
+
+    faith_relations = model.get("faith_relations")
+    if not isinstance(faith_relations, list) or not faith_relations:
+        findings.append(_finding("FAITH_RELATIONS_REQUIRED", "faith_relations",
+                                 "Faith must be represented as its own relational capacity, not reduced to an empirical hypothesis."))
+        faith_relations = []
+    seen_faith_refs: set[str] = set()
+    for index, faith in enumerate(faith_relations):
+        path = f"faith_relations[{index}]"
+        if not isinstance(faith, dict):
+            findings.append(_finding("FAITH_RELATION_NOT_OBJECT", path, "Faith relation must be an object."))
+            continue
+        faith_ref = faith.get("faith_ref")
+        relation_ref = faith.get("relation_ref")
+        subject_ref = faith.get("subject_ref")
+        object_ref = faith.get("object_ref")
+        orientation = faith.get("orientation")
+        if not isinstance(faith_ref, str) or not faith_ref:
+            findings.append(_finding("FAITH_REF_REQUIRED", f"{path}.faith_ref", "Stable faith relation ID required."))
+        elif faith_ref in seen_faith_refs:
+            findings.append(_finding("FAITH_REF_DUPLICATED", f"{path}.faith_ref", "Faith relation ID is duplicated."))
+        else:
+            seen_faith_refs.add(faith_ref)
+        if not isinstance(relation_ref, str) or relation_ref not in relation_by_id:
+            findings.append(_finding("FAITH_RELATION_REF_UNRESOLVED", f"{path}.relation_ref",
+                                     "Faith relation must resolve to an explicit relation record."))
+        else:
+            relation = relation_by_id[relation_ref]
+            if (
+                relation.get("scope") != "FAITH_RELATION"
+                or relation.get("faith_ref") != faith_ref
+                or relation.get("participants") != [subject_ref, object_ref]
+            ):
+                findings.append(_finding("FAITH_RELATION_CONTRACT_MISMATCH", f"{path}.relation_ref",
+                                         "Faith identity, subject, object and relation record must agree."))
+            if faith_ref == relation_ref or faith_ref == relation.get("fruit_ref"):
+                findings.append(_finding("FAITH_IDENTITY_COLLISION", f"{path}.faith_ref",
+                                         "Faith, relation and fruit must retain distinct identities."))
+        if not isinstance(subject_ref, str) or not subject_ref or not isinstance(object_ref, str) or not object_ref or subject_ref == object_ref:
+            findings.append(_finding("FAITH_SUBJECT_OBJECT_INVALID", path,
+                                     "Faith must relate distinct subject and object references."))
+        if not isinstance(orientation, str) or orientation not in ALLOWED_FAITH_ORIENTATIONS:
+            findings.append(_finding("FAITH_ORIENTATION_INVALID", f"{path}.orientation",
+                                     "Faith orientation must remain explicit and distinct from empirical claim modality."))
+        for required in ("scope", "epistemic_boundary"):
+            value = faith.get(required)
+            if not isinstance(value, str) or not value.strip():
+                findings.append(_finding("FAITH_RELATION_FIELD_REQUIRED", f"{path}.{required}",
+                                         f"{required} must be an explicit non-empty statement."))
+        faith_status = faith.get("status")
+        if not isinstance(faith_status, str) or faith_status not in ALLOWED_FAITH_STATUSES:
+            findings.append(_finding("FAITH_STATUS_INVALID", f"{path}.status",
+                                     "Faith relation status must not imply unverified execution."))
+        epistemic_status = faith.get("epistemic_status")
+        if not isinstance(epistemic_status, str) or epistemic_status not in ALLOWED_FAITH_EPISTEMIC_STATUSES:
+            findings.append(_finding("FAITH_EPISTEMIC_STATUS_INVALID", f"{path}.epistemic_status",
+                                     "Faith premise must retain its own epistemic boundary."))
+        fruit_refs = faith.get("fruit_refs")
+        if not isinstance(fruit_refs, list) or not all(isinstance(value, str) and value for value in fruit_refs):
+            findings.append(_finding("FAITH_FRUIT_REFS_INVALID", f"{path}.fruit_refs",
+                                     "Faith fruits must be separate references, never faith or rule identities."))
+        elif isinstance(relation_ref, str) and relation_ref in relation_by_id:
+            relation_fruit = relation_by_id[relation_ref].get("fruit_ref")
+            if relation_fruit not in fruit_refs:
+                findings.append(_finding("FAITH_FRUIT_RELATION_MISMATCH", f"{path}.fruit_refs",
+                                         "Faith fruit references must include the fruit referenced by its relation."))
 
     for nucleus_id in EXPECTED_NUCLEI:
         if nucleus_id not in pair_scopes:

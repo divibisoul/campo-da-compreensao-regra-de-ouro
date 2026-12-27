@@ -68,9 +68,9 @@ class IntegratedHorizonTests(unittest.TestCase):
                 "related_targets_reviewed": ["RG-147", "CC", "RO"],
                 "time_review": {"past": "REVIEWED", "present": "REVIEWED", "future": "REVIEWED"},
                 "releveling_3d": {
-                    "breadth": "REVIEWED",
-                    "height_and_responsibility": "REVIEWED",
-                    "depth_of_understanding": "REVIEWED",
+                    "length": "REVIEWED",
+                    "height_responsibility": "REVIEWED",
+                    "depth": "REVIEWED",
                 },
             }
             result = validate_target_completion(
@@ -142,9 +142,9 @@ class IntegratedHorizonTests(unittest.TestCase):
                     "reciprocal_return": {"required": True, "status": "PENDING"},
                     "time_review": {"past": "PENDING", "present": "PENDING", "future": "PENDING"},
                     "releveling_3d": {
-                        "breadth": "PENDING",
-                        "height_and_responsibility": "PENDING",
-                        "depth_of_understanding": "PENDING",
+                        "length": "PENDING",
+                        "height_responsibility": "PENDING",
+                        "depth": "PENDING",
                     },
                     "evidence_refs": ref,
                 }
@@ -157,9 +157,9 @@ class IntegratedHorizonTests(unittest.TestCase):
                     "related_targets_reviewed": [target_id],
                     "time_review": {"past": "REVIEWED", "present": "REVIEWED", "future": "REVIEWED"},
                     "releveling_3d": {
-                        "breadth": "REVIEWED",
-                        "height_and_responsibility": "REVIEWED",
-                        "depth_of_understanding": "REVIEWED",
+                        "length": "REVIEWED",
+                        "height_responsibility": "REVIEWED",
+                        "depth": "REVIEWED",
                     },
                 }
                 result = validate_target_completion(item, item["cc"], item["ro"], update, ref, evidence)

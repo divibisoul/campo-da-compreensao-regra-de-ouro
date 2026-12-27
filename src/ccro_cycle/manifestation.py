@@ -462,7 +462,10 @@ def append_manifestation_event(
         "recorded_at": _now(),
         "previous_hash": head,
     }
-    event["event_hash"] = _event_hash(event)
+    try:
+        event["event_hash"] = _event_hash(event)
+    except (TypeError, ValueError) as exc:
+        raise ValueError("HISTORY_EVENT_NOT_SERIALIZABLE") from exc
     result["history"].append(event)
     return result
 

@@ -996,5 +996,73 @@ class SemanticCycleTests(unittest.TestCase):
         self.assertTrue(any("HORIZON_TARGET_RECORD_INVALID" in finding for finding in result["cycle_record"]["findings"]))
 
 
+    def test_horizon_cycle_records_verified_relational_core_preflight(self):
+        queue, cycle_input = self.valid_item()
+        result = apply_horizon_cycle(queue, cycle_input, self.evidence)
+        preflight = result["cycle_record"]["relational_core_preflight"]
+        self.assertEqual(preflight["status"], "PASS", preflight["findings"])
+        self.assertEqual(preflight["nucleus_count"], 3)
+        self.assertEqual(preflight["identity_count"], 6)
+        self.assertEqual(preflight["recursive_mode_count"], 4)
+        self.assertEqual(preflight["source_ref_count"], 3)
+        self.assertEqual(len(preflight["source_ref"]["sha256"]), 64)
+
+    def test_invalid_relational_core_model_blocks_all_target_completion(self):
+        queue, cycle_input = self.valid_item()
+        repository_root = Path(__file__).resolve().parents[1]
+        model_path = repository_root / "data" / "relational-core.v1.json"
+        model = json.loads(model_path.read_text(encoding="utf-8"))
+        model["center_fields"][0]["recursive_modes"] = [
+            mode for mode in model["center_fields"][0]["recursive_modes"] if mode["id"] != "ROxCC"
+        ]
+        invalid_path = self.root / "relational-core-invalid.json"
+        invalid_path.write_text(json.dumps(model), encoding="utf-8")
+
+        result = apply_horizon_cycle(
+            queue, cycle_input, self.evidence, relational_core_model_path=invalid_path
+        )
+        record = result["cycle_record"]
+        self.assertFalse(record["cycle_executed"])
+        self.assertEqual(record["relational_core_preflight_state"], "BLOCKED")
+        self.assertEqual(result["updated_queue"]["completed_target_count"], 0)
+        self.assertFalse(any(item["cycle_executed"] for item in result["updated_queue"]["items"]))
+        self.assertIn(
+            "RELATIONAL_CORE_PREFLIGHT:RECURSIVE_MODE_MISSING",
+            record["findings"],
+        )
+        self.assertEqual(len(record["blocked_target_proposals"]), 1)
+
+    def test_source_blob_drift_blocks_relational_core_preflight(self):
+        queue, cycle_input = self.valid_item()
+        repository_root = Path(__file__).resolve().parents[1]
+        model_path = repository_root / "data" / "relational-core.v1.json"
+        model = json.loads(model_path.read_text(encoding="utf-8"))
+        model["source_refs"][0]["git_blob_sha1"] = "0" * 40
+        invalid_path = self.root / "relational-core-source-drift.json"
+        invalid_path.write_text(json.dumps(model), encoding="utf-8")
+
+        result = apply_horizon_cycle(
+            queue, cycle_input, self.evidence, relational_core_model_path=invalid_path
+        )
+        self.assertFalse(result["cycle_record"]["cycle_executed"])
+        self.assertIn(
+            "RELATIONAL_CORE_PREFLIGHT:RELATIONAL_CORE_SOURCE_HASH_MISMATCH",
+            result["cycle_record"]["findings"],
+        )
+
+    def test_missing_relational_core_model_fails_closed(self):
+        queue, cycle_input = self.valid_item()
+        missing_path = self.root / "missing-relational-core.json"
+        result = apply_horizon_cycle(
+            queue, cycle_input, self.evidence, relational_core_model_path=missing_path
+        )
+        self.assertFalse(result["cycle_record"]["cycle_executed"])
+        self.assertEqual(result["cycle_record"]["relational_core_preflight_state"], "BLOCKED")
+        self.assertIn(
+            "RELATIONAL_CORE_PREFLIGHT:RELATIONAL_CORE_MODEL_UNREADABLE",
+            result["cycle_record"]["findings"],
+        )
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -86,8 +86,8 @@ def _valid_timestamp(value: Any) -> bool:
     if not isinstance(value, str) or not value.strip():
         return False
     try:
-        datetime.fromisoformat(value.replace("Z", "+00:00"))
-        return True
+        parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        return parsed.tzinfo is not None and parsed.utcoffset() is not None
     except ValueError:
         return False
 
@@ -98,6 +98,7 @@ def _canonical_json(value: dict[str, Any]) -> bytes:
         ensure_ascii=False,
         sort_keys=True,
         separators=(",", ":"),
+        allow_nan=False,
     ).encode("utf-8")
 
 
@@ -126,7 +127,7 @@ def _validate_history(history: Any) -> tuple[bool, str, str | None]:
         if not isinstance(event, dict):
             return False, f"HISTORY_EVENT_NOT_OBJECT:{index}", None
         expected_id = f"EVENT-{index:06d}"
-        if event.get("sequence") != index or event.get("event_id") != expected_id:
+        if type(event.get("sequence")) is not int or event.get("sequence") != index or event.get("event_id") != expected_id:
             return False, f"HISTORY_SEQUENCE_INVALID:{index}", None
         for field in ("event_type", "content", "provenance"):
             if not isinstance(event.get(field), str) or not event[field].strip():
@@ -149,6 +150,9 @@ def history_head_hash(record: dict[str, Any]) -> str:
     """Return the current hash-chain head for compare-and-swap persistence."""
     if not isinstance(record, dict):
         raise ValueError("record must be a mapping")
+    contract = record.get("history_contract")
+    if not isinstance(contract, dict) or contract.get("append_only") is not True or contract.get("compare_and_swap_required") is not True or contract.get("persistence_owner") != "SARA" or contract.get("hash_chain") != "SHA-256":
+        raise ValueError("HISTORY_CONTRACT_INVALID")
     valid, reason, head = _validate_history(record.get("history"))
     if not valid or head is None:
         raise ValueError(reason)
@@ -274,7 +278,7 @@ def _artifact_contract(
         return False, "ARTIFACT_ID_REQUIRED", None
     if not isinstance(artifact_ref, dict):
         return False, "ARTIFACT_REF_REQUIRED", None
-    required = ("artifact_id", "path", "sha256", "source_commit", "kind")
+    required = ("artifact_id", "path", "sha256", "git_blob_sha1", "source_commit", "kind")
     if any(not _nonempty(artifact_ref.get(key)) for key in required):
         return False, "ARTIFACT_REF_FIELDS_MISSING", None
     if artifact_ref["artifact_id"] != artifact_id:
@@ -283,6 +287,8 @@ def _artifact_contract(
         return False, "ARTIFACT_HASH_FORMAT_INVALID", None
     if not COMMIT_RE.fullmatch(str(artifact_ref["source_commit"])):
         return False, "ARTIFACT_SOURCE_COMMIT_INVALID", None
+    if not re.fullmatch(r"^[a-fA-F0-9]{40}$", str(artifact_ref["git_blob_sha1"])):
+        return False, "ARTIFACT_GIT_BLOB_SHA1_INVALID", None
     verified, reason = _verify_refs(
         [{"path": artifact_ref["path"], "sha256": artifact_ref["sha256"]}],
         evidence_dir,
@@ -290,11 +296,20 @@ def _artifact_contract(
     )
     if not verified:
         return False, reason, None
+    try:
+        artifact_bytes = (Path(evidence_dir) / artifact_ref["path"]).read_bytes()
+    except (OSError, TypeError, ValueError) as exc:
+        return False, f"ARTIFACT_READ_FAILED:{exc}", None
+    git_blob_payload = f"blob {len(artifact_bytes)}\0".encode("ascii") + artifact_bytes
+    actual_git_blob_sha1 = hashlib.sha1(git_blob_payload).hexdigest()
+    if actual_git_blob_sha1.lower() != str(artifact_ref["git_blob_sha1"]).lower():
+        return False, "ARTIFACT_GIT_BLOB_SHA1_MISMATCH", None
     return True, "ARTIFACT_REF_VERIFIED", {
         "artifact_id": artifact_id,
         "capability_id": capability_id,
         "source_commit": artifact_ref["source_commit"],
         "artifact_sha256": artifact_ref["sha256"],
+        "artifact_git_blob_sha1": artifact_ref["git_blob_sha1"],
         "artifact_path": artifact_ref["path"],
     }
 
@@ -445,6 +460,7 @@ def _verify_manifestation_evidence(
         return False, "OBSERVED_BEHAVIOR_REQUIRED"
     expected = {
         "artifact_sha256": artifact["artifact_sha256"],
+        "artifact_git_blob_sha1": artifact["artifact_git_blob_sha1"],
         "artifact_path": artifact["artifact_path"],
         "observed_behavior_sha256": hashlib.sha256(observed.encode("utf-8")).hexdigest(),
     }
@@ -473,9 +489,9 @@ def _verify_test_contract(
         return False, "TEST_CONTRACT_INCOMPLETE"
     if tests.get("commit_sha") != artifact["source_commit"]:
         return False, "TEST_COMMIT_DOES_NOT_MATCH_ARTIFACT"
-    if not isinstance(tests.get("passed_count"), int) or tests["passed_count"] < 1:
+    if type(tests.get("passed_count")) is not int or tests["passed_count"] < 1:
         return False, "TEST_PASS_COUNT_INVALID"
-    if not isinstance(tests.get("failed_count"), int) or tests["failed_count"] != 0:
+    if type(tests.get("failed_count")) is not int or tests["failed_count"] != 0:
         return False, "TEST_FAILURES_PRESENT"
     if not all(_nonempty(tests.get(key)) for key in ("test_run_id", "suite", "runner", "log_ref")):
         return False, "TEST_CONTRACT_INCOMPLETE"
@@ -526,7 +542,7 @@ def _verify_runtime_contract(
         return False, "RUNTIME_CONTRACT_INCOMPLETE", None
     if runtime.get("source_commit") != artifact["source_commit"]:
         return False, "RUNTIME_COMMIT_DOES_NOT_MATCH_ARTIFACT", None
-    if runtime.get("scope") not in RUNTIME_SCOPES:
+    if not isinstance(runtime.get("scope"), str) or runtime.get("scope") not in RUNTIME_SCOPES:
         return False, "RUNTIME_SCOPE_INVALID", None
     if not all(_nonempty(runtime.get(key)) for key in ("process_id", "environment", "trace_id", "peer_ref", "result_ref")):
         return False, "RUNTIME_CONTRACT_INCOMPLETE", None
@@ -597,6 +613,31 @@ def assess_manifestation(
         }
 
     findings: list[str] = []
+    history_contract = record.get("history_contract")
+    if not isinstance(history_contract, dict) or history_contract.get("append_only") is not True or history_contract.get("compare_and_swap_required") is not True or history_contract.get("persistence_owner") != "SARA" or history_contract.get("hash_chain") != "SHA-256":
+        return {
+            "capability_id": record.get("capability_id"),
+            "state": "BLOQUEADA",
+            "epistemic_state": "BLOQUEADO",
+            "engineering_state": "INDETERMINATE",
+            "findings": ["HISTORY_CONTRACT_INVALID"],
+            "capability_claim_allowed": False,
+            "runtime_operating_claim_allowed": False,
+            "history_integrity": "FAIL",
+            "history_event_count": len(record["history"]),
+        }
+    if record.get("accepted_input_classes") != list(INPUT_CLASSES) or record.get("acceptance_is_not_truth_or_execution") is not True:
+        return {
+            "capability_id": record.get("capability_id"),
+            "state": "BLOQUEADA",
+            "epistemic_state": "BLOQUEADO",
+            "engineering_state": "INDETERMINATE",
+            "findings": ["INPUT_ACCEPTANCE_INVARIANT_BROKEN"],
+            "capability_claim_allowed": False,
+            "runtime_operating_claim_allowed": False,
+            "history_integrity": "PASS",
+            "history_event_count": len(record["history"]),
+        }
     governed = record.get("governed_elements")
     try:
         _normalize_element_refs(governed)
@@ -661,7 +702,9 @@ def assess_manifestation(
             state = "VERIFICADA"
             engineering_state = "PASS"
         else:
-            if isinstance(record.get("tests"), dict) and record["tests"].get("status") == "FAILED":
+            if isinstance(record.get("tests"), dict) and (
+                record["tests"].get("status") == "FAILED" or record["tests"].get("failed_count", 0) != 0
+            ):
                 engineering_state = "FAIL"
                 findings.append("TESTS_FAILED")
             else:

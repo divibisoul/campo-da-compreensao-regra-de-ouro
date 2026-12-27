@@ -244,5 +244,55 @@ class GenerativeGenealogyTests(unittest.TestCase):
         self.assertIn("KNOWLEDGE_STATE_MACHINE_POLICY_INVALID", {item["code"] for item in result["findings"]})
 
 
+
+
+    def test_recursive_foundation_registry_covers_every_foundation_and_all_six_aspects(self):
+        result = validate_domain_registry(self.model["domain_registry"], self.model)
+        self.assertTrue(result["valid"], result["findings"])
+        self.assertEqual(result["counts"]["foundation_genealogy_records"], 3)
+        self.assertEqual(result["counts"]["foundation_cross_relations"], 3)
+        self.assertEqual(result["counts"]["foundation_blocked_root_slots"], 13)
+
+    def test_recursive_foundation_registry_fails_when_a_foundation_has_no_genealogy(self):
+        broken = deepcopy(self.model["domain_registry"])
+        broken["recursive_foundation_registry"]["records"].pop()
+        result = validate_domain_registry(broken, self.model)
+        self.assertFalse(result["valid"])
+        self.assertIn("FOUNDATION_GENEALOGY_COVERAGE_INCOMPLETE", {item["code"] for item in result["findings"]})
+
+    def test_empty_internal_foundation_layer_requires_explicit_source_blocker(self):
+        broken = deepcopy(self.model["domain_registry"])
+        layer = broken["recursive_foundation_registry"]["records"][0]["internal_genealogy"]["foundations"]
+        layer["unresolved_slots"] = []
+        result = validate_domain_registry(broken, self.model)
+        self.assertFalse(result["valid"])
+        self.assertIn("FOUNDATION_EMPTY_LAYER_WITHOUT_BLOCKER", {item["code"] for item in result["findings"]})
+
+    def test_recursive_foundation_registry_rejects_missing_dual_or_triune_identity(self):
+        broken = deepcopy(self.model["domain_registry"])
+        broken["recursive_foundation_registry"]["records"][0]["relational_topology"]["aspect_refs"].remove("SHAKTI")
+        result = validate_domain_registry(broken, self.model)
+        self.assertFalse(result["valid"])
+        self.assertIn("FOUNDATION_DUAL_TRIUNE_COVERAGE_INCOMPLETE", {item["code"] for item in result["findings"]})
+
+    def test_recursive_foundation_registry_requires_every_foundation_pair_to_be_related(self):
+        broken = deepcopy(self.model["domain_registry"])
+        broken["recursive_foundation_registry"]["cross_foundation_relations"].pop()
+        result = validate_domain_registry(broken, self.model)
+        self.assertFalse(result["valid"])
+        self.assertIn("FOUNDATION_CROSS_RELATION_COVERAGE_INCOMPLETE", {item["code"] for item in result["findings"]})
+
+    def test_foundation_containment_must_be_acyclic_but_relations_remain_reciprocal(self):
+        broken = deepcopy(self.model["domain_registry"])
+        first, second = broken["recursive_foundation_registry"]["records"][:2]
+        first_layer = first["internal_genealogy"]["foundations"]
+        second_layer = second["internal_genealogy"]["foundations"]
+        first_layer.update({"refs": [second["foundation_ref"]], "coverage_state": "REGISTERED_PARTIAL", "unresolved_slots": ["MORE_FOUNDATIONS_PENDING"]})
+        second_layer.update({"refs": [first["foundation_ref"]], "coverage_state": "REGISTERED_PARTIAL", "unresolved_slots": ["MORE_FOUNDATIONS_PENDING"]})
+        result = validate_domain_registry(broken, self.model)
+        self.assertFalse(result["valid"])
+        self.assertIn("FOUNDATION_CONTAINMENT_CYCLE", {item["code"] for item in result["findings"]})
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -24,7 +24,7 @@
     },
     {
       "path": "src/ccro_cycle/engine_v2.py",
-      "git_blob_sha1": "412491d05864f2ed4fd4a4ae357e19dd0d4d9aa7",
+      "git_blob_sha1": "bba3fe4a1f31df12020940ef864d96cfb581d6e8",
       "role": "Existing global cycle owner and CLI; self-audit source."
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "path": "tests/test_engine_v2.py",
-      "git_blob_sha1": "341bbedafe95fcfcf921abccaf860ce0a2445504",
+      "git_blob_sha1": "6954db3b89be5f647581c18a8e6d58c04538a9fc",
       "role": "Engine preflight and no-side-effect tests."
     },
     {
@@ -71,6 +71,16 @@
       "path": "docs/MANIFESTATION-EVIDENCE-GATE.md",
       "git_blob_sha1": "3d929230461c7be567782ee98894dc7f552ee3dd",
       "role": "Manifestation state and evidence boundary specification."
+    },
+    {
+      "path": "tests/test_global_horizon_inventory.py",
+      "git_blob_sha1": "3483440d21a39d09b9fee4ea93aaede66c9542c1",
+      "role": "Self-audit test suite."
+    },
+    {
+      "path": "data/ccro-rule-family-inventory.v1.json",
+      "git_blob_sha1": "39b9fcd12fd6b292964d4f418d1ebed40b347b73",
+      "role": "Global horizon inventory source."
     }
   ],
   "nuclei": [

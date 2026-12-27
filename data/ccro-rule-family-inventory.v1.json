@@ -921,5 +921,29 @@
       ],
       "state": "HISTORICAL_INDEX_RECOVERED; SEMANTIC_RECONCILIATION_AND_CANONICAL_PROMOTION_PENDING"
     }
-  ]
+  ],
+  "semantic_audit": {
+    "id": "CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27",
+    "document_ref": "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+    "document_blob_sha1": "95cc6b9e56821bfded2a5d7d69ca74b57e547014",
+    "state": "DOCUMENTED_AUDIT_AND_OPERATIONAL_QUESTIONS_ADDED",
+    "organs_identified": 19,
+    "organs_semantically_reviewed": 0,
+    "organs_cycle_executed": 0,
+    "five_layer_content_complete": 0,
+    "candidate_dependency_edges": 12,
+    "candidate_edges_runtime_verified": 0,
+    "source_conflicts_preserved": [
+      "RO-ORG-18:T1_BRAHMA_VISHNU"
+    ],
+    "scope": "DOCUMENTARY_AUDIT_ONLY_NO_RUNTIME_ORGAN_BEHAVIOR_CLAIMED",
+    "next_required_work": [
+      "recover_original_formulations_and_specific_subsources",
+      "complete_context_form_action_meaning_application_per_organ",
+      "audit_candidate_edges_and_missing_affinities",
+      "reconcile_source_variants_without_discard",
+      "execute_coverage_analysis_for_18_families",
+      "integrate_only_after_contract_and_runtime_evidence"
+    ]
+  }
 }

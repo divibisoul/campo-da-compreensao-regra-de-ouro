@@ -176,3 +176,19 @@ Esta linha é uma representação da ordem de dependência e do caminho de um ci
 7. Demonstrar persistência por gravação, read-back, recuperação e evidência; não alegar integração global sem teste.
 
 **Estado desta entrega:** reconstrução conceitual funcional dos 19 órgãos e dos componentes transversais; complementos operacionais propostos; fontes parciais preservadas; runtime, execução de ciclos e integração não demonstrados.
+
+
+## 12. Materialização conceitual no manifesto
+
+Após a reconstrução documental, os contratos conceituais foram materializados aditivamente em `data/manifestations.v6.json` para os 19 registros `RO-ORG-01..19`:
+- cinco camadas P1 preenchidas conceitualmente por órgão;
+- `functional_reconstruction` com entradas, operação, saídas, invariantes, modos de falha propostos e recuperação;
+- afinidades com outros órgãos, fases SDTAN, classes de transformação e portões;
+- estado atualizado para `FUNCTION_RECOVERED_ENGINEERING_CONTRACT_PROPOSED`, preservando o estado anterior em `prior_state`;
+- flags `cycle_executed=false`, `runtime_implemented=false` e `runtime_validated=false`.
+
+O grafo contém 81 relações direcionadas registradas, correspondentes a 47 pares não direcionados distintos na projeção simétrica. São afinidades funcionais propostas, não dependências executáveis verificadas. Os 12 vínculos anteriores do inventário original permanecem preservados.
+
+O contrato raiz `CCRO-ORGAN-FUNCTIONAL-CONTRACT-001` registra os três portões, nove fases SDTAN, oito estados de afirmações, seis classes e a simultaneidade da Trimurti em todas as fases/classes.
+
+**Limite:** a materialização é uma especificação conceitual estruturada. Não demonstra execução dos órgãos, integração em runtime, persistência de efeitos ou aprovação por testes.

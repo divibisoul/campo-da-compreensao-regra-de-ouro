@@ -269,6 +269,13 @@ def route_for_finding(item_id: str, finding: dict[str, Any]) -> dict[str, Any]:
                 "Manter caminho funcional alternativo sem afirmar equivalência com a regra ausente."]
     elif code=="GATE_CRITERIA_MISSING":
         action=["Localizar os critérios-fonte dos três portões.","Manter slots não avaliados até a recuperação.","Não converter desconhecido em PASS."]
+    elif code=="ORGAN_SOURCE_PROVENANCE_BLOCKED":
+        action=[
+            "Recuperar exatamente a fonte declarada do inventário dos 19 órgãos.",
+            "Verificar o Git blob SHA-1 esperado antes de substituir qualquer referência.",
+            "Preservar os 19 registros como recebidos e semanticamente não revisados.",
+            "Não preencher as cinco camadas nem promover os órgãos a canônicos sem fonte e revisão.",
+        ]
     elif code=="SDTAN_DEFINITIONS_MISSING":
         action=["Recuperar as nove fases canônicas SDTAN.","Não inventar fases intermediárias.","Reaplicar após recuperação."]
     elif code=="AUDIT_DIMENSIONS_MISSING":
@@ -373,7 +380,8 @@ def validate_cycle_artifacts(cycle_input: dict[str, Any], config: dict[str, Any]
 
 def cycle(item_id: str, tocha_path: Path, rules_path: Path, config_path: Path,
           manifestations_path: Path, runtime_dir: Path, cycle_input_path: Path|None=None,
-          evidence_dir: Path|None=None, relational_core_model_path: Path|None=None) -> dict[str, Any]:
+          evidence_dir: Path|None=None, relational_core_model_path: Path|None=None,
+          organ_inventory_path: Path|None=None) -> dict[str, Any]:
     # Lazy import avoids a module cycle: horizon reuses verify_evidence_refs from this engine.
     from .horizon import load_relational_core_preflight
     relational_preflight = load_relational_core_preflight(relational_core_model_path)
@@ -399,12 +407,27 @@ def cycle(item_id: str, tocha_path: Path, rules_path: Path, config_path: Path,
         }
     tocha=load_json(tocha_path); rules_doc=load_json(rules_path); config=load_json(config_path)
     manifestations=load_json(manifestations_path)
+    inventory_path = organ_inventory_path or (Path(__file__).resolve().parents[2] / "data" / "ccro-rule-family-inventory.v1.json")
+    organ_inventory=load_json(inventory_path)
+    organ_inventory_audit=audit_organ_inventory(organ_inventory)
     cycle_input=load_json(cycle_input_path) if cycle_input_path else {}
     rules_by_id={r["id"]:r for r in rules_doc.get("rules",[])}
     inventory=audit_inventory(tocha,rules_doc)
-    targets=build_global_reapplication_targets(rules_doc,manifestations)
+    targets=build_global_reapplication_targets(rules_doc,manifestations,organ_inventory)
     cycle_id="CYC-"+uuid.uuid4().hex
     findings=[]
+    if organ_inventory_audit["source_provenance_state"] != "VERIFIED":
+        findings.append({
+            "code":"ORGAN_SOURCE_PROVENANCE_BLOCKED",
+            "detail":(
+                "Os 19 órgãos foram preservados como recebidos, mas a fonte declarada "
+                f"{organ_inventory_audit.get('source_ref')} está em estado "
+                f"{organ_inventory_audit['source_provenance_state']}; não promover a conteúdo canônico."
+            ),
+            "source_ref":organ_inventory_audit.get("source_ref"),
+            "expected_source_sha":organ_inventory_audit.get("source_sha"),
+            "source_state":organ_inventory_audit["source_provenance_state"],
+        })
     if item_id not in rules_by_id:
         findings.append({"code":"ITEM_NOT_IN_CORPUS","detail":f"{item_id} não existe no corpus carregado."})
     elif rules_by_id[item_id].get("specification_state")=="ORIGINAL_FORMULATION_MISSING":
@@ -463,7 +486,8 @@ def cycle(item_id: str, tocha_path: Path, rules_path: Path, config_path: Path,
         "self_application":"rotas aplicadas aos registros de findings; aplicação semântica aos alvos aguarda entradas/evidências",
         "global_reapplication_id":reapply_id,"global_reapplication_target_count":len(targets),
         "global_reapplication_state":"ENQUEUED_NOT_EXECUTED",
-        "inventory_audit":inventory,"relational_core_preflight":relational_preflight,
+        "inventory_audit":inventory,"organ_inventory_audit":organ_inventory_audit,
+        "relational_core_preflight":relational_preflight,
         "cycle_executed":False,"terminal_blocked":False,
         "started_at":now(),"finished_at":now(),"tocha_successor":str(runtime_dir/f"tocha.{successor['version']}.json")}
     write_json_atomic(runtime_dir/"cycles"/(cycle_id+".json"),result)
@@ -481,8 +505,9 @@ def main() -> int:
     p.add_argument("--runtime",type=Path,default=Path("runtime"))
     p.add_argument("--evidence-dir",type=Path,default=Path("evidence"))
     p.add_argument("--relational-core-model",type=Path,default=Path("data/relational-core.v1.json"))
+    p.add_argument("--organ-inventory",type=Path,default=Path("data/ccro-rule-family-inventory.v1.json"))
     a=p.parse_args()
-    result=cycle(a.item_id,a.tocha,a.rules,a.config,a.manifestations,a.runtime,a.input,a.evidence_dir,a.relational_core_model)
+    result=cycle(a.item_id,a.tocha,a.rules,a.config,a.manifestations,a.runtime,a.input,a.evidence_dir,a.relational_core_model,a.organ_inventory)
     print(json.dumps(result,ensure_ascii=False,indent=2))
     return 0 if result["status"]==NONTERMINAL_RECOVERY else 2
 

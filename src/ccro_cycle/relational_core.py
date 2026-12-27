@@ -438,6 +438,262 @@ def _validate_causal_reciprocity_contract(contract: Any) -> dict[str, Any]:
 
 
 
+
+
+FOUNDATION_GENEALOGY_COVERAGE_STATES = {
+    "COMPLETE", "REGISTERED_PARTIAL", "BLOCKED_SOURCE", "NOT_ASSESSED",
+}
+FOUNDATION_GENEALOGY_RELATION_STATES = {
+    "PROPOSED_NOT_VALIDATED", "OBSERVED", "VALIDATED", "BLOCKED",
+}
+
+
+def _validate_recursive_foundation_registry(
+    contract: Any,
+    registry: dict[str, Any],
+    records: dict[str, dict[str, Any]],
+    id_collections: dict[str, str],
+) -> dict[str, Any]:
+    """Validate each foundation's own four-layer genealogy and dual-triune relations."""
+    findings: list[dict[str, str]] = []
+    path = "domain_registry.recursive_foundation_registry"
+    foundations = {
+        item.get("id"): item
+        for item in registry.get("foundations", [])
+        if isinstance(item, dict) and isinstance(item.get("id"), str)
+    }
+    expected_nuclei = set(EXPECTED_NUCLEI)
+    expected_aspects = set().union(*EXPECTED_NUCLEI.values())
+    expected_pairs = {
+        frozenset((left, right))
+        for index, left in enumerate(sorted(foundations))
+        for right in sorted(foundations)[index + 1:]
+    }
+
+    if not isinstance(contract, dict):
+        return {
+            "valid": False, "record_count": 0, "relation_count": 0,
+            "blocked_slot_count": 0,
+            "findings": [_finding("FOUNDATION_GENEALOGY_REQUIRED", path,
+                                  "Every registered foundation requires an explicit recursive genealogy record.")],
+        }
+    if contract.get("schema_version") != "1.0.0" or contract.get("registry_id") != "CCRO-FOUNDATION-GENEALOGY-001":
+        findings.append(_finding("FOUNDATION_GENEALOGY_IDENTITY_INVALID", path,
+                                 "Foundation genealogy requires its declared version and stable registry identity."))
+
+    unresolved_slots = contract.get("unresolved_root_slots")
+    expected_slots = [f"CORE-{index:02d}" for index in range(1, 14)]
+    if (
+        contract.get("coverage_state") != "PARTIAL_WITH_EXPLICIT_BLOCKERS"
+        or unresolved_slots != expected_slots
+    ):
+        findings.append(_finding("FOUNDATION_ROOT_GAPS_NOT_EXPLICIT", f"{path}.unresolved_root_slots",
+                                 "Unrecovered CORE-01..CORE-13 roots must remain explicit blockers; do not invent their identities."))
+
+    required_layers = ["foundations", "principles", "laws", "situated_rules"]
+    if contract.get("required_layers") != required_layers:
+        findings.append(_finding("FOUNDATION_GENEALOGY_LAYER_ORDER_INVALID", f"{path}.required_layers",
+                                 "Every foundation must declare its own foundations, principles, laws and situated rules in order."))
+
+    entries = contract.get("records")
+    if not isinstance(entries, list):
+        entries = []
+        findings.append(_finding("FOUNDATION_GENEALOGY_RECORDS_REQUIRED", f"{path}.records",
+                                 "Foundation genealogy records must be a list."))
+    by_foundation: dict[str, dict[str, Any]] = {}
+    for index, entry in enumerate(entries):
+        entry_path = f"{path}.records[{index}]"
+        if not isinstance(entry, dict):
+            findings.append(_finding("FOUNDATION_GENEALOGY_RECORD_INVALID", entry_path,
+                                     "Each foundation genealogy record must be an object."))
+            continue
+        foundation_ref = entry.get("foundation_ref")
+        if not isinstance(foundation_ref, str) or foundation_ref not in foundations:
+            findings.append(_finding("FOUNDATION_GENEALOGY_FOUNDATION_UNRESOLVED", f"{entry_path}.foundation_ref",
+                                     "Foundation genealogy must resolve to a registered foundation."))
+            continue
+        if foundation_ref in by_foundation:
+            findings.append(_finding("FOUNDATION_GENEALOGY_DUPLICATED", f"{entry_path}.foundation_ref",
+                                     "Each foundation must have exactly one genealogy record."))
+        else:
+            by_foundation[foundation_ref] = entry
+
+        genealogy = entry.get("internal_genealogy")
+        if not isinstance(genealogy, dict):
+            findings.append(_finding("FOUNDATION_INTERNAL_GENEALOGY_REQUIRED", f"{entry_path}.internal_genealogy",
+                                     "Each foundation must declare its own four genealogical layers."))
+            continue
+        for layer in required_layers:
+            layer_path = f"{entry_path}.internal_genealogy.{layer}"
+            layer_entry = genealogy.get(layer)
+            if not isinstance(layer_entry, dict):
+                findings.append(_finding("FOUNDATION_INTERNAL_LAYER_REQUIRED", layer_path,
+                                         f"Internal {layer} layer must be explicit, even when its source is blocked."))
+                continue
+            refs = layer_entry.get("refs")
+            if not isinstance(refs, list) or any(not isinstance(ref, str) or not ref for ref in refs):
+                findings.append(_finding("FOUNDATION_INTERNAL_LAYER_REFS_INVALID", f"{layer_path}.refs",
+                                         "Layer references must be a list of stable IDs."))
+                refs = []
+            if len(refs) != len(set(refs)):
+                findings.append(_finding("FOUNDATION_INTERNAL_LAYER_DUPLICATE_REF", f"{layer_path}.refs",
+                                         "A layer cannot repeat the same record reference."))
+            expected_collection = {
+                "foundations": "foundations",
+                "principles": "principles",
+                "laws": "laws",
+                "situated_rules": "situated_rules",
+            }[layer]
+            for ref in refs:
+                if id_collections.get(ref) != expected_collection:
+                    findings.append(_finding("FOUNDATION_INTERNAL_LAYER_REF_UNRESOLVED", f"{layer_path}.refs",
+                                             f"Reference {ref!r} does not resolve to {expected_collection}."))
+            coverage = layer_entry.get("coverage_state")
+            if coverage not in FOUNDATION_GENEALOGY_COVERAGE_STATES:
+                findings.append(_finding("FOUNDATION_INTERNAL_COVERAGE_INVALID", f"{layer_path}.coverage_state",
+                                         "Coverage must distinguish complete, partial, blocked-source and not-assessed states."))
+            gaps = layer_entry.get("unresolved_slots")
+            if not isinstance(gaps, list) or any(not isinstance(gap, str) or not gap.strip() for gap in gaps):
+                findings.append(_finding("FOUNDATION_INTERNAL_GAPS_INVALID", f"{layer_path}.unresolved_slots",
+                                         "Unresolved source slots must be explicit strings."))
+                gaps = []
+            if not refs and (coverage != "BLOCKED_SOURCE" or not gaps):
+                findings.append(_finding("FOUNDATION_EMPTY_LAYER_WITHOUT_BLOCKER", layer_path,
+                                         "An empty layer is permitted only when its source is explicitly blocked and the missing slots are named."))
+            if refs and coverage == "BLOCKED_SOURCE":
+                findings.append(_finding("FOUNDATION_REFERENCED_LAYER_MARKED_BLOCKED", layer_path,
+                                         "A layer with resolved references cannot be classified as wholly source-blocked."))
+            if coverage == "REGISTERED_PARTIAL" and not gaps:
+                findings.append(_finding("FOUNDATION_PARTIAL_LAYER_WITHOUT_GAPS", layer_path,
+                                         "A partial layer must name the unreconciled portion of its inventory."))
+
+        topology = entry.get("relational_topology")
+        if not isinstance(topology, dict):
+            findings.append(_finding("FOUNDATION_DUAL_TRIUNE_TOPOLOGY_REQUIRED", f"{entry_path}.relational_topology",
+                                     "Every foundation must declare its dual-triune relational topology."))
+        else:
+            for key, expected in (("nucleus_refs", expected_nuclei), ("dual_pair_refs", expected_nuclei),
+                                  ("aspect_refs", expected_aspects)):
+                value = topology.get(key)
+                if not isinstance(value, list) or set(value) != expected or len(value) != len(expected):
+                    findings.append(_finding("FOUNDATION_DUAL_TRIUNE_COVERAGE_INCOMPLETE", f"{entry_path}.relational_topology.{key}",
+                                             f"{key} must preserve all {len(expected)} declared identities without substitution or omission."))
+            for key in ("simultaneous", "preserve_pair_identity", "preserve_all_six_identities", "triune_participation"):
+                if topology.get(key) is not True:
+                    findings.append(_finding("FOUNDATION_RELATIONAL_INVARIANT_INVALID", f"{entry_path}.relational_topology.{key}",
+                                             "Dual identity and simultaneous triune participation must remain explicit."))
+
+        provenance = entry.get("provenance")
+        if not isinstance(provenance, dict):
+            findings.append(_finding("FOUNDATION_PROVENANCE_REQUIRED", f"{entry_path}.provenance",
+                                     "Every foundation genealogy must retain source references and epistemic status."))
+        else:
+            source_refs = provenance.get("source_record_refs")
+            if not isinstance(source_refs, list) or not source_refs or any(ref not in records for ref in source_refs):
+                findings.append(_finding("FOUNDATION_PROVENANCE_REFS_INVALID", f"{entry_path}.provenance.source_record_refs",
+                                         "Foundation genealogy provenance must resolve to existing domain records."))
+            if provenance.get("epistemic_status") != foundations[foundation_ref].get("epistemic_status"):
+                findings.append(_finding("FOUNDATION_EPISTEMIC_PROVENANCE_DRIFT", f"{entry_path}.provenance.epistemic_status",
+                                         "The genealogy must preserve the foundation's declared epistemic status."))
+
+        relation_refs = entry.get("relation_refs")
+        if not isinstance(relation_refs, list) or any(not isinstance(ref, str) or not ref for ref in relation_refs):
+            findings.append(_finding("FOUNDATION_RELATION_REFS_INVALID", f"{entry_path}.relation_refs",
+                                     "Each foundation must declare its cross-foundation relation references."))
+
+    if set(by_foundation) != set(foundations):
+        missing = sorted(set(foundations) - set(by_foundation))
+        extra = sorted(set(by_foundation) - set(foundations))
+        findings.append(_finding("FOUNDATION_GENEALOGY_COVERAGE_INCOMPLETE", f"{path}.records",
+                                 f"Every foundation requires one genealogy record; missing={missing}, extra={extra}."))
+
+    # Containment is a finite acyclic reference graph; reciprocal relations are
+    # stored separately and may be cyclic without creating recursive expansion.
+    graph: dict[str, set[str]] = {key: set() for key in foundations}
+    for foundation_ref, entry in by_foundation.items():
+        genealogy = entry.get("internal_genealogy", {})
+        layer = genealogy.get("foundations", {}) if isinstance(genealogy, dict) else {}
+        refs = layer.get("refs", []) if isinstance(layer, dict) else []
+        for ref in refs if isinstance(refs, list) else []:
+            if ref in graph:
+                graph[foundation_ref].add(ref)
+                if ref == foundation_ref:
+                    findings.append(_finding("FOUNDATION_CONTAINMENT_SELF_REFERENCE", f"{path}.records",
+                                             "A foundation cannot contain itself as a child foundation."))
+    visiting: set[str] = set()
+    visited: set[str] = set()
+    def visit(node: str) -> None:
+        if node in visiting:
+            findings.append(_finding("FOUNDATION_CONTAINMENT_CYCLE", f"{path}.records",
+                                     "Foundation containment must be acyclic; reciprocal relations belong in cross_foundation_relations."))
+            return
+        if node in visited:
+            return
+        visiting.add(node)
+        for child in graph.get(node, set()):
+            visit(child)
+        visiting.remove(node)
+        visited.add(node)
+    for node in graph:
+        visit(node)
+
+    relations = contract.get("cross_foundation_relations")
+    if not isinstance(relations, list):
+        relations = []
+        findings.append(_finding("FOUNDATION_CROSS_RELATIONS_REQUIRED", f"{path}.cross_foundation_relations",
+                                 "Cross-foundation relations must be explicit and separately identified."))
+    relation_ids: set[str] = set()
+    actual_pairs: set[frozenset[str]] = set()
+    for index, relation in enumerate(relations):
+        relation_path = f"{path}.cross_foundation_relations[{index}]"
+        if not isinstance(relation, dict):
+            findings.append(_finding("FOUNDATION_CROSS_RELATION_INVALID", relation_path,
+                                     "Cross-foundation relation must be an object."))
+            continue
+        relation_id = relation.get("id")
+        if not isinstance(relation_id, str) or not relation_id or relation_id in relation_ids:
+            findings.append(_finding("FOUNDATION_CROSS_RELATION_ID_INVALID", f"{relation_path}.id",
+                                     "Cross-foundation relation IDs must be unique and non-empty."))
+        else:
+            relation_ids.add(relation_id)
+        left, right = relation.get("from_ref"), relation.get("to_ref")
+        if left not in foundations or right not in foundations or left == right:
+            findings.append(_finding("FOUNDATION_CROSS_RELATION_ENDPOINT_INVALID", relation_path,
+                                     "Cross-foundation relations must connect two distinct registered foundations."))
+        else:
+            actual_pairs.add(frozenset((left, right)))
+        if not isinstance(relation.get("relation_kind"), str) or not relation["relation_kind"].strip():
+            findings.append(_finding("FOUNDATION_CROSS_RELATION_KIND_REQUIRED", f"{relation_path}.relation_kind",
+                                     "Cross-foundation relation kind must be explicit."))
+        if relation.get("reciprocal") is not True:
+            findings.append(_finding("FOUNDATION_CROSS_RELATION_RECIPROCITY_REQUIRED", f"{relation_path}.reciprocal",
+                                     "Foundation relations must preserve reciprocal participation."))
+        if relation.get("status") not in FOUNDATION_GENEALOGY_RELATION_STATES:
+            findings.append(_finding("FOUNDATION_CROSS_RELATION_STATUS_INVALID", f"{relation_path}.status",
+                                     "Relation state must distinguish proposal, observation, validation and blocking."))
+        if relation.get("epistemic_status") not in ALLOWED_DOMAIN_EPISTEMIC_STATES:
+            findings.append(_finding("FOUNDATION_CROSS_RELATION_EPISTEMIC_STATUS_INVALID", f"{relation_path}.epistemic_status",
+                                     "Cross-foundation relation epistemic status must remain explicit."))
+    if actual_pairs != expected_pairs:
+        findings.append(_finding("FOUNDATION_CROSS_RELATION_COVERAGE_INCOMPLETE", f"{path}.cross_foundation_relations",
+                                 "Every pair of registered foundations must have an explicit relation; relation status may remain proposed."))
+
+    for foundation_ref, entry in by_foundation.items():
+        declared = entry.get("relation_refs", [])
+        if isinstance(declared, list) and any(ref not in relation_ids for ref in declared):
+            findings.append(_finding("FOUNDATION_RELATION_REF_UNRESOLVED", f"{path}.records",
+                                     f"Foundation {foundation_ref} references an unregistered cross-foundation relation."))
+
+    return {
+        "valid": not findings,
+        "record_count": len(by_foundation),
+        "relation_count": len(relation_ids),
+        "blocked_slot_count": len(unresolved_slots) if isinstance(unresolved_slots, list) else 0,
+        "findings": findings,
+    }
+
+
+
 def validate_domain_registry(registry: dict[str, Any], model: dict[str, Any] | None = None) -> dict[str, Any]:
     """Validate the Fundamento–Princípio–Lei–Regra registry and its mechanisms."""
     findings: list[dict[str, str]] = []
@@ -493,6 +749,10 @@ def validate_domain_registry(registry: dict[str, Any], model: dict[str, Any] | N
     law_ids = {key for key, value in ids.items() if value == "laws"}
     rule_ids = {key for key, value in ids.items() if value == "situated_rules"}
     mechanism_ids = {key for key, value in ids.items() if value == "mechanisms"}
+    foundation_genealogy_result = _validate_recursive_foundation_registry(
+        registry.get("recursive_foundation_registry"), registry, records, ids
+    )
+    findings.extend(foundation_genealogy_result["findings"])
 
     for index, law in enumerate(registry.get("laws", []) if isinstance(registry.get("laws"), list) else []):
         if not isinstance(law, dict):
@@ -615,6 +875,9 @@ def validate_domain_registry(registry: dict[str, Any], model: dict[str, Any] | N
             "laws": len(law_ids),
             "situated_rules": len(rule_ids),
             "mechanisms": len(mechanism_ids),
+            "foundation_genealogy_records": foundation_genealogy_result["record_count"],
+            "foundation_cross_relations": foundation_genealogy_result["relation_count"],
+            "foundation_blocked_root_slots": foundation_genealogy_result["blocked_slot_count"],
             "layer_relations": len(layer_relation_ids),
             "generation_stages": generation_result["stage_count"],
             "continuous_welcome_stages": generation_result.get("continuous_welcome_stage_count", 0),

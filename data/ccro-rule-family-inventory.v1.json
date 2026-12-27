@@ -924,11 +924,11 @@
     {
       "event_id": "SOURCE-RECOVERY-2026-12-27-360-RELATIONAL-FRUITS",
       "source_path": "docs/CCRO-360-TRIADIC-RELATIONAL-FRUITS-2026-12-27.md",
-      "source_blob_sha": "13a7be5e9642c08a480ca05c8e30da1b521b4af5",
+      "source_blob_sha": "ebf381d345b4352d176c6c98a8633add9c915301",
       "recovery_commit": "13a7be5e9642c08a480ca05c8e30da1b521b4af5",
-      "exact_readback_verified": false,
+      "exact_readback_verified": true,
       "recovered_at": "2026-12-27",
-      "state": "DOCUMENT_CREATED_READBACK_PENDING"
+      "state": "DOCUMENT_CREATED_AND_EXACT_READBACK_VERIFIED"
     }
   ],
   "semantic_audit": {

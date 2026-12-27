@@ -79,7 +79,7 @@
     },
     {
       "path": "data/ccro-rule-family-inventory.v1.json",
-      "git_blob_sha1": "39b9fcd12fd6b292964d4f418d1ebed40b347b73",
+      "git_blob_sha1": "315b7c1e0ff9b4b280e8495a7f434986944563e0",
       "role": "Global horizon inventory source."
     },
     {

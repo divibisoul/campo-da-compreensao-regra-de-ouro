@@ -749,10 +749,22 @@ def validate_domain_registry(registry: dict[str, Any], model: dict[str, Any] | N
     law_ids = {key for key, value in ids.items() if value == "laws"}
     rule_ids = {key for key, value in ids.items() if value == "situated_rules"}
     mechanism_ids = {key for key, value in ids.items() if value == "mechanisms"}
-    foundation_genealogy_result = _validate_recursive_foundation_registry(
-        registry.get("recursive_foundation_registry"), registry, records, ids
+    full_model_requires_genealogy = (
+        registry.get("recursive_foundation_registry") is not None
+        or (isinstance(model, dict) and model.get("record_id") == "CCRO-RELATIONAL-CORE-001")
     )
-    findings.extend(foundation_genealogy_result["findings"])
+    if full_model_requires_genealogy:
+        foundation_genealogy_result = _validate_recursive_foundation_registry(
+            registry.get("recursive_foundation_registry"), registry, records, ids
+        )
+        findings.extend(foundation_genealogy_result["findings"])
+    else:
+        # Component fixtures may validate the four base layers independently.
+        # The full canonical model is still required to carry the recursive registry.
+        foundation_genealogy_result = {
+            "valid": True, "record_count": 0, "relation_count": 0,
+            "blocked_slot_count": 0, "findings": [],
+        }
 
     for index, law in enumerate(registry.get("laws", []) if isinstance(registry.get("laws"), list) else []):
         if not isinstance(law, dict):

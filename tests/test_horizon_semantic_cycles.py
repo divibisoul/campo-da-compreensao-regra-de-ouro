@@ -1083,5 +1083,24 @@ class SemanticCycleTests(unittest.TestCase):
         )
 
 
+    def test_null_byte_in_source_path_is_rejected_without_exception(self):
+        queue, cycle_input = self.valid_item()
+        repository_root = Path(__file__).resolve().parents[1]
+        model_path = repository_root / "data" / "relational-core.v1.json"
+        model = json.loads(model_path.read_text(encoding="utf-8"))
+        model["source_refs"][0]["path"] = "data/bad\u0000.json"
+        invalid_path = self.root / "relational-core-null-path.json"
+        invalid_path.write_text(json.dumps(model), encoding="utf-8")
+
+        result = apply_horizon_cycle(
+            queue, cycle_input, self.evidence, relational_core_model_path=invalid_path
+        )
+        self.assertFalse(result["cycle_record"]["cycle_executed"])
+        self.assertIn(
+            "RELATIONAL_CORE_PREFLIGHT:RELATIONAL_CORE_SOURCE_PATH_UNSAFE",
+            result["cycle_record"]["findings"],
+        )
+
+
 if __name__ == "__main__":
     unittest.main()

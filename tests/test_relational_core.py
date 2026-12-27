@@ -1,0 +1,130 @@
+import unittest
+
+from ccro_cycle.relational_core import (
+    evaluate_rule,
+    validate_core_model,
+    validate_rule_contract,
+)
+
+
+def valid_model():
+    return {
+        "schema_version": "1.0.0",
+        "epistemic_scope": "INTERNAL_CCRO_MODEL",
+        "simultaneous": True,
+        "nuclei": [
+            {"id": "BRAHMA_SARASWATI", "members": ["BRAHMA", "SARASWATI"],
+             "function": "foundation and intelligibility",
+             "operational_mechanisms": ["identity registry", "semantic specification"],
+             "outputs": ["intelligible_identity"]},
+            {"id": "VISHNU_LAKSHMI", "members": ["VISHNU", "LAKSHMI"],
+             "function": "continuity and sustenance",
+             "operational_mechanisms": ["durable persistence", "integrity checks"],
+             "outputs": ["continuity_capacity"]},
+            {"id": "SHIVA_SHAKTI", "members": ["SHIVA", "SHAKTI"],
+             "function": "transformation and manifestation",
+             "operational_mechanisms": ["policy evaluation", "versioned change"],
+             "outputs": ["manifested_change"]},
+        ],
+        "relations": [
+            {"id": "R-BS", "scope": "PAIR_INTERNAL", "participants": ["BRAHMA", "SARASWATI"],
+             "conditions": ["identity and expression are linked"], "fruit_ref": "F-BS"},
+            {"id": "R-VL", "scope": "PAIR_INTERNAL", "participants": ["VISHNU", "LAKSHMI"],
+             "conditions": ["continuity and sustenance are linked"], "fruit_ref": "F-VL"},
+            {"id": "R-SS", "scope": "PAIR_INTERNAL", "participants": ["SHIVA", "SHAKTI"],
+             "conditions": ["transformation and manifestation are linked"], "fruit_ref": "F-SS"},
+            {"id": "R-BSVL", "scope": "CROSS_NUCLEUS", "participants": ["BRAHMA", "LAKSHMI"],
+             "conditions": ["constitution requires sustaining conditions"], "fruit_ref": "F-BSVL"},
+            {"id": "R-VLSS", "scope": "CROSS_NUCLEUS", "participants": ["VISHNU", "SHAKTI"],
+             "conditions": ["continuity must permit transformation"], "fruit_ref": "F-VLSS"},
+            {"id": "R-SSBS", "scope": "CROSS_NUCLEUS", "participants": ["SHIVA", "SARASWATI"],
+             "conditions": ["manifestation must be intelligible and traceable"], "fruit_ref": "F-SSBS"},
+        ],
+    }
+
+
+def valid_rule():
+    return {
+        "id": "RULE-EXAMPLE",
+        "kind": "RULE",
+        "definition": "Allow a change only when its origin is recorded.",
+        "source_refs": ["SRC-001"],
+        "scope": ["change_request"],
+        "preconditions": [{"path": "provenance.source_id", "op": "exists"}],
+        "inputs": ["change_request"],
+        "outputs": ["decision"],
+        "invalid_states": ["MISSING_PROVENANCE"],
+        "timeout_policy": "Return REQUIRE_REVIEW; do not execute.",
+        "rollback_policy": "No side effect occurs during predicate evaluation.",
+        "operational_mechanism": "Deterministic data-only predicate evaluator.",
+        "tests": ["test_rule_allows_when_source_exists"],
+        "epistemic_state": "MODEL_INTERPRETATION",
+        "engineering_state": "TESTED",
+        "foundation_ref": "F-IDENTITY",
+        "principle_ref": "P-PROVENANCE",
+        "law_ref": "L-INTEGRITY",
+        "situated_rule": "Require source_id for change requests.",
+        "effect": "ALLOW",
+        "on_precondition_failure": "REQUIRE_REVIEW",
+    }
+
+
+class RelationalCoreTests(unittest.TestCase):
+    def test_valid_three_dual_nuclei_and_cross_relations(self):
+        result = validate_core_model(valid_model())
+        self.assertTrue(result["valid"], result["findings"])
+        self.assertEqual(result["nucleus_count"], 3)
+        self.assertEqual(result["identity_count"], 6)
+
+    def test_rejects_missing_dual_identity(self):
+        model = valid_model()
+        model["nuclei"][0]["members"] = ["BRAHMA"]
+        result = validate_core_model(model)
+        self.assertFalse(result["valid"])
+        self.assertIn("DUAL_MEMBERSHIP_MISMATCH", {x["code"] for x in result["findings"]})
+
+    def test_rejects_missing_cross_nucleus_relation(self):
+        model = valid_model()
+        model["relations"] = [r for r in model["relations"] if r["id"] != "R-SSBS"]
+        result = validate_core_model(model)
+        self.assertFalse(result["valid"])
+        self.assertIn("CROSS_NUCLEUS_RELATION_MISSING",
+                      {x["code"] for x in result["findings"]})
+
+    def test_rejects_non_simultaneous_model(self):
+        model = valid_model()
+        model["simultaneous"] = False
+        result = validate_core_model(model)
+        self.assertIn("SIMULTANEITY_NOT_DECLARED", {x["code"] for x in result["findings"]})
+
+    def test_rule_contract_requires_all_four_domain_layers(self):
+        rule = valid_rule()
+        for field in ("foundation_ref", "principle_ref", "law_ref", "situated_rule"):
+            rule.pop(field)
+        result = validate_rule_contract(rule)
+        self.assertFalse(result["valid"])
+        self.assertGreaterEqual(len(result["findings"]), 4)
+
+    def test_rule_evaluation_is_deterministic_and_allows_valid_context(self):
+        rule = valid_rule()
+        context = {"provenance": {"source_id": "SRC-001"}}
+        first = evaluate_rule(rule, context)
+        second = evaluate_rule(rule, context)
+        self.assertEqual(first, second)
+        self.assertEqual(first["decision"], "ALLOW")
+
+    def test_missing_precondition_requires_review_without_side_effect(self):
+        result = evaluate_rule(valid_rule(), {"provenance": {}})
+        self.assertEqual(result["decision"], "REQUIRE_REVIEW")
+        self.assertEqual(result["status"], "PRECONDITION_FAILED")
+
+    def test_unsupported_effect_cannot_be_executed(self):
+        rule = valid_rule()
+        rule["effect"] = "RUN_ARBITRARY_CODE"
+        result = evaluate_rule(rule, {"provenance": {"source_id": "SRC-001"}})
+        self.assertEqual(result["decision"], "REQUIRE_REVIEW")
+        self.assertEqual(result["status"], "EFFECT_UNSUPPORTED")
+
+
+if __name__ == "__main__":
+    unittest.main()

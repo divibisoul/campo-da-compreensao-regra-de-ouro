@@ -49,6 +49,13 @@ The shared relational model now validates a first-class FAITH_RELATION with sepa
 
 ## Autoauditoria de código e suíte
 
-O preflight passou a verificar 13 sourceRefs do próprio repositório: modelo/documentação fundadores, engine_v2, horizon, relational_core, manifestation e suítes de testes. Os caminhos permitidos incluem data/, docs/, src/ e tests/, com traversal e escape por symlink bloqueados. O teste do engine exige source_ref_count=13.
+O preflight passou a verificar 15 sourceRefs do próprio repositório: modelo/documentação fundadores, engine_v2, horizon, relational_core, manifestation e suítes de testes. Os caminhos permitidos incluem data/, docs/, src/ e tests/, com traversal e escape por symlink bloqueados. O teste do engine exige source_ref_count=13.
 
 A autoauditoria é executada antes da escrita de runtime e da criação da fila. Ela prova que os arquivos atuais correspondem aos blobs declarados; não prova execução semântica de cada alvo nem autenticidade remota do source_commit.
+
+
+## Horizonte 1-30-1 e expansão auditável
+
+O builder global inclui 19 órgãos + 3 gates + 8 claim-state slots no grupo CC-1-30-1, mais 14 slots T01–T14 e seis classes sem nome. A expansão estrutural acrescenta 39 alvos ao baseline; com a rota de recuperação para a fonte ausente, o ciclo de demonstração pode enfileirar 404 alvos. Os 19 órgãos continuam não revisados, cinco camadas pendentes e cycle_executed=false. data/manifestations.v6.json continua ausente; o estado é BLOCKED_SOURCE, sem reconstrução.
+
+O modelo agora verifica 15 sourceRefs, incluindo o inventário CC–RO e os testes do 1-30-1.

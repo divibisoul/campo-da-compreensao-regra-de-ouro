@@ -30,7 +30,7 @@ def _load_relational_core_preflight(model_path: Path | None = None) -> dict[str,
         candidate = repository_root / candidate
     try:
         raw = candidate.read_bytes()
-    except OSError as exc:
+    except (OSError, ValueError) as exc:
         return {
             "status": "BLOCKED",
             "source_ref": {"path": str(candidate), "sha256": None},
@@ -57,6 +57,13 @@ def _load_relational_core_preflight(model_path: Path | None = None) -> dict[str,
             expected_blob = source_ref.get("git_blob_sha1")
             if not isinstance(relative_path, str) or not relative_path:
                 continue
+            if "\\x00" in relative_path:
+                source_findings.append({
+                    "code": "RELATIONAL_CORE_SOURCE_PATH_UNSAFE",
+                    "path": f"source_refs[{index}].path",
+                    "message": "Source reference contains a null byte.",
+                })
+                continue
             relative_parts = Path(relative_path).parts
             if Path(relative_path).is_absolute() or ".." in relative_parts or not relative_parts or relative_parts[0] not in {"data", "docs"}:
                 source_findings.append({
@@ -75,7 +82,7 @@ def _load_relational_core_preflight(model_path: Path | None = None) -> dict[str,
                 continue
             try:
                 payload = source_path.read_bytes()
-            except OSError as exc:
+            except (OSError, ValueError) as exc:
                 source_findings.append({
                     "code": "RELATIONAL_CORE_SOURCE_MISSING",
                     "path": relative_path,

@@ -151,6 +151,8 @@ class GenerativeGenealogyTests(unittest.TestCase):
         self.assertTrue(welcome["reopen_on_new_evidence"])
         self.assertTrue(welcome["reopen_on_new_effects"])
         self.assertTrue(welcome["investigation_does_not_end_at_intake"])
+        self.assertTrue(welcome["history_preserved"])
+        self.assertTrue(welcome["no_final_inquiry_closure"])
 
     def test_every_registered_mechanism_is_in_recursive_audit_scope(self):
         audit = self.contract["mechanism_recursivity"]
@@ -160,6 +162,7 @@ class GenerativeGenealogyTests(unittest.TestCase):
         self.assertTrue(audit["self_audit_required"])
         self.assertTrue(audit["cross_audit_required"])
         self.assertTrue(audit["no_mechanism_exempt_from_audit"])
+        self.assertTrue(all(audit["reciprocal_audit_matrix"].values()))
 
     def test_preventive_and_generative_mechanisms_audit_their_distinct_failure_modes(self):
         audit = self.contract["mechanism_recursivity"]

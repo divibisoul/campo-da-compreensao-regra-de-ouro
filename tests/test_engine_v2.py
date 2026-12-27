@@ -37,14 +37,17 @@ class EngineV2Tests(unittest.TestCase):
             DATA/"engine-config.v1.json",DATA/"manifestations.v1.json",
             self.runtime,DATA/"rg109-demo.received.json",self.evidence)
         self.assertEqual(result["status"],"TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE")
+        self.assertEqual(result["relational_core_preflight"]["status"], "PASS")
+        self.assertEqual(result["relational_core_preflight"]["source_ref_count"], 16)
         self.assertFalse(result["cycle_executed"])
         self.assertFalse(result["terminal_blocked"])
-        self.assertEqual(result["finding_count"],19)
+        self.assertEqual(result["finding_count"],20)
+        self.assertEqual(result["organ_inventory_audit"]["source_provenance_state"],"MISSING")
         reapp=json.loads((self.runtime/"reapplications"/(result["global_reapplication_id"]+".json")).read_text(encoding="utf-8"))
-        self.assertEqual(reapp["target_count"],364)
+        self.assertEqual(reapp["target_count"],404)
         targets={x["target_id"] for x in reapp["targets"]}
         self.assertTrue(set(result["alternative_rules_created"]).issubset(targets))
-        self.assertEqual(len(list((self.runtime/"recovery_rules").glob("*.json"))),19)
+        self.assertEqual(len(list((self.runtime/"recovery_rules").glob("*.json"))),20)
     def test_missing_original_rule_uses_contextual_alternative_without_claiming_source_recovery(self):
         result=cycle("RG-31",DATA/"tocha.v1.json",DATA/"rules.index.v1.json",
             DATA/"engine-config.v1.json",DATA/"manifestations.v1.json",
@@ -54,6 +57,24 @@ class EngineV2Tests(unittest.TestCase):
         route=json.loads(route_path.read_text(encoding="utf-8"))
         self.assertFalse(route["canonical_source_recovered"])
         self.assertTrue(route["rule_card"]["not_equivalent_to_missing_historical_source"])
+
+    def test_engine_cycle_blocks_before_side_effects_when_relational_model_is_outside_repository(self):
+        result=cycle("RG-109",DATA/"tocha.v1.json",DATA/"rules.index.v1.json",
+            DATA/"engine-config.v1.json",DATA/"manifestations.v1.json",
+            self.runtime,DATA/"rg109-demo.received.json",self.evidence,self.root/"outside-model.json")
+        self.assertEqual(result["status"],"BLOCKED_RELATIONAL_CORE_PREFLIGHT")
+        self.assertEqual(result["relational_core_preflight"]["status"],"BLOCKED")
+        self.assertFalse(result["cycle_executed"])
+        self.assertEqual(result["global_reapplication_state"],"NOT_ENQUEUED")
+        self.assertFalse(self.runtime.exists())
+
+    def test_engine_cycle_records_relational_preflight_pass(self):
+        result=cycle("RG-109",DATA/"tocha.v1.json",DATA/"rules.index.v1.json",
+            DATA/"engine-config.v1.json",DATA/"manifestations.v1.json",
+            self.runtime,DATA/"rg109-demo.received.json",self.evidence)
+        self.assertEqual(result["relational_core_preflight"]["status"],"PASS")
+        self.assertEqual(result["relational_core_preflight"]["nucleus_count"],3)
+
     def test_global_scope_contains_full_known_manifest_and_placeholder_slots(self):
         targets=build_global_reapplication_targets(self.load("rules.index.v1.json"),self.load("manifestations.v1.json"))
         ids={x["target_id"] for x in targets}
@@ -62,7 +83,15 @@ class EngineV2Tests(unittest.TestCase):
         self.assertTrue({"CC","RO","INSTANCE-EXECUTOR","INSTANCE-OBSERVER","HABILIDADE","ENR","MRO","RE","CCRO-HORIZON-360"}.issubset(ids))
         self.assertTrue({f"RG-{i}" for i in range(135,139)}.issubset(ids))
         self.assertTrue({f"RG-{i}" for i in range(139,148)}.issubset(ids))
-        self.assertEqual(len(targets),345)
+        self.assertEqual(len(targets),384)
+        self.assertTrue({f"RO-ORG-{i:02d}" for i in range(1,20)}.issubset(ids))
+        self.assertTrue({f"T{i:02d}" for i in range(1,15)}.issubset(ids))
+        self.assertTrue({f"CLASS-SLOT-{i:02d}" for i in range(1,7)}.issubset(ids))
+        organs=[x for x in targets if x.get("structure_id")=="CC-1-30-1"]
+        self.assertEqual(len(organs),30)
+        self.assertEqual(sum(x.get("component_role")=="organ" for x in organs),19)
+        self.assertEqual(sum(x.get("component_role")=="gate" for x in organs),3)
+        self.assertEqual(sum(x.get("component_role")=="claim_state_slot" for x in organs),8)
         self.assertTrue({f"AUDIT-DIMENSION-{i:02d}" for i in range(1,15)}.issubset(ids))
         self.assertTrue({"CONSCIOUSNESS-MODE-PHENOMENAL","CONSCIOUSNESS-MODE-ACCESS","CONSCIOUSNESS-MODE-SELF-AWARENESS","CONSCIOUSNESS-MODE-META","MANUAL-VOLUME-I-BRAHMA","CLAIM-STATUS-MODEL"}.issubset(ids))
         self.assertTrue({f"ERROR-E{i}" for i in range(55,60)}.issubset(ids))

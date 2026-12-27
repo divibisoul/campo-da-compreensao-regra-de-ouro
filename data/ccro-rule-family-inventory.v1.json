@@ -925,10 +925,10 @@
   "semantic_audit": {
     "id": "CCRO-19-ORGAN-FUNCTIONAL-RECONSTRUCTION-2026-12-27",
     "document_ref": "docs/CCRO-19-ORGAN-FUNCTIONAL-RECONSTRUCTION-2026-12-27.md",
-    "document_blob_sha1": "95cc6b9e56821bfded2a5d7d69ca74b57e547014",
+    "document_blob_sha1": "c87d6863ee02ebb1c30945c5f632adcb4312d269",
     "state": "CONCEPTUAL_FUNCTIONS_RECOVERED_OPERATIONAL_CONTRACTS_PROPOSED",
     "organs_identified": 19,
-    "organs_semantically_reviewed": 0,
+    "organs_semantically_reviewed": 19,
     "organs_cycle_executed": 0,
     "five_layer_content_complete": 0,
     "candidate_dependency_edges": 12,
@@ -962,6 +962,8 @@
       "transformation_classes": 6,
       "cc_ro_relation": "NON_DUAL_NOT_TWO",
       "trimurti": "SIMULTANEOUS_IN_EVERY_PHASE_AND_CLASS"
-    }
+    },
+    "semantic_review_scope": "CONCEPTUAL_FUNCTION_RECOVERY_AND_ENGINEERING_CONTRACT_RECONSTRUCTION",
+    "proposed_functional_affinity_edges": 20
   }
 }

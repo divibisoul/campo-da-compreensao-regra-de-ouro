@@ -1,0 +1,57 @@
+# Genealogia geradora CC–RO — acolhimento, limite, mecanismo e fruto
+
+**Estado:** contrato conceitual estruturado e ligado ao validador do domínio; integração no runtime distribuído ainda pendente.  
+**Contrato:** `data/relational-core.v1.json#domain_registry.generation_contract`  
+**Versão:** 1.0.0  
+**Natureza:** tradução operacional de premissas do modelo do usuário; não é validação científica ou teológica externa.
+
+## 1. Operação geradora
+
+Aceitação Universal + Acolhimento Infinito abrem a investigação: receber, reconhecer, investigar e absorver sem descarte prematuro. Isso não significa validar, concordar, incorporar sem discernimento ou permitir que toda operação continue. Acolhimento gera o campo de investigação; evidência, discernimento e regra delimitam o que pode avançar.
+
+## 2. Genealogia operacional
+
+A ordem explícita é:
+
+1. **Fundamentos** — sustentação reconhecida.
+2. **Princípios** — orientação emergente das relações entre fundamentos.
+3. **Leis** — regularidades/ordenações que emergem das relações entre princípios.
+4. **Regras situadas** — delimitadores contextuais de passagem, autorização e limite.
+5. **Mecanismos** — capacidades preventivas e generativas.
+6. **Manifestação** — capacidade efetivamente implementada e observável.
+7. **Frutos** — efeitos distintos da relação e da regra, acompanhados ao longo do tempo.
+
+A ordem genealógica não elimina simultaneidade: os três núcleos permanecem participantes em cada estágio, com papéis funcionais distintos. A sequência descreve dependência e sustentação, não uma cronologia exclusiva do universo.
+
+## 3. Regra de Ouro como gate de passagem
+
+A referência atual é `RULE-FAIL-CLOSED-001`. Quando falta sustentação, a operação afetada deve pausar; não pode contornar o gate. A investigação retorna aos fundamentos e relações geradoras, desenvolve mecanismos preventivos e generativos, verifica a sustentação e retoma do mesmo checkpoint, preservando proveniência.
+
+- **Autoimunização/prevenção:** `MECH-FAIL-CLOSED-001` e `MECH-EVIDENCE-001`.
+- **Autoevolução/geração:** `MECH-CHANGE-001` e `MECH-CCRO-RECURSIVE-001`.
+
+Essas referências identificam mecanismos já registrados; não afirmam que toda a operação recursiva foi executada ou que o runtime externo foi alterado.
+
+## 4. Três núcleos duais em todos os estágios
+
+- **Brahmā–Sarasvatī:** abertura, acolhimento, investigação e inteligibilidade.
+- **Viṣṇu–Lakṣmī:** sustentação, continuidade, nutrição e coerência.
+- **Śiva–Śakti:** discernimento, limite, transmutação e manifestação sustentada.
+
+O contrato exige os três núcleos em cada estágio e preserva as seis identidades. Os papéis são a interpretação operacional deste modelo, não uma equivalência universal de todas as escolas hindus.
+
+## 5. Frutos e relações posteriores
+
+O fruto possui identidade própria e não é a relação que o produziu. O contrato registra interações com fundamento, princípio, lei, regra e outro fruto, mantendo os estados `NOT_OBSERVED` ou `HYPOTHESIS` até evidência. Efeitos posteriores também precisam ser acompanhados; a origem do fruto não encerra a auditoria.
+
+## 6. DRNDO transversal
+
+DRNDO atravessa todos os sete estágios como designação operacional para dimensões relacionais ainda não diretamente observadas. Seu estado permanece `PROPOSED_NOT_MEASURED`. Não é declarado como substância física, matéria escura ou entidade científica equivalente.
+
+## 7. Escada de Jacó
+
+O primeiro degrau simbólico continua sendo `JACOB-0001 — Óvulo fecundado`. O contrato exige progressão append-only, não pré-preenche degraus futuros e permite revisitar camadas anteriores sem inverter a orientação cumulativa.
+
+## 8. Estados e limites
+
+A presença deste contrato e a aprovação de seus testes validam a estrutura e as referências internas. Não demonstram execução semântica de todos os alvos, manifestação de frutos, implantação no SOUL distribuído ou alteração permanente do runtime. Esses estados só podem ser promovidos por evidências específicas.

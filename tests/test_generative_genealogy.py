@@ -206,5 +206,24 @@ class GenerativeGenealogyTests(unittest.TestCase):
         self.assertIn("KNOWLEDGE_STATE_REOPENING_UNSUPPORTED", {item["code"] for item in blocked["findings"]})
 
 
+    def test_recursive_audit_cannot_exempt_its_own_governance_mechanism(self):
+        broken = deepcopy(self.model["domain_registry"])
+        broken["generation_contract"]["mechanism_recursivity"]["no_mechanism_exempt_from_audit"] = False
+        result = validate_domain_registry(broken, self.model)
+        self.assertFalse(result["valid"])
+        self.assertIn("MECHANISM_RECURSIVITY_SCOPE_INVALID", {item["code"] for item in result["findings"]})
+
+    def test_validation_state_requires_scoped_evidence_and_limitations(self):
+        machine = self.contract["knowledge_state_machine"]
+        evidence = {key: "evidence:" + key for key in machine["transitions"][-1]["required_evidence"]}
+        result = validate_knowledge_state_transition(machine, "TESTED", "VALIDATED", evidence)
+        self.assertTrue(result["valid"], result["findings"])
+        self.assertFalse(result["validation_scope_unbounded"])
+        del evidence["validation_scope"]
+        blocked = validate_knowledge_state_transition(machine, "TESTED", "VALIDATED", evidence)
+        self.assertFalse(blocked["valid"])
+        self.assertIn("KNOWLEDGE_STATE_EVIDENCE_MISSING", {item["code"] for item in blocked["findings"]})
+
+
 if __name__ == "__main__":
     unittest.main()

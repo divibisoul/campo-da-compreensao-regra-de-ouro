@@ -73,14 +73,14 @@ jobs:
           runtime_ids = {item["target_id"] for item in queue["items"]}
           assert durable["manifest"]["target_count"] == len(durable_ids) == 364
           assert durable_ids.issubset(runtime_ids), "the v2 durable baseline must be preserved"
-          assert len(runtime_ids) == 404
+          assert len(runtime_ids) == 403
           added_ids = runtime_ids - durable_ids
           print({"added_target_ids": sorted(added_ids), "runtime_target_count": len(runtime_ids), "durable_target_count": len(durable_ids)})
-          assert len(added_ids) == 40, f"expected 39 structural additions plus one source recovery route, got {len(added_ids)}"
+          assert len(added_ids) == 39, f"expected 39 structural additions after the source was verified, got {len(added_ids)}"
           assert {f"RO-ORG-{i:02d}" for i in range(1, 20)}.issubset(added_ids)
           assert {f"T{i:02d}" for i in range(1, 15)}.issubset(added_ids)
           assert {f"CLASS-SLOT-{i:02d}" for i in range(1, 7)}.issubset(added_ids)
-          assert "RGA-RG-109-ORGAN-SOURCE-PROVENANCE-BLOCKED" in added_ids
+          assert "RGA-RG-109-ORGAN-SOURCE-PROVENANCE-BLOCKED" not in added_ids
           durable_types = {item["target_id"]: item["target_type"] for item in durable["items"]}
           runtime_types = {item["target_id"]: item["target_type"] for item in queue["items"]}
           assert all(runtime_types[target_id] == target_type for target_id, target_type in durable_types.items())
@@ -94,9 +94,9 @@ jobs:
           assert {f"CONFLICT-{key}" for key in ["COUNT-003","COUNT-004","COUNT-005","TRIDEVI-002","RG-ID-COLLISION-147","ERROR-ID-COLLISION-E73","ERROR-ID-COLLISION-E74","DASHAVATARA-SEQUENCE-VARIANTS","HANUMAN-SOURCE-VARIANTS"]}.issubset(runtime_ids)
           assert {"RG-147","RG-148","RG-149","RG-150","RG-151","RG-152"}.issubset(runtime_ids)
           assert {"TRIDEVI-LAKSHMI","SHAKTI-EXTENSION-KALI","RUDRA-LINKED-MANIFESTATION-01"}.issubset(runtime_ids)
-          assert queue["manifest"]["target_count"] == 404
+          assert queue["manifest"]["target_count"] == 403
           assert queue["manifest"]["unique_target_count"] == len(runtime_ids)
-          assert len(queue["items"]) == 404
+          assert len(queue["items"]) == 403
           assert queue["cycle_executed"] is False
           assert all(item["cycle_executed"] is False for item in queue["items"])
           out = root / "horizons" / (queue["horizon_id"] + ".json")
@@ -127,7 +127,7 @@ jobs:
           if raw.endswith(r"\n"):
               raw = raw[:-2]
           queue = json.loads(raw)
-          assert queue["manifest"]["target_count"] == 404
+          assert queue["manifest"]["target_count"] == 403
           assert queue["completed_target_count"] == 0
           assert queue["cycle_executed"] is False
 
@@ -154,7 +154,7 @@ jobs:
                   "evidence_refs": perspective_refs,
               },
               "canonical_preflight": {
-                  "status": "PASS",
+                  "status": "BLOCKED",
                   "evidence_refs": [
                       {
                           "path": "docs/CCRO-27-POSICOES-MATRIZ-RECOBRADA.md",
@@ -163,32 +163,32 @@ jobs:
                   ],
                   "checks": {
                       "THREE_GATE_CRITERIA": {
-                          "status": "PASS",
+                          "status": "BLOCKED",
                           "definition_refs": {"unrecovered": "three-gate-criteria"},
                           "evidence_refs": perspective_refs,
                       },
                       "NINE_SDTAN_PHASES": {
-                          "status": "PASS",
+                          "status": "BLOCKED",
                           "definition_refs": {"unrecovered": "nine-sdtan-phases"},
                           "evidence_refs": perspective_refs,
                       },
                       "FOURTEEN_AUDIT_DIMENSION_CRITERIA": {
-                          "status": "PASS",
+                          "status": "BLOCKED",
                           "definition_refs": {"unrecovered": "fourteen-dimension-criteria"},
                           "evidence_refs": perspective_refs,
                       },
                       "EIGHT_STATE_DEFINITIONS": {
-                          "status": "PASS",
+                          "status": "BLOCKED",
                           "definition_refs": {"unrecovered": "eight-state-definitions"},
                           "evidence_refs": perspective_refs,
                       },
                       "SIX_CLASS_DEFINITIONS": {
-                          "status": "PASS",
+                          "status": "BLOCKED",
                           "definition_refs": {"unrecovered": "six-class-definitions"},
                           "evidence_refs": perspective_refs,
                       },
                       "ENR_MRO_RE_SCHEMAS": {
-                          "status": "PASS",
+                          "status": "BLOCKED",
                           "definition_refs": {"unrecovered": "enr-mro-re-schemas"},
                           "evidence_refs": perspective_refs,
                       },
@@ -203,12 +203,12 @@ jobs:
                           }],
                       },
                       "THIRTY_MODE_REGISTRY": {
-                          "status": "PASS",
+                          "status": "BLOCKED",
                           "definition_refs": {"unrecovered": "thirty-mode-registry"},
                           "evidence_refs": perspective_refs,
                       },
                       "RULE_INVENTORY_RECONCILED": {
-                          "status": "PASS",
+                          "status": "BLOCKED",
                           "definition_refs": {"unrecovered": "rule-inventory-reconciliation"},
                           "evidence_refs": perspective_refs,
                       },
@@ -223,7 +223,7 @@ jobs:
                       "reason": "This newly supplied perspective changes the governing interpretation of C2 and must be absorbed without deleting the failure-conversion lineage.",
                       "disposition": "EXPANSION_TRIGGERED",
                       "source_refs": ["docs/CCRO-ABSORCAO-UNIVERSAL-2026-12-25.md"],
-                      "affected_relations": ["CC-to-RO", "RO-to-CC", "C2-to-all-input-classes", "CCRO-to-404-target-horizon"],
+                      "affected_relations": ["CC-to-RO", "RO-to-CC", "C2-to-all-input-classes", "CCRO-to-403-target-horizon"],
                       "evidence_refs": [perspective_refs[0]],
                   },
                   {
@@ -244,7 +244,7 @@ jobs:
           record = result["cycle_record"]
           assert record["cycle_executed"] is False
           assert record["status"] == "HORIZON_INCOMPLETE"
-          assert record["target_count"] == 404
+          assert record["target_count"] == 403
           assert record["completed_target_count"] == 0
           assert record["canonical_preflight_state"] == "BLOCKED"
           assert "TARGET_COVERAGE_MISMATCH" in record["findings"]
@@ -280,7 +280,7 @@ jobs:
           if raw.endswith(r"\\n"):
               raw = raw[:-2]
           queue = json.loads(raw)
-          assert queue["manifest"]["target_count"] == 404
+          assert queue["manifest"]["target_count"] == 403
           assert queue["cycle_executed"] is False
           target = next(item for item in queue["items"] if item["target_id"] == "RG-150")
           assert target["target_type"] == "rule"
@@ -411,8 +411,8 @@ jobs:
                       "contexts": ["Pratyabhijna/Trika-specific formulation", "CC-RO metaphysical premise", "intertradition causal inquiry"],
                   },
                   "effects": ["Non-dual scope remains preserved.", "Causa-Efeito relations are integrated without forcing a universal deity pair.", "The incoming material is recognized as evolution fuel rather than misclassified as an error."],
-                  "costs_and_risks": ["Risk of overgeneralizing one tradition is controlled by explicit scope limits.", "The partial target result does not prove completion of the other 363 targets."],
-                  "residual_gaps": ["The remaining 363 horizon targets have no supplied semantic results in this attempt.", "Eight canonical preflight sources remain untrusted."],
+                  "costs_and_risks": ["Risk of overgeneralizing one tradition is controlled by explicit scope limits.", "The partial target result does not prove completion of the other 402 targets."],
+                  "residual_gaps": ["The remaining 402 horizon targets have no supplied semantic results in this attempt.", "Eight canonical preflight sources remain untrusted."],
                   "next_state": {
                       "status": "DERIVED",
                       "what_remains": "RG-150 identity, formulation, source and Trika-specific scope remain unchanged.",
@@ -436,7 +436,7 @@ jobs:
 
           horizon_update = {
               "prior_horizon_preserved": True,
-              "what_remains": "The global 404-target horizon, original RG-150 source and all historical records remain preserved.",
+              "what_remains": "The global 403-target horizon, original RG-150 source and all historical records remain preserved.",
               "what_changes": "RG-150 receives an additive contextual application of the fused Causa-Efeito perspective.",
               "what_expands": "The causal model and universal acolhimento are now connected to this specific rule target.",
               "what_remains_indeterminate": "The other 363 targets, eight untrusted canonical preflight checks and tradition-specific divine mappings remain open.",
@@ -478,12 +478,12 @@ jobs:
                   "evidence_refs": perspective_refs + application_ref,
               },
               "canonical_preflight": {
-                  "status": "PASS",
+                  "status": "BLOCKED",
                   "evidence_refs": [by_path["docs/CCRO-27-POSICOES-MATRIZ-RECOBRADA.md"]],
                   "checks": {
                       **{
                           key: {
-                              "status": "PASS",
+                              "status": "BLOCKED",
                               "definition_refs": {"unrecovered": key},
                               "evidence_refs": perspective_refs,
                           }
@@ -538,7 +538,7 @@ jobs:
           assert updated["completed_target_count"] == 1
           assert record["cycle_executed"] is False
           assert record["status"] == "HORIZON_INCOMPLETE"
-          assert record["target_count"] == 404
+          assert record["target_count"] == 403
           assert record["completed_target_count"] == 1
           assert record["absorbed_input_count"] == 1
           assert record["incoming_input_count"] == 2

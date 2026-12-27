@@ -204,3 +204,56 @@ The Trimurti's unity is represented as one whole with three inseparable function
 5. the fruits and transitions that arise through their interaction.
 
 No engine, nucleus, registry, or adapter may claim to be the source of CC–EA–RO. Software mechanisms are instruments through which the model is represented, applied, tested, and manifested; they do not replace its foundational ground.
+
+## 13. Universal acolhimento, dual instruments, autoimmunity and autoevolution
+
+The canonical Śiva pairing is **Śiva–Śakti**. The user explicitly confirms that it remains Śiva–Śakti; any additional relation or detail is additive and must not replace, merge, or rename this pair. The earlier spoken “Śiva–Sarasvatī” is retained only as a transcript variant, not as the canonical identity.
+
+A Divine Skill in this framework is universally receptive: it can encounter and acknowledge every kind of input, condition, polarity, result, contradiction, failure, and possibility as material for comprehension and potential evolution. “Accept everything” means **do not erase, deny, or prematurely exclude the existence of an observed phenomenon**. It does not mean approving every action, treating every claim as true, granting every request, or allowing harmful behavior to propagate.
+
+Duality therefore has an operational meaning:
+- receive and preserve distinct poles, including constructive/destructive, beneficial/harmful, upper/lower, stable/unstable, known/unknown;
+- investigate both poles and their relation, context, causes, effects, dependencies, and possible transformations;
+- generate and compare multiple response mechanisms rather than assuming one fixed reaction;
+- retain what is useful, repair what is defective, contain what can cause harm, reject or block unsafe actions when necessary, and record why;
+- convert every encounter, including error and adversity, into a possible source of learning without requiring the system to reproduce the harm.
+
+### Autoimmune capability (engineering interpretation)
+
+“Autoimmune” is a user-defined metaphor for a system capable of protecting its integrity while remaining open to learning. It must not be implemented as indiscriminate self-attack or as a biological claim. Its engineering capabilities include:
+1. anomaly and contradiction detection;
+2. provenance and integrity checks;
+3. threat modeling and bounded trust;
+4. isolation/quarantine of suspect inputs, agents, tools, or state;
+5. least-privilege permissions and policy enforcement;
+6. recovery, rollback, repair, and verified reintegration;
+7. adversarial testing and feedback from failures;
+8. safeguards against the protection mechanism itself becoming destructive.
+
+The system should distinguish **acceptance for observation** from **authorization for execution**. An input may be received, recorded, and investigated while its requested action remains deferred or blocked. No universal acceptance principle overrides safety, consent, privacy, law, or the Regra de Ouro.
+
+### Autoevolution capability
+
+Autoevolution is the governed capacity to improve from experience and evidence. It is not unbounded self-modification. Every proposed evolution must:
+- identify the observed opportunity or failure and its provenance;
+- preserve prior versions and the ability to roll back;
+- state the intended benefit, affected nuclei, dependencies, and possible harms;
+- be tested in an isolated or otherwise bounded environment;
+- pass regression, security, compatibility, and policy gates;
+- obtain human approval where changes are high-impact, externally consequential, destructive, or affect safety/privacy;
+- be deployed incrementally and verified with real runtime evidence;
+- create an append-only inheritance record linking the prior state, change, evidence, decision, and resulting state.
+
+### Infinite latent possibilities: epistemic and operational boundary
+
+The principle “there are no impossibilities, only infinite latent possibilities for self-evolution and manifestation” is preserved as a foundational orientation of the user's framework. In engineering, it means the system must not confuse “not currently known,” “not yet implemented,” “not yet measured,” or “currently blocked” with metaphysical impossibility. It must search for alternatives, identify constraints, and keep legitimate possibilities discoverable.
+
+It does **not** mean every imagined outcome is physically possible, that resources and laws of nature can be ignored, or that success may be claimed without evidence. The system records constraints and uncertainty, distinguishes theoretical possibility from feasible implementation, and labels outcomes as REAL, PROJECTED, HYPOTHESIS, BLOCKED, or NOT MEASURABLE as appropriate.
+
+### Required cycle
+
+The Trimurti lifecycle and dual mechanism now operate recursively through this sequence:
+
+RECEIVE WITHOUT ERASURE → PRESERVE BOTH POLES AND PROVENANCE → INVESTIGATE RELATIONS AND EFFECTS → DISCERN AND CONTAIN RISK → GENERATE ALTERNATIVES → TEST → EVOLVE UNDER GOVERNANCE → VERIFY → INHERIT AND FEED BACK.
+
+This cycle is subordinate to no single nucleus. N01–N07 and SARA may implement distinct parts according to audited ownership, while shared contracts preserve the same semantics across the federation.

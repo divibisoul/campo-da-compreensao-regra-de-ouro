@@ -134,8 +134,8 @@ def create_capability_record(
         normalized_refs = _normalize_element_refs(element_refs)
         if rule_id is not None:
             raise ValueError("use element_refs instead of mixing legacy rule_id")
-        if len(normalized_refs) > 1 and not capability_id:
-            raise ValueError("capability_id is required for a multi-element capability")
+        if not capability_id:
+            raise ValueError("capability_id is required for a typed element capability")
 
     if capability_id is None:
         capability_id = f"CAP-{rule_id}"

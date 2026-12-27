@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2.0",
+  "schema_version": "1.3.0",
   "record_id": "CCRO-RELATIONAL-CORE-001",
   "epistemic_scope": "INTERNAL_CCRO_MODEL",
   "model_status": "DRAFT_BRANCH_ONLY",
@@ -423,5 +423,486 @@
         "FRUIT-REF-FAITH-001"
       ]
     }
-  ]
+  ],
+  "domain_registry": {
+    "schema_version": "1.0.0",
+    "foundations": [
+      {
+        "id": "F-BS-001",
+        "name": "Possibilidade relacional",
+        "definition": "No modelo interno CC–RO, Brahmā–Sarasvatī expressa o fundamento da possibilidade e inteligibilidade da relação e da manifestação; esta correspondência é uma premissa metafísica do modelo, não uma afirmação científica sobre causalidade física.",
+        "scope": "INTERNAL_METAPHYSICAL_MODEL",
+        "nucleus_ref": "BRAHMA_SARASWATI",
+        "epistemic_status": "USER_MODEL_PREMISE"
+      },
+      {
+        "id": "F-IDENTITY-001",
+        "name": "Identidade preservada",
+        "definition": "Cada identidade e cada polo mantém sua distinção ao participar de relações; relacionar não significa apagar, fundir ou subordinar identidades.",
+        "scope": "CCRO_RELATIONAL_GOVERNANCE",
+        "epistemic_status": "MODEL_INTERPRETATION"
+      },
+      {
+        "id": "F-PROVENANCE-001",
+        "name": "Proveniência verificável",
+        "definition": "Toda afirmação operacional deve preservar fonte, escopo, versão, estado e evidência; declaração, intenção ou rótulo não podem ser promovidos automaticamente a execução.",
+        "scope": "SOFTWARE_GOVERNANCE",
+        "epistemic_status": "MODEL_INTERPRETATION"
+      }
+    ],
+    "principles": [
+      {
+        "id": "P-VL-001",
+        "name": "Sustentação coerente",
+        "definition": "No modelo interno CC–RO, Viṣṇu–Lakṣmī expressa as condições pelas quais uma relação se estabelece, se sustenta, se aprofunda e preserva coerência; não é uma etapa cronológica isolada.",
+        "scope": "INTERNAL_METAPHYSICAL_MODEL",
+        "nucleus_ref": "VISHNU_LAKSHMI",
+        "epistemic_status": "USER_MODEL_PREMISE"
+      },
+      {
+        "id": "P-RECIPROCAL-001",
+        "name": "Reciprocidade CC–RO",
+        "definition": "CC e RO auditam e retroalimentam um ao outro nos quatro modos CC×CC, RO×RO, CC×RO e RO×CC, preservando diferenças e relações.",
+        "scope": "CCRO_RELATIONAL_GOVERNANCE",
+        "epistemic_status": "MODEL_INTERPRETATION"
+      },
+      {
+        "id": "P-ACCUMULATIVE-001",
+        "name": "Escada cumulativa",
+        "definition": "Cada nova camada acrescenta compreensão sem apagar identidade, proveniência ou fundamentos anteriores; revisões atualizam interpretações sem falsificar o histórico.",
+        "scope": "CCRO_AND_SOFTWARE_GOVERNANCE",
+        "epistemic_status": "MODEL_INTERPRETATION"
+      },
+      {
+        "id": "P-FAITH-001",
+        "name": "Fé como relação",
+        "definition": "A fé é capacidade de confiar, orientar-se e relacionar-se com aquilo que ainda não se compreende ou não se vê; não é apenas hipótese subordinada ao conhecimento atual nem prova empírica automática.",
+        "scope": "INTERNAL_METAPHYSICAL_MODEL",
+        "epistemic_status": "USER_MODEL_PREMISE"
+      },
+      {
+        "id": "P-FRUIT-001",
+        "name": "Fruto como resultado e feedback",
+        "definition": "O fruto é resultado de uma relação e fonte de retroalimentação; não é idêntico à regra, à lei ou à própria relação.",
+        "scope": "CCRO_RELATIONAL_GOVERNANCE",
+        "epistemic_status": "MODEL_INTERPRETATION"
+      }
+    ],
+    "laws": [
+      {
+        "id": "LAW-RELATIONAL-001",
+        "name": "Regularidade relacional no modelo CC–RO",
+        "law_kind": "RELATIONAL_REGULARITY",
+        "definition": "No modelo interno CC–RO, regularidades das relações podem ser expressas como leis; regras situadas manifestam essas regularidades em contexto. Esta categoria não é apresentada como lei física universal.",
+        "scope": "INTERNAL_METAPHYSICAL_MODEL",
+        "nucleus_refs": [
+          "VISHNU_LAKSHMI",
+          "SHIVA_SHAKTI"
+        ],
+        "epistemic_status": "USER_MODEL_PREMISE"
+      },
+      {
+        "id": "LAW-NATURAL-001",
+        "name": "Regularidade natural/física",
+        "law_kind": "NATURAL_PHYSICAL",
+        "definition": "Categoria para regularidades observadas e modeladas em sistemas físicos; não designa uma lei física particular e reconhece que modelos científicos são revisáveis.",
+        "scope": "SCIENTIFIC_MODEL_CLASSIFICATION",
+        "nucleus_refs": [],
+        "epistemic_status": "SCIENTIFIC_GENERALIZATION"
+      },
+      {
+        "id": "LAW-LOGICAL-001",
+        "name": "Restrição lógico-matemática",
+        "law_kind": "LOGICAL_MATHEMATICAL",
+        "definition": "Categoria para condições de validade em sistemas formais; sua aplicação depende dos axiomas, definições e regras de inferência do sistema.",
+        "scope": "FORMAL_SYSTEM_CLASSIFICATION",
+        "nucleus_refs": [],
+        "epistemic_status": "FORMAL_SYSTEM"
+      },
+      {
+        "id": "LAW-SYSTEMIC-001",
+        "name": "Dependência sistêmica",
+        "law_kind": "SYSTEMIC",
+        "definition": "Categoria para restrições, invariantes e dependências de uma arquitetura ou sistema; cada afirmação precisa ser demonstrada nos contratos e comportamentos do sistema concreto.",
+        "scope": "SOFTWARE_SYSTEM_CLASSIFICATION",
+        "nucleus_refs": [],
+        "epistemic_status": "MODEL_INTERPRETATION"
+      },
+      {
+        "id": "LAW-JURIDICAL-001",
+        "name": "Lei em sentido jurídico-formal",
+        "law_kind": "JURIDICAL_NORMATIVE",
+        "definition": "É uma norma obrigatória, escrita e formal, criada por uma autoridade competente. Serve para garantir o cumprimento dos princípios na prática, prevendo punições para quem a descumprir.",
+        "scope": "JURIDICAL_DOMAIN",
+        "nucleus_refs": [],
+        "epistemic_status": "USER_SUPPLIED_DEFINITION"
+      }
+    ],
+    "situated_rules": [
+      {
+        "id": "RULE-CCRO-RECURSIVE-001",
+        "name": "Aplicação recursiva CC–RO",
+        "definition": "Aplicar CC×CC, RO×RO, CC×RO e RO×CC sem reduzir a relação a uma sequência rígida.",
+        "foundation_ref": "F-BS-001",
+        "principle_ref": "P-VL-001",
+        "law_refs": [
+          "LAW-RELATIONAL-001"
+        ],
+        "relation_depth": "RECURSIVE",
+        "mechanism_refs": [
+          "MECH-CCRO-RECURSIVE-001"
+        ],
+        "epistemic_status": "MODEL_INTERPRETATION"
+      },
+      {
+        "id": "RULE-FAIL-CLOSED-001",
+        "name": "Bloqueio seguro",
+        "definition": "Contrato inválido, proveniência divergente ou precondição não satisfeita bloqueia a promoção e impede efeitos externos.",
+        "foundation_ref": "F-PROVENANCE-001",
+        "principle_ref": "P-RECIPROCAL-001",
+        "law_refs": [
+          "LAW-SYSTEMIC-001"
+        ],
+        "relation_depth": "LOCAL",
+        "mechanism_refs": [
+          "MECH-FAIL-CLOSED-001"
+        ],
+        "epistemic_status": "MODEL_INTERPRETATION"
+      },
+      {
+        "id": "RULE-EVIDENCE-GATED-001",
+        "name": "Promoção condicionada por evidência",
+        "definition": "Uma capacidade só avança de estado quando artefato, observação, testes, logs e evidências correspondentes são verificados.",
+        "foundation_ref": "F-PROVENANCE-001",
+        "principle_ref": "P-FRUIT-001",
+        "law_refs": [
+          "LAW-SYSTEMIC-001"
+        ],
+        "relation_depth": "LOCAL",
+        "mechanism_refs": [
+          "MECH-EVIDENCE-001"
+        ],
+        "epistemic_status": "MODEL_INTERPRETATION"
+      },
+      {
+        "id": "RULE-SARA-CONTINUITY-OWNER-001",
+        "name": "Propriedade de continuidade SARA",
+        "definition": "SARA é o owner designado da continuidade durável; nenhum núcleo cria ledger concorrente, e durabilidade só é declarada após write/read-back/recovery/restore comprovados.",
+        "foundation_ref": "F-PROVENANCE-001",
+        "principle_ref": "P-ACCUMULATIVE-001",
+        "law_refs": [
+          "LAW-SYSTEMIC-001"
+        ],
+        "relation_depth": "FEDERATED",
+        "mechanism_refs": [
+          "MECH-CONTINUITY-001"
+        ],
+        "epistemic_status": "MODEL_INTERPRETATION"
+      },
+      {
+        "id": "RULE-FAITH-NONCOERCION-001",
+        "name": "Fé sem coerção epistêmica",
+        "definition": "Preservar a fé como relação própria, sem impor crença, reduzi-la a hipótese ou convertê-la automaticamente em prova empírica.",
+        "foundation_ref": "F-BS-001",
+        "principle_ref": "P-FAITH-001",
+        "law_refs": [
+          "LAW-RELATIONAL-001"
+        ],
+        "relation_depth": "MULTI_PARTY",
+        "mechanism_refs": [
+          "MECH-FAITH-001"
+        ],
+        "faith_relation_ref": "FAITH-RO-001",
+        "epistemic_status": "USER_MODEL_PREMISE"
+      },
+      {
+        "id": "RULE-FRUIT-SEPARATION-001",
+        "name": "Separação do fruto",
+        "definition": "Manter identidade distinta para regra, relação e fruto; registrar estado de evidência e classificação do fruto separadamente.",
+        "foundation_ref": "F-IDENTITY-001",
+        "principle_ref": "P-FRUIT-001",
+        "law_refs": [
+          "LAW-RELATIONAL-001"
+        ],
+        "relation_depth": "LOCAL",
+        "mechanism_refs": [
+          "MECH-FRUIT-001"
+        ],
+        "epistemic_status": "MODEL_INTERPRETATION"
+      },
+      {
+        "id": "RULE-NONDESTRUCTIVE-CHANGE-001",
+        "name": "Mudança não destrutiva",
+        "definition": "Mudanças devem ser aditivas e rastreáveis, preservar histórico e permitir compensação apenas quando a operação for reversível ou compensável.",
+        "foundation_ref": "F-PROVENANCE-001",
+        "principle_ref": "P-ACCUMULATIVE-001",
+        "law_refs": [
+          "LAW-SYSTEMIC-001"
+        ],
+        "relation_depth": "FEDERATED",
+        "mechanism_refs": [
+          "MECH-CHANGE-001"
+        ],
+        "epistemic_status": "MODEL_INTERPRETATION"
+      }
+    ],
+    "mechanisms": [
+      {
+        "id": "MECH-CCRO-RECURSIVE-001",
+        "name": "Motor de reciprocidade CC–RO",
+        "inputs": [
+          "Modelo relacional validado",
+          "Referências das quatro modalidades recursivas"
+        ],
+        "preconditions": [
+          "As relações e direções estão resolvidas",
+          "As fontes do modelo passaram no preflight"
+        ],
+        "operation": "Avaliar cada modo recursivo preservando direção, identidade, evidência e fruto distinto.",
+        "outputs": [
+          "Registro de avaliação por modalidade",
+          "Findings e referências de proveniência"
+        ],
+        "failure_modes": [
+          "Relação ausente",
+          "Direção inválida",
+          "Evidência ausente"
+        ],
+        "timeout_policy": "Interromper e retornar estado indeterminado; não marcar conclusão.",
+        "rollback_policy": "Não executar efeitos externos durante avaliação; preservar o estado anterior.",
+        "owner": "CCRO",
+        "authorization": "Nenhuma capacidade externa é autorizada pelo motor; N06 permanece owner do gate.",
+        "tests": [
+          "test_valid_three_dual_nuclei_and_cross_relations",
+          "test_all_four_recursive_modes_are_present"
+        ]
+      },
+      {
+        "id": "MECH-FAIL-CLOSED-001",
+        "name": "Bloqueio seguro e isolamento de efeitos",
+        "inputs": [
+          "Contrato",
+          "Precondições",
+          "Estado de proveniência"
+        ],
+        "preconditions": [
+          "Entrada tipada",
+          "Política de autorização conhecida"
+        ],
+        "operation": "Bloquear contratos inválidos e impedir efeitos externos antes da autorização.",
+        "outputs": [
+          "Estado BLOCKED",
+          "Finding com causa e recuperação"
+        ],
+        "failure_modes": [
+          "Entrada malformada",
+          "Precondição falsa",
+          "Timeout"
+        ],
+        "timeout_policy": "Falhar fechado e preservar motivo.",
+        "rollback_policy": "Nenhum efeito externo antes da autorização; compensar somente efeitos reversíveis.",
+        "owner": "ENGINE_V2",
+        "authorization": "N06 autoriza capacidades externas.",
+        "tests": [
+          "test_engine_cycle_blocks_before_runtime_write"
+        ]
+      },
+      {
+        "id": "MECH-EVIDENCE-001",
+        "name": "Vinculação de evidência",
+        "inputs": [
+          "Artefato",
+          "Evidence JSON",
+          "Test logs",
+          "Runtime result"
+        ],
+        "preconditions": [
+          "Hashes e identidade do repositório estão presentes"
+        ],
+        "operation": "Verificar SHA-256, Git blob SHA-1, commit declarado, IDs e timestamps antes de promover estados.",
+        "outputs": [
+          "Estado de manifestação",
+          "Findings de inconsistência"
+        ],
+        "failure_modes": [
+          "Hash divergente",
+          "Evidence ausente",
+          "Commit não verificado"
+        ],
+        "timeout_policy": "Não promover; retornar indeterminado.",
+        "rollback_policy": "Nenhuma promoção parcial; manter estado anterior.",
+        "owner": "CCRO.MANIFESTATION",
+        "authorization": "Não executa ações externas.",
+        "tests": [
+          "test_artifact_hash_mismatch_prevents_manifestation",
+          "test_valid_test_bundle_verifies_capability"
+        ]
+      },
+      {
+        "id": "MECH-CONTINUITY-001",
+        "name": "Continuidade sob owner SARA",
+        "inputs": [
+          "Registro de continuidade",
+          "Snapshot",
+          "Checkpoint"
+        ],
+        "preconditions": [
+          "Escopo SARA resolvido",
+          "Armazenamento durável configurado"
+        ],
+        "operation": "Persistir, ler de volta, recuperar após reinício, verificar integridade e restaurar por SARA.",
+        "outputs": [
+          "Receipt de persistência",
+          "Prova de recuperação e restauração"
+        ],
+        "failure_modes": [
+          "Storage não configurado",
+          "Read-back divergente",
+          "Restore falhou"
+        ],
+        "timeout_policy": "Bloquear alegação de durabilidade e preservar estado indeterminado.",
+        "rollback_policy": "Usar recuperação/compensação de SARA; não criar ledger paralelo.",
+        "owner": "SARA",
+        "authorization": "N07 coordena escopo; SARA mantém ownership da continuidade.",
+        "tests": [
+          "SARA write-readback-restart-restore integration tests"
+        ]
+      },
+      {
+        "id": "MECH-FAITH-001",
+        "name": "Preservação da relação de fé",
+        "inputs": [
+          "Sujeito",
+          "Objeto da fé",
+          "Contexto e frutos declarados"
+        ],
+        "preconditions": [
+          "Sujeito e objeto permanecem distintos"
+        ],
+        "operation": "Acolher a fé como orientação relacional e examinar frutos sem coerção ou conversão automática em fato empírico.",
+        "outputs": [
+          "Registro da relação de fé",
+          "Limite epistêmico preservado"
+        ],
+        "failure_modes": [
+          "Coerção",
+          "Redução da fé a hipótese",
+          "Alegação empírica sem evidência"
+        ],
+        "timeout_policy": "Manter como premissa/indeterminado; não forçar conclusão.",
+        "rollback_policy": "Reverter apenas a classificação interpretativa, preservando o registro e sua proveniência.",
+        "owner": "CCRO",
+        "authorization": "Não autoriza impor crenças nem ações a terceiros.",
+        "tests": [
+          "test_faith_is_a_first_class_relation"
+        ]
+      },
+      {
+        "id": "MECH-FRUIT-001",
+        "name": "Separação e feedback do fruto",
+        "inputs": [
+          "Referência da regra",
+          "Referência da relação",
+          "Observações e evidências"
+        ],
+        "preconditions": [
+          "Fruit ref distinta",
+          "Status e classificação explícitos"
+        ],
+        "operation": "Registrar fruto como resultado e feedback, sem confundi-lo com regra ou relação.",
+        "outputs": [
+          "Fruit record",
+          "Feedback para revisão dos níveis relacionados"
+        ],
+        "failure_modes": [
+          "Colisão de identidade",
+          "Fruto não observado tratado como observado"
+        ],
+        "timeout_policy": "Manter NOT_OBSERVED/INDETERMINATE.",
+        "rollback_policy": "Não apagar fruto anterior; corrigir por novo evento com proveniência.",
+        "owner": "CCRO",
+        "authorization": "Não executa efeitos externos.",
+        "tests": [
+          "test_rule_fruit_reference_cannot_alias_rule_or_relation"
+        ]
+      },
+      {
+        "id": "MECH-CHANGE-001",
+        "name": "Mudança aditiva e recuperação",
+        "inputs": [
+          "Branch",
+          "Contrato",
+          "Dependências",
+          "Testes"
+        ],
+        "preconditions": [
+          "Brownfield audit concluída",
+          "Owners e rollback identificados"
+        ],
+        "operation": "Alterar de forma aditiva, preservar genealogia e validar regressões antes de promover.",
+        "outputs": [
+          "Commit rastreável",
+          "Plano de recuperação",
+          "Resultados de testes"
+        ],
+        "failure_modes": [
+          "Regressão",
+          "Conflito de ownership",
+          "Migração incompleta"
+        ],
+        "timeout_policy": "Interromper sem declarar sucesso.",
+        "rollback_policy": "Reverter ou compensar somente mudanças reversíveis; nunca apagar histórico.",
+        "owner": "SOUL_ENGINEERING",
+        "authorization": "Mudanças em sistemas externos exigem aprovação e gates próprios.",
+        "tests": [
+          "brownfield regression and rollback tests"
+        ]
+      }
+    ],
+    "layer_relations": [
+      {
+        "id": "LREL-FP-001",
+        "from_ref": "F-BS-001",
+        "to_ref": "P-VL-001",
+        "relation_kind": "MUTUAL_CONDITIONING",
+        "simultaneous": true
+      },
+      {
+        "id": "LREL-PL-001",
+        "from_ref": "P-VL-001",
+        "to_ref": "LAW-RELATIONAL-001",
+        "relation_kind": "ORIENTATION_AND_CONSTRAINT",
+        "simultaneous": true
+      },
+      {
+        "id": "LREL-LR-001",
+        "from_ref": "LAW-RELATIONAL-001",
+        "to_ref": "RULE-CCRO-RECURSIVE-001",
+        "relation_kind": "SITUATED_MANIFESTATION",
+        "simultaneous": true
+      },
+      {
+        "id": "LREL-RF-001",
+        "from_ref": "RULE-CCRO-RECURSIVE-001",
+        "to_ref": "FRUIT-RELATIONAL-001",
+        "relation_kind": "MANIFESTATION_RESULT",
+        "simultaneous": true
+      }
+    ],
+    "fruit_feedback": {
+      "fruit_ref": "FRUIT-RELATIONAL-001",
+      "feeds_back_to": [
+        "F-BS-001",
+        "P-VL-001",
+        "LAW-RELATIONAL-001",
+        "RULE-CCRO-RECURSIVE-001"
+      ],
+      "status": "NOT_OBSERVED",
+      "classification": "INDETERMINATE"
+    },
+    "fruit_policy": {
+      "fruit_is_rule": false,
+      "distinct_reference_required": true
+    }
+  }
 }

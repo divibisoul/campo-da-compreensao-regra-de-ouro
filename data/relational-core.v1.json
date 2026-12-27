@@ -29,7 +29,7 @@
     },
     {
       "path": "src/ccro_cycle/horizon.py",
-      "git_blob_sha1": "146ad1fe54eeed49614c4f5a7ec1bfba5e679276",
+      "git_blob_sha1": "572074baa36cae02223372a74eebd97f217849a8",
       "role": "Shared relational preflight and semantic result validator; self-audit source."
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "path": "tests/test_horizon_semantic_cycles.py",
-      "git_blob_sha1": "80365300aac1d0edc4086fc52fbd10e842aabe34",
+      "git_blob_sha1": "6e9570efa96b1938c6c798344fd06f2a7b41b6c7",
       "role": "Recursive self-application and semantic cycle tests."
     },
     {

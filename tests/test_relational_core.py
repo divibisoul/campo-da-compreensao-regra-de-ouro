@@ -337,7 +337,7 @@ class RelationalCoreTests(unittest.TestCase):
 
     def test_rule_fruit_reference_cannot_alias_rule_or_relation(self):
         rule = valid_rule()
-        rule["fruit_ref"] = rule["rule_id"]
+        rule["fruit_ref"] = rule["id"]
         result = validate_rule_contract(rule)
         self.assertIn("RULE_FRUIT_ID_COLLISION", {item["code"] for item in result["findings"]})
 

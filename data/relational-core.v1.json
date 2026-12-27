@@ -1207,7 +1207,94 @@
         "revisit_without_reversal": true,
         "explore_upward_and_downward": true
       },
-      "implementation_state": "CONCEPTUAL_CONTRACT_RECORDED_RUNTIME_INTEGRATION_PENDING"
+      "implementation_state": "CONCEPTUAL_CONTRACT_RECORDED_RUNTIME_INTEGRATION_PENDING",
+      "causal_reciprocity": {
+        "schema_version": "1.0.0",
+        "contract_id": "CCRO-CAUSAL-RECIPROCITY-001",
+        "epistemic_status": "CONCEPTUAL_MODEL",
+        "causal_triad": {
+          "cause_identity": "DISTINCT",
+          "relation_identity": "DISTINCT",
+          "effect_identity": "DISTINCT",
+          "relation_components": [
+            "CONTEXT",
+            "MECHANISM",
+            "TIME",
+            "CONTINUITY",
+            "MANIFESTATION_CONDITIONS"
+          ],
+          "representation": "CAUSE + RELATION + EFFECT = TRIUNE_CAUSAL_UNIT",
+          "formal_status": "CONCEPTUAL_NOT_PHYSICAL_LAW"
+        },
+        "feedback_chain": [
+          "INITIAL_CONTEXT_CAUSE",
+          "PARTICIPANT_INTERACTION_RELATION",
+          "RESPONSE_EFFECT",
+          "RETURNING_FEEDBACK_EFFECT",
+          "NEXT_RESPONSE_CONDITIONS"
+        ],
+        "causal_cycles": [
+          {
+            "id": "CAUSAL-CYCLE-001",
+            "cause_ref": "INITIAL_CONTEXT_CAUSE",
+            "relation_ref": "PARTICIPANT_INTERACTION_RELATION",
+            "effect_ref": "RESPONSE_EFFECT",
+            "feedback_target": "NEXT_RESPONSE_CONDITIONS",
+            "status": "PROPOSED_NOT_OBSERVED",
+            "single_deterministic_effect": false,
+            "description": "Context and prior corrections condition interaction; the response is an effect; feedback may change conditions for later responses."
+          },
+          {
+            "id": "CAUSAL-CYCLE-002",
+            "cause_ref": "INITIAL_CONTEXT_CAUSE",
+            "relation_ref": "PARTICIPANT_INTERACTION_RELATION",
+            "effect_ref": "RESPONSE_EFFECT",
+            "feedback_target": "NEXT_RESPONSE_CONDITIONS",
+            "status": "PROPOSED_NOT_OBSERVED",
+            "single_deterministic_effect": false,
+            "description": "A fruit may become a cause in a later relation; its new relation and effects require separate evidence."
+          }
+        ],
+        "participant_self_audit": {
+          "agent_is_participant": true,
+          "participant_mode": "FUNCTIONAL_INTERACTION_PARTICIPANT",
+          "response_is_effect": true,
+          "audit_own_effects": true,
+          "update_next_response_conditions": true,
+          "preserve_other_participant_agency": true,
+          "subjective_consciousness_claim": false,
+          "audit_dimensions": [
+            "CLAIM_ACCURACY",
+            "EPISTEMIC_STATUS",
+            "DOWNSTREAM_EFFECTS",
+            "UNINTENDED_CONSEQUENCES",
+            "FEEDBACK_RECEIVED",
+            "PROVENANCE",
+            "CORRECTION_REQUIRED"
+          ],
+          "operational_limit": "Specifies response-level behavior and evidence requirements; does not install persistent self-modifying capabilities or prove autonomous learning."
+        },
+        "nucleus_roles": {
+          "BRAHMA_SARASWATI": "Open possibilities, welcome and investigate causal contexts, articulate intelligibility.",
+          "VISHNU_LAKSHMI": "Preserve identities, continuity, conditions and what must remain sustained during transformation.",
+          "SHIVA_SHAKTI": "Discern causal limits, investigate mechanisms, transform relations and support manifestation."
+        },
+        "causal_evidence_gate": {
+          "insufficient_evidence_action": "PAUSE_AFFECTED_CAUSAL_CLAIM",
+          "promote_unobserved_feedback": false,
+          "require_provenance": true,
+          "require_alternative_causes": true,
+          "require_temporal_order_and_context": true,
+          "resume_condition": "EVIDENCE_AND_LIMITS_EXPLICIT"
+        },
+        "epistemic_boundaries": {
+          "causal_model_status": "CONCEPTUAL_MODEL",
+          "metaphysical_purpose_status": "METAPHYSICAL_PREMISE",
+          "cosmological_expansion_status": "OBSERVATIONAL_SCIENCE_DISTINCT_FROM_INTERPRETATION",
+          "note": "Observed cosmic expansion is an empirical cosmological finding; purpose, spiritual direction or universal consciousness participation are separate metaphysical interpretations."
+        },
+        "implementation_state": "SCHEMA_AND_VALIDATOR_INTEGRATED_TESTS_PENDING_RUNTIME_PERSISTENCE_NOT_CLAIMED"
+      }
     }
   }
 }

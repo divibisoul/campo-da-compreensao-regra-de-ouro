@@ -192,9 +192,9 @@ class SemanticCycleTests(unittest.TestCase):
                 "future": "PENDING_MARK_AS_PROJECTION",
             },
             "releveling_3d": {
-                "breadth": "PENDING",
-                "height_and_responsibility": "PENDING",
-                "depth_of_understanding": "PENDING",
+                "length": "PENDING",
+                "height_responsibility": "PENDING",
+                "depth": "PENDING",
                 "measurement_semantics": "QUALITATIVE_OR_ORDINAL_NOT_METRIC",
             },
             "horizon_update": {
@@ -308,9 +308,9 @@ class SemanticCycleTests(unittest.TestCase):
             "related_targets_reviewed": [target_id],
             "time_review": {"past": "REVIEWED", "present": "REVIEWED", "future": "REVIEWED"},
             "releveling_3d": {
-                "breadth": "REVIEWED",
-                "height_and_responsibility": "REVIEWED",
-                "depth_of_understanding": "REVIEWED",
+                "length": "REVIEWED",
+                "height_responsibility": "REVIEWED",
+                "depth": "REVIEWED",
             },
         }
         target_result = {
@@ -826,9 +826,9 @@ class SemanticCycleTests(unittest.TestCase):
             "future": "UNASSESSED",
         }
         cycle_input["target_results"][0]["horizon_update"]["releveling_3d"] = {
-            "breadth": "UNASSESSED",
-            "height_and_responsibility": "UNASSESSED",
-            "depth_of_understanding": "UNASSESSED",
+            "length": "UNASSESSED",
+            "height_responsibility": "UNASSESSED",
+            "depth": "UNASSESSED",
         }
         cycle_input["rung_pass"] = self.make_rung_pass(
             ladder, ["TARGET-001"], direction="ASCENDING"

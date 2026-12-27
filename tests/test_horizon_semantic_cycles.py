@@ -263,7 +263,7 @@ class SemanticCycleTests(unittest.TestCase):
             },
             "self_application": {
                 "status": "COMPLETED",
-                "targeted_objects": ["formula", "cycle-engine", "evidence-validator", "series"],
+                "targeted_objects": ["formula", "CC", "RO", "executor", "evidence-validator", "horizon", "series"],
                 "result": "The application contract was re-audited recursively.",
                 "evidence_refs": self.refs,
             },
@@ -1109,6 +1109,16 @@ class SemanticCycleTests(unittest.TestCase):
             "RELATIONAL_CORE_PREFLIGHT:RELATIONAL_CORE_SOURCE_PATH_UNSAFE",
             result["cycle_record"]["findings"],
         )
+
+
+
+    def test_self_application_must_cover_cc_ro_executor_and_horizon(self):
+        queue, cycle_input = self.valid_item()
+        trace = cycle_input["target_results"][0]["formula_trace"]
+        trace["self_application"]["targeted_objects"].remove("RO")
+        result = apply_horizon_cycle(queue, cycle_input, self.evidence)
+        self.assertFalse(result["cycle_record"]["cycle_executed"])
+        self.assertIn("TARGET-001:SELF_APPLICATION_SCOPE_INCOMPLETE", result["cycle_record"]["findings"])
 
 
     def test_relational_core_model_path_outside_repository_is_rejected(self):

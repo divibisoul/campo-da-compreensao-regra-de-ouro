@@ -5632,7 +5632,7 @@
     "organs_total": 19,
     "conceptual_functions_recovered": 19,
     "p1_five_layers_populated_conceptually": 19,
-    "proposed_typed_affinity_links": 20,
+    "proposed_typed_affinity_links": 81,
     "gate_affinities_assigned": 19,
     "sdtan_affinities_assigned": 19,
     "transformation_class_affinities_assigned": 19,
@@ -5648,6 +5648,8 @@
     "derived_rule_candidates": 3,
     "nested_cycle_phases": 3,
     "symbolic_relational_views": 18,
-    "symbolic_18_mapping": "PENDING_EXPLICIT_DECOMPOSITION"
+    "symbolic_18_mapping": "PENDING_EXPLICIT_DECOMPOSITION",
+    "proposed_unique_undirected_affinity_pairs": 47,
+    "affinity_graph_state": "PROPOSED_CONCEPTUAL_AFFINITIES_NOT_RUNTIME_DEPENDENCIES"
   }
 }

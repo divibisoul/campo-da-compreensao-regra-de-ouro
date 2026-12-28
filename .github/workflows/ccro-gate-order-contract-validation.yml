@@ -1,0 +1,86 @@
+name: CCRO Gate Order Contract Validation
+
+on:
+  push:
+    branches:
+      - feat/ccro-gate-order-contract-stack-20261228
+  pull_request:
+    branches:
+      - audit/ccro-u1-u2-u3-reconciliation-20261228
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install project
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e .
+      - name: Run complete test suite
+        run: python -m unittest discover -s tests -v
+      - name: Build wheel
+        run: python -m pip wheel . --no-deps --wheel-dir dist
+      - name: Validate ordered gates and 1-30-1 inventory
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from ccro_cycle.engine_v2 import audit_organ_inventory, build_global_reapplication_targets
+
+          root = Path.cwd()
+          read = lambda name: json.loads((root / "data" / name).read_text(encoding="utf-8"))
+          config = read("engine-config.v1.json")
+          rules = read("rules.index.v1.json")
+          manifestations = read("manifestations.v1.json")
+          inventory = read("ccro-rule-family-inventory.v1.json")
+
+          expected_gates = ["GATE-1", "GATE-2", "GATE-3"]
+          assert [item["id"] for item in config["gate_criteria"]] == expected_gates
+          assert [item["sequence_index"] for item in config["gate_criteria"]] == [1, 2, 3]
+
+          targets = build_global_reapplication_targets(
+              rules, manifestations, inventory, root, config["gate_criteria"]
+          )
+          modes = [item for item in targets if item.get("structure_id") == "CC-1-30-1"]
+          organs = [item for item in modes if item.get("component_role") == "organ"]
+          gates = [item for item in modes if item.get("component_role") == "gate"]
+          states = [item for item in modes if item.get("component_role") == "claim_state_slot"]
+
+          assert len(modes) == 30, len(modes)
+          assert len(organs) == 19, len(organs)
+          assert len(gates) == 3, len(gates)
+          assert len(states) == 8, len(states)
+          assert [item["target_id"] for item in gates] == expected_gates
+          assert [item["question"] for item in gates] == [
+              "É minério de verdade?",
+              "Pode evoluir sem virar abuso?",
+              "A mudança está completa?",
+          ]
+          assert [item["label"] for item in states] == [
+              "REAL", "PROJETADO", "HIPÓTESE", "NÃO MENSURÁVEL",
+              "INDETERMINADO", "NÃO DEMONSTRADO", "BLOQUEADO", "NEGADO",
+          ]
+          assert all(item.get("cycle_executed") is False for item in modes)
+
+          audit = audit_organ_inventory(inventory, root)
+          assert audit["source_provenance_state"] == "VERIFIED", audit
+          assert audit["cycle_executed_count"] == 0, audit
+          assert audit["canonicality"] == "BLOCKED_SOURCE", audit
+          print({
+              "modes": len(modes),
+              "organs": len(organs),
+              "gates": len(gates),
+              "claim_state_slots": len(states),
+              "source_provenance_state": audit["source_provenance_state"],
+              "cycle_executed_count": audit["cycle_executed_count"],
+              "canonicality": audit["canonicality"],
+          })
+          PY

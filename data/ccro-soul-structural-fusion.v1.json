@@ -93,6 +93,83 @@
       "path": "src/sara/core/provenance.py",
       "blob_sha": "047b9df76ae3625d5895ec4dc5cb1d8357839a54",
       "status": "OPEN_PR_CANDIDATE_BLOB_SHA_VERIFIED"
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "commit_sha": "8f2a3ba4571d26a51ba8d2d74325c4244e26595d",
+      "path": "src/ccro_cycle/relational_core.py",
+      "blob_sha": "e77c145ff10610a51048b56642ef5e98428e4e57",
+      "status": "BLOB_SHA_VERIFIED"
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "commit_sha": "8f2a3ba4571d26a51ba8d2d74325c4244e26595d",
+      "path": "tests/test_relational_core.py",
+      "blob_sha": "b83fec9db109cdd6af16dcee50c0d4815543b56d",
+      "status": "BLOB_SHA_VERIFIED"
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "commit_sha": "8f2a3ba4571d26a51ba8d2d74325c4244e26595d",
+      "path": "schemas/soul-dual-triad-fabric.v1.schema.json",
+      "blob_sha": "0641fc34aa55371fe3c88f5399516fa7acfc3def",
+      "status": "BLOB_SHA_VERIFIED"
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "commit_sha": "ade9d7ea7b5b3ffda226961d76a1fe74c06e970a",
+      "path": "data/soul-dual-triad-fabric.v1.json",
+      "blob_sha": "d2f78f5bf7b27b0982d33e15e8c32a7b765602a3",
+      "status": "BLOB_SHA_VERIFIED"
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "commit_sha": "f3b14de8ab21334e7260ed3086d0396877a21f10",
+      "path": "docs/SOUL-DUAL-TRIAD-FEDERATED-RELATIONAL-FABRIC-v1.md",
+      "blob_sha": "f1e46bfe433c00a24d08a9675b157da44e9d5ef1",
+      "status": "BLOB_SHA_VERIFIED"
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "commit_sha": "4c3e503b49d5a5447a05feee38adefb60c9fb8cc",
+      "path": "src/ccro_cycle/structural_fusion.py",
+      "blob_sha": "2e5106dce187ecafc859f6da235a6a3d86192740",
+      "status": "BLOB_SHA_VERIFIED"
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "commit_sha": "e8fcc192197a260133396e128fbdc98d16ac446f",
+      "path": "tests/test_structural_fusion.py",
+      "blob_sha": "b152723ca3d8a4466028c685cc3a977285cbd9dc",
+      "status": "BLOB_SHA_VERIFIED"
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "commit_sha": "e8fcc192197a260133396e128fbdc98d16ac446f",
+      "path": "schemas/ccro-soul-structural-fusion.v1.schema.json",
+      "blob_sha": "4e2a09a19794d256551351f19b31251b22e22f80",
+      "status": "BLOB_SHA_VERIFIED"
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "commit_sha": "e8fcc192197a260133396e128fbdc98d16ac446f",
+      "path": "docs/CCRO-SOUL-STRUCTURAL-FUSION-ARCHITECTURE-v1.md",
+      "blob_sha": "c426e2f10bfdd918bbfdd786b8bf07d648a488a5",
+      "status": "BLOB_SHA_VERIFIED"
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "commit_sha": "903326b861bab2d98d9e74114788842cca8285ee",
+      "path": "data/relational-core.v1.json",
+      "blob_sha": "d4ef372f19dc34207e3c27eaad3d9bc3269f1ff3",
+      "status": "BLOB_SHA_VERIFIED"
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "commit_sha": "d694e2e4ea529cd693d759023c3d63273d15433a",
+      "path": ".github/workflows/dual-triad-fabric-validation.yml",
+      "blob_sha": "92ad0a3dee2a1ded28b0510a111c5227b0cb3c4e",
+      "status": "BLOB_SHA_VERIFIED"
     }
   ],
   "nodes": [

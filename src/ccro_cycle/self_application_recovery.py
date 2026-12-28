@@ -62,6 +62,17 @@ def validate_recovery_register(register: dict[str, Any]) -> list[str]:
             findings.append(f"MANIFESTATION_NOT_RECORDED:{item_id}")
         if not manifestation.get("artifact_refs"):
             findings.append(f"MANIFESTATION_ARTIFACTS_MISSING:{item_id}")
+        if manifestation.get("ci_status") != "SUCCESS":
+            findings.append(f"CI_NOT_VERIFIED:{item_id}")
+        ci_evidence = manifestation.get("ci_evidence", {})
+        if (
+            ci_evidence.get("result") != "SUCCESS"
+            or len(ci_evidence.get("head_sha", "")) != 40
+            or ci_evidence.get("recovery_tests_passed", 0) < 10
+            or ci_evidence.get("schema_validation") is not True
+            or ci_evidence.get("register_validation") is not True
+        ):
+            findings.append(f"CI_EVIDENCE_INCOMPLETE:{item_id}")
 
         fruit = item.get("fruit", {})
         if not fruit.get("observed") or not fruit.get("not_claimed"):

@@ -79,6 +79,16 @@ class SelfApplicationRecoveryTests(unittest.TestCase):
         self.assertIn("MANIFESTATION_NOT_AN_OBJECT:" + first["id"], findings)
         self.assertIn("FRUIT_NOT_AN_OBJECT:" + first["id"], findings)
 
+    def test_malformed_scalar_and_reserved_ids_fail_closed_without_crashing(self):
+        mutated = json.loads(json.dumps(self.register))
+        feedback = next(x for x in mutated["mechanisms"] if x["id"] == "REC-02-ASYMMETRIC-FEEDBACK")
+        feedback["manifestation"]["ci_evidence"]["recovery_tests_passed"] = "10"
+        core = next(x for x in mutated["mechanisms"] if x["id"] == "REC-04-CORE-01-13")
+        core["manifestation"]["specific_controls"]["expected_reserved_ids"] = [{"not": "hashable"}]
+        findings = validate_recovery_register(mutated)
+        self.assertIn("CI_EVIDENCE_INCOMPLETE:" + feedback["id"], findings)
+        self.assertIn("CORE_RESERVED_SET_INCOMPLETE", findings)
+
     def test_genealogy_conflict_cannot_be_auto_resolved(self):
         mutated = json.loads(json.dumps(self.register))
         item = next(x for x in mutated["mechanisms"] if x["id"] == "REC-01-GENEALOGY-CONFLICT")

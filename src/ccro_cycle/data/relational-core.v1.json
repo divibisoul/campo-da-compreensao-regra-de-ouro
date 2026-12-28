@@ -34,7 +34,7 @@
     },
     {
       "path": "src/ccro_cycle/relational_core.py",
-      "git_blob_sha1": "e77c145ff10610a51048b56642ef5e98428e4e57",
+      "git_blob_sha1": "7c4b6ad478bdf24c3dc15037ff73dab177fd1037",
       "role": "Dual-triune model and rule contract validator; self-audit source."
     },
     {
@@ -49,7 +49,7 @@
     },
     {
       "path": "tests/test_relational_core.py",
-      "git_blob_sha1": "b83fec9db109cdd6af16dcee50c0d4815543b56d",
+      "git_blob_sha1": "3c89629a652c485b3a8f90030c73700dfc056451",
       "role": "Dual-triune and faith relation validator tests."
     },
     {
@@ -129,12 +129,12 @@
     },
     {
       "path": "schemas/soul-dual-triad-fabric.v1.schema.json",
-      "git_blob_sha1": "0641fc34aa55371fe3c88f5399516fa7acfc3def",
+      "git_blob_sha1": "d8c3233ee9b5290fa1c713095c58f39bee057b11",
       "role": "Draft 2020-12 contract for the additive dual-triad fabric."
     },
     {
       "path": "data/soul-dual-triad-fabric.v1.json",
-      "git_blob_sha1": "d2f78f5bf7b27b0982d33e15e8c32a7b765602a3",
+      "git_blob_sha1": "7c2ad7c34e28a9be7302b2cd0dd8cfc1ccddc15d",
       "role": "Nine-owner federated dual-triad model, 3x1 contract and 27-cell axis frame."
     },
     {

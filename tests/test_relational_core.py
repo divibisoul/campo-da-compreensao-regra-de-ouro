@@ -618,5 +618,31 @@ class DualTriadCycleTests(unittest.TestCase):
         self.assertEqual(result["owner_count"],9)
 
 
+    def test_malformed_cycle_values_return_findings_not_exceptions(self):
+        from ccro_cycle.relational_core import validate_dual_triad_cycle
+        cycle=self.valid_cycle()
+        cycle["relation"]["directions"]=[{}]
+        cycle["axes"]["temporal"]=[{}]
+        cycle["active_coordinates"]=[{"temporal":{},"spatial":"HEIGHT","process":"MIDDLE"}]
+        result=validate_dual_triad_cycle(cycle)
+        codes={x["code"] for x in result["findings"]}
+        self.assertIn("RECIPROCAL_DIRECTIONS_REQUIRED",codes)
+        self.assertIn("AXIS_FRAME_INVALID",codes)
+        self.assertIn("ACTIVE_COORDINATE_OUT_OF_FRAME",codes)
+
+    def test_malformed_fabric_references_return_findings_not_exceptions(self):
+        from ccro_cycle.relational_core import validate_dual_triad_fabric
+        fabric=self.fabric()
+        fabric["center"]["nucleus_refs"]=[{}]
+        fabric["cycles"]=[self.valid_cycle()]
+        fabric["cycles"][0]["parent_cycle_ref"]={}
+        fabric["cycles"][0]["nested_cycle_refs"]=[{}]
+        result=validate_dual_triad_fabric(fabric)
+        codes={x["code"] for x in result["findings"]}
+        self.assertIn("TRIMURTI_NUCLEI_INCOMPLETE",codes)
+        self.assertIn("PARENT_CYCLE_UNRESOLVED",codes)
+        self.assertIn("NESTED_CYCLE_UNRESOLVED",codes)
+
+
 if __name__ == "__main__":
     unittest.main()

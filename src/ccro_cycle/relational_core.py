@@ -1571,7 +1571,6 @@ def evaluate_rule(contract: dict[str, Any], context: dict[str, Any]) -> dict[str
 Extends the existing six-identity, three-dual-nucleus model. No second relation
 engine is created. Relational cycles are allowed; containment nesting is acyclic.
 """
-from __future__ import annotations
 from itertools import product
 from typing import Any, Mapping
 
@@ -1643,7 +1642,7 @@ def validate_dual_triad_cycle(cycle: Any, max_depth: int = 64) -> dict[str, Any]
         if not _cycle_text(relation.get("kind")):
             findings.append(_cycle_finding("RELATION_KIND_REQUIRED", "relation.kind", "Relation kind must be explicit."))
         directions = relation.get("directions")
-        if not isinstance(directions, list) or set(directions) != set(DUAL_DIRECTIONS):
+        if not isinstance(directions, list) or any(not isinstance(x, str) for x in directions) or set(directions) != set(DUAL_DIRECTIONS):
             findings.append(_cycle_finding("RECIPROCAL_DIRECTIONS_REQUIRED", "relation.directions", "Both A_TO_B and B_TO_A are required; reciprocity does not imply equal influence."))
         if relation.get("feedback_enabled") is not True:
             findings.append(_cycle_finding("RELATIONAL_FEEDBACK_REQUIRED", "relation.feedback_enabled", "A bounded feedback path is required."))
@@ -1679,7 +1678,7 @@ def validate_dual_triad_cycle(cycle: Any, max_depth: int = 64) -> dict[str, Any]
     else:
         for axis, values in expected.items():
             actual = axes.get(axis)
-            if not isinstance(actual, list) or set(actual) != values:
+            if not isinstance(actual, list) or any(not isinstance(x, str) for x in actual) or set(actual) != values:
                 findings.append(_cycle_finding("AXIS_FRAME_INVALID", "axes." + axis, "Axis must preserve its canonical three coordinates."))
 
     coordinates = cycle.get("active_coordinates", [])
@@ -1687,7 +1686,7 @@ def validate_dual_triad_cycle(cycle: Any, max_depth: int = 64) -> dict[str, Any]
         findings.append(_cycle_finding("ACTIVE_COORDINATES_INVALID", "active_coordinates", "Active coordinates must be an array."))
     else:
         for i, item in enumerate(coordinates):
-            if not isinstance(item, Mapping) or any(item.get(k) not in expected[k] for k in expected):
+            if not isinstance(item, Mapping) or any(not isinstance(item.get(k), str) or item.get(k) not in expected[k] for k in expected):
                 findings.append(_cycle_finding("ACTIVE_COORDINATE_OUT_OF_FRAME", "active_coordinates[" + str(i) + "]", "Coordinate must resolve on all three axes."))
     if not isinstance(cycle.get("nested_cycle_refs", []), list):
         findings.append(_cycle_finding("NESTED_CYCLE_REFS_INVALID", "nested_cycle_refs", "Nested cycle references must be an array."))
@@ -1710,9 +1709,11 @@ def validate_dual_triad_fabric(fabric: Any, max_depth: int = 64) -> dict[str, An
     else:
         if center.get("simultaneous") is not True:
             findings.append(_cycle_finding("TRIMURTI_CENTER_NOT_SIMULTANEOUS", "center.simultaneous", "Three dual nuclei participate simultaneously."))
-        if set(center.get("nucleus_refs", [])) != expected_nuclei:
+        nucleus_refs = center.get("nucleus_refs", [])
+        if not isinstance(nucleus_refs, list) or any(not isinstance(x, str) for x in nucleus_refs) or set(nucleus_refs) != expected_nuclei:
             findings.append(_cycle_finding("TRIMURTI_NUCLEI_INCOMPLETE", "center.nucleus_refs", "Three canonical dual nuclei must be preserved."))
-        if set(center.get("identity_refs", [])) != expected_ids:
+        identity_refs = center.get("identity_refs", [])
+        if not isinstance(identity_refs, list) or any(not isinstance(x, str) for x in identity_refs) or set(identity_refs) != expected_ids:
             findings.append(_cycle_finding("TRIMURTI_IDENTITIES_INCOMPLETE", "center.identity_refs", "All six identities must remain distinct."))
 
     required = {"N01","N02","N03","N04","N05","N06","N07","SARA","CCRO"}
@@ -1763,16 +1764,18 @@ def validate_dual_triad_fabric(fabric: Any, max_depth: int = 64) -> dict[str, An
     parents: dict[str, str] = {}
     for cid, cycle in by_id.items():
         parent = cycle.get("parent_cycle_ref")
-        if parent:
-            if parent not in by_id:
-                findings.append(_cycle_finding("PARENT_CYCLE_UNRESOLVED", cid + ".parent_cycle_ref", "Parent reference does not resolve."))
+        if parent is not None:
+            if not isinstance(parent, str) or parent not in by_id:
+                findings.append(_cycle_finding("PARENT_CYCLE_UNRESOLVED", cid + ".parent_cycle_ref", "Parent reference must be a resolvable cycle ID."))
             else:
                 parents[cid] = parent
-        for child in cycle.get("nested_cycle_refs", []):
-            if child not in by_id:
-                findings.append(_cycle_finding("NESTED_CYCLE_UNRESOLVED", cid + ".nested_cycle_refs", "Child reference does not resolve: " + str(child)))
-            elif by_id[child].get("parent_cycle_ref") != cid:
-                findings.append(_cycle_finding("NESTED_CYCLE_PARENT_MISMATCH", cid + ".nested_cycle_refs", "Child must point back to its parent."))
+        children = cycle.get("nested_cycle_refs", [])
+        if isinstance(children, list):
+            for child in children:
+                if not isinstance(child, str) or child not in by_id:
+                    findings.append(_cycle_finding("NESTED_CYCLE_UNRESOLVED", cid + ".nested_cycle_refs", "Child reference must resolve to a cycle ID."))
+                elif by_id[child].get("parent_cycle_ref") != cid:
+                    findings.append(_cycle_finding("NESTED_CYCLE_PARENT_MISMATCH", cid + ".nested_cycle_refs", "Child must point back to its parent."))
 
     for start in by_id:
         seen: set[str] = set()

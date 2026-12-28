@@ -14,6 +14,23 @@ from typing import Any
 ENGINE_VERSION = "0.6.0"
 NONTERMINAL_RECOVERY = "TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE"
 EXPECTED_GATE_SEQUENCE = ("GATE-1", "GATE-2", "GATE-3")
+EXPECTED_GATE_CONTRACT = {
+    "GATE-1": {
+        "name": "Minério de verdade",
+        "question": "É minério de verdade?",
+        "user_defined_criteria": ("origem", "evidência"),
+    },
+    "GATE-2": {
+        "name": "Evolução sem abuso",
+        "question": "Pode evoluir sem virar abuso?",
+        "user_defined_criteria": ("limites", "cobertura", "riscos", "duplicações", "conflitos"),
+    },
+    "GATE-3": {
+        "name": "Completude",
+        "question": "A mudança está completa?",
+        "user_defined_criteria": ("identidade", "finalidade", "testes", "aposentadoria"),
+    },
+}
 
 def now() -> str:
     return datetime.now(timezone.utc).isoformat()
@@ -174,6 +191,12 @@ def build_global_reapplication_targets(
         organ_inventory = load_json(inventory_path)
     organ_audit = audit_organ_inventory(organ_inventory, repository_root)
     organ_section = organ_inventory["organ_inventory"]
+    semantic_manifest = manifestations
+    if not all(key in manifestations for key in ("gate_nonterminal_semantics","claim_state_definitions","claim_state_axis_contract")):
+        semantic_root = repository_root or Path(__file__).resolve().parents[2]
+        semantic_path = semantic_root / "data" / "manifestations.v6.json"
+        if semantic_path.exists():
+            semantic_manifest = load_json(semantic_path)
     targets: list[dict[str, Any]] = []
     def add(target_id: str, target_type: str, label: str, **metadata: Any) -> None:
         targets.append({"target_id":target_id,"target_type":target_type,"label":label,**metadata})
@@ -235,10 +258,10 @@ def build_global_reapplication_targets(
         add(extra["id"],extra.get("target_type","additional_horizon_target"),extra.get("label",extra["id"]))
     add("CLAIM-STATUS-MODEL","epistemic_model","Classificação epistemológica aplicada a afirmações (claims), não a entidades")
     claim_state_defs = {
-        item.get("id"): item for item in manifestations.get("claim_state_definitions", [])
+        item.get("id"): item for item in semantic_manifest.get("claim_state_definitions", [])
         if isinstance(item, dict) and isinstance(item.get("id"), str)
     }
-    axis_contract = manifestations.get("claim_state_axis_contract", {})
+    axis_contract = semantic_manifest.get("claim_state_axis_contract", {})
     for i in range(1,9):
         state_id = f"STATE-SLOT-{i:02d}"
         state = claim_state_defs.get(state_id)
@@ -260,7 +283,7 @@ def build_global_reapplication_targets(
         if isinstance(item, dict) and isinstance(item.get("id"), str)
     }
     gate_definitions = {
-        item.get("id"): item for item in manifestations.get("gate_nonterminal_semantics", [])
+        item.get("id"): item for item in semantic_manifest.get("gate_nonterminal_semantics", [])
         if isinstance(item, dict) and isinstance(item.get("id"), str)
     }
     for gate_id in EXPECTED_GATE_SEQUENCE:
@@ -375,13 +398,35 @@ def validate_cycle_artifacts(cycle_input: dict[str, Any], config: dict[str, Any]
                 "actual_gate_ids":configured_gate_ids,
             })
         for index,item in enumerate(gate_criteria):
-            if (not isinstance(item,dict) or not isinstance(item.get("question"),str)
-                or not item.get("question").strip()
+            if not isinstance(item,dict):
+                findings.append({
+                    "code":"GATE_CRITERIA_INCOMPLETE",
+                    "detail":f"gate_criteria[{index}] precisa ser um objeto.",
+                })
+                continue
+            gate_id = item.get("id")
+            expected_contract = EXPECTED_GATE_CONTRACT.get(gate_id)
+            if (not isinstance(item.get("question"),str) or not item.get("question").strip()
                 or not isinstance(item.get("user_defined_criteria"),list)
                 or not item.get("user_defined_criteria")):
                 findings.append({
                     "code":"GATE_CRITERIA_INCOMPLETE",
                     "detail":f"gate_criteria[{index}] precisa de pergunta e critérios U1 explícitos.",
+                })
+            elif expected_contract and (
+                item.get("name") != expected_contract["name"]
+                or item.get("question") != expected_contract["question"]
+                or tuple(item.get("user_defined_criteria",[])) != expected_contract["user_defined_criteria"]
+            ):
+                findings.append({
+                    "code":"GATE_CRITERIA_CONTENT_INVALID",
+                    "detail":f"{gate_id} não corresponde ao contrato U1 recuperado.",
+                    "expected":expected_contract,
+                    "actual":{
+                        "name":item.get("name"),
+                        "question":item.get("question"),
+                        "user_defined_criteria":item.get("user_defined_criteria"),
+                    },
                 })
     gate_results = cycle_input.get("gate_results")
     if isinstance(gate_results,list) and len(gate_results)==3:

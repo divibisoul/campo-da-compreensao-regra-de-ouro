@@ -234,21 +234,21 @@
       "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
       "commit_sha": "8f2a3ba4571d26a51ba8d2d74325c4244e26595d",
       "path": "src/ccro_cycle/relational_core.py",
-      "blob_sha": "e77c145ff10610a51048b56642ef5e98428e4e57",
+      "blob_sha": "7c4b6ad478bdf24c3dc15037ff73dab177fd1037",
       "status": "BLOB_SHA_VERIFIED"
     },
     {
       "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
       "commit_sha": "8f2a3ba4571d26a51ba8d2d74325c4244e26595d",
       "path": "tests/test_relational_core.py",
-      "blob_sha": "b83fec9db109cdd6af16dcee50c0d4815543b56d",
+      "blob_sha": "647599c78d5ec4eef02d3d24f3cd5ece57850660",
       "status": "BLOB_SHA_VERIFIED"
     },
     {
       "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
       "commit_sha": "8f2a3ba4571d26a51ba8d2d74325c4244e26595d",
       "path": "schemas/soul-dual-triad-fabric.v1.schema.json",
-      "blob_sha": "0641fc34aa55371fe3c88f5399516fa7acfc3def",
+      "blob_sha": "d8c3233ee9b5290fa1c713095c58f39bee057b11",
       "status": "BLOB_SHA_VERIFIED"
     },
     {

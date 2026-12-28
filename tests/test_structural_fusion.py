@@ -227,13 +227,32 @@ class StructuralFusionTests(unittest.TestCase):
         self.assertIn("SOURCE_COMMIT_INVALID", codes)
         self.assertIn("SOURCE_BLOB_SHA_PENDING", codes)
 
-    def test_nucleus_governance_references_resolve(self):
-        # Nucleus governance references are checked against the genealogy in a later integration pass.
+    def test_nucleus_governance_reference_must_resolve(self):
         result = validate_registry({
             "nodes": [],
-            "nuclei": [{"id": "N01", "structure": ["gateway"], "function": "host", "relation": {"peers": ["N02"]}, "fruit_refs": []}],
+            "genealogy": {
+                "foundations": [{"id": "F1"}],
+                "principles": [{"id": "P1"}],
+                "laws": [{"id": "L1"}],
+                "rules": [{"id": "R1", "foundation_ref": "F1", "principle_ref": "P1", "law_refs": ["L1"], "mechanism_refs": ["M1"]}],
+                "mechanisms": [{"id": "M1"}],
+                "links": [
+                    {"from": "F1", "to": "P1", "relation": "FOUNDATION_TO_PRINCIPLE"},
+                    {"from": "P1", "to": "L1", "relation": "PRINCIPLE_TO_LAW"},
+                    {"from": "L1", "to": "R1", "relation": "LAW_TO_RULE"},
+                    {"from": "R1", "to": "M1", "relation": "RULE_TO_MECHANISM"},
+                ],
+            },
+            "nuclei": [{
+                "id": "N01",
+                "structure": ["gateway"],
+                "function": "host",
+                "relation": {"peers": ["N02"]},
+                "governance_refs": {"foundation": "F-MISSING", "principle": "P1", "law": "L1", "rule": "R1"},
+                "fruit_refs": [],
+            }],
         })
-        self.assertIn("NUCLEUS_FRUIT_NOT_PROVEN", {item["code"] for item in result["findings"]})
+        self.assertIn("NUCLEUS_GOVERNANCE_REFERENCE_UNRESOLVED", {item["code"] for item in result["findings"]})
 
 
 if __name__ == "__main__":

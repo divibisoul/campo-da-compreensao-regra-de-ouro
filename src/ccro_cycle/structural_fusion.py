@@ -342,6 +342,28 @@ def validate_registry(registry: Mapping[str, Any]) -> dict[str, Any]:
             value = nucleus.get(aspect)
             if not value:
                 findings.append(_finding("NUCLEUS_TRIAD_INCOMPLETE", "WARNING", path + "." + aspect, "Structure, function and relation must all be described."))
+        governance = nucleus.get("governance_refs", {})
+        genealogy_for_nucleus = registry.get("genealogy", {})
+        governance_layers = {
+            "foundation": "foundations",
+            "principle": "principles",
+            "law": "laws",
+            "rule": "rules",
+        }
+        if not isinstance(governance, Mapping):
+            findings.append(_finding("NUCLEUS_GOVERNANCE_INVALID", "ERROR", path + ".governance_refs", "Governance references must be an object."))
+        else:
+            for key, layer in governance_layers.items():
+                ref = governance.get(key)
+                records = genealogy_for_nucleus.get(layer, []) if isinstance(genealogy_for_nucleus, Mapping) else []
+                allowed = {
+                    record.get("id") for record in records
+                    if isinstance(record, Mapping) and isinstance(record.get("id"), str)
+                } if isinstance(records, list) else set()
+                if not ref:
+                    findings.append(_finding("NUCLEUS_GOVERNANCE_INCOMPLETE", "WARNING", path + ".governance_refs." + key, "Nucleus governance chain reference is not supplied."))
+                elif ref not in allowed:
+                    findings.append(_finding("NUCLEUS_GOVERNANCE_REFERENCE_UNRESOLVED", "ERROR", path + ".governance_refs." + key, "Nucleus governance reference does not resolve to its canonical layer."))
         if not nucleus.get("fruit_refs"):
             findings.append(_finding("NUCLEUS_FRUIT_NOT_PROVEN", "WARNING", path + ".fruit_refs", "A declared function is not a verified fruit."))
 
@@ -441,9 +463,12 @@ def validate_registry(registry: Mapping[str, Any]) -> dict[str, Any]:
                 findings.append(_finding("SOURCE_PATH_REQUIRED", "ERROR", path + ".path", "Source path is required."))
             if not isinstance(source.get("commit_sha"), str) or not re.fullmatch(r"[a-f0-9]{40}", source.get("commit_sha", "")):
                 findings.append(_finding("SOURCE_COMMIT_INVALID", "ERROR", path + ".commit_sha", "Source commit must be a full 40-character SHA."))
-            if source.get("blob_sha") and not re.fullmatch(r"[a-f0-9]{40}", source.get("blob_sha", "")):
+            blob_sha = source.get("blob_sha")
+            if blob_sha is not None and (
+                not isinstance(blob_sha, str) or not re.fullmatch(r"[a-f0-9]{40}", blob_sha)
+            ):
                 findings.append(_finding("SOURCE_BLOB_SHA_INVALID", "ERROR", path + ".blob_sha", "Blob SHA must be a full 40-character SHA."))
-            elif not source.get("blob_sha"):
+            elif not blob_sha:
                 findings.append(_finding("SOURCE_BLOB_SHA_PENDING", "WARNING", path + ".blob_sha", "Blob hash is not yet pinned."))
 
     errors = [item for item in findings if item["severity"] == "ERROR"]

@@ -146,3 +146,23 @@ Reabrir o crosswalk se:
 - um órgão for executado individualmente com evidência e frutos observados.
 
 A atualização deve ser append-only, preservar a classificação anterior e registrar a razão da mudança.
+
+
+## 8. Validação de correções em PR #43
+
+A primeira validação da branch de correção PR #43 encontrou falhas adicionais e foi usada para reabrir o diagnóstico, não para declarar sucesso:
+
+| Run | HEAD | Resultado |
+|---|---|---|
+| #6 | `47a7c62...` | 258 testes; 41 failures e 26 errors. |
+| #11 | `a4046a6...` | 8 failures; zero errors. |
+| HEAD atual | `7c64077...` | sem execução de CI observada. |
+
+A auditoria identificou:
+- o primeiro source pin inconsistente de `relational-core` foi introduzido nesta intervenção ao atualizar o inventário sem atualizar simultaneamente o source ref dependente; o pin foi corrigido;
+- `PAIR_INTERNAL` é escopo, não profundidade; os dois valores foram alterados para `UNASSESSED`, sem inferir profundidade;
+- o validador de frutos retornava estrutura incompleta para contrato ausente e gerava `KeyError`; agora mantém o contrato de retorno com contagens `None` e findings;
+- fixtures de teste estavam defasadas em relação ao modelo canônico, contagem de fontes e estados da branch;
+- tentativa local de escada persiste como `LEDGER_AND_SNAPSHOT` quando o passo local é válido, sem promover `cycle_executed` global.
+
+As correções estão no PR #43, ainda Draft. O último HEAD não tem CI observado. Portanto, **P2 continua parcial e bloqueado para promoção** até suíte completa verde e smoke test de proveniência aprovado.

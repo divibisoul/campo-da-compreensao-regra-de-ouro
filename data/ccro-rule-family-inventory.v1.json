@@ -650,7 +650,7 @@
   ],
   "organ_inventory": {
     "source_ref": "data/manifestations.v6.json",
-    "source_sha": "9a1d1f28bfb2f82133d682c117eee9dc1919c768",
+    "source_sha": "eb5464a0b065e638b3bd07cfa95078e0fd9ef701",
     "count": 19,
     "state": "CONCEPTUAL_FUNCTIONS_RECOVERED_AND_P1_POPULATED_RUNTIME_NOT_INFERRED",
     "organs": [
@@ -929,6 +929,16 @@
       "exact_readback_verified": true,
       "recovered_at": "2026-12-27",
       "state": "DOCUMENT_UPDATED_AND_EXACT_READBACK_VERIFIED"
+    },
+    {
+      "event_id": "SOURCE-RECONCILIATION-2026-12-28-MANIFESTATIONS-V6",
+      "source_path": "data/manifestations.v6.json",
+      "previous_expected_source_blob_sha": "9a1d1f28bfb2f82133d682c117eee9dc1919c768",
+      "verified_source_blob_sha": "eb5464a0b065e638b3bd07cfa95078e0fd9ef701",
+      "verification_method": "GITHUB_GIT_BLOB_SHA1_READBACK",
+      "prior_source_event": "SOURCE-RECOVERY-2026-12-27-MANIFESTATIONS-V6",
+      "state": "POINTER_RECONCILED; ORGAN_SEMANTIC_REVIEW_AND_RUNTIME_STILL_PENDING",
+      "reason": "The PR #33 inventory pointer no longer matched the current manifestations.v6.json blob. The file exists and its current Git blob SHA-1 was read back; the prior pointer and recovery event are retained."
     }
   ],
   "semantic_audit": {

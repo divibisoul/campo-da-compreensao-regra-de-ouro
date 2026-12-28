@@ -54,8 +54,8 @@ class GlobalHorizonInventoryTests(unittest.TestCase):
         self.assertTrue(all(item["cycle_executed"] is False for item in scoped))
         self.assertTrue(all(item["canonicality"] == "BLOCKED_SOURCE" for item in scoped))
         organs = [item for item in scoped if item["component_role"] == "organ"]
-        self.assertTrue(all(item["semantic_review_state"] == "RECEIVED_NOT_SEMANTICALLY_REVIEWED" for item in organs))
-        self.assertTrue(all(item["five_layers_state"] == "CONTENT_PENDING_FOR_ALL_19" for item in organs))
+        self.assertTrue(all(item["semantic_review_state"] == "ALL_19_RECEIVED_NOT_SEMANTICALLY_REVIEWED_CYCLE_NOT_EXECUTED" for item in organs))
+        self.assertTrue(all(item["five_layers_state"] == "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING_FOR_ALL_19" for item in organs))
         self.assertTrue(all(item["source_provenance_state"] == "MISSING" for item in organs))
 
     def test_ctc_14_and_original_t01_t14_are_separate_namespaces(self):

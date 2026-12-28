@@ -38,16 +38,16 @@ class EngineV2Tests(unittest.TestCase):
             self.runtime,DATA/"rg109-demo.received.json",self.evidence)
         self.assertEqual(result["status"],"TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE")
         self.assertEqual(result["relational_core_preflight"]["status"], "PASS")
-        self.assertEqual(result["relational_core_preflight"]["source_ref_count"], 16)
+        self.assertEqual(result["relational_core_preflight"]["source_ref_count"], 27)
         self.assertFalse(result["cycle_executed"])
         self.assertFalse(result["terminal_blocked"])
-        self.assertEqual(result["finding_count"],20)
-        self.assertEqual(result["organ_inventory_audit"]["source_provenance_state"],"MISSING")
+        self.assertEqual(result["finding_count"],19)
+        self.assertEqual(result["organ_inventory_audit"]["source_provenance_state"],"VERIFIED")
         reapp=json.loads((self.runtime/"reapplications"/(result["global_reapplication_id"]+".json")).read_text(encoding="utf-8"))
-        self.assertEqual(reapp["target_count"],404)
+        self.assertEqual(reapp["target_count"],403)
         targets={x["target_id"] for x in reapp["targets"]}
         self.assertTrue(set(result["alternative_rules_created"]).issubset(targets))
-        self.assertEqual(len(list((self.runtime/"recovery_rules").glob("*.json"))),20)
+        self.assertEqual(len(list((self.runtime/"recovery_rules").glob("*.json"))),19)
     def test_missing_original_rule_uses_contextual_alternative_without_claiming_source_recovery(self):
         result=cycle("RG-31",DATA/"tocha.v1.json",DATA/"rules.index.v1.json",
             DATA/"engine-config.v1.json",DATA/"manifestations.v1.json",
@@ -85,6 +85,15 @@ class EngineV2Tests(unittest.TestCase):
         self.assertTrue({f"RG-{i}" for i in range(139,148)}.issubset(ids))
         self.assertEqual(len(targets),384)
         self.assertTrue({f"RO-ORG-{i:02d}" for i in range(1,20)}.issubset(ids))
+        organs=[x for x in targets if x.get("target_type")=="ccro_organ"]
+        self.assertEqual(len(organs),19)
+        self.assertEqual({x["semantic_review_state"] for x in organs},
+            {"ALL_19_FUNCTIONALLY_RECOVERED_AND_EXPLAINED; CYCLE_NOT_EXECUTED"})
+        self.assertEqual({x["five_layers_state"] for x in organs},
+            {"P1_CONCEPTUALLY_POPULATED_FOR_ALL_19_RUNTIME_VERIFICATION_PENDING"})
+        self.assertEqual({x["source_provenance_state"] for x in organs},{"VERIFIED"})
+        self.assertEqual({x["canonicality"] for x in organs},{"BLOCKED_SOURCE"})
+        self.assertTrue(all(x["cycle_executed"] is False for x in organs))
         self.assertTrue({f"T{i:02d}" for i in range(1,15)}.issubset(ids))
         self.assertTrue({f"CLASS-SLOT-{i:02d}" for i in range(1,7)}.issubset(ids))
         organs=[x for x in targets if x.get("structure_id")=="CC-1-30-1"]

@@ -1,4 +1,6 @@
+import json
 import unittest
+from pathlib import Path
 
 from ccro_cycle.horizon import RECIPROCAL_OPERATIONS
 from ccro_cycle.relational_core import (
@@ -48,90 +50,8 @@ def valid_domain_registry():
 
 
 def valid_model():
-    return {
-        "schema_version": "1.3.0",
-        "domain_registry": valid_domain_registry(),
-        "epistemic_scope": "INTERNAL_CCRO_MODEL",
-        "source_refs": [
-            {"path": "data/manifestations.v1.json", "git_blob_sha1": "c42ff182a95fb273ee20a4816210055be801c2f2", "role": "manifestation identities"},
-            {"path": "data/shiva-shakti-trimurti-tridevi.v1.json", "git_blob_sha1": "b28edab1466e36507d98b0e01a52ccbd6d1e8b54", "role": "dual-nucleus identity crosswalk"},
-            {"path": "docs/CCRO-RELACAO-POLARIDADE-RESSONANCIA-SINGULARIDADE-FRUTOS-2026-12-26.md", "git_blob_sha1": "a193b98440f1bc497bc73f9ed8d82dc55e95faa8", "role": "internal relational interpretation"},
-        ],
-        "simultaneous": True,
-        "nuclei": [
-            {"id": "BRAHMA_SARASWATI", "members": ["BRAHMA", "SARASWATI"],
-             "function": "foundation and intelligibility",
-             "operational_mechanisms": ["identity registry", "semantic specification"],
-             "outputs": ["intelligible_identity"]},
-            {"id": "VISHNU_LAKSHMI", "members": ["VISHNU", "LAKSHMI"],
-             "function": "continuity and sustenance",
-             "operational_mechanisms": ["durable persistence", "integrity checks"],
-             "outputs": ["continuity_capacity"]},
-            {"id": "SHIVA_SHAKTI", "members": ["SHIVA", "SHAKTI"],
-             "function": "transformation and manifestation",
-             "operational_mechanisms": ["policy evaluation", "versioned change"],
-             "outputs": ["manifested_change"]},
-        ],
-        "faith_relations": [{
-            "faith_ref": "FAITH-RO-001",
-            "relation_ref": "R-FAITH",
-            "subject_ref": "FAITH_BEARING_AGENT",
-            "object_ref": "OBJECT_OF_FAITH_OR_UNSEEN",
-            "orientation": "FAITH_AS_REGRA_DE_OURO",
-            "scope": "RELATION_WITH_UNSEEN_OR_NOT_YET_UNDERSTOOD",
-            "epistemic_boundary": "Faith can orient trust, action and investigation toward what is not yet understood or seen without becoming automatic empirical proof or blind obedience.",
-            "status": "DECLARED",
-            "epistemic_status": "USER_MODEL_PREMISE",
-            "fruit_refs": ["FRUIT-FAITH-001"]
-        }],
-        "relational_actors": [
-            {"id": "CC", "kind": "CAPABILITY"},
-            {"id": "RO", "kind": "CAPABILITY"},
-        ],
-        "center_fields": [{
-            "id": "CC_RO_GOVERNANCE",
-            "purpose": "CC_RO_GOVERNANCE",
-            "participants": ["CC", "RO"],
-            "relation_ref": "R-CCRO",
-            "simultaneous": True,
-            "recursive_modes": [
-                {"id": "CCxCC", "source": "CC", "target": "CC", "relation_ref": "R-CCxCC", "fruit_ref": "F-CCxCC", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE", "status": "NOT_RUN"},
-                {"id": "ROxRO", "source": "RO", "target": "RO", "relation_ref": "R-ROxRO", "fruit_ref": "F-ROxRO", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE", "status": "NOT_RUN"},
-                {"id": "CCxRO", "source": "CC", "target": "RO", "relation_ref": "R-CCxRO", "fruit_ref": "F-CCxRO", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE", "status": "NOT_RUN"},
-                {"id": "ROxCC", "source": "RO", "target": "CC", "relation_ref": "R-ROxCC", "fruit_ref": "F-ROxCC", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE", "status": "NOT_RUN"},
-            ],
-        }],
-        "relations": [
-            {"id": "R-BS", "scope": "PAIR_INTERNAL", "participants": ["BRAHMA", "SARASWATI"],
-             "conditions": ["identity and expression are linked"], "fruit_ref": "F-BS", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE"},
-            {"id": "R-VL", "scope": "PAIR_INTERNAL", "participants": ["VISHNU", "LAKSHMI"],
-             "conditions": ["continuity and sustenance are linked"], "fruit_ref": "F-VL", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE"},
-            {"id": "R-SS", "scope": "PAIR_INTERNAL", "participants": ["SHIVA", "SHAKTI"],
-             "conditions": ["transformation and manifestation are linked"], "fruit_ref": "F-SS", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE"},
-            {"id": "R-BSVL", "scope": "CROSS_NUCLEUS", "participants": ["BRAHMA", "LAKSHMI"],
-             "conditions": ["constitution requires sustaining conditions"], "fruit_ref": "F-BSVL", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE"},
-            {"id": "R-VLSS", "scope": "CROSS_NUCLEUS", "participants": ["VISHNU", "SHAKTI"],
-             "conditions": ["continuity must permit transformation"], "fruit_ref": "F-VLSS", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE"},
-            {"id": "R-SSBS", "scope": "CROSS_NUCLEUS", "participants": ["SHIVA", "SARASWATI"],
-             "conditions": ["manifestation must be intelligible and traceable"], "fruit_ref": "F-SSBS", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE"},
-            {"id": "R-CCRO", "scope": "CENTER_FIELD", "participants": ["CC", "RO"], "center_ref": "CC_RO_GOVERNANCE",
-             "conditions": ["CC and RO remain distinct and operationally inseparable"], "fruit_ref": "F-CCRO", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE"},
-            {"id": "R-CCxCC", "scope": "SELF_REFLEXIVE", "participants": ["CC"], "center_ref": "CC_RO_GOVERNANCE", "mode_ref": "CCxCC",
-             "conditions": ["CC audits its own definitions, sources and inferences"], "fruit_ref": "F-CCxCC", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE"},
-            {"id": "R-ROxRO", "scope": "SELF_REFLEXIVE", "participants": ["RO"], "center_ref": "CC_RO_GOVERNANCE", "mode_ref": "ROxRO",
-             "conditions": ["RO audits its own reception, metabolization and correction"], "fruit_ref": "F-ROxRO", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE"},
-            {"id": "R-CCxRO", "scope": "CENTER_FIELD", "participants": ["CC", "RO"], "center_ref": "CC_RO_GOVERNANCE", "mode_ref": "CCxRO",
-             "conditions": ["CC examines what RO metabolizes"], "fruit_ref": "F-CCxRO", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE"},
-            {"id": "R-ROxCC", "scope": "CENTER_FIELD", "participants": ["RO", "CC"], "center_ref": "CC_RO_GOVERNANCE", "mode_ref": "ROxCC",
-             "conditions": ["RO metabolizes findings from CC and returns learning"], "fruit_ref": "F-ROxCC", "fruit_status": "NOT_OBSERVED", "fruit_classification": "INDETERMINATE"},
-            {"id": "R-FAITH", "scope": "FAITH_RELATION",
-             "participants": ["FAITH_BEARING_AGENT", "OBJECT_OF_FAITH_OR_UNSEEN"],
-             "faith_ref": "FAITH-RO-001",
-             "conditions": ["Faith orients trust and investigation toward the unseen without becoming automatic empirical proof."],
-             "fruit_ref": "FRUIT-FAITH-001", "fruit_status": "NOT_OBSERVED",
-             "fruit_classification": "INDETERMINATE", "epistemic_status": "USER_MODEL_PREMISE"},
-        ],
-    }
+    model_path = Path(__file__).resolve().parents[1] / "data" / "relational-core.v1.json"
+    return json.loads(model_path.read_text(encoding="utf-8"))
 
 
 def valid_rule():
@@ -155,11 +75,11 @@ def valid_rule():
         "principle_ref": "P-ACCUMULATIVE-001",
         "law_ref": "LAW-SYSTEMIC-001",
         "situated_rule": "Require source_id for change requests.",
-        "situated_rule_ref": "RULE-NONDESTRUCTIVE-001",
-        "relation_refs": ["R-BS"],
+        "situated_rule_ref": "RULE-NONDESTRUCTIVE-CHANGE-001",
+        "relation_refs": ["REL-BS-001"],
         "relation_depth": "LOCAL",
         "mechanism_refs": ["MECH-CHANGE-001"],
-        "fruit_ref": "FRUIT-CHANGE-DECISION",
+        "fruit_ref": "FRUIT-REF-BS-001",
         "fruit_status": "NOT_OBSERVED",
         "fruit_classification": "INDETERMINATE",
         "effect": "ALLOW",
@@ -192,7 +112,7 @@ class RelationalCoreTests(unittest.TestCase):
 
     def test_rejects_missing_cross_nucleus_relation(self):
         model = valid_model()
-        model["relations"] = [r for r in model["relations"] if r["id"] != "R-SSBS"]
+        model["relations"] = [r for r in model["relations"] if r["id"] != "REL-SS-BS-001"]
         result = validate_core_model(model)
         self.assertFalse(result["valid"])
         self.assertIn("CROSS_NUCLEUS_RELATION_MISSING",
@@ -304,7 +224,7 @@ class RelationalCoreTests(unittest.TestCase):
 
     def test_self_reflexive_relation_requires_one_actor(self):
         model = valid_model()
-        relation = next(item for item in model["relations"] if item["id"] == "R-CCxCC")
+        relation = next(item for item in model["relations"] if item["id"] == "REL-CCxCC-001")
         relation["participants"] = ["CC", "RO"]
         result = validate_core_model(model)
         self.assertIn("SELF_REFLEXIVE_PARTICIPANT_INVALID",

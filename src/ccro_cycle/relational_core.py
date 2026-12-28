@@ -542,7 +542,7 @@ def validate_domain_registry(registry: dict[str, Any], model: dict[str, Any] | N
                 faith_values = []
             faith_ids = {
                 item.get("faith_ref") for item in faith_values
-                if isinstance(item, dict)
+                if isinstance(item, dict) and isinstance(item.get("faith_ref"), str)
             }
             if not isinstance(faith_ref, str) or faith_ref not in faith_ids:
                 findings.append(_finding("SITUATED_RULE_FAITH_REF_UNRESOLVED", f"{path}.faith_relation_ref", "Faith rule must resolve to a declared faith relation."))
@@ -644,9 +644,17 @@ def _validate_relational_fruit_model(contract: Any, relation_by_id: dict[str, di
     findings: list[dict[str, str]] = []
     path = "generation_contract.relational_fruit_model"
     if not isinstance(contract, dict):
-        return {"valid": False, "relation_count": 0, "findings": [
-            _finding("RELATIONAL_FRUIT_MODEL_REQUIRED", path, "The 360-degree relational-fruit model must be explicit.")
-        ]}
+        return {
+            "valid": False,
+            "relation_count": None,
+            "identity_self_relation_count": None,
+            "internal_nucleus_count": None,
+            "cross_nucleus_pair_count": None,
+            "dimensional_count": None,
+            "findings": [
+                _finding("RELATIONAL_FRUIT_MODEL_REQUIRED", path, "The 360-degree relational-fruit model must be explicit.")
+            ],
+        }
 
     if contract.get("schema_version") != "1.0.0":
         findings.append(_finding("RELATIONAL_FRUIT_SCHEMA_UNSUPPORTED", f"{path}.schema_version",

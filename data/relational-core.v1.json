@@ -24,7 +24,7 @@
     },
     {
       "path": "src/ccro_cycle/engine_v2.py",
-      "git_blob_sha1": "3ae22c19499a1dd731b46175156dca635e47b0e6",
+      "git_blob_sha1": "f2200975b68c1637e256c734e03126eac370707c",
       "role": "Existing global cycle owner and CLI; self-audit source."
     },
     {
@@ -34,7 +34,7 @@
     },
     {
       "path": "src/ccro_cycle/relational_core.py",
-      "git_blob_sha1": "251cc20f81237520398fac3448baaaf75e0b0198",
+      "git_blob_sha1": "73e2e3895233419f409378ddbf9e61328fb65856",
       "role": "360-degree relation, many-to-many fruit links, self-relations and malformed-input fail-closed validator"
     },
     {
@@ -44,12 +44,12 @@
     },
     {
       "path": "tests/test_engine_v2.py",
-      "git_blob_sha1": "2eea3cc2d2519cb1189f3282f0e161d2ed120e62",
+      "git_blob_sha1": "9f5385c84ecce135cf0c4faa5500f6ce97ac6e03",
       "role": "Engine preflight and no-side-effect tests."
     },
     {
       "path": "tests/test_relational_core.py",
-      "git_blob_sha1": "1058cb0117837ec65035f83557208d01e28c1860",
+      "git_blob_sha1": "2276743cc421319cd55b79f21d25075177bd564e",
       "role": "Dual-triune and faith relation validator tests."
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "path": "tests/test_horizon_semantic_cycles.py",
-      "git_blob_sha1": "b191c586241311c6690542710c7288fb521e078a",
+      "git_blob_sha1": "78b3fdb7e195b3a6d18cb466dcfcf1954fd62247",
       "role": "Recursive self-application and semantic cycle tests."
     },
     {
@@ -74,12 +74,12 @@
     },
     {
       "path": "tests/test_global_horizon_inventory.py",
-      "git_blob_sha1": "3483440d21a39d09b9fee4ea93aaede66c9542c1",
+      "git_blob_sha1": "7ed64089ff3096c24bb911b7bb0e0ac6c78febe0",
       "role": "Self-audit test suite."
     },
     {
       "path": "data/ccro-rule-family-inventory.v1.json",
-      "git_blob_sha1": "b6cadc7828bac302f7da9c14fdfa0d22825fb9aa",
+      "git_blob_sha1": "d9781d96b0de27ac57ad1c31db9fb21902d91bf3",
       "role": "inventory updated with validator self-audit and 55 regression methods"
     },
     {
@@ -1205,7 +1205,7 @@
           "LAW-DEPTH-001",
           "LAW-RELATIONAL-001"
         ],
-        "relation_depth": "PAIR_INTERNAL",
+        "relation_depth": "UNASSESSED",
         "mechanism_refs": [
           "MECH-FRUIT-001",
           "MECH-CCRO-RECURSIVE-001"
@@ -1310,7 +1310,7 @@
           "LAW-DEPTH-001",
           "LAW-RELATIONAL-001"
         ],
-        "relation_depth": "PAIR_INTERNAL",
+        "relation_depth": "UNASSESSED",
         "mechanism_refs": [
           "MECH-FRUIT-001",
           "MECH-RELATION-TOPOLOGY-001"

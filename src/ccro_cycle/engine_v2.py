@@ -309,8 +309,8 @@ def build_global_reapplication_targets(
             source_provenance_state=organ_audit["source_provenance_state"],
             inventory_record_id=organ_audit["record_id"],inventory_status=organ_audit["inventory_status"],
             canonicality="BLOCKED_SOURCE",
-            semantic_review_state="RECEIVED_NOT_SEMANTICALLY_REVIEWED",
-            five_layers_state="CONTENT_PENDING_FOR_ALL_19",cycle_executed=False)
+            semantic_review_state=organ_audit["semantic_review_state"],
+            five_layers_state=organ_audit["five_layers_state"],cycle_executed=False)
     for i in range(1,15):
         add(f"T{i:02d}","original_dimension_slot",f"T{i:02d} — definição canônica original não recuperada",
             namespace="T01-T14",canonicality="BLOCKED_SOURCE",cycle_executed=False)

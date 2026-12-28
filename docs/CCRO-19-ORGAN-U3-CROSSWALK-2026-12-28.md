@@ -166,3 +166,14 @@ A auditoria identificou:
 - tentativa local de escada persiste como `LEDGER_AND_SNAPSHOT` quando o passo local é válido, sem promover `cycle_executed` global.
 
 As correções estão no PR #43, ainda Draft. O último HEAD não tem CI observado. Portanto, **P2 continua parcial e bloqueado para promoção** até suíte completa verde e smoke test de proveniência aprovado.
+
+
+### 8.1. Read-back estático da branch de correção
+
+No PR #43, HEAD `8de3fa27...`:
+- 27/27 source refs do modelo relacional coincidem com os Git blob SHA-1 atuais;
+- o SHA do inventário coincide com o blob do manifesto v6;
+- os dois valores de `relation_depth` sem avaliação foram preservados como `UNASSESSED`;
+- o inventário mantém 19 órgãos, `cycle_executed_count=0` e `canonicality=BLOCKED_SOURCE`.
+
+A suíte executada no HEAD anterior `a4046a6...` ainda apresentou 8 failures. As correções correspondentes foram aplicadas depois dessa execução. Não há CI observado para o HEAD atual `539bca31...`; por isso, o resultado estático não autoriza promover P2 a PASS.

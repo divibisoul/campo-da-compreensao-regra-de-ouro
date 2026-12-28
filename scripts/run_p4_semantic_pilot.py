@@ -64,12 +64,12 @@ def _evidence_ref(root: Path, relative_path: str, universe: str) -> dict[str, st
 
 
 def _write_json(path: Path, value: dict[str, Any]) -> None:
-    path.write_text(json.dumps(value, ensure_ascii=False, indent=2, sort_keys=True) + "\\n", encoding="utf-8")
+    path.write_text(json.dumps(value, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8")
 
 
 def _append_ledger_line(path: Path, event: dict[str, Any]) -> None:
     with path.open("a", encoding="utf-8") as stream:
-        stream.write(json.dumps(event, ensure_ascii=False, sort_keys=True) + "\\n")
+        stream.write(json.dumps(event, ensure_ascii=False, sort_keys=True) + "\n")
 
 
 def _transition(

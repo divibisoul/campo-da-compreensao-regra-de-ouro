@@ -1012,7 +1012,30 @@
       "triad_includes_all_six_identities": true,
       "runtime_implemented": 0,
       "cycles_executed": 0,
-      "runtime_validated": 0
+      "runtime_validated": 0,
+      "nested_cycle": {
+        "outer_phases": [
+          "BEGINNING",
+          "MIDDLE",
+          "TRANSMUTATION"
+        ],
+        "each_phase_contains_same_inner_cycle": true,
+        "relational_forms": [
+          "SELF_REFLEXIVE",
+          "DUAL",
+          "TRIADIC"
+        ],
+        "relational_forms_are_copresent": true
+      },
+      "symbolic_multiplicity": {
+        "one_integrated_field": 1,
+        "poles_per_nucleus": 2,
+        "dual_nuclei": 3,
+        "identities": 6,
+        "relational_views": 18,
+        "eighteen_view_mapping_status": "PENDING_EXPLICIT_DECOMPOSITION",
+        "arithmetic_equivalence": false
+      }
     }
   }
 }

@@ -5609,7 +5609,23 @@
       "derived_rule_candidates": 3,
       "derived_rule_status": "PROPOSED_NOT_CANONIZED",
       "provenance": "docs/CCRO-360-TRIADIC-RELATIONAL-FRUITS-2026-12-27.md",
-      "no_runtime_or_cycle_claim": true
+      "no_runtime_or_cycle_claim": true,
+      "nested_cycle": "BEGINNING_MIDDLE_TRANSMUTATION_EACH_CONTAINS_THE_SAME_COMPLETE_CYCLE",
+      "relational_forms": [
+        "SELF_REFLEXIVE",
+        "DUAL",
+        "TRIADIC"
+      ],
+      "relational_forms_are_copresent": true,
+      "symbolic_multiplicity": {
+        "one_integrated_field": 1,
+        "poles_per_nucleus": 2,
+        "dual_nuclei": 3,
+        "identities": 6,
+        "relational_views": 18,
+        "eighteen_view_mapping_status": "PENDING_EXPLICIT_DECOMPOSITION",
+        "arithmetic_equivalence": false
+      }
     }
   },
   "organ_functional_reconstruction_summary": {
@@ -5629,6 +5645,9 @@
     "cross_nucleus_relations": 3,
     "tri_nucleus_relations": 1,
     "dimensional_coverage": 3,
-    "derived_rule_candidates": 3
+    "derived_rule_candidates": 3,
+    "nested_cycle_phases": 3,
+    "symbolic_relational_views": 18,
+    "symbolic_18_mapping": "PENDING_EXPLICIT_DECOMPOSITION"
   }
 }

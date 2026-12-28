@@ -344,5 +344,22 @@ class GenerativeGenealogyTests(unittest.TestCase):
         self.assertFalse(symbolic["arithmetic_equivalence"])
 
 
+    def test_nested_cycle_validator_rejects_a_phase_without_its_own_full_cycle(self):
+        broken = deepcopy(self.model)
+        nested = broken["domain_registry"]["generation_contract"]["relational_fruit_model"]["nested_cycle_contract"]
+        nested["outer_phases"][1]["inner_cycle"] = ["BEGINNING", "MIDDLE"]
+        result = validate_core_model(broken)
+        self.assertFalse(result["valid"])
+        self.assertIn("NESTED_CYCLE_PHASE_INVALID", {item["code"] for item in result["findings"]})
+
+    def test_eighteen_symbolic_views_cannot_be_claimed_as_decomposed_without_mapping(self):
+        broken = deepcopy(self.model)
+        symbolic = broken["domain_registry"]["generation_contract"]["relational_fruit_model"]["symbolic_multiplicity"]
+        symbolic["eighteen_view_mapping_status"] = "FULLY_MAPPED"
+        result = validate_core_model(broken)
+        self.assertFalse(result["valid"])
+        self.assertIn("SYMBOLIC_MULTIPLICITY_CONTRACT_INVALID", {item["code"] for item in result["findings"]})
+
+
 if __name__ == "__main__":
     unittest.main()

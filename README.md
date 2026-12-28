@@ -48,7 +48,7 @@ No modelo CC–RO, observador, observado, agente, ferramentas, projeto e resulta
 - PR #40 preserva a genealogia recursiva e mantém CORE-01..CORE-13 bloqueados por ausência de fonte canônica.
 - PR #41 adiciona contratos candidatos de afinidade e fusão dual-triuna, sem transferir propriedade nativa dos núcleos.
 - HEAD atual lido da PR #41: `36de965f21bb456694e911634891f1c3f08c2a12`; workflow run #55 (`52370107561`) com SUCCESS, 279 testes e validação dos dois schemas.
-- PR #41 permanece Draft e empilhada sobre PR #40; isso não demonstra merge ou deploy.
+- PR #41 permanece Draft e empilhada sobre PR #40; isso não demonstra merge ou deploy.\n- PR #47 contém a autoaplicação da RO ao CC, sete mecanismos e CI próprio; run #4 (`52409938569`) SUCCESS, 10 testes e schema/registro válidos. PR #47 permanece Draft, empilhada sobre #41.
 - A validação acima não demonstra integração federada E2E, execução semântica global, persistência distribuída nem frutos observados.
 - A proteção da main permanece NÃO MENSURÁVEL pela conexão consultada (HTTP 403); não inferir protegida ou desprotegida.
 

@@ -263,7 +263,8 @@
               "observed_in_branch",
               "ci_status",
               "artifact_refs",
-              "specific_controls"
+              "specific_controls",
+              "ci_evidence"
             ],
             "properties": {
               "status": {
@@ -291,6 +292,49 @@
               },
               "specific_controls": {
                 "type": "object"
+              },
+              "ci_evidence": {
+                "type": "object",
+                "required": [
+                  "run_id",
+                  "run_number",
+                  "result",
+                  "head_sha",
+                  "url",
+                  "recovery_tests_passed",
+                  "schema_validation",
+                  "register_validation"
+                ],
+                "properties": {
+                  "run_id": {
+                    "type": "string"
+                  },
+                  "run_number": {
+                    "type": "integer"
+                  },
+                  "result": {
+                    "const": "SUCCESS"
+                  },
+                  "head_sha": {
+                    "type": "string",
+                    "pattern": "^[a-f0-9]{40}$"
+                  },
+                  "url": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "recovery_tests_passed": {
+                    "type": "integer",
+                    "minimum": 10
+                  },
+                  "schema_validation": {
+                    "const": true
+                  },
+                  "register_validation": {
+                    "const": true
+                  }
+                },
+                "additionalProperties": false
               }
             },
             "additionalProperties": false

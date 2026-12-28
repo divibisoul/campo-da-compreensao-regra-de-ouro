@@ -177,3 +177,17 @@ No PR #43, HEAD `8de3fa27...`:
 - o inventário mantém 19 órgãos, `cycle_executed_count=0` e `canonicality=BLOCKED_SOURCE`.
 
 A suíte executada no HEAD anterior `a4046a6...` ainda apresentou 8 failures. As correções correspondentes foram aplicadas depois dessa execução. Não há CI observado para o HEAD atual `539bca31...`; por isso, o resultado estático não autoriza promover P2 a PASS.
+
+
+### 8.2. Nova rodada de CI e autocorreção
+
+O run #24 no commit `539bca31...` executou 258 testes e terminou com **2 errors, zero failures**:
+- um valor de `faith_ref` malformado era inserido em um set antes da validação de tipo, causando `TypeError: unhashable type: 'dict'`;
+- um teste ainda procurava o ID legado `R-CCxCC`, enquanto o modelo canônico usa `REL-CCxCC-001`.
+
+Tratamento aplicado no HEAD `3e23e969...`:
+- o conjunto de faith refs agora inclui apenas valores string; a entrada malformada continua produzindo finding, sem exceção;
+- o teste usa o ID canônico;
+- os source pins do código e do teste foram atualizados no modelo relacional.
+
+O run #30 foi solicitado para o HEAD `3e23e969...` e está pendente. Até seu resultado, P2 permanece `PARTIAL`.

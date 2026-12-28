@@ -372,22 +372,9 @@ def route_for_finding(item_id: str, finding: dict[str, Any]) -> dict[str, Any]:
             "canonical_source_recovered":False,"cycle_executed":False,
             "status":"ROTA_ALTERNATIVA_ATIVA","created_at":now()}
 
-def validate_cycle_artifacts(cycle_input: dict[str, Any], config: dict[str, Any], targets: list[dict[str, Any]], evidence_dir: Path) -> list[dict[str, Any]]:
-    findings=[]
-    auth=cycle_input.get("authorization",{})
-    if not auth.get("consented") or not auth.get("scope_authorized"):
-        findings.append({"code":"CONSENT_REQUIRED","detail":"Consentimento e escopo autorizado não registrados."})
-    else:
-        ok,reason=verify_evidence_refs(auth.get("evidence_refs"),evidence_dir)
-        if not ok:
-            findings.append({"code":"CONSENT_EVIDENCE_UNVERIFIED","detail":reason})
-    source_refs=cycle_input.get("source_evidence_refs")
-    if not source_refs:
-        findings.append({"code":"SOURCE_EVIDENCE_MISSING","detail":"Nenhuma referência de evidência de origem."})
-    else:
-        ok,reason=verify_evidence_refs(source_refs,evidence_dir)
-        if not ok:
-            findings.append({"code":"SOURCE_EVIDENCE_UNVERIFIED","detail":reason})
+def validate_gate_contract(cycle_input: dict[str, Any], config: dict[str, Any]) -> list[dict[str, Any]]:
+    """Validate only the three user-defined gate identities, criteria and order."""
+    findings: list[dict[str, Any]] = []
     gate_criteria = config.get("gate_criteria")
     if not isinstance(gate_criteria,list) or len(gate_criteria)!=3:
         findings.append({"code":"GATE_CRITERIA_MISSING","detail":"Os três critérios U1 dos portões precisam estar carregados."})
@@ -446,6 +433,27 @@ def validate_cycle_artifacts(cycle_input: dict[str, Any], config: dict[str, Any]
                 "expected_gate_ids":list(EXPECTED_GATE_SEQUENCE),
                 "actual_gate_ids":result_gate_ids,
             })
+    
+    return findings
+
+
+def validate_cycle_artifacts(cycle_input: dict[str, Any], config: dict[str, Any], targets: list[dict[str, Any]], evidence_dir: Path) -> list[dict[str, Any]]:
+    findings=[]
+    auth=cycle_input.get("authorization",{})
+    if not auth.get("consented") or not auth.get("scope_authorized"):
+        findings.append({"code":"CONSENT_REQUIRED","detail":"Consentimento e escopo autorizado não registrados."})
+    else:
+        ok,reason=verify_evidence_refs(auth.get("evidence_refs"),evidence_dir)
+        if not ok:
+            findings.append({"code":"CONSENT_EVIDENCE_UNVERIFIED","detail":reason})
+    source_refs=cycle_input.get("source_evidence_refs")
+    if not source_refs:
+        findings.append({"code":"SOURCE_EVIDENCE_MISSING","detail":"Nenhuma referência de evidência de origem."})
+    else:
+        ok,reason=verify_evidence_refs(source_refs,evidence_dir)
+        if not ok:
+            findings.append({"code":"SOURCE_EVIDENCE_UNVERIFIED","detail":reason})
+    findings.extend(validate_gate_contract(cycle_input, config))
     if not isinstance(config.get("sdtan_phases"),list) or len(config["sdtan_phases"])!=9:
         findings.append({"code":"SDTAN_DEFINITIONS_MISSING","detail":"Definições canônicas das nove fases SDTAN não recuperadas."})
     if not isinstance(config.get("audit_dimensions"),list) or len(config["audit_dimensions"])!=14:

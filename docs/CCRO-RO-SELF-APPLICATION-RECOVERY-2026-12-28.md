@@ -4,7 +4,7 @@
 **Identidade:** CCRO-RO-SELF-APPLICATION-RECOVERY-2026-12-28  
 **Branch de trabalho:** `feat/ccro-ro-self-application-recovery-20261228`  
 **Base imutável deste registro:** PR #41 HEAD `36de965f21bb456694e911634891f1c3f08c2a12`  
-**Estado:** mecanismos de recuperação materializados nesta branch; CI run #4 (`52409938569`) SUCCESS no HEAD `bdd1482bfdd535fe918e2b2e5cf46004f7e2ab50`; 10 testes específicos e validação Draft 2020-12 aprovados.  
+**Estado:** mecanismos de recuperação materializados nesta branch; CI run #4 (`52409938569`) e run #5 (`52409991655`) SUCCESS no HEAD `bdd1482bfdd535fe918e2b2e5cf46004f7e2ab50`; 10 testes específicos e validação Draft 2020-12 aprovados.  
 **Natureza:** complemento aditivo dos protocolos e documentos preexistentes. Não cria motor, memória, ledger ou fonte de verdade paralela.
 
 ## 1. Correção da posição do observador
@@ -147,8 +147,9 @@ A camada valida o próprio registro. Isso não é substituto de runtime distribu
 |---|---|
 | Formulação da autoaplicação | DOCUMENTADA nesta branch |
 | Registro dos sete mecanismos | COMMITTED_IN_RECOVERY_BRANCH após commit e read-back |
-| Validação de schema | PENDENTE até CI |
-| Testes do validador | PENDENTE até CI |
+| Validação de schema | SUCCESS — run #4 (`52409938569`) |
+| Testes do validador | 10/10 SUCCESS — run #4 (`52409938569`) |
+| Read-back do registro | SUCCESS — 7 mecanismos, 0 findings |
 | PR de recuperação | Draft/stacked, após abertura e leitura de volta |
 | Alteração na main | NÃO REALIZADA |
 | Proteção da main | NÃO MENSURÁVEL pela conexão consultada |

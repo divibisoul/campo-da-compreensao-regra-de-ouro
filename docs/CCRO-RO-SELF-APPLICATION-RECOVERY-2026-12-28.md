@@ -4,7 +4,7 @@
 **Identidade:** CCRO-RO-SELF-APPLICATION-RECOVERY-2026-12-28  
 **Branch de trabalho:** `feat/ccro-ro-self-application-recovery-20261228`  
 **Base imutável deste registro:** PR #41 HEAD `36de965f21bb456694e911634891f1c3f08c2a12`  
-**Estado inicial:** mecanismos de recuperação materializados nesta branch; CI desta camada pendente até execução própria.  
+**Estado:** mecanismos de recuperação materializados nesta branch; CI run #4 (`52409938569`) SUCCESS no HEAD `bdd1482bfdd535fe918e2b2e5cf46004f7e2ab50`; 10 testes específicos e validação Draft 2020-12 aprovados.  
 **Natureza:** complemento aditivo dos protocolos e documentos preexistentes. Não cria motor, memória, ledger ou fonte de verdade paralela.
 
 ## 1. Correção da posição do observador
@@ -136,7 +136,7 @@ A regra é recursiva e triúna: CREATE, PRESERVE e TRANSFORM coexistem. Toda sol
 - `schemas/ccro-self-application-recovery.v1.schema.json`: contrato JSON Schema Draft 2020-12.
 - `src/ccro_cycle/self_application_recovery.py`: validador de invariantes e de estados não promovíveis.
 - `tests/test_self_application_recovery.py`: testes de completude, dupla prevenção, preservação de conflito, slots CORE, limites E2E e estado não mensurável.
-- `.github/workflows/ccro-self-application-recovery.yml`: gate de CI próprio para esta camada.
+- `.github/workflows/ccro-self-application-recovery.yml`: gate de CI próprio para esta camada. Run #4 concluiu com sucesso; o registro agora conserva o SHA e o URL dessa evidência.
 - `README.md` e `README_PROJECT.md`: índices atualizados nesta branch.
 
 A camada valida o próprio registro. Isso não é substituto de runtime distribuído. É um mecanismo executável no escopo documental/CI, com limites explícitos.

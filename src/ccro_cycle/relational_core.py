@@ -655,6 +655,7 @@ def _validate_relational_fruit_model(contract: Any, relation_by_id: dict[str, di
         or emergence.get("primary_possibility_nucleus_ref") != "BRAHMA_SARASWATI"
         or emergence.get("all_three_nuclei_participate") is not True
         or not isinstance(emergence.get("necessary_conditions"), list)
+        or not all(isinstance(value, str) for value in emergence.get("necessary_conditions", []))
         or not required_conditions.issubset(set(emergence.get("necessary_conditions", [])))
     ):
         findings.append(_finding("RELATION_EMERGENCE_CONTRACT_INCOMPLETE", path + ".relation_emergence",
@@ -682,9 +683,9 @@ def _validate_relational_fruit_model(contract: Any, relation_by_id: dict[str, di
             findings.append(_finding("INTERNAL_NUCLEUS_FRUIT_INVALID", item_path, "Internal nucleus fruit must be an object."))
             continue
         nucleus_ref = item.get("nucleus_ref")
-        expected = expected_internal.get(nucleus_ref)
+        expected = expected_internal.get(nucleus_ref) if isinstance(nucleus_ref, str) else None
         relation = relation_by_id.get(item.get("relation_ref")) if isinstance(item.get("relation_ref"), str) else None
-        relation_participants = relation.get("participants", []) if isinstance(relation, dict) and isinstance(relation.get("participants"), list) else []
+        relation_participants = relation.get("participants", []) if isinstance(relation, dict) and isinstance(relation.get("participants"), list) and all(isinstance(value, str) for value in relation.get("participants", [])) else []
         if expected is None or nucleus_ref in seen_internal:
             findings.append(_finding("INTERNAL_NUCLEUS_REF_INVALID", f"{item_path}.nucleus_ref",
                                      "Each of the three dual nuclei must appear exactly once."))
@@ -768,7 +769,7 @@ def _validate_relational_fruit_model(contract: Any, relation_by_id: dict[str, di
 
     triad = contract.get("tri_nucleus_fruit")
     triad_relation = relation_by_id.get(triad.get("relation_ref")) if isinstance(triad, dict) and isinstance(triad.get("relation_ref"), str) else None
-    triad_participants = triad_relation.get("participants", []) if isinstance(triad_relation, dict) and isinstance(triad_relation.get("participants"), list) else []
+    triad_participants = triad_relation.get("participants", []) if isinstance(triad_relation, dict) and isinstance(triad_relation.get("participants"), list) and all(isinstance(value, str) for value in triad_relation.get("participants", [])) else []
     all_identities = set().union(*expected_nuclei.values())
     if (
         not isinstance(triad, dict)
@@ -800,8 +801,8 @@ def _validate_relational_fruit_model(contract: Any, relation_by_id: dict[str, di
         dimension = item.get("dimension")
         refs = item.get("nucleus_refs")
         if (
-            dimension not in expected_dimensions or dimension in seen_dimensions
-            or not isinstance(refs, list) or len(refs) != 3 or set(refs) != set(EXPECTED_NUCLEI)
+            not isinstance(dimension, str) or dimension not in expected_dimensions or dimension in seen_dimensions
+            or not isinstance(refs, list) or len(refs) != 3 or not all(isinstance(value, str) for value in refs) or set(refs) != set(EXPECTED_NUCLEI)
             or not isinstance(item.get("mapping_status"), str)
             or not isinstance(item.get("epistemic_boundary"), str) or not item["epistemic_boundary"].strip()
         ):
@@ -860,6 +861,7 @@ def _validate_relational_fruit_model(contract: Any, relation_by_id: dict[str, di
             phase_path = f"{path}.nested_cycle_contract.outer_phases[{index}]"
             if (
                 not isinstance(phase, dict)
+                or not isinstance(phase.get("id"), str)
                 or phase.get("id") not in set(expected_cycle)
                 or phase.get("id") in seen_outer
                 or phase.get("inner_cycle") != expected_cycle

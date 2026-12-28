@@ -34,8 +34,8 @@
     },
     {
       "path": "src/ccro_cycle/relational_core.py",
-      "git_blob_sha1": "b0b882127b5514da2773b702accc5171c0802332",
-      "role": "360-degree relation, identity self-relations, many-to-many fruit links and genealogy validator"
+      "git_blob_sha1": "251cc20f81237520398fac3448baaaf75e0b0198",
+      "role": "360-degree relation, many-to-many fruit links, self-relations and malformed-input fail-closed validator"
     },
     {
       "path": "src/ccro_cycle/manifestation.py",
@@ -79,8 +79,8 @@
     },
     {
       "path": "data/ccro-rule-family-inventory.v1.json",
-      "git_blob_sha1": "619af71eaf82f597a4e4f3633e14130bfc9655ba",
-      "role": "updated inventory with many-to-many fruit relation cardinality and current test count"
+      "git_blob_sha1": "b6cadc7828bac302f7da9c14fdfa0d22825fb9aa",
+      "role": "inventory updated with validator self-audit and 55 regression methods"
     },
     {
       "path": "docs/CCRO-DOMAIN-REGISTRY-v1.0.md",
@@ -99,8 +99,8 @@
     },
     {
       "path": "tests/test_generative_genealogy.py",
-      "git_blob_sha1": "77585a03e402bd248bb53be09ee201ba3af6aa48",
-      "role": "53 regression methods including many-to-many relation-fruit-participant cardinality"
+      "git_blob_sha1": "2b9839b03d66c821418e764e327856fb6368f536",
+      "role": "55 regression methods including malformed fruit, depth, candidate and rule-reference inputs"
     },
     {
       "path": "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
@@ -139,8 +139,8 @@
     },
     {
       "path": "docs/CCRO-360-RECONCILIACAO-GENEALOGICA-2026-12-27.md",
-      "git_blob_sha1": "6a9cda7c5a18b8e94248ccce681e195d320b7e02",
-      "role": "full 360-degree genealogical reconciliation including reciprocal many-to-many fruit links"
+      "git_blob_sha1": "5c836fcb391b069405a933cada2b7f674453da5c",
+      "role": "genealogical reconciliation including reciprocal many-to-many fruit links and validator self-audit"
     }
   ],
   "nuclei": [

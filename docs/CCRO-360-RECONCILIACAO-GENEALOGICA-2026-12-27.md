@@ -68,3 +68,8 @@ A atualização é estrutural e documental. Não afirma execução dos testes, C
 A relação mantém fruit_ref como referência principal para compatibilidade e agora também fruit_refs como coleção não vazia, única e extensível. Um registro de fruto mantém relation_refs e participant_refs: relation_refs pode apontar para mais de uma relação, e participant_refs preserva a união dos participantes dessas relações. O validador exige reciprocidade dos vínculos nos dois sentidos.
 
 Isso torna a multiplicidade representável no contrato: uma relação pode apontar para vários frutos e um fruto pode participar de várias relações. Os exemplos de teste são estruturas hipotéticas, não frutos observados. Todos os estados de manifestação permanecem sujeitos à evidência e ao owner de persistência já existente.
+
+ 
+## 10. Autoauditoria do validador
+
+A própria validação foi submetida à Regra de Ouro: listas malformadas de participantes de frutos, condições de profundidade, IDs de regras e referências opcionais de relação/fruto não podem provocar exceção durante a auditoria. Devem produzir findings localizados e impedir a promoção. Duas regressões específicas foram acrescentadas; sua presença não significa que tenham sido executadas.

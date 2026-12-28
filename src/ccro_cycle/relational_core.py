@@ -528,12 +528,12 @@ def validate_domain_registry(registry: dict[str, Any], model: dict[str, Any] | N
         relation_refs = rule.get("relation_refs")
         if relation_refs is not None:
             relation_ids = {item.get("id") for item in (model or {}).get("relations", []) if isinstance(item, dict)}
-            if not isinstance(relation_refs, list) or not relation_refs or any(value not in relation_ids for value in relation_refs):
+            if not isinstance(relation_refs, list) or not relation_refs or any(not isinstance(value, str) or value not in relation_ids for value in relation_refs):
                 findings.append(_finding("SITUATED_RULE_RELATION_REFS_INVALID", f"{path}.relation_refs", "Optional relation references must resolve to existing relation records."))
         fruit_refs = rule.get("fruit_refs")
         if fruit_refs is not None:
             known_fruit_refs = {item.get("fruit_ref") for item in (model or {}).get("domain_registry", {}).get("generation_contract", {}).get("relational_fruit_model", {}).get("fruit_definitions", []) if isinstance(item, dict)}
-            if not isinstance(fruit_refs, list) or not fruit_refs or any(value not in known_fruit_refs for value in fruit_refs):
+            if not isinstance(fruit_refs, list) or not fruit_refs or any(not isinstance(value, str) or value not in known_fruit_refs for value in fruit_refs):
                 findings.append(_finding("SITUATED_RULE_FRUIT_REFS_INVALID", f"{path}.fruit_refs", "Optional fruit references must resolve to the relational fruit definition catalog."))
         faith_ref = rule.get("faith_relation_ref")
         if faith_ref is not None:
@@ -672,6 +672,7 @@ def _validate_relational_fruit_model(contract: Any, relation_by_id: dict[str, di
         or emergence.get("relation_may_be_transient") is not True
         or emergence.get("depth_requires_continuity") is not True
         or not isinstance(emergence.get("depth_conditions"), list)
+        or any(not isinstance(value, str) for value in emergence.get("depth_conditions", []))
         or not {"CONTINUITY","NOURISHMENT","COHERENCE","RECIPROCITY","VALUE_CIRCULATION","FLOURISHING"}.issubset(set(emergence.get("depth_conditions", [])))
     ):
         findings.append(_finding("RELATION_EMERGENCE_CONTRACT_INCOMPLETE", path + ".relation_emergence",
@@ -999,8 +1000,15 @@ def _validate_relational_fruit_model(contract: Any, relation_by_id: dict[str, di
                 linked_relation = relation_by_id.get(relation_ref)
                 if isinstance(linked_relation, dict):
                     expected_participants.update(value for value in linked_relation.get("participants", []) if isinstance(value, str))
-        if not isinstance(participant_refs, list) or set(participant_refs) != expected_participants or len(participant_refs) != len(set(participant_refs)):
-            findings.append(_finding("FRUIT_DEFINITION_PARTICIPANTS_INVALID", f"{item_path}.participant_refs", "Fruit definitions must preserve the union of participants from their related relations."))
+        if (
+            not isinstance(participant_refs, list)
+            or any(not isinstance(value, str) or not value for value in participant_refs)
+        ):
+            findings.append(_finding("FRUIT_DEFINITION_PARTICIPANTS_INVALID", f"{item_path}.participant_refs",
+                                     "Fruit participants must be a list of non-empty identity strings."))
+        elif set(participant_refs) != expected_participants or len(participant_refs) != len(set(participant_refs)):
+            findings.append(_finding("FRUIT_DEFINITION_PARTICIPANTS_INVALID", f"{item_path}.participant_refs",
+                                     "Fruit definitions must preserve the unique union of participants from their related relations."))
         if item.get("claim_status") not in {"HYPOTHESIS","OBSERVED","VALIDATED","UNSUPPORTED"} or item.get("manifestation_status") not in {"NOT_OBSERVED","OBSERVED","VALIDATED"} or item.get("classification") not in ALLOWED_FRUIT_CLASSIFICATIONS:
             findings.append(_finding("FRUIT_DEFINITION_EPISTEMIC_STATE_INVALID", item_path, "Fruit claim, manifestation and classification states must be explicit."))
         if not isinstance(item.get("name"), str) or not item["name"].strip() or not isinstance(item.get("definition"), str) or not item["definition"].strip():
@@ -1014,7 +1022,7 @@ def _validate_relational_fruit_model(contract: Any, relation_by_id: dict[str, di
     if not isinstance(candidates, list) or len(candidates) < 12 or any(
         not isinstance(item, dict) or item.get("status") != "PROPOSED_NOT_CANONIZED"
         or not isinstance(item.get("meaning"), str) or not item["meaning"].strip()
-        or item.get("id") not in registered_rule_ids
+        or not isinstance(item.get("id"), str) or item.get("id") not in registered_rule_ids
         for item in candidates
     ):
         findings.append(_finding("DERIVED_RULE_CANDIDATES_INVALID", path + ".derived_rule_candidates",

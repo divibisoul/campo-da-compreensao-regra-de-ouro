@@ -444,5 +444,25 @@ class GenerativeGenealogyTests(unittest.TestCase):
         result = validate_core_model(candidate)
         self.assertTrue(result["valid"], result["findings"])
 
+    def test_malformed_fruit_participant_refs_fail_closed_without_exception(self):
+        broken = deepcopy(self.model)
+        broken["domain_registry"]["generation_contract"]["relational_fruit_model"]["fruit_definitions"][0]["participant_refs"] = [{"unexpected": "object"}]
+        result = validate_core_model(broken)
+        self.assertFalse(result["valid"])
+        self.assertIn("FRUIT_DEFINITION_PARTICIPANTS_INVALID", {x["code"] for x in result["findings"]})
+
+    def test_malformed_depth_candidate_and_rule_reference_lists_fail_closed(self):
+        broken = deepcopy(self.model)
+        fruit_model = broken["domain_registry"]["generation_contract"]["relational_fruit_model"]
+        fruit_model["relation_emergence"]["depth_conditions"] = [{"unexpected": "object"}]
+        fruit_model["derived_rule_candidates"][0]["id"] = {"unexpected": "object"}
+        rule = next(x for x in broken["domain_registry"]["situated_rules"] if x["id"] == "RULE-IDENTITY-SELF-RELATION-001")
+        rule["relation_refs"] = [{"unexpected": "object"}]
+        rule["fruit_refs"] = [{"unexpected": "object"}]
+        result = validate_core_model(broken)
+        self.assertFalse(result["valid"])
+        codes = {x["code"] for x in result["findings"]}
+        self.assertTrue({"RELATION_EMERGENCE_CONTRACT_INCOMPLETE","DERIVED_RULE_CANDIDATES_INVALID","SITUATED_RULE_RELATION_REFS_INVALID","SITUATED_RULE_FRUIT_REFS_INVALID"} <= codes)
+
 if __name__ == "__main__":
     unittest.main()

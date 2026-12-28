@@ -129,3 +129,12 @@ O primeiro run do PR #45 executou 246 testes e encontrou 2 failures:
 2. um teste de preflight ainda esperava 24 source refs, embora o contrato agora registre 27; a expectativa foi atualizada.
 
 Os source pins dos dois testes foram atualizados no modelo relacional e a cópia empacotada foi sincronizada byte a byte. O HEAD posterior ainda precisa de uma nova execução; P3 permanece `IMPLEMENTED_PENDING_CI`.
+
+
+### 7.1. Segunda execução de CI e correção do fallback
+
+O run #23 executou 246 testes e encontrou 1 failure: o teste passava um `repository_root` temporário para isolar proveniência; o fallback semântico procurava `manifestations.v6.json` somente nesse diretório e não encontrava os oito estados completos.
+
+Correção: o loader agora procura primeiro no root informado e, se ausente, no root canônico do repositório. Assim, a proveniência de um fixture temporário não elimina a semântica canônica dos portões/estados.
+
+O source pin de `engine_v2.py` foi atualizado no modelo relacional e a cópia empacotada foi sincronizada. O HEAD posterior ainda requer CI.

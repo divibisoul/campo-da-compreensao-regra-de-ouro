@@ -275,6 +275,26 @@ As seguintes linhas permanecem como trabalho relacionado, sem declarar conclusã
 - MAR v1.1 e Mapa de Dependências v1/v2: preservar 13 slots CORE, P01–P32, DP01–DP12, CTC provisórias, M01–M10, DG-01–DG-07 e regiões A–E.
 - 13 raízes CORE e T01–T14 permanecem reservadas até recuperação das fontes canônicas.
 
+### 12.1. Snapshot federado dos nove proprietários — 2026-12-28
+
+A consulta de PRs abertas encontrou frentes recentes nos nove repositórios. O snapshot abaixo registra trabalho existente para retomada e coordenação; estado OPEN/DRAFT não prova execução, CI verde, integração ou merge.
+
+| Proprietário | PR(s) recente(s) | Linha de trabalho | Tratamento CC–RO |
+|---|---|---|---|
+| N01 — `aeternum-core-29` | [#113](https://github.com/divibisoul/aeternum-core-29/pull/113), [#111](https://github.com/divibisoul/aeternum-core-29/pull/111), [#112](https://github.com/divibisoul/aeternum-core-29/pull/112), [#109](https://github.com/divibisoul/aeternum-core-29/pull/109) | operações CC–RO, autoridade HortaCore, paridade de contrato, HMAC | Preservar; crosswalk de autoridade, durabilidade e evidência antes de nova integração. |
+| N02 — `Eternium-` | [#65](https://github.com/divibisoul/Eternium-/pull/65), [#64](https://github.com/divibisoul/Eternium-/pull/64), [#63](https://github.com/divibisoul/Eternium-/pull/63), [#61](https://github.com/divibisoul/Eternium-/pull/61) | paridade RGO, registro de handlers separado de evidência de execução, HMAC | Reutilizar contratos e gates; não confundir handler registrado com execução semântica. |
+| N03 — `nexus-aeternum-fusion` | [#51](https://github.com/divibisoul/nexus-aeternum-fusion/pull/51), [#42](https://github.com/divibisoul/nexus-aeternum-fusion/pull/42), [#49](https://github.com/divibisoul/nexus-aeternum-fusion/pull/49) | governança generativa áudio/fala, registry de áudio, HMAC | Preservar capacidades nativas de percepção; validar adapter e evidência real. |
+| N04 — `nextjs-ai-chatbots` | [#53](https://github.com/divibisoul/nextjs-ai-chatbots/pull/53), [#52](https://github.com/divibisoul/nextjs-ai-chatbots/pull/52) | proveniência de execução de ferramentas, HMAC | Relacionar proveniência CCRO ao runtime sem transferir autoridade do executor. |
+| N05 — `nextjs-ai-chatbot` | [#55](https://github.com/divibisoul/nextjs-ai-chatbot/pull/55), [#54](https://github.com/divibisoul/nextjs-ai-chatbot/pull/54) | paridade RgoFinding/schema CCRO, HMAC | Reconciliar schema canônico e aliases sem apagar identidade histórica. |
+| N06 — `nextjs-ai-chatbot-2000` | [#49](https://github.com/divibisoul/nextjs-ai-chatbot-2000/pull/49), [#47](https://github.com/divibisoul/nextjs-ai-chatbot-2000/pull/47), [#30](https://github.com/divibisoul/nextjs-ai-chatbot-2000/pull/30) | gate de ativação externa, HMAC, ponte N06–N07 | Preservar ativação fail-closed e provar autorização antes do dispatch. |
+| N07 — `Orquestrador-` | [#184](https://github.com/divibisoul/Orquestrador-/pull/184), [#181](https://github.com/divibisoul/Orquestrador-/pull/181), [#173](https://github.com/divibisoul/Orquestrador-/pull/173), [#174](https://github.com/divibisoul/Orquestrador-/pull/174), [#171](https://github.com/divibisoul/Orquestrador-/pull/171), [#125](https://github.com/divibisoul/Orquestrador-/pull/125) | proxy CCRO, arquitetura CC–EA–RO, contrato RGO, durabilidade HortaCore, fronteira JEV, E2E N07→N01 | Coordenar sem centralizar propriedade; priorizar durabilidade, autorização e E2E. |
+| SARA | [#53](https://github.com/divibisoul/SARA/pull/53), [#48](https://github.com/divibisoul/SARA/pull/48), [#50](https://github.com/divibisoul/SARA/pull/50), [#47](https://github.com/divibisoul/SARA/pull/47), [#45](https://github.com/divibisoul/SARA/pull/45) | intake RGO, ledger de continuidade, durabilidade, auditor de comportamento do agente | Preservar papel transversal; reconciliar convergência funcional com durabilidade de infraestrutura. |
+| CC–RO | [#41](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/pull/41) | fusão estrutural dual-triuna | Manter Draft; integrar protocolo documental e continuar reconciliação genealógica. |
+
+**Regra de retomada federada:** não criar um PR concorrente para uma capacidade já em desenvolvimento. Primeiro ler descrição, diff, commits, dependências, checks e estado de cada PR; depois propor crosswalk ou alteração mínima na própria linhagem. PRs antigas permanecem preservadas até classificação explícita como ativa, sucessora, duplicada, bloqueada ou encerrada.
+
+A listagem de N07 foi limitada aos itens mais relevantes do snapshot; a consulta retornou o limite de 100 PRs abertas. Não representa inventário completo de todos os PRs do repositório.
+
 ## 13. Critérios de aceitação deste protocolo
 
 A formalização documental só será considerada integrada ao repositório quando:

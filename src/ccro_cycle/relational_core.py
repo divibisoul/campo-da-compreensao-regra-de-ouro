@@ -837,6 +837,57 @@ def _validate_relational_fruit_model(contract: Any, relation_by_id: dict[str, di
         findings.append(_finding("DUAL_TRIUNE_SYMBOLIC_STRUCTURE_INVALID", path + ".symbolic_structure",
                                  "The symbolic dual/triune notation and simultaneous three-nucleus structure must be explicit."))
 
+    nested = contract.get("nested_cycle_contract")
+    expected_cycle = ["BEGINNING", "MIDDLE", "TRANSMUTATION"]
+    nested_phases = nested.get("outer_phases") if isinstance(nested, dict) else None
+    if (
+        not isinstance(nested, dict)
+        or nested.get("outer_cycle") != expected_cycle
+        or nested.get("every_phase_contains_same_inner_cycle") is not True
+        or nested.get("recursive_nesting") is not True
+        or nested.get("relational_forms_are_copresent") is not True
+        or nested.get("no_exclusive_afterward") is not True
+        or nested.get("epistemic_horizon_open") is not True
+        or nested.get("runtime_execution_bounded") is not True
+        or not isinstance(nested_phases, list)
+        or len(nested_phases) != 3
+    ):
+        findings.append(_finding("NESTED_CYCLE_CONTRACT_INCOMPLETE", path + ".nested_cycle_contract",
+                                 "Beginning, middle and transmutation must each contain the same recursively nested cycle without imposing exclusive chronology."))
+    else:
+        seen_outer: set[str] = set()
+        for index, phase in enumerate(nested_phases):
+            phase_path = f"{path}.nested_cycle_contract.outer_phases[{index}]"
+            if (
+                not isinstance(phase, dict)
+                or phase.get("id") not in set(expected_cycle)
+                or phase.get("id") in seen_outer
+                or phase.get("inner_cycle") != expected_cycle
+                or phase.get("relational_forms") != ["SELF_REFLEXIVE", "DUAL", "TRIADIC"]
+                or phase.get("simultaneous") is not True
+            ):
+                findings.append(_finding("NESTED_CYCLE_PHASE_INVALID", phase_path,
+                                         "Each outer phase must contain beginning, middle and transmutation plus co-present self-reflexive, dual and triadic forms."))
+            else:
+                seen_outer.add(phase["id"])
+        if seen_outer != set(expected_cycle):
+            findings.append(_finding("NESTED_CYCLE_PHASE_COVERAGE_INCOMPLETE", path + ".nested_cycle_contract.outer_phases",
+                                     "The nested cycle must cover beginning, middle and transmutation exactly once."))
+
+    symbolic_multiplicity = contract.get("symbolic_multiplicity")
+    if (
+        not isinstance(symbolic_multiplicity, dict)
+        or symbolic_multiplicity.get("one_integrated_field") != 1
+        or symbolic_multiplicity.get("poles_per_nucleus") != 2
+        or symbolic_multiplicity.get("dual_nuclei") != 3
+        or symbolic_multiplicity.get("identities") != 6
+        or symbolic_multiplicity.get("relational_views") != 18
+        or symbolic_multiplicity.get("arithmetic_equivalence") is not False
+        or symbolic_multiplicity.get("eighteen_view_mapping_status") != "PENDING_EXPLICIT_DECOMPOSITION"
+    ):
+        findings.append(_finding("SYMBOLIC_MULTIPLICITY_CONTRACT_INVALID", path + ".symbolic_multiplicity",
+                                 "Preserve the user's simultaneous symbolic 1/2/3/6/18 view without inventing the 18-part decomposition or treating it as arithmetic."))
+
     candidates = contract.get("derived_rule_candidates")
     if not isinstance(candidates, list) or len(candidates) < 3 or any(
         not isinstance(item, dict) or item.get("status") != "PROPOSED_NOT_CANONIZED"

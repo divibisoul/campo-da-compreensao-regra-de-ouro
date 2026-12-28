@@ -628,7 +628,7 @@ class DualTriadCycleTests(unittest.TestCase):
         cycle["active_coordinates"]=[{"temporal":{},"spatial":"HEIGHT","process":"MIDDLE"}]
         result=validate_dual_triad_cycle(cycle)
         codes={x["code"] for x in result["findings"]}
-        self.assertIn("RECIPROCAL_DIRECTIONS_REQUIRED",codes)
+        self.assertIn("RELATION_DIRECTIONS_INVALID",codes)
         self.assertIn("AXIS_FRAME_INVALID",codes)
         self.assertIn("ACTIVE_COORDINATE_OUT_OF_FRAME",codes)
 

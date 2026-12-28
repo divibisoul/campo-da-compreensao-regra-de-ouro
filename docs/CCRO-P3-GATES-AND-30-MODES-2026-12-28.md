@@ -147,3 +147,17 @@ O run #32 executou 246 testes e encontrou 1 failure: o teste ainda esperava esta
 Tratamento: o teste agora compara a saída propagada com os estados reais da fonte do inventário. Isso preserva a distinção entre proveniência ausente no fixture (`MISSING`) e o conteúdo de estado recebido; não inventa valores.
 
 Source pin do teste atualizado no modelo relacional e cópia empacotada sincronizada. Nova CI ainda necessária.
+
+
+### 7.3. Quarta execução de CI — P3 aprovado com restrições
+
+O run #41 (`52375776694`) concluiu `success` no HEAD `fc244cce...`:
+- 246 testes executados sem failures/errors;
+- wheel build aprovado;
+- smoke test confirmou 30 alvos: 19 órgãos, 3 portões, 8 claim-state slots;
+- ordem GATE-1→GATE-2→GATE-3 confirmada;
+- source provenance `VERIFIED`;
+- `cycle_executed_count=0`;
+- `canonicality=BLOCKED_SOURCE` para os órgãos.
+
+**Resultado:** P3 aprovado para configuração, ordem, identidade e inventário estrutural. Permanece sem execução semântica dos 19 órgãos; as nove fases SDTAN e 14 dimensões continuam bloqueadas. O PR permanece Draft.

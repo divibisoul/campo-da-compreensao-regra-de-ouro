@@ -110,6 +110,10 @@ class EngineV2Tests(unittest.TestCase):
         config["gate_criteria"][0]["user_defined_criteria"]=["evidência"]
         codes={x["code"] for x in validate_cycle_artifacts(cycle_input,config,[],self.evidence)}
         self.assertIn("GATE_CRITERIA_CONTENT_INVALID",codes)
+        config=self.load("engine-config.v1.json")
+        config["gate_criteria"][1]["sequence_index"]=1
+        codes={x["code"] for x in validate_cycle_artifacts(cycle_input,config,[],self.evidence)}
+        self.assertIn("GATE_CRITERIA_CONTENT_INVALID",codes)
 
     def test_global_scope_contains_full_known_manifest_and_placeholder_slots(self):
         targets=build_global_reapplication_targets(self.load("rules.index.v1.json"),self.load("manifestations.v1.json"),gate_criteria=self.load("engine-config.v1.json")["gate_criteria"])

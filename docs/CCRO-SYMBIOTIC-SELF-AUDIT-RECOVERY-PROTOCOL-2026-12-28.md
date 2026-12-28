@@ -295,6 +295,27 @@ A consulta de PRs abertas encontrou frentes recentes nos nove repositórios. O s
 
 A listagem de N07 foi limitada aos itens mais relevantes do snapshot; a consulta retornou o limite de 100 PRs abertas. Não representa inventário completo de todos os PRs do repositório.
 
+### 12.2. Reaplicação semântica e horizontes — contagens que não podem ser fundidas
+
+As PRs históricas registram horizontes e níveis de execução diferentes:
+
+| Linha | Evidência declarada | Estado semântico |
+|---|---|---|
+| PR #2 — lote 001 | 12 alvos revisados individualmente de um horizonte de 364; 352/364 sem revisão semântica individual | 12 revisados; nenhum fechamento global demonstrado |
+| PR #4 — auditoria 360° | Um estado registra 0/493 alvos concluídos; outra versão/horizonte v18 registra 497 IDs em 46 categorias, zero alvos semanticamente concluídos | `cycle_executed=false`; `semantic_execution=false` |
+| PR #10 — 150 ciclos | Propõe reaplicação em lotes de até 150 ciclos e testes para `apply_horizon_cycle`/`persist_horizon_cycle` | Proposta/implementação em evolução; não tratar “150” como 150 ciclos executados |
+| PR #41 — fusão estrutural | Contratos de afinidade e modelo federado com nove proprietários | Não executa a fila semântica global |
+
+Os números 364, 493, 497 e 150 pertencem a manifestos, versões e escopos diferentes. Não somar, substituir ou comparar como se fossem uma única fila. A reconciliação deve preservar cada manifesto e gerar uma identidade estável por alvo, com relações `same_as`, `supersedes`, `extends`, `duplicates` ou `conflicts_with` apenas quando houver evidência.
+
+CI verde (18, 37 ou 45 testes, conforme a linha) comprova somente os testes executados naquele commit. Não altera o número de ciclos semânticos concluídos.
+
+### 12.3. Cardinalidade da federação e fronteira JEV
+
+A PR #6 tem o título histórico “federação dos dez repositórios SOUL”, enquanto o registro federado atual da PR #41 declara nove proprietários: N01–N07, SARA e CCRO. A documentação atual também distingue CCRO como governança/auditoria e SARA como transversal, não como N08.
+
+JEV permanece uma fronteira externa/não proprietária na arquitetura atual; não deve ser contado automaticamente como décimo proprietário nativo. A diferença entre “dez repositórios” na linha histórica e “nove proprietários” no registro atual exige reconciliação do inventário e da definição de propriedade, sem alterar o número por conveniência.
+
 ## 13. Critérios de aceitação deste protocolo
 
 A formalização documental só será considerada integrada ao repositório quando:

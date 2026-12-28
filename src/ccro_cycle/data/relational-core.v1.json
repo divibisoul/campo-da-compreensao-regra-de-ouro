@@ -24,7 +24,7 @@
     },
     {
       "path": "src/ccro_cycle/engine_v2.py",
-      "git_blob_sha1": "3ae22c19499a1dd731b46175156dca635e47b0e6",
+      "git_blob_sha1": "4ad421c2a741eff18b8f140ae62952cb1af20196",
       "role": "Existing global cycle owner and CLI; self-audit source."
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "path": "tests/test_engine_v2.py",
-      "git_blob_sha1": "7b5f73e20eed5b20023378489cb39f842c6b8aec",
+      "git_blob_sha1": "17988bb22761885609c3b34c9aa78892739f6341",
       "role": "Engine preflight and no-side-effect tests."
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "path": "tests/test_horizon_semantic_cycles.py",
-      "git_blob_sha1": "6e9570efa96b1938c6c798344fd06f2a7b41b6c7",
+      "git_blob_sha1": "bfe7f4a8630f5026de8129ab8569eba80ab39ffb",
       "role": "Recursive self-application and semantic cycle tests."
     },
     {
@@ -74,7 +74,7 @@
     },
     {
       "path": "tests/test_global_horizon_inventory.py",
-      "git_blob_sha1": "3483440d21a39d09b9fee4ea93aaede66c9542c1",
+      "git_blob_sha1": "83356af0751c0ee5b987d62be0e35d502c452b05",
       "role": "Self-audit test suite."
     },
     {
@@ -126,6 +126,21 @@
       "path": "tests/test_packaged_model.py",
       "git_blob_sha1": "c9037a239ec22549ab6feb65eab9a8aead8800e2",
       "role": "packaged model parity and validation tests"
+    },
+    {
+      "path": "data/engine-config.v1.json",
+      "git_blob_sha1": "13ea3551c1ae870f937d76ab5cd113feef4d570c",
+      "role": "Recovered U1 gate order and explicitly provisional operational checks."
+    },
+    {
+      "path": "data/manifestations.v6.json",
+      "git_blob_sha1": "0675e2190b39096b55ff97fc115ccaaca299bad1",
+      "role": "User-defined gate nonterminal semantics and claim-state names/axis contract."
+    },
+    {
+      "path": "docs/CCRO-P3-GATES-AND-30-MODES-2026-12-28.md",
+      "git_blob_sha1": "291f6c3c1d65fd919e734a278dad449f39741d40",
+      "role": "P3 source recovery, gate-order contract, and 1-30-1 implementation rationale."
     }
   ],
   "nuclei": [

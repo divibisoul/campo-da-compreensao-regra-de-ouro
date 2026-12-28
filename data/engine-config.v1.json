@@ -1,18 +1,155 @@
 {
   "config_id": "ENGINE-CONFIG-v1",
-  "state": "FONTE_INCOMPLETA_COM_ROTAS_DE_RECUPERACAO",
-  "gate_criteria": null,
+  "state": "GATES_U1_RECOVERED; SDTAN_AND_AUDIT_DIMENSIONS_BLOCKED",
+  "gate_criteria": [
+    {
+      "id": "GATE-1",
+      "sequence_index": 1,
+      "name": "Minério de verdade",
+      "question": "É minério de verdade?",
+      "user_defined_criteria": [
+        "origem",
+        "evidência"
+      ],
+      "proposed_operational_checks": [
+        "source_identity_present",
+        "source_reference_resolved",
+        "source_integrity_verified",
+        "evidence_refs_verified"
+      ],
+      "failure_route": [
+        "register_E_star",
+        "record_missing_evidence",
+        "create_or_reuse_alternative_route",
+        "reapply_scope"
+      ],
+      "never": [
+        "claim_PASS_without_evidence"
+      ],
+      "source_context": "U1: mensagens do usuário de 2026-12-21 e 2026-12-22.",
+      "related_source_ids": [
+        "SOURCE-USER-RG109-RG110-360-2026-12-22"
+      ],
+      "operational_check_status": "PROPOSED_NOT_CANONICAL"
+    },
+    {
+      "id": "GATE-2",
+      "sequence_index": 2,
+      "name": "Evolução sem abuso",
+      "question": "Pode evoluir sem virar abuso?",
+      "user_defined_criteria": [
+        "limites",
+        "cobertura",
+        "riscos",
+        "duplicações",
+        "conflitos"
+      ],
+      "proposed_operational_checks": [
+        "scope_limits_explicit",
+        "coverage_matrix_present",
+        "risk_register_reviewed",
+        "duplicates_resolved_or_linked",
+        "conflicts_preserved_and_resolved_or_blocked",
+        "consent_and_safety_not_bypassed"
+      ],
+      "failure_route": [
+        "register_E_star",
+        "restrict_or_redirect_safely",
+        "request_consent_if_needed",
+        "reapply_scope"
+      ],
+      "never": [
+        "bypass_consent_or_safety"
+      ],
+      "source_context": "U1: mensagens do usuário de 2026-12-21 e 2026-12-22.",
+      "related_source_ids": [
+        "SOURCE-USER-RG109-RG110-360-2026-12-22"
+      ],
+      "operational_check_status": "PROPOSED_NOT_CANONICAL"
+    },
+    {
+      "id": "GATE-3",
+      "sequence_index": 3,
+      "name": "Completude",
+      "question": "A mudança está completa?",
+      "user_defined_criteria": [
+        "identidade",
+        "finalidade",
+        "testes",
+        "aposentadoria"
+      ],
+      "proposed_operational_checks": [
+        "stable_identity_present",
+        "purpose_defined",
+        "tests_passed_and_linked",
+        "retirement_conditions_defined"
+      ],
+      "failure_route": [
+        "register_E_star",
+        "identify_missing_fields",
+        "create_or_reuse_completeness_route",
+        "reapply_scope"
+      ],
+      "never": [
+        "declare_complete_with_missing_fields"
+      ],
+      "source_context": "U1: mensagens do usuário de 2026-12-21 e 2026-12-22.",
+      "related_source_ids": [
+        "SOURCE-USER-RG109-RG110-360-2026-12-22"
+      ],
+      "operational_check_status": "PROPOSED_NOT_CANONICAL"
+    }
+  ],
   "sdtan_phases": null,
   "audit_dimensions": null,
+  "claim_state_contract": {
+    "names": [
+      "REAL",
+      "PROJETADO",
+      "HIPÓTESE",
+      "NÃO MENSURÁVEL",
+      "INDETERMINADO",
+      "NÃO DEMONSTRADO",
+      "BLOQUEADO",
+      "NEGADO"
+    ],
+    "axes": [
+      "EVIDENCE_EPISTEMIC",
+      "OPERATIONAL",
+      "DECISIONAL",
+      "CONSENT"
+    ],
+    "principle": "Classificar claims, não entidades; uma claim pode ocupar mais de um eixo.",
+    "blocked_is_not_denied": true,
+    "user_axis_assignment": "UNASSIGNED",
+    "historical_manifest_axis_variant": "6/1/1; not user-canonical",
+    "prior_assistant_proposal": "4/2/2; not a user correction"
+  },
   "expected_audit_dimensions": 14,
   "expected_sdtan_phases": 9,
   "expected_gates": 3,
+  "gate_sequence": [
+    "GATE-1",
+    "GATE-2",
+    "GATE-3"
+  ],
+  "recovery_loop": [
+    "register_E_star",
+    "create_or_reuse_alternative_RG",
+    "reapply_scope",
+    "CC_corrects_gap",
+    "RO_reintegrates",
+    "recheck_gate_before_resume"
+  ],
   "notes": [
-    "Critérios dos portões ainda não recuperados.",
+    "Os três portões, suas perguntas, critérios centrais e ordem obrigatória foram recuperados de U1.",
+    "As verificações operacionais listadas em proposed_operational_checks são propostas de engenharia, não novas definições canônicas do usuário.",
     "Definições canônicas das nove fases SDTAN ainda não recuperadas.",
     "As 14 dimensões precisam de nome, critério, método e evidência.",
-    "Os 8 estados mencionados ainda não têm definições recuperadas.",
-    "O engine deve transmutar essas lacunas em rotas alternativas, sem inventar o conteúdo faltante."
+    "Os oito nomes/significados de claim-state foram recuperados; a atribuição de eixo do usuário permanece não definida.",
+    "Não canonizar a distribuição 6/1/1 do manifesto nem a proposta 4/2/2 anterior do assistente.",
+    "BLOQUEADO é não terminal e distinto de NEGADO.",
+    "O engine deve transmutar lacunas não recuperadas em rotas alternativas, sem inventar conteúdo faltante."
   ],
   "cycle_executed": false
 }

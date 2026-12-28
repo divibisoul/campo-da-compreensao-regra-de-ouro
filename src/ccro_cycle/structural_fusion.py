@@ -374,8 +374,8 @@ def validate_registry(registry: Mapping[str, Any]) -> dict[str, Any]:
             findings.append(_finding("PROPOSAL_INVALID", "ERROR", path, "Proposal must be an object."))
             continue
         members = proposal.get("members", [])
-        if not isinstance(members, list) or not members or any(member not in node_ids for member in members):
-            findings.append(_finding("PROPOSAL_MEMBER_UNRESOLVED", "ERROR", path + ".members", "Every proposal member must resolve."))
+        if not isinstance(members, list) or not members or any(not isinstance(member, str) or member not in node_ids for member in members):
+            findings.append(_finding("PROPOSAL_MEMBER_UNRESOLVED", "ERROR", path + ".members", "Every proposal member must be a string identity resolving to a preserved node."))
         if proposal.get("approval_required") is not True:
             findings.append(_finding("APPROVAL_GATE_REQUIRED", "ERROR", path + ".approval_required", "Fusion requires explicit review/approval."))
         if proposal.get("automatic_merge") is not False:
@@ -395,7 +395,7 @@ def validate_registry(registry: Mapping[str, Any]) -> dict[str, Any]:
                 findings.append(_finding("PROPOSAL_DUAL_TRIAD_PAIRS_INVALID", "ERROR", path + ".dual_triad.pairs", "Pairwise 3×1 cycles must be an array."))
                 pairs = []
             valid_members = [x for x in members if isinstance(x, str)]
-            expected_pairs = {tuple(sorted((valid_members[i], valid_members[j])) for i in range(len(valid_members)) for j in range(i + 1, len(valid_members))}
+            expected_pairs = {tuple(sorted((valid_members[i], valid_members[j]))) for i in range(len(valid_members)) for j in range(i + 1, len(valid_members))}
             seen_pairs: set[tuple[str, str]] = set()
             for pair_index, pair in enumerate(pairs):
                 pair_path = path + ".dual_triad.pairs[" + str(pair_index) + "]"
@@ -422,7 +422,8 @@ def validate_registry(registry: Mapping[str, Any]) -> dict[str, Any]:
             else:
                 if composition.get("participant_refs") != members:
                     findings.append(_finding("PROPOSAL_COMPOSITION_PARTICIPANTS_MISMATCH", "ERROR", path + ".dual_triad.composition_relation.participant_refs", "Group relation must retain all proposal members."))
-                if composition.get("simultaneous") is not True or set(composition.get("triune_modes", [])) != {"CREATE", "PRESERVE", "TRANSFORM"}:
+                composition_modes = composition.get("triune_modes", [])
+                if composition.get("simultaneous") is not True or not isinstance(composition_modes, list) or any(not isinstance(x, str) for x in composition_modes) or set(composition_modes) != {"CREATE", "PRESERVE", "TRANSFORM"}:
                     findings.append(_finding("PROPOSAL_COMPOSITION_TRIUNE_INVALID", "ERROR", path + ".dual_triad.composition_relation", "Group relation requires all three simultaneous modes."))
 
     nuclei = registry.get("nuclei", [])

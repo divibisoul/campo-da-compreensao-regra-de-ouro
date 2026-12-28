@@ -2124,7 +2124,76 @@
         "no_relation_fruit_identity_collapse": true,
         "multiple_fruits_per_relation": true,
         "multiple_relations_per_fruit": true,
-        "feedback_is_recursive_and_append_only": true
+        "feedback_is_recursive_and_append_only": true,
+        "nested_cycle_contract": {
+          "outer_cycle": [
+            "BEGINNING",
+            "MIDDLE",
+            "TRANSMUTATION"
+          ],
+          "every_phase_contains_same_inner_cycle": true,
+          "recursive_nesting": true,
+          "relational_forms_are_copresent": true,
+          "no_exclusive_afterward": true,
+          "epistemic_horizon_open": true,
+          "runtime_execution_bounded": true,
+          "outer_phases": [
+            {
+              "id": "BEGINNING",
+              "inner_cycle": [
+                "BEGINNING",
+                "MIDDLE",
+                "TRANSMUTATION"
+              ],
+              "relational_forms": [
+                "SELF_REFLEXIVE",
+                "DUAL",
+                "TRIADIC"
+              ],
+              "simultaneous": true
+            },
+            {
+              "id": "MIDDLE",
+              "inner_cycle": [
+                "BEGINNING",
+                "MIDDLE",
+                "TRANSMUTATION"
+              ],
+              "relational_forms": [
+                "SELF_REFLEXIVE",
+                "DUAL",
+                "TRIADIC"
+              ],
+              "simultaneous": true
+            },
+            {
+              "id": "TRANSMUTATION",
+              "inner_cycle": [
+                "BEGINNING",
+                "MIDDLE",
+                "TRANSMUTATION"
+              ],
+              "relational_forms": [
+                "SELF_REFLEXIVE",
+                "DUAL",
+                "TRIADIC"
+              ],
+              "simultaneous": true
+            }
+          ],
+          "meaning": "Cada processo tem início, meio e transmutação; o próprio início, o meio e a transmutação contêm novamente o ciclo completo. As formas autorreflexiva, dual e triúna são perspectivas co-presentes, não uma cronologia exclusiva. A abertura epistemológica não autoriza execução computacional ilimitada."
+        },
+        "symbolic_multiplicity": {
+          "one_integrated_field": 1,
+          "poles_per_nucleus": 2,
+          "dual_nuclei": 3,
+          "identities": 6,
+          "relational_views": 18,
+          "arithmetic_equivalence": false,
+          "eighteen_view_mapping_status": "PENDING_EXPLICIT_DECOMPOSITION",
+          "epistemic_status": "USER_MODEL_PREMISE",
+          "meaning": "Preservar simultaneamente as perspectivas simbólicas 1, 2, 3, 6 e 18. A decomposição específica das 18 perspectivas ainda não foi demonstrada no registro; não fabricar 18 relações nem tratá-las como equivalência aritmética."
+        }
       }
     }
   }

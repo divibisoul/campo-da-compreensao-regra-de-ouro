@@ -542,7 +542,7 @@ def validate_domain_registry(registry: dict[str, Any], model: dict[str, Any] | N
                 faith_values = []
             faith_ids = {
                 item.get("faith_ref") for item in faith_values
-                if isinstance(item, dict)
+                if isinstance(item, dict) and isinstance(item.get("faith_ref"), str)
             }
             if not isinstance(faith_ref, str) or faith_ref not in faith_ids:
                 findings.append(_finding("SITUATED_RULE_FAITH_REF_UNRESOLVED", f"{path}.faith_relation_ref", "Faith rule must resolve to a declared faith relation."))

@@ -24,7 +24,7 @@
     },
     {
       "path": "src/ccro_cycle/engine_v2.py",
-      "git_blob_sha1": "3ae22c19499a1dd731b46175156dca635e47b0e6",
+      "git_blob_sha1": "f2200975b68c1637e256c734e03126eac370707c",
       "role": "Existing global cycle owner and CLI; self-audit source."
     },
     {
@@ -34,7 +34,7 @@
     },
     {
       "path": "src/ccro_cycle/relational_core.py",
-      "git_blob_sha1": "251cc20f81237520398fac3448baaaf75e0b0198",
+      "git_blob_sha1": "4875e5c77392453290ace84fb51cb7e194f8ad75",
       "role": "360-degree relation, many-to-many fruit links, self-relations and malformed-input fail-closed validator"
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "path": "tests/test_engine_v2.py",
-      "git_blob_sha1": "2eea3cc2d2519cb1189f3282f0e161d2ed120e62",
+      "git_blob_sha1": "9209c7a7abf22533a4cbddc8a243b380e1fe0c21",
       "role": "Engine preflight and no-side-effect tests."
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "path": "tests/test_horizon_semantic_cycles.py",
-      "git_blob_sha1": "b191c586241311c6690542710c7288fb521e078a",
+      "git_blob_sha1": "4c7f742074787d8a2d9b0ba68c23525ba9844515",
       "role": "Recursive self-application and semantic cycle tests."
     },
     {
@@ -79,7 +79,7 @@
     },
     {
       "path": "data/ccro-rule-family-inventory.v1.json",
-      "git_blob_sha1": "b6cadc7828bac302f7da9c14fdfa0d22825fb9aa",
+      "git_blob_sha1": "d9781d96b0de27ac57ad1c31db9fb21902d91bf3",
       "role": "inventory updated with validator self-audit and 55 regression methods"
     },
     {
@@ -1205,7 +1205,7 @@
           "LAW-DEPTH-001",
           "LAW-RELATIONAL-001"
         ],
-        "relation_depth": "PAIR_INTERNAL",
+        "relation_depth": "UNASSESSED",
         "mechanism_refs": [
           "MECH-FRUIT-001",
           "MECH-CCRO-RECURSIVE-001"
@@ -1310,7 +1310,7 @@
           "LAW-DEPTH-001",
           "LAW-RELATIONAL-001"
         ],
-        "relation_depth": "PAIR_INTERNAL",
+        "relation_depth": "UNASSESSED",
         "mechanism_refs": [
           "MECH-FRUIT-001",
           "MECH-RELATION-TOPOLOGY-001"

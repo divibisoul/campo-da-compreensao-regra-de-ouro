@@ -746,7 +746,7 @@ def _validate_relational_fruit_model(contract: Any, relation_by_id: dict[str, di
         key = frozenset(refs) if isinstance(refs, list) and all(isinstance(value, str) for value in refs) else frozenset()
         expected = expected_cross.get(key)
         relation = relation_by_id.get(item.get("relation_ref")) if isinstance(item.get("relation_ref"), str) else None
-        relation_participants = relation.get("participants", []) if isinstance(relation, dict) and isinstance(relation.get("participants"), list) else []
+        relation_participants = relation.get("participants", []) if isinstance(relation, dict) and isinstance(relation.get("participants"), list) and all(isinstance(value, str) for value in relation.get("participants", [])) else []
         expected_participants = set().union(*(expected_nuclei[value] for value in key)) if expected else set()
         if (
             expected is None or key in seen_cross or not isinstance(refs, list) or len(refs) != 2

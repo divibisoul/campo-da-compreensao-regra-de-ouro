@@ -120,3 +120,12 @@ P3 só passa após:
 5. nenhuma promoção das fases/dimensões ainda desconhecidas.
 
 **P4 não deve começar antes da validação deste gate.**
+
+
+## 7. Primeira execução de CI e correções
+
+O primeiro run do PR #45 executou 246 testes e encontrou 2 failures:
+1. o teste antigo exigia `BLOCKED_SOURCE` para todos os 30 alvos; foi corrigido para distinguir 19 órgãos bloqueados, três portões com fonte/definição recuperada e oito nomes/significados de claim-state recuperados;
+2. um teste de preflight ainda esperava 24 source refs, embora o contrato agora registre 27; a expectativa foi atualizada.
+
+Os source pins dos dois testes foram atualizados no modelo relacional e a cópia empacotada foi sincronizada byte a byte. O HEAD posterior ainda precisa de uma nova execução; P3 permanece `IMPLEMENTED_PENDING_CI`.

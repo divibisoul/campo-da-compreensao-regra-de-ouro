@@ -378,6 +378,74 @@ def validate_registry(registry: Mapping[str, Any]) -> dict[str, Any]:
                 if not isinstance(link, Mapping) or link.get("from") not in layer_ids or link.get("to") not in layer_ids:
                     findings.append(_finding("GENEALOGY_LINK_UNRESOLVED", "ERROR", "genealogy.links[" + str(index) + "]", "Genealogy link endpoints must resolve."))
 
+            layer_records = {
+                layer: genealogy.get(layer, [])
+                for layer in ("foundations", "principles", "laws", "rules", "mechanisms")
+            }
+            layer_id_sets = {
+                layer: {
+                    record.get("id") for record in records
+                    if isinstance(record, Mapping) and isinstance(record.get("id"), str)
+                }
+                for layer, records in layer_records.items()
+            }
+            required_edges = (
+                ("principles", "FOUNDATION_TO_PRINCIPLE"),
+                ("laws", "PRINCIPLE_TO_LAW"),
+                ("rules", "LAW_TO_RULE"),
+                ("mechanisms", "RULE_TO_MECHANISM"),
+            )
+            for layer, relation in required_edges:
+                connected = {
+                    link.get("to") for link in links
+                    if isinstance(link, Mapping) and link.get("relation") == relation
+                }
+                for record in layer_records[layer]:
+                    if not isinstance(record, Mapping) or not isinstance(record.get("id"), str):
+                        continue
+                    if record["id"] not in connected:
+                        severity = "ERROR" if record.get("status") in {"CANONICAL", "ACTIVE", "VERIFIED"} else "WARNING"
+                        findings.append(_finding("GENEALOGY_CHAIN_INCOMPLETE", severity, "genealogy." + layer + "." + record["id"], "The required upstream genealogy relation is not recorded."))
+
+            for index, rule in enumerate(layer_records["rules"]):
+                if not isinstance(rule, Mapping):
+                    continue
+                required_refs = {
+                    "foundation_ref": layer_id_sets["foundations"],
+                    "principle_ref": layer_id_sets["principles"],
+                }
+                missing = [key for key in ("foundation_ref", "principle_ref", "law_refs", "mechanism_refs") if not rule.get(key)]
+                if missing:
+                    findings.append(_finding("RULE_GENEALOGY_INCOMPLETE", "WARNING", "genealogy.rules[" + str(index) + "]", "Missing genealogy references: " + ", ".join(missing)))
+                for key, allowed in required_refs.items():
+                    value = rule.get(key)
+                    if value and value not in allowed:
+                        findings.append(_finding("RULE_GENEALOGY_REFERENCE_UNRESOLVED", "ERROR", "genealogy.rules[" + str(index) + "]." + key, "Rule reference does not resolve to its canonical layer."))
+                for key, allowed in (("law_refs", layer_id_sets["laws"]), ("mechanism_refs", layer_id_sets["mechanisms"])):
+                    values = rule.get(key, [])
+                    if isinstance(values, list) and any(value not in allowed for value in values):
+                        findings.append(_finding("RULE_GENEALOGY_REFERENCE_UNRESOLVED", "ERROR", "genealogy.rules[" + str(index) + "]." + key, "Rule reference does not resolve to its canonical layer."))
+
+    source_refs = registry.get("source_refs", [])
+    if not isinstance(source_refs, list):
+        findings.append(_finding("SOURCE_REFS_INVALID", "ERROR", "source_refs", "source_refs must be a list."))
+    else:
+        for index, source in enumerate(source_refs):
+            path = "source_refs[" + str(index) + "]"
+            if not isinstance(source, Mapping):
+                findings.append(_finding("SOURCE_REF_INVALID", "ERROR", path, "Source reference must be an object."))
+                continue
+            if not isinstance(source.get("repository"), str) or not source.get("repository").strip():
+                findings.append(_finding("SOURCE_REPOSITORY_REQUIRED", "ERROR", path + ".repository", "Repository is required."))
+            if not isinstance(source.get("path"), str) or not source.get("path").strip():
+                findings.append(_finding("SOURCE_PATH_REQUIRED", "ERROR", path + ".path", "Source path is required."))
+            if not isinstance(source.get("commit_sha"), str) or not re.fullmatch(r"[a-f0-9]{40}", source.get("commit_sha", "")):
+                findings.append(_finding("SOURCE_COMMIT_INVALID", "ERROR", path + ".commit_sha", "Source commit must be a full 40-character SHA."))
+            if source.get("blob_sha") and not re.fullmatch(r"[a-f0-9]{40}", source.get("blob_sha", "")):
+                findings.append(_finding("SOURCE_BLOB_SHA_INVALID", "ERROR", path + ".blob_sha", "Blob SHA must be a full 40-character SHA."))
+            elif not source.get("blob_sha"):
+                findings.append(_finding("SOURCE_BLOB_SHA_PENDING", "WARNING", path + ".blob_sha", "Blob hash is not yet pinned."))
+
     errors = [item for item in findings if item["severity"] == "ERROR"]
     return {
         "valid": not errors,

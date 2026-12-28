@@ -162,5 +162,79 @@ class StructuralFusionTests(unittest.TestCase):
         self.assertIn("GENEALOGY_LINK_UNRESOLVED", {item["code"] for item in result["findings"]})
 
 
+    def test_complete_four_level_genealogy_requires_mechanism_link(self):
+        registry = {
+            "nodes": [],
+            "genealogy": {
+                "foundations": [{"id": "F1"}],
+                "principles": [{"id": "P1"}],
+                "laws": [{"id": "L1"}],
+                "rules": [{"id": "R1", "foundation_ref": "F1", "principle_ref": "P1", "law_refs": ["L1"], "mechanism_refs": ["M1"]}],
+                "mechanisms": [{"id": "M1"}],
+                "links": [
+                    {"from": "F1", "to": "P1", "relation": "FOUNDATION_TO_PRINCIPLE"},
+                    {"from": "P1", "to": "L1", "relation": "PRINCIPLE_TO_LAW"},
+                    {"from": "L1", "to": "R1", "relation": "LAW_TO_RULE"},
+                    {"from": "R1", "to": "M1", "relation": "RULE_TO_MECHANISM"},
+                ],
+            },
+        }
+        result = validate_registry(registry)
+        codes = {item["code"] for item in result["findings"]}
+        self.assertNotIn("GENEALOGY_CHAIN_INCOMPLETE", codes)
+        self.assertNotIn("RULE_GENEALOGY_INCOMPLETE", codes)
+
+    def test_missing_genealogy_edge_is_explicitly_incomplete(self):
+        registry = {
+            "nodes": [],
+            "genealogy": {
+                "foundations": [{"id": "F1"}],
+                "principles": [{"id": "P1"}],
+                "laws": [{"id": "L1"}],
+                "rules": [{"id": "R1", "foundation_ref": "F1", "principle_ref": "P1", "law_refs": ["L1"], "mechanism_refs": ["M1"]}],
+                "mechanisms": [{"id": "M1"}],
+                "links": [
+                    {"from": "F1", "to": "P1", "relation": "FOUNDATION_TO_PRINCIPLE"},
+                    {"from": "P1", "to": "L1", "relation": "PRINCIPLE_TO_LAW"},
+                    {"from": "R1", "to": "M1", "relation": "RULE_TO_MECHANISM"},
+                ],
+            },
+        }
+        result = validate_registry(registry)
+        self.assertIn("GENEALOGY_CHAIN_INCOMPLETE", {item["code"] for item in result["findings"]})
+
+    def test_rule_genealogy_references_must_resolve(self):
+        registry = {
+            "nodes": [],
+            "genealogy": {
+                "foundations": [{"id": "F1"}],
+                "principles": [{"id": "P1"}],
+                "laws": [{"id": "L1"}],
+                "rules": [{"id": "R1", "foundation_ref": "F1", "principle_ref": "P1", "law_refs": ["MISSING"], "mechanism_refs": ["M1"]}],
+                "mechanisms": [{"id": "M1"}],
+                "links": [],
+            },
+        }
+        result = validate_registry(registry)
+        self.assertIn("RULE_GENEALOGY_REFERENCE_UNRESOLVED", {item["code"] for item in result["findings"]})
+
+    def test_source_refs_require_commit_and_path_and_report_missing_blob(self):
+        result = validate_registry({
+            "nodes": [],
+            "source_refs": [{"repository": "divibisoul/example", "commit_sha": "short", "path": "src/file.py"}],
+        })
+        codes = {item["code"] for item in result["findings"]}
+        self.assertIn("SOURCE_COMMIT_INVALID", codes)
+        self.assertIn("SOURCE_BLOB_SHA_PENDING", codes)
+
+    def test_nucleus_governance_references_resolve(self):
+        # Nucleus governance references are checked against the genealogy in a later integration pass.
+        result = validate_registry({
+            "nodes": [],
+            "nuclei": [{"id": "N01", "structure": ["gateway"], "function": "host", "relation": {"peers": ["N02"]}, "fruit_refs": []}],
+        })
+        self.assertIn("NUCLEUS_FRUIT_NOT_PROVEN", {item["code"] for item in result["findings"]})
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -650,7 +650,7 @@
   ],
   "organ_inventory": {
     "source_ref": "data/manifestations.v6.json",
-    "source_sha": "e7d3e48dbdbff3dd8757688a97f046df959fc0da",
+    "source_sha": "2349d5e6ccc4e94d70648be9da1b7e202f2f8d0f",
     "count": 19,
     "state": "CONCEPTUAL_FUNCTIONS_RECOVERED_AND_P1_POPULATED_RUNTIME_NOT_INFERRED",
     "organs": [
@@ -924,17 +924,17 @@
     {
       "event_id": "SOURCE-RECOVERY-2026-12-27-360-RELATIONAL-FRUITS",
       "source_path": "docs/CCRO-360-TRIADIC-RELATIONAL-FRUITS-2026-12-27.md",
-      "source_blob_sha": "ebf381d345b4352d176c6c98a8633add9c915301",
-      "recovery_commit": "13a7be5e9642c08a480ca05c8e30da1b521b4af5",
+      "source_blob_sha": "c1ac828f04d51069673f72eb30fb3f8293e3d4ae",
+      "recovery_commit": "5223166ac79ec676614e304d235a6de2df73b49f",
       "exact_readback_verified": true,
       "recovered_at": "2026-12-27",
-      "state": "DOCUMENT_CREATED_AND_EXACT_READBACK_VERIFIED"
+      "state": "DOCUMENT_UPDATED_AND_EXACT_READBACK_VERIFIED"
     }
   ],
   "semantic_audit": {
     "id": "CCRO-19-ORGAN-FUNCTIONAL-RECONSTRUCTION-2026-12-27",
     "document_ref": "docs/CCRO-19-ORGAN-FUNCTIONAL-RECONSTRUCTION-2026-12-27.md",
-    "document_blob_sha1": "ed0c329dcbd57f6d13e54c998a6e8519e3951bad",
+    "document_blob_sha1": "a0952cb0466de8f97072250358381aa3e318328e",
     "state": "CONCEPTUAL_FUNCTIONS_RECOVERED_OPERATIONAL_CONTRACTS_PROPOSED",
     "organs_identified": 19,
     "organs_semantically_reviewed": 19,
@@ -977,7 +977,7 @@
     "p1_five_layers_runtime_verified": 0,
     "proposed_functional_affinity_directed_relations": 81,
     "manifestation_contract_file": "data/manifestations.v6.json",
-    "manifestation_contract_blob_sha1": "e7d3e48dbdbff3dd8757688a97f046df959fc0da",
+    "manifestation_contract_blob_sha1": "2349d5e6ccc4e94d70648be9da1b7e202f2f8d0f",
     "relational_360": {
       "document_ref": "docs/CCRO-360-TRIADIC-RELATIONAL-FRUITS-2026-12-27.md",
       "state": "CONCEPTUAL_MODEL_AND_STRUCTURAL_VALIDATOR_ADDED; TESTS_NOT_EXECUTED",

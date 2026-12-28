@@ -34,7 +34,7 @@
     },
     {
       "path": "src/ccro_cycle/relational_core.py",
-      "git_blob_sha1": "f946ffc214029f85d27a6208a105ff4b5b14524f",
+      "git_blob_sha1": "e77c145ff10610a51048b56642ef5e98428e4e57",
       "role": "Dual-triune model and rule contract validator; self-audit source."
     },
     {
@@ -49,7 +49,7 @@
     },
     {
       "path": "tests/test_relational_core.py",
-      "git_blob_sha1": "1058cb0117837ec65035f83557208d01e28c1860",
+      "git_blob_sha1": "b83fec9db109cdd6af16dcee50c0d4815543b56d",
       "role": "Dual-triune and faith relation validator tests."
     },
     {

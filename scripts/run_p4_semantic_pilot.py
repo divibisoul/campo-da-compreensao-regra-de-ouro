@@ -222,6 +222,7 @@ def run_p4_semantic_pilot(
         _evidence_ref(root, U1_SOURCE_PATH, "U1"),
         _evidence_ref(root, "data/engine-config.v1.json", "U2"),
         _evidence_ref(root, "data/manifestations.v6.json", "U2"),
+        _evidence_ref(root, "docs/CCRO-P4-SEMANTIC-PILOT-2026-12-28.md", "U2"),
         _evidence_ref(root, "src/ccro_cycle/engine_v2.py", "U3"),
         _evidence_ref(root, "tests/test_engine_v2.py", "U3"),
         _evidence_ref(root, P3_CI_SOURCE_PATH, "U3"),

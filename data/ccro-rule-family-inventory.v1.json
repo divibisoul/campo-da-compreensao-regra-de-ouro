@@ -650,7 +650,7 @@
   ],
   "organ_inventory": {
     "source_ref": "data/manifestations.v6.json",
-    "source_sha": "2349d5e6ccc4e94d70648be9da1b7e202f2f8d0f",
+    "source_sha": "9a1d1f28bfb2f82133d682c117eee9dc1919c768",
     "count": 19,
     "state": "CONCEPTUAL_FUNCTIONS_RECOVERED_AND_P1_POPULATED_RUNTIME_NOT_INFERRED",
     "organs": [
@@ -977,7 +977,7 @@
     "p1_five_layers_runtime_verified": 0,
     "proposed_functional_affinity_directed_relations": 81,
     "manifestation_contract_file": "data/manifestations.v6.json",
-    "manifestation_contract_blob_sha1": "2349d5e6ccc4e94d70648be9da1b7e202f2f8d0f",
+    "manifestation_contract_blob_sha1": "9a1d1f28bfb2f82133d682c117eee9dc1919c768",
     "relational_360": {
       "document_ref": "docs/CCRO-360-TRIADIC-RELATIONAL-FRUITS-2026-12-27.md",
       "state": "CONCEPTUAL_MODEL_AND_STRUCTURAL_VALIDATOR_ADDED; TESTS_NOT_EXECUTED",
@@ -1035,7 +1035,12 @@
         "relational_views": 18,
         "eighteen_view_mapping_status": "PENDING_EXPLICIT_DECOMPOSITION",
         "arithmetic_equivalence": false
-      }
+      },
+      "validator_blob_sha1": "f6623635055a7b81d3e5547b0491d792f600fcb0",
+      "tests_blob_sha1": "532231e9d1df1ad7c02030a71cb5f10547196e0b",
+      "test_methods_present": 46,
+      "tests_executed": false,
+      "ci_runs_observed": 0
     }
   }
 }

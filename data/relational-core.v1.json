@@ -34,8 +34,8 @@
     },
     {
       "path": "src/ccro_cycle/relational_core.py",
-      "git_blob_sha1": "9116e8d8112f095cacd7d9b8aad167199d1fa5fc",
-      "role": "360-degree dual-triune relation, nested-cycle, symbolic multiplicity and fruit validator"
+      "git_blob_sha1": "f6623635055a7b81d3e5547b0491d792f600fcb0",
+      "role": "360-degree dual-triune relation, nested-cycle, symbolic multiplicity and malformed-input validator"
     },
     {
       "path": "src/ccro_cycle/manifestation.py",
@@ -79,8 +79,8 @@
     },
     {
       "path": "data/ccro-rule-family-inventory.v1.json",
-      "git_blob_sha1": "dfc0cc7fbb0a34952b93a3ab0bb5484f271edabe",
-      "role": "updated inventory and relational 360/nested-cycle status"
+      "git_blob_sha1": "7a4fee5ce157cc0f6fc3c1a58cb1f464364e80f9",
+      "role": "updated global inventory and final relational 360/nested-cycle status"
     },
     {
       "path": "docs/CCRO-DOMAIN-REGISTRY-v1.0.md",
@@ -99,8 +99,8 @@
     },
     {
       "path": "tests/test_generative_genealogy.py",
-      "git_blob_sha1": "4796010454b6b166e5f11878b750757f0264677a",
-      "role": "regression tests for 360-degree relations, nested cycles and symbolic multiplicity"
+      "git_blob_sha1": "532231e9d1df1ad7c02030a71cb5f10547196e0b",
+      "role": "46 regression test methods including 360-degree relations, nested cycles and malformed-input guards"
     },
     {
       "path": "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
@@ -124,8 +124,8 @@
     },
     {
       "path": "data/manifestations.v6.json",
-      "git_blob_sha1": "2349d5e6ccc4e94d70648be9da1b7e202f2f8d0f",
-      "role": "19-organ contracts linked to 360-degree relational and nested-cycle model"
+      "git_blob_sha1": "9a1d1f28bfb2f82133d682c117eee9dc1919c768",
+      "role": "19-organ contracts linked to 360-degree relational and nested-cycle model; affinity counts reconciled"
     },
     {
       "path": "docs/GENEALOGIA-GERADORA-CCRO-2026-12-27.md",
@@ -641,7 +641,7 @@
     "primary_model_origin": "User-provided CC–RO synthesis and corrections.",
     "supporting_artifacts": "source_refs",
     "mapping_caveat": "The assignment of predominant functions and fruits to the three dual nuclei is an internal CC–RO model premise, not a universal claim about Hindu theology. Relation is emergent and not owned exclusively by one nucleus; depth is the proposed internal fruit of Vishnu–Lakshmi; all six identities participate in the triune relation. Beginning, middle and transmutation recursively contain the same cycle. The symbolic 18-view decomposition remains pending.",
-    "execution_claim": "No recursive mode, relational fruit or triadic manifestation is claimed as executed by this artifact. The 360-degree relation graph, nested-cycle and symbolic multiplicity contracts are structural proposals; tests have been written but not executed."
+    "execution_claim": "No recursive mode, relational fruit or triadic manifestation is claimed as executed by this artifact. The 360-degree relation graph, nested-cycle and symbolic multiplicity contracts are structural proposals; 46 test methods have been written but not executed."
   },
   "faith_relations": [
     {

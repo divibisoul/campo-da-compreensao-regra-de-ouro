@@ -547,5 +547,76 @@ class RelationalCoreTests(unittest.TestCase):
 
 
 
+class DualTriadCycleTests(unittest.TestCase):
+    def valid_cycle(self, cid="C1", parent=None, children=None):
+        return {
+            "id": cid, "parent_cycle_ref": parent, "depth": 0 if parent is None else 1,
+            "scale": "nucleus", "domain": "software_capability", "simultaneous": True,
+            "poles": [
+                {"id": "A", "identity_ref": "CAP-A", "role": "producer_or_source"},
+                {"id": "B", "identity_ref": "CAP-B", "role": "consumer_or_counterpart"},
+            ],
+            "relation": {"id": "REL-C1", "kind": "reciprocal_feedback", "directions": ["A_TO_B","B_TO_A"], "feedback_enabled": True, "fruit_ref": "FRUIT-C1"},
+            "triune_modes": [{"mode": m, "simultaneous": True, "mechanism_ref": "PENDING-" + m} for m in ("CREATE","PRESERVE","TRANSFORM")],
+            "axes": {"temporal":["PAST","PRESENT","FUTURE"],"spatial":["HEIGHT","LENGTH","DEPTH"],"process":["BEGINNING","MIDDLE","END"]},
+            "active_coordinates": [{"temporal":"PRESENT","spatial":"HEIGHT","process":"MIDDLE"}],
+            "nested_cycle_refs": children or [], "epistemic_status": "PROJETADO",
+        }
+
+    def fabric(self, cycles=None):
+        return {
+            "center": {"simultaneous":True,"nucleus_refs":["BRAHMA_SARASWATI","VISHNU_LAKSHMI","SHIVA_SHAKTI"],"identity_refs":["BRAHMA","SARASWATI","VISHNU","LAKSHMI","SHIVA","SHAKTI"]},
+            "nucleus_profiles":[{"owner":o,"repository":o.lower(),"pair_inventory_state":"SOURCE_REVIEW_PENDING","dual_pairs":[],"center_relation":"RADIAL_FEDERATED_SPOKE","ownership_transfer":False} for o in ("N01","N02","N03","N04","N05","N06","N07","SARA","CCRO")],
+            "cycles":cycles or [],
+        }
+
+    def test_cycle_preserves_duality_relation_and_simultaneous_triad(self):
+        from ccro_cycle.relational_core import validate_dual_triad_cycle
+        result=validate_dual_triad_cycle(self.valid_cycle())
+        self.assertTrue(result["valid"],result["findings"])
+        self.assertEqual(result["cell_count"],27)
+
+    def test_dual_poles_must_be_distinct(self):
+        from ccro_cycle.relational_core import validate_dual_triad_cycle
+        cycle=self.valid_cycle(); cycle["poles"][1]["id"]="A"
+        self.assertIn("DUAL_POLES_NOT_DISTINCT",{x["code"] for x in validate_dual_triad_cycle(cycle)["findings"]})
+
+    def test_both_relation_directions_are_required(self):
+        from ccro_cycle.relational_core import validate_dual_triad_cycle
+        cycle=self.valid_cycle(); cycle["relation"]["directions"]=["A_TO_B"]
+        self.assertIn("RECIPROCAL_DIRECTIONS_REQUIRED",{x["code"] for x in validate_dual_triad_cycle(cycle)["findings"]})
+
+    def test_triune_modes_are_simultaneous_not_sequential(self):
+        from ccro_cycle.relational_core import validate_dual_triad_cycle
+        cycle=self.valid_cycle(); cycle["triune_modes"][2]["simultaneous"]=False
+        self.assertIn("TRIUNE_MODE_NOT_SIMULTANEOUS",{x["code"] for x in validate_dual_triad_cycle(cycle)["findings"]})
+
+    def test_all_three_axes_are_required(self):
+        from ccro_cycle.relational_core import validate_dual_triad_cycle
+        cycle=self.valid_cycle(); del cycle["axes"]["spatial"]
+        self.assertIn("AXIS_FRAME_INVALID",{x["code"] for x in validate_dual_triad_cycle(cycle)["findings"]})
+
+    def test_all_27_coordinate_cells_are_enumerable(self):
+        from ccro_cycle.relational_core import enumerate_3x3x3_cells
+        cells=enumerate_3x3x3_cells()
+        self.assertEqual(len(cells),27)
+        self.assertEqual(len({(x["temporal"],x["spatial"],x["process"]) for x in cells}),27)
+
+    def test_nested_cycles_are_allowed_but_containment_cycles_are_rejected(self):
+        from ccro_cycle.relational_core import validate_dual_triad_fabric
+        parent=self.valid_cycle("PARENT",children=["CHILD"])
+        child=self.valid_cycle("CHILD",parent="PARENT")
+        fabric=self.fabric([parent,child])
+        self.assertTrue(validate_dual_triad_fabric(fabric)["valid"])
+        parent["parent_cycle_ref"]="CHILD"; child["nested_cycle_refs"]=["PARENT"]
+        self.assertIn("CONTAINMENT_CYCLE_FORBIDDEN",{x["code"] for x in validate_dual_triad_fabric(fabric)["findings"]})
+
+    def test_nine_owner_profiles_do_not_invent_missing_polarity_pairs(self):
+        from ccro_cycle.relational_core import validate_dual_triad_fabric
+        result=validate_dual_triad_fabric(self.fabric())
+        self.assertTrue(result["valid"],result["findings"])
+        self.assertEqual(result["owner_count"],9)
+
+
 if __name__ == "__main__":
     unittest.main()

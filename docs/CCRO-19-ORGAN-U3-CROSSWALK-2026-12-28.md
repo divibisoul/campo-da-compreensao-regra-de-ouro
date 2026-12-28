@@ -191,3 +191,18 @@ Tratamento aplicado no HEAD `3e23e969...`:
 - os source pins do código e do teste foram atualizados no modelo relacional.
 
 O run #30 foi solicitado para o HEAD `3e23e969...` e está pendente. Até seu resultado, P2 permanece `PARTIAL`.
+
+
+### 8.3. Resultado do run #30
+
+O run #30 (`52373196421`) concluiu `success` no commit de código/testes `3e23e969...`:
+- 258 testes sem failures/errors;
+- smoke test confirmou 19 órgãos;
+- proveniência `VERIFIED`;
+- estado conceitual e cinco camadas PR #33 preservados;
+- `cycle_executed_count=0`;
+- `canonicality=BLOCKED_SOURCE`.
+
+O HEAD atual do PR #43 (`63fccfad...`) acrescenta somente o relatório documental do resultado; o código/testes validados permanecem os do commit `3e23e969...`.
+
+**P2 de auditoria/crosswalk:** concluído como diagnóstico de cobertura e lacunas. **P2 de implementação operacional:** não concluído; permanecem 0 handlers específicos demonstrados e 0 ciclos semânticos individuais. Não promover os 19 órgãos a implementados.

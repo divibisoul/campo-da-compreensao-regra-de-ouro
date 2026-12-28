@@ -370,5 +370,50 @@ class GenerativeGenealogyTests(unittest.TestCase):
         self.assertIn("RELATION_PARTICIPANTS_INVALID", {item["code"] for item in result["findings"]})
 
 
+    def test_all_six_identity_self_relations_are_co_present_with_dual_and_triune_relations(self):
+        result = validate_core_model(self.model)
+        self.assertTrue(result["valid"], result["findings"])
+        self.assertEqual(result["relational_fruit_counts"]["identity_self_relations"], 6)
+        self.assertEqual(result["relational_fruit_counts"]["total"], 13)
+        self.assertEqual(len(self.contract["relational_fruit_model"]["identity_self_relations"]), 6)
+
+    def test_identity_self_relation_cannot_be_missing_or_reassigned(self):
+        broken = deepcopy(self.model)
+        broken["relations"] = [x for x in broken["relations"] if x["id"] != "REL-SELF-SHAKTI-001"]
+        result = validate_core_model(broken)
+        self.assertFalse(result["valid"])
+        self.assertTrue({"IDENTITY_SELF_RELATION_COVERAGE_INCOMPLETE","IDENTITY_SELF_RELATIONS_INCOMPLETE"} & {x["code"] for x in result["findings"]})
+
+    def test_relation_existence_does_not_require_depth_conditions(self):
+        candidate = deepcopy(self.model)
+        emergence = candidate["domain_registry"]["generation_contract"]["relational_fruit_model"]["relation_emergence"]
+        if "CONTINUITY_OR_SUSTAINABILITY" in emergence["necessary_conditions"]:
+            emergence["necessary_conditions"].remove("CONTINUITY_OR_SUSTAINABILITY")
+        result = validate_core_model(candidate)
+        self.assertTrue(result["valid"], result["findings"])
+        broken = deepcopy(self.model)
+        broken["domain_registry"]["generation_contract"]["relational_fruit_model"]["relation_emergence"]["depth_conditions"].remove("CONTINUITY")
+        result = validate_core_model(broken)
+        self.assertFalse(result["valid"])
+        self.assertIn("RELATION_EMERGENCE_CONTRACT_INCOMPLETE", {x["code"] for x in result["findings"]})
+
+    def test_relation_fruit_multiplicity_and_feedback_are_not_one_to_one(self):
+        multiplicity = self.contract["relational_fruit_model"]["fruit_multiplicity_contract"]
+        self.assertTrue(multiplicity["one_relation_may_generate_multiple_fruits"])
+        self.assertTrue(multiplicity["one_fruit_may_participate_in_multiple_relations"])
+        self.assertTrue(multiplicity["fruit_may_become_cause_or_participant_in_later_cycle"])
+        broken = deepcopy(self.model)
+        broken["domain_registry"]["generation_contract"]["relational_fruit_model"]["fruit_multiplicity_contract"]["no_one_to_one_cardinality_assumption"] = False
+        result = validate_core_model(broken)
+        self.assertFalse(result["valid"])
+        self.assertIn("FRUIT_MULTIPLICITY_CONTRACT_INVALID", {x["code"] for x in result["findings"]})
+
+    def test_depth_rule_genealogy_resolves_to_vishnu_lakshmi_foundation(self):
+        rule = next(x for x in self.model["domain_registry"]["situated_rules"] if x["id"] == "RULE-DEPTH-AS-FRUIT-001")
+        self.assertEqual(rule["foundation_ref"], "F-VL-001")
+        self.assertEqual(rule["principle_ref"], "P-VL-001")
+        self.assertIn("LAW-DEPTH-001", rule["law_refs"])
+        self.assertEqual(rule["relation_refs"], ["REL-VL-001"])
+
 if __name__ == "__main__":
     unittest.main()

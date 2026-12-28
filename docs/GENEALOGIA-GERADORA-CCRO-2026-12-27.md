@@ -155,3 +155,14 @@ A relação pode produzir múltiplos frutos; um fruto pode participar de múltip
 Cada processo tem início, meio e transmutação; cada um desses três momentos contém novamente o ciclo completo de início, meio e transmutação. A estrutura é recursiva e aninhada, não uma linha simples. As perspectivas autorreflexiva, dual e triúna permanecem co-presentes, sem que a ordem de explicação seja confundida com exclusividade temporal.
 
 O modelo preserva as perspectivas simbólicas 1, 2, 3, 6 e 18. A decomposição específica das 18 perspectivas permanece PENDENTE DE MAPEAMENTO EXPLÍCITO; não se inventam registros para preencher a contagem. A investigação pode permanecer epistemicamente aberta, mas cada execução concreta precisa de recursos, checkpoint, autorização, proveniência e condição de retomada.
+
+ 
+## 14. Reconciliação 360°: autorrelação, profundidade e ramificação
+
+A relação efetiva não exige continuidade para existir: pode ser breve. Continuidade nutrida, coerência, reciprocidade, circulação de valor e florescimento são condições da profundidade, fruto predominante proposto da relação interna Viṣṇu–Lakṣmī. O fundamento da regra de profundidade é F-VL-001 e seu princípio é P-VL-001; a relação cruzada entre os núcleos permanece preservada em registro próprio.
+
+Cada uma das seis identidades possui uma relação autorreflexiva própria. Essas seis relações são co-presentes com as três relações internas, as três cruzadas e a relação triúna. Não são uma fila nem um antes/depois. As treze relações explicitadas nesta cobertura não são declaradas equivalentes à decomposição das dezoito perspectivas simbólicas, que permanece pendente.
+
+A genealogia foi expandida com fundamentos, princípios e leis específicos para as funções predominantes dos três núcleos, além de ramificações de regras sobre emergência relacional, autorrelação, profundidade, multiplicidade e feedback de frutos, cobertura de pares, transversalidade dimensional, ciclos aninhados, revisão 360°, causalidade e evidência de manifestação. As regras novas permanecem propostas não canonizadas e são ligadas a mecanismos já existentes ou ao mecanismo de topologia relacional, sem criar um segundo motor.
+
+A definição de fruto não cria um ledger: a observação de efeitos e o feedback persistente permanecem sob os contratos existentes de fusion/horizon_update. Possibilidade, hipótese, aplicação, observação e validação continuam como estados distintos.

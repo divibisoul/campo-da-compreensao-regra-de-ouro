@@ -31,6 +31,7 @@ ALLOWED_RELATION_SCOPES = {
     "CROSS_NUCLEUS",
     "CENTER_FIELD",
     "SELF_REFLEXIVE",
+    "IDENTITY_SELF_REFLEXIVE",
     "FAITH_RELATION",
     "TRI_NUCLEUS",
 }
@@ -524,6 +525,16 @@ def validate_domain_registry(registry: dict[str, Any], model: dict[str, Any] | N
             findings.append(_finding("SITUATED_RULE_MECHANISM_REFS_INVALID", f"{path}.mechanism_refs", "Situated rule must resolve to registered mechanisms."))
         if not isinstance(rule.get("relation_depth"), str) or rule.get("relation_depth") not in ALLOWED_RELATION_DEPTHS:
             findings.append(_finding("SITUATED_RULE_RELATION_DEPTH_INVALID", f"{path}.relation_depth", "Relation depth must be explicit."))
+        relation_refs = rule.get("relation_refs")
+        if relation_refs is not None:
+            relation_ids = {item.get("id") for item in (model or {}).get("relations", []) if isinstance(item, dict)}
+            if not isinstance(relation_refs, list) or not relation_refs or any(value not in relation_ids for value in relation_refs):
+                findings.append(_finding("SITUATED_RULE_RELATION_REFS_INVALID", f"{path}.relation_refs", "Optional relation references must resolve to existing relation records."))
+        fruit_refs = rule.get("fruit_refs")
+        if fruit_refs is not None:
+            known_fruit_refs = {item.get("fruit_ref") for item in (model or {}).get("domain_registry", {}).get("generation_contract", {}).get("relational_fruit_model", {}).get("fruit_definitions", []) if isinstance(item, dict)}
+            if not isinstance(fruit_refs, list) or not fruit_refs or any(value not in known_fruit_refs for value in fruit_refs):
+                findings.append(_finding("SITUATED_RULE_FRUIT_REFS_INVALID", f"{path}.fruit_refs", "Optional fruit references must resolve to the relational fruit definition catalog."))
         faith_ref = rule.get("faith_relation_ref")
         if faith_ref is not None:
             faith_values = (model or {}).get("faith_relations", [])
@@ -628,7 +639,7 @@ def validate_domain_registry(registry: dict[str, Any], model: dict[str, Any] | N
 
 
 
-def _validate_relational_fruit_model(contract: Any, relation_by_id: dict[str, dict[str, Any]]) -> dict[str, Any]:
+def _validate_relational_fruit_model(contract: Any, relation_by_id: dict[str, dict[str, Any]], registry: dict[str, Any]) -> dict[str, Any]:
     """Validate 360-degree dual/triune relations and their distinct, evidence-bounded fruits."""
     findings: list[dict[str, str]] = []
     path = "generation_contract.relational_fruit_model"
@@ -644,7 +655,7 @@ def _validate_relational_fruit_model(contract: Any, relation_by_id: dict[str, di
     emergence = contract.get("relation_emergence")
     required_conditions = {
         "DISTINCT_IDENTITIES", "SHARED_FIELD_OR_CONTEXT", "MUTUAL_RECOGNITION_OR_ORIENTATION",
-        "INTERACTION_OR_CONTACT", "MANIFESTATION_CONDITIONS", "CONTINUITY_OR_SUSTAINABILITY"
+        "INTERACTION_OR_CONTACT", "MANIFESTATION_CONDITIONS"
     }
     if (
         not isinstance(emergence, dict)
@@ -657,9 +668,14 @@ def _validate_relational_fruit_model(contract: Any, relation_by_id: dict[str, di
         or not isinstance(emergence.get("necessary_conditions"), list)
         or not all(isinstance(value, str) for value in emergence.get("necessary_conditions", []))
         or not required_conditions.issubset(set(emergence.get("necessary_conditions", [])))
+        or emergence.get("continuity_is_not_required_for_relation_existence") is not True
+        or emergence.get("relation_may_be_transient") is not True
+        or emergence.get("depth_requires_continuity") is not True
+        or not isinstance(emergence.get("depth_conditions"), list)
+        or not {"CONTINUITY","NOURISHMENT","COHERENCE","RECIPROCITY","VALUE_CIRCULATION","FLOURISHING"}.issubset(set(emergence.get("depth_conditions", [])))
     ):
         findings.append(_finding("RELATION_EMERGENCE_CONTRACT_INCOMPLETE", path + ".relation_emergence",
-                                 "Relation must emerge as a distinct third term from participants and conditions; no nucleus owns relation exclusively."))
+                                 "A relation may be transient; continuity belongs to depth conditions, not to the minimum conditions for relation existence."))
 
     expected_nuclei = {
         "BRAHMA_SARASWATI": {"BRAHMA", "SARASWATI"},
@@ -709,6 +725,53 @@ def _validate_relational_fruit_model(contract: Any, relation_by_id: dict[str, di
         findings.append(_finding("INTERNAL_NUCLEUS_COVERAGE_INCOMPLETE", path + ".internal_nucleus_fruits",
                                  "All three internal dual relations and fruits are required."))
 
+    identity_self_relations = contract.get("identity_self_relations")
+    expected_self_relations = {
+        "BRAHMA": ("REL-SELF-BRAHMA-001", "FRUIT-SELF-BRAHMA-001", "BRAHMA_SARASWATI"),
+        "SARASWATI": ("REL-SELF-SARASWATI-001", "FRUIT-SELF-SARASWATI-001", "BRAHMA_SARASWATI"),
+        "VISHNU": ("REL-SELF-VISHNU-001", "FRUIT-SELF-VISHNU-001", "VISHNU_LAKSHMI"),
+        "LAKSHMI": ("REL-SELF-LAKSHMI-001", "FRUIT-SELF-LAKSHMI-001", "VISHNU_LAKSHMI"),
+        "SHIVA": ("REL-SELF-SHIVA-001", "FRUIT-SELF-SHIVA-001", "SHIVA_SHAKTI"),
+        "SHAKTI": ("REL-SELF-SHAKTI-001", "FRUIT-SELF-SHAKTI-001", "SHIVA_SHAKTI"),
+    }
+    seen_self: set[str] = set()
+    if not isinstance(identity_self_relations, list) or len(identity_self_relations) != 6:
+        findings.append(_finding("IDENTITY_SELF_RELATIONS_INCOMPLETE", path + ".identity_self_relations",
+                                 "The six identities require six explicit, co-present self-relations."))
+        identity_self_relations = []
+    for index, item in enumerate(identity_self_relations):
+        item_path = f"{path}.identity_self_relations[{index}]"
+        if not isinstance(item, dict):
+            findings.append(_finding("IDENTITY_SELF_RELATION_INVALID", item_path, "Identity self-relation must be an object."))
+            continue
+        identity = item.get("identity_ref")
+        expected = expected_self_relations.get(identity) if isinstance(identity, str) else None
+        relation = relation_by_id.get(item.get("relation_ref")) if isinstance(item.get("relation_ref"), str) else None
+        if expected is None or identity in seen_self:
+            findings.append(_finding("IDENTITY_SELF_RELATION_IDENTITY_INVALID", f"{item_path}.identity_ref",
+                                     "Each of the six identities must appear exactly once."))
+            continue
+        seen_self.add(identity)
+        expected_relation, expected_fruit, expected_nucleus = expected
+        if (
+            item.get("relation_ref") != expected_relation or item.get("fruit_ref") != expected_fruit
+            or item.get("nucleus_ref") != expected_nucleus or not isinstance(relation, dict)
+            or relation.get("scope") != "IDENTITY_SELF_REFLEXIVE"
+            or relation.get("participants") != [identity]
+            or relation.get("nucleus_ref") != expected_nucleus
+            or relation.get("fruit_ref") != expected_fruit
+            or relation.get("co_present_with_dual_and_tri_nucleus") is not True
+            or item.get("simultaneous") is not True
+            or item.get("fruit_status") not in {"HYPOTHESIS","NOT_OBSERVED","OBSERVED","VALIDATED"}
+            or item.get("manifestation_status") not in {"NOT_OBSERVED","OBSERVED","VALIDATED"}
+            or not isinstance(item.get("fruit_definition"), str) or not item["fruit_definition"].strip()
+        ):
+            findings.append(_finding("IDENTITY_SELF_RELATION_MISMATCH", item_path,
+                                     "Self-relation, single identity, nucleus, distinct fruit, co-presence and epistemic status must agree."))
+    if seen_self != set(expected_self_relations):
+        findings.append(_finding("IDENTITY_SELF_RELATION_COVERAGE_INCOMPLETE", path + ".identity_self_relations",
+                                 "All six identity self-relations are required."))
+
     depth = contract.get("depth_fruit")
     depth_relation = relation_by_id.get(depth.get("relation_ref")) if isinstance(depth, dict) and isinstance(depth.get("relation_ref"), str) else None
     if (
@@ -722,6 +785,8 @@ def _validate_relational_fruit_model(contract: Any, relation_by_id: dict[str, di
         or depth.get("manifestation_status") != "NOT_OBSERVED"
         or depth.get("depth_is_exclusive_to_one_nucleus") is not False
         or not isinstance(depth.get("definition"), str) or not depth["definition"].strip()
+        or not isinstance(depth_relation.get("conditions"), list)
+        or not any("depth" in value.lower() or "continuity" in value.lower() for value in depth_relation.get("conditions", []) if isinstance(value, str))
     ):
         findings.append(_finding("DEPTH_FRUIT_CONTRACT_INVALID", path + ".depth_fruit",
                                  "Depth is the proposed internal fruit of Vishnu–Lakshmi, without exclusive ownership or an unobserved manifestation claim."))
@@ -890,18 +955,60 @@ def _validate_relational_fruit_model(contract: Any, relation_by_id: dict[str, di
         findings.append(_finding("SYMBOLIC_MULTIPLICITY_CONTRACT_INVALID", path + ".symbolic_multiplicity",
                                  "Preserve the user's simultaneous symbolic 1/2/3/6/18 view without inventing the 18-part decomposition or treating it as arithmetic."))
 
+    multiplicity = contract.get("fruit_multiplicity_contract")
+    required_multiplicity_flags = (
+        "one_relation_may_generate_multiple_fruits","one_fruit_may_participate_in_multiple_relations",
+        "fruit_may_relate_to_originating_relation","fruit_may_relate_to_originating_participants",
+        "fruit_may_become_cause_or_participant_in_later_cycle","feedback_is_append_only",
+        "relation_and_fruit_identity_distinct","actual_fruit_observation_requires_evidence",
+        "no_one_to_one_cardinality_assumption","no_parallel_fruit_ledger",
+    )
+    if not isinstance(multiplicity, dict) or any(multiplicity.get(key) is not True for key in required_multiplicity_flags) or multiplicity.get("event_ledger_owner") != "EXISTING_FUSION_AND_HORIZON_UPDATE_CONTRACTS":
+        findings.append(_finding("FRUIT_MULTIPLICITY_CONTRACT_INVALID", path + ".fruit_multiplicity_contract",
+                                 "Fruit cardinality, recursive feedback, evidence and existing event-ledger ownership must remain explicit."))
+
+    fruit_definitions = contract.get("fruit_definitions")
+    fruit_definition_ids: set[str] = set()
+    if not isinstance(fruit_definitions, list) or len(fruit_definitions) < 13:
+        findings.append(_finding("FRUIT_DEFINITION_CATALOG_INCOMPLETE", path + ".fruit_definitions",
+                                 "The catalog must define the six self-relational, three internal, three cross-nucleus and one tri-nucleus fruit identities."))
+        fruit_definitions = []
+    for index, item in enumerate(fruit_definitions):
+        item_path = f"{path}.fruit_definitions[{index}]"
+        if not isinstance(item, dict):
+            findings.append(_finding("FRUIT_DEFINITION_INVALID", item_path, "Fruit definition must be an object."))
+            continue
+        fruit_id = item.get("fruit_ref")
+        refs = item.get("relation_refs")
+        if not isinstance(fruit_id, str) or not fruit_id or fruit_id in fruit_definition_ids:
+            findings.append(_finding("FRUIT_DEFINITION_ID_INVALID", f"{item_path}.fruit_ref", "Fruit definition IDs must be unique and non-empty."))
+        else:
+            fruit_definition_ids.add(fruit_id)
+        if not isinstance(refs, list) or not refs or any(not isinstance(value, str) or value not in relation_by_id for value in refs):
+            findings.append(_finding("FRUIT_DEFINITION_RELATIONS_INVALID", f"{item_path}.relation_refs", "Every fruit definition must reference one or more existing relations."))
+        if item.get("claim_status") not in {"HYPOTHESIS","OBSERVED","VALIDATED","UNSUPPORTED"} or item.get("manifestation_status") not in {"NOT_OBSERVED","OBSERVED","VALIDATED"} or item.get("classification") not in ALLOWED_FRUIT_CLASSIFICATIONS:
+            findings.append(_finding("FRUIT_DEFINITION_EPISTEMIC_STATE_INVALID", item_path, "Fruit claim, manifestation and classification states must be explicit."))
+        if not isinstance(item.get("name"), str) or not item["name"].strip() or not isinstance(item.get("definition"), str) or not item["definition"].strip():
+            findings.append(_finding("FRUIT_DEFINITION_TEXT_REQUIRED", item_path, "Fruit definition requires a name and a meaningful definition."))
+
     candidates = contract.get("derived_rule_candidates")
-    if not isinstance(candidates, list) or len(candidates) < 3 or any(
+    registered_rule_ids = {
+        item.get("id") for item in registry.get("situated_rules", [])
+        if isinstance(item, dict) and isinstance(item.get("id"), str)
+    } if isinstance(registry, dict) and isinstance(registry.get("situated_rules"), list) else set()
+    if not isinstance(candidates, list) or len(candidates) < 12 or any(
         not isinstance(item, dict) or item.get("status") != "PROPOSED_NOT_CANONIZED"
         or not isinstance(item.get("meaning"), str) or not item["meaning"].strip()
+        or item.get("id") not in registered_rule_ids
         for item in candidates
     ):
         findings.append(_finding("DERIVED_RULE_CANDIDATES_INVALID", path + ".derived_rule_candidates",
-                                 "New rule branches must remain explicit, sourced proposals until their genealogy and conflicts are audited."))
+                                 "Every derived branch must resolve to a registered situated rule and remain a sourced, non-canonized proposal."))
 
     return {
         "valid": not findings,
-        "relation_count": len(internal) + len(cross) + (1 if isinstance(triad, dict) else 0),
+        "relation_count": len(identity_self_relations) + len(internal) + len(cross) + (1 if isinstance(triad, dict) else 0),
+        "identity_self_relation_count": len(seen_self),
         "internal_nucleus_count": len(seen_internal),
         "cross_nucleus_pair_count": len(seen_cross),
         "dimensional_count": len(seen_dimensions),
@@ -1045,6 +1152,8 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
     relation_by_id: dict[str, dict[str, Any]] = {}
     pair_scopes: set[str] = set()
     cross_scopes: set[frozenset[str]] = set()
+    identity_self_scopes: set[str] = set()
+    identity_self_relation_counts: dict[str, int] = {}
     linked_identities: set[str] = set()
     for index, relation in enumerate(relations):
         path = f"relations[{index}]"
@@ -1159,6 +1268,24 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
             if not isinstance(mode_ref, str) or mode_ref not in {"CCxCC", "ROxRO"}:
                 findings.append(_finding("SELF_REFLEXIVE_MODE_INVALID", f"{path}.mode_ref",
                                          "Self-reflexive relations must declare CCxCC or ROxRO."))
+        elif scope == "IDENTITY_SELF_REFLEXIVE":
+            if len(participants) != 1 or participants[0] not in identity_to_nucleus:
+                findings.append(_finding("IDENTITY_SELF_REFLEXIVE_PARTICIPANT_INVALID", f"{path}.participants",
+                                         "IDENTITY_SELF_REFLEXIVE must name exactly one of the six declared divine identities."))
+            else:
+                identity = participants[0]
+                identity_self_scopes.add(identity)
+                identity_self_relation_counts[identity] = identity_self_relation_counts.get(identity, 0) + 1
+                linked_identities.add(identity)
+                if relation.get("nucleus_ref") != identity_to_nucleus[identity]:
+                    findings.append(_finding("IDENTITY_SELF_REFLEXIVE_NUCLEUS_MISMATCH", f"{path}.nucleus_ref",
+                                             "The self-relation must resolve to the identity's declared dual nucleus."))
+                if relation.get("relational_form") != "SELF_REFLEXIVE" or relation.get("co_present_with_dual_and_tri_nucleus") is not True or relation.get("simultaneous") is not True:
+                    findings.append(_finding("IDENTITY_SELF_REFLEXIVE_COPRESENCE_INVALID", path,
+                                             "Identity self-relations must be co-present with dual and tri-nucleus relations, not a prior or later exclusive stage."))
+                if identity_self_relation_counts[identity] > 1:
+                    findings.append(_finding("IDENTITY_SELF_REFLEXIVE_DUPLICATED", f"{path}.participants",
+                                             "Each identity has exactly one declared base self-relation in this contract."))
         elif scope == "FAITH_RELATION":
             if len(participants) != 2:
                 findings.append(_finding("FAITH_RELATION_PARTICIPANTS_INVALID", f"{path}.participants",
@@ -1253,11 +1380,17 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
         findings.append(_finding("IDENTITY_WITHOUT_RELATION", "relations",
                                  f"Identities absent from relation records: {sorted(missing_identity_links)}."))
 
+    expected_identity_self_relations = set(identity_to_nucleus)
+    if identity_self_scopes != expected_identity_self_relations:
+        findings.append(_finding("IDENTITY_SELF_RELATION_COVERAGE_INCOMPLETE", "relations",
+                                 f"Every one of the six identities requires a co-present self-relation; missing: {sorted(expected_identity_self_relations - identity_self_scopes)}."))
+
     domain_registry = model.get("domain_registry")
     generation_contract = domain_registry.get("generation_contract", {}) if isinstance(domain_registry, dict) else {}
     relational_fruit_result = _validate_relational_fruit_model(
         generation_contract.get("relational_fruit_model") if isinstance(generation_contract, dict) else None,
         relation_by_id,
+        domain_registry if isinstance(domain_registry, dict) else {},
     )
     findings.extend(relational_fruit_result["findings"])
 
@@ -1383,6 +1516,7 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
         "recursive_mode_count": recursive_mode_count,
         "relational_fruit_counts": {
             "total": relational_fruit_result["relation_count"],
+            "identity_self_relations": relational_fruit_result["identity_self_relation_count"],
             "internal_nuclei": relational_fruit_result["internal_nucleus_count"],
             "cross_nucleus_pairs": relational_fruit_result["cross_nucleus_pair_count"],
             "dimensions": relational_fruit_result["dimensional_count"],

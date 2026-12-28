@@ -5645,11 +5645,16 @@
     "cross_nucleus_relations": 3,
     "tri_nucleus_relations": 1,
     "dimensional_coverage": 3,
-    "derived_rule_candidates": 3,
+    "derived_rule_candidates": 15,
     "nested_cycle_phases": 3,
     "symbolic_relational_views": 18,
     "symbolic_18_mapping": "PENDING_EXPLICIT_DECOMPOSITION",
     "proposed_unique_undirected_affinity_pairs": 47,
-    "affinity_graph_state": "PROPOSED_CONCEPTUAL_AFFINITIES_NOT_RUNTIME_DEPENDENCIES"
+    "affinity_graph_state": "PROPOSED_CONCEPTUAL_AFFINITIES_NOT_RUNTIME_DEPENDENCIES",
+    "identity_self_relations": 6,
+    "total_explicit_relations": 13,
+    "depth_relation_ref": "REL-VL-001",
+    "depth_foundation_ref": "F-VL-001",
+    "relation_continuity_boundary": "CONTINUITY_NOT_REQUIRED_FOR_RELATION_EXISTENCE; REQUIRED_FOR_DEPTH"
   }
 }

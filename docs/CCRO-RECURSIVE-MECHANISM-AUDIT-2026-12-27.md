@@ -92,3 +92,10 @@ A especificação 360° está em docs/CCRO-360-TRIADIC-RELATIONAL-FRUITS-2026-12
 A auditoria deve verificar que início, meio e transmutação são processos completos: cada fase contém novamente início, meio e transmutação. A leitura autorreflexiva, dual e triúna permanece co-presente em cada uma. A ordem de apresentação não deve ser convertida em sequência exclusiva nem usada para apagar a simultaneidade.
 
 O número simbólico 18 é preservado como perspectiva recebida, mas sua decomposição ainda está pendente. O mecanismo anti-fabricação impede criar artificialmente 18 relações para satisfazer uma contagem não mapeada. O escopo epistemológico permanece aberto; a execução técnica permanece limitada e auditável.
+
+ 
+## Extensão — topologia relacional e autorrelação das seis identidades
+
+O escopo da auditoria recursiva passa a incluir MECH-RELATION-TOPOLOGY-001, mecanismo proposto para verificar seis autorrelações de identidade, três relações internas, três cruzadas e uma triúna, além de multiplicidade de frutos, participação dimensional e revisão 360°. Ele é registrado no mesmo domain_registry.mechanisms e no mesmo contrato de autoauditoria; não cria executor, fila ou ledger paralelo.
+
+O mecanismo deve auditar a si próprio e ser auditado pelos demais mecanismos. Seu estado é especificado no contrato, não demonstrado em runtime. A regra da pausa continua localizada: se uma identidade, relação, fruto ou vínculo não tiver sustentação, a operação afetada pausa, preserva o checkpoint, investiga a genealogia e só retoma após as condições de revisão, evidência e proveniência.

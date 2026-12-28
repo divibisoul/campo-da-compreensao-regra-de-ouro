@@ -225,3 +225,27 @@ As formas autorreflexiva, dual e triúna são perspectivas co-presentes na leitu
 O contrato preserva as perspectivas simbólicas 1, 2, 3, 6 e 18. A decomposição específica das 18 perspectivas ainda está pendente de mapeamento explícito; por isso o modelo não inventa 18 relações nem declara que o número seja uma equivalência aritmética. A abertura epistemológica permanece sem teto arbitrário, enquanto cada execução técnica continua delimitada, autorizada, rastreável e retomável.
 
 O validador exige as três fases externas, o ciclo completo dentro de cada uma, as formas autorreflexiva/dual/triúna co-presentes e a declaração explícita do estado pendente da decomposição das 18 perspectivas.
+
+ 
+## 15. Correção genealógica: relação existente, profundidade sustentada
+
+Continuidade não é condição necessária para que exista uma relação. Uma interação pode ser breve e ainda constituir relação. Continuidade nutrida, coerência, reciprocidade, circulação de valor e florescimento são condições para profundidade, não filtros para negar a existência de relações.
+
+- Condições mínimas da relação: identidades distinguíveis, campo/contexto compartilhado, reconhecimento/orientação, interação/contato e condições de manifestação.
+- Condições de profundidade: continuidade, nutrição, coerência, reciprocidade, circulação de valor e florescimento.
+
+A profundidade permanece como fruto predominante proposto da relação interna Viṣṇu–Lakṣmī, sem exclusividade. O fundamento da regra de profundidade foi corrigido para F-VL-001, preservando P-VL-001. A relação cruzada Brahmā–Sarasvatī ↔ Viṣṇu–Lakṣmī permanece separada.
+
+## 16. Autorrelação de cada identidade e co-presença
+
+Foram acrescentadas seis relações autorreflexivas, uma para Brahmā, Sarasvatī, Viṣṇu, Lakṣmī, Śiva e Śakti. Elas não são etapas anteriores ou posteriores às relações duais, cruzadas e triúnas: são perspectivas co-presentes. Cada autorrelação possui referência de fruto própria, com conteúdo específico ainda aberto à investigação e estado NÃO OBSERVADO/HIPÓTESE.
+
+A cobertura explícita contém seis autorrelações de identidade, três relações internas duais, três relações cruzadas entre núcleos completos e uma relação triúna: treze relações modeladas. Isso não resolve por decreto a decomposição simbólica das dezoito perspectivas; ela permanece pendente.
+
+## 17. Frutos, multiplicidade e genealogia
+
+Uma relação pode gerar um ou mais frutos. Um fruto pode relacionar-se com a relação de origem, com os participantes e com relações posteriores; pode tornar-se causa ou participante em outro ciclo. A referência ou definição do fruto não prova que ele se manifestou. O catálogo de definições é conceitual; evidências e eventos continuam sob os contratos existentes de fusion/horizon_update, sem ledger paralelo.
+
+Foram acrescentados fundamentos para as condições de sustentação/florescimento e de consciência/potência; princípios de inteligibilidade geradora e transmutação consciente; leis relacionais propostas para profundidade e transmutação; e ramificações de regras situadas, todas PROPOSTAS NÃO CANONIZADAS. O validador exige que cada candidata se resolva para uma regra registrada e que as referências de fundamento, princípio, lei, mecanismo, relação e fruto sejam resolvidas.
+
+Estado: contrato e validador estrutural atualizados; cinco testes de regressão acrescentados; execução dos testes e CI ainda não demonstradas; nenhuma implantação distribuída, manifestação observada ou canonização é alegada.

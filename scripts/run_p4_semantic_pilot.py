@@ -131,6 +131,30 @@ def run_p4_semantic_pilot(
         raise ValueError("P3_BASELINE_CI_NOT_GREEN")
     if p3_ci.get("smoke_test", {}).get("cycle_executed_count") != 0:
         raise ValueError("P3_BASELINE_MUST_NOT_CLAIM_CYCLE_EXECUTION")
+    u1_contract = [
+        {
+            "id": item.get("id"),
+            "name": item.get("name"),
+            "question": item.get("question"),
+            "user_defined_criteria": item.get("user_defined_criteria"),
+        }
+        for item in u1_record.get("gate_contract", [])
+        if isinstance(item, dict)
+    ]
+    config_contract = [
+        {
+            "id": item.get("id"),
+            "name": item.get("name"),
+            "question": item.get("question"),
+            "user_defined_criteria": item.get("user_defined_criteria"),
+        }
+        for item in config.get("gate_criteria", [])
+        if isinstance(item, dict)
+    ]
+    if u1_contract != config_contract:
+        raise ValueError("U1_U2_GATE_CONTRACT_MISMATCH")
+    if p3_ci.get("smoke_test", {}).get("gate_sequence") != list(EXPECTED_GATE_IDS):
+        raise ValueError("P3_BASELINE_GATE_SEQUENCE_MISMATCH")
 
     # Verify the model's declared Git blob pins for the P3 implementation inputs.
     declared_refs = {
@@ -171,6 +195,10 @@ def run_p4_semantic_pilot(
             target_by_id[target_id] = item
     if set(target_by_id) != set(PILOT_TARGET_IDS):
         raise ValueError(f"PILOT_TARGET_SET_INCOMPLETE:{sorted(target_by_id)}")
+    if any(item.get("cycle_executed") is not False for item in targets):
+        raise ValueError("GLOBAL_TARGET_INVENTORY_MUST_REMAIN_UNEXECUTED")
+    if any(target_by_id[item].get("cycle_executed") is not False for item in PILOT_TARGET_IDS):
+        raise ValueError("PILOT_TARGET_MUST_REMAIN_NON_PRODUCTION")
     if target_by_id["RO-ORG-07"].get("component_role") != "organ":
         raise ValueError("RO_ORG_07_TARGET_IDENTITY_INVALID")
     if [target_by_id[item].get("sequence_index") for item in EXPECTED_GATE_IDS] != [1, 2, 3]:
@@ -218,7 +246,11 @@ def run_p4_semantic_pilot(
         raise ValueError("GATE_CONTRACT_INVALID:" + json.dumps(gate_findings, ensure_ascii=False, sort_keys=True))
 
     gate_universe_counts: dict[str, int] = {}
+    if len(gate_results) != 3:
+        raise ValueError("PILOT_REQUIRES_EXACTLY_THREE_GATE_RESULTS")
     for result in gate_results:
+        if result.get("status") not in {"PASS", "COMPLETED"}:
+            raise ValueError(f"GATE_RESULT_STATUS_INVALID:{result.get('gate_id')}")
         ok, reason = verify_evidence_refs(result["evidence_refs"], root)
         if not ok:
             raise ValueError(f"GATE_EVIDENCE_INVALID:{result['gate_id']}:{reason}")
@@ -438,8 +470,11 @@ def run_p4_semantic_pilot(
         "pilot_id": "P4-RO-ORG-07-GATE-ORDER-001",
         "selected_target_ids": list(PILOT_TARGET_IDS),
         "selected_target_count": len(PILOT_TARGET_IDS),
+        "global_target_inventory_count": len(targets),
+        "global_target_execution_count": 0,
         "gate_results": [{"gate_id":x["gate_id"],"status":x["status"]} for x in gate_results],
         "gate_definition_claim_state": gate_definition_claim_state,
+        "gate_definition_claim_basis": "3/3 universes; U1 is a recovered prior-conversation summary, not a verbatim transcript; U2/U3 confirm implementation, not original intent independently.",
         "operational_capability_claim_state": operational_capability_claim_state,
         "maturity_state_before_reopen": "TESTED",
         "maturity_state_after_reopen": "INVESTIGATED",
@@ -464,6 +499,8 @@ def run_p4_semantic_pilot(
         "pilot_id": state["pilot_id"],
         "selected_target_ids": state["selected_target_ids"],
         "selected_target_count": state["selected_target_count"],
+        "global_target_inventory_count": state["global_target_inventory_count"],
+        "global_target_execution_count": state["global_target_execution_count"],
         "gate_statuses": state["gate_results"],
         "gate1_universe_count": gate_universe_counts["GATE-1"],
         "gate_definition_claim_state": gate_definition_claim_state,

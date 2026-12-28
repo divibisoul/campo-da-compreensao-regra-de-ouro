@@ -48,7 +48,11 @@
     "pr41_ci_result": "SUCCESS",
     "pr41_test_count": 279,
     "main_protection_read": "HTTP_403_RESOURCE_NOT_ACCESSIBLE_BY_INTEGRATION",
-    "snapshot_time": "2026-12-28"
+    "snapshot_time": "2026-12-28",
+    "recovery_ci_run_id": "52409938569",
+    "recovery_ci_result": "SUCCESS",
+    "recovery_ci_head_sha": "bdd1482bfdd535fe918e2b2e5cf46004f7e2ab50",
+    "recovery_tests_passed": 10
   },
   "mechanism_count": 7,
   "mechanisms": [
@@ -142,9 +146,9 @@
         ]
       },
       "manifestation": {
-        "status": "IMPLEMENTED_IN_RECOVERY_BRANCH",
+        "status": "IMPLEMENTED_AND_CI_VERIFIED",
         "observed_in_branch": true,
-        "ci_status": "PENDING",
+        "ci_status": "SUCCESS",
         "artifact_refs": [
           "data/ccro-self-application-recovery.v1.json",
           "schemas/ccro-self-application-recovery.v1.schema.json",
@@ -161,6 +165,16 @@
             "PR#41"
           ],
           "crosswalk_required": true
+        },
+        "ci_evidence": {
+          "run_id": "52409938569",
+          "run_number": 4,
+          "result": "SUCCESS",
+          "head_sha": "bdd1482bfdd535fe918e2b2e5cf46004f7e2ab50",
+          "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52409938569",
+          "recovery_tests_passed": 10,
+          "schema_validation": true,
+          "register_validation": true
         }
       },
       "fruit": {
@@ -257,9 +271,9 @@
         ]
       },
       "manifestation": {
-        "status": "IMPLEMENTED_IN_RECOVERY_BRANCH",
+        "status": "IMPLEMENTED_AND_CI_VERIFIED",
         "observed_in_branch": true,
-        "ci_status": "PENDING",
+        "ci_status": "SUCCESS",
         "artifact_refs": [
           "data/ccro-self-application-recovery.v1.json",
           "schemas/ccro-self-application-recovery.v1.schema.json",
@@ -273,6 +287,16 @@
           "requires_observed_fruit": true,
           "bounded_relational_cycle_required": true,
           "cycle_execution_claim_allowed": false
+        },
+        "ci_evidence": {
+          "run_id": "52409938569",
+          "run_number": 4,
+          "result": "SUCCESS",
+          "head_sha": "bdd1482bfdd535fe918e2b2e5cf46004f7e2ab50",
+          "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52409938569",
+          "recovery_tests_passed": 10,
+          "schema_validation": true,
+          "register_validation": true
         }
       },
       "fruit": {
@@ -381,9 +405,9 @@
         ]
       },
       "manifestation": {
-        "status": "IMPLEMENTED_IN_RECOVERY_BRANCH",
+        "status": "IMPLEMENTED_AND_CI_VERIFIED",
         "observed_in_branch": true,
-        "ci_status": "PENDING",
+        "ci_status": "SUCCESS",
         "artifact_refs": [
           "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
           "data/ccro-self-application-recovery.v1.json",
@@ -403,6 +427,16 @@
             "application"
           ],
           "source_gaps_allowed": true
+        },
+        "ci_evidence": {
+          "run_id": "52409938569",
+          "run_number": 4,
+          "result": "SUCCESS",
+          "head_sha": "bdd1482bfdd535fe918e2b2e5cf46004f7e2ab50",
+          "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52409938569",
+          "recovery_tests_passed": 10,
+          "schema_validation": true,
+          "register_validation": true
         }
       },
       "fruit": {
@@ -507,9 +541,9 @@
         ]
       },
       "manifestation": {
-        "status": "IMPLEMENTED_IN_RECOVERY_BRANCH",
+        "status": "IMPLEMENTED_AND_CI_VERIFIED",
         "observed_in_branch": true,
-        "ci_status": "PENDING",
+        "ci_status": "SUCCESS",
         "artifact_refs": [
           "data/ccro-self-application-recovery.v1.json",
           "schemas/ccro-self-application-recovery.v1.schema.json",
@@ -536,6 +570,16 @@
           "canonical_definitions": [],
           "reserved": true,
           "analogical_substitution_allowed": false
+        },
+        "ci_evidence": {
+          "run_id": "52409938569",
+          "run_number": 4,
+          "result": "SUCCESS",
+          "head_sha": "bdd1482bfdd535fe918e2b2e5cf46004f7e2ab50",
+          "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52409938569",
+          "recovery_tests_passed": 10,
+          "schema_validation": true,
+          "register_validation": true
         }
       },
       "fruit": {
@@ -652,9 +696,9 @@
         ]
       },
       "manifestation": {
-        "status": "IMPLEMENTED_IN_RECOVERY_BRANCH",
+        "status": "IMPLEMENTED_AND_CI_VERIFIED",
         "observed_in_branch": true,
-        "ci_status": "PENDING",
+        "ci_status": "SUCCESS",
         "artifact_refs": [
           "data/ccro-self-application-recovery.v1.json",
           "schemas/ccro-self-application-recovery.v1.schema.json",
@@ -678,6 +722,16 @@
           "global_e2e_verified": false,
           "owner_transfer_allowed": false,
           "per_flow_pause": true
+        },
+        "ci_evidence": {
+          "run_id": "52409938569",
+          "run_number": 4,
+          "result": "SUCCESS",
+          "head_sha": "bdd1482bfdd535fe918e2b2e5cf46004f7e2ab50",
+          "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52409938569",
+          "recovery_tests_passed": 10,
+          "schema_validation": true,
+          "register_validation": true
         }
       },
       "fruit": {
@@ -775,9 +829,9 @@
         ]
       },
       "manifestation": {
-        "status": "IMPLEMENTED_IN_RECOVERY_BRANCH",
+        "status": "IMPLEMENTED_AND_CI_VERIFIED",
         "observed_in_branch": true,
-        "ci_status": "PENDING",
+        "ci_status": "SUCCESS",
         "artifact_refs": [
           "data/ccro-self-application-recovery.v1.json",
           "schemas/ccro-self-application-recovery.v1.schema.json",
@@ -791,6 +845,16 @@
           "write_attempted": false,
           "main_modified": false,
           "protection_claim_allowed": false
+        },
+        "ci_evidence": {
+          "run_id": "52409938569",
+          "run_number": 4,
+          "result": "SUCCESS",
+          "head_sha": "bdd1482bfdd535fe918e2b2e5cf46004f7e2ab50",
+          "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52409938569",
+          "recovery_tests_passed": 10,
+          "schema_validation": true,
+          "register_validation": true
         }
       },
       "fruit": {
@@ -888,9 +952,9 @@
         ]
       },
       "manifestation": {
-        "status": "IMPLEMENTED_IN_RECOVERY_BRANCH",
+        "status": "IMPLEMENTED_AND_CI_VERIFIED",
         "observed_in_branch": true,
-        "ci_status": "PENDING",
+        "ci_status": "SUCCESS",
         "artifact_refs": [
           "README.md",
           "README_PROJECT.md",
@@ -905,6 +969,16 @@
           "main_readme_updated": false,
           "stale_pr41_head_corrected": true,
           "main_update_requires_merge": true
+        },
+        "ci_evidence": {
+          "run_id": "52409938569",
+          "run_number": 4,
+          "result": "SUCCESS",
+          "head_sha": "bdd1482bfdd535fe918e2b2e5cf46004f7e2ab50",
+          "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52409938569",
+          "recovery_tests_passed": 10,
+          "schema_validation": true,
+          "register_validation": true
         }
       },
       "fruit": {

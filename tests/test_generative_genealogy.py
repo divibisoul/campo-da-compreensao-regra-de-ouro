@@ -415,5 +415,34 @@ class GenerativeGenealogyTests(unittest.TestCase):
         self.assertIn("LAW-DEPTH-001", rule["law_refs"])
         self.assertEqual(rule["relation_refs"], ["REL-VL-001"])
 
+    def test_one_relation_can_reference_multiple_distinct_fruits(self):
+        candidate = deepcopy(self.model)
+        relation = next(x for x in candidate["relations"] if x["id"] == "REL-BS-001")
+        extra = "FRUIT-EXTRA-BS-001"
+        relation["fruit_refs"].append(extra)
+        candidate["domain_registry"]["generation_contract"]["relational_fruit_model"]["fruit_definitions"].append({
+            "fruit_ref": extra,
+            "relation_refs": ["REL-BS-001"],
+            "participant_refs": ["BRAHMA", "SARASWATI"],
+            "name": "Fruto adicional proposto da relação Brahmā–Sarasvatī",
+            "definition": "Fruto adicional ainda a investigar; não observado.",
+            "claim_status": "HYPOTHESIS",
+            "manifestation_status": "NOT_OBSERVED",
+            "classification": "INDETERMINATE"
+        })
+        result = validate_core_model(candidate)
+        self.assertTrue(result["valid"], result["findings"])
+
+    def test_one_fruit_can_participate_in_multiple_relations_with_all_participants_preserved(self):
+        candidate = deepcopy(self.model)
+        shared_fruit = "FRUIT-REF-VL-001"
+        cross = next(x for x in candidate["relations"] if x["id"] == "REL-BS-VL-001")
+        cross["fruit_refs"].append(shared_fruit)
+        fruit = next(x for x in candidate["domain_registry"]["generation_contract"]["relational_fruit_model"]["fruit_definitions"] if x["fruit_ref"] == shared_fruit)
+        fruit["relation_refs"].append("REL-BS-VL-001")
+        fruit["participant_refs"] = ["VISHNU", "LAKSHMI", "BRAHMA", "SARASWATI"]
+        result = validate_core_model(candidate)
+        self.assertTrue(result["valid"], result["findings"])
+
 if __name__ == "__main__":
     unittest.main()

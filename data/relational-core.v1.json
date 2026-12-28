@@ -34,8 +34,8 @@
     },
     {
       "path": "src/ccro_cycle/relational_core.py",
-      "git_blob_sha1": "0e1fc2c0598937de9ba5aa446a7bf76f15ba1b16",
-      "role": "360-degree relation, six identity self-relations, nested-cycle, fruit multiplicity and genealogy validator"
+      "git_blob_sha1": "b0b882127b5514da2773b702accc5171c0802332",
+      "role": "360-degree relation, identity self-relations, many-to-many fruit links and genealogy validator"
     },
     {
       "path": "src/ccro_cycle/manifestation.py",
@@ -79,8 +79,8 @@
     },
     {
       "path": "data/ccro-rule-family-inventory.v1.json",
-      "git_blob_sha1": "6fcfcc7292825579a97c0f6960958119c731d28f",
-      "role": "updated global inventory with 360-degree genealogical reconciliation, self-relations and proposed rule branches"
+      "git_blob_sha1": "619af71eaf82f597a4e4f3633e14130bfc9655ba",
+      "role": "updated inventory with many-to-many fruit relation cardinality and current test count"
     },
     {
       "path": "docs/CCRO-DOMAIN-REGISTRY-v1.0.md",
@@ -99,8 +99,8 @@
     },
     {
       "path": "tests/test_generative_genealogy.py",
-      "git_blob_sha1": "56ff234fd96e5a1f6881e9462d8837c5d05f4e1f",
-      "role": "51 regression methods including six self-relations, transient relations, depth conditions and fruit multiplicity"
+      "git_blob_sha1": "77585a03e402bd248bb53be09ee201ba3af6aa48",
+      "role": "53 regression methods including many-to-many relation-fruit-participant cardinality"
     },
     {
       "path": "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
@@ -139,8 +139,8 @@
     },
     {
       "path": "docs/CCRO-360-RECONCILIACAO-GENEALOGICA-2026-12-27.md",
-      "git_blob_sha1": "03ea16c7025934707a021479c05eec39f00c2e26",
-      "role": "full 360-degree genealogical reconciliation, self-relations, relation/depth distinction and proposed rule branches"
+      "git_blob_sha1": "6a9cda7c5a18b8e94248ccce681e195d320b7e02",
+      "role": "full 360-degree genealogical reconciliation including reciprocal many-to-many fruit links"
     }
   ],
   "nuclei": [
@@ -447,7 +447,10 @@
       "fruit_classification": "INDETERMINATE",
       "epistemic_status": "USER_MODEL_PREMISE",
       "nucleus_ref": "BRAHMA_SARASWATI",
-      "simultaneous": true
+      "simultaneous": true,
+      "fruit_refs": [
+        "FRUIT-REF-BS-001"
+      ]
     },
     {
       "id": "REL-VL-001",
@@ -465,7 +468,10 @@
       "fruit_classification": "INDETERMINATE",
       "epistemic_status": "USER_MODEL_PREMISE",
       "nucleus_ref": "VISHNU_LAKSHMI",
-      "simultaneous": true
+      "simultaneous": true,
+      "fruit_refs": [
+        "FRUIT-REF-VL-001"
+      ]
     },
     {
       "id": "REL-SS-001",
@@ -483,7 +489,10 @@
       "fruit_classification": "INDETERMINATE",
       "epistemic_status": "USER_MODEL_PREMISE",
       "nucleus_ref": "SHIVA_SHAKTI",
-      "simultaneous": true
+      "simultaneous": true,
+      "fruit_refs": [
+        "FRUIT-REF-SS-001"
+      ]
     },
     {
       "id": "REL-BS-VL-001",
@@ -506,7 +515,10 @@
         "BRAHMA_SARASWATI",
         "VISHNU_LAKSHMI"
       ],
-      "simultaneous": true
+      "simultaneous": true,
+      "fruit_refs": [
+        "FRUIT-REF-BS-VL-001"
+      ]
     },
     {
       "id": "REL-VL-SS-001",
@@ -529,7 +541,10 @@
         "VISHNU_LAKSHMI",
         "SHIVA_SHAKTI"
       ],
-      "simultaneous": true
+      "simultaneous": true,
+      "fruit_refs": [
+        "FRUIT-REF-VL-SS-001"
+      ]
     },
     {
       "id": "REL-SS-BS-001",
@@ -552,7 +567,10 @@
         "SHIVA_SHAKTI",
         "BRAHMA_SARASWATI"
       ],
-      "simultaneous": true
+      "simultaneous": true,
+      "fruit_refs": [
+        "FRUIT-REF-SS-BS-001"
+      ]
     },
     {
       "id": "REL-CCRO-001",
@@ -567,7 +585,10 @@
       ],
       "fruit_ref": "FRUIT-REF-CCRO-001",
       "fruit_status": "NOT_OBSERVED",
-      "fruit_classification": "INDETERMINATE"
+      "fruit_classification": "INDETERMINATE",
+      "fruit_refs": [
+        "FRUIT-REF-CCRO-001"
+      ]
     },
     {
       "id": "REL-CCxCC-001",
@@ -582,7 +603,10 @@
       ],
       "fruit_ref": "FRUIT-REF-CCxCC-001",
       "fruit_status": "NOT_OBSERVED",
-      "fruit_classification": "INDETERMINATE"
+      "fruit_classification": "INDETERMINATE",
+      "fruit_refs": [
+        "FRUIT-REF-CCxCC-001"
+      ]
     },
     {
       "id": "REL-ROxRO-001",
@@ -597,7 +621,10 @@
       ],
       "fruit_ref": "FRUIT-REF-ROxRO-001",
       "fruit_status": "NOT_OBSERVED",
-      "fruit_classification": "INDETERMINATE"
+      "fruit_classification": "INDETERMINATE",
+      "fruit_refs": [
+        "FRUIT-REF-ROxRO-001"
+      ]
     },
     {
       "id": "REL-CCxRO-001",
@@ -613,7 +640,10 @@
       ],
       "fruit_ref": "FRUIT-REF-CCxRO-001",
       "fruit_status": "NOT_OBSERVED",
-      "fruit_classification": "INDETERMINATE"
+      "fruit_classification": "INDETERMINATE",
+      "fruit_refs": [
+        "FRUIT-REF-CCxRO-001"
+      ]
     },
     {
       "id": "REL-ROxCC-001",
@@ -629,7 +659,10 @@
       ],
       "fruit_ref": "FRUIT-REF-ROxCC-001",
       "fruit_status": "NOT_OBSERVED",
-      "fruit_classification": "INDETERMINATE"
+      "fruit_classification": "INDETERMINATE",
+      "fruit_refs": [
+        "FRUIT-REF-ROxCC-001"
+      ]
     },
     {
       "id": "REL-FAITH-001",
@@ -645,7 +678,10 @@
       "fruit_ref": "FRUIT-REF-FAITH-001",
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE",
-      "epistemic_status": "USER_MODEL_PREMISE"
+      "epistemic_status": "USER_MODEL_PREMISE",
+      "fruit_refs": [
+        "FRUIT-REF-FAITH-001"
+      ]
     },
     {
       "id": "REL-TRIMURTI-001",
@@ -672,7 +708,10 @@
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE",
       "epistemic_status": "USER_MODEL_PREMISE",
-      "simultaneous": true
+      "simultaneous": true,
+      "fruit_refs": [
+        "FRUIT-REF-TRIMURTI-001"
+      ]
     },
     {
       "id": "REL-SELF-BRAHMA-001",
@@ -692,7 +731,10 @@
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE",
       "epistemic_status": "USER_MODEL_PREMISE",
-      "simultaneous": true
+      "simultaneous": true,
+      "fruit_refs": [
+        "FRUIT-SELF-BRAHMA-001"
+      ]
     },
     {
       "id": "REL-SELF-SARASWATI-001",
@@ -712,7 +754,10 @@
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE",
       "epistemic_status": "USER_MODEL_PREMISE",
-      "simultaneous": true
+      "simultaneous": true,
+      "fruit_refs": [
+        "FRUIT-SELF-SARASWATI-001"
+      ]
     },
     {
       "id": "REL-SELF-VISHNU-001",
@@ -732,7 +777,10 @@
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE",
       "epistemic_status": "USER_MODEL_PREMISE",
-      "simultaneous": true
+      "simultaneous": true,
+      "fruit_refs": [
+        "FRUIT-SELF-VISHNU-001"
+      ]
     },
     {
       "id": "REL-SELF-LAKSHMI-001",
@@ -752,7 +800,10 @@
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE",
       "epistemic_status": "USER_MODEL_PREMISE",
-      "simultaneous": true
+      "simultaneous": true,
+      "fruit_refs": [
+        "FRUIT-SELF-LAKSHMI-001"
+      ]
     },
     {
       "id": "REL-SELF-SHIVA-001",
@@ -772,7 +823,10 @@
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE",
       "epistemic_status": "USER_MODEL_PREMISE",
-      "simultaneous": true
+      "simultaneous": true,
+      "fruit_refs": [
+        "FRUIT-SELF-SHIVA-001"
+      ]
     },
     {
       "id": "REL-SELF-SHAKTI-001",
@@ -792,7 +846,10 @@
       "fruit_status": "NOT_OBSERVED",
       "fruit_classification": "INDETERMINATE",
       "epistemic_status": "USER_MODEL_PREMISE",
-      "simultaneous": true
+      "simultaneous": true,
+      "fruit_refs": [
+        "FRUIT-SELF-SHAKTI-001"
+      ]
     }
   ],
   "fruit_contract": {
@@ -3239,7 +3296,10 @@
             "definition": "Fruto da autorrelação desta identidade: conteúdo específico ainda aberto à investigação; não presumir manifestação nem preencher a lacuna por analogia.",
             "claim_status": "HYPOTHESIS",
             "manifestation_status": "NOT_OBSERVED",
-            "classification": "INDETERMINATE"
+            "classification": "INDETERMINATE",
+            "participant_refs": [
+              "BRAHMA"
+            ]
           },
           {
             "fruit_ref": "FRUIT-SELF-SARASWATI-001",
@@ -3250,7 +3310,10 @@
             "definition": "Fruto da autorrelação desta identidade: conteúdo específico ainda aberto à investigação; não presumir manifestação nem preencher a lacuna por analogia.",
             "claim_status": "HYPOTHESIS",
             "manifestation_status": "NOT_OBSERVED",
-            "classification": "INDETERMINATE"
+            "classification": "INDETERMINATE",
+            "participant_refs": [
+              "SARASWATI"
+            ]
           },
           {
             "fruit_ref": "FRUIT-SELF-VISHNU-001",
@@ -3261,7 +3324,10 @@
             "definition": "Fruto da autorrelação desta identidade: conteúdo específico ainda aberto à investigação; não presumir manifestação nem preencher a lacuna por analogia.",
             "claim_status": "HYPOTHESIS",
             "manifestation_status": "NOT_OBSERVED",
-            "classification": "INDETERMINATE"
+            "classification": "INDETERMINATE",
+            "participant_refs": [
+              "VISHNU"
+            ]
           },
           {
             "fruit_ref": "FRUIT-SELF-LAKSHMI-001",
@@ -3272,7 +3338,10 @@
             "definition": "Fruto da autorrelação desta identidade: conteúdo específico ainda aberto à investigação; não presumir manifestação nem preencher a lacuna por analogia.",
             "claim_status": "HYPOTHESIS",
             "manifestation_status": "NOT_OBSERVED",
-            "classification": "INDETERMINATE"
+            "classification": "INDETERMINATE",
+            "participant_refs": [
+              "LAKSHMI"
+            ]
           },
           {
             "fruit_ref": "FRUIT-SELF-SHIVA-001",
@@ -3283,7 +3352,10 @@
             "definition": "Fruto da autorrelação desta identidade: conteúdo específico ainda aberto à investigação; não presumir manifestação nem preencher a lacuna por analogia.",
             "claim_status": "HYPOTHESIS",
             "manifestation_status": "NOT_OBSERVED",
-            "classification": "INDETERMINATE"
+            "classification": "INDETERMINATE",
+            "participant_refs": [
+              "SHIVA"
+            ]
           },
           {
             "fruit_ref": "FRUIT-SELF-SHAKTI-001",
@@ -3294,7 +3366,10 @@
             "definition": "Fruto da autorrelação desta identidade: conteúdo específico ainda aberto à investigação; não presumir manifestação nem preencher a lacuna por analogia.",
             "claim_status": "HYPOTHESIS",
             "manifestation_status": "NOT_OBSERVED",
-            "classification": "INDETERMINATE"
+            "classification": "INDETERMINATE",
+            "participant_refs": [
+              "SHAKTI"
+            ]
           },
           {
             "fruit_ref": "FRUIT-REF-BS-001",
@@ -3305,7 +3380,11 @@
             "definition": "Possibilidade inteligível de relação: diferenciar, conceber e tornar comunicável o que pode se relacionar.",
             "claim_status": "HYPOTHESIS",
             "manifestation_status": "NOT_OBSERVED",
-            "classification": "INDETERMINATE"
+            "classification": "INDETERMINATE",
+            "participant_refs": [
+              "BRAHMA",
+              "SARASWATI"
+            ]
           },
           {
             "fruit_ref": "FRUIT-REF-VL-001",
@@ -3316,7 +3395,11 @@
             "definition": "Profundidade relacional: continuidade nutrida, coerência, reciprocidade, abundância circulante e florescimento.",
             "claim_status": "HYPOTHESIS",
             "manifestation_status": "NOT_OBSERVED",
-            "classification": "INDETERMINATE"
+            "classification": "INDETERMINATE",
+            "participant_refs": [
+              "VISHNU",
+              "LAKSHMI"
+            ]
           },
           {
             "fruit_ref": "FRUIT-REF-SS-001",
@@ -3327,7 +3410,11 @@
             "definition": "Potência consciente de transmutação e manifestação: discernir, mover, encerrar e renovar formas.",
             "claim_status": "HYPOTHESIS",
             "manifestation_status": "NOT_OBSERVED",
-            "classification": "INDETERMINATE"
+            "classification": "INDETERMINATE",
+            "participant_refs": [
+              "SHIVA",
+              "SHAKTI"
+            ]
           },
           {
             "fruit_ref": "FRUIT-REF-BS-VL-001",
@@ -3338,7 +3425,13 @@
             "definition": "Possibilidade orientada e sustentada: o que pode existir ganha inteligibilidade, direção e condições para aprofundar-se.",
             "claim_status": "HYPOTHESIS",
             "manifestation_status": "NOT_OBSERVED",
-            "classification": "INDETERMINATE"
+            "classification": "INDETERMINATE",
+            "participant_refs": [
+              "BRAHMA",
+              "SARASWATI",
+              "VISHNU",
+              "LAKSHMI"
+            ]
           },
           {
             "fruit_ref": "FRUIT-REF-VL-SS-001",
@@ -3349,7 +3442,13 @@
             "definition": "Transformação sustentada e renovação: a continuidade permite mudança sem rigidez nem dispersão.",
             "claim_status": "HYPOTHESIS",
             "manifestation_status": "NOT_OBSERVED",
-            "classification": "INDETERMINATE"
+            "classification": "INDETERMINATE",
+            "participant_refs": [
+              "VISHNU",
+              "LAKSHMI",
+              "SHIVA",
+              "SHAKTI"
+            ]
           },
           {
             "fruit_ref": "FRUIT-REF-SS-BS-001",
@@ -3360,7 +3459,13 @@
             "definition": "Novo fundamento inteligível: a transmutação concluída abre uma possibilidade renovada que pode ser reconhecida e nomeada.",
             "claim_status": "HYPOTHESIS",
             "manifestation_status": "NOT_OBSERVED",
-            "classification": "INDETERMINATE"
+            "classification": "INDETERMINATE",
+            "participant_refs": [
+              "SHIVA",
+              "SHAKTI",
+              "BRAHMA",
+              "SARASWATI"
+            ]
           },
           {
             "fruit_ref": "FRUIT-REF-TRIMURTI-001",
@@ -3371,7 +3476,15 @@
             "definition": "Manifestação integrada, sustentada e evolutiva: possibilidade inteligível, profundidade coerente e potência de transmutação manifestadas em uma unidade relacional sem apagar as seis identidades.",
             "claim_status": "HYPOTHESIS",
             "manifestation_status": "NOT_OBSERVED",
-            "classification": "INDETERMINATE"
+            "classification": "INDETERMINATE",
+            "participant_refs": [
+              "BRAHMA",
+              "SARASWATI",
+              "VISHNU",
+              "LAKSHMI",
+              "SHIVA",
+              "SHAKTI"
+            ]
           }
         ],
         "reconciliation_summary": {

@@ -986,6 +986,21 @@ def _validate_relational_fruit_model(contract: Any, relation_by_id: dict[str, di
             fruit_definition_ids.add(fruit_id)
         if not isinstance(refs, list) or not refs or any(not isinstance(value, str) or value not in relation_by_id for value in refs):
             findings.append(_finding("FRUIT_DEFINITION_RELATIONS_INVALID", f"{item_path}.relation_refs", "Every fruit definition must reference one or more existing relations."))
+        else:
+            for relation_ref in refs:
+                linked_relation = relation_by_id[relation_ref]
+                linked_fruits = linked_relation.get("fruit_refs", [linked_relation.get("fruit_ref")])
+                if not isinstance(linked_fruits, list) or fruit_id not in linked_fruits:
+                    findings.append(_finding("FRUIT_DEFINITION_RELATION_LINK_MISMATCH", f"{item_path}.relation_refs", "Each relation reference must reciprocally list this fruit in fruit_refs."))
+        participant_refs = item.get("participant_refs")
+        expected_participants = set()
+        if isinstance(refs, list):
+            for relation_ref in refs:
+                linked_relation = relation_by_id.get(relation_ref)
+                if isinstance(linked_relation, dict):
+                    expected_participants.update(value for value in linked_relation.get("participants", []) if isinstance(value, str))
+        if not isinstance(participant_refs, list) or set(participant_refs) != expected_participants or len(participant_refs) != len(set(participant_refs)):
+            findings.append(_finding("FRUIT_DEFINITION_PARTICIPANTS_INVALID", f"{item_path}.participant_refs", "Fruit definitions must preserve the union of participants from their related relations."))
         if item.get("claim_status") not in {"HYPOTHESIS","OBSERVED","VALIDATED","UNSUPPORTED"} or item.get("manifestation_status") not in {"NOT_OBSERVED","OBSERVED","VALIDATED"} or item.get("classification") not in ALLOWED_FRUIT_CLASSIFICATIONS:
             findings.append(_finding("FRUIT_DEFINITION_EPISTEMIC_STATE_INVALID", item_path, "Fruit claim, manifestation and classification states must be explicit."))
         if not isinstance(item.get("name"), str) or not item["name"].strip() or not isinstance(item.get("definition"), str) or not item["definition"].strip():
@@ -1198,6 +1213,15 @@ def validate_core_model(model: dict[str, Any]) -> dict[str, Any]:
         elif isinstance(relation_id, str) and fruit_ref == relation_id:
             findings.append(_finding("FRUIT_RELATION_ID_COLLISION", f"{path}.fruit_ref",
                                      "A fruit must have an identity distinct from its relation."))
+        fruit_refs = relation.get("fruit_refs")
+        if (
+            not isinstance(fruit_refs, list) or not fruit_refs
+            or any(not isinstance(value, str) or not value for value in fruit_refs)
+            or len(fruit_refs) != len(set(fruit_refs))
+            or fruit_ref not in fruit_refs
+        ):
+            findings.append(_finding("RELATION_FRUIT_REFS_INVALID", f"{path}.fruit_refs",
+                                     "Each relation must preserve its primary fruit reference inside a non-empty, unique fruit_refs collection; additional fruits are allowed."))
         fruit_status = relation.get("fruit_status")
         if not isinstance(fruit_status, str) or fruit_status not in ALLOWED_FRUIT_STATUSES:
             findings.append(_finding("FRUIT_STATUS_INVALID", f"{path}.fruit_status",

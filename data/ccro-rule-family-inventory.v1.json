@@ -1052,9 +1052,9 @@
         "eighteen_view_mapping_status": "PENDING_EXPLICIT_DECOMPOSITION",
         "arithmetic_equivalence": false
       },
-      "validator_blob_sha1": "0e1fc2c0598937de9ba5aa446a7bf76f15ba1b16",
-      "tests_blob_sha1": "56ff234fd96e5a1f6881e9462d8837c5d05f4e1f",
-      "test_methods_present": 51,
+      "validator_blob_sha1": "b0b882127b5514da2773b702accc5171c0802332",
+      "tests_blob_sha1": "77585a03e402bd248bb53be09ee201ba3af6aa48",
+      "test_methods_present": 53,
       "tests_executed": false,
       "ci_runs_observed": 0,
       "reconciliation_document_ref": "docs/CCRO-360-RECONCILIACAO-GENEALOGICA-2026-12-27.md",
@@ -1064,7 +1064,13 @@
       "fruit_participates_in_multiple_relations": true,
       "feedback_append_only": true,
       "manifestation_contract_blob_sha1": "eb5464a0b065e638b3bd07cfa95078e0fd9ef701",
-      "reconciliation_document_blob_sha1": "03ea16c7025934707a021479c05eec39f00c2e26"
+      "reconciliation_document_blob_sha1": "6a9cda7c5a18b8e94248ccce681e195d320b7e02",
+      "fruit_cardinality": {
+        "relation_to_fruits": "ONE_TO_MANY_SUPPORTED",
+        "fruit_to_relations": "MANY_TO_MANY_SUPPORTED",
+        "fruit_to_participants": "UNION_OF_RELATED_PARTICIPANTS",
+        "status": "SCHEMA_SUPPORTED; TEST_CASES_ADDED_NOT_EXECUTED"
+      }
     }
   },
   "genealogical_reconciliation": {
@@ -1102,6 +1108,7 @@
     "self_relations": "SIX_IDENTITY_SELF_RELATIONS_COPRESENT_WITH_DUAL_CROSS_AND_TRI_NUCLEUS_RELATIONS",
     "fruit_policy": "DEFINITION_CATALOG_ONLY; OBSERVED_EVENTS_REMAIN_WITH_EXISTING_FUSION_AND_HORIZON_UPDATE_CONTRACTS",
     "no_new_engine_queue_or_ledger": true,
-    "no_runtime_or_canonical_promotion_claimed": true
+    "no_runtime_or_canonical_promotion_claimed": true,
+    "fruit_cardinality": "RELATION_FRUIT_PARTICIPANT_LINKS_ARE_MANY_TO_MANY_AND_RECIPROCAL; EVENT_LEDGER_UNCHANGED"
   }
 }

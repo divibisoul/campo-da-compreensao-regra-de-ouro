@@ -61,3 +61,10 @@ Se uma identidade, relação, fruto, condição ou referência não tiver susten
 ## 8. Limites
 
 A atualização é estrutural e documental. Não afirma execução dos testes, CI, ciclos, frutos, runtime distribuído, integração N01–N07/SARA, auto-modificação autônoma ou merge. A branch e o PR permanecem separados de main.
+
+ 
+## 9. Cardinalidade explícita entre relação, fruto e participantes
+
+A relação mantém fruit_ref como referência principal para compatibilidade e agora também fruit_refs como coleção não vazia, única e extensível. Um registro de fruto mantém relation_refs e participant_refs: relation_refs pode apontar para mais de uma relação, e participant_refs preserva a união dos participantes dessas relações. O validador exige reciprocidade dos vínculos nos dois sentidos.
+
+Isso torna a multiplicidade representável no contrato: uma relação pode apontar para vários frutos e um fruto pode participar de várias relações. Os exemplos de teste são estruturas hipotéticas, não frutos observados. Todos os estados de manifestação permanecem sujeitos à evidência e ao owner de persistência já existente.

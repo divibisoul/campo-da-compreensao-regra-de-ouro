@@ -86,3 +86,18 @@ No HEAD `8de3fa27...`, foram lidos de volta:
 - os 19 órgãos continuam com `cycle_executed=false` e `canonicality=BLOCKED_SOURCE`.
 
 Essas verificações são leitura estática de proveniência/estrutura. **Não substituem a suíte de testes nem o smoke test do workflow.** O commit documental `7c64077...` não altera os arquivos fonte referenciados; ainda assim, o HEAD atual precisa de uma execução de CI.
+
+
+## 6. Resultado final observado nesta rodada
+
+O run #30 (`52373196421`), executado no HEAD `3e23e9699673efd3513f42f5617367cc59460b2c`, concluiu `success`:
+- 258 testes executados, sem failures/errors;
+- smoke test de proveniência aprovado;
+- 19 órgãos identificados;
+- `source_provenance_state=VERIFIED`;
+- `semantic_review_state=ALL_19_FUNCTIONALLY_RECOVERED_AND_EXPLAINED; CYCLE_NOT_EXECUTED`;
+- `five_layers_state=P1_CONCEPTUALLY_POPULATED_FOR_ALL_19_RUNTIME_VERIFICATION_PENDING`;
+- `cycle_executed_count=0`;
+- `canonicality=BLOCKED_SOURCE`.
+
+**Conclusão:** a correção de proveniência, propagação de estado e contratos testados está validada neste commit. A validação não promove os órgãos a runtime, não remove bloqueios de fonte e não prova execução semântica individual.

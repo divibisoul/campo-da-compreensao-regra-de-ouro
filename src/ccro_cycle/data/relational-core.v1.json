@@ -74,7 +74,7 @@
     },
     {
       "path": "tests/test_global_horizon_inventory.py",
-      "git_blob_sha1": "6b8f999aeaaf5b868cdf8655cac4ceef568cb7a8",
+      "git_blob_sha1": "83356af0751c0ee5b987d62be0e35d502c452b05",
       "role": "Self-audit test suite."
     },
     {

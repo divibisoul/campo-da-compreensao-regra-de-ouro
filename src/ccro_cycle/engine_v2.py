@@ -372,6 +372,71 @@ def route_for_finding(item_id: str, finding: dict[str, Any]) -> dict[str, Any]:
             "canonical_source_recovered":False,"cycle_executed":False,
             "status":"ROTA_ALTERNATIVA_ATIVA","created_at":now()}
 
+def validate_gate_contract(cycle_input: dict[str, Any], config: dict[str, Any]) -> list[dict[str, Any]]:
+    """Validate only the three user-defined gate identities, criteria and order."""
+    findings: list[dict[str, Any]] = []
+        gate_criteria = config.get("gate_criteria")
+        if not isinstance(gate_criteria,list) or len(gate_criteria)!=3:
+            findings.append({"code":"GATE_CRITERIA_MISSING","detail":"Os três critérios U1 dos portões precisam estar carregados."})
+        else:
+            configured_gate_ids = [
+                item.get("id") if isinstance(item,dict) else None for item in gate_criteria
+            ]
+            if tuple(configured_gate_ids) != EXPECTED_GATE_SEQUENCE:
+                findings.append({
+                    "code":"GATE_CRITERIA_ORDER_INVALID",
+                    "detail":f"Critérios devem seguir {list(EXPECTED_GATE_SEQUENCE)}; recebido {configured_gate_ids}.",
+                    "expected_gate_ids":list(EXPECTED_GATE_SEQUENCE),
+                    "actual_gate_ids":configured_gate_ids,
+                })
+            for index,item in enumerate(gate_criteria):
+                if not isinstance(item,dict):
+                    findings.append({
+                        "code":"GATE_CRITERIA_INCOMPLETE",
+                        "detail":f"gate_criteria[{index}] precisa ser um objeto.",
+                    })
+                    continue
+                gate_id = item.get("id")
+                expected_contract = EXPECTED_GATE_CONTRACT.get(gate_id)
+                if (not isinstance(item.get("question"),str) or not item.get("question").strip()
+                    or not isinstance(item.get("user_defined_criteria"),list)
+                    or not item.get("user_defined_criteria")):
+                    findings.append({
+                        "code":"GATE_CRITERIA_INCOMPLETE",
+                        "detail":f"gate_criteria[{index}] precisa de pergunta e critérios U1 explícitos.",
+                    })
+                elif expected_contract and (
+                    item.get("name") != expected_contract["name"]
+                    or item.get("question") != expected_contract["question"]
+                    or tuple(item.get("user_defined_criteria",[])) != expected_contract["user_defined_criteria"]
+                    or item.get("sequence_index") != index + 1
+                ):
+                    findings.append({
+                        "code":"GATE_CRITERIA_CONTENT_INVALID",
+                        "detail":f"{gate_id} não corresponde ao contrato U1 recuperado.",
+                        "expected":expected_contract,
+                        "actual":{
+                            "name":item.get("name"),
+                            "question":item.get("question"),
+                            "user_defined_criteria":item.get("user_defined_criteria"),
+                        },
+                    })
+        gate_results = cycle_input.get("gate_results")
+        if isinstance(gate_results,list) and len(gate_results)==3:
+            result_gate_ids = [
+                item.get("gate_id") if isinstance(item,dict) else None for item in gate_results
+            ]
+            if tuple(result_gate_ids) != EXPECTED_GATE_SEQUENCE:
+                findings.append({
+                    "code":"GATE_RESULT_ORDER_INVALID",
+                    "detail":f"Resultados devem seguir {list(EXPECTED_GATE_SEQUENCE)}; recebido {result_gate_ids}.",
+                    "expected_gate_ids":list(EXPECTED_GATE_SEQUENCE),
+                    "actual_gate_ids":result_gate_ids,
+                })
+    
+    return findings
+
+
 def validate_cycle_artifacts(cycle_input: dict[str, Any], config: dict[str, Any], targets: list[dict[str, Any]], evidence_dir: Path) -> list[dict[str, Any]]:
     findings=[]
     auth=cycle_input.get("authorization",{})
@@ -388,64 +453,7 @@ def validate_cycle_artifacts(cycle_input: dict[str, Any], config: dict[str, Any]
         ok,reason=verify_evidence_refs(source_refs,evidence_dir)
         if not ok:
             findings.append({"code":"SOURCE_EVIDENCE_UNVERIFIED","detail":reason})
-    gate_criteria = config.get("gate_criteria")
-    if not isinstance(gate_criteria,list) or len(gate_criteria)!=3:
-        findings.append({"code":"GATE_CRITERIA_MISSING","detail":"Os três critérios U1 dos portões precisam estar carregados."})
-    else:
-        configured_gate_ids = [
-            item.get("id") if isinstance(item,dict) else None for item in gate_criteria
-        ]
-        if tuple(configured_gate_ids) != EXPECTED_GATE_SEQUENCE:
-            findings.append({
-                "code":"GATE_CRITERIA_ORDER_INVALID",
-                "detail":f"Critérios devem seguir {list(EXPECTED_GATE_SEQUENCE)}; recebido {configured_gate_ids}.",
-                "expected_gate_ids":list(EXPECTED_GATE_SEQUENCE),
-                "actual_gate_ids":configured_gate_ids,
-            })
-        for index,item in enumerate(gate_criteria):
-            if not isinstance(item,dict):
-                findings.append({
-                    "code":"GATE_CRITERIA_INCOMPLETE",
-                    "detail":f"gate_criteria[{index}] precisa ser um objeto.",
-                })
-                continue
-            gate_id = item.get("id")
-            expected_contract = EXPECTED_GATE_CONTRACT.get(gate_id)
-            if (not isinstance(item.get("question"),str) or not item.get("question").strip()
-                or not isinstance(item.get("user_defined_criteria"),list)
-                or not item.get("user_defined_criteria")):
-                findings.append({
-                    "code":"GATE_CRITERIA_INCOMPLETE",
-                    "detail":f"gate_criteria[{index}] precisa de pergunta e critérios U1 explícitos.",
-                })
-            elif expected_contract and (
-                item.get("name") != expected_contract["name"]
-                or item.get("question") != expected_contract["question"]
-                or tuple(item.get("user_defined_criteria",[])) != expected_contract["user_defined_criteria"]
-                or item.get("sequence_index") != index + 1
-            ):
-                findings.append({
-                    "code":"GATE_CRITERIA_CONTENT_INVALID",
-                    "detail":f"{gate_id} não corresponde ao contrato U1 recuperado.",
-                    "expected":expected_contract,
-                    "actual":{
-                        "name":item.get("name"),
-                        "question":item.get("question"),
-                        "user_defined_criteria":item.get("user_defined_criteria"),
-                    },
-                })
-    gate_results = cycle_input.get("gate_results")
-    if isinstance(gate_results,list) and len(gate_results)==3:
-        result_gate_ids = [
-            item.get("gate_id") if isinstance(item,dict) else None for item in gate_results
-        ]
-        if tuple(result_gate_ids) != EXPECTED_GATE_SEQUENCE:
-            findings.append({
-                "code":"GATE_RESULT_ORDER_INVALID",
-                "detail":f"Resultados devem seguir {list(EXPECTED_GATE_SEQUENCE)}; recebido {result_gate_ids}.",
-                "expected_gate_ids":list(EXPECTED_GATE_SEQUENCE),
-                "actual_gate_ids":result_gate_ids,
-            })
+    findings.extend(validate_gate_contract(cycle_input, config))
     if not isinstance(config.get("sdtan_phases"),list) or len(config["sdtan_phases"])!=9:
         findings.append({"code":"SDTAN_DEFINITIONS_MISSING","detail":"Definições canônicas das nove fases SDTAN não recuperadas."})
     if not isinstance(config.get("audit_dimensions"),list) or len(config["audit_dimensions"])!=14:

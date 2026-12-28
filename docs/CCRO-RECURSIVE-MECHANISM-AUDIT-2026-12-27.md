@@ -85,3 +85,10 @@ O mecanismo de cobertura deve preservar três relações internas, três cruzame
 A autoimunização precisa detectar cobertura incompleta sem congelar a investigação. A autoevolução deve admitir ramificações e múltiplos frutos sem promover hipótese a fato. Diante de omissão, contradição ou incompreensão, pausa-se apenas a operação afetada, retorna-se à genealogia e preserva-se o checkpoint.
 
 A especificação 360° está em docs/CCRO-360-TRIADIC-RELATIONAL-FRUITS-2026-12-27.md. Os contratos e testes foram adicionados à branch; execução de testes, CI e runtime persistente ainda não foram demonstrados.
+
+
+## Ciclos aninhados e proteção contra falsa linearidade
+
+A auditoria deve verificar que início, meio e transmutação são processos completos: cada fase contém novamente início, meio e transmutação. A leitura autorreflexiva, dual e triúna permanece co-presente em cada uma. A ordem de apresentação não deve ser convertida em sequência exclusiva nem usada para apagar a simultaneidade.
+
+O número simbólico 18 é preservado como perspectiva recebida, mas sua decomposição ainda está pendente. O mecanismo anti-fabricação impede criar artificialmente 18 relações para satisfazer uma contagem não mapeada. O escopo epistemológico permanece aberto; a execução técnica permanece limitada e auditável.

@@ -37,7 +37,7 @@ CC e RO são distinções funcionais de uma operação integrada: investigar, me
 
 - PR #40 preserva a genealogia recursiva e mantém CORE-01..CORE-13 bloqueados por ausência de fonte canônica.
 - PR #41 adiciona contratos candidatos de afinidade e fusão dual-triuna, sem transferir propriedade nativa dos núcleos.
-- HEAD validado da PR #41: `8bff14a0ec0ddc61b2189de8a23b07af01b97b0a`; 279 testes e dois schemas aprovados nas execuções registradas.
+- HEAD validado mais recente da PR #41: `557fad14c9fda938cd4a890311a4328e3fbb2496` (run #53, `52356394251`): 279 testes e dois schemas aprovados. Validação anterior preservada: `8bff14a0ec0ddc61b2189de8a23b07af01b97b0a` (run #35, `52352697756`).
 - A validação acima não demonstra integração federada E2E, execução semântica global, persistência distribuída nem frutos observados.
 - PRs permanecem em Draft; esta linha não declara merge ou implantação em `main`.
 

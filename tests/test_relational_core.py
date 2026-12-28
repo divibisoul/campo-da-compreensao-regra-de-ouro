@@ -224,7 +224,7 @@ class RelationalCoreTests(unittest.TestCase):
 
     def test_self_reflexive_relation_requires_one_actor(self):
         model = valid_model()
-        relation = next(item for item in model["relations"] if item["id"] == "R-CCxCC")
+        relation = next(item for item in model["relations"] if item["id"] == "REL-CCxCC-001")
         relation["participants"] = ["CC", "RO"]
         result = validate_core_model(model)
         self.assertIn("SELF_REFLEXIVE_PARTICIPANT_INVALID",

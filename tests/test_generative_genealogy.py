@@ -361,5 +361,14 @@ class GenerativeGenealogyTests(unittest.TestCase):
         self.assertIn("SYMBOLIC_MULTIPLICITY_CONTRACT_INVALID", {item["code"] for item in result["findings"]})
 
 
+    def test_relational_validator_fails_closed_on_malformed_participant_types(self):
+        broken = deepcopy(self.model)
+        relation = next(record for record in broken["relations"] if record["id"] == "REL-BS-VL-001")
+        relation["participants"] = ["BRAHMA", {"unexpected": "object"}, "VISHNU", "LAKSHMI"]
+        result = validate_core_model(broken)
+        self.assertFalse(result["valid"])
+        self.assertIn("RELATION_PARTICIPANTS_INVALID", {item["code"] for item in result["findings"]})
+
+
 if __name__ == "__main__":
     unittest.main()

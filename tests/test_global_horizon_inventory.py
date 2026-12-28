@@ -52,7 +52,13 @@ class GlobalHorizonInventoryTests(unittest.TestCase):
         self.assertEqual(sum(item["component_role"] == "gate" for item in scoped), 3)
         self.assertEqual(sum(item["component_role"] == "claim_state_slot" for item in scoped), 8)
         self.assertTrue(all(item["cycle_executed"] is False for item in scoped))
-        self.assertTrue(all(item["canonicality"] == "BLOCKED_SOURCE" for item in scoped))
+        organs=[item for item in scoped if item.get("component_role")=="organ"]
+        gates=[item for item in scoped if item.get("component_role")=="gate"]
+        states=[item for item in scoped if item.get("component_role")=="claim_state_slot"]
+        self.assertTrue(all(item["canonicality"] == "BLOCKED_SOURCE" for item in organs))
+        self.assertTrue(all(item["canonicality"] == "USER_DEFINED_GATE_SOURCE_RECOVERED" for item in gates))
+        self.assertTrue(all(item["canonicality"] == "USER_DEFINED_NAME_AND_MEANING_RECOVERED" for item in states))
+        self.assertTrue(all(item["cycle_executed"] is False for item in scoped))
         organs = [item for item in scoped if item["component_role"] == "organ"]
         self.assertTrue(all(item["semantic_review_state"] == "RECEIVED_NOT_SEMANTICALLY_REVIEWED" for item in organs))
         self.assertTrue(all(item["five_layers_state"] == "CONTENT_PENDING_FOR_ALL_19" for item in organs))

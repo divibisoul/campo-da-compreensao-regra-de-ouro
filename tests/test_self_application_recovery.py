@@ -66,6 +66,19 @@ class SelfApplicationRecoveryTests(unittest.TestCase):
     def test_validator_accepts_current_fail_closed_register(self):
         self.assertEqual(validate_recovery_register(self.register), [])
 
+    def test_malformed_nested_objects_fail_closed_without_crashing(self):
+        mutated = json.loads(json.dumps(self.register))
+        first = mutated["mechanisms"][0]
+        first["genealogy"] = None
+        first["dual_mechanism"] = None
+        first["manifestation"] = None
+        first["fruit"] = None
+        findings = validate_recovery_register(mutated)
+        self.assertIn("GENEALOGY_NOT_AN_OBJECT:" + first["id"], findings)
+        self.assertIn("DUAL_MECHANISM_NOT_AN_OBJECT:" + first["id"], findings)
+        self.assertIn("MANIFESTATION_NOT_AN_OBJECT:" + first["id"], findings)
+        self.assertIn("FRUIT_NOT_AN_OBJECT:" + first["id"], findings)
+
     def test_genealogy_conflict_cannot_be_auto_resolved(self):
         mutated = json.loads(json.dumps(self.register))
         item = next(x for x in mutated["mechanisms"] if x["id"] == "REC-01-GENEALOGY-CONFLICT")

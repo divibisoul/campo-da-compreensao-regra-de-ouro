@@ -24,7 +24,7 @@
     },
     {
       "path": "src/ccro_cycle/engine_v2.py",
-      "git_blob_sha1": "bea1bc8bbea324deb2e8c1b1dd06f2c5091a2015",
+      "git_blob_sha1": "4ad421c2a741eff18b8f140ae62952cb1af20196",
       "role": "Existing global cycle owner and CLI; self-audit source."
     },
     {

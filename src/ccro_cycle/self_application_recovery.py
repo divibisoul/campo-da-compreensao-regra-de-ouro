@@ -76,7 +76,8 @@ def validate_recovery_register(register: dict[str, Any]) -> list[str]:
             manifestation = {}
         if manifestation.get("observed_in_branch") is not True:
             findings.append(f"MANIFESTATION_NOT_RECORDED:{item_id}")
-        if not isinstance(manifestation.get("artifact_refs"), list) or not manifestation.get("artifact_refs"):
+        artifact_refs = manifestation.get("artifact_refs")
+        if not isinstance(artifact_refs, list) or not artifact_refs:
             findings.append(f"MANIFESTATION_ARTIFACTS_MISSING:{item_id}")
         if manifestation.get("ci_status") != "SUCCESS":
             findings.append(f"CI_NOT_VERIFIED:{item_id}")
@@ -86,11 +87,13 @@ def validate_recovery_register(register: dict[str, Any]) -> list[str]:
             findings.append(f"CI_EVIDENCE_NOT_AN_OBJECT:{item_id}")
             ci_evidence = {}
         head_sha = ci_evidence.get("head_sha")
+        passed_tests = ci_evidence.get("recovery_tests_passed")
         if (
             ci_evidence.get("result") != "SUCCESS"
             or not isinstance(head_sha, str)
             or len(head_sha) != 40
-            or ci_evidence.get("recovery_tests_passed", 0) < 10
+            or not isinstance(passed_tests, int)
+            or passed_tests < 10
             or ci_evidence.get("schema_validation") is not True
             or ci_evidence.get("register_validation") is not True
         ):
@@ -100,10 +103,16 @@ def validate_recovery_register(register: dict[str, Any]) -> list[str]:
         if not isinstance(fruit, dict):
             findings.append(f"FRUIT_NOT_AN_OBJECT:{item_id}")
             fruit = {}
-        if not isinstance(fruit.get("observed"), list) or not fruit.get("observed") or not isinstance(fruit.get("not_claimed"), list) or not fruit.get("not_claimed"):
+        observed = fruit.get("observed")
+        not_claimed = fruit.get("not_claimed")
+        if (
+            not isinstance(observed, list) or not observed
+            or not isinstance(not_claimed, list) or not not_claimed
+        ):
             findings.append(f"FRUIT_OR_LIMIT_MISSING:{item_id}")
 
-        if not isinstance(item.get("reopen_trigger"), list) or not item.get("reopen_trigger"):
+        reopen_trigger = item.get("reopen_trigger")
+        if not isinstance(reopen_trigger, list) or not reopen_trigger:
             findings.append(f"REOPEN_TRIGGER_MISSING:{item_id}")
 
         if item.get("operational_status") == "RESOLVED":
@@ -148,7 +157,11 @@ def validate_recovery_register(register: dict[str, Any]) -> list[str]:
     controls = controls_for("REC-04-CORE-01-13")
     expected_core = {f"CORE-{number:02d}" for number in range(1, 14)}
     reserved_ids = controls.get("expected_reserved_ids")
-    if not isinstance(reserved_ids, list) or set(reserved_ids) != expected_core:
+    if (
+        not isinstance(reserved_ids, list)
+        or not all(isinstance(value, str) for value in reserved_ids)
+        or set(reserved_ids) != expected_core
+    ):
         findings.append("CORE_RESERVED_SET_INCOMPLETE")
     if controls.get("canonical_definitions") != [] or controls.get("reserved") is not True:
         findings.append("CORE_CANONICAL_SOURCE_GATE_BYPASSED")

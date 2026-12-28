@@ -85,6 +85,15 @@ class EngineV2Tests(unittest.TestCase):
         self.assertTrue({f"RG-{i}" for i in range(139,148)}.issubset(ids))
         self.assertEqual(len(targets),384)
         self.assertTrue({f"RO-ORG-{i:02d}" for i in range(1,20)}.issubset(ids))
+        organs=[x for x in targets if x.get("target_type")=="ccro_organ"]
+        self.assertEqual(len(organs),19)
+        self.assertEqual({x["semantic_review_state"] for x in organs},
+            {"ALL_19_FUNCTIONALLY_RECOVERED_AND_EXPLAINED; CYCLE_NOT_EXECUTED"})
+        self.assertEqual({x["five_layers_state"] for x in organs},
+            {"P1_CONCEPTUALLY_POPULATED_FOR_ALL_19_RUNTIME_VERIFICATION_PENDING"})
+        self.assertEqual({x["source_provenance_state"] for x in organs},{"VERIFIED"})
+        self.assertEqual({x["canonicality"] for x in organs},{"BLOCKED_SOURCE"})
+        self.assertTrue(all(x["cycle_executed"] is False for x in organs))
         self.assertTrue({f"T{i:02d}" for i in range(1,15)}.issubset(ids))
         self.assertTrue({f"CLASS-SLOT-{i:02d}" for i in range(1,7)}.issubset(ids))
         organs=[x for x in targets if x.get("structure_id")=="CC-1-30-1"]

@@ -95,16 +95,18 @@ A geração relacional de PR #33 acrescenta um contrato de frutos 360°: seis au
 
 ### Três portões
 
-PR #33 registra os nomes “Minério de verdade”, “Evolução sem abuso” e “Completude”, com rotas de falha propostas. O mapa fundador parcial adverte que os critérios originais dos portões não devem ser inferidos. Preservar os nomes recuperados; classificar critérios operacionais detalhados como proposta até reconciliar a fonte U1 e os testes.
+A recuperação U1 de mensagens do usuário em 2026-12-21 e 2026-12-22 confirmou os três portões, suas perguntas, critérios centrais e ordem obrigatória:
+1. **GATE-1 — Minério de verdade:** “É minério de verdade?”; origem e evidência. Nunca declarar PASS sem evidência.
+2. **GATE-2 — Evolução sem abuso:** “Pode evoluir sem virar abuso?”; limites e cobertura, incluindo riscos, duplicações e conflitos. Nunca contornar consentimento ou segurança.
+3. **GATE-3 — Completude:** “A mudança está completa?”; maturidade para registrar, incluindo identidade, finalidade, testes e aposentadoria. Nunca declarar completo com campos faltantes.
+
+A sequência é obrigatória: não pular nem inverter. Em falha, registrar E*, criar ou reutilizar uma RG alternativa, reaplicar o escopo; o CC corrige a lacuna e continua. As rotas `failure_route` e `never` do manifesto v6 preservam parte desse contrato. A advertência do mapa fundador continua válida para detalhes que não aparecem na fonte U1; não apaga os critérios recuperados.
 
 ### Oito estados
 
-PR #33 e PR #40 mantêm os mesmos oito nomes e a mesma distribuição atual:
-- seis em `EVIDENCE_EPISTEMIC`;
-- um em `OPERATIONAL`;
-- um em `DECISIONAL`.
+Os oito nomes e significados recuperados são: `REAL`, `PROJETADO`, `HIPÓTESE`, `NÃO MENSURÁVEL`, `INDETERMINADO`, `NÃO DEMONSTRADO`, `BLOQUEADO` e `NEGADO`. A fonte U1 distingue expressamente `BLOQUEADO` (impedimento identificado, não terminal) de `NEGADO` (decisão explícita de não realizar).
 
-O histórico mais recente registra uma proposta de distribuição 4 epistemológicos / 2 operacionais / 2 decisionais. A alocação exata dos oito estados nessa proposta não foi recuperada integralmente nesta rodada. **Não reclassificar por inferência.** Preservar a distribuição v6 e a proposta 4/2/2 como variantes em reconciliação. Consentimento continua eixo independente, não um nono estado.
+O contrato de eixos no manifesto define quatro eixos (`EVIDENCE_EPISTEMIC`, `OPERATIONAL`, `DECISIONAL`, `CONSENT`) e diz que se classificam claims, não entidades; uma claim pode ser simultaneamente `NÃO DEMONSTRADA` e `BLOQUEADA`. A distribuição 6/1/1 gravada no manifesto é uma variante do modelo, não uma classificação canônica fornecida pelo usuário. A proposta 4/2/2 também veio de resposta anterior do assistente, não de correção do usuário. **Nenhuma das duas deve ser canonizada como atribuição do usuário.** Consentimento é eixo independente, não um nono estado.
 
 ### Nove fases SDTAN e seis classes
 
@@ -118,7 +120,7 @@ PR #41:
 
 PR #33:
 - O histórico declara 55 métodos de teste escritos na branch.
-- O próprio PR declara que esses testes não foram executados e que não havia workflow run observado para o HEAD consultado.
+- A suíte da linhagem PR #33 foi executada no PR #43: run #30, 258 testes e smoke test aprovados. Isso valida os contratos testados da branch, não sua integração completa com PR #40.
 - O CI verde do PR #41 não executa nem valida automaticamente o código/testes exclusivos do PR #33.
 
 Nenhuma das evidências consultadas demonstra 19 órgãos executados, 19 ciclos semânticos, persistência distribuída, integração E2E entre núcleos ou frutos observados.
@@ -130,7 +132,7 @@ Nenhuma das evidências consultadas demonstra 19 órgãos executados, 19 ciclos 
 3. **Preservar os 13 CORE slots bloqueados.** Nenhum fundamento novo de PR #33 será associado a CORE-01..13 sem fonte e vínculo explícitos.
 4. **Integrar por campo e por identidade.** Acrescentar registros novos e relações novas; para IDs compartilhados com conteúdo alterado, criar evolução versionada e preservar a versão anterior.
 5. **Não promover os 19 órgãos a execução.** Manter os 19 contratos conceituais, suas fontes e lacunas; P2 deve construir crosswalk individual de cada órgão para U1, U2, código, owner, interfaces, testes, falhas e frutos.
-6. **Preservar os conflitos de estado.** A distribuição 6/1/1 do manifesto e a proposta 4/2/2 permanecem distintas até recuperação da formulação original e validação.
+6. **Preservar os conflitos de estado.** Preservar a distribuição 6/1/1 como variante histórica do manifesto; registrar que 4/2/2 foi proposta anterior do assistente. Nenhuma distribuição é canonizada como definição do usuário.
 7. **Validar a integração em branch isolada.** Os 55 testes de PR #33 precisam ser executados no contexto integrado; a CI de PR #41 não é substituta.
 8. **Não iniciar execução semântica global.** O piloto deve ocorrer somente após fonte, critério, owner, autorização, checkpoint, evidência e mecanismo de reabertura definidos.
 
@@ -138,16 +140,16 @@ Nenhuma das evidências consultadas demonstra 19 órgãos executados, 19 ciclos 
 
 | Portão | Resultado | Motivo |
 |---|---|---|
-| GATE-1 — Minério de verdade | `PARTIAL` | SHAs, branches, documentos e CI foram verificados; U1 integral e fontes primárias de vários registros ainda faltam. |
+| GATE-1 — Minério de verdade | `PARTIAL` | Portões e critérios U1 recuperados; SHAs, branches, documentos e CI verificados; ainda faltam fontes primárias para vários CORE slots. |
 | GATE-2 — Evolução sem abuso | `PASS_WITH_CONSTRAINTS` | Preservar identidades, variantes, proveniência, owners e bloqueios; integração somente aditiva e versionada. |
-| GATE-3 — Completude | `BLOCKED` | Crosswalk fonte→órgão incompleto, estados/fases/classes em reconciliação e testes PR #33 não executados. |
+| GATE-3 — Completude | `BLOCKED` | Crosswalk operacional 19×5 incompleto, handlers específicos ausentes e nove fases/14 dimensões ainda sem fonte canônica. |
 
 **Conclusão:** a reconciliação de linhagem e dos principais deltas documentais está realizada em escopo parcial. A genealogia canônica integrada ainda não está concluída. O próximo trabalho dependente é P2: completar o crosswalk funcional dos 19 órgãos sem confundir recuperação conceitual, contrato proposto e manifestação tecnológica.
 
 ## 9. Critérios de reabertura
 
 Reabrir esta auditoria se:
-- surgir a transcrição integral U1, adendo forense ou fonte original dos órgãos/portões/estados/fases/classes;
+- surgir a transcrição integral U1 ou fonte original dos órgãos, fases SDTAN, dimensões e classes;
 - um blob ou SHA de origem mudar;
 - surgir evidência de runtime, persistência ou execução semântica;
 - um owner contestar a atribuição de responsabilidade;

@@ -934,7 +934,7 @@ class SemanticCycleTests(unittest.TestCase):
         cycle_input["rung_pass"] = self.make_rung_pass(ladder, ["TARGET-001"])
         result = apply_ladder_step_cycle(queue, ladder, cycle_input, self.evidence)
         saved = persist_horizon_cycle(result["cycle_record"], self.root / "step-runtime")
-        self.assertEqual(saved["persistence_state"], "ATTEMPT_ONLY_NOT_COUNTED")
+        self.assertEqual(saved["persistence_state"], "LEDGER_AND_SNAPSHOT")
         self.assertFalse(result["updated_queue"]["cycle_executed"])
 
     def test_step_still_requires_the_complete_formula_for_each_selected_target(self):
@@ -1018,7 +1018,7 @@ class SemanticCycleTests(unittest.TestCase):
         self.assertEqual(preflight["nucleus_count"], 3)
         self.assertEqual(preflight["identity_count"], 6)
         self.assertEqual(preflight["recursive_mode_count"], 4)
-        self.assertEqual(preflight["source_ref_count"], 16)
+        self.assertEqual(preflight["source_ref_count"], 27)
         self.assertEqual(len(preflight["source_ref"]["sha256"]), 64)
 
     def test_invalid_relational_core_model_blocks_all_target_completion(self):

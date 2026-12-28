@@ -133,3 +133,10 @@ The registry validator emits warnings for incomplete triads and unobserved fruit
 ## 11. Implementation boundary
 
 The Python module \`ccro_cycle.structural_fusion\` performs deterministic profile comparison, candidate graph construction, proposal generation and registry validation. It does not call other nuclei, run arbitrary tools, change state in SARA or persist global continuity. Those operations remain behind their native owners and explicit contracts.
+
+
+## 12. Dual–triad fusion invariant
+
+Every generated fusion proposal carries a dual–triad envelope. Two members produce one pair cycle. A group of three or more members produces one distinct 3×1 relation for every unordered member pair, plus a separate higher-order composition relation. This avoids misrepresenting a three-component group as two poles plus a third pole: the relation remains the third aspect of each pair, while the group relation preserves the higher-order composition.
+
+Each pair retains both identities, both directed relation paths, a feedback slot, an independent fruit reference and all three simultaneous modes. CREATE/PRESERVE/TRANSFORM mechanisms remain pending owner review until mapped to real implementations. Every fruit remains NOT_OBSERVED. The validator rejects missing pair coverage, duplicate pairs, unresolved members, missing group relation or non-simultaneous modes. Similarity never authorizes automatic merge.

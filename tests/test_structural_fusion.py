@@ -3,6 +3,7 @@ import unittest
 from ccro_cycle.structural_fusion import (
     build_affinity_graph,
     propose_fusion,
+    build_dual_triad_group,
     score_affinity,
     validate_registry,
 )
@@ -36,6 +37,10 @@ class StructuralFusionTests(unittest.TestCase):
         self.assertTrue(proposal["approval_required"])
         self.assertFalse(proposal["automatic_merge"])
         self.assertTrue(proposal["preserve_source_nodes"])
+        self.assertEqual(proposal["dual_triad"]["pair_count"], 1)
+        self.assertEqual({x["mode"] for x in proposal["dual_triad"]["pairs"][0]["triune_modes"]}, {"CREATE", "PRESERVE", "TRANSFORM"})
+        self.assertTrue(proposal["dual_triad"]["pairs"][0]["simultaneous"])
+        self.assertEqual(proposal["dual_triad"]["pairs"][0]["relation"]["fruit_status"], "NOT_OBSERVED")
 
     def test_different_owners_share_contract_not_implementation(self):
         result = score_affinity(profile("A", "N02"), profile("B", "N05"))
@@ -253,6 +258,35 @@ class StructuralFusionTests(unittest.TestCase):
             }],
         })
         self.assertIn("NUCLEUS_GOVERNANCE_REFERENCE_UNRESOLVED", {item["code"] for item in result["findings"]})
+
+
+    def test_three_member_fusion_uses_three_preserved_dual_triad_relations(self):
+        proposal=build_dual_triad_group(["A","B","C"],["N01","N02","SARA"],"GROUP-3")
+        self.assertEqual(proposal["pair_count"],3)
+        pairs={tuple(sorted(p["id"] for p in item["poles"])) for item in proposal["pairs"]}
+        self.assertEqual(pairs,{("A","B"),("A","C"),("B","C")})
+        self.assertEqual(proposal["composition_relation"]["participant_refs"],["A","B","C"])
+        self.assertEqual(proposal["composition_relation"]["fruit_status"],"NOT_OBSERVED")
+
+    def test_registry_rejects_fusion_proposal_without_dual_triad(self):
+        left=profile("A")
+        right=profile("B")
+        proposal=propose_fusion(score_affinity(left,right))
+        del proposal["dual_triad"]
+        registry={"nodes":[left,right],"edges":[],"proposals":[proposal],"nuclei":[],
+                  "genealogy":{"foundations":[],"principles":[],"laws":[],"rules":[],"mechanisms":[],"links":[]},"source_refs":[]}
+        result=validate_registry(registry)
+        self.assertIn("PROPOSAL_DUAL_TRIAD_REQUIRED",{x["code"] for x in result["findings"]})
+
+    def test_registry_requires_every_member_pair_and_group_relation(self):
+        left=profile("A")
+        right=profile("B")
+        proposal=propose_fusion(score_affinity(left,right))
+        proposal["dual_triad"]["pairs"]=[]
+        registry={"nodes":[left,right],"edges":[],"proposals":[proposal],"nuclei":[],
+                  "genealogy":{"foundations":[],"principles":[],"laws":[],"rules":[],"mechanisms":[],"links":[]},"source_refs":[]}
+        result=validate_registry(registry)
+        self.assertIn("PROPOSAL_DUAL_TRIAD_COVERAGE_INCOMPLETE",{x["code"] for x in result["findings"]})
 
 
 if __name__ == "__main__":

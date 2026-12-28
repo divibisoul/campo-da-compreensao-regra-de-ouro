@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "registry_id": "CCRO-SOUL-STRUCTURAL-FUSION-001",
   "status": "CANDIDATE_REGISTRY",
   "source_refs": [
@@ -755,7 +755,105 @@
       ],
       "approval_required": true,
       "automatic_merge": false,
-      "preserve_source_nodes": true
+      "preserve_source_nodes": true,
+      "dual_triad": {
+        "status": "PROPOSED_NOT_EXECUTED",
+        "pair_count": 1,
+        "pairs": [
+          {
+            "id": "DUAL-TRIAD:FUSION-PROP-001:N02-RGO-FINDING-ADAPTER--N05-RGO-FINDING-ADAPTER",
+            "parent_cycle_ref": null,
+            "depth": 0,
+            "scale": "component_pair",
+            "domain": "software_capability_composition",
+            "simultaneous": true,
+            "poles": [
+              {
+                "id": "N02-RGO-FINDING-ADAPTER",
+                "identity_ref": "N02-RGO-FINDING-ADAPTER",
+                "role": "candidate_member_a"
+              },
+              {
+                "id": "N05-RGO-FINDING-ADAPTER",
+                "identity_ref": "N05-RGO-FINDING-ADAPTER",
+                "role": "candidate_member_b"
+              }
+            ],
+            "relation": {
+              "id": "REL:DUAL-TRIAD:FUSION-PROP-001:N02-RGO-FINDING-ADAPTER--N05-RGO-FINDING-ADAPTER",
+              "kind": "candidate_shared_contract",
+              "directions": [
+                "A_TO_B",
+                "B_TO_A"
+              ],
+              "feedback_enabled": true,
+              "feedback_state": "PROPOSED_NOT_IMPLEMENTED",
+              "fruit_ref": "FRUIT:DUAL-TRIAD:FUSION-PROP-001:N02-RGO-FINDING-ADAPTER--N05-RGO-FINDING-ADAPTER",
+              "fruit_status": "NOT_OBSERVED"
+            },
+            "triune_modes": [
+              {
+                "mode": "CREATE",
+                "simultaneous": true,
+                "mechanism_ref": "PENDING_OWNER_REVIEW:CREATE"
+              },
+              {
+                "mode": "PRESERVE",
+                "simultaneous": true,
+                "mechanism_ref": "PENDING_OWNER_REVIEW:PRESERVE"
+              },
+              {
+                "mode": "TRANSFORM",
+                "simultaneous": true,
+                "mechanism_ref": "PENDING_OWNER_REVIEW:TRANSFORM"
+              }
+            ],
+            "axes": {
+              "temporal": [
+                "PAST",
+                "PRESENT",
+                "FUTURE"
+              ],
+              "spatial": [
+                "HEIGHT",
+                "LENGTH",
+                "DEPTH"
+              ],
+              "process": [
+                "BEGINNING",
+                "MIDDLE",
+                "END"
+              ]
+            },
+            "active_coordinates": [],
+            "nested_cycle_refs": [],
+            "epistemic_status": "PROJETADO",
+            "status": "CANDIDATE_NOT_EXECUTED",
+            "owner_refs": [
+              "N02",
+              "N05"
+            ]
+          }
+        ],
+        "composition_relation": {
+          "id": "GROUP-REL:FUSION-PROP-001",
+          "participant_refs": [
+            "N02-RGO-FINDING-ADAPTER",
+            "N05-RGO-FINDING-ADAPTER"
+          ],
+          "kind": "SHARED_CONTRACT",
+          "fruit_ref": "GROUP-FRUIT:FUSION-PROP-001",
+          "fruit_status": "NOT_OBSERVED",
+          "triune_modes": [
+            "CREATE",
+            "PRESERVE",
+            "TRANSFORM"
+          ],
+          "simultaneous": true,
+          "status": "PROPOSED_NOT_EXECUTED"
+        },
+        "simultaneous_modes": true
+      }
     },
     {
       "id": "FUSION-PROP-002",
@@ -779,7 +877,257 @@
       ],
       "approval_required": true,
       "automatic_merge": false,
-      "preserve_source_nodes": true
+      "preserve_source_nodes": true,
+      "dual_triad": {
+        "status": "PROPOSED_NOT_EXECUTED",
+        "pair_count": 3,
+        "pairs": [
+          {
+            "id": "DUAL-TRIAD:FUSION-PROP-002:N07-SARA-PROXY--N01-SARA-COMPATIBILITY-CLIENT",
+            "parent_cycle_ref": null,
+            "depth": 0,
+            "scale": "component_pair",
+            "domain": "software_capability_composition",
+            "simultaneous": true,
+            "poles": [
+              {
+                "id": "N07-SARA-PROXY",
+                "identity_ref": "N07-SARA-PROXY",
+                "role": "candidate_member_a"
+              },
+              {
+                "id": "N01-SARA-COMPATIBILITY-CLIENT",
+                "identity_ref": "N01-SARA-COMPATIBILITY-CLIENT",
+                "role": "candidate_member_b"
+              }
+            ],
+            "relation": {
+              "id": "REL:DUAL-TRIAD:FUSION-PROP-002:N07-SARA-PROXY--N01-SARA-COMPATIBILITY-CLIENT",
+              "kind": "candidate_composition",
+              "directions": [
+                "A_TO_B",
+                "B_TO_A"
+              ],
+              "feedback_enabled": true,
+              "feedback_state": "PROPOSED_NOT_IMPLEMENTED",
+              "fruit_ref": "FRUIT:DUAL-TRIAD:FUSION-PROP-002:N07-SARA-PROXY--N01-SARA-COMPATIBILITY-CLIENT",
+              "fruit_status": "NOT_OBSERVED"
+            },
+            "triune_modes": [
+              {
+                "mode": "CREATE",
+                "simultaneous": true,
+                "mechanism_ref": "PENDING_OWNER_REVIEW:CREATE"
+              },
+              {
+                "mode": "PRESERVE",
+                "simultaneous": true,
+                "mechanism_ref": "PENDING_OWNER_REVIEW:PRESERVE"
+              },
+              {
+                "mode": "TRANSFORM",
+                "simultaneous": true,
+                "mechanism_ref": "PENDING_OWNER_REVIEW:TRANSFORM"
+              }
+            ],
+            "axes": {
+              "temporal": [
+                "PAST",
+                "PRESENT",
+                "FUTURE"
+              ],
+              "spatial": [
+                "HEIGHT",
+                "LENGTH",
+                "DEPTH"
+              ],
+              "process": [
+                "BEGINNING",
+                "MIDDLE",
+                "END"
+              ]
+            },
+            "active_coordinates": [],
+            "nested_cycle_refs": [],
+            "epistemic_status": "PROJETADO",
+            "status": "CANDIDATE_NOT_EXECUTED",
+            "owner_refs": [
+              "N01",
+              "N07",
+              "SARA"
+            ]
+          },
+          {
+            "id": "DUAL-TRIAD:FUSION-PROP-002:N07-SARA-PROXY--SARA-CCRO-DOMAIN-ADAPTER",
+            "parent_cycle_ref": null,
+            "depth": 0,
+            "scale": "component_pair",
+            "domain": "software_capability_composition",
+            "simultaneous": true,
+            "poles": [
+              {
+                "id": "N07-SARA-PROXY",
+                "identity_ref": "N07-SARA-PROXY",
+                "role": "candidate_member_a"
+              },
+              {
+                "id": "SARA-CCRO-DOMAIN-ADAPTER",
+                "identity_ref": "SARA-CCRO-DOMAIN-ADAPTER",
+                "role": "candidate_member_b"
+              }
+            ],
+            "relation": {
+              "id": "REL:DUAL-TRIAD:FUSION-PROP-002:N07-SARA-PROXY--SARA-CCRO-DOMAIN-ADAPTER",
+              "kind": "candidate_composition",
+              "directions": [
+                "A_TO_B",
+                "B_TO_A"
+              ],
+              "feedback_enabled": true,
+              "feedback_state": "PROPOSED_NOT_IMPLEMENTED",
+              "fruit_ref": "FRUIT:DUAL-TRIAD:FUSION-PROP-002:N07-SARA-PROXY--SARA-CCRO-DOMAIN-ADAPTER",
+              "fruit_status": "NOT_OBSERVED"
+            },
+            "triune_modes": [
+              {
+                "mode": "CREATE",
+                "simultaneous": true,
+                "mechanism_ref": "PENDING_OWNER_REVIEW:CREATE"
+              },
+              {
+                "mode": "PRESERVE",
+                "simultaneous": true,
+                "mechanism_ref": "PENDING_OWNER_REVIEW:PRESERVE"
+              },
+              {
+                "mode": "TRANSFORM",
+                "simultaneous": true,
+                "mechanism_ref": "PENDING_OWNER_REVIEW:TRANSFORM"
+              }
+            ],
+            "axes": {
+              "temporal": [
+                "PAST",
+                "PRESENT",
+                "FUTURE"
+              ],
+              "spatial": [
+                "HEIGHT",
+                "LENGTH",
+                "DEPTH"
+              ],
+              "process": [
+                "BEGINNING",
+                "MIDDLE",
+                "END"
+              ]
+            },
+            "active_coordinates": [],
+            "nested_cycle_refs": [],
+            "epistemic_status": "PROJETADO",
+            "status": "CANDIDATE_NOT_EXECUTED",
+            "owner_refs": [
+              "N01",
+              "N07",
+              "SARA"
+            ]
+          },
+          {
+            "id": "DUAL-TRIAD:FUSION-PROP-002:N01-SARA-COMPATIBILITY-CLIENT--SARA-CCRO-DOMAIN-ADAPTER",
+            "parent_cycle_ref": null,
+            "depth": 0,
+            "scale": "component_pair",
+            "domain": "software_capability_composition",
+            "simultaneous": true,
+            "poles": [
+              {
+                "id": "N01-SARA-COMPATIBILITY-CLIENT",
+                "identity_ref": "N01-SARA-COMPATIBILITY-CLIENT",
+                "role": "candidate_member_a"
+              },
+              {
+                "id": "SARA-CCRO-DOMAIN-ADAPTER",
+                "identity_ref": "SARA-CCRO-DOMAIN-ADAPTER",
+                "role": "candidate_member_b"
+              }
+            ],
+            "relation": {
+              "id": "REL:DUAL-TRIAD:FUSION-PROP-002:N01-SARA-COMPATIBILITY-CLIENT--SARA-CCRO-DOMAIN-ADAPTER",
+              "kind": "candidate_composition",
+              "directions": [
+                "A_TO_B",
+                "B_TO_A"
+              ],
+              "feedback_enabled": true,
+              "feedback_state": "PROPOSED_NOT_IMPLEMENTED",
+              "fruit_ref": "FRUIT:DUAL-TRIAD:FUSION-PROP-002:N01-SARA-COMPATIBILITY-CLIENT--SARA-CCRO-DOMAIN-ADAPTER",
+              "fruit_status": "NOT_OBSERVED"
+            },
+            "triune_modes": [
+              {
+                "mode": "CREATE",
+                "simultaneous": true,
+                "mechanism_ref": "PENDING_OWNER_REVIEW:CREATE"
+              },
+              {
+                "mode": "PRESERVE",
+                "simultaneous": true,
+                "mechanism_ref": "PENDING_OWNER_REVIEW:PRESERVE"
+              },
+              {
+                "mode": "TRANSFORM",
+                "simultaneous": true,
+                "mechanism_ref": "PENDING_OWNER_REVIEW:TRANSFORM"
+              }
+            ],
+            "axes": {
+              "temporal": [
+                "PAST",
+                "PRESENT",
+                "FUTURE"
+              ],
+              "spatial": [
+                "HEIGHT",
+                "LENGTH",
+                "DEPTH"
+              ],
+              "process": [
+                "BEGINNING",
+                "MIDDLE",
+                "END"
+              ]
+            },
+            "active_coordinates": [],
+            "nested_cycle_refs": [],
+            "epistemic_status": "PROJETADO",
+            "status": "CANDIDATE_NOT_EXECUTED",
+            "owner_refs": [
+              "N01",
+              "N07",
+              "SARA"
+            ]
+          }
+        ],
+        "composition_relation": {
+          "id": "GROUP-REL:FUSION-PROP-002",
+          "participant_refs": [
+            "N07-SARA-PROXY",
+            "N01-SARA-COMPATIBILITY-CLIENT",
+            "SARA-CCRO-DOMAIN-ADAPTER"
+          ],
+          "kind": "COMPOSITION",
+          "fruit_ref": "GROUP-FRUIT:FUSION-PROP-002",
+          "fruit_status": "NOT_OBSERVED",
+          "triune_modes": [
+            "CREATE",
+            "PRESERVE",
+            "TRANSFORM"
+          ],
+          "simultaneous": true,
+          "status": "PROPOSED_NOT_EXECUTED"
+        },
+        "simultaneous_modes": true
+      }
     },
     {
       "id": "FUSION-PROP-003",
@@ -800,7 +1148,105 @@
       ],
       "approval_required": true,
       "automatic_merge": false,
-      "preserve_source_nodes": true
+      "preserve_source_nodes": true,
+      "dual_triad": {
+        "status": "PROPOSED_NOT_EXECUTED",
+        "pair_count": 1,
+        "pairs": [
+          {
+            "id": "DUAL-TRIAD:FUSION-PROP-003:N04-TOOL-EXECUTION-EVIDENCE--N06-EXECUTION-POLICY",
+            "parent_cycle_ref": null,
+            "depth": 0,
+            "scale": "component_pair",
+            "domain": "software_capability_composition",
+            "simultaneous": true,
+            "poles": [
+              {
+                "id": "N04-TOOL-EXECUTION-EVIDENCE",
+                "identity_ref": "N04-TOOL-EXECUTION-EVIDENCE",
+                "role": "candidate_member_a"
+              },
+              {
+                "id": "N06-EXECUTION-POLICY",
+                "identity_ref": "N06-EXECUTION-POLICY",
+                "role": "candidate_member_b"
+              }
+            ],
+            "relation": {
+              "id": "REL:DUAL-TRIAD:FUSION-PROP-003:N04-TOOL-EXECUTION-EVIDENCE--N06-EXECUTION-POLICY",
+              "kind": "candidate_keep_distinct",
+              "directions": [
+                "A_TO_B",
+                "B_TO_A"
+              ],
+              "feedback_enabled": true,
+              "feedback_state": "PROPOSED_NOT_IMPLEMENTED",
+              "fruit_ref": "FRUIT:DUAL-TRIAD:FUSION-PROP-003:N04-TOOL-EXECUTION-EVIDENCE--N06-EXECUTION-POLICY",
+              "fruit_status": "NOT_OBSERVED"
+            },
+            "triune_modes": [
+              {
+                "mode": "CREATE",
+                "simultaneous": true,
+                "mechanism_ref": "PENDING_OWNER_REVIEW:CREATE"
+              },
+              {
+                "mode": "PRESERVE",
+                "simultaneous": true,
+                "mechanism_ref": "PENDING_OWNER_REVIEW:PRESERVE"
+              },
+              {
+                "mode": "TRANSFORM",
+                "simultaneous": true,
+                "mechanism_ref": "PENDING_OWNER_REVIEW:TRANSFORM"
+              }
+            ],
+            "axes": {
+              "temporal": [
+                "PAST",
+                "PRESENT",
+                "FUTURE"
+              ],
+              "spatial": [
+                "HEIGHT",
+                "LENGTH",
+                "DEPTH"
+              ],
+              "process": [
+                "BEGINNING",
+                "MIDDLE",
+                "END"
+              ]
+            },
+            "active_coordinates": [],
+            "nested_cycle_refs": [],
+            "epistemic_status": "PROJETADO",
+            "status": "CANDIDATE_NOT_EXECUTED",
+            "owner_refs": [
+              "N04",
+              "N06"
+            ]
+          }
+        ],
+        "composition_relation": {
+          "id": "GROUP-REL:FUSION-PROP-003",
+          "participant_refs": [
+            "N04-TOOL-EXECUTION-EVIDENCE",
+            "N06-EXECUTION-POLICY"
+          ],
+          "kind": "KEEP_DISTINCT",
+          "fruit_ref": "GROUP-FRUIT:FUSION-PROP-003",
+          "fruit_status": "NOT_OBSERVED",
+          "triune_modes": [
+            "CREATE",
+            "PRESERVE",
+            "TRANSFORM"
+          ],
+          "simultaneous": true,
+          "status": "PROPOSED_NOT_EXECUTED"
+        },
+        "simultaneous_modes": true
+      }
     },
     {
       "id": "FUSION-PROP-004",
@@ -820,7 +1266,104 @@
       ],
       "approval_required": true,
       "automatic_merge": false,
-      "preserve_source_nodes": true
+      "preserve_source_nodes": true,
+      "dual_triad": {
+        "status": "PROPOSED_NOT_EXECUTED",
+        "pair_count": 1,
+        "pairs": [
+          {
+            "id": "DUAL-TRIAD:FUSION-PROP-004:SARA-PROVENANCE-TRACKER--SARA-CCRO-DOMAIN-ADAPTER",
+            "parent_cycle_ref": null,
+            "depth": 0,
+            "scale": "component_pair",
+            "domain": "software_capability_composition",
+            "simultaneous": true,
+            "poles": [
+              {
+                "id": "SARA-PROVENANCE-TRACKER",
+                "identity_ref": "SARA-PROVENANCE-TRACKER",
+                "role": "candidate_member_a"
+              },
+              {
+                "id": "SARA-CCRO-DOMAIN-ADAPTER",
+                "identity_ref": "SARA-CCRO-DOMAIN-ADAPTER",
+                "role": "candidate_member_b"
+              }
+            ],
+            "relation": {
+              "id": "REL:DUAL-TRIAD:FUSION-PROP-004:SARA-PROVENANCE-TRACKER--SARA-CCRO-DOMAIN-ADAPTER",
+              "kind": "candidate_composition",
+              "directions": [
+                "A_TO_B",
+                "B_TO_A"
+              ],
+              "feedback_enabled": true,
+              "feedback_state": "PROPOSED_NOT_IMPLEMENTED",
+              "fruit_ref": "FRUIT:DUAL-TRIAD:FUSION-PROP-004:SARA-PROVENANCE-TRACKER--SARA-CCRO-DOMAIN-ADAPTER",
+              "fruit_status": "NOT_OBSERVED"
+            },
+            "triune_modes": [
+              {
+                "mode": "CREATE",
+                "simultaneous": true,
+                "mechanism_ref": "PENDING_OWNER_REVIEW:CREATE"
+              },
+              {
+                "mode": "PRESERVE",
+                "simultaneous": true,
+                "mechanism_ref": "PENDING_OWNER_REVIEW:PRESERVE"
+              },
+              {
+                "mode": "TRANSFORM",
+                "simultaneous": true,
+                "mechanism_ref": "PENDING_OWNER_REVIEW:TRANSFORM"
+              }
+            ],
+            "axes": {
+              "temporal": [
+                "PAST",
+                "PRESENT",
+                "FUTURE"
+              ],
+              "spatial": [
+                "HEIGHT",
+                "LENGTH",
+                "DEPTH"
+              ],
+              "process": [
+                "BEGINNING",
+                "MIDDLE",
+                "END"
+              ]
+            },
+            "active_coordinates": [],
+            "nested_cycle_refs": [],
+            "epistemic_status": "PROJETADO",
+            "status": "CANDIDATE_NOT_EXECUTED",
+            "owner_refs": [
+              "SARA"
+            ]
+          }
+        ],
+        "composition_relation": {
+          "id": "GROUP-REL:FUSION-PROP-004",
+          "participant_refs": [
+            "SARA-PROVENANCE-TRACKER",
+            "SARA-CCRO-DOMAIN-ADAPTER"
+          ],
+          "kind": "COMPOSITION",
+          "fruit_ref": "GROUP-FRUIT:FUSION-PROP-004",
+          "fruit_status": "NOT_OBSERVED",
+          "triune_modes": [
+            "CREATE",
+            "PRESERVE",
+            "TRANSFORM"
+          ],
+          "simultaneous": true,
+          "status": "PROPOSED_NOT_EXECUTED"
+        },
+        "simultaneous_modes": true
+      }
     }
   ],
   "nuclei": [

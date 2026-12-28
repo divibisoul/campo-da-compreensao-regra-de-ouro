@@ -19,7 +19,7 @@
   ],
   "properties": {
     "schema_version": {
-      "const": "1.0.0"
+      "const": "1.1.0"
     },
     "registry_id": {
       "type": "string",
@@ -206,7 +206,8 @@
           "evidence_refs",
           "approval_required",
           "automatic_merge",
-          "preserve_source_nodes"
+          "preserve_source_nodes",
+          "dual_triad"
         ],
         "properties": {
           "id": {
@@ -248,6 +249,218 @@
           },
           "preserve_source_nodes": {
             "const": true
+          },
+          "dual_triad": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "status",
+              "pair_count",
+              "pairs",
+              "composition_relation",
+              "simultaneous_modes"
+            ],
+            "properties": {
+              "status": {
+                "const": "PROPOSED_NOT_EXECUTED"
+              },
+              "pair_count": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "pairs": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "depth",
+                    "scale",
+                    "domain",
+                    "simultaneous",
+                    "poles",
+                    "relation",
+                    "triune_modes",
+                    "axes",
+                    "active_coordinates",
+                    "nested_cycle_refs",
+                    "epistemic_status"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "depth": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "scale": {
+                      "type": "string"
+                    },
+                    "domain": {
+                      "type": "string"
+                    },
+                    "simultaneous": {
+                      "const": true
+                    },
+                    "poles": {
+                      "type": "array",
+                      "minItems": 2,
+                      "maxItems": 2,
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "id",
+                          "identity_ref",
+                          "role"
+                        ],
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "identity_ref": {
+                            "type": "string"
+                          },
+                          "role": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "relation": {
+                      "type": "object",
+                      "required": [
+                        "id",
+                        "kind",
+                        "directions",
+                        "feedback_enabled",
+                        "fruit_ref",
+                        "fruit_status"
+                      ],
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "kind": {
+                          "type": "string"
+                        },
+                        "directions": {
+                          "const": [
+                            "A_TO_B",
+                            "B_TO_A"
+                          ]
+                        },
+                        "feedback_enabled": {
+                          "const": true
+                        },
+                        "feedback_state": {
+                          "type": "string"
+                        },
+                        "fruit_ref": {
+                          "type": "string"
+                        },
+                        "fruit_status": {
+                          "const": "NOT_OBSERVED"
+                        }
+                      }
+                    },
+                    "triune_modes": {
+                      "type": "array",
+                      "minItems": 3,
+                      "maxItems": 3,
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "mode",
+                          "simultaneous",
+                          "mechanism_ref"
+                        ],
+                        "properties": {
+                          "mode": {
+                            "enum": [
+                              "CREATE",
+                              "PRESERVE",
+                              "TRANSFORM"
+                            ]
+                          },
+                          "simultaneous": {
+                            "const": true
+                          },
+                          "mechanism_ref": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "axes": {
+                      "type": "object"
+                    },
+                    "active_coordinates": {
+                      "type": "array"
+                    },
+                    "nested_cycle_refs": {
+                      "type": "array"
+                    },
+                    "epistemic_status": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              },
+              "composition_relation": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "participant_refs",
+                  "kind",
+                  "fruit_ref",
+                  "fruit_status",
+                  "triune_modes",
+                  "simultaneous",
+                  "status"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "participant_refs": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "minItems": 2
+                  },
+                  "kind": {
+                    "type": "string"
+                  },
+                  "fruit_ref": {
+                    "type": "string"
+                  },
+                  "fruit_status": {
+                    "const": "NOT_OBSERVED"
+                  },
+                  "triune_modes": {
+                    "const": [
+                      "CREATE",
+                      "PRESERVE",
+                      "TRANSFORM"
+                    ]
+                  },
+                  "simultaneous": {
+                    "const": true
+                  },
+                  "status": {
+                    "const": "PROPOSED_NOT_EXECUTED"
+                  }
+                },
+                "additionalProperties": false
+              },
+              "simultaneous_modes": {
+                "const": true
+              }
+            }
           }
         },
         "additionalProperties": false

@@ -10,6 +10,8 @@ import re
 import unicodedata
 from typing import Any
 
+from .relational_core import validate_dual_triad_cycle
+
 FEATURE_WEIGHTS = {
     "purpose": 0.25,
     "contract": 0.20,
@@ -214,24 +216,80 @@ def build_affinity_graph(
     return edges
 
 
+def build_dual_triad_group(
+    members: Sequence[str],
+    owner_refs: Sequence[str] = (),
+    proposal_id: str = "FUSION-CANDIDATE",
+    relation_kind: str = "candidate_composition",
+) -> dict[str, Any]:
+    """Represent a fusion group as pairwise 3×1 relations plus a higher-order group relation."""
+    member_ids = list(dict.fromkeys(member.strip() for member in members if isinstance(member, str) and member.strip()))
+    safe_id = re.sub(r"[^A-Za-z0-9_.:-]+", "-", proposal_id).strip("-") or "FUSION-CANDIDATE"
+    pairs: list[dict[str, Any]] = []
+    for i in range(len(member_ids)):
+        for j in range(i + 1, len(member_ids)):
+            left_id, right_id = member_ids[i], member_ids[j]
+            suffix = re.sub(r"[^A-Za-z0-9_.:-]+", "-", left_id + "--" + right_id)
+            pair_id = "DUAL-TRIAD:" + safe_id + ":" + suffix
+            pairs.append({
+                "id": pair_id, "parent_cycle_ref": None, "depth": 0,
+                "scale": "component_pair", "domain": "software_capability_composition",
+                "simultaneous": True,
+                "poles": [
+                    {"id": left_id, "identity_ref": left_id, "role": "candidate_member_a"},
+                    {"id": right_id, "identity_ref": right_id, "role": "candidate_member_b"},
+                ],
+                "relation": {
+                    "id": "REL:" + pair_id, "kind": relation_kind,
+                    "directions": ["A_TO_B", "B_TO_A"], "feedback_enabled": True,
+                    "feedback_state": "PROPOSED_NOT_IMPLEMENTED",
+                    "fruit_ref": "FRUIT:" + pair_id, "fruit_status": "NOT_OBSERVED",
+                },
+                "triune_modes": [
+                    {"mode": mode, "simultaneous": True, "mechanism_ref": "PENDING_OWNER_REVIEW:" + mode}
+                    for mode in ("CREATE", "PRESERVE", "TRANSFORM")
+                ],
+                "axes": {
+                    "temporal": ["PAST", "PRESENT", "FUTURE"],
+                    "spatial": ["HEIGHT", "LENGTH", "DEPTH"],
+                    "process": ["BEGINNING", "MIDDLE", "END"],
+                },
+                "active_coordinates": [], "nested_cycle_refs": [],
+                "epistemic_status": "PROJETADO", "status": "CANDIDATE_NOT_EXECUTED",
+                "owner_refs": list(owner_refs),
+            })
+    return {
+        "status": "PROPOSED_NOT_EXECUTED", "pair_count": len(pairs), "pairs": pairs,
+        "composition_relation": {
+            "id": "GROUP-REL:" + safe_id, "participant_refs": member_ids,
+            "kind": relation_kind, "fruit_ref": "GROUP-FRUIT:" + safe_id,
+            "fruit_status": "NOT_OBSERVED",
+            "triune_modes": ["CREATE", "PRESERVE", "TRANSFORM"],
+            "simultaneous": True, "status": "PROPOSED_NOT_EXECUTED",
+        },
+        "simultaneous_modes": True,
+    }
+
+
 def propose_fusion(edge: Mapping[str, Any]) -> dict[str, Any]:
-    """Turn one affinity edge into a review proposal, never an automatic merge."""
+    """Turn one affinity edge into a dual–triad review proposal, never an automatic merge."""
     classification = edge.get("classification", "UNRESOLVED_INSUFFICIENT_PROFILE")
-    owners = sorted({
-        owner for owner in (edge.get("left_owner"), edge.get("right_owner"))
-        if isinstance(owner, str) and owner
-    })
+    owners = sorted({owner for owner in (edge.get("left_owner"), edge.get("right_owner")) if isinstance(owner, str) and owner})
+    members = [edge.get("left_id"), edge.get("right_id")]
     return {
         "id": "FUSION:" + str(edge.get("left_id")) + "::" + str(edge.get("right_id")),
-        "members": [edge.get("left_id"), edge.get("right_id")],
+        "members": members,
         "mode": FUSION_MODE_BY_CLASS.get(classification, "BLOCKED_SOURCE"),
         "status": "CANDIDATE_REQUIRES_REVIEW",
         "rationale": "Deterministic affinity classification: " + str(classification),
-        "owner_refs": owners,
-        "evidence_refs": list(edge.get("evidence_refs", [])),
-        "approval_required": True,
-        "automatic_merge": False,
-        "preserve_source_nodes": True,
+        "owner_refs": owners, "evidence_refs": list(edge.get("evidence_refs", [])),
+        "approval_required": True, "automatic_merge": False, "preserve_source_nodes": True,
+        "dual_triad": build_dual_triad_group(
+            [member for member in members if isinstance(member, str)],
+            owner_refs=owners,
+            proposal_id="FUSION:" + str(edge.get("left_id")) + "::" + str(edge.get("right_id")),
+            relation_kind="candidate_" + str(classification).lower(),
+        ),
     }
 
 
@@ -328,6 +386,44 @@ def validate_registry(registry: Mapping[str, Any]) -> dict[str, Any]:
             findings.append(_finding("PROPOSAL_RATIONALE_REQUIRED", "ERROR", path + ".rationale", "A proposal needs an explainable rationale."))
         if not proposal.get("evidence_refs"):
             findings.append(_finding("PROPOSAL_EVIDENCE_PENDING", "WARNING", path + ".evidence_refs", "No evidence refs: proposal remains unverified."))
+        dual = proposal.get("dual_triad")
+        if not isinstance(dual, Mapping):
+            findings.append(_finding("PROPOSAL_DUAL_TRIAD_REQUIRED", "ERROR", path + ".dual_triad", "Every fusion proposal must preserve pairwise duality, relation and simultaneous triune modes."))
+        else:
+            pairs = dual.get("pairs")
+            if not isinstance(pairs, list):
+                findings.append(_finding("PROPOSAL_DUAL_TRIAD_PAIRS_INVALID", "ERROR", path + ".dual_triad.pairs", "Pairwise 3×1 cycles must be an array."))
+                pairs = []
+            valid_members = [x for x in members if isinstance(x, str)]
+            expected_pairs = {tuple(sorted((valid_members[i], valid_members[j])) for i in range(len(valid_members)) for j in range(i + 1, len(valid_members))}
+            seen_pairs: set[tuple[str, str]] = set()
+            for pair_index, pair in enumerate(pairs):
+                pair_path = path + ".dual_triad.pairs[" + str(pair_index) + "]"
+                pair_result = validate_dual_triad_cycle(pair)
+                for item in pair_result["findings"]:
+                    findings.append(_finding(item["code"], item["severity"], pair_path + "." + item["path"], item["detail"]))
+                poles = pair.get("poles", []) if isinstance(pair, Mapping) else []
+                if isinstance(poles, list) and len(poles) == 2 and all(isinstance(x, Mapping) and isinstance(x.get("id"), str) for x in poles):
+                    pair_key = tuple(sorted((poles[0]["id"], poles[1]["id"])))
+                    if pair_key not in expected_pairs:
+                        findings.append(_finding("PROPOSAL_DUAL_TRIAD_MEMBER_MISMATCH", "ERROR", pair_path + ".poles", "Pair poles must be preserved proposal members."))
+                    if pair_key in seen_pairs:
+                        findings.append(_finding("PROPOSAL_DUAL_TRIAD_PAIR_DUPLICATE", "ERROR", pair_path, "Each unordered member pair must appear once."))
+                    seen_pairs.add(pair_key)
+            if seen_pairs != expected_pairs:
+                findings.append(_finding("PROPOSAL_DUAL_TRIAD_COVERAGE_INCOMPLETE", "ERROR", path + ".dual_triad.pairs", "Every unordered member pair needs one dual–triad relation."))
+            if dual.get("pair_count") != len(pairs):
+                findings.append(_finding("PROPOSAL_DUAL_TRIAD_COUNT_MISMATCH", "ERROR", path + ".dual_triad.pair_count", "Declared pair count must match the pair list."))
+            if dual.get("simultaneous_modes") is not True:
+                findings.append(_finding("PROPOSAL_TRIUNE_SIMULTANEITY_REQUIRED", "ERROR", path + ".dual_triad.simultaneous_modes", "Create, preserve and transform must be co-present."))
+            composition = dual.get("composition_relation")
+            if not isinstance(composition, Mapping):
+                findings.append(_finding("PROPOSAL_COMPOSITION_RELATION_REQUIRED", "ERROR", path + ".dual_triad.composition_relation", "The group relation needs its own identity."))
+            else:
+                if composition.get("participant_refs") != members:
+                    findings.append(_finding("PROPOSAL_COMPOSITION_PARTICIPANTS_MISMATCH", "ERROR", path + ".dual_triad.composition_relation.participant_refs", "Group relation must retain all proposal members."))
+                if composition.get("simultaneous") is not True or set(composition.get("triune_modes", [])) != {"CREATE", "PRESERVE", "TRANSFORM"}:
+                    findings.append(_finding("PROPOSAL_COMPOSITION_TRIUNE_INVALID", "ERROR", path + ".dual_triad.composition_relation", "Group relation requires all three simultaneous modes."))
 
     nuclei = registry.get("nuclei", [])
     if not isinstance(nuclei, list):

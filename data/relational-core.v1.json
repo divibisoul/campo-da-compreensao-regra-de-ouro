@@ -44,7 +44,7 @@
     },
     {
       "path": "tests/test_engine_v2.py",
-      "git_blob_sha1": "7b5f73e20eed5b20023378489cb39f842c6b8aec",
+      "git_blob_sha1": "e0b4c6185ee11e8f327643575883ae0df90c8ef4",
       "role": "Engine preflight and no-side-effect tests."
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "path": "tests/test_horizon_semantic_cycles.py",
-      "git_blob_sha1": "6e9570efa96b1938c6c798344fd06f2a7b41b6c7",
+      "git_blob_sha1": "bfe7f4a8630f5026de8129ab8569eba80ab39ffb",
       "role": "Recursive self-application and semantic cycle tests."
     },
     {

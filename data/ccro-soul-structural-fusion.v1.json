@@ -7,7 +7,8 @@
       "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
       "commit_sha": "5cad6c2ed1638227e4b19450d7820a35e4b9b48a",
       "path": "data/ccro-rule-family-inventory.v1.json",
-      "status": "CANDIDATE_BRANCH_SOURCE"
+      "status": "CANDIDATE_BLOB_SHA_VERIFIED",
+      "blob_sha": "e9e1e0fda6131f84ce9c20f33fecc245d5b9d415"
     },
     {
       "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
@@ -20,61 +21,78 @@
       "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
       "commit_sha": "5cad6c2ed1638227e4b19450d7820a35e4b9b48a",
       "path": "data/relational-core.v1.json",
-      "status": "CANDIDATE_BRANCH_SOURCE"
+      "status": "CANDIDATE_BLOB_SHA_VERIFIED",
+      "blob_sha": "0792a427ba39d5123b92c9e778bf989640a05f38"
     },
     {
       "repository": "divibisoul/aeternum-core-29",
       "commit_sha": "da36c41e080c7662b9c2db903c26795053df20eb",
       "path": "scripts/soul-mesh-server.mjs",
-      "status": "MAIN_SOURCE"
+      "status": "BLOB_SHA_VERIFIED",
+      "blob_sha": "af87208d4a539b0658ade3dc627e8131dcfad378"
     },
     {
       "repository": "divibisoul/aeternum-core-29",
       "commit_sha": "28210a1146853055b819afbe0d6e3a11df15a558",
       "path": "scripts/sara-federation.mjs",
-      "status": "OPEN_PR_CANDIDATE"
+      "status": "CANDIDATE_BLOB_SHA_VERIFIED",
+      "blob_sha": "6796cebd83e10d1e8595e1c9e440a47a3e02cc9f"
     },
     {
       "repository": "divibisoul/Eternium-",
       "commit_sha": "39c1ac0fde08566f7c794394f810ae4103ab90fb",
       "path": "src/rgo/RgoFinding.ts",
-      "status": "OPEN_PR_CANDIDATE"
+      "status": "CANDIDATE_BLOB_SHA_VERIFIED",
+      "blob_sha": "c71486ad1832b3c89b87fa58db17b4209cbf1db8"
     },
     {
       "repository": "divibisoul/nexus-aeternum-fusion",
       "commit_sha": "3325cfa8960f4624a5e00d691edb6e0e92f4b3ef",
       "path": "lib/soul-mesh/N03PerceptionCapabilities.ts",
-      "status": "MAIN_SOURCE"
+      "status": "BLOB_SHA_VERIFIED",
+      "blob_sha": "519c25857628a8a3fdfa37ac58a6db7f855528c0"
     },
     {
       "repository": "divibisoul/nextjs-ai-chatbots",
       "commit_sha": "0809cfaf4ed925efcdd513e7c00fe8511412632d",
       "path": "lib/soul-core/N04ToolExecutionEvidence.ts",
-      "status": "OPEN_PR_CANDIDATE"
+      "status": "CANDIDATE_BLOB_SHA_VERIFIED",
+      "blob_sha": "f0197b583057ecc28be5795ad4795e556f13dd42"
     },
     {
       "repository": "divibisoul/nextjs-ai-chatbot",
       "commit_sha": "dcfc6dbcaad70f8a0b1c72c9a4d4951378247567",
       "path": "lib/rgo/RgoFinding.ts",
-      "status": "OPEN_PR_CANDIDATE"
+      "status": "CANDIDATE_BLOB_SHA_VERIFIED",
+      "blob_sha": "5f36bd9b0c76bbd852612b6727ea6ac11fe278e3"
     },
     {
       "repository": "divibisoul/nextjs-ai-chatbot-2000",
       "commit_sha": "14c9db7fce4734552a6e0948fd43b4ee8ffae003",
       "path": "lib/soul-core/N06ExecutionPolicy.ts",
-      "status": "OPEN_PR_CANDIDATE"
+      "status": "CANDIDATE_BLOB_SHA_VERIFIED",
+      "blob_sha": "f51e44a556a2a52a7e8f88738b480d83b3e3709e"
     },
     {
       "repository": "divibisoul/Orquestrador-",
       "commit_sha": "a4c148b7a07097d82ef1d15e503637a387733228",
       "path": "backend/sara_proxy.go",
-      "status": "OPEN_PR_CANDIDATE"
+      "status": "CANDIDATE_BLOB_SHA_VERIFIED",
+      "blob_sha": "541a7a40fe2b9bc404aee29471e9a6cb3e0ade6c"
     },
     {
       "repository": "divibisoul/SARA",
       "commit_sha": "e75b6ba1452e9759e21525ff2be07e8d68d3a0b6",
       "path": "src/sara/ccro/domain_adapter.py",
-      "status": "OPEN_PR_CANDIDATE"
+      "status": "CANDIDATE_BLOB_SHA_VERIFIED",
+      "blob_sha": "62de0a0d7d59cba8d06b1f776d401167c1a70ad7"
+    },
+    {
+      "repository": "divibisoul/SARA",
+      "commit_sha": "e75b6ba1452e9759e21525ff2be07e8d68d3a0b6",
+      "path": "src/sara/core/provenance.py",
+      "blob_sha": "047b9df76ae3625d5895ec4dc5cb1d8357839a54",
+      "status": "OPEN_PR_CANDIDATE_BLOB_SHA_VERIFIED"
     }
   ],
   "nodes": [

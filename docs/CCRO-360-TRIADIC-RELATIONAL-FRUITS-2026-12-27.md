@@ -214,3 +214,14 @@ A síntese teológica é a formulação interna do usuário e não pretende ser 
 - Três regras derivadas registradas como propostas não canonizadas.
 - Validador estrutural e testes de regressão adicionados.
 - Testes ainda não executados; CI não observado; runtime distribuído, ciclos executados e frutos manifestados não demonstrados.
+ 
+
+## 14. Ciclos dentro de ciclos e multiplicidade simbólica
+
+Início, meio e transmutação não são apenas três posições externas. Cada processo possui seu próprio ciclo completo: o início contém início, meio e transmutação; o meio também contém início, meio e transmutação; e a transmutação igualmente contém início, meio e transmutação.
+
+As formas autorreflexiva, dual e triúna são perspectivas co-presentes na leitura de cada ciclo. A ordem pode ser descrita para fins de investigação, mas não deve ser convertida em uma cronologia exclusiva que apague a simultaneidade. Cada processo interno continua relacionado aos ciclos que o sustentam e aos frutos que produz.
+
+O contrato preserva as perspectivas simbólicas 1, 2, 3, 6 e 18. A decomposição específica das 18 perspectivas ainda está pendente de mapeamento explícito; por isso o modelo não inventa 18 relações nem declara que o número seja uma equivalência aritmética. A abertura epistemológica permanece sem teto arbitrário, enquanto cada execução técnica continua delimitada, autorizada, rastreável e retomável.
+
+O validador exige as três fases externas, o ciclo completo dentro de cada uma, as formas autorreflexiva/dual/triúna co-presentes e a declaração explícita do estado pendente da decomposição das 18 perspectivas.

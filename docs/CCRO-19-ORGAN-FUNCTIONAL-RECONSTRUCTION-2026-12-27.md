@@ -208,3 +208,10 @@ As relações entre núcleos devem incluir os pares completos: quatro identidade
 Espírito, mente e corpo recebem participação dos três núcleos; não há mapeamento exclusivo de um casal por dimensão. As analogias materiais, cognitivas e fisiológicas permanecem interpretações, não equivalências científicas. A especificação completa e os limites epistêmicos estão em docs/CCRO-360-TRIADIC-RELATIONAL-FRUITS-2026-12-27.md.
 
 O validador exige cobertura de relações internas, cruzadas e triúna, os seis participantes, as três dimensões e a separação entre relação e fruto. As três regras derivadas continuam propostas não canonizadas até auditoria de conflito e promoção explícita.
+
+
+## 14. Ciclos aninhados e multiplicidade simbólica
+
+A cobertura 360° também exige que a genealogia não seja achatada em uma linha. Início, meio e transmutação são ciclos completos; cada um contém novamente início, meio e transmutação. As formas autorreflexiva, dual e triúna são perspectivas co-presentes em cada fase.
+
+O modelo preserva as perspectivas simbólicas 1, 2, 3, 6 e 18. A decomposição das 18 perspectivas ainda não está explicitada; portanto não são fabricados 18 vínculos para preencher a contagem. O validador verifica a estrutura aninhada e mantém a decomposição pendente. A execução concreta continua limitada, checkpointed, autorizada e rastreável.

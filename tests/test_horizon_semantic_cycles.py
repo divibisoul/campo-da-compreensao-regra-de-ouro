@@ -741,6 +741,7 @@ class SemanticCycleTests(unittest.TestCase):
         second.update({
             "cycle_number": 2,
             "cycle_id": "CCRO-150-C002",
+            "attempt_id": "CCRO-150-C002",
             "previous_cycle_id": "CCRO-150-C001",
             "predecessor_state_sha256": result["cycle_record"]["successor_state_sha256"],
             "inherited_context": "Carry the first cycle successor state forward.",
@@ -751,6 +752,7 @@ class SemanticCycleTests(unittest.TestCase):
         gap.update({
             "cycle_number": 4,
             "cycle_id": "CCRO-150-C004",
+            "attempt_id": "CCRO-150-C004",
             "previous_cycle_id": "CCRO-150-C002",
         })
         with self.assertRaises(ValueError):
@@ -932,7 +934,7 @@ class SemanticCycleTests(unittest.TestCase):
         cycle_input["rung_pass"] = self.make_rung_pass(ladder, ["TARGET-001"])
         result = apply_ladder_step_cycle(queue, ladder, cycle_input, self.evidence)
         saved = persist_horizon_cycle(result["cycle_record"], self.root / "step-runtime")
-        self.assertEqual(saved["persistence_state"], "LEDGER_AND_SNAPSHOT")
+        self.assertEqual(saved["persistence_state"], "ATTEMPT_ONLY_NOT_COUNTED")
         self.assertFalse(result["updated_queue"]["cycle_executed"])
 
     def test_step_still_requires_the_complete_formula_for_each_selected_target(self):

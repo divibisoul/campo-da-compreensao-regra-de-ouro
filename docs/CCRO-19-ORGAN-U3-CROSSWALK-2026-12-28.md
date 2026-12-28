@@ -2,7 +2,7 @@
 
 **Data:** 2026-12-28  
 **Estado:** `PARTIAL_IMPLEMENTATION_CROSSWALK; RUNTIME_PROMOTION_BLOCKED`  
-**Linha de código examinada:** PR #40, HEAD `5cad6c2ed1638227e4b19450d7820a35e4b9b48a`  
+**Base do crosswalk:** PR #40, HEAD `5cad6c2ed1638227e4b19450d7820a35e4b9b48a`. **Atualização P3:** PR #45, HEAD `ce1d0ff5c94182783ff97d81a417ec4b3c9e7d38`.  
 **Correção isolada em andamento:** PR #43, branch `fix/ccro-pr33-organ-source-provenance-20261228`.
 
 ## 1. Escopo e critério
@@ -25,7 +25,7 @@ Em `src/ccro_cycle/engine_v2.py`:
 - `audit_organ_inventory` (linhas 107–162) exige 19 identidades únicas, valida o Git blob SHA-1 da fonte e retorna `cycle_executed_count=0` e `canonicality=BLOCKED_SOURCE`.
 - `build_global_reapplication_targets` (164–260) insere os 19 órgãos, três portões e oito slots de estado no horizonte; isso comprova inventário/alvos, não execução de cada órgão.
 - `route_for_finding` (262–307) deriva rotas alternativas a partir de findings.
-- `validate_cycle_artifacts` (308–382) verifica consentimento, evidências, quantidades de artefatos, resultados e cobertura global.
+- `validate_cycle_artifacts` (375–449 na branch P3) verifica consentimento, evidências, quantidades de artefatos, critérios U1 e precedência dos três portões; a validação material de cada critério ainda depende do piloto.
 - `cycle` (383–518) audita a fonte, gera rotas/regras alternativas e enfileira reaplicação global; o estado pendente não equivale a executar todos os alvos.
 
 Em `src/ccro_cycle/horizon.py`:
@@ -70,7 +70,7 @@ Esses testes são de componentes genéricos. O teste do inventário confirma que
 | RO-ORG-04 | **Veredito provisório** — mantém abertura à revisão. | `relational_core.validate_knowledge_state_transition/reopening`; `manifestation.assess_manifestation`. | `PARTIAL`: transição e reabertura têm evidência; o estado do órgão não é governado por um handler individual. |
 | RO-ORG-05 | **Aposentadoria** — ciclo de vida. | Nenhum mecanismo de aposentadoria de órgão foi localizado nos módulos examinados. | `GAP`: faltam estados de ciclo de vida, condições de aposentadoria, retenção, sucessão, reversão e testes. |
 | RO-ORG-06 | **Registro de presença** — prova de que a verificação ocorreu. | `manifestation.append_manifestation_event`; cadeia hash e evidências; ledger do horizonte. | `PARTIAL`: há registro append-only e CAS; presença só é sustentada por evidência vinculada. Persistência durável via SARA ainda não integrada. |
-| RO-ORG-07 | **Ordem de portão** — precedência lógica. | `validate_cycle_artifacts` exige três resultados de portão e evidência para cada artefato. | `PARTIAL`: quantidade e resultado são verificados; o código examinado não valida identidade/ordem/precedência dos três portões como máquina de estados. |
+| RO-ORG-07 | **Ordem de portão** — garante precedência lógica dos três portões. | `engine_v2.validate_cycle_artifacts` (linhas 375–449) valida sequência, identidade, pergunta, critérios U1, índice e IDs dos resultados; `engine-config.v1.json`; testes `test_engine_v2.py` (linhas 87–116); CI PR #45 run #41. | `PARTIAL_STRONG`: a ordem e o contrato são executáveis e testados; ainda falta piloto semântico com logs append-only, atualização de maturação e reabertura demonstrada. O validador comprova contrato/evidência, não o cumprimento material de cada critério em operação. |
 | RO-ORG-08 | **Forma da recusa** — recusa com critério. | `engine_v2.route_for_finding` cria rota alternativa e regra contextual; `cycle` persiste artefatos da rota. | `PARTIAL`: existe rota técnica para finding; não há camada de apresentação/justificativa de recusa por órgão nem comprovação de uso externo. |
 | RO-ORG-09 | **Silêncio honesto** — zero achados como resultado válido. | `question_preflight` distingue fonte não disponível de fonte verificada; inventário registra findings e lacunas. | `PARTIAL`: ausência de evidência não é tratada como busca concluída; falta teste explícito que valide “zero achados após cobertura completa” como resultado distinto de “nenhuma busca executada”. |
 | RO-ORG-10 | **Meta-portão** — revisa os próprios critérios. | `field_expansion.validate_field_expansion_review`; `relational_core` valida genealogia recursiva e autoaplicação de mecanismos. | `PARTIAL`: revisão do objeto/observador/relação/regra/campo e três lentes existe; não há amarração específica ao ciclo de revisão dos 19 órgãos. |
@@ -80,7 +80,7 @@ Esses testes são de componentes genéricos. O teste do inventário confirma que
 | RO-ORG-14 | **Assinatura com aposentadoria** — origem e ciclo de vida. | `manifestation` usa SHA-256, Git blob SHA-1, source commit e cadeia hash. | `PARTIAL`: integridade de conteúdo e proveniência não equivalem a assinatura criptográfica de identidade nem cobrem aposentadoria/ciclo de vida. |
 | RO-ORG-15 | **Resposta proporcional** — pondera custo/risco. | `field_expansion` exige ameaça, risco de falso positivo, diversidade e recuperação; `horizon` exige revisão 3D/temporal. | `PARTIAL`: há dimensões qualitativas; não foi encontrada regra de decisão custo/risco, limiar, escala ou teste de proporcionalidade da resposta. |
 | RO-ORG-16 | **Detecção reensaiável** — reabre com nova evidência. | `horizon.apply_ladder_step_cycle`; `rung_ladder.enrich_rung`; reabertura de estado no `relational_core`. | `PARTIAL`: revisita cumulativa e reabertura com proveniência existem; falta detector específico que gere novo ensaio a partir de mudança de evidência para cada órgão. |
-| RO-ORG-17 | **Tom provisório** — explicita incerteza. | Máquina de sete estados de conhecimento em `relational_core`; estados de manifestação em `manifestation`. | `PARTIAL`: o modelo de sete estados (IDENTIFIED…VALIDATED) é distinto dos oito slots de estado de claim. Não há mapeamento canônico entre eles nem implementação da distribuição proposta 4/2/2. |
+| RO-ORG-17 | **Tom provisório** — explicita incerteza. | Máquina de sete estados de conhecimento em `relational_core`; oito claim states e contrato de quatro eixos em `manifestations.v6`. | `PARTIAL`: a máquina de sete estados é distinta dos oito claim states. O manifesto contém uma variante 6/1/1, não canônica do usuário; 4/2/2 foi proposta anterior do assistente, não correção do usuário. Nenhuma distribuição é canonizada. `BLOQUEADO` é não terminal; `NEGADO` é decisão explícita. |
 | RO-ORG-18 | **Anti-fabricação** — exige evidência. | `engine_v2.verify_evidence_refs`, verificadores de artefato/teste/runtime em `manifestation`, proveniência Git blob no `relational_core`. | `PARTIAL_STRONG_GENERIC`: controles genéricos robustos existem; falta ligar critérios e resultados específicos ao órgão e a cada uma das cinco camadas por órgão. |
 | RO-ORG-19 | **Correção gravada** — prova de persistência. | `manifestation.append_manifestation_event`; `horizon.persist_horizon_cycle`; ledgers append-only. | `PARTIAL`: tentativas/eventos são registráveis; SARA permanece owner declarado sem integração/durabilidade comprovada. Persistir uma tentativa não prova ciclo completo nem fruto. |
 
@@ -115,7 +115,7 @@ A correção isolada do PR #43 faz o horizonte propagar os valores de `audit_org
 
 1. **30 alvos não são 30 mecanismos executados.** O teste confirma 19 órgãos + 3 portões + 8 slots como alvos do horizonte.
 2. **Oito claim-state slots não são a máquina de sete estados de conhecimento.** A máquina de sete estados possui transições adjacentes e requisitos de evidência; os oito slots são outra estrutura.
-3. **Três resultados de portão não provam precedência.** O validador verifica contagem, status e evidência, mas não a ordem semântica.
+3. **A ordem dos portões agora é validada; o resultado semântico ainda não é completo.** PR #45 impõe GATE-1→GATE-2→GATE-3, identidade, pergunta e critérios U1, além da ordem dos IDs em `gate_results`; ainda é necessário provar em piloto que cada critério foi materialmente avaliado com evidência.
 4. **Hash não é assinatura.** SHA-256/Git blob SHA-1 protegem integridade de conteúdo; não provam identidade/autoria criptográfica.
 5. **Registro append-only não é persistência durável SARA.** O contrato declara explicitamente `NOT_INTEGRATED/NOT_CONFIGURED`.
 6. **Contrato conceitual não é operação.** `memory_reintegration` e `field_expansion` validam registros fornecidos; não fazem busca externa ou descoberta autônoma.
@@ -206,3 +206,65 @@ O run #30 (`52373196421`) concluiu `success` no commit de código/testes `3e23e9
 O HEAD atual do PR #43 (`63fccfad...`) acrescenta somente o relatório documental do resultado; o código/testes validados permanecem os do commit `3e23e969...`.
 
 **P2 de auditoria/crosswalk:** concluído como diagnóstico de cobertura e lacunas. **P2 de implementação operacional:** não concluído; permanecem 0 handlers específicos demonstrados e 0 ciclos semânticos individuais. Não promover os 19 órgãos a implementados.
+
+
+## 9. Atualização P3 e seleção do piloto P4
+
+### 9.1. Resultado P3 que altera o crosswalk
+
+No PR #45, commit de código/testes `fc244cce...`, o run #41 aprovou:
+- 246 testes;
+- wheel build;
+- smoke test de 30 alvos (19 órgãos + 3 portões + 8 claim states);
+- sequência GATE-1→GATE-2→GATE-3;
+- proveniência VERIFIED;
+- ciclos executados 0 e canonicidade dos órgãos BLOCKED_SOURCE.
+
+A ordem dos portões deixou de ser apenas uma superfície parcial: agora existe validação de identidade, pergunta, critérios, índice e ordem dos resultados. Isso melhora RO-ORG-07, mas não comprova a execução semântica dos 19 órgãos.
+
+### 9.2. Crosswalk funcional detalhado de RO-ORG-07
+
+**Identidade:** `RO-ORG-07 — Ordem de portão`.
+
+**Função:** impedir salto ou inversão entre GATE-1, GATE-2 e GATE-3.
+
+**Entradas:**
+- `data/engine-config.v1.json:gate_criteria` — três contratos, perguntas, critérios e índices;
+- `cycle_input.gate_results` — três resultados com `gate_id`, `status` e `evidence_refs`;
+- evidências locais verificáveis por caminho e SHA-256;
+- `data/manifestations.v6.json:gate_nonterminal_semantics` — rotas de falha e cláusulas `never`.
+
+**Operações:** compara IDs com `EXPECTED_GATE_SEQUENCE`; verifica nome, pergunta, critérios e `sequence_index`; rejeita resultado sem ID, invertido ou com salto; mantém as verificações de status e evidência.
+
+**Saídas:** findings `GATE_CRITERIA_MISSING`, `GATE_CRITERIA_ORDER_INVALID`, `GATE_CRITERIA_INCOMPLETE`, `GATE_CRITERIA_CONTENT_INVALID` e `GATE_RESULT_ORDER_INVALID`, ou ausência desses findings no contrato avaliado.
+
+**Relações:** RO-ORG-07 governa a precedência entre GATE-1 (origem/evidência), GATE-2 (limites/cobertura/riscos/duplicações/conflitos) e GATE-3 (identidade/finalidade/testes/aposentadoria). A relação é ordenada; não é equivalência entre portões.
+
+**Autorização:** o ciclo geral continua verificando `authorization.consented` e `scope_authorized`; o piloto não executará efeitos externos.
+
+**Dependências:** `engine-config.v1.json`, `manifestations.v6.json`, `engine_v2.py`, `tests/test_engine_v2.py`, modelo relacional e referências de evidência.
+
+**Efeitos:** bloqueia configuração ou resultados fora da sequência; permite que a avaliação do contrato prossiga quando a ordem e as evidências passam.
+
+**Falhas e recuperação:** registrar E*, criar/reutilizar RG alternativa, corrigir a entrada/configuração, reaplicar o escopo e reavaliar o portão. A falha não autoriza pular o portão.
+
+**Proveniência U1/U2/U3:**
+- U1: mensagens do usuário em 2026-12-28T18:10:16Z e 2026-12-28T18:29:53Z definem portões, ordem e critérios.
+- U2: `data/engine-config.v1.json`, `data/manifestations.v6.json` e este crosswalk.
+- U3: `src/ccro_cycle/engine_v2.py`, `tests/test_engine_v2.py`, commit `fc244cce...`, run #41 `52375776694`.
+
+**Owner:** atribuições federadas DG↔N01–N07/SARA/CCRO permanecem `PENDING`; nenhum owner permanente é atribuído por este crosswalk.
+
+**Limites:** o contrato validado ainda não prova operação externa, persistência SARA ou execução semântica individual dos 19 órgãos.
+
+### 9.3. Alvo P4 selecionado a partir do crosswalk
+
+**Seleção:** `RO-ORG-07` + `GATE-1` + `GATE-2` + `GATE-3` — quatro alvos.
+
+**Justificativa:** é o menor conjunto que possui ligação explícita entre função do órgão, três portões ordenados, critérios U1 recuperados, configuração U2, implementação/testes U3 e CI aprovado. Os três portões constituem a relação funcional do órgão; testar somente um portão não provaria a precedência completa.
+
+**Escopo permitido:** observar entrada, assimilação, relações, resultado, proveniência e reabertura; gravar logs append-only e estados de maturação; manter o horizonte global e os demais 26 modos sem execução.
+
+**Critérios de aceitação P4:** logs append-only verificáveis; transições de maturação justificadas por evidência; `reopen_trigger` com razão e proveniência; pelo menos dois universos U1/U2/U3 sustentando qualquer promoção a REAL; nenhuma alegação de execução dos 19 órgãos.
+
+**Estado:** `PILOT_SELECTED_PENDING_EXECUTION`. A seleção é derivada do crosswalk, não uma escolha prévia atribuída ao usuário. Atribuições de owner federado permanecem pendentes.

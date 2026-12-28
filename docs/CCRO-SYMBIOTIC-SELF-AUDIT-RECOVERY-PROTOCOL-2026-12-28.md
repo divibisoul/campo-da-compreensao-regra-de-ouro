@@ -185,6 +185,42 @@ Essas salvaguardas preservam a intenção do modelo e impedem que uma notação 
 
 ## 11. Integração com capacidades existentes — sem duplicação
 
+### 11.1. M01–M10 — recuperação do contrato histórico
+
+A Biblioteca e o arquivo versionado `records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt` recuperam a definição funcional dos dez módulos fixos. O crosswalk inicial é:
+
+| Módulo | Responsabilidade histórica | Candidatos atuais a investigar (não equivalência declarada) |
+|---|---|---|
+| M01 | Auditoria Forense Universal | `engine_v2.py`, preflight, auditores e testes de inventário |
+| M02 | Inventário Total | `horizon.py`, manifestos, registries e loaders |
+| M03 | Transmutação Estrutural | rotas de recuperação, findings, manifestation e structural_fusion |
+| M04 | Filtros e Integridade | validadores, schemas, preflight e testes de regressão |
+| M05 | Medição Operacional | métricas de horizonte, cobertura e custo com método/unidade |
+| M06 | Regulador de Relações | `relational_core.py` e contratos de relações; adequação ainda a demonstrar |
+| M07 | Núcleo Metacognitivo | question preflight, autoauditoria do agente e auditoria recursiva |
+| M08 | Adaptador e Aprendizagem | mecanismos de atualização baseada em evidência; runtime ainda não mapeado |
+| M09 | Orquestrador Central | `engine.py`, `engine_v1.py`, `engine_v2.py` e controle de ciclo |
+| M10 | Repositório Evolutivo | persistência, provenance, registros, manifestos e eventos |
+
+Este é um crosswalk de investigação. A presença de um arquivo candidato não prova que ele satisfaça a função inteira do módulo. Os dez módulos permanecem identidades históricas fixas; não criar M11, um segundo motor, uma segunda fila ou um ledger paralelo para acomodar a nova diretriz.
+
+O código atual do repositório expõe motores e componentes especializados (`engine.py`, `engine_v1.py`, `engine_v2.py`, `horizon.py`, `manifestation.py`, `question_preflight.py`, `relational_core.py` e `structural_fusion.py`). A distribuição dessas responsabilidades entre M01–M10 exige inspeção de entradas, saídas, dependências, efeitos e testes; não pode ser deduzida apenas pelo nome dos arquivos.
+
+### 11.2. Capacidades históricas de autoauditoria
+
+Os registros históricos da Biblioteca citam `CAP-NOU-001`, `CAP-NOU-002`, `CAP-NOU-004`, `CAP-NOU-005`, `CAP-NOU-006`, `CAP-NOU-007`, `CAP-NOU-008` e `CAP-NOU-004R`. Eles descrevem, respectivamente, reconciliação de evidência de runtime, completude de módulos, ledger de integridade, proveniência de capacidades, reconciliação de domínios de evidência, gate de execução semântica, integridade do registro mestre e reparo da cadeia de evidência.
+
+**Estado nesta recuperação:** `HISTORICAL_REPORTED_NOT_REVALIDATED_IN_CURRENT_REPOSITORY`. A busca no código atual não localizou essas identidades como capacidades executáveis. Devem ser procuradas nos repositórios/branches de origem e revalidadas antes de serem reutilizadas ou promovidas. A ausência na busca atual não prova que nunca existiram; significa apenas que não foram localizadas no escopo inspecionado.
+
+### 11.3. Divergência entre as linhas PR #33 e PR #40/#41
+
+Existe uma divergência de linhagem que impede promover a recuperação dos 19 órgãos como estado canônico único:
+
+- PR #40/#41 usa a linhagem cuja fonte `data/manifestations.v6.json` tem blob SHA `0675e2190b39096b55ff97fc115ccaaca299bad1`. Nessa versão, os 19 órgãos estão registrados como `RECEIVED_NOT_SEMANTICALLY_REVIEWED`, as cinco camadas P1 estão pendentes e `cycle_executed=false`. O documento de auditoria de 19 órgãos declara explicitamente que os detalhes operacionais continuam pendentes.
+- PR #33, em branch paralela, contém uma revisão posterior que altera a proveniência da fonte e registra recuperação conceitual das 19 funções e preenchimento conceitual das cinco camadas. Essa alteração não está automaticamente incorporada à base da PR #40/#41.
+
+**Decisão:** preservar ambas as linhagens. Antes de fundir, comparar blobs, fontes, definições, cinco camadas, relações, testes e efeitos no manifesto. A formulação correta por enquanto é: recuperação conceitual reivindicada e documentada em PR #33; versão-base PR #40/#41 ainda registra os órgãos como não revisados semanticamente. Nenhuma das duas demonstra 19 ciclos executados em runtime.
+
 A implantação deve reutilizar, investigar e relacionar antes de criar:
 
 - M07 e os mecanismos de autoauditoria já existentes;

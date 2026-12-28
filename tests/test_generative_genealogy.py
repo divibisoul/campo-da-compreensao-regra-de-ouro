@@ -324,5 +324,25 @@ class GenerativeGenealogyTests(unittest.TestCase):
         self.assertIn("DEPTH_FRUIT_CONTRACT_INVALID", {item["code"] for item in result["findings"]})
 
 
+    def test_beginning_middle_and_transmutation_each_contain_the_same_nested_cycle(self):
+        nested = self.contract["relational_fruit_model"]["nested_cycle_contract"]
+        self.assertEqual(nested["outer_cycle"], ["BEGINNING", "MIDDLE", "TRANSMUTATION"])
+        self.assertTrue(nested["every_phase_contains_same_inner_cycle"])
+        self.assertTrue(nested["recursive_nesting"])
+        self.assertTrue(nested["relational_forms_are_copresent"])
+        self.assertTrue(all(item["inner_cycle"] == nested["outer_cycle"] for item in nested["outer_phases"]))
+        self.assertTrue(all(item["relational_forms"] == ["SELF_REFLEXIVE", "DUAL", "TRIADIC"] for item in nested["outer_phases"]))
+
+    def test_symbolic_eighteen_views_are_preserved_without_fabricating_their_decomposition(self):
+        symbolic = self.contract["relational_fruit_model"]["symbolic_multiplicity"]
+        self.assertEqual(symbolic["one_integrated_field"], 1)
+        self.assertEqual(symbolic["poles_per_nucleus"], 2)
+        self.assertEqual(symbolic["dual_nuclei"], 3)
+        self.assertEqual(symbolic["identities"], 6)
+        self.assertEqual(symbolic["relational_views"], 18)
+        self.assertEqual(symbolic["eighteen_view_mapping_status"], "PENDING_EXPLICIT_DECOMPOSITION")
+        self.assertFalse(symbolic["arithmetic_equivalence"])
+
+
 if __name__ == "__main__":
     unittest.main()

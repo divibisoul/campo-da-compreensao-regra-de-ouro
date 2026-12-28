@@ -267,4 +267,17 @@ A ordem dos portões deixou de ser apenas uma superfície parcial: agora existe 
 
 **Critérios de aceitação P4:** logs append-only verificáveis; transições de maturação justificadas por evidência; `reopen_trigger` com razão e proveniência; pelo menos dois universos U1/U2/U3 sustentando qualquer promoção a REAL; nenhuma alegação de execução dos 19 órgãos.
 
-**Estado:** `PILOT_SELECTED_PENDING_EXECUTION`. A seleção é derivada do crosswalk, não uma escolha prévia atribuída ao usuário. Atribuições de owner federado permanecem pendentes.
+**Estado:** `PILOT_EXECUTED_IN_CI; REOPENED_TO_INVESTIGATED`. Run #10 (`52378454384`) passou com 248 testes, 4 alvos, 3 portões PASS, Gate 1 com 3/3 universos, ledger de 7 eventos e reabertura validada. Artefato `18083459859`. A seleção é derivada do crosswalk, não uma escolha prévia atribuída ao usuário. Atribuições de owner federado permanecem pendentes.
+
+
+### 9.4. Resultado do piloto P4
+
+O run #10 do PR #46 demonstrou o ciclo limitado de RO-ORG-07:
+- entrada e assimilação das evidências U1/U2/U3;
+- relações RO-ORG-07→GATE-1/2/3 e precedência entre portões;
+- resultados PASS dos três contratos;
+- ledger append-only com sete eventos e hash final registrado no relatório P4;
+- maturação TESTED e reabertura validada para INVESTIGATED;
+- 384 alvos inventariados, quatro selecionados, zero execução global e zero execução dos 19 órgãos.
+
+A capacidade operacional permanece BLOQUEADO. O piloto comprova a execução do contrato no CI, não runtime federado nem persistência SARA. P5 não começa antes da revisão da reabertura e da resolução dos owners/durabilidade.

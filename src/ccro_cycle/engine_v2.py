@@ -193,10 +193,15 @@ def build_global_reapplication_targets(
     organ_section = organ_inventory["organ_inventory"]
     semantic_manifest = manifestations
     if not all(key in manifestations for key in ("gate_nonterminal_semantics","claim_state_definitions","claim_state_axis_contract")):
-        semantic_root = repository_root or Path(__file__).resolve().parents[2]
-        semantic_path = semantic_root / "data" / "manifestations.v6.json"
-        if semantic_path.exists():
-            semantic_manifest = load_json(semantic_path)
+        semantic_roots = []
+        if repository_root is not None:
+            semantic_roots.append(repository_root)
+        semantic_roots.append(Path(__file__).resolve().parents[2])
+        for semantic_root in semantic_roots:
+            semantic_path = semantic_root / "data" / "manifestations.v6.json"
+            if semantic_path.exists():
+                semantic_manifest = load_json(semantic_path)
+                break
     targets: list[dict[str, Any]] = []
     def add(target_id: str, target_type: str, label: str, **metadata: Any) -> None:
         targets.append({"target_id":target_id,"target_type":target_type,"label":label,**metadata})

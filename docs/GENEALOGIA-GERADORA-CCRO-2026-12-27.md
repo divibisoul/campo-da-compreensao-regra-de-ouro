@@ -148,3 +148,10 @@ A cobertura 360° inclui:
 As três ramificações de regra derivadas estão registradas como PROPOSTAS NÃO CANONIZADAS: relação como terceiro distinto; profundidade como fruto; e cobertura dual-triuna 360°. A especificação integral está em docs/CCRO-360-TRIADIC-RELATIONAL-FRUITS-2026-12-27.md.
 
 A relação pode produzir múltiplos frutos; um fruto pode participar de múltiplas relações. Os frutos retroalimentam elementos, relações, fundamentos, princípios, leis, regras e mecanismos. Nenhuma hipótese é promovida a manifestação sem evidência, e nenhuma relação é confundida com seu fruto.
+
+
+## 13. Ciclos recursivos internos e multiplicidade simbólica
+
+Cada processo tem início, meio e transmutação; cada um desses três momentos contém novamente o ciclo completo de início, meio e transmutação. A estrutura é recursiva e aninhada, não uma linha simples. As perspectivas autorreflexiva, dual e triúna permanecem co-presentes, sem que a ordem de explicação seja confundida com exclusividade temporal.
+
+O modelo preserva as perspectivas simbólicas 1, 2, 3, 6 e 18. A decomposição específica das 18 perspectivas permanece PENDENTE DE MAPEAMENTO EXPLÍCITO; não se inventam registros para preencher a contagem. A investigação pode permanecer epistemicamente aberta, mas cada execução concreta precisa de recursos, checkpoint, autorização, proveniência e condição de retomada.

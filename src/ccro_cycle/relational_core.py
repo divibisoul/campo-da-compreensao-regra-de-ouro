@@ -1600,6 +1600,8 @@ def _cycle_text(value: Any) -> bool:
 def validate_dual_triad_cycle(cycle: Any, max_depth: int = 64) -> dict[str, Any]:
     """Validate two distinct poles, their first-class relation and three simultaneous modes."""
     findings: list[dict[str, str]] = []
+    if not isinstance(max_depth, int) or isinstance(max_depth, bool) or max_depth < 1:
+        return {"valid": False, "findings": [_cycle_finding("MAX_DEPTH_INVALID", "max_depth", "Maximum recursion depth must be a positive integer.")], "cell_count": 27}
     if not isinstance(cycle, Mapping):
         return {"valid": False, "findings": [_cycle_finding("CYCLE_NOT_OBJECT", "cycle", "Cycle must be an object.")], "cell_count": 0}
     for key in ("id", "scale", "domain"):
@@ -1699,11 +1701,13 @@ def validate_dual_triad_cycle(cycle: Any, max_depth: int = 64) -> dict[str, Any]
 def validate_dual_triad_fabric(fabric: Any, max_depth: int = 64) -> dict[str, Any]:
     """Validate Trimurti center, all nine owners and nested cycles; allow relational feedback loops."""
     findings: list[dict[str, str]] = []
+    if not isinstance(max_depth, int) or isinstance(max_depth, bool) or max_depth < 1:
+        return {"valid": False, "findings": [_cycle_finding("MAX_DEPTH_INVALID", "max_depth", "Maximum recursion depth must be a positive integer.")], "cycle_count": 0}
     if not isinstance(fabric, Mapping):
         return {"valid": False, "findings": [_cycle_finding("FABRIC_NOT_OBJECT", "fabric", "Fabric must be an object.")], "cycle_count": 0}
     expected_nuclei = {"BRAHMA_SARASWATI", "VISHNU_LAKSHMI", "SHIVA_SHAKTI"}
     expected_ids = {"BRAHMA", "SARASWATI", "VISHNU", "LAKSHMI", "SHIVA", "SHAKTI"}
-    center = fabric.get("center")
+    center = fabric.get("center", fabric.get("central_core"))
     if not isinstance(center, Mapping):
         findings.append(_cycle_finding("TRIMURTI_CENTER_REQUIRED", "center", "Central Trimurti model is required."))
     else:

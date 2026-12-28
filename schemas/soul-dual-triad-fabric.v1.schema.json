@@ -345,7 +345,7 @@
     "cycles": {
       "type": "array",
       "items": {
-        "type": "object"
+        "$ref": "#/$defs/cycle"
       }
     },
     "fruit_contract": {
@@ -409,6 +409,241 @@
           "status": {
             "type": "string"
           }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "pole": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "identity_ref",
+        "role"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "identity_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "relation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "directions",
+        "feedback_enabled",
+        "fruit_ref"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "type": "string",
+          "minLength": 1
+        },
+        "directions": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "A_TO_B",
+              "B_TO_A"
+            ]
+          },
+          "minItems": 2,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "feedback_enabled": {
+          "const": true
+        },
+        "fruit_ref": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "triuneMode": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mode",
+        "simultaneous",
+        "mechanism_ref"
+      ],
+      "properties": {
+        "mode": {
+          "enum": [
+            "CREATE",
+            "PRESERVE",
+            "TRANSFORM"
+          ]
+        },
+        "simultaneous": {
+          "const": true
+        },
+        "mechanism_ref": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "coordinate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "temporal",
+        "spatial",
+        "process"
+      ],
+      "properties": {
+        "temporal": {
+          "enum": [
+            "PAST",
+            "PRESENT",
+            "FUTURE"
+          ]
+        },
+        "spatial": {
+          "enum": [
+            "HEIGHT",
+            "LENGTH",
+            "DEPTH"
+          ]
+        },
+        "process": {
+          "enum": [
+            "BEGINNING",
+            "MIDDLE",
+            "END"
+          ]
+        }
+      }
+    },
+    "cycle": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "depth",
+        "scale",
+        "domain",
+        "simultaneous",
+        "poles",
+        "relation",
+        "triune_modes",
+        "axes",
+        "active_coordinates",
+        "nested_cycle_refs",
+        "epistemic_status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "parent_cycle_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "depth": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 64
+        },
+        "scale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "domain": {
+          "type": "string",
+          "minLength": 1
+        },
+        "simultaneous": {
+          "const": true
+        },
+        "poles": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pole"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "relation": {
+          "$ref": "#/$defs/relation"
+        },
+        "triune_modes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/triuneMode"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "axes": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "temporal",
+            "spatial",
+            "process"
+          ],
+          "properties": {
+            "temporal": {
+              "const": [
+                "PAST",
+                "PRESENT",
+                "FUTURE"
+              ]
+            },
+            "spatial": {
+              "const": [
+                "HEIGHT",
+                "LENGTH",
+                "DEPTH"
+              ]
+            },
+            "process": {
+              "const": [
+                "BEGINNING",
+                "MIDDLE",
+                "END"
+              ]
+            }
+          }
+        },
+        "active_coordinates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/coordinate"
+          }
+        },
+        "nested_cycle_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "epistemic_status": {
+          "type": "string",
+          "minLength": 1
         }
       }
     }

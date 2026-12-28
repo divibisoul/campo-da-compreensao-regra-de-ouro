@@ -1,4 +1,6 @@
+import json
 import unittest
+from pathlib import Path
 
 from ccro_cycle.horizon import RECIPROCAL_OPERATIONS
 from ccro_cycle.relational_core import (
@@ -642,6 +644,21 @@ class DualTriadCycleTests(unittest.TestCase):
         self.assertIn("TRIMURTI_NUCLEI_INCOMPLETE",codes)
         self.assertIn("PARENT_CYCLE_UNRESOLVED",codes)
         self.assertIn("NESTED_CYCLE_UNRESOLVED",codes)
+
+
+    def test_canonical_dual_triad_registry_validates_as_nine_owner_federation(self):
+        from ccro_cycle.relational_core import validate_dual_triad_fabric
+        root=Path(__file__).resolve().parents[1]
+        registry=json.loads((root/"data"/"soul-dual-triad-fabric.v1.json").read_text(encoding="utf-8"))
+        result=validate_dual_triad_fabric(registry)
+        self.assertTrue(result["valid"],result["findings"])
+        self.assertEqual(result["owner_count"],9)
+        self.assertEqual(result["cycle_count"],0)
+
+    def test_invalid_recursion_bound_fails_closed(self):
+        from ccro_cycle.relational_core import validate_dual_triad_fabric
+        result=validate_dual_triad_fabric(self.fabric(),max_depth=0)
+        self.assertIn("MAX_DEPTH_INVALID",{x["code"] for x in result["findings"]})
 
 
 if __name__ == "__main__":

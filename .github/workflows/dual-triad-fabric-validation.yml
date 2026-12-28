@@ -1,0 +1,44 @@
+name: CCRO Dual-Triad Fabric Validation
+
+on:
+  push:
+    branches:
+      - feat/ccro-soul-structural-fusion-20261228
+  pull_request:
+    branches:
+      - integration/ccro-foundation-genealogy-20261227-final-check
+
+permissions:
+  contents: read
+
+jobs:
+  dual-triad:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install package and JSON Schema validator
+        run: |
+          python -m pip install -e .
+          python -m pip install "jsonschema>=4.21,<5"
+      - name: Run full CCRO unit suite
+        run: python -m unittest discover -s tests -v
+      - name: Validate Draft 2020-12 schemas and registries
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from jsonschema import Draft202012Validator
+          pairs = [
+              ("schemas/soul-dual-triad-fabric.v1.schema.json", "data/soul-dual-triad-fabric.v1.json"),
+              ("schemas/ccro-soul-structural-fusion.v1.schema.json", "data/ccro-soul-structural-fusion.v1.json"),
+          ]
+          for schema_path, data_path in pairs:
+              schema = json.loads(Path(schema_path).read_text(encoding="utf-8"))
+              data = json.loads(Path(data_path).read_text(encoding="utf-8"))
+              Draft202012Validator.check_schema(schema)
+              Draft202012Validator(schema).validate(data)
+              print({"schema": schema_path, "data": data_path, "valid": True})
+          PY

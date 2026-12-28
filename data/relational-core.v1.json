@@ -126,6 +126,21 @@
       "path": "tests/test_packaged_model.py",
       "git_blob_sha1": "c9037a239ec22549ab6feb65eab9a8aead8800e2",
       "role": "packaged model parity and validation tests"
+    },
+    {
+      "path": "schemas/soul-dual-triad-fabric.v1.schema.json",
+      "git_blob_sha1": "0641fc34aa55371fe3c88f5399516fa7acfc3def",
+      "role": "Draft 2020-12 contract for the additive dual-triad fabric."
+    },
+    {
+      "path": "data/soul-dual-triad-fabric.v1.json",
+      "git_blob_sha1": "d2f78f5bf7b27b0982d33e15e8c32a7b765602a3",
+      "role": "Nine-owner federated dual-triad model, 3x1 contract and 27-cell axis frame."
+    },
+    {
+      "path": "docs/SOUL-DUAL-TRIAD-FEDERATED-RELATIONAL-FABRIC-v1.md",
+      "git_blob_sha1": "f1e46bfe433c00a24d08a9675b157da44e9d5ef1",
+      "role": "Architecture rationale, topology, recursion and evidence boundaries."
     }
   ],
   "nuclei": [

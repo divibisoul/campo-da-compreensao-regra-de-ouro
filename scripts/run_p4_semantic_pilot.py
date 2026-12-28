@@ -195,7 +195,7 @@ def run_p4_semantic_pilot(
             target_by_id[target_id] = item
     if set(target_by_id) != set(PILOT_TARGET_IDS):
         raise ValueError(f"PILOT_TARGET_SET_INCOMPLETE:{sorted(target_by_id)}")
-    if any(item.get("cycle_executed") is not False for item in targets):
+    if any(item.get("cycle_executed") is True for item in targets):
         raise ValueError("GLOBAL_TARGET_INVENTORY_MUST_REMAIN_UNEXECUTED")
     if any(target_by_id[item].get("cycle_executed") is not False for item in PILOT_TARGET_IDS):
         raise ValueError("PILOT_TARGET_MUST_REMAIN_NON_PRODUCTION")

@@ -226,6 +226,9 @@ def run_p4_semantic_pilot(
         _evidence_ref(root, "tests/test_engine_v2.py", "U3"),
         _evidence_ref(root, P3_CI_SOURCE_PATH, "U3"),
         _evidence_ref(root, current_run_relative, "U3"),
+        _evidence_ref(root, "scripts/run_p4_semantic_pilot.py", "U3"),
+        _evidence_ref(root, "tests/test_semantic_pilot.py", "U3"),
+        _evidence_ref(root, ".github/workflows/ccro-p4-semantic-pilot.yml", "U3"),
     ]
     ref_by_universe: dict[str, list[dict[str, str]]] = {"U1": [], "U2": [], "U3": []}
     for ref in base_refs:

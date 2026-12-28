@@ -3,7 +3,7 @@
 **Data:** 2026-12-28  
 **Branch:** `feat/ccro-p4-semantic-pilot-20261228`  
 **Base:** PR #45 (P3)  
-**Estado inicial:** `PILOT_SELECTED_PENDING_EXECUTION`
+**Estado atual:** `PILOT_EXECUTED_IN_CI; REOPENED_TO_INVESTIGATED_BEFORE_EXPANSION`
 
 ## 1. Seleção derivada do crosswalk
 
@@ -77,3 +77,30 @@ A transição APPLIED usa somente o contexto temporário `P4_CI_PILOT_CONTEXT_ON
 O ledger usa a implementação append-only/hash-chain existente em `manifestation.py`, com compare-and-swap por hash anterior. O artefato CI é efêmero e será carregado como artifact do workflow. O contrato declara `persistence_owner=SARA` e `durability_state=NOT_INTEGRATED`; portanto, o piloto não afirma persistência durável integrada.
 
 A reabertura não é falha escondida: é o resultado correto diante de owner federado pendente, SARA não integrada e fases/dimensões ainda não recuperadas. P5 só deve começar depois de P4 aprovado e revisado.
+
+
+## 7. Execução P4 observada — CI run #10
+
+**Resultado:** `success` — run ID `52378454384`, run number `10`, PR #46.
+
+- Suíte completa: 248 testes, sem failures/errors.
+- Piloto executado: quatro alvos `RO-ORG-07`, `GATE-1`, `GATE-2`, `GATE-3`.
+- Os três portões: `PASS`.
+- Gate 1: evidência em 3/3 universos U1/U2/U3.
+- Inventário global observado: 384 alvos; alvos executados fora do piloto: 0.
+- Ledger append-only: 7 eventos; cadeia SHA-256 validada.
+- Hash final do ledger: `12def1cf80446e1124ac0b6051532cc95fb3e8a2501dc95a2dd0ab0ad8c3e0ad`.
+- Maturação: chegou a `TESTED`; reabertura validada para `INVESTIGATED`.
+- Afirmação de definição dos portões: `REAL` no escopo do piloto, com ressalva de que U1 é resumo recuperado e não transcrição literal.
+- Capacidade operacional/federada: `BLOQUEADO`; owner federado permanece `PENDING` e SARA permanece `NOT_INTEGRATED`.
+- `cycle_executed=false`; nenhum dos 19 órgãos foi executado e nenhum efeito externo ocorreu.
+- Wheel build: aprovado.
+
+**Artefato:** `ccro-p4-semantic-pilot-52378454384`, artifact ID `18083459859`, cinco arquivos: capability record, ledger JSONL, CI run record, pilot manifest e state snapshot.  
+[Ver artefato do P4 no GitHub Actions](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52378454384/artifacts/18083459859).
+
+### Interpretação
+
+O piloto demonstrou entrada, assimilação de evidências, relações, resultado, proveniência, maturação, ledger append-only e reabertura. Isso aprova o piloto no escopo CI definido; **não** aprova execução operacional/federada. A reabertura para `INVESTIGATED` é deliberada e impede expansão prematura.
+
+P5 permanece bloqueado até revisão do piloto e resolução explícita dos limites de owner federado e persistência SARA. As nove fases SDTAN e 14 dimensões continuam bloqueadas.

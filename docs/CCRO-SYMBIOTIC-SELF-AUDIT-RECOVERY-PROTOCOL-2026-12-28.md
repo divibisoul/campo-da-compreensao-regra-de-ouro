@@ -303,12 +303,14 @@ As PRs históricas registram horizontes e níveis de execução diferentes:
 |---|---|---|
 | PR #2 — lote 001 | 12 alvos revisados individualmente de um horizonte de 364; 352/364 sem revisão semântica individual | 12 revisados; nenhum fechamento global demonstrado |
 | PR #4 — auditoria 360° | Um estado registra 0/493 alvos concluídos; outra versão/horizonte v18 registra 497 IDs em 46 categorias, zero alvos semanticamente concluídos | `cycle_executed=false`; `semantic_execution=false` |
-| PR #10 — 150 ciclos | Propõe reaplicação em lotes de até 150 ciclos e testes para `apply_horizon_cycle`/`persist_horizon_cycle` | Proposta/implementação em evolução; não tratar “150” como 150 ciclos executados |
+| PR #10 — 150 ciclos | `apply_horizon_cycle` e `persist_horizon_cycle` implementados; CI da tentativa 005: 59 testes aprovados; RG-150 individualmente concluído com trace integral persistido; 363/364 alvos sem resultado; pré-auditoria canônica BLOCKED | 1/364 alvos com aplicação individual completa; 0/150 ciclos globais completos; ciclo lógico 001 não consumido |
 | PR #41 — fusão estrutural | Contratos de afinidade e modelo federado com nove proprietários | Não executa a fila semântica global |
 
 Os números 364, 493, 497 e 150 pertencem a manifestos, versões e escopos diferentes. Não somar, substituir ou comparar como se fossem uma única fila. A reconciliação deve preservar cada manifesto e gerar uma identidade estável por alvo, com relações `same_as`, `supersedes`, `extends`, `duplicates` ou `conflicts_with` apenas quando houver evidência.
 
 CI verde (18, 37 ou 45 testes, conforme a linha) comprova somente os testes executados naquele commit. Não altera o número de ciclos semânticos concluídos.
+
+As 12 revisões da PR #2 e o alvo RG-150 da PR #10 pertencem a branches/linhas distintas. Não somar seus totais nem presumir que os conjuntos sejam disjuntos: reconciliar IDs de alvo, versões do manifesto e traces antes de calcular progresso agregado. A tentativa 005 da PR #10 é a evidência mais recente localizada nessa linha; não foi encontrado relatório posterior nas fontes consultadas.
 
 ### 12.3. Cardinalidade da federação e fronteira JEV
 

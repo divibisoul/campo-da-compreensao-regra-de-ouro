@@ -24,7 +24,7 @@
     },
     {
       "path": "src/ccro_cycle/engine_v2.py",
-      "git_blob_sha1": "1efb923b8b0839863c20c57429db5b4d7bf069a8",
+      "git_blob_sha1": "bea1bc8bbea324deb2e8c1b1dd06f2c5091a2015",
       "role": "Existing global cycle owner and CLI; self-audit source."
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "path": "tests/test_engine_v2.py",
-      "git_blob_sha1": "403c5872ab9121a75dac4b7c810e1a9c49692fad",
+      "git_blob_sha1": "17988bb22761885609c3b34c9aa78892739f6341",
       "role": "Engine preflight and no-side-effect tests."
     },
     {

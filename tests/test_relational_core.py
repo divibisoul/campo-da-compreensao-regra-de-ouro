@@ -661,5 +661,22 @@ class DualTriadCycleTests(unittest.TestCase):
         self.assertIn("MAX_DEPTH_INVALID",{x["code"] for x in result["findings"]})
 
 
+    def test_asymmetric_observational_relation_is_valid_with_delayed_feedback(self):
+        from ccro_cycle.relational_core import validate_dual_triad_cycle
+        cycle=self.valid_cycle()
+        cycle["relation"]["directions"]=["A_TO_B"]
+        cycle["relation"]["interaction_pattern"]="OBSERVATIONAL_WITH_FEEDBACK"
+        cycle["relation"]["feedback_state"]="OBSERVATIONAL_FEEDBACK"
+        result=validate_dual_triad_cycle(cycle)
+        self.assertTrue(result["valid"],result["findings"])
+
+    def test_reciprocal_pattern_still_requires_both_directions(self):
+        from ccro_cycle.relational_core import validate_dual_triad_cycle
+        cycle=self.valid_cycle()
+        cycle["relation"]["directions"]=["A_TO_B"]
+        cycle["relation"]["interaction_pattern"]="RECIPROCAL"
+        self.assertIn("RECIPROCAL_DIRECTIONS_REQUIRED",{x["code"] for x in validate_dual_triad_cycle(cycle)["findings"]})
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -1644,8 +1644,22 @@ def validate_dual_triad_cycle(cycle: Any, max_depth: int = 64) -> dict[str, Any]
         if not _cycle_text(relation.get("kind")):
             findings.append(_cycle_finding("RELATION_KIND_REQUIRED", "relation.kind", "Relation kind must be explicit."))
         directions = relation.get("directions")
-        if not isinstance(directions, list) or any(not isinstance(x, str) for x in directions) or set(directions) != set(DUAL_DIRECTIONS):
-            findings.append(_cycle_finding("RECIPROCAL_DIRECTIONS_REQUIRED", "relation.directions", "Both A_TO_B and B_TO_A are required; reciprocity does not imply equal influence."))
+        pattern = relation.get("interaction_pattern", "RECIPROCAL")
+        allowed_patterns = {"RECIPROCAL", "A_TO_B", "B_TO_A", "ASYMMETRIC_WITH_FEEDBACK", "OBSERVATIONAL_WITH_FEEDBACK", "PROPOSED"}
+        valid_directions = isinstance(directions, list) and bool(directions) and all(isinstance(x, str) and x in DUAL_DIRECTIONS for x in directions)
+        if not valid_directions:
+            findings.append(_cycle_finding("RELATION_DIRECTIONS_INVALID", "relation.directions", "At least one valid influence direction is required."))
+        elif pattern not in allowed_patterns:
+            findings.append(_cycle_finding("RELATION_INTERACTION_PATTERN_INVALID", "relation.interaction_pattern", "Interaction pattern must be explicitly supported."))
+        elif pattern == "RECIPROCAL" and set(directions) != set(DUAL_DIRECTIONS):
+            findings.append(_cycle_finding("RECIPROCAL_DIRECTIONS_REQUIRED", "relation.directions", "RECIPROCAL pattern requires both directions; asymmetric patterns may use one direction with feedback."))
+        elif pattern == "A_TO_B" and set(directions) != {"A_TO_B"}:
+            findings.append(_cycle_finding("RELATION_DIRECTION_PATTERN_MISMATCH", "relation.directions", "A_TO_B pattern must declare only A_TO_B."))
+        elif pattern == "B_TO_A" and set(directions) != {"B_TO_A"}:
+            findings.append(_cycle_finding("RELATION_DIRECTION_PATTERN_MISMATCH", "relation.directions", "B_TO_A pattern must declare only B_TO_A."))
+        feedback_state = relation.get("feedback_state")
+        if feedback_state is not None and feedback_state not in {"PENDING_OWNER_REVIEW", "PROPOSED_NOT_IMPLEMENTED", "DELAYED_FEEDBACK", "OBSERVATIONAL_FEEDBACK", "OBSERVED"}:
+            findings.append(_cycle_finding("RELATION_FEEDBACK_STATE_INVALID", "relation.feedback_state", "Feedback state must use a supported evidence state."))
         if relation.get("feedback_enabled") is not True:
             findings.append(_cycle_finding("RELATIONAL_FEEDBACK_REQUIRED", "relation.feedback_enabled", "A bounded feedback path is required."))
         if not _cycle_text(relation.get("fruit_ref")):

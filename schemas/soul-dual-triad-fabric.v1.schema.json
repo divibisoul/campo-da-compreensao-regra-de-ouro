@@ -464,7 +464,7 @@
               "B_TO_A"
             ]
           },
-          "minItems": 2,
+          "minItems": 1,
           "maxItems": 2,
           "uniqueItems": true
         },
@@ -474,6 +474,25 @@
         "fruit_ref": {
           "type": "string",
           "minLength": 1
+        },
+        "interaction_pattern": {
+          "enum": [
+            "RECIPROCAL",
+            "A_TO_B",
+            "B_TO_A",
+            "ASYMMETRIC_WITH_FEEDBACK",
+            "OBSERVATIONAL_WITH_FEEDBACK",
+            "PROPOSED"
+          ]
+        },
+        "feedback_state": {
+          "enum": [
+            "PENDING_OWNER_REVIEW",
+            "PROPOSED_NOT_IMPLEMENTED",
+            "DELAYED_FEEDBACK",
+            "OBSERVATIONAL_FEEDBACK",
+            "OBSERVED"
+          ]
         }
       }
     },

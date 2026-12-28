@@ -318,6 +318,38 @@ A PR #6 tem o título histórico “federação dos dez repositórios SOUL”, e
 
 JEV permanece uma fronteira externa/não proprietária na arquitetura atual; não deve ser contado automaticamente como décimo proprietário nativo. A diferença entre “dez repositórios” na linha histórica e “nove proprietários” no registro atual exige reconciliação do inventário e da definição de propriedade, sem alterar o número por conveniência.
 
+### 12.4. Saturação de PRs e recuperação de branches
+
+Snapshot das PRs abertas consultadas em 2026-12-28:
+
+| Repositório | PRs retornadas | Draft | Não-Draft | Atualizadas há mais de 90 dias |
+|---|---:|---:|---:|---:|
+| CC–RO | 32 | 31 | 1 | 0 |
+| N01 | 46 | 20 | 26 | 21 |
+| N02 | 37 | 15 | 22 | 18 |
+| N03 | 26 | 10 | 16 | 13 |
+| N04 | 28 | 11 | 17 | 19 |
+| N05 | 25 | 9 | 16 | 16 |
+| N06 | 22 | 8 | 14 | 14 |
+| N07 | 100 retornadas (limite da consulta) | 61 | 39 | 20 |
+| SARA | 28 | 12 | 16 | 17 |
+| **Total mínimo** | **344** | **177** | **167** | **138** |
+
+N07 atingiu o limite de 100 PRs por página; os números totais desse repositório e, portanto, do ecossistema são maiores ou iguais aos apresentados. “Não-Draft” não significa aprovado ou pronto para merge. “Atualizada há mais de 90 dias” é sinal de triagem, não prova de abandono ou inutilidade.
+
+**Risco R10 — saturação:** o volume de PRs abertas, branches empilhadas e linhas históricas pode elevar custo de revisão, duplicação e divergência de fonte. O tratamento não é fechar em massa. Criar um inventário de relações entre PRs:
+
+- `continues`: sequência direta;
+- `depends_on`: dependência necessária;
+- `supersedes`: sucessora com escopo substitutivo demonstrado;
+- `duplicates`: mesma capacidade e mesmo escopo, demonstrados por diff;
+- `complements`: capacidades diferentes que se compõem;
+- `conflicts_with`: alterações ou definições incompatíveis;
+- `independent`: sem dependência material identificada;
+- `unknown`: relação ainda não investigada.
+
+Cada PR antiga deve receber um estado de recuperação, um owner, uma dependência, um próximo passo e uma evidência de decisão. Preservar refs e SHAs antes de qualquer encerramento. Não fechar, rebasear, retargetear ou fazer merge automaticamente.
+
 ## 13. Critérios de aceitação deste protocolo
 
 A formalização documental só será considerada integrada ao repositório quando:

@@ -75,3 +75,14 @@ Executar novamente a suíte completa no HEAD `8de3fa27...`. Se surgir nova falha
 2. smoke test do inventário confirmar 19 órgãos, source provenance `VERIFIED`, canonicality `BLOCKED_SOURCE` e ciclos executados zero;
 3. read-back dos source pins;
 4. nenhum resultado global ser confundido com execução individual dos 19 órgãos.
+
+
+## 5. Verificações estáticas após as correções
+
+No HEAD `8de3fa27...`, foram lidos de volta:
+- 27/27 `source_refs` do `data/relational-core.v1.json` coincidem com os Git blob SHA-1 atuais;
+- `organ_inventory.source_sha` coincide com o blob atual de `data/manifestations.v6.json`;
+- os dois campos de profundidade anteriormente inválidos estão em `UNASSESSED`;
+- os 19 órgãos continuam com `cycle_executed=false` e `canonicality=BLOCKED_SOURCE`.
+
+Essas verificações são leitura estática de proveniência/estrutura. **Não substituem a suíte de testes nem o smoke test do workflow.** O commit documental `7c64077...` não altera os arquivos fonte referenciados; ainda assim, o HEAD atual precisa de uma execução de CI.

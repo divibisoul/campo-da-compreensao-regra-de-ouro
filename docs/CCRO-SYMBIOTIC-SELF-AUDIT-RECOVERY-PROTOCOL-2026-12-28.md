@@ -1,0 +1,233 @@
+# Protocolo simbiótico de autoauditoria e recuperação CC–RO / SOUL
+
+**Data de recebimento:** 2026-12-28  
+**Origem:** diretriz do operador, Plano Mestre Ampliado — Zoom Estrutural do Ecossistema SOUL / CC–RO.  
+**Estado:** USER_DIRECTIVE_RECEIVED; formalização operacional inicial; implementação transversal e eficácia em runtime NÃO DEMONSTRADAS.  
+**Cadeia de sustentação:** F1–F6 · P1–P8 · L1–L8 · R1–R10.  
+**Escopo:** agente executor, motor CC–RO, repositórios, branches, PRs, CI, ferramentas, integrações e processos de recuperação.
+
+## 1. Objetivo e regra de continuidade
+
+Este protocolo não substitui nem interrompe o trabalho anterior. Ele se relaciona com as capacidades existentes e orienta sua retomada cumulativa.
+
+A operação afetada por uma falha deve pausar. A pausa não paralisa automaticamente atividades independentes. Antes de corrigir, ampliar a investigação para todas as circunstâncias, componentes, dependências, relações, escalas e efeitos que possam explicar a manifestação.
+
+A sequência operacional é:
+
+1. detectar a manifestação e preservar seu estado;
+2. pausar somente a operação afetada e dependentes diretos;
+3. auditar o diagnóstico e a própria ferramenta/observador;
+4. ampliar o contexto e construir o grafo de relações pertinente;
+5. localizar causa imediata, causas contribuintes e lacunas de evidência;
+6. selecionar mecanismos existentes por REUSE → IMPROVE → FUSE → CREATE;
+7. propor correção mínima e mecanismo preventivo/generativo;
+8. testar regressões, relações e efeitos colaterais;
+9. validar a retomada no mesmo checkpoint, com proveniência;
+10. reauditar o conjunto e registrar gatilhos de reabertura.
+
+Nenhuma etapa autoriza declarar sucesso antes da observação correspondente.
+
+## 2. Fundamentos recebidos
+
+Os fundamentos abaixo registram a diretriz do operador. Sua formalização como contratos executáveis deve preservar a distinção entre premissa do modelo, definição formal, hipótese científica e comportamento observado.
+
+| ID | Fundamento | Obrigação operacional |
+|---|---|---|
+| F1 | Unidade relacional CC ≡ RO | Uma operação integrada, com funções distinguíveis e recursivas; não criar dois motores autônomos. |
+| F2 | Tudo está no Todo | Assimilação deve preservar identidade e contexto, relacionando o novo ao grafo existente sem apagar fronteiras ou proveniência. |
+| F3 | Ciclos dual e triúno | Investigar as polaridades, o centro relacional, as três fases e o feedback nas escalas pertinentes. |
+| F4 | Preservação integral (C1) | Não apagar identidade, histórico, evidência, relações, versões ou conflitos; aposentadoria é registrada. |
+| F5 | Assimilação universal (C2) | Entradas elegíveis, inclusive erros, acertos, neutralidades e contradições, recebem diagnóstico e rota de assimilação. |
+| F6 | Validação provisória | Toda validação tem escopo, evidência, limites e gatilho de reabertura. |
+
+## 3. Princípios de arquitetura
+
+| ID | Princípio | Aplicação |
+|---|---|---|
+| P1 | REUSE → IMPROVE → FUSE → CREATE | Não duplicar capacidades existentes; criar somente após demonstrar lacuna. |
+| P2 | Fusão por similaridade relacional | Comparar entradas, saídas, contratos, efeitos, dependências e propriedade; nomes semelhantes não bastam. |
+| P3 | Não inventar | Sem fonte canônica, preservar slot reservado e declarar a lacuna. |
+| P4 | Proveniência por afirmação | Associar fonte, versão/tempo, escopo, estado e evidência. |
+| P5 | Estados explícitos | Manter eixos de autocontrole e maturação separados. |
+| P6 | Esfera autoimune seletiva | Proteger sem bloquear novidade legítima; auditar falsos positivos e falsos negativos. |
+| P7 | Separação funcional, não ontológica | Investigar, metabolizar, preservar e transformar são funções da operação integrada. |
+| P8 | Reabertura programada | Registrar gatilhos e permitir revisão sem apagar validações anteriores. |
+
+## 4. Leis e invariantes verificáveis
+
+| ID | Lei | Critério mínimo |
+|---|---|---|
+| L1 | C1 — preservação | Toda remoção lógica exige aposentadoria, proveniência e referência ao sucessor; histórico append-only ou mecanismo equivalente verificável. |
+| L2 | C2 — assimilação | Cada entrada elegível possui estado, responsável, rota e resultado; itens não assimilados permanecem visíveis e contabilizados. |
+| L3 | Reabertura | Item VALIDATED registra gatilho, escopo e procedimento de reabertura. |
+| L4 | Contrato ≠ capacidade | Schema e interface não promovem item a TESTED; exige execução observável e teste pertinente. |
+| L5 | Genealogia antes da implementação | Mudança sem fontes reconciliadas fica em proposta ou bloqueio explícito; exceções de segurança devem ser documentadas e limitadas. |
+| L6 | Ordem dos portões | Minério → Evolução → Completude; cada portão tem critério próprio, resultado e proveniência. |
+| L7 | Ortogonalidade | Estado epistemológico, operacional, decisional e consentimento são campos distintos, sem promoção automática. |
+| L8 | Integridade relacional | Relações são auditadas quanto a identidade, dependência, benefício/custo, dano, reversibilidade e evidência. Não presumir mutualismo por definição. |
+
+## 5. Regras procedurais
+
+| ID | Regra | Procedimento |
+|---|---|---|
+| R1 | Branch e PR | Trabalhar em branch isolada, commits pequenos e PR revisável. |
+| R2 | Proteção da main | Não alterar main sem autorização explícita, evidência e CI aplicável verde. |
+| R3 | Preservação aditiva | Não apagar, sobrescrever história ou usar force-push em branch compartilhada. |
+| R4 | Autoauditoria | Antes de cada correção, revisar o diagnóstico, suas fontes, hipóteses, ferramentas e limites. |
+| R5 | Estado explícito | Afirmações relevantes em docs/PRs/commits indicam estado epistêmico e operacional. |
+| R6 | Crosswalk evidenciado | Toda fusão registra origem, destino, relação, proprietário, interfaces, estado e evidência por linha. |
+| R7 | Slot reservado | Identificador sem fonte canônica não recebe nome ou definição inferida. |
+| R8 | Reabertura | Todo VALIDATED conserva gatilho e histórico de reabertura. |
+| R9 | Evidência plural | Gate Minério confronta ao menos dois universos quando disponíveis; se uma fonte primária não existir, declarar a limitação e não fabricar confirmação independente. |
+| R10 | Saturação | Monitorar entradas, assimilação, pendências, bloqueios e capacidade; pausar ingestão não essencial quando a fila comprometer qualidade ou rastreabilidade. |
+
+## 6. Protocolo de pausa, ampliação e retomada
+
+### 6.1. Gatilhos de pausa
+
+- teste, CI ou validação de schema falhou;
+- proveniência ou integridade de artefato divergiu;
+- contrato e implementação discordam;
+- conflito semântico afeta decisão ou autorização;
+- persistência, segurança, consentimento ou reversibilidade não podem ser comprovados;
+- efeito colateral inesperado ou risco de perda de identidade/histórico;
+- diagnóstico anterior revela-se desatualizado ou incorreto.
+
+### 6.2. Escopo da pausa
+
+Pausar a função defeituosa e seus dependentes diretos. Não parar automaticamente componentes independentes. Registrar checkpoint, SHA, branch, PR, artefatos, logs, estado e operações em voo.
+
+### 6.3. Investigação ampliada
+
+Examinar, conforme pertinência:
+
+- micro: função, órgão, método, arquivo, teste e evento;
+- meso: pipeline, núcleo, serviço, fila, contrato e relações;
+- macro: repositório, Mesh, governança, dependências e ambiente;
+- meta: agente, diagnóstico, ferramenta, política, critério e processo de auditoria.
+
+Examinar dimensões espacial (local/global, nativo/federado), temporal (histórico/atual/projetado), relacional (polaridades, reciprocidade, autoridade), de grau (intensidade e prioridade justificadas) e de evidência (fonte, observação, teste, execução).
+
+### 6.4. Retomada
+
+Retomar no mesmo checkpoint quando:
+1. causa e fatores contribuintes estiverem registrados;
+2. a correção mínima estiver isolada;
+3. regressões e contratos pertinentes passarem;
+4. proveniência e artefatos estiverem reconciliados;
+5. dependências e autorizações estiverem satisfeitas;
+6. o resultado for lido de volta e confirmado.
+
+Se algum critério falhar, manter apenas a operação afetada bloqueada e reabrir a investigação.
+
+## 7. Estados: eixos que não devem ser colapsados
+
+### 7.1. Autocontrole/afirmação
+
+Preservar os oito estados do inventário do projeto: REAL, PROJETADO, HIPÓTESE, NÃO MENSURÁVEL, INDETERMINADO, NÃO DEMONSTRADO, BLOQUEADO e NEGADO.
+
+### 7.2. Maturação do conhecimento
+
+IDENTIFIED → INVESTIGATED → ASSIMILATED → PROJECTED → APPLIED → TESTED → VALIDATED.
+
+A sequência não é automática. Cada transição exige seu critério e evidência. Um item pode estar VALIDATED em escopo documental e NÃO DEMONSTRADO em runtime.
+
+### 7.3. Quatro eixos ortogonais
+
+- Epistemológico: o que é conhecido e com que sustentação.
+- Operacional: o que foi especificado, aplicado e executado.
+- Decisional: o que está permitido, bloqueado ou negado.
+- Consentimento: autorização pendente, concedida ou revogada.
+
+Consentimento não é sinônimo de decisão técnica; decisão técnica não é sinônimo de verdade; CI não é execução semântica.
+
+## 8. Ciclos duais, triúnos e seis aspectos
+
+O motor integrado mantém as funções de investigação, metabolização e preservação sob uma identidade operacional única. A leitura em seis aspectos (CC/RO × investigar/metabolizar/preservar) deve ser representada como modos tipados do mesmo ciclo, sem duplicar motores ou atribuir propriedade artificial aos núcleos.
+
+Cada ciclo registra:
+- unidade/identidade e checkpoint;
+- polos funcionais e relação central explicitada;
+- fase de início, meio e fim, com reentrada;
+- feedback e reversibilidade;
+- escala, dimensão, gênero funcional e grau;
+- profundidade máxima e orçamento de recursos;
+- evidência, resultado, efeitos e gatilho de reabertura.
+
+A recursão é limitada por orçamento, profundidade, checkpoint e política de parada. “Infinito” descreve abertura epistemológica, não execução computacional sem limite.
+
+## 9. Simbiose relacional — avaliação sem analogia automática
+
+Cada relação deve preservar os IDs dos participantes e registrar:
+- direção e cardinalidade;
+- capacidade/serviço fornecido e consumido;
+- benefícios, custos, riscos e externalidades observáveis;
+- autoridade, consentimento e dependências;
+- reversibilidade e modo de falha;
+- evidência e estado epistêmico.
+
+Classificações como mutualismo, comensalismo, competição ou parasitismo são rótulos interpretativos que exigem critérios contextualizados. Uma relação assimétrica não é automaticamente parasitária; dependência técnica não prova dano. Quarentena exige risco ou violação especificada e deve ter rota de revisão para falsos positivos.
+
+## 10. Salvaguardas de formalização
+
+Para converter a notação do plano em software, esclarecer antes os tipos e domínios:
+
+1. CC ≡ RO e Ω = CC ⊕ RO são premissas ontológicas do modelo; no código, representá-las como um ciclo integrado e relações tipadas, não como igualdade matemática não demonstrada.
+2. A ∪ B = Ω só pode ser usado se os conjuntos e o universo Ω forem definidos e comprovadamente exaustivos.
+3. C = A ∩ B não deve ser presumido para toda relação; o centro relacional pode ser um objeto/registro explícito com identidade e proveniência.
+4. 1 ≡ 2 ≡ 3 ≡ 6 é uma correspondência estrutural simbólica, não igualdade aritmética. Codificar como mapa de aspectos, não como equivalência numérica.
+5. Gênero é papel/polaridade contextual (por exemplo, produzir, receber, mediar), não identidade sexual nem uma correspondência universal entre gênero, excitação/inibição neural ou autoridade de agentes.
+6. Grau exige escala, unidade, método e calibração. Valores 0.1/0.5/0.9 são exemplos até que uma métrica seja definida.
+7. Benefício mútuo deve ser observado ou medido no escopo escolhido; não impor simetria onde contratos e responsabilidades são legitimamente assimétricos.
+8. A exigência de duas fontes em R9 não pode transformar duas cópias da mesma origem em confirmação independente. A independência e a adequação das fontes devem ser registradas.
+
+Essas salvaguardas preservam a intenção do modelo e impedem que uma notação sugestiva se transforme em contrato ambíguo ou teste tautológico.
+
+## 11. Integração com capacidades existentes — sem duplicação
+
+A implantação deve reutilizar, investigar e relacionar antes de criar:
+
+- M07 e os mecanismos de autoauditoria já existentes;
+- RO-CICLO-05 / question preflight;
+- motor e fila atuais de horizonte;
+- registros de findings, rotas alternativas, cartões RGA e Tocha;
+- 19 órgãos, 3 portões e 8 estados do 1–30–1;
+- mecanismos de proveniência e persistência já presentes em N01–N07 e SARA;
+- contratos federados e adaptadores existentes.
+
+O crosswalk deve ser por capacidade real, interface, proprietário, estado e evidência. Não inferir DG→Núcleo ou órgão→serviço apenas por nome.
+
+## 12. Recuperação das linhas históricas
+
+As seguintes linhas permanecem como trabalho relacionado, sem declarar conclusão:
+
+- RO-CICLO-04 / PR #6: mapa federado dos dez repositórios.
+- RO-CICLO-05 / PR #8: auditoria pré-pergunta e recuperação de contexto pelo chamador.
+- PR #2: lote semântico 001; 12 alvos registrados como revisados, restante do horizonte sem revisão individual comprovada.
+- PR #10: proposta de execução rastreável de 150 ciclos; confirmar estado atual do código, testes e fila antes de reutilizar.
+- PR #4: auditoria 360° RG-159–RG-170; reconciliar suas versões de horizonte e contagens com os manifestos posteriores.
+- PRs #11–#41: preservar genealogia e stack; identificar sucessores, duplicações e dependências antes de qualquer fechamento ou merge.
+- MAR v1.1 e Mapa de Dependências v1/v2: preservar 13 slots CORE, P01–P32, DP01–DP12, CTC provisórias, M01–M10, DG-01–DG-07 e regiões A–E.
+- 13 raízes CORE e T01–T14 permanecem reservadas até recuperação das fontes canônicas.
+
+## 13. Critérios de aceitação deste protocolo
+
+A formalização documental só será considerada integrada ao repositório quando:
+- o documento estiver versionado e vinculado à genealogia;
+- a README apontar para ele;
+- o CI aplicável validar integridade documental e contratos;
+- as mudanças permanecerem em branch/PR;
+- não houver alegação de integração runtime não demonstrada.
+
+A implementação operacional posterior exigirá testes específicos para pausa seletiva, checkpoint, ampliação de relações, reabertura, falsos positivos, retomada e preservação append-only.
+
+## 14. Estado atual e limites
+
+- Documento: formalização inicial da diretriz recebida.
+- Integração documental nesta branch: em andamento até CI e read-back.
+- Integração com o agente ChatGPT: aplicada como procedimento de trabalho nesta conversa; não altera pesos ou arquitetura interna do modelo.
+- Integração runtime com N01–N07/SARA: NÃO DEMONSTRADA.
+- Execução semântica global: NÃO DEMONSTRADA.
+- Frutos federados observados: NÃO OBSERVADOS.
+
+Este protocolo não cria novos IDs RG/CORE nem substitui definições históricas. Qualquer canonização adicional depende de fonte, reconciliação e revisão.

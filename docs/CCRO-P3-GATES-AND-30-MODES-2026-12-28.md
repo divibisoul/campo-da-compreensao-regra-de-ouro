@@ -138,3 +138,12 @@ O run #23 executou 246 testes e encontrou 1 failure: o teste passava um `reposit
 Correção: o loader agora procura primeiro no root informado e, se ausente, no root canônico do repositório. Assim, a proveniência de um fixture temporário não elimina a semântica canônica dos portões/estados.
 
 O source pin de `engine_v2.py` foi atualizado no modelo relacional e a cópia empacotada foi sincronizada. O HEAD posterior ainda requer CI.
+
+
+### 7.2. Terceira execução de CI e correção da expectativa de inventário
+
+O run #32 executou 246 testes e encontrou 1 failure: o teste ainda esperava estados fixos `RECEIVED_NOT_SEMANTICALLY_REVIEWED` e `CONTENT_PENDING_FOR_ALL_19`, enquanto o inventário de fixture fornece `ALL_19_RECEIVED_NOT_SEMANTICALLY_REVIEWED_CYCLE_NOT_EXECUTED` e `SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING_FOR_ALL_19`.
+
+Tratamento: o teste agora compara a saída propagada com os estados reais da fonte do inventário. Isso preserva a distinção entre proveniência ausente no fixture (`MISSING`) e o conteúdo de estado recebido; não inventa valores.
+
+Source pin do teste atualizado no modelo relacional e cópia empacotada sincronizada. Nova CI ainda necessária.

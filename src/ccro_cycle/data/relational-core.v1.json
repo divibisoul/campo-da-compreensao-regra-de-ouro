@@ -126,6 +126,21 @@
       "path": "tests/test_packaged_model.py",
       "git_blob_sha1": "c9037a239ec22549ab6feb65eab9a8aead8800e2",
       "role": "packaged model parity and validation tests"
+    },
+    {
+      "path": "data/engine-config.v1.json",
+      "git_blob_sha1": "13ea3551c1ae870f937d76ab5cd113feef4d570c",
+      "role": "Recovered U1 gate order and explicitly provisional operational checks."
+    },
+    {
+      "path": "data/manifestations.v6.json",
+      "git_blob_sha1": "0675e2190b39096b55ff97fc115ccaaca299bad1",
+      "role": "User-defined gate nonterminal semantics and claim-state names/axis contract."
+    },
+    {
+      "path": "docs/CCRO-P3-GATES-AND-30-MODES-2026-12-28.md",
+      "git_blob_sha1": "0d1ca66d6de45d6f791d360de2b9aebf239ce9f5",
+      "role": "P3 source recovery, gate-order contract, and 1-30-1 implementation rationale."
     }
   ],
   "nuclei": [

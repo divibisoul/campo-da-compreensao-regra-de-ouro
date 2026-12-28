@@ -1,0 +1,1275 @@
+{
+  "schema_version": "1.0.0",
+  "registry_id": "CCRO-SOUL-STRUCTURAL-FUSION-001",
+  "status": "CANDIDATE_REGISTRY",
+  "source_refs": [
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "commit_sha": "5cad6c2ed1638227e4b19450d7820a35e4b9b48a",
+      "path": "data/ccro-rule-family-inventory.v1.json",
+      "status": "CANDIDATE_BRANCH_SOURCE"
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "commit_sha": "5cad6c2ed1638227e4b19450d7820a35e4b9b48a",
+      "path": "data/manifestations.v6.json",
+      "blob_sha": "0675e2190b39096b55ff97fc115ccaaca299bad1",
+      "status": "BLOB_SHA_VERIFIED"
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "commit_sha": "5cad6c2ed1638227e4b19450d7820a35e4b9b48a",
+      "path": "data/relational-core.v1.json",
+      "status": "CANDIDATE_BRANCH_SOURCE"
+    },
+    {
+      "repository": "divibisoul/aeternum-core-29",
+      "commit_sha": "da36c41e080c7662b9c2db903c26795053df20eb",
+      "path": "scripts/soul-mesh-server.mjs",
+      "status": "MAIN_SOURCE"
+    },
+    {
+      "repository": "divibisoul/aeternum-core-29",
+      "commit_sha": "28210a1146853055b819afbe0d6e3a11df15a558",
+      "path": "scripts/sara-federation.mjs",
+      "status": "OPEN_PR_CANDIDATE"
+    },
+    {
+      "repository": "divibisoul/Eternium-",
+      "commit_sha": "39c1ac0fde08566f7c794394f810ae4103ab90fb",
+      "path": "src/rgo/RgoFinding.ts",
+      "status": "OPEN_PR_CANDIDATE"
+    },
+    {
+      "repository": "divibisoul/nexus-aeternum-fusion",
+      "commit_sha": "3325cfa8960f4624a5e00d691edb6e0e92f4b3ef",
+      "path": "lib/soul-mesh/N03PerceptionCapabilities.ts",
+      "status": "MAIN_SOURCE"
+    },
+    {
+      "repository": "divibisoul/nextjs-ai-chatbots",
+      "commit_sha": "0809cfaf4ed925efcdd513e7c00fe8511412632d",
+      "path": "lib/soul-core/N04ToolExecutionEvidence.ts",
+      "status": "OPEN_PR_CANDIDATE"
+    },
+    {
+      "repository": "divibisoul/nextjs-ai-chatbot",
+      "commit_sha": "dcfc6dbcaad70f8a0b1c72c9a4d4951378247567",
+      "path": "lib/rgo/RgoFinding.ts",
+      "status": "OPEN_PR_CANDIDATE"
+    },
+    {
+      "repository": "divibisoul/nextjs-ai-chatbot-2000",
+      "commit_sha": "14c9db7fce4734552a6e0948fd43b4ee8ffae003",
+      "path": "lib/soul-core/N06ExecutionPolicy.ts",
+      "status": "OPEN_PR_CANDIDATE"
+    },
+    {
+      "repository": "divibisoul/Orquestrador-",
+      "commit_sha": "a4c148b7a07097d82ef1d15e503637a387733228",
+      "path": "backend/sara_proxy.go",
+      "status": "OPEN_PR_CANDIDATE"
+    },
+    {
+      "repository": "divibisoul/SARA",
+      "commit_sha": "e75b6ba1452e9759e21525ff2be07e8d68d3a0b6",
+      "path": "src/sara/ccro/domain_adapter.py",
+      "status": "OPEN_PR_CANDIDATE"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "CCRO-QUESTION-PREFLIGHT",
+      "kind": "component",
+      "owner": "CCRO",
+      "purpose": "Validate supplied question and evidence preflight records before a cycle.",
+      "inputs": [
+        "question",
+        "source_refs",
+        "evidence_refs"
+      ],
+      "outputs": [
+        "preflight_result",
+        "findings"
+      ],
+      "function_tags": [
+        "audit",
+        "preflight",
+        "validate"
+      ],
+      "operation_tags": [
+        "validate",
+        "classify",
+        "block"
+      ],
+      "dependency_tags": [
+        "source",
+        "evidence"
+      ],
+      "constraint_tags": [
+        "fail_closed",
+        "provenance"
+      ],
+      "failure_modes": [
+        "missing_source",
+        "invalid_reference"
+      ],
+      "evidence_kinds": [
+        "test",
+        "finding"
+      ],
+      "fruit_signals": [
+        "preflight_state"
+      ],
+      "source_refs": [
+        "CCRO-PR40:src/ccro_cycle/question_preflight.py"
+      ]
+    },
+    {
+      "id": "CCRO-MANIFESTATION",
+      "kind": "component",
+      "owner": "CCRO",
+      "purpose": "Assess capability manifestation from artifact, observed behavior, tests and verifiable evidence.",
+      "inputs": [
+        "capability_record",
+        "artifact_ref",
+        "observed_behavior",
+        "evidence_refs"
+      ],
+      "outputs": [
+        "manifestation_state",
+        "findings"
+      ],
+      "function_tags": [
+        "capability",
+        "manifestation",
+        "evidence"
+      ],
+      "operation_tags": [
+        "assess",
+        "verify",
+        "promote"
+      ],
+      "dependency_tags": [
+        "artifact",
+        "evidence",
+        "tests"
+      ],
+      "constraint_tags": [
+        "evidence_gated",
+        "append_only"
+      ],
+      "failure_modes": [
+        "hash_mismatch",
+        "missing_behavior",
+        "invalid_history"
+      ],
+      "evidence_kinds": [
+        "artifact",
+        "test",
+        "runtime"
+      ],
+      "fruit_signals": [
+        "verified_capability_state"
+      ],
+      "source_refs": [
+        "CCRO-PR40:src/ccro_cycle/manifestation.py"
+      ]
+    },
+    {
+      "id": "N01-MESH-GATEWAY",
+      "kind": "component",
+      "owner": "N01",
+      "purpose": "Provide host reference gateway and Mesh ingress for independent native capabilities.",
+      "inputs": [
+        "mesh_envelope",
+        "correlation_id",
+        "capability_request"
+      ],
+      "outputs": [
+        "owned_capability_response",
+        "correlated_result"
+      ],
+      "function_tags": [
+        "gateway",
+        "mesh",
+        "routing"
+      ],
+      "operation_tags": [
+        "discover",
+        "route",
+        "forward"
+      ],
+      "dependency_tags": [
+        "peer_registry",
+        "mesh_contract"
+      ],
+      "constraint_tags": [
+        "owner_bound",
+        "correlation_preserved"
+      ],
+      "failure_modes": [
+        "peer_unavailable",
+        "invalid_envelope"
+      ],
+      "evidence_kinds": [
+        "contract_test",
+        "mesh_trace"
+      ],
+      "fruit_signals": [
+        "correlated_peer_result"
+      ],
+      "source_refs": [
+        "aeternum-core-29:scripts/soul-mesh-server.mjs"
+      ]
+    },
+    {
+      "id": "N01-SARA-COMPATIBILITY-CLIENT",
+      "kind": "adapter",
+      "owner": "N01",
+      "purpose": "Call SARA service through the existing compatibility federation client with bearer auth and correlation.",
+      "inputs": [
+        "sara_operation",
+        "payload",
+        "correlation_id"
+      ],
+      "outputs": [
+        "sara_response",
+        "trace_reference"
+      ],
+      "function_tags": [
+        "sara",
+        "federation",
+        "proxy"
+      ],
+      "operation_tags": [
+        "route",
+        "authenticate",
+        "correlate"
+      ],
+      "dependency_tags": [
+        "sara_http",
+        "token",
+        "correlation"
+      ],
+      "constraint_tags": [
+        "explicit_configuration",
+        "owner_preserved"
+      ],
+      "failure_modes": [
+        "service_unavailable",
+        "unauthorized",
+        "timeout"
+      ],
+      "evidence_kinds": [
+        "mock_http_test",
+        "service_trace"
+      ],
+      "fruit_signals": [
+        "correlated_sara_response"
+      ],
+      "source_refs": [
+        "aeternum-core-29@28210a1:scripts/sara-federation.mjs"
+      ]
+    },
+    {
+      "id": "N02-RGO-FINDING-ADAPTER",
+      "kind": "contract_adapter",
+      "owner": "N02",
+      "purpose": "Normalize RGO finding envelope and preserve epistemic state, actionability, evidence and provenance.",
+      "inputs": [
+        "rgo_finding"
+      ],
+      "outputs": [
+        "normalized_rgo_finding"
+      ],
+      "function_tags": [
+        "rgo",
+        "finding",
+        "contract"
+      ],
+      "operation_tags": [
+        "normalize",
+        "validate"
+      ],
+      "dependency_tags": [
+        "rgo_schema",
+        "golden_fixture"
+      ],
+      "constraint_tags": [
+        "typed_envelope",
+        "provenance"
+      ],
+      "failure_modes": [
+        "invalid_envelope",
+        "missing_evidence"
+      ],
+      "evidence_kinds": [
+        "contract_test",
+        "fixture"
+      ],
+      "fruit_signals": [
+        "valid_rgo_finding"
+      ],
+      "source_refs": [
+        "Eternium-@39c1ac0:src/rgo/RgoFinding.ts"
+      ]
+    },
+    {
+      "id": "N03-PERCEPTION-CAPABILITIES",
+      "kind": "component",
+      "owner": "N03",
+      "purpose": "Own perception, audio and speech transformations and expose typed capabilities to consumers.",
+      "inputs": [
+        "audio_artifact",
+        "media_context"
+      ],
+      "outputs": [
+        "transcript",
+        "transformed_media",
+        "perception_result"
+      ],
+      "function_tags": [
+        "perception",
+        "audio",
+        "speech"
+      ],
+      "operation_tags": [
+        "transcribe",
+        "transform",
+        "analyze"
+      ],
+      "dependency_tags": [
+        "provider_adapter",
+        "artifact_lineage"
+      ],
+      "constraint_tags": [
+        "consent",
+        "source_identity",
+        "uncertainty"
+      ],
+      "failure_modes": [
+        "provider_unavailable",
+        "invalid_media"
+      ],
+      "evidence_kinds": [
+        "provider_transaction",
+        "artifact_trace"
+      ],
+      "fruit_signals": [
+        "transformed_media_observed"
+      ],
+      "source_refs": [
+        "nexus-aeternum-fusion@3325cfa:lib/soul-mesh/N03PerceptionCapabilities.ts"
+      ]
+    },
+    {
+      "id": "N04-TOOL-EXECUTION-EVIDENCE",
+      "kind": "component",
+      "owner": "N04",
+      "purpose": "Capture tool execution observations without making the wrapper an authorization authority.",
+      "inputs": [
+        "tool_id",
+        "tool_input",
+        "tool_output",
+        "execution_context"
+      ],
+      "outputs": [
+        "execution_evidence",
+        "observation_state"
+      ],
+      "function_tags": [
+        "tool",
+        "execution",
+        "evidence"
+      ],
+      "operation_tags": [
+        "observe",
+        "record",
+        "correlate"
+      ],
+      "dependency_tags": [
+        "tool_registry",
+        "tool_executor"
+      ],
+      "constraint_tags": [
+        "authorization_separate",
+        "process_local_evidence"
+      ],
+      "failure_modes": [
+        "observer_failure",
+        "tool_failure"
+      ],
+      "evidence_kinds": [
+        "execution_observation",
+        "test"
+      ],
+      "fruit_signals": [
+        "tool_behavior_observed"
+      ],
+      "source_refs": [
+        "nextjs-ai-chatbots@0809cfaf:lib/soul-core/N04ToolExecutionEvidence.ts"
+      ]
+    },
+    {
+      "id": "N05-RGO-FINDING-ADAPTER",
+      "kind": "contract_adapter",
+      "owner": "N05",
+      "purpose": "Normalize RGO finding envelope for N05-owned inference and dispatch consumers.",
+      "inputs": [
+        "rgo_finding"
+      ],
+      "outputs": [
+        "normalized_rgo_finding"
+      ],
+      "function_tags": [
+        "rgo",
+        "finding",
+        "contract"
+      ],
+      "operation_tags": [
+        "normalize",
+        "validate"
+      ],
+      "dependency_tags": [
+        "rgo_schema",
+        "golden_fixture"
+      ],
+      "constraint_tags": [
+        "typed_envelope",
+        "provenance"
+      ],
+      "failure_modes": [
+        "invalid_envelope",
+        "missing_evidence"
+      ],
+      "evidence_kinds": [
+        "contract_test",
+        "fixture"
+      ],
+      "fruit_signals": [
+        "valid_rgo_finding"
+      ],
+      "source_refs": [
+        "nextjs-ai-chatbot@dcfc6db:lib/rgo/RgoFinding.ts"
+      ]
+    },
+    {
+      "id": "N06-EXECUTION-POLICY",
+      "kind": "component",
+      "owner": "N06",
+      "purpose": "Authorize N06-native and source-bound external capability dispatch using user context and explicit activation.",
+      "inputs": [
+        "capability_id",
+        "user_context",
+        "source_status"
+      ],
+      "outputs": [
+        "authorization_decision",
+        "dispatch_gate"
+      ],
+      "function_tags": [
+        "authorization",
+        "capability",
+        "governance"
+      ],
+      "operation_tags": [
+        "authorize",
+        "deny",
+        "gate"
+      ],
+      "dependency_tags": [
+        "capability_registry",
+        "user_context"
+      ],
+      "constraint_tags": [
+        "source_bound",
+        "fail_closed"
+      ],
+      "failure_modes": [
+        "missing_user_context",
+        "source_not_bound",
+        "denied"
+      ],
+      "evidence_kinds": [
+        "policy_test",
+        "dispatch_trace"
+      ],
+      "fruit_signals": [
+        "authorized_or_blocked_dispatch"
+      ],
+      "source_refs": [
+        "nextjs-ai-chatbot-2000@14c9db7f:lib/soul-core/N06ExecutionPolicy.ts"
+      ]
+    },
+    {
+      "id": "N07-SARA-PROXY",
+      "kind": "adapter",
+      "owner": "N07",
+      "purpose": "Route SARA operations through the N07 control plane with bearer authorization and correlation.",
+      "inputs": [
+        "sara_operation",
+        "payload",
+        "correlation_id"
+      ],
+      "outputs": [
+        "sara_response",
+        "trace_reference"
+      ],
+      "function_tags": [
+        "sara",
+        "federation",
+        "proxy"
+      ],
+      "operation_tags": [
+        "route",
+        "authenticate",
+        "correlate"
+      ],
+      "dependency_tags": [
+        "sara_http",
+        "token",
+        "correlation"
+      ],
+      "constraint_tags": [
+        "owner_preserved",
+        "correlation_preserved"
+      ],
+      "failure_modes": [
+        "service_unavailable",
+        "unauthorized",
+        "timeout"
+      ],
+      "evidence_kinds": [
+        "mock_http_test",
+        "service_trace"
+      ],
+      "fruit_signals": [
+        "correlated_sara_response"
+      ],
+      "source_refs": [
+        "Orquestrador-@a4c148b7:backend/sara_proxy.go"
+      ]
+    },
+    {
+      "id": "SARA-CCRO-DOMAIN-ADAPTER",
+      "kind": "component",
+      "owner": "SARA",
+      "purpose": "Validate CCRO domain transitions and reopening while recording decision and provenance traces.",
+      "inputs": [
+        "ccro_transition",
+        "evidence_refs",
+        "domain_model"
+      ],
+      "outputs": [
+        "transition_validation",
+        "decision_trace",
+        "provenance_trace"
+      ],
+      "function_tags": [
+        "ccro",
+        "domain",
+        "validation",
+        "trace"
+      ],
+      "operation_tags": [
+        "validate",
+        "record",
+        "verify"
+      ],
+      "dependency_tags": [
+        "ccro_package",
+        "decision_trace",
+        "provenance_tracker"
+      ],
+      "constraint_tags": [
+        "no_parallel_ledger",
+        "source_pin"
+      ],
+      "failure_modes": [
+        "source_pin_mismatch",
+        "invalid_transition",
+        "trace_failure"
+      ],
+      "evidence_kinds": [
+        "adapter_test",
+        "decision_trace",
+        "provenance_trace"
+      ],
+      "fruit_signals": [
+        "traceable_transition_validation"
+      ],
+      "source_refs": [
+        "SARA@e75b6ba1:src/sara/ccro/domain_adapter.py"
+      ]
+    },
+    {
+      "id": "SARA-PROVENANCE-TRACKER",
+      "kind": "component",
+      "owner": "SARA",
+      "purpose": "Maintain provenance lineage for source records, artifacts and decisions.",
+      "inputs": [
+        "source_record",
+        "artifact_ref",
+        "decision_ref"
+      ],
+      "outputs": [
+        "provenance_chain",
+        "integrity_result"
+      ],
+      "function_tags": [
+        "provenance",
+        "lineage",
+        "integrity"
+      ],
+      "operation_tags": [
+        "hash",
+        "record",
+        "verify"
+      ],
+      "dependency_tags": [
+        "hashing",
+        "decision_trace"
+      ],
+      "constraint_tags": [
+        "append_only",
+        "identity_preserved"
+      ],
+      "failure_modes": [
+        "hash_mismatch",
+        "missing_source"
+      ],
+      "evidence_kinds": [
+        "hash",
+        "trace"
+      ],
+      "fruit_signals": [
+        "verifiable_provenance_chain"
+      ],
+      "source_refs": [
+        "SARA@e75b6ba1:src/sara/core/provenance.py"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "EDGE-001",
+      "from": "N07-SARA-PROXY",
+      "to": "SARA-CCRO-DOMAIN-ADAPTER",
+      "relation": "PREFERRED_FEDERATED_ROUTE",
+      "status": "DECLARED_NOT_E2E",
+      "rationale": "N07 owns federation/control-plane routing; SARA owns the CCRO domain operation."
+    },
+    {
+      "id": "EDGE-002",
+      "from": "N01-SARA-COMPATIBILITY-CLIENT",
+      "to": "SARA-CCRO-DOMAIN-ADAPTER",
+      "relation": "COMPATIBILITY_ROUTE",
+      "status": "OPEN_PR_CANDIDATE_NOT_E2E",
+      "rationale": "Preserve the existing direct N01 compatibility client without creating a second SARA authority."
+    },
+    {
+      "id": "EDGE-003",
+      "from": "SARA-PROVENANCE-TRACKER",
+      "to": "SARA-CCRO-DOMAIN-ADAPTER",
+      "relation": "SUPPORTS_PROVENANCE",
+      "status": "CODE_PATH_PRESENT_TESTED_LOCALLY",
+      "rationale": "The domain adapter records through SARA provenance and decision-trace components."
+    },
+    {
+      "id": "EDGE-004",
+      "from": "N04-TOOL-EXECUTION-EVIDENCE",
+      "to": "CCRO-MANIFESTATION",
+      "relation": "EVIDENCE_CONSUMPTION",
+      "status": "COMPLEMENTARY_NOT_DIRECTLY_WIRED",
+      "rationale": "N04 observes tool behavior; CCRO decides whether evidence satisfies a manifestation gate."
+    },
+    {
+      "id": "EDGE-005",
+      "from": "N06-EXECUTION-POLICY",
+      "to": "N04-TOOL-EXECUTION-EVIDENCE",
+      "relation": "AUTHORIZATION_OBSERVATION_BOUNDARY",
+      "status": "DISTINCT_RESPONSIBILITIES",
+      "rationale": "Authorization and post-execution observation must remain separate functions."
+    },
+    {
+      "id": "EDGE-006",
+      "from": "N02-RGO-FINDING-ADAPTER",
+      "to": "N05-RGO-FINDING-ADAPTER",
+      "relation": "SHARED_CONTRACT",
+      "status": "OPEN_PR_GOLDEN_FIXTURE_PARITY",
+      "rationale": "The two native adapters preserve similar RGO finding semantics; share the schema/fixture, not runtime ownership."
+    },
+    {
+      "id": "EDGE-007",
+      "from": "CCRO-QUESTION-PREFLIGHT",
+      "to": "N06-EXECUTION-POLICY",
+      "relation": "PRE_EXECUTION_GATING",
+      "status": "CANDIDATE_NOT_WIRED",
+      "rationale": "CCRO evidence/context preflight can precede N06 authorization without taking over N06 ownership."
+    },
+    {
+      "id": "EDGE-008",
+      "from": "N01-MESH-GATEWAY",
+      "to": "N07-SARA-PROXY",
+      "relation": "CONTROL_PLANE_DELEGATION",
+      "status": "TOPOLOGY_ADR_REQUIRED",
+      "rationale": "The host gateway and cross-nucleus control plane are complementary; route adjacency needs an explicit ADR."
+    }
+  ],
+  "proposals": [
+    {
+      "id": "FUSION-PROP-001",
+      "members": [
+        "N02-RGO-FINDING-ADAPTER",
+        "N05-RGO-FINDING-ADAPTER"
+      ],
+      "mode": "SHARED_CONTRACT",
+      "status": "CANDIDATE_REQUIRES_REVIEW",
+      "rationale": "Similar typed RGO finding envelopes should share a canonical schema and golden fixtures while retaining N02/N05 adapters and owners.",
+      "owner_refs": [
+        "N02",
+        "N05"
+      ],
+      "evidence_refs": [
+        "Eternium-@39c1ac0:src/rgo/RgoFinding.ts",
+        "nextjs-ai-chatbot@dcfc6db:lib/rgo/RgoFinding.ts"
+      ],
+      "approval_required": true,
+      "automatic_merge": false,
+      "preserve_source_nodes": true
+    },
+    {
+      "id": "FUSION-PROP-002",
+      "members": [
+        "N07-SARA-PROXY",
+        "N01-SARA-COMPATIBILITY-CLIENT",
+        "SARA-CCRO-DOMAIN-ADAPTER"
+      ],
+      "mode": "COMPOSITION",
+      "status": "CANDIDATE_REQUIRES_E2E",
+      "rationale": "Two transport paths may reach one SARA-owned domain adapter; define canonical route, compatibility exception and shared correlation contract.",
+      "owner_refs": [
+        "N01",
+        "N07",
+        "SARA"
+      ],
+      "evidence_refs": [
+        "Orquestrador-@a4c148b7:backend/sara_proxy.go",
+        "aeternum-core-29@28210a1:scripts/sara-federation.mjs",
+        "SARA@e75b6ba1:src/sara/ccro/domain_adapter.py"
+      ],
+      "approval_required": true,
+      "automatic_merge": false,
+      "preserve_source_nodes": true
+    },
+    {
+      "id": "FUSION-PROP-003",
+      "members": [
+        "N04-TOOL-EXECUTION-EVIDENCE",
+        "N06-EXECUTION-POLICY"
+      ],
+      "mode": "KEEP_DISTINCT",
+      "status": "BOUNDARY_REVIEW",
+      "rationale": "Evidence observation is not authorization. Connect through an explicit execution-evidence contract without merging the responsibilities.",
+      "owner_refs": [
+        "N04",
+        "N06"
+      ],
+      "evidence_refs": [
+        "nextjs-ai-chatbots@0809cfaf:lib/soul-core/N04ToolExecutionEvidence.ts",
+        "nextjs-ai-chatbot-2000@14c9db7f:lib/soul-core/N06ExecutionPolicy.ts"
+      ],
+      "approval_required": true,
+      "automatic_merge": false,
+      "preserve_source_nodes": true
+    },
+    {
+      "id": "FUSION-PROP-004",
+      "members": [
+        "SARA-PROVENANCE-TRACKER",
+        "SARA-CCRO-DOMAIN-ADAPTER"
+      ],
+      "mode": "COMPOSITION",
+      "status": "CODE_PATH_PRESENT_REQUIRES_E2E",
+      "rationale": "Provenance lineage and domain transition validation compose, but remain separate SARA components.",
+      "owner_refs": [
+        "SARA"
+      ],
+      "evidence_refs": [
+        "SARA@e75b6ba1:src/sara/core/provenance.py",
+        "SARA@e75b6ba1:src/sara/ccro/domain_adapter.py"
+      ],
+      "approval_required": true,
+      "automatic_merge": false,
+      "preserve_source_nodes": true
+    }
+  ],
+  "nuclei": [
+    {
+      "id": "N01",
+      "repository": "divibisoul/aeternum-core-29",
+      "source_ref": "da36c41e080c7662b9c2db903c26795053df20eb",
+      "structure": [
+        "src",
+        "lib",
+        "soul-sentinel",
+        "scripts",
+        "backend",
+        "mesh",
+        "supabase"
+      ],
+      "function": "Host reference gateway, Android/native capabilities and Mesh ingress.",
+      "relation": {
+        "declared_peers": [
+          "N02",
+          "N03",
+          "N04",
+          "N05",
+          "N06",
+          "N07"
+        ],
+        "route_state": "DECLARED_NOT_ALL_E2E"
+      },
+      "fruit_refs": [],
+      "fruit_state": "NOT_OBSERVED",
+      "governance_refs": {
+        "foundation": "F-PROVENANCE-001",
+        "principle": "P-ACCUMULATIVE-001",
+        "law": "LAW-SYSTEMIC-001",
+        "rule": "RULE-NONDESTRUCTIVE-CHANGE-001"
+      }
+    },
+    {
+      "id": "N02",
+      "repository": "divibisoul/Eternium-",
+      "source_ref": "1fec2ee2682fa962afb746d0cdc8fbcf398abf35",
+      "structure": [
+        "src",
+        "api",
+        "components",
+        "external",
+        "services",
+        "lib"
+      ],
+      "function": "Conversation interaction, agent and neural-context capabilities.",
+      "relation": {
+        "declared_peers": [
+          "N01",
+          "N03",
+          "N04",
+          "N05",
+          "N06",
+          "N07"
+        ],
+        "route_state": "DECLARED_NOT_ALL_E2E"
+      },
+      "fruit_refs": [],
+      "fruit_state": "NOT_OBSERVED",
+      "governance_refs": {
+        "foundation": "F-PROVENANCE-001",
+        "principle": "P-ACCUMULATIVE-001",
+        "law": "LAW-SYSTEMIC-001",
+        "rule": "RULE-NONDESTRUCTIVE-CHANGE-001"
+      }
+    },
+    {
+      "id": "N03",
+      "repository": "divibisoul/nexus-aeternum-fusion",
+      "source_ref": "3325cfa8960f4624a5e00d691edb6e0e92f4b3ef",
+      "structure": [
+        "src",
+        "lib",
+        "api",
+        "scripts",
+        "integrations",
+        "supabase"
+      ],
+      "function": "Perception, audio, speech and multimodal context transformations.",
+      "relation": {
+        "declared_peers": [
+          "N01",
+          "N02",
+          "N04",
+          "N05",
+          "N06",
+          "N07"
+        ],
+        "route_state": "DECLARED_NOT_ALL_E2E"
+      },
+      "fruit_refs": [],
+      "fruit_state": "NOT_OBSERVED",
+      "governance_refs": {
+        "foundation": "F-PROVENANCE-001",
+        "principle": "P-ACCUMULATIVE-001",
+        "law": "LAW-SYSTEMIC-001",
+        "rule": "RULE-NONDESTRUCTIVE-CHANGE-001"
+      }
+    },
+    {
+      "id": "N04",
+      "repository": "divibisoul/nextjs-ai-chatbots",
+      "source_ref": "34bf30c707d7e384fe4bfd4efc60533cadb0a007",
+      "structure": [
+        "app",
+        "lib",
+        "components",
+        "artifacts",
+        "tests",
+        "integrations"
+      ],
+      "function": "Native tools, documents, artifacts and workflow execution.",
+      "relation": {
+        "declared_peers": [
+          "N01",
+          "N02",
+          "N03",
+          "N05",
+          "N06",
+          "N07"
+        ],
+        "route_state": "DECLARED_NOT_ALL_E2E"
+      },
+      "fruit_refs": [],
+      "fruit_state": "NOT_OBSERVED",
+      "governance_refs": {
+        "foundation": "F-PROVENANCE-001",
+        "principle": "P-ACCUMULATIVE-001",
+        "law": "LAW-SYSTEMIC-001",
+        "rule": "RULE-NONDESTRUCTIVE-CHANGE-001"
+      }
+    },
+    {
+      "id": "N05",
+      "repository": "divibisoul/nextjs-ai-chatbot",
+      "source_ref": "b631a010f70663958b93fd9bb265f53493e7f971",
+      "structure": [
+        "app",
+        "lib",
+        "components",
+        "src",
+        "tests",
+        "integrations"
+      ],
+      "function": "Inference, conversation dispatch and execution of N05-owned capabilities.",
+      "relation": {
+        "declared_peers": [
+          "N01",
+          "N02",
+          "N03",
+          "N04",
+          "N06",
+          "N07"
+        ],
+        "route_state": "DECLARED_NOT_ALL_E2E"
+      },
+      "fruit_refs": [],
+      "fruit_state": "NOT_OBSERVED",
+      "governance_refs": {
+        "foundation": "F-PROVENANCE-001",
+        "principle": "P-ACCUMULATIVE-001",
+        "law": "LAW-SYSTEMIC-001",
+        "rule": "RULE-NONDESTRUCTIVE-CHANGE-001"
+      }
+    },
+    {
+      "id": "N06",
+      "repository": "divibisoul/nextjs-ai-chatbot-2000",
+      "source_ref": "8ea114ba19607347b12c7aa2adf8e1c51c8d79d2",
+      "structure": [
+        "app",
+        "lib",
+        "components",
+        "scripts",
+        "tests",
+        "integrations"
+      ],
+      "function": "Cognition, synthesis, audit, governance and source-bound capability dispatch.",
+      "relation": {
+        "declared_peers": [
+          "N01",
+          "N02",
+          "N03",
+          "N04",
+          "N05",
+          "N07"
+        ],
+        "route_state": "STRUCTURAL_AND_POLICY_GATED"
+      },
+      "fruit_refs": [],
+      "fruit_state": "NOT_OBSERVED",
+      "governance_refs": {
+        "foundation": "F-PROVENANCE-001",
+        "principle": "P-ACCUMULATIVE-001",
+        "law": "LAW-SYSTEMIC-001",
+        "rule": "RULE-NONDESTRUCTIVE-CHANGE-001"
+      }
+    },
+    {
+      "id": "N07",
+      "repository": "divibisoul/Orquestrador-",
+      "source_ref": "c4582f178a6bc82ad7a7a2ebbe4332cd7982439d",
+      "structure": [
+        "orchestrator",
+        "protocol",
+        "mesh",
+        "backend",
+        "compute",
+        "supergpu",
+        "prefrontal",
+        "neural",
+        "contracts"
+      ],
+      "function": "Cross-nucleus control plane, discovery, routing, correlation and compute coordination.",
+      "relation": {
+        "declared_peers": [
+          "N01",
+          "N02",
+          "N03",
+          "N04",
+          "N05",
+          "N06",
+          "SARA"
+        ],
+        "route_state": "CONTROL_PLANE_DECLARED_NOT_ALL_E2E"
+      },
+      "fruit_refs": [],
+      "fruit_state": "NOT_OBSERVED",
+      "governance_refs": {
+        "foundation": "F-PROVENANCE-001",
+        "principle": "P-ACCUMULATIVE-001",
+        "law": "LAW-SYSTEMIC-001",
+        "rule": "RULE-NONDESTRUCTIVE-CHANGE-001"
+      }
+    },
+    {
+      "id": "SARA",
+      "repository": "divibisoul/SARA",
+      "source_ref": "bad23bf1a3d7585d91573a584454f1683e5d2cfe",
+      "structure": [
+        "core",
+        "contracts",
+        "governance",
+        "memory",
+        "regeneration",
+        "monitoring",
+        "meta",
+        "rgo",
+        "audit",
+        "integrations"
+      ],
+      "function": "Regenerative governance, ethics, continuity, provenance, memory and recovery.",
+      "relation": {
+        "declared_peers": [
+          "N01",
+          "N04",
+          "N06",
+          "N07"
+        ],
+        "route_state": "FEDERATED_WITH_COMPATIBILITY_PATHS"
+      },
+      "fruit_refs": [],
+      "fruit_state": "NOT_OBSERVED",
+      "governance_refs": {
+        "foundation": "F-PROVENANCE-001",
+        "principle": "P-ACCUMULATIVE-001",
+        "law": "LAW-SYSTEMIC-001",
+        "rule": "RULE-NONDESTRUCTIVE-CHANGE-001"
+      }
+    }
+  ],
+  "genealogy": {
+    "foundations": [
+      {
+        "id": "F-PROVENANCE-001",
+        "name": "Proveniência verificável"
+      }
+    ],
+    "principles": [
+      {
+        "id": "P-ACCUMULATIVE-001",
+        "name": "Escada cumulativa"
+      }
+    ],
+    "laws": [
+      {
+        "id": "LAW-SYSTEMIC-001",
+        "name": "Dependência sistêmica"
+      }
+    ],
+    "rules": [
+      {
+        "id": "RULE-NONDESTRUCTIVE-CHANGE-001",
+        "name": "Mudança não destrutiva",
+        "foundation_ref": "F-PROVENANCE-001",
+        "principle_ref": "P-ACCUMULATIVE-001",
+        "law_refs": [
+          "LAW-SYSTEMIC-001"
+        ],
+        "mechanism_refs": [
+          "MECH-CHANGE-001"
+        ]
+      }
+    ],
+    "mechanisms": [
+      {
+        "id": "MECH-CHANGE-001",
+        "name": "Mudança aditiva e recuperável",
+        "owner": "SOUL_ENGINEERING"
+      }
+    ],
+    "links": [
+      {
+        "from": "F-PROVENANCE-001",
+        "to": "P-ACCUMULATIVE-001",
+        "relation": "FOUNDATION_TO_PRINCIPLE"
+      },
+      {
+        "from": "P-ACCUMULATIVE-001",
+        "to": "LAW-SYSTEMIC-001",
+        "relation": "PRINCIPLE_TO_LAW"
+      },
+      {
+        "from": "LAW-SYSTEMIC-001",
+        "to": "RULE-NONDESTRUCTIVE-CHANGE-001",
+        "relation": "LAW_TO_RULE"
+      },
+      {
+        "from": "RULE-NONDESTRUCTIVE-CHANGE-001",
+        "to": "MECH-CHANGE-001",
+        "relation": "RULE_TO_MECHANISM"
+      }
+    ]
+  },
+  "fruits": [
+    {
+      "id": "FRUIT-STRUCTURAL-FUSION-001",
+      "status": "NOT_OBSERVED",
+      "outcome": "Registry and candidate relationships recorded; no federated runtime effect is claimed.",
+      "observed_behavior": null,
+      "evidence_refs": [],
+      "feedback_refs": [
+        "F-PROVENANCE-001",
+        "P-ACCUMULATIVE-001"
+      ]
+    }
+  ],
+  "affinity_groups": [
+    {
+      "id": "AFF-ADMISSION-SCOPE",
+      "organ_refs": [
+        "RO-ORG-01",
+        "RO-ORG-02",
+        "RO-ORG-03",
+        "RO-ORG-07",
+        "RO-ORG-08"
+      ],
+      "family_refs": [
+        "CCRO-FAM-01",
+        "CCRO-FAM-08",
+        "CCRO-FAM-17"
+      ],
+      "status": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+      "rationale": "Discriminate input, authorize scope, preserve boundaries, order gates and express justified refusal."
+    },
+    {
+      "id": "AFF-ASSESSMENT-UNCERTAINTY",
+      "organ_refs": [
+        "RO-ORG-04",
+        "RO-ORG-09",
+        "RO-ORG-15",
+        "RO-ORG-17"
+      ],
+      "family_refs": [
+        "CCRO-FAM-03",
+        "CCRO-FAM-06",
+        "CCRO-FAM-13",
+        "CCRO-FAM-18"
+      ],
+      "status": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+      "rationale": "Provisional assessment, honest zero findings, proportional response and explicit uncertainty."
+    },
+    {
+      "id": "AFF-EVIDENCE-PROVENANCE",
+      "organ_refs": [
+        "RO-ORG-06",
+        "RO-ORG-14",
+        "RO-ORG-18",
+        "RO-ORG-19"
+      ],
+      "family_refs": [
+        "CCRO-FAM-07",
+        "CCRO-FAM-10",
+        "CCRO-FAM-12",
+        "CCRO-FAM-14",
+        "CCRO-FAM-15",
+        "CCRO-FAM-16"
+      ],
+      "status": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+      "rationale": "Presence, signature, anti-fabrication and recorded correction form a candidate evidence/lineage chain."
+    },
+    {
+      "id": "AFF-RECURSIVE-AUDIT-REPAIR",
+      "organ_refs": [
+        "RO-ORG-10",
+        "RO-ORG-12",
+        "RO-ORG-13",
+        "RO-ORG-16"
+      ],
+      "family_refs": [
+        "CCRO-FAM-02",
+        "CCRO-FAM-05",
+        "CCRO-FAM-09",
+        "CCRO-FAM-11",
+        "CCRO-FAM-15",
+        "CCRO-FAM-18"
+      ],
+      "status": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+      "rationale": "Meta-gate, auditor self-check, retestable detection and false-positive repair compose a recursive correction cycle."
+    },
+    {
+      "id": "AFF-LIFECYCLE-CONTAINMENT",
+      "organ_refs": [
+        "RO-ORG-05",
+        "RO-ORG-11"
+      ],
+      "family_refs": [
+        "CCRO-FAM-07",
+        "CCRO-FAM-08",
+        "CCRO-FAM-16"
+      ],
+      "status": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+      "rationale": "Quarantine preserves an element without effects; retirement closes a lifecycle without deleting history."
+    },
+    {
+      "id": "AFF-CONTINUITY-CAUSAL-FRUIT",
+      "organ_refs": [
+        "RO-ORG-05",
+        "RO-ORG-06",
+        "RO-ORG-11",
+        "RO-ORG-14",
+        "RO-ORG-15",
+        "RO-ORG-16",
+        "RO-ORG-19"
+      ],
+      "family_refs": [
+        "CCRO-FAM-10",
+        "CCRO-FAM-12",
+        "CCRO-FAM-14",
+        "CCRO-FAM-16"
+      ],
+      "status": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+      "rationale": "Preserve causal provenance, retesting, lifecycle and correction as feedback for future states."
+    }
+  ],
+  "unresolved": [
+    "All 19 organ five-layer contents remain null in the source manifest; no semantic definitions are fabricated.",
+    "The 12 organ dependency edges remain candidate relationships pending dependency audit.",
+    "N07 linear-adjacent master contract conflicts with full-mesh architecture documents; ADR required.",
+    "Capability ownership conflicts remain for conversation.*, tool.* and mesh.*; resolve by exact capability ID, not broad prefix.",
+    "SARA CCRO adapter pin is older than the current CCRO PR #40 candidate; cross-repository pin reconciliation required.",
+    "N03 PR #51 is documentation-only and N06 PR #49 has no matching PR/push workflow run for the inspected head.",
+    "No live distributed N01/N07/SARA/CCRO E2E fruit is proven.",
+    "The 13 unresolved foundation root slots and other canonical CCRO blockers remain open."
+  ]
+}

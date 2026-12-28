@@ -1,0 +1,166 @@
+import unittest
+
+from ccro_cycle.structural_fusion import (
+    build_affinity_graph,
+    propose_fusion,
+    score_affinity,
+    validate_registry,
+)
+
+
+def profile(node_id, owner="N04", **overrides):
+    value = {
+        "id": node_id,
+        "owner": owner,
+        "purpose": "execute authorized document tool workflow",
+        "inputs": ["document_id", "user_context"],
+        "outputs": ["artifact_ref", "execution_result"],
+        "function_tags": ["document", "tool", "execution"],
+        "operation_tags": ["validate", "execute", "record"],
+        "dependency_tags": ["tool_registry", "authorization"],
+        "constraint_tags": ["fail_closed", "owner_bound"],
+        "failure_modes": ["timeout", "authorization_denied"],
+        "evidence_kinds": ["test", "execution_trace"],
+        "fruit_signals": ["artifact_created", "result_observed"],
+    }
+    value.update(overrides)
+    return value
+
+
+class StructuralFusionTests(unittest.TestCase):
+    def test_same_owner_and_same_contract_is_only_a_candidate(self):
+        result = score_affinity(profile("A"), profile("B"))
+        self.assertEqual(result["classification"], "SAME_FUNCTION_CANDIDATE")
+        proposal = propose_fusion(result)
+        self.assertEqual(proposal["mode"], "ALIAS_REVIEW")
+        self.assertTrue(proposal["approval_required"])
+        self.assertFalse(proposal["automatic_merge"])
+        self.assertTrue(proposal["preserve_source_nodes"])
+
+    def test_different_owners_share_contract_not_implementation(self):
+        result = score_affinity(profile("A", "N02"), profile("B", "N05"))
+        self.assertEqual(result["classification"], "SHARED_CONTRACT_CANDIDATE")
+        self.assertEqual(propose_fusion(result)["mode"], "SHARED_CONTRACT")
+
+    def test_producer_consumer_is_complementary(self):
+        producer = profile("PRODUCER", outputs=["transcript", "language_metadata"])
+        consumer = profile("CONSUMER", owner="N02", inputs=["transcript", "language_metadata"])
+        result = score_affinity(producer, consumer)
+        self.assertEqual(result["classification"], "COMPLEMENTARY_CANDIDATE")
+        self.assertGreaterEqual(result["directional_compatibility"]["left_to_right"], 0.60)
+
+    def test_same_name_does_not_override_different_contract(self):
+        left = profile("LEFT", purpose="audit and validate evidence", outputs=["finding"])
+        right = profile("RIGHT", purpose="audit and validate evidence", outputs=["payment"])
+        result = score_affinity(left, right)
+        self.assertNotEqual(result["classification"], "SAME_FUNCTION_CANDIDATE")
+
+    def test_missing_profile_is_unresolved_not_zero_truth(self):
+        result = score_affinity(
+            {"id": "A", "owner": "N01"},
+            {"id": "B", "owner": "N02"},
+        )
+        self.assertEqual(result["classification"], "UNRESOLVED_INSUFFICIENT_PROFILE")
+        self.assertIsNone(result["score"])
+
+    def test_missing_owner_blocks_fusion_proposal(self):
+        result = score_affinity(
+            profile("A", owner=""),
+            profile("B", owner="N02"),
+        )
+        self.assertEqual(result["classification"], "BLOCKED_UNKNOWN_OWNER")
+        self.assertEqual(propose_fusion(result)["mode"], "BLOCKED_OWNER")
+
+    def test_graph_preserves_input_nodes_and_identity(self):
+        nodes = [profile("A"), profile("B", owner="N05"), profile("C", owner="N06", purpose="unrelated")]
+        before = [dict(item) for item in nodes]
+        edges = build_affinity_graph(nodes, min_score=0.10)
+        self.assertEqual(nodes, before)
+        self.assertTrue(all(edge["automatic_merge"] is False for edge in edges))
+        self.assertEqual({item["id"] for item in nodes}, {"A", "B", "C"})
+
+    def test_min_score_is_validated(self):
+        with self.assertRaises(ValueError):
+            build_affinity_graph([], min_score=1.1)
+
+    def test_registry_rejects_unresolved_edge_endpoints(self):
+        result = validate_registry({
+            "nodes": [{"id": "A", "owner": "N01"}],
+            "edges": [{"from": "A", "to": "MISSING", "relation": "CALLS"}],
+        })
+        self.assertFalse(result["valid"])
+        self.assertIn("EDGE_ENDPOINT_UNRESOLVED", {item["code"] for item in result["findings"]})
+
+    def test_registry_requires_non_destructive_approval(self):
+        result = validate_registry({
+            "nodes": [{"id": "A", "owner": "N01"}, {"id": "B", "owner": "N02"}],
+            "proposals": [{
+                "members": ["A", "B"],
+                "rationale": "candidate",
+                "approval_required": False,
+                "automatic_merge": True,
+                "preserve_source_nodes": False,
+                "evidence_refs": [],
+            }],
+        })
+        codes = {item["code"] for item in result["findings"]}
+        self.assertIn("APPROVAL_GATE_REQUIRED", codes)
+        self.assertIn("AUTOMATIC_MERGE_FORBIDDEN", codes)
+        self.assertIn("SOURCE_PRESERVATION_REQUIRED", codes)
+
+    def test_nucleus_without_fruit_is_not_complete(self):
+        result = validate_registry({
+            "nodes": [],
+            "nuclei": [{
+                "id": "N01",
+                "structure": ["gateway"],
+                "function": "host gateway",
+                "relation": {"peers": ["N02"]},
+                "fruit_refs": [],
+            }],
+        })
+        codes = {item["code"] for item in result["findings"]}
+        self.assertIn("NUCLEUS_FRUIT_NOT_PROVEN", codes)
+
+    def test_verified_fruit_requires_observed_behavior_and_evidence(self):
+        result = validate_registry({
+            "nodes": [],
+            "fruits": [{"id": "F1", "status": "VERIFIED", "observed_behavior": None, "evidence_refs": []}],
+        })
+        self.assertIn("FRUIT_EVIDENCE_REQUIRED", {item["code"] for item in result["findings"]})
+
+    def test_relational_cycles_are_allowed_but_containment_cycles_are_not(self):
+        allowed = validate_registry({
+            "nodes": [{"id": "A", "owner": "N01"}, {"id": "B", "owner": "N02"}],
+            "edges": [
+                {"from": "A", "to": "B", "relation": "FEEDS_BACK"},
+                {"from": "B", "to": "A", "relation": "FEEDS_BACK"},
+            ],
+        })
+        blocked = validate_registry({
+            "nodes": [{"id": "A", "owner": "N01"}, {"id": "B", "owner": "N02"}],
+            "edges": [
+                {"from": "A", "to": "B", "relation": "CONTAINS"},
+                {"from": "B", "to": "A", "relation": "CONTAINS"},
+            ],
+        })
+        self.assertNotIn("CONTAINMENT_CYCLE", {item["code"] for item in allowed["findings"]})
+        self.assertIn("CONTAINMENT_CYCLE", {item["code"] for item in blocked["findings"]})
+
+    def test_genealogy_links_must_resolve(self):
+        result = validate_registry({
+            "nodes": [],
+            "genealogy": {
+                "foundations": [{"id": "F1"}],
+                "principles": [{"id": "P1"}],
+                "laws": [],
+                "rules": [],
+                "mechanisms": [],
+                "links": [{"from": "F1", "to": "MISSING", "relation": "FOUNDATION_TO_PRINCIPLE"}],
+            },
+        })
+        self.assertIn("GENEALOGY_LINK_UNRESOLVED", {item["code"] for item in result["findings"]})
+
+
+if __name__ == "__main__":
+    unittest.main()

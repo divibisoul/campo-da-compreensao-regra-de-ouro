@@ -45,6 +45,24 @@ class SelfApplicationRecoveryTests(unittest.TestCase):
                 self.assertTrue(item["fruit"]["not_claimed"])
                 self.assertTrue(item["reopen_trigger"])
 
+    def test_each_mechanism_carries_successful_ci_evidence(self):
+        for item in self.register["mechanisms"]:
+            with self.subTest(mechanism=item["id"]):
+                manifestation = item["manifestation"]
+                evidence = manifestation["ci_evidence"]
+                self.assertEqual(manifestation["ci_status"], "SUCCESS")
+                self.assertEqual(evidence["result"], "SUCCESS")
+                self.assertEqual(len(evidence["head_sha"]), 40)
+                self.assertGreaterEqual(evidence["recovery_tests_passed"], 10)
+                self.assertTrue(evidence["schema_validation"])
+                self.assertTrue(evidence["register_validation"])
+
+    def test_validator_rejects_missing_ci_evidence(self):
+        mutated = json.loads(json.dumps(self.register))
+        item = mutated["mechanisms"][0]
+        item["manifestation"]["ci_status"] = "PENDING"
+        self.assertIn("CI_NOT_VERIFIED:" + item["id"], validate_recovery_register(mutated))
+
     def test_validator_accepts_current_fail_closed_register(self):
         self.assertEqual(validate_recovery_register(self.register), [])
 

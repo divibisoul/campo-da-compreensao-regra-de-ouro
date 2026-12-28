@@ -31,5 +31,5 @@ No modelo, observador e observado participam do Campo. A autoauditoria deve corr
 
 ## Estado de evidência
 
-A implementação na branch de recuperação registra controles documentais e um validador executável para os sete achados. O CI desta camada é uma verificação separada. Essa manifestação não equivale a integração runtime global, proteção da main confirmada ou frutos federados observados.
+A implementação na branch de recuperação registra controles documentais e um validador executável para os sete achados. O CI run #4 (`52409938569`) concluiu SUCCESS: 10 testes específicos e validação do schema e do registro. Essa manifestação não equivale a integração runtime global, proteção da main confirmada ou frutos federados observados. PR #47 permanece Draft e empilhada sobre PR #41.
 

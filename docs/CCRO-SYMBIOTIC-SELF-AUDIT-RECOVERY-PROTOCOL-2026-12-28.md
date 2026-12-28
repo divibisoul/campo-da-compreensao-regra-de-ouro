@@ -233,6 +233,35 @@ A implantação deve reutilizar, investigar e relacionar antes de criar:
 
 O crosswalk deve ser por capacidade real, interface, proprietário, estado e evidência. Não inferir DG→Núcleo ou órgão→serviço apenas por nome.
 
+### 11.4. Quatro modos recursivos × seis aspectos funcionais
+
+O código atual de `src/ccro_cycle/relational_core.py` declara quatro modos recursivos: `CCxRO`, `ROxCC`, `CCxCC` e `ROxRO`. A diretriz recebida acrescenta seis aspectos funcionais, definidos pelo cruzamento entre CC/RO e investigar/metabolizar/preservar.
+
+Esses inventários respondem a perguntas diferentes:
+
+- **Quatro modos:** quem se relaciona com quem na operação recursiva (cruzamento ou autorreflexão).
+- **Seis aspectos:** qual função cada polo exerce em cada uma das três operações (investigar, metabolizar, preservar).
+
+O crosswalk futuro deve permitir que um modo recursivo convoque um ou mais aspectos, conforme o contexto, sem transformar os dois inventários em uma única enumeração nem presumir correspondência 1:1. Os seis aspectos ainda não estão registrados como modos executáveis no contrato atual.
+
+### 11.5. Portões e estados — nomes recuperados, critérios e distribuição em reconciliação
+
+O manifesto `data/manifestations.v6.json` já registra os três portões:
+
+1. `GATE-1 — Minério de verdade`;
+2. `GATE-2 — Evolução sem abuso`;
+3. `GATE-3 — Completude`.
+
+Os nomes e a ordem estão recuperados no manifesto. A recuperação dos nomes não significa que todos os critérios de aprovação, rejeição, reabertura e aplicação semântica estejam completos ou executados.
+
+Há também uma divergência de distribuição dos oito estados:
+
+- A versão v6 classifica seis estados no eixo `EVIDENCE_EPISTEMIC`, um em `OPERATIONAL` e um em `DECISIONAL`.
+- A nova diretriz propõe quatro estados epistemológicos, dois operacionais e dois decisionais.
+- O contrato v6 declara quatro eixos: `EVIDENCE_EPISTEMIC`, `OPERATIONAL`, `DECISIONAL` e `CONSENT`.
+
+**Decisão:** preservar o manifesto v6 e a nova classificação como versões relacionadas em reconciliação. Comparar os oito estados individualmente — definição, eixo, transições, consequências e consentimento — antes de atualizar o registro canônico. Não alterar contagens ou atribuições por inferência. O consentimento permanece eixo independente, não um nono estado misturado aos oito.
+
 ## 12. Recuperação das linhas históricas
 
 As seguintes linhas permanecem como trabalho relacionado, sem declarar conclusão:

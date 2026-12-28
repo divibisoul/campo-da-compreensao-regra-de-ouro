@@ -139,7 +139,7 @@
     },
     {
       "path": "docs/CCRO-P3-GATES-AND-30-MODES-2026-12-28.md",
-      "git_blob_sha1": "cea616804c0b68238fad832964bd9a9fc867d6c9",
+      "git_blob_sha1": "ced624eb0ed3a9f2201cf4ee7a10ef3153d03e3d",
       "role": "P3 source recovery, gate-order contract, and 1-30-1 implementation rationale."
     }
   ],

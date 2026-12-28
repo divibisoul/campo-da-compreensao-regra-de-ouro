@@ -350,6 +350,44 @@ N07 atingiu o limite de 100 PRs por página; os números totais desse repositór
 
 Cada PR antiga deve receber um estado de recuperação, um owner, uma dependência, um próximo passo e uma evidência de decisão. Preservar refs e SHAs antes de qualquer encerramento. Não fechar, rebasear, retargetear ou fazer merge automaticamente.
 
+### 12.5. Manifesto P1 — fontes canônicas ainda não recuperadas
+
+A comparação entre `MAR_Organismo_Integrador_v1_1.md`, as extrações das matrizes v1/v2, o backup mestre, `manifestations.v6.json`, a PR #33 e a PR #40/#41 produz o seguinte inventário:
+
+| Objeto | O que está recuperado | Lacuna / decisão |
+|---|---|---|
+| CORE-01..CORE-13 | 13 slots-raiz estáveis | Nomes, fronteiras, definições e fontes canônicas não localizados. Manter RESERVED. |
+| T01..T14 | Identificadores mencionados historicamente | Nomes e critérios canônicos não recuperados. CTC-01..14 são lentes provisórias, não substitutas. |
+| CTC-01..14 | 14 lentes provisórias documentadas | Preservar como ferramenta de trabalho candidata, sem canonizar como T01..T14. |
+| Matriz histórica 32×14 | P01..P32 e algumas relações/contagens em artefatos derivados | Planilha/matriz original não localizada; totais históricos 448 cruzamentos, 496 relações entre plantas e 91 entre lentes não revalidados. |
+| P01..P32 | 32 objetos heterogêneos tipados conceitualmente | Não equivalem às 13 raízes; vínculo P→CORE permanece UNRESOLVED. |
+| 6 classes históricas | Menção a seis classes em registros e no plano recebido | Definições e fonte canônica não recuperadas; possível colisão com outro inventário de seis classes, inclusive nutrição. Preservar namespaces e não fundir por cardinalidade. |
+| 9 fases SDTAN | Gate de pré-auditoria exige fonte confiável para `NINE_SDTAN_PHASES` | Formulações canônicas e evidência confiável ausentes; preflight da PR #10 registra bloqueio. |
+| 3 portões | GATE-1 Minério de verdade; GATE-2 Evolução sem abuso; GATE-3 Completude | Nomes/ordem recuperados; critérios canônicos confiáveis ainda bloqueiam preflight global. |
+| 8 estados | Oito slots e definições registrados em `manifestations.v6.json` | Distribuição por eixos diverge da nova diretriz; reconciliar sem sobrescrever. |
+| 19 órgãos | 19 IDs/nomes, auditoria funcional e uma revisão conceitual em branch paralela | Cinco camadas e relações divergem entre PR #33 e PR #40/#41; zero ciclos individuais de todos os 19 demonstrados no manifesto-base. |
+| 27 posições | Fonte estrutural identificada e SHA conferido por teste na PR #10 | Recuperação estrutural não comprova aplicação integral nem substitui a matriz histórica 32×14. |
+| 77 itens | Quantidade citada no histórico | Lista literal completa não recuperada. |
+| Questionário de Fundação — 46 perguntas / 9 blocos | Existência e estrutura citadas nos registros | Texto integral literal não localizado na Biblioteca consultada. |
+| Prompt-Mestre — 16 seções | Estrutura resumida em registros | Original integral não recuperado nesta busca. |
+| Versão 1.0 / fusão 2.0 | Referências históricas e resumos | Artefatos integrais e proveniência exata não localizados nesta recuperação. |
+
+**Resultado P1:** há uma base documental suficiente para preservar identidades, preparar schemas e ordenar a recuperação, mas não para preencher os slots canônicos ausentes. A busca nesta rodada não localizou os documentos originais do questionário de 46 perguntas, do Prompt-Mestre de 16 seções ou da matriz histórica integral. Essa ausência descreve o escopo pesquisado, não prova que os artefatos nunca existiram.
+
+### 12.6. Critério de saída da reconciliação canônica
+
+Um slot só deixa RESERVED/UNRESOLVED quando forem registrados:
+1. fonte primária identificável e trecho literal;
+2. versão, data, autoria/contexto e hash quando disponível;
+3. definição, fronteira e relações, preservando variantes;
+4. comparação com os registros existentes e conflitos explícitos;
+5. estado epistêmico e operacional separados;
+6. revisão por critérios próprios do domínio;
+7. autorização para transposição ao manifesto;
+8. teste de schema e read-back após persistência.
+
+Uma fonte secundária pode orientar a busca, mas não substituir silenciosamente a formulação original quando o pedido é recuperar a genealogia canônica.
+
 ## 13. Critérios de aceitação deste protocolo
 
 A formalização documental só será considerada integrada ao repositório quando:

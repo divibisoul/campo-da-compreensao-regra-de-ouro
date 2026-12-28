@@ -440,6 +440,35 @@
       "items": {
         "type": "string"
       }
+    },
+    "dual_triad_fabric_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_id",
+        "schema_path",
+        "data_path",
+        "status"
+      ],
+      "properties": {
+        "record_id": {
+          "const": "SOUL-DUAL-TRIAD-FABRIC-001"
+        },
+        "schema_path": {
+          "const": "schemas/soul-dual-triad-fabric.v1.schema.json"
+        },
+        "data_path": {
+          "const": "data/soul-dual-triad-fabric.v1.json"
+        },
+        "status": {
+          "enum": [
+            "PROJETADO",
+            "PARTIALLY_MAPPED",
+            "IMPLEMENTED",
+            "VERIFIED"
+          ]
+        }
+      }
     }
   },
   "additionalProperties": false

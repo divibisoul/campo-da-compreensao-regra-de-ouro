@@ -1289,5 +1289,11 @@
     "N03 PR #51 is documentation-only and N06 PR #49 has no matching PR/push workflow run for the inspected head.",
     "No live distributed N01/N07/SARA/CCRO E2E fruit is proven.",
     "The 13 unresolved foundation root slots and other canonical CCRO blockers remain open."
-  ]
+  ],
+  "dual_triad_fabric_ref": {
+    "record_id": "SOUL-DUAL-TRIAD-FABRIC-001",
+    "schema_path": "schemas/soul-dual-triad-fabric.v1.schema.json",
+    "data_path": "data/soul-dual-triad-fabric.v1.json",
+    "status": "PROJETADO"
+  }
 }

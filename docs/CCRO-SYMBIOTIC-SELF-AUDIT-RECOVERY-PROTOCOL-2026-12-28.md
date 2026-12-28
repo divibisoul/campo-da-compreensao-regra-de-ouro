@@ -310,7 +310,7 @@ Os números 364, 493, 497 e 150 pertencem a manifestos, versões e escopos difer
 
 CI verde (18, 37 ou 45 testes, conforme a linha) comprova somente os testes executados naquele commit. Não altera o número de ciclos semânticos concluídos.
 
-As 12 revisões da PR #2 e o alvo RG-150 da PR #10 pertencem a branches/linhas distintas. Não somar seus totais nem presumir que os conjuntos sejam disjuntos: reconciliar IDs de alvo, versões do manifesto e traces antes de calcular progresso agregado. A tentativa 005 da PR #10 é a evidência mais recente localizada nessa linha; não foi encontrado relatório posterior nas fontes consultadas.
+A sobreposição RG-150 já está confirmada: a PR #2 contém uma revisão semântica/documental de RG-150 no lote de 12 alvos; a PR #10 contém uma aplicação individual posterior de RG-150 com trace integral persistido. São camadas de trabalho relacionadas, não dois alvos distintos nem evidência duplicada a somar. A revisão da PR #2 preserva a análise CC/RO e seus limites; a tentativa 005 da PR #10 demonstra a aplicação do ciclo no alvo com registro de execução. Os outros 11 IDs do lote #2 ainda precisam ser reconciliados contra os registros do lote #10. A tentativa 005 é a evidência mais recente localizada nessa linha; não foi encontrado relatório posterior nas fontes consultadas.
 
 ### 12.3. Cardinalidade da federação e fronteira JEV
 

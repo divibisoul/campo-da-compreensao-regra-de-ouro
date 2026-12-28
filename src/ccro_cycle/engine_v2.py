@@ -417,6 +417,7 @@ def validate_cycle_artifacts(cycle_input: dict[str, Any], config: dict[str, Any]
                 item.get("name") != expected_contract["name"]
                 or item.get("question") != expected_contract["question"]
                 or tuple(item.get("user_defined_criteria",[])) != expected_contract["user_defined_criteria"]
+                or item.get("sequence_index") != index + 1
             ):
                 findings.append({
                     "code":"GATE_CRITERIA_CONTENT_INVALID",

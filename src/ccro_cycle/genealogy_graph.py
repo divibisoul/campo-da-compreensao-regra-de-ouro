@@ -496,14 +496,14 @@ def validate_discipline_fplr_inventory(graph: Any) -> dict[str, Any]:
     gap = node_by_id.get(gap_id) if _text(gap_id) else None
     if not isinstance(gap, Mapping) or gap.get("kind") != "GAP" or gap.get("status") != "BLOCKED_SOURCE":
         findings.append(_finding("DISCIPLINE_PRIMARY_SOURCE_GAP_REQUIRED", "discipline_fplr_inventory.primary_source_gap_node_id", "Primary-source and F/P/L/R crosswalk gaps must remain explicit."))
-    if metadata.get("primary_source_per_record_recovered") != 0:
-        findings.append(_finding("DISCIPLINE_PRIMARY_SOURCE_OVERCLAIM", "discipline_fplr_inventory.primary_source_per_record_recovered", "The candidate register contains no primary source per record yet."))
+    if metadata.get("primary_source_per_record_recovered") != 1:
+        findings.append(_finding("DISCIPLINE_PRIMARY_SOURCE_COUNT_INVALID", "discipline_fplr_inventory.primary_source_per_record_recovered", "Exactly one DF-F/P/L/R record currently has partial validated source support."))
     return {"valid": not any(item["severity"] == "ERROR" for item in findings), "findings": findings, "skipped": False}
 
 
 
 def validate_discipline_primary_sources(graph: Any) -> dict[str, Any]:
-    """Validate retrieved sources while preventing premature F/P/L/R crosswalk."""
+    """Validate retrieved sources, candidate crosswalks and partial evidence-backed support."""
     metadata = graph.get("discipline_primary_sources") if isinstance(graph, Mapping) else None
     if metadata is None:
         return {"valid": True, "findings": [], "skipped": True}
@@ -535,8 +535,8 @@ def validate_discipline_primary_sources(graph: Any) -> dict[str, Any]:
                 findings.append(_finding("DISCIPLINE_SOURCE_NODE_INVALID", "nodes." + str(source_id), "Source record must resolve with kind DISCIPLINE_SOURCE."))
                 continue
             record = source.get("source_record", {})
-            if source.get("status") != "RECEIVED" or source.get("crosswalk_state") not in {"UNMAPPED_SOURCE_REVIEW_PENDING", "CANDIDATE_CROSSWALK_REVIEW_PENDING"}:
-                findings.append(_finding("DISCIPLINE_SOURCE_PREMATURE_PROMOTION", "nodes." + str(source_id), "Retrieved sources remain received; candidate crosswalks are not validated."))
+            if source.get("status") != "RECEIVED":
+                findings.append(_finding("DISCIPLINE_SOURCE_PREMATURE_PROMOTION", "nodes." + str(source_id), "Retrieved source identity remains RECEIVED; source support does not canonize the source."))
             if not _text(record.get("url")) or not _text(record.get("epistemic_type")) or not _text(record.get("source_type")):
                 findings.append(_finding("DISCIPLINE_SOURCE_METADATA_INCOMPLETE", "nodes." + str(source_id), "Each source needs URL, source type and epistemic type."))
             if (registry_id, source_id, "HAS_PRIMARY_SOURCE") not in edge_set:
@@ -547,18 +547,34 @@ def validate_discipline_primary_sources(graph: Any) -> dict[str, Any]:
                 and _text(edge.get("target_id"))
                 and edge.get("target_id", "").startswith(("DF-F","DF-P","DF-L","DF-R"))
             ] if isinstance(edges, list) else []
-            candidate_edges = [edge for edge in source_edges if edge.get("relation") == "POTENTIAL_CROSSWALK_TO"]
-            if any(edge.get("relation") in {"SUPPORTS", "DERIVES_FROM"} for edge in source_edges):
-                findings.append(_finding("DISCIPLINE_SOURCE_CROSSWALK_PREMATURE", "edges", "No validated SUPPORTS/DERIVES_FROM edge is allowed before source review."))
-            expected_crosswalk_ids = record.get("candidate_crosswalk_ids", [])
-            if candidate_edges:
-                if source.get("crosswalk_state") != "CANDIDATE_CROSSWALK_REVIEW_PENDING" or not isinstance(expected_crosswalk_ids, list) or set(expected_crosswalk_ids) != {edge.get("id") for edge in candidate_edges}:
-                    findings.append(_finding("DISCIPLINE_SOURCE_CANDIDATE_CROSSWALK_STATE_INVALID", "nodes." + str(source_id), "Source candidate crosswalk IDs and state must match the graph edges."))
-                for edge in candidate_edges:
-                    if edge.get("status") != "PROPOSED" or edge.get("crosswalk_state") != "CANDIDATE_UNVALIDATED" or not all(_text(edge.get(key)) for key in ("rationale", "non_equivalence", "assumptions", "scope_limit")):
-                        findings.append(_finding("DISCIPLINE_SOURCE_CANDIDATE_CROSSWALK_INCOMPLETE", "edges." + str(edge.get("id")), "Candidate crosswalk requires rationale, non-equivalence, assumptions and scope limit."))
-            elif source.get("crosswalk_state") != "UNMAPPED_SOURCE_REVIEW_PENDING" or expected_crosswalk_ids:
-                findings.append(_finding("DISCIPLINE_SOURCE_UNMAPPED_STATE_INVALID", "nodes." + str(source_id), "Sources without candidate edges must remain explicitly unmapped."))
+            candidate_edges = [edge for edge in source_edges if edge.get("relation") == "POTENTIAL_CROSSWALK_TO" and edge.get("crosswalk_state") == "CANDIDATE_UNVALIDATED"]
+            validated_edges = [edge for edge in source_edges if edge.get("relation") == "SUPPORTS" and edge.get("crosswalk_state") == "VALIDATED_PARTIAL_SUPPORT"]
+            if any(edge.get("relation") == "DERIVES_FROM" for edge in source_edges):
+                findings.append(_finding("DISCIPLINE_SOURCE_GENEALOGY_PREMATURE", "edges", "A source-to-candidate crosswalk is not an F→P→L→R derivation."))
+            candidate_ids = record.get("candidate_crosswalk_ids", [])
+            validated_ids = record.get("validated_crosswalk_ids", [])
+            if not isinstance(candidate_ids, list) or any(not _text(x) for x in candidate_ids) or set(candidate_ids) != {edge.get("id") for edge in candidate_edges}:
+                findings.append(_finding("DISCIPLINE_SOURCE_CANDIDATE_CROSSWALK_STATE_INVALID", "nodes." + str(source_id), "Candidate crosswalk IDs must match candidate graph edges."))
+            if not isinstance(validated_ids, list) or any(not _text(x) for x in validated_ids) or set(validated_ids) != {edge.get("id") for edge in validated_edges}:
+                findings.append(_finding("DISCIPLINE_SOURCE_VALIDATED_CROSSWALK_STATE_INVALID", "nodes." + str(source_id), "Validated crosswalk IDs must match evidence-backed graph edges."))
+            expected_state = (
+                "PARTIAL_CROSSWALK_VALIDATION" if candidate_edges and validated_edges
+                else "CANDIDATE_CROSSWALK_REVIEW_PENDING" if candidate_edges
+                else "VALIDATED_CROSSWALK_SUPPORT" if validated_edges
+                else "UNMAPPED_SOURCE_REVIEW_PENDING"
+            )
+            if source.get("crosswalk_state") != expected_state or record.get("crosswalk_state") != expected_state:
+                findings.append(_finding("DISCIPLINE_SOURCE_CROSSWALK_STATE_INVALID", "nodes." + str(source_id), "Source crosswalk state must reflect candidate, validated and unmapped relations separately."))
+            for edge in candidate_edges:
+                if edge.get("status") != "PROPOSED" or not all(_text(edge.get(key)) for key in ("rationale", "non_equivalence", "assumptions", "scope_limit")):
+                    findings.append(_finding("DISCIPLINE_SOURCE_CANDIDATE_CROSSWALK_INCOMPLETE", "edges." + str(edge.get("id")), "Candidate crosswalk requires rationale, non-equivalence, assumptions and scope limit."))
+            for edge in validated_edges:
+                validation = edge.get("validation", {})
+                evidence = edge.get("evidence_refs", [])
+                if edge.get("status") != "VALIDATED" or not isinstance(evidence, list) or not evidence or any(not _text(x) for x in evidence):
+                    findings.append(_finding("DISCIPLINE_SOURCE_VALIDATED_CROSSWALK_EVIDENCE_MISSING", "edges." + str(edge.get("id")), "Validated support requires VALIDATED status and evidence references."))
+                if not isinstance(validation, Mapping) or not all(_text(validation.get(key)) for key in ("reviewed_on", "review_method", "decision", "scope", "limitations")) or validation.get("decision") != "VALIDATED_PARTIAL_SUPPORT":
+                    findings.append(_finding("DISCIPLINE_SOURCE_VALIDATION_RECORD_INCOMPLETE", "edges." + str(edge.get("id")), "Validated support requires a dated review method, decision, scope and limitations."))
     actual_candidate_crosswalk_count = sum(
         1 for edge in edges if isinstance(edge, Mapping)
         and edge.get("relation") == "POTENTIAL_CROSSWALK_TO"
@@ -566,16 +582,24 @@ def validate_discipline_primary_sources(graph: Any) -> dict[str, Any]:
         and _text(edge.get("source_id")) and edge.get("source_id", "").startswith("DISCIPLINE-SRC-")
         and _text(edge.get("target_id")) and edge.get("target_id", "").startswith(("DF-F","DF-P","DF-L","DF-R"))
     ) if isinstance(edges, list) else 0
+    actual_validated_edges = [
+        edge for edge in edges if isinstance(edge, Mapping)
+        and edge.get("relation") == "SUPPORTS"
+        and edge.get("crosswalk_state") == "VALIDATED_PARTIAL_SUPPORT"
+        and _text(edge.get("source_id")) and edge.get("source_id", "").startswith("DISCIPLINE-SRC-")
+        and _text(edge.get("target_id")) and edge.get("target_id", "").startswith(("DF-F","DF-P","DF-L","DF-R"))
+    ] if isinstance(edges, list) else []
+    validated_target_ids = {edge.get("target_id") for edge in actual_validated_edges if _text(edge.get("target_id"))}
     if metadata.get("candidate_crosswalk_count") != actual_candidate_crosswalk_count:
         findings.append(_finding("DISCIPLINE_SOURCE_CANDIDATE_CROSSWALK_COUNT_INVALID", "discipline_primary_sources.candidate_crosswalk_count", "Candidate crosswalk metadata must match graph edges."))
-    if metadata.get("semantic_crosswalks_validated") != 0:
-        findings.append(_finding("DISCIPLINE_SOURCE_VALIDATION_OVERCLAIM", "discipline_primary_sources.semantic_crosswalks_validated", "No candidate crosswalk has been semantically validated yet."))
-    if metadata.get("primary_source_per_df_fplr_record_mapped") != 0:
-        findings.append(_finding("DISCIPLINE_SOURCE_CROSSWALK_OVERCLAIM", "discipline_primary_sources.primary_source_per_df_fplr_record_mapped", "No individual DF-F/P/L/R record has a validated source mapping yet."))
+    if metadata.get("semantic_crosswalks_validated") != len(actual_validated_edges):
+        findings.append(_finding("DISCIPLINE_SOURCE_VALIDATION_COUNT_INVALID", "discipline_primary_sources.semantic_crosswalks_validated", "Validated support count must match evidence-backed edges."))
+    if metadata.get("primary_source_per_df_fplr_record_mapped") != len(validated_target_ids):
+        findings.append(_finding("DISCIPLINE_SOURCE_CROSSWALK_OVERCLAIM", "discipline_primary_sources.primary_source_per_df_fplr_record_mapped", "Validated record count must match unique supported DF-F/P/L/R targets."))
     gap_id = metadata.get("crosswalk_gap_node_id")
     gap = node_by_id.get(gap_id) if _text(gap_id) else None
     if not isinstance(gap, Mapping) or gap.get("kind") != "GAP" or gap.get("status") != "BLOCKED_SOURCE":
-        findings.append(_finding("DISCIPLINE_SOURCE_CROSSWALK_GAP_REQUIRED", "discipline_primary_sources.crosswalk_gap_node_id", "The unmapped source-to-record crosswalk must remain a blocked gap."))
+        findings.append(_finding("DISCIPLINE_SOURCE_CROSSWALK_GAP_REQUIRED", "discipline_primary_sources.crosswalk_gap_node_id", "The incomplete source-to-record crosswalk must remain a blocked gap."))
     return {"valid": not any(item["severity"] == "ERROR" for item in findings), "findings": findings, "skipped": False}
 
 

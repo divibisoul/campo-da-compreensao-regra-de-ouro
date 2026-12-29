@@ -129,6 +129,40 @@ class GenealogyGraphTests(unittest.TestCase):
 
 
 
+    def test_cc_ro_relational_field_is_one_system_with_distinct_functions(self):
+        ids = [
+            "CCRO-FIELD-COMPREHENSION",
+            "CCRO-FIELD-GOLDEN-RULE",
+            "CCRO-FIELD-RELATIONAL",
+        ]
+        nodes = {item["id"]: item for item in self.graph["nodes"]}
+        for node_id in ids:
+            self.assertIn(node_id, nodes)
+            self.assertEqual(nodes[node_id]["kind"], "PERSPECTIVE")
+            self.assertEqual(nodes[node_id]["status"], "RECEIVED")
+        relations = {
+            (edge["source_id"], edge["target_id"], edge["relation"])
+            for edge in self.graph["edges"]
+        }
+        for a in ids:
+            for b in ids:
+                if a != b:
+                    self.assertIn((a, b, "COMPLEMENTS"), relations)
+        self.assertIn(
+            ("GAP-RELATIONAL-MEASURE-UNDEFINED", "CCRO-FIELD-RELATIONAL", "DEPENDS_ON"),
+            relations,
+        )
+
+    def test_symbolic_design_and_engineering_proof_are_not_collapsed(self):
+        symbol = "PERSPECTIVE-SYMBOL-TO-ENGINEERING"
+        gate = "MECHANISM-CODE-TEST-EVIDENCE-GATE"
+        relations = {
+            (edge["source_id"], edge["target_id"], edge["relation"])
+            for edge in self.graph["edges"]
+        }
+        self.assertIn((gate, symbol, "DEPENDS_ON"), relations)
+        self.assertIn((symbol, gate, "COMPLEMENTS"), relations)
+
     def test_six_divine_identities_remain_distinct_and_reciprocal(self):
         ids = [
             "DIVINE-BRAHMA-IDENTITY", "DIVINE-SARASWATI-IDENTITY",

@@ -146,5 +146,6 @@ class GenealogyGraphTests(unittest.TestCase):
         result = trace_foundations(self.graph, [])
         self.assertFalse(result["complete"])
         self.assertEqual(result["foundation_ids"], [])
-\nif __name__ == "__main__":
+
+if __name__ == "__main__":
     unittest.main()

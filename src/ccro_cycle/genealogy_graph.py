@@ -39,6 +39,143 @@ def _finding(code: str, path: str, detail: str, severity: str = "ERROR") -> dict
     return {"code": code, "path": path, "detail": detail, "severity": severity}
 
 
+
+def validate_ccro_operation_topology(graph: Any) -> dict[str, Any]:
+    """Validate the declared CC–RO dual and triune operation topology.
+
+    This validates only the represented genealogy contract, not runtime behavior.
+    """
+    metadata = graph.get("operation_topology") if isinstance(graph, Mapping) else None
+    if metadata is None:
+        return {"valid": True, "findings": [], "skipped": True}
+    findings: list[dict[str, str]] = []
+    if not isinstance(metadata, Mapping):
+        return {"valid": False, "findings": [_finding(
+            "OPERATION_TOPOLOGY_METADATA_INVALID", "operation_topology",
+            "operation_topology must be an object."
+        )], "skipped": False}
+
+    required_fields = (
+        "operation_scope", "duality", "triune", "audit_node_id",
+        "restructure_node_id", "dual_node_id", "execution_node_id",
+        "triune_node_id", "cc_field_node_id", "ro_field_node_id",
+        "relational_field_node_id", "skill_node_id", "execution_role",
+    )
+    for field in required_fields:
+        if not _text(metadata.get(field)):
+            findings.append(_finding(
+                "OPERATION_TOPOLOGY_FIELD_REQUIRED",
+                "operation_topology." + field,
+                field + " must be non-empty text."
+            ))
+
+    expected_values = {
+        "operation_scope": "INTERNAL_TO_CCRO",
+        "duality": "AUDIT_AND_RESTRUCTURE",
+        "triune": "DUAL_PLUS_EXECUTION",
+        "execution_role": "THIRD_FUNCTIONAL_DIMENSION_NOT_THIRD_ONTOLOGICAL_POLE",
+    }
+    for field, expected in expected_values.items():
+        if metadata.get(field) != expected:
+            findings.append(_finding(
+                "OPERATION_TOPOLOGY_VALUE_INVALID",
+                "operation_topology." + field,
+                field + " must equal " + expected + "."
+            ))
+
+    raw_nodes = graph.get("nodes", [])
+    node_by_id = {
+        item.get("id"): item for item in raw_nodes
+        if isinstance(item, Mapping) and _text(item.get("id"))
+    } if isinstance(raw_nodes, list) else {}
+    node_fields = (
+        "audit_node_id", "restructure_node_id", "dual_node_id",
+        "execution_node_id", "triune_node_id", "cc_field_node_id",
+        "ro_field_node_id", "relational_field_node_id", "skill_node_id",
+    )
+    for field in node_fields:
+        node_id = metadata.get(field)
+        if _text(node_id) and node_id not in node_by_id:
+            findings.append(_finding(
+                "OPERATION_TOPOLOGY_NODE_REQUIRED",
+                "operation_topology." + field,
+                "Required node does not resolve: " + node_id + "."
+            ))
+
+    for field in (
+        "audit_node_id", "restructure_node_id", "dual_node_id",
+        "execution_node_id", "triune_node_id",
+    ):
+        node_id = metadata.get(field)
+        node = node_by_id.get(node_id) if _text(node_id) else None
+        if isinstance(node, Mapping) and node.get("kind") != "MECHANISM":
+            findings.append(_finding(
+                "OPERATION_TOPOLOGY_NODE_KIND_INVALID",
+                "nodes." + str(node_id) + ".kind",
+                "Operational function nodes must use kind MECHANISM."
+            ))
+
+    audit_id = metadata.get("audit_node_id")
+    restructure_id = metadata.get("restructure_node_id")
+    dual_id = metadata.get("dual_node_id")
+    execution_id = metadata.get("execution_node_id")
+    triune_id = metadata.get("triune_node_id")
+    relational_id = metadata.get("relational_field_node_id")
+    if audit_id == restructure_id or dual_id in {audit_id, restructure_id}:
+        findings.append(_finding(
+            "OPERATION_TOPOLOGY_DUAL_IDENTITIES_COLLAPSED",
+            "operation_topology",
+            "Audit, restructuring and their dual operation require distinct functional identities."
+        ))
+    if execution_id in {audit_id, restructure_id, dual_id, relational_id}:
+        findings.append(_finding(
+            "OPERATION_EXECUTION_IDENTITY_COLLISION",
+            "operation_topology.execution_node_id",
+            "Execution must be distinct from both dual functions, the dual node and Campo Relacional."
+        ))
+    if triune_id in {dual_id, execution_id}:
+        findings.append(_finding(
+            "OPERATION_TOPOLOGY_TRIUNE_IDENTITY_COLLISION",
+            "operation_topology.triune_node_id",
+            "The triune operation requires its own identity."
+        ))
+
+    raw_edges = graph.get("edges", [])
+    edge_set = {
+        (edge.get("source_id"), edge.get("target_id"), edge.get("relation"))
+        for edge in raw_edges if isinstance(edge, Mapping)
+    } if isinstance(raw_edges, list) else set()
+    required_edges = [
+        (audit_id, restructure_id, "COMPLEMENTS"),
+        (restructure_id, audit_id, "COMPLEMENTS"),
+        (dual_id, audit_id, "DEPENDS_ON"),
+        (dual_id, restructure_id, "DEPENDS_ON"),
+        (dual_id, metadata.get("cc_field_node_id"), "APPLIES_TO"),
+        (dual_id, metadata.get("ro_field_node_id"), "APPLIES_TO"),
+        (triune_id, dual_id, "DEPENDS_ON"),
+        (triune_id, execution_id, "DEPENDS_ON"),
+        (metadata.get("skill_node_id"), triune_id, "DEPENDS_ON"),
+    ]
+    for source_id, target_id, relation in required_edges:
+        if (source_id, target_id, relation) not in edge_set:
+            findings.append(_finding(
+                "OPERATION_TOPOLOGY_EDGE_REQUIRED",
+                "edges",
+                "Missing relation: " + str(source_id) + " -> " + str(target_id) + " [" + relation + "]."
+            ))
+
+    if "operation_topology" in graph:
+        findings.extend(validate_ccro_operation_topology(graph)["findings"])
+
+    errors = [item for item in findings if item["severity"] == "ERROR"]
+    return {
+        "valid": not errors,
+        "findings": findings,
+        "skipped": False,
+        "required_edge_count": len(required_edges),
+    }
+
+
 def validate_genealogy_graph(graph: Any) -> dict[str, Any]:
     """Validate graph identities, provenance, edges and rule-to-foundation traceability."""
     findings: list[dict[str, str]] = []

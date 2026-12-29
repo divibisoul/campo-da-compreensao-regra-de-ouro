@@ -24,7 +24,9 @@
     "data/manifestations.v6.json",
     "data/ccro-rule-family-inventory.v1.json",
     "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
-    "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+    "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md",
+    "data/ccro-discipline-primary-sources.v1.json",
+    "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
   ],
   "nodes": [
     {
@@ -7832,11 +7834,550 @@
     {
       "id": "GAP-DISCIPLINE-PRIMARY-SOURCES-CROSSWALK",
       "kind": "GAP",
-      "label": "Fontes primárias e crosswalk por disciplina para DF-F/P/L/R não recuperados.",
+      "label": "Fontes recuperadas, mas crosswalk primário por registro DF-F/P/L/R ainda não reconciliado.",
       "status": "BLOCKED_SOURCE",
-      "missing_reason": "O registro é explicitamente candidato, baseado em conhecimento disciplinar geral; cada item exige fonte primária, hipóteses, escopo, evidência e crosswalk semântico. Não promover os 51 registros nem criar relações genealógicas sem essa investigação.",
+      "missing_reason": "Foram recuperadas 13 fontes normativas, formais e científicas e registradas em DISCIPLINE-PRIMARY-SOURCE-REGISTER-001. Ainda não existe mapeamento validado de fonte primária para cada DF-F/P/L/R; cada vínculo exige extração de hipóteses, escopo, limites, evidência e revisão semântica. Não promover os 51 candidatos.",
       "provenance_refs": [
         "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "kind": "DISCIPLINE_SOURCE_REGISTRY",
+      "label": "Registro de 13 fontes normativas, formais e científicas para revisão interdisciplinar; crosswalk F/P/L/R ainda não validado.",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCES_RETRIEVED_SEMANTIC_REVIEW_PENDING",
+      "source_record": {
+        "source_count": 13,
+        "primary_source_per_df_fplr_record_mapped": 0,
+        "semantic_crosswalks_validated": 0
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-01",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-01 — Guide to the Software Engineering Body of Knowledge (SWEBOK Guide), Version 4.0a",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-01",
+        "title": "Guide to the Software Engineering Body of Knowledge (SWEBOK Guide), Version 4.0a",
+        "authors": "Hironori Washizaki (editor); IEEE Computer Society",
+        "year": 2025,
+        "publication_date": "September 2025",
+        "source_type": "CONSENSUS_BASED_BODY_OF_KNOWLEDGE",
+        "epistemic_type": "CURATED_DISCIPLINE_KNOWLEDGE",
+        "domain": [
+          "software engineering",
+          "software architecture",
+          "software operations",
+          "software security"
+        ],
+        "url": "https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf",
+        "doi": null,
+        "summary": "Official IEEE Computer Society guide describing 18 software-engineering knowledge areas and associated processes, practices, inputs, outputs, tools and techniques.",
+        "supports": [
+          "domain boundaries and accepted knowledge map",
+          "requirements and traceability",
+          "software architecture",
+          "software engineering operations",
+          "software security"
+        ],
+        "limitations": [
+          "Not a theorem or universal law.",
+          "A consensus guide, not proof that every listed practice is suitable in every system.",
+          "Must be combined with primary sources and project-specific evidence."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-02",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-02 — PROV-DM: The PROV Data Model",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-02",
+        "title": "PROV-DM: The PROV Data Model",
+        "authors": "W3C Provenance Working Group",
+        "year": 2013,
+        "publication_date": "2013-04-30",
+        "source_type": "W3C_RECOMMENDATION",
+        "epistemic_type": "CONCEPTUAL_DATA_MODEL",
+        "domain": [
+          "data engineering",
+          "data provenance",
+          "knowledge representation"
+        ],
+        "url": "https://www.w3.org/TR/prov-dm/",
+        "doi": null,
+        "summary": "Domain-agnostic conceptual model for provenance; distinguishes entities, activities, agents, derivations, bundles, identity links and collections.",
+        "supports": [
+          "source and derivation lineage",
+          "responsibility and agents",
+          "provenance of provenance",
+          "validity constraints as a companion specification"
+        ],
+        "limitations": [
+          "Models provenance statements; does not prove the truth of the represented claims.",
+          "Valid instances require the companion PROV constraints.",
+          "Not a metaphysical theory of causality."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-03",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-03 — PROV-O: The PROV Ontology",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-03",
+        "title": "PROV-O: The PROV Ontology",
+        "authors": "Timothy Lebo, Satya Sahoo and Deborah McGuinness (editors); W3C",
+        "year": 2013,
+        "publication_date": "2013-04-30",
+        "source_type": "W3C_RECOMMENDATION",
+        "epistemic_type": "OWL2_ONTOLOGY",
+        "domain": [
+          "data provenance",
+          "semantic web",
+          "knowledge representation"
+        ],
+        "url": "https://www.w3.org/TR/prov-o/",
+        "doi": null,
+        "summary": "OWL2 ontology expressing the PROV data model through interoperable classes, properties and restrictions, with extension points for domain-specific provenance.",
+        "supports": [
+          "typed provenance entities and activities",
+          "interoperability across heterogeneous systems",
+          "domain-specific provenance extensions"
+        ],
+        "limitations": [
+          "Ontology conformance does not demonstrate runtime persistence or correct source attribution.",
+          "The model must be instantiated and validated by the implementing system."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-04",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-04 — Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-04",
+        "title": "Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
+        "authors": "Seth Gilbert and Nancy Lynch",
+        "year": 2002,
+        "publication_date": "2002-06",
+        "source_type": "PEER_REVIEWED_FORMAL_PROOF",
+        "epistemic_type": "IMPOSSIBILITY_RESULT_UNDER_STATED_MODEL",
+        "domain": [
+          "distributed systems",
+          "consistency",
+          "availability"
+        ],
+        "url": "https://doi.org/10.1145/564585.564601",
+        "doi": "10.1145/564585.564601",
+        "summary": "Formalizes and proves the CAP impossibility in an asynchronous network model: under partition conditions, atomic consistency and availability cannot both be guaranteed.",
+        "supports": [
+          "model-specific limits of distributed service guarantees",
+          "explicit assumptions about asynchrony and partitions"
+        ],
+        "limitations": [
+          "Not the slogan 'choose any two' without qualification.",
+          "The result depends on the formal model and definitions of consistency, availability and partition tolerance.",
+          "Not a universal law of all software or all network conditions."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-05",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-05 — On Computable Numbers, with an Application to the Entscheidungsproblem",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-05",
+        "title": "On Computable Numbers, with an Application to the Entscheidungsproblem",
+        "authors": "Alan M. Turing",
+        "year": 1936,
+        "publication_date": "1936 received/read; published 1936–1937",
+        "source_type": "FOUNDATIONAL_THEORETICAL_PAPER",
+        "epistemic_type": "FORMAL_COMPUTABILITY_RESULT",
+        "domain": [
+          "mathematical logic",
+          "computability",
+          "theoretical computer science"
+        ],
+        "url": "https://cs.stanford.edu/people/trevisan/cs172-07/turing36.pdf",
+        "doi": null,
+        "summary": "Defines computing machines and computable numbers, develops the universal machine and diagonal argument, and establishes a limit result for the Entscheidungsproblem.",
+        "supports": [
+          "formal models of computation",
+          "computability limits",
+          "distinguishing computable from merely definable"
+        ],
+        "limitations": [
+          "A formal result about effective computation under a model, not a theory of all intelligence or consciousness.",
+          "The Church–Turing thesis is a thesis about effective calculability, not a theorem derived solely from the machine definition."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-06",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-06 — The Complexity of Theorem-Proving Procedures",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-06",
+        "title": "The Complexity of Theorem-Proving Procedures",
+        "authors": "Stephen A. Cook",
+        "year": 1971,
+        "publication_date": "1971-05",
+        "source_type": "FOUNDATIONAL_COMPLEXITY_PAPER",
+        "epistemic_type": "POLYNOMIAL_REDUCTION_AND_NP_COMPLETENESS_RESULT",
+        "domain": [
+          "computational complexity",
+          "algorithms",
+          "mathematical logic"
+        ],
+        "url": "https://doi.org/10.1145/800157.805047",
+        "doi": "10.1145/800157.805047",
+        "summary": "Introduces polynomial-time reductions and a foundational completeness result for propositional theorem-proving/tautology problems.",
+        "supports": [
+          "complexity classes and reductions",
+          "distinguishing tractability from computability"
+        ],
+        "limitations": [
+          "Does not resolve P versus NP.",
+          "The exact formulation and SAT/TAUT conventions must be preserved from the paper rather than simplified into a universal 'law'."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-07",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-07 — Impossibility of Distributed Consensus with One Faulty Process",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-07",
+        "title": "Impossibility of Distributed Consensus with One Faulty Process",
+        "authors": "Michael J. Fischer, Nancy A. Lynch and Michael S. Paterson",
+        "year": 1985,
+        "publication_date": "1985-04",
+        "source_type": "PEER_REVIEWED_FORMAL_PROOF",
+        "epistemic_type": "DISTRIBUTED_CONSENSUS_IMPOSSIBILITY_RESULT",
+        "domain": [
+          "distributed systems",
+          "fault tolerance",
+          "consensus"
+        ],
+        "url": "https://doi.org/10.1145/3149.214121",
+        "doi": "10.1145/3149.214121",
+        "summary": "Shows that in an asynchronous message-passing system with one faulty process, deterministic consensus protocols may fail to terminate.",
+        "supports": [
+          "limits of deterministic consensus under asynchrony and faults",
+          "explicit assumptions for distributed coordination"
+        ],
+        "limitations": [
+          "Not an impossibility result for synchronous systems or all randomized/partially synchronous protocols.",
+          "The fault model and liveness assumptions are essential."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-08",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-08 — Learning Representations by Back-Propagating Errors",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-08",
+        "title": "Learning Representations by Back-Propagating Errors",
+        "authors": "David E. Rumelhart, Geoffrey E. Hinton and Ronald J. Williams",
+        "year": 1986,
+        "publication_date": "1986-10-09",
+        "source_type": "PEER_REVIEWED_RESEARCH_LETTER",
+        "epistemic_type": "NEURAL_NETWORK_LEARNING_METHOD",
+        "domain": [
+          "neural networks",
+          "machine learning",
+          "optimization"
+        ],
+        "url": "https://doi.org/10.1038/323533a0",
+        "doi": "10.1038/323533a0",
+        "summary": "Describes back-propagation for networks of neuron-like units, adjusting connection weights to reduce output error and develop useful hidden representations.",
+        "supports": [
+          "gradient-based neural network training",
+          "error propagation and parameter adjustment"
+        ],
+        "limitations": [
+          "A learning algorithm for specified network objectives, not a universal law of cognition or biological learning.",
+          "Performance and generalization depend on architecture, data, optimization and evaluation."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-09",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-09 — Attention Is All You Need",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-09",
+        "title": "Attention Is All You Need",
+        "authors": "Ashish Vaswani et al.",
+        "year": 2017,
+        "publication_date": "2017-06-12",
+        "source_type": "PEER_REVIEWED_CONFERENCE_PAPER",
+        "epistemic_type": "EMPIRICAL_MODEL_ARCHITECTURE",
+        "domain": [
+          "machine learning",
+          "neural networks",
+          "sequence modeling"
+        ],
+        "url": "https://arxiv.org/abs/1706.03762",
+        "doi": null,
+        "summary": "Introduces the Transformer architecture based on attention mechanisms, demonstrating results on machine-translation tasks and improved parallelization relative to recurrent sequence models.",
+        "supports": [
+          "attention-based sequence modeling",
+          "Transformer architecture"
+        ],
+        "limitations": [
+          "Does not prove general intelligence, consciousness or universal reasoning.",
+          "The paper's empirical claims are scoped to its tasks, datasets and experimental setup."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-10",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-10 — Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-10",
+        "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+        "authors": "Elham Tabassi; National Institute of Standards and Technology",
+        "year": 2023,
+        "publication_date": "2023-01-26",
+        "source_type": "VOLUNTARY_PUBLIC_RISK_FRAMEWORK",
+        "epistemic_type": "RISK_GOVERNANCE_FRAMEWORK",
+        "domain": [
+          "AI safety",
+          "AI governance",
+          "risk management"
+        ],
+        "url": "https://doi.org/10.6028/NIST.AI.100-1",
+        "doi": "10.6028/NIST.AI.100-1",
+        "summary": "Voluntary, rights-preserving framework for managing AI risks through GOVERN, MAP, MEASURE and MANAGE; GOVERN is cross-cutting and informs the other functions.",
+        "supports": [
+          "risk governance across AI lifecycle",
+          "context mapping and measurement",
+          "risk management and accountability"
+        ],
+        "limitations": [
+          "Voluntary framework, not a legal certification or guarantee of safety.",
+          "Implementation requires context-specific measures, evidence and risk tolerance."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-11",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-11 — Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1)",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-11",
+        "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1)",
+        "authors": "Chloe Autio et al.; National Institute of Standards and Technology",
+        "year": 2024,
+        "publication_date": "2024-07-26",
+        "source_type": "CROSS_SECTORAL_RISK_PROFILE",
+        "epistemic_type": "RISK_PROFILE_AND_SUGGESTED_ACTIONS",
+        "domain": [
+          "generative AI",
+          "AI safety",
+          "AI lifecycle governance"
+        ],
+        "url": "https://doi.org/10.6028/NIST.AI.600-1",
+        "doi": "10.6028/NIST.AI.600-1",
+        "summary": "Companion profile for generative AI identifying risks unique to or exacerbated by GAI and suggesting actions across risk-governance functions and lifecycle contexts.",
+        "supports": [
+          "confabulation and information integrity risk",
+          "privacy, security, bias, human-AI configuration and component integration",
+          "risk actions across lifecycle stages"
+        ],
+        "limitations": [
+          "A profile and suggested-action resource, not proof that a system is safe or certified.",
+          "Actions depend on context, use case, lifecycle stage and risk tolerance."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-12",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-12 — Secure Software Development Framework (SSDF) Version 1.1: Recommendations for Mitigating the Risk of Software Vulnerabilities (NIST SP 800-218)",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-12",
+        "title": "Secure Software Development Framework (SSDF) Version 1.1: Recommendations for Mitigating the Risk of Software Vulnerabilities (NIST SP 800-218)",
+        "authors": "Murugiah Souppaya, Karen Scarfone and Donna Dodson; NIST",
+        "year": 2022,
+        "publication_date": "2022-02",
+        "source_type": "SECURE_SOFTWARE_PRACTICE_RECOMMENDATION",
+        "epistemic_type": "HIGH_LEVEL_SECURITY_PRACTICES",
+        "domain": [
+          "software engineering",
+          "software security",
+          "secure SDLC"
+        ],
+        "url": "https://csrc.nist.gov/pubs/sp/800/218/final",
+        "doi": null,
+        "summary": "Recommends high-level secure software development practices that can be integrated into different SDLC models to reduce vulnerabilities and address root causes.",
+        "supports": [
+          "security integrated throughout software development",
+          "supplier and producer common vocabulary",
+          "repeatable secure-development practices"
+        ],
+        "limitations": [
+          "Recommendations do not guarantee vulnerability-free software.",
+          "Must be tailored to each SDLC and validated through implementation and testing."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-13",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-13 — ISO/IEC 25010:2023 — Systems and software engineering: Product quality model",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-13",
+        "title": "ISO/IEC 25010:2023 — Systems and software engineering: Product quality model",
+        "authors": "ISO/IEC JTC 1/SC 7",
+        "year": 2023,
+        "publication_date": "2023-11-15",
+        "source_type": "INTERNATIONAL_STANDARD",
+        "epistemic_type": "PRODUCT_QUALITY_REFERENCE_MODEL",
+        "domain": [
+          "software quality",
+          "systems engineering",
+          "quality assurance"
+        ],
+        "url": "https://www.iso.org/standard/25010",
+        "doi": null,
+        "summary": "Defines a product-quality reference model with nine characteristics and subcharacteristics for specification, measurement and evaluation across the product lifecycle.",
+        "supports": [
+          "quality requirements and acceptance criteria",
+          "quality measurement and evaluation",
+          "software and ICT product quality"
+        ],
+        "limitations": [
+          "A quality model does not prove that a product meets the characteristics.",
+          "The standard's criteria must be operationalized and measured; full text is copyrighted."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
       ],
       "evidence_refs": []
     }
@@ -14511,6 +15052,160 @@
         "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
       ],
       "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-GAP",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "GAP-DISCIPLINE-PRIMARY-SOURCES-CROSSWALK",
+      "relation": "HAS_GAP",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-01",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-01",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-02",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-02",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-03",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-03",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-04",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-04",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-05",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-05",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-06",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-06",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-07",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-07",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-08",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-08",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-09",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-09",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-10",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-10",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-11",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-11",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-12",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-12",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-13",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-13",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
     }
   ],
   "layers": [
@@ -15377,6 +16072,43 @@
         "E-DISCIPLINE-REGISTER-GAP"
       ],
       "recorded_at": "2026-12-29T23:59:30Z"
+    },
+    {
+      "layer_id": "DISCIPLINE-PRIMARY-SOURCES-20261229",
+      "source_ref": "data/ccro-discipline-primary-sources.v1.json",
+      "added_node_ids": [
+        "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+        "DISCIPLINE-SRC-01",
+        "DISCIPLINE-SRC-02",
+        "DISCIPLINE-SRC-03",
+        "DISCIPLINE-SRC-04",
+        "DISCIPLINE-SRC-05",
+        "DISCIPLINE-SRC-06",
+        "DISCIPLINE-SRC-07",
+        "DISCIPLINE-SRC-08",
+        "DISCIPLINE-SRC-09",
+        "DISCIPLINE-SRC-10",
+        "DISCIPLINE-SRC-11",
+        "DISCIPLINE-SRC-12",
+        "DISCIPLINE-SRC-13"
+      ],
+      "added_edge_ids": [
+        "E-DISCIPLINE-SOURCE-REGISTER-GAP",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-01",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-02",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-03",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-04",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-05",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-06",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-07",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-08",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-09",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-10",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-11",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-12",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-13"
+      ],
+      "recorded_at": "2026-12-29T23:59:50Z"
     }
   ],
   "operation_topology": {
@@ -15703,5 +16435,26 @@
     "primary_source_gap_node_id": "GAP-DISCIPLINE-PRIMARY-SOURCES-CROSSWALK",
     "primary_source_per_record_recovered": 0,
     "crosswalk_state": "CANDIDATE_ONLY"
+  },
+  "discipline_primary_sources": {
+    "registry_node_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+    "source_node_ids": [
+      "DISCIPLINE-SRC-01",
+      "DISCIPLINE-SRC-02",
+      "DISCIPLINE-SRC-03",
+      "DISCIPLINE-SRC-04",
+      "DISCIPLINE-SRC-05",
+      "DISCIPLINE-SRC-06",
+      "DISCIPLINE-SRC-07",
+      "DISCIPLINE-SRC-08",
+      "DISCIPLINE-SRC-09",
+      "DISCIPLINE-SRC-10",
+      "DISCIPLINE-SRC-11",
+      "DISCIPLINE-SRC-12",
+      "DISCIPLINE-SRC-13"
+    ],
+    "crosswalk_gap_node_id": "GAP-DISCIPLINE-PRIMARY-SOURCES-CROSSWALK",
+    "primary_source_per_df_fplr_record_mapped": 0,
+    "semantic_crosswalks_validated": 0
   }
 }

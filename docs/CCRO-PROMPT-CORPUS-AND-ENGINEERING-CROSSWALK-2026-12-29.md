@@ -313,3 +313,10 @@ O gap `GAP-DISCIPLINE-PRIMARY-SOURCES-CROSSWALK` impede promoção antes de recu
 O registro `data/ccro-discipline-primary-sources.v1.json` contém 13 fontes normativas, formais, empíricas e de engenharia: SWEBOK V4.0a; W3C PROV-DM/PROV-O; CAP (Gilbert–Lynch); Turing; Cook; FLP; backpropagation; Transformer; NIST AI RMF 1.0; NIST AI 600-1; NIST SSDF 1.1; ISO/IEC 25010:2023. Cada fonte registra escopo, tipo epistemológico, contribuição e limitações.
 
 As fontes foram recuperadas, mas ainda não foram associadas a DF-F/P/L/R individuais como suporte validado. O estado é `UNMAPPED_SOURCE_REVIEW_PENDING`; o gap de crosswalk permanece bloqueado. CI #84 aprovou 352 testes e o pacote 0.7.0. O grafo CC–RO está em 314 nós/552 relações.
+
+
+## 17. Segunda expansão das fontes externas
+
+O registro de fontes foi ampliado para 28 itens em 15 áreas, incluindo informação, cibernética, teoria da regulação, neurofisiologia, neuropsicologia, causalidade, decisão, evolução, epistemologia, ética, linguística, autopoiese, teoria dos jogos, termodinâmica e teoria geral dos sistemas. Cada novo nó preserva tipo epistemológico, escopo e limitações.
+
+Nenhuma das 28 fontes está ainda mapeada como suporte validado a DF-F/P/L/R individual. O crosswalk continua bloqueado até revisão por fonte. O grafo está em 329 nós/567 relações; CI #94 aprovou 352 testes completos, wheel e proveniência.

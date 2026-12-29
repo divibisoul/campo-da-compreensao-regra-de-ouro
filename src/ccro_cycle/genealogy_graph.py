@@ -12,7 +12,9 @@ from typing import Any, Mapping
 NODE_KINDS = {
     "FOUNDATION", "PRINCIPLE", "LAW", "RULE", "MECHANISM", "CONTRACT",
     "TEST", "EVENT", "FRUIT", "PERSPECTIVE", "GAP", "RUNG",
-    "CAPABILITY", "PROCESS", "ORGANISM",
+    "CAPABILITY", "PROCESS", "ORGANISM", "ORGAN", "GATE",
+    "CLAIM_STATE", "AUDIT_DIMENSION", "P1_LAYER", "NUTRITION_CLASS",
+    "SELF_CONTROL_ARCHITECTURE",
 }
 NODE_STATUSES = {
     "RECEIVED", "CANDIDATE", "REGISTERED", "IMPLEMENTED", "TESTED",
@@ -28,6 +30,11 @@ EDGE_RELATIONS = {
     "USES_MODULE", "AUDITS_CAPABILITY", "AUDITS_INTEGRATING_SYSTEM",
     "EVALUATES_AND_REFINES_CAPABILITY", "COORDINATES_RECIPROCAL_REVIEW",
     "GOVERNS_RELATIONSHIP_NOT_HIERARCHY",
+    "HAS_INTERNAL_ORGAN", "HAS_INTERNAL_GATE", "HAS_CLAIM_STATE",
+    "HAS_AUDIT_DIMENSION", "HAS_P1_LAYER", "HAS_NUTRITION_CLASS", "HAS_GAP",
+    "PRECEDES", "CONSTRAINS", "FEEDS", "ROUTES", "PROVENANCE_CHAIN",
+    "EVIDENCE_GATE", "RECURSIVE_AUDIT", "RETEST", "REPAIR_FEEDBACK",
+    "PRESERVE_THEN_RETIRE",
 }
 EDGE_STATUSES = {
     "PROPOSED", "OBSERVED", "VALIDATED", "BLOCKED_SOURCE",
@@ -192,6 +199,139 @@ def validate_ccro_operation_topology(graph: Any) -> dict[str, Any]:
     }
 
 
+
+def validate_self_control_architecture(graph: Any) -> dict[str, Any]:
+    """Validate the documentary 1-30-1 composition without claiming runtime."""
+    metadata = graph.get("self_control_architecture") if isinstance(graph, Mapping) else None
+    if metadata is None:
+        return {"valid": True, "findings": [], "skipped": True}
+    findings: list[dict[str, str]] = []
+    if not isinstance(metadata, Mapping):
+        return {"valid": False, "findings": [_finding(
+            "SELF_CONTROL_METADATA_INVALID", "self_control_architecture",
+            "self_control_architecture must be an object."
+        )], "skipped": False}
+
+    expected = {
+        "organ_node_ids": (19, "ORGAN"),
+        "gate_node_ids": (3, "GATE"),
+        "claim_state_node_ids": (8, "CLAIM_STATE"),
+        "audit_dimension_node_ids": (14, "AUDIT_DIMENSION"),
+        "p1_layer_node_ids": (5, "P1_LAYER"),
+        "nutrition_class_node_ids": (6, "NUTRITION_CLASS"),
+    }
+    if metadata.get("architecture") != "1-30-1":
+        findings.append(_finding("SELF_CONTROL_ARCHITECTURE_INVALID", "self_control_architecture.architecture", "Architecture must remain 1-30-1."))
+    if metadata.get("not_ro_exclusive") is not True:
+        findings.append(_finding("SELF_CONTROL_SCOPE_INVALID", "self_control_architecture.not_ro_exclusive", "The 1-30-1 self-control architecture is not RO-exclusive."))
+    nodes = graph.get("nodes", [])
+    node_by_id = {
+        item.get("id"): item for item in nodes
+        if isinstance(item, Mapping) and _text(item.get("id"))
+    } if isinstance(nodes, list) else {}
+    center_id = metadata.get("architecture_node_id")
+    center = node_by_id.get(center_id) if _text(center_id) else None
+    if not isinstance(center, Mapping) or center.get("kind") != "SELF_CONTROL_ARCHITECTURE":
+        findings.append(_finding("SELF_CONTROL_CENTER_REQUIRED", "self_control_architecture.architecture_node_id", "The central 1-30-1 architecture node must resolve with kind SELF_CONTROL_ARCHITECTURE."))
+
+    resolved_lists: dict[str, list[str]] = {}
+    for field, (count, kind) in expected.items():
+        values = metadata.get(field)
+        if not isinstance(values, list) or len(values) != count or any(not _text(v) for v in values) or len(set(values)) != count:
+            findings.append(_finding("SELF_CONTROL_COMPONENT_COUNT_INVALID", "self_control_architecture." + field, field + " must contain exactly " + str(count) + " unique node IDs."))
+            resolved_lists[field] = []
+            continue
+        resolved_lists[field] = values
+        for node_id in values:
+            node = node_by_id.get(node_id)
+            if not isinstance(node, Mapping) or node.get("kind") != kind:
+                findings.append(_finding("SELF_CONTROL_COMPONENT_KIND_INVALID", "nodes." + node_id, "Component must resolve with kind " + kind + "."))
+
+    mode_counts = metadata.get("mode_counts")
+    if mode_counts != {"organs": 19, "gates": 3, "claim_states": 8, "total": 30}:
+        findings.append(_finding("SELF_CONTROL_MODE_COUNTS_INVALID", "self_control_architecture.mode_counts", "The 30 components must be 19 organs + 3 gates + 8 claim states."))
+    if sum(len(resolved_lists.get(field, [])) for field in ("organ_node_ids", "gate_node_ids", "claim_state_node_ids")) != 30:
+        findings.append(_finding("SELF_CONTROL_THIRTY_COMPONENTS_INVALID", "self_control_architecture", "The 1-30-1 center must bind exactly 30 internal components."))
+
+    edge_set = {
+        (edge.get("source_id"), edge.get("target_id"), edge.get("relation"))
+        for edge in graph.get("edges", [])
+        if isinstance(edge, Mapping) and _text(edge.get("source_id"))
+        and _text(edge.get("target_id")) and _text(edge.get("relation"))
+    }
+    edge_relations = {
+        "organ_node_ids": "HAS_INTERNAL_ORGAN",
+        "gate_node_ids": "HAS_INTERNAL_GATE",
+        "claim_state_node_ids": "HAS_CLAIM_STATE",
+        "audit_dimension_node_ids": "HAS_AUDIT_DIMENSION",
+        "p1_layer_node_ids": "HAS_P1_LAYER",
+        "nutrition_class_node_ids": "HAS_NUTRITION_CLASS",
+    }
+    for field, relation in edge_relations.items():
+        for node_id in resolved_lists.get(field, []):
+            if (center_id, node_id, relation) not in edge_set:
+                findings.append(_finding("SELF_CONTROL_COMPONENT_EDGE_REQUIRED", "edges", "Missing central component relation: " + str(center_id) + " -> " + node_id + " [" + relation + "]."))
+
+    for node_id in resolved_lists.get("organ_node_ids", []):
+        node = node_by_id.get(node_id, {})
+        record = node.get("source_record", {}) if isinstance(node, Mapping) else {}
+        layers = record.get("five_layers") if isinstance(record, Mapping) else None
+        if record.get("state") != "RECEIVED_NOT_SEMANTICALLY_REVIEWED" or record.get("cycle_executed") is not False:
+            findings.append(_finding("SELF_CONTROL_ORGAN_STATE_INVALID", "nodes." + node_id, "Organ must preserve its received/not-reviewed state and cycle_executed=false."))
+        if not isinstance(layers, Mapping) or any(layers.get(key) is not None for key in ("context", "form", "action", "meaning", "application")):
+            findings.append(_finding("SELF_CONTROL_ORGAN_LAYERS_PROMOTED", "nodes." + node_id + ".source_record.five_layers", "The five layers are schema-only and must remain empty until sourced and reviewed."))
+    state_axes = {}
+    for node_id in resolved_lists.get("claim_state_node_ids", []):
+        record = node_by_id.get(node_id, {}).get("source_record", {})
+        axis = record.get("axis") if isinstance(record, Mapping) else None
+        state_axes[axis] = state_axes.get(axis, 0) + 1
+    if state_axes != {"EVIDENCE_EPISTEMIC": 6, "OPERATIONAL": 1, "DECISIONAL": 1}:
+        findings.append(_finding("SELF_CONTROL_STATE_AXIS_COUNTS_INVALID", "self_control_architecture.claim_state_node_ids", "Expected 6 epistemic, 1 operational and 1 decisional claim states."))
+
+    for node_id in resolved_lists.get("p1_layer_node_ids", []):
+        record = node_by_id.get(node_id, {}).get("source_record", {})
+        if record.get("application_state") != "PENDING_PER_MODE":
+            findings.append(_finding("SELF_CONTROL_P1_LAYER_PREMATURE", "nodes." + node_id, "P1 application remains pending per mode."))
+    for node_id in resolved_lists.get("nutrition_class_node_ids", []):
+        record = node_by_id.get(node_id, {}).get("source_record", {})
+        if record.get("scientific_validation") != "NOT_CLAIMED" or record.get("cycle_executed") is not False:
+            findings.append(_finding("SELF_CONTROL_NUTRITION_CLASS_OVERCLAIM", "nodes." + node_id, "Internal nutrition classes must not be presented as scientifically validated or cycle-executed."))
+
+    organ18 = node_by_id.get("RO-ORG-18", {})
+    record18 = organ18.get("source_record", {}) if isinstance(organ18, Mapping) else {}
+    variants = record18.get("t1_emphasis_variants", []) if isinstance(record18, Mapping) else []
+    if not {"Brahma", "Vishnu"}.issubset(set(variants)) or record18.get("t1_mapping_state") != "VARIANTS_PRESERVED_NO_EXCLUSIVE_SELECTION":
+        findings.append(_finding("SELF_CONTROL_ORG18_CONFLICT_NOT_PRESERVED", "nodes.RO-ORG-18.source_record", "RO-ORG-18 must preserve Brahma/Vishnu variants without exclusive selection."))
+
+    dependency_ids = metadata.get("organ_dependency_edge_ids")
+    if not isinstance(dependency_ids, list) or len(dependency_ids) != 11:
+        findings.append(_finding("SELF_CONTROL_ORGAN_DEPENDENCY_COUNT_INVALID", "self_control_architecture.organ_dependency_edge_ids", "Exactly 11 explicit candidate dependencies are currently enumerated."))
+    else:
+        edge_by_id = {
+            edge.get("id"): edge for edge in graph.get("edges", [])
+            if isinstance(edge, Mapping) and _text(edge.get("id"))
+        }
+        for edge_id in dependency_ids:
+            edge = edge_by_id.get(edge_id)
+            if not isinstance(edge, Mapping) or edge.get("status") != "PROPOSED" or not _text(edge.get("source_relation")) or not _text(edge.get("rationale")):
+                findings.append(_finding("SELF_CONTROL_ORGAN_DEPENDENCY_INVALID", "edges." + str(edge_id), "Candidate dependency must preserve source relation, rationale and PROPOSED status."))
+    if metadata.get("claimed_candidate_dependency_count") != 12 or metadata.get("explicit_candidate_dependency_count") != 11:
+        findings.append(_finding("SELF_CONTROL_ORGAN_DEPENDENCY_DISCREPANCY_INVALID", "self_control_architecture", "Preserve the source discrepancy: audit claims 12 while inventory enumerates 11."))
+    gap_id = metadata.get("dependency_gap_node_id")
+    gap = node_by_id.get(gap_id) if _text(gap_id) else None
+    if not isinstance(gap, Mapping) or gap.get("kind") != "GAP" or gap.get("status") != "BLOCKED_SOURCE":
+        findings.append(_finding("SELF_CONTROL_ORGAN_DEPENDENCY_GAP_REQUIRED", "self_control_architecture.dependency_gap_node_id", "The unenumerated twelfth dependency must remain an explicit blocked source gap."))
+
+    rro5 = node_by_id.get("R_ro-5", {})
+    if isinstance(rro5, Mapping) and rro5.get("gate_mapping_state") != "BLOCKED_NO_SOURCE_EQUIVALENCE":
+        findings.append(_finding("SELF_CONTROL_GATE_EQUIVALENCE_UNPROVEN", "nodes.R_ro-5", "Do not equate Gate 1=2 universes with manifest GATE-1 without source evidence."))
+    if any(source == "R_ro-5" and target == "GATE-1" for source, target, relation in edge_set):
+        findings.append(_finding("SELF_CONTROL_GATE_EQUIVALENCE_COLLAPSED", "edges", "R_ro-5 must not be mapped to GATE-1 without source evidence."))
+
+    errors = [item for item in findings if item["severity"] == "ERROR"]
+    return {"valid": not errors, "findings": findings, "skipped": False}
+
+
 def validate_genealogy_graph(graph: Any) -> dict[str, Any]:
     """Validate graph identities, provenance, edges and rule-to-foundation traceability."""
     findings: list[dict[str, str]] = []
@@ -353,6 +493,8 @@ def validate_genealogy_graph(graph: Any) -> dict[str, Any]:
 
     if "operation_topology" in graph:
         findings.extend(validate_ccro_operation_topology(graph)["findings"])
+    if "self_control_architecture" in graph:
+        findings.extend(validate_self_control_architecture(graph)["findings"])
 
     errors = [item for item in findings if item["severity"] == "ERROR"]
     return {

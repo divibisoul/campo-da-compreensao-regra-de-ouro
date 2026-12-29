@@ -21,6 +21,7 @@ NODE_STATUSES = {
     "OBSERVED", "UNKNOWN", "SOURCE_MISSING", "NOT_DEFINED",
     "BLOCKED_SOURCE", "NOT_MEASURABLE", "NOT_APPLICABLE", "NOT_DEMONSTRATED",
 }
+GAP_STATUSES = {"SOURCE_MISSING", "NOT_DEFINED", "UNKNOWN", "BLOCKED_SOURCE", "NOT_DEMONSTRATED"}
 EDGE_RELATIONS = {
     "DERIVES_FROM", "MANIFESTS_AS", "PAIRED_WITH", "AUDITS_BACK_TO",
     "POTENTIAL_CROSSWALK_TO", "DEPENDS_ON", "SUPPORTS", "COMPLEMENTS",
@@ -397,7 +398,7 @@ def validate_genealogy_graph(graph: Any) -> dict[str, Any]:
             findings.append(_finding("GRAPH_NODE_EVIDENCE_INVALID", path + ".evidence_refs", "evidence_refs must be a list of non-empty strings."))
         if isinstance(status_value, str) and status_value in {"TESTED", "OBSERVED"} and not evidence:
             findings.append(_finding("GRAPH_NODE_EVIDENCE_REQUIRED", path + ".evidence_refs", "TESTED or OBSERVED nodes require evidence references."))
-        if kind == "GAP" and (not isinstance(status_value, str) or status_value not in {"SOURCE_MISSING", "NOT_DEFINED", "UNKNOWN", "BLOCKED_SOURCE"}):
+        if kind == "GAP" and (not isinstance(status_value, str) or status_value not in GAP_STATUSES):
             findings.append(_finding("GRAPH_GAP_STATUS_INVALID", path + ".status", "A GAP node must remain explicitly unresolved."))
 
     edge_ids: set[str] = set()

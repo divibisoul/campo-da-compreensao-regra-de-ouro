@@ -302,3 +302,19 @@ Os cinco modos de falha do processo (linearização, compartimentalização, con
 O inventário reporta 127 regras indexadas, 168 registros Tocha, 6 formulações canônicas ausentes, 4 IDs referenciados não registrados e zero ciclos executados naquele snapshot. Nenhum novo ID RG foi criado.
 
 O grafo CC–RO está agora em **247 nós e 486 relações**. CI #70 aprovou 350 testes, as suítes focadas, construção do wheel e verificação de empacotamento/proveniência. Os estados dos novos registros continuam CANDIDATE/RECEIVED; CI estrutural não promove associações candidatas a verdade canônica.
+
+
+## 18. Registro candidato interdisciplinar F→P→L→R
+
+O catálogo transversal foi incorporado ao grafo como 51 registros candidatos:
+- DF-F01..DF-F06: 6 fundamentos;
+- DF-P01..DF-P15: 15 princípios;
+- DF-L01..DF-L14: 14 leis/restrições;
+- DF-R01..DF-R16: 16 regras;
+- 15 domínios de investigação preservados como nomes e escopos no registro, sem inventar IDs canônicos para a tabela que não os possuía.
+
+Todos os 51 registros permanecem `CANDIDATE / SUMMARY_ONLY`. As 14 leis conservam `law_kind` para distinguir formal, computabilidade, complexidade, sistemas distribuídos, banco de dados, teoria dos grafos, tipos, software, ML, estatística, segurança, agentes, recursão e inferência causal. Nenhum teorema, lei empírica, convenção ou heurística foi uniformizado como lei universal.
+
+Não foram criadas arestas F→P→L→R entre esses candidatos, pois o registro não fornece uma genealogia primária por item. O gap `GAP-DISCIPLINE-PRIMARY-SOURCES-CROSSWALK` exige fontes primárias, domínio de validade, condições de falha, evidências e crosswalk semântico antes da promoção.
+
+O grafo CC–RO está agora em **300 nós e 538 relações**. CI #76 aprovou 351 testes, suítes focadas, wheel 0.7.0, paridade do modelo empacotado e proveniência. Essa aprovação valida a preservação e os contratos do registro candidato, não a verdade científica dos 51 itens.

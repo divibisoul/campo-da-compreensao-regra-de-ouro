@@ -8,6 +8,7 @@ from ccro_cycle.genealogy_graph import (
     expansion_frontier,
     trace_foundations,
     validate_genealogy_graph,
+    validate_ccro_operation_topology,
 )
 
 
@@ -329,6 +330,32 @@ class GenealogyGraphTests(unittest.TestCase):
         self.assertIn((skill, "CCRO-UE-FRUIT-REGISTRATION-20261229", "PRODUCES"), relations)
         self.assertIn(("CCRO-UE-FRUIT-REGISTRATION-20261229", skill, "FEEDS_NEXT_CYCLE"), relations)
 
+
+
+    def test_audit_and_restructure_are_internal_dual_and_execution_completes_triune(self):
+        topology = validate_ccro_operation_topology(self.graph)
+        self.assertTrue(topology["valid"], topology["findings"])
+        metadata = self.graph["operation_topology"]
+        self.assertEqual(metadata["operation_scope"], "INTERNAL_TO_CCRO")
+        self.assertEqual(metadata["duality"], "AUDIT_AND_RESTRUCTURE")
+        self.assertEqual(metadata["triune"], "DUAL_PLUS_EXECUTION")
+        self.assertNotEqual(metadata["execution_node_id"], metadata["relational_field_node_id"])
+        self.assertEqual(
+            metadata["execution_role"],
+            "THIRD_FUNCTIONAL_DIMENSION_NOT_THIRD_ONTOLOGICAL_POLE",
+        )
+
+    def test_operation_topology_fails_closed_when_execution_link_is_missing(self):
+        graph = deepcopy(self.graph)
+        graph["edges"] = [
+            edge for edge in graph["edges"]
+            if edge["id"] != "E-CCRO-OP-TRIUNE-EXECUTION"
+        ]
+        result = validate_genealogy_graph(graph)
+        self.assertIn(
+            "OPERATION_TOPOLOGY_EDGE_REQUIRED",
+            {item["code"] for item in result["findings"]},
+        )
 
 if __name__ == "__main__":
     unittest.main()

@@ -48,12 +48,21 @@ jobs:
           assert "def append_genealogy_layer(" in module
           assert "def validate_ccro_operation_topology(" in module
           import json
-          from ccro_cycle.genealogy_graph import validate_ccro_operation_topology
+          from ccro_cycle.genealogy_graph import validate_ccro_operation_topology, validate_genealogy_graph
           graph = json.loads(Path("data/ccro-prompt-v4-candidate-genealogy.v1.json").read_text(encoding="utf-8"))
           topology = validate_ccro_operation_topology(graph)
           assert topology["valid"], topology["findings"]
+          genealogy = validate_genealogy_graph(graph)
+          assert genealogy["valid"], genealogy["findings"]
           assert graph["operation_topology"]["duality"] == "AUDIT_AND_RESTRUCTURE"
           assert graph["operation_topology"]["triune"] == "DUAL_PLUS_EXECUTION"
+          nodes = {item["id"]: item for item in graph["nodes"]}
+          assert nodes["CAP-ROG-01"]["kind"] == "CAPABILITY"
+          assert nodes["PRIN-RECIP-01"]["kind"] == "PRINCIPLE"
+          assert nodes["PROC-RECIP-01"]["kind"] == "PROCESS"
+          assert all(f"M{i:02d}" in nodes for i in range(1, 11))
+          assert all(f"DG-{i:02d}" in nodes for i in range(1, 8))
+          assert "M11" not in nodes
           import hashlib
           relational_model = json.loads(Path("data/relational-core.v1.json").read_text(encoding="utf-8"))
           for relative_path in ("src/ccro_cycle/relational_core.py", "tests/test_generative_genealogy.py"):

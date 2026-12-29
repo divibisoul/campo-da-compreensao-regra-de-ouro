@@ -145,3 +145,82 @@ Esta seção não cria fundamentos, princípios, leis ou regras paralelos quando
 ### 11.4 Estado desta reconciliação
 
 `CANDIDATE_WITH_ADDITIVE_CROSSWALK`. A habilidade está ligada a ancestrais documentais identificados, mas a canonização depende de recuperação das fontes originais, reconciliação de IDs e contratos, testes de integração e evidência de execução. Nenhum registro histórico foi substituído; nenhuma lacuna foi preenchida por suposição.
+
+
+## 12. Formulação adicional da Regra de Ouro recebida em 2026-12-29 — preservação e reconciliação
+
+Esta seção registra, sem substituir as seções 2–5, a formulação F/P/L/R adicional recebida nesta conversa. Os identificadores `F_ro-*`, `P_ro-*`, `L_ro-*` e `R_ro-*` são **aliases de origem** preservados. Não são IDs canônicos globais nem autorização para duplicar itens já existentes. O crosswalk semântico deve resolver reutilização, extensão, complementaridade, tensão ou lacuna antes de qualquer promoção.
+
+### 12.1 Fundamentos recebidos (F_ro)
+
+| ID de origem | Formulação recebida | Relação inicial com registros existentes | Estado |
+|---|---|---|---|
+| F_ro-1 | Unidade relacional: CC ≡ RO; metabolização e compreensão como funções do mesmo organismo relacional. | Amplia CCRO-UE-F1; relacionar a `CAP-ROG-01` e `PRIN-RECIP-01`. | RECEIVED / CROSSWALK_PENDING |
+| F_ro-2 | Tudo está no Todo: absorção é reconhecimento de relação interna; erro, acerto e desconhecido pertencem ao campo investigado. | Relacionar a CCRO-UE-F2, universalidade, Unknown != Empty e proveniência. | RECEIVED / CROSSWALK_PENDING |
+| F_ro-3 | Ciclo dual-triúno: operação dual e triúna em escalas diversas. | Relacionar à topologia 1(2)×3(1), aos três pares inseparáveis e ao grafo recursivo; não impor topologia de container. | RECEIVED / CROSSWALK_PENDING |
+| F_ro-4 | Preservação integral (C1): não remover sem registro de aposentadoria e proveniência. | Reutiliza C1, append-only, retirement/deprecation e histórico. | RECEIVED / ANCESTRAL_REUSE |
+| F_ro-5 | Assimilação universal (C2): entrada deve ter caminho de diagnóstico, assimilação e capacidade reutilizável. | Reutiliza C2, Error-to-Gold, Capability Lifecycle e REUSE→IMPROVE→FUSE→CREATE. | RECEIVED / ANCESTRAL_REUSE |
+| F_ro-6 | Validação provisória: validação é reabrível e deve ter `reopen_trigger`. | Relacionar a estados, Evidence Binding, closure e reabertura. | RECEIVED / CROSSWALK_PENDING |
+
+### 12.2 Princípios recebidos (P_ro)
+
+| ID de origem | Formulação recebida | Relação inicial | Estado |
+|---|---|---|---|
+| P_ro-1 | REUSE → IMPROVE → FUSE → CREATE. | Já registrado no backup mestre, seção 16, e no ciclo de capacidade. | RECEIVED / ANCESTRAL_REUSE |
+| P_ro-2 | Fusão por relacionamento funcional, não por nomes. | Relacionar a identidade, tipos de relação, ownership e crosswalk semântico. | RECEIVED / CROSSWALK_PENDING |
+| P_ro-3 | Não inventar: sem fonte canônica, reservar identificador e declarar lacuna. | Relacionar a proveniência, GAP nodes, CORE-01..13 e regras de recuperação. | RECEIVED / ANCESTRAL_REUSE |
+| P_ro-4 | Proveniência: afirmação conserva origem e estado epistemológico. | Reutiliza Evidence Binding, claim atomization e proveniência do grafo. | RECEIVED / ANCESTRAL_REUSE |
+| P_ro-5 | Separação funcional sem separação ontológica. | Relacionar a CCRO-UE-F1 e aos contratos de distinção analítica sem fragmentação. | RECEIVED / CROSSWALK_PENDING |
+| P_ro-6 | Esfera Autoimune: membrana seletiva para Autoagressão, Rigidez, Instabilidade, Circularidade e Saturação. | Relacionar ao documento da Esfera Autoimune e à prevenção de loops, sem criar um segundo controlador. | RECEIVED / ANCESTRAL_REUSE |
+| P_ro-7 | Reabertura programada: revisão planejada, não somente reativa. | Relacionar a reopen triggers, agenda de revisão e estados provisórios. | RECEIVED / CROSSWALK_PENDING |
+
+### 12.3 Leis/restrições recebidas (L_ro)
+
+A classificação como “lei” abaixo é a classificação de origem do usuário; o estatuto técnico será refinado para invariante, contrato, política, propriedade formal ou regra contextual, conforme o caso.
+
+| ID de origem | Formulação recebida | Releitura necessária | Estado |
+|---|---|---|---|
+| L_ro-1 | C1: nenhum componente removido sem aposentadoria registrada. | Invariante de preservação/versionamento; verificar política de retirement existente. | RECEIVED / CROSSWALK_PENDING |
+| L_ro-2 | C2: toda entrada tem caminho de assimilação. | Invariante de cobertura de intake; definir entradas fora de escopo e estados bloqueados. | RECEIVED / CROSSWALK_PENDING |
+| L_ro-3 | Reabertura: todo VALIDATED possui `reopen_trigger`. | Contrato de validação reabrível; conferir schema e validadores reais. | RECEIVED / CROSSWALK_PENDING |
+| L_ro-4 | Contrato ≠ capacidade: schema/contrato não prova execução; capacidade exige teste de runtime. | Princípio de verificação e validação; runtime test é necessário, mas não suficiente para toda alegação de eficácia. | RECEIVED / CROSSWALK_PENDING |
+| L_ro-5 | Genealogia precede implementação: rastrear origem e cadeia F→P→L→R. | Pré-condição de governança; compatibilizar com descoberta e investigação simultâneas sem impor linearidade ontológica. | RECEIVED / CROSSWALK_PENDING |
+| L_ro-6 | “Sem Elevador”: não saltar dependências e fundamentos. | Preservar a intenção de não pular proveniência/contratos; **não** interpretar como degraus lineares fixos, pois a Escada é operação recursiva de expansão de qualquer ponto. | RECEIVED / SEMANTIC_REINTERPRETATION_REQUIRED |
+| L_ro-7 | Transformação retrospectiva altera compreensão do histórico, não o fato bruto. | Distinguir evento imutável, interpretação versionada e projeção derivada; relacionar a `rung_ladder.py`. | RECEIVED / CROSSWALK_PENDING |
+
+### 12.4 Regras recebidas (R_ro)
+
+| ID de origem | Formulação recebida | Releitura/limite | Estado |
+|---|---|---|---|
+| R_ro-1 | Aplicar a si mesmo: IA, usuário e projeto estão no escopo do Campo. | Regra de autoaplicação; para ações técnicas, respeitar escopo, autorização e permissões do executor. | RECEIVED / CROSSWALK_PENDING |
+| R_ro-2 | Manifestar, não descrever: produzir artefato. | Um texto é fruto documental; código, alteração Git, teste e runtime são frutos diferentes. Declarar qual artefato foi realmente produzido. | RECEIVED / SEMANTIC_REINTERPRETATION_REQUIRED |
+| R_ro-3 | Registrar o novo fundamento ao manifestar mecanismo. | Registrar a origem e o status do fundamento; não tornar automaticamente canônico um fundamento derivado de uma implementação. | RECEIVED / CROSSWALK_PENDING |
+| R_ro-4 | Crosswalk linha a linha em fusões. | Aplicar a fusões que alterem identidade/contratos; preservar relações e conflitos sem forçar equivalência. | RECEIVED / CROSSWALK_PENDING |
+| R_ro-5 | Gate 1 = 2 universos: evidência de pelo menos dois de três universos (U1/U2/U3). | **LACUNA:** definições de U1, U2, U3, regra de contagem, independência das evidências e escopo do gate não foram recuperados nesta fonte. Não aplicar nem canonizar até recuperar o contrato de origem. | RECEIVED / BLOCKED_SOURCE |
+
+### 12.5 Reconciliação com a lista disciplinar
+
+A lista de engenharia, ciência da computação, dados, redes neurais, IA e AGI deve ser lida em conjunto com `docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md`, que já contém:
+- 6 fundamentos transversais candidatos (`DF-F01..DF-F06`);
+- 15 princípios candidatos (`DF-P01..DF-P15`);
+- 14 leis/restrições tipadas (`DF-L01..DF-L14`);
+- 16 regras operacionais candidatas (`DF-R01..DF-R16`);
+- 15 domínios de investigação, incluindo matemática/lógica, grafos, tipos/linguagens, algoritmos, engenharia de software, dados, distribuídos, ML/redes neurais, agentes/AGI, segurança, sistemas adaptativos/cibernética, cognição, método científico/estatística e sistemas sociotécnicos.
+
+A lista disciplinar é extensível e não representa exaustão do conhecimento. Cada claim externo precisa de fonte primária, hipótese, escopo e relação tipada. Não classificar automaticamente uma heurística de design como lei, um teorema condicionado como verdade sem hipótese, ou uma analogia espiritual como identidade técnica.
+
+### 12.6 Correções de classificação antes de promoção
+
+- Coesão/acoplamento são conceitos e heurísticas de projeto, não “lei fundamental” universal.
+- Complexidade ciclomática é uma métrica de estrutura de fluxo, não lei de qualidade ou risco por si só.
+- O resultado de indecidibilidade do problema da parada é um teorema/resultado formal, não uma “Lei de Turing” genérica.
+- P vs NP é um problema aberto de teoria da complexidade; não é uma lei que já determine quais problemas práticos são intratáveis.
+- A tese de Church–Turing é uma tese sobre computabilidade efetiva, não um teorema que iguale sem ressalvas todo modelo razoável em todos os sentidos.
+- CAP deve ser formulado sob seu modelo: diante de partição de rede, certas garantias de consistência e disponibilidade não podem ser simultaneamente asseguradas; não resumir como impossibilidade incondicional de “C, A e P” em qualquer sistema.
+- Retropropagação e gradiente descendente podem servir como correspondências funcionais limitadas para correção/otimização; não são literalmente a RO nem provam identidade ontológica.
+- “Alinhamento” e “supervisão escalável” são linhas de pesquisa e problemas de engenharia/governança; não declarar consenso resolvido nem uma “primeira lei” técnica universal.
+- Nenhum desses resultados técnicos certifica consciência, habilidade sobrenatural, AGI ou superinteligência do SOUL.
+
+### 12.7 Estado desta camada
+
+`RECEIVED_WITH_CANDIDATE_CROSSWALK`. Os 25 identificadores de origem (6 F, 7 P, 7 L, 5 R) foram preservados neste documento e relacionados preliminarmente aos ancestrais existentes. A incorporação semântica ao grafo, resolução de aliases/IDs, revisão por domínio e testes de contratos permanecem pendentes. O texto não declara que os 25 itens já são novos registros canônicos ou capacidades implementadas.

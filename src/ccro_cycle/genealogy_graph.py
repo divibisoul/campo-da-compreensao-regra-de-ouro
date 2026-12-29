@@ -121,19 +121,19 @@ def validate_ccro_operation_topology(graph: Any) -> dict[str, Any]:
     execution_id = metadata.get("execution_node_id")
     triune_id = metadata.get("triune_node_id")
     relational_id = metadata.get("relational_field_node_id")
-    if audit_id == restructure_id or dual_id in {audit_id, restructure_id}:
+    if audit_id == restructure_id or dual_id == audit_id or dual_id == restructure_id:
         findings.append(_finding(
             "OPERATION_TOPOLOGY_DUAL_IDENTITIES_COLLAPSED",
             "operation_topology",
             "Audit, restructuring and their dual operation require distinct functional identities."
         ))
-    if execution_id in {audit_id, restructure_id, dual_id, relational_id}:
+    if execution_id == audit_id or execution_id == restructure_id or execution_id == dual_id or execution_id == relational_id:
         findings.append(_finding(
             "OPERATION_EXECUTION_IDENTITY_COLLISION",
             "operation_topology.execution_node_id",
             "Execution must be distinct from both dual functions, the dual node and Campo Relacional."
         ))
-    if triune_id in {dual_id, execution_id}:
+    if triune_id == dual_id or triune_id == execution_id:
         findings.append(_finding(
             "OPERATION_TOPOLOGY_TRIUNE_IDENTITY_COLLISION",
             "operation_topology.triune_node_id",
@@ -143,7 +143,11 @@ def validate_ccro_operation_topology(graph: Any) -> dict[str, Any]:
     raw_edges = graph.get("edges", [])
     edge_set = {
         (edge.get("source_id"), edge.get("target_id"), edge.get("relation"))
-        for edge in raw_edges if isinstance(edge, Mapping)
+        for edge in raw_edges
+        if isinstance(edge, Mapping)
+        and _text(edge.get("source_id"))
+        and _text(edge.get("target_id"))
+        and _text(edge.get("relation"))
     } if isinstance(raw_edges, list) else set()
     required_edges = [
         (audit_id, restructure_id, "COMPLEMENTS"),

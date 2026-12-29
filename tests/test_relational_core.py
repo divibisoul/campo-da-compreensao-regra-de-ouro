@@ -624,7 +624,7 @@ class DualTriadCycleTests(unittest.TestCase):
                     "candidate_affected_rung_refs": ["JACOB-0001"],
                 },
             },
-            "fruit_ref": "FRUIT-DIRECTIVE-PERSPECTIVE-RECIPROCITY-01",
+            "fruit_ref": "FRUIT-C1",
             "fruit_status": "HYPOTHESIS",
             "fruit_evidence_refs": [],
             "provenance_refs": ["CURRENT_USER_MESSAGE", "CURRENT_ASSISTANT_MESSAGE"],

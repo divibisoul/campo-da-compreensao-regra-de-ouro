@@ -63,6 +63,10 @@ jobs:
           assert all(f"M{i:02d}" in nodes for i in range(1, 11))
           assert all(f"DG-{i:02d}" in nodes for i in range(1, 8))
           assert "M11" not in nodes
+          ro_alias_ids = [f"F_ro-{i}" for i in range(1, 7)] + [f"P_ro-{i}" for i in range(1, 8)] + [f"L_ro-{i}" for i in range(1, 8)] + [f"R_ro-{i}" for i in range(1, 6)]
+          assert all(node_id in nodes for node_id in ro_alias_ids)
+          assert nodes["R_ro-5"]["status"] == "BLOCKED_SOURCE"
+          assert "GAP-RO-GATE-1-2-UNIVERSES" in nodes
           import hashlib
           relational_model = json.loads(Path("data/relational-core.v1.json").read_text(encoding="utf-8"))
           for relative_path in ("src/ccro_cycle/relational_core.py", "tests/test_generative_genealogy.py"):

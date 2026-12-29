@@ -473,5 +473,52 @@ class GenealogyGraphTests(unittest.TestCase):
         self.assertEqual(nodes["GAP-010"]["status"], "NOT_DEMONSTRATED")
         self.assertTrue(validate_genealogy_graph(self.graph)["valid"])
 
+
+    def test_rule_families_are_not_rg_ids_and_candidate_organ_links_are_preserved(self):
+        nodes = {item["id"]: item for item in self.graph["nodes"]}
+        metadata = self.graph["rule_family_inventory"]
+        self.assertEqual(len(metadata["family_node_ids"]), 18)
+        for family_id in metadata["family_node_ids"]:
+            family = nodes[family_id]
+            self.assertEqual(family["kind"], "RULE_FAMILY")
+            self.assertEqual(family["source_detail_state"], "CONCEPTUAL_FAMILY_NOT_RG_ID")
+            for organ_id in family["candidate_organ_ids"]:
+                self.assertIn((family_id, organ_id, "POTENTIAL_CROSSWALK_TO"), {
+                    (e["source_id"], e["target_id"], e["relation"]) for e in self.graph["edges"]
+                })
+        self.assertEqual(nodes["GAP-CCRO-FAM-RG-CROSSWALK"]["status"], "BLOCKED_SOURCE")
+        self.assertTrue(validate_genealogy_graph(self.graph)["valid"])
+
+    def test_five_process_failure_modes_are_not_autoimmunity_risks(self):
+        nodes = {item["id"]: item for item in self.graph["nodes"]}
+        for i in range(1, 6):
+            node = nodes[f"CCRO-FAIL-{i:02d}"]
+            self.assertEqual(node["kind"], "FAILURE_MODE")
+            self.assertEqual(node["failure_family"], "PROCESS_FAILURE")
+        self.assertTrue(all(
+            (f"P_ro-6", f"CCRO-FAIL-{i:02d}", "POTENTIAL_CROSSWALK_TO") in {
+                (e["source_id"], e["target_id"], e["relation"]) for e in self.graph["edges"]
+            }
+            for i in range(1, 6)
+        ))
+
+    def test_ten_lifecycle_items_do_not_become_a_canonical_ro_sequence(self):
+        metadata = self.graph["rule_family_inventory"]
+        ids = metadata["lifecycle_stage_node_ids"]
+        nodes = {item["id"]: item for item in self.graph["nodes"]}
+        self.assertEqual(len(ids), 10)
+        for i, node_id in enumerate(ids, 1):
+            self.assertEqual(nodes[node_id]["source_order"], i)
+            self.assertEqual(nodes[node_id]["ordering_state"], "SOURCE_LIST_ORDER_ONLY_NOT_CANONICAL_RO_SEQUENCE")
+        self.assertFalse(any(
+            e["relation"] == "PRECEDES" and e["source_id"] in ids and e["target_id"] in ids
+            for e in self.graph["edges"]
+        ))
+
+    def test_four_recursive_relations_are_explicit(self):
+        metadata = self.graph["rule_family_inventory"]
+        self.assertEqual(set(metadata["recursive_relation_node_ids"]), {"CCRO-REL-01","CCRO-REL-02","CCRO-REL-03","CCRO-REL-04"})
+        self.assertTrue(validate_genealogy_graph(self.graph)["valid"])
+
 if __name__ == "__main__":
     unittest.main()

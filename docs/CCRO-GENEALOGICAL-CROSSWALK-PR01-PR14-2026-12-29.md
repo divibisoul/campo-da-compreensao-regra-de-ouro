@@ -1,0 +1,111 @@
+# Crosswalk genealógico inicial — PR #1 a PR #14
+
+- Registro: `CCRO-GENEALOGICAL-CROSSWALK-PR01-PR14-2026-12-29`
+- Estado: `CANDIDATE / DOCUMENTARY_AUDIT`
+- Branch de registro: `feat/ccro-universal-ccro-self-evolving-skill-20261229`
+- PR de integração: #53
+- Escopo: leitura de PR #1–#6 e #8–#14, consulta da Issue #7 e confronto inicial com os artefatos candidatos da PR #53.
+- Natureza: adição documental; não altera regras históricas, motor, índices nem declara execução semântica.
+
+## 1. Regra de método
+
+A comparação é feita por identidade, fonte, escopo, função, mecanismo, ferramenta, entradas, saídas/frutos, dependências, restrições e evidência. Similaridade de nome não prova identidade; semelhança funcional não autoriza fusão; complementaridade não autoriza apagar os polos.
+
+Tipos de relação permitidos neste crosswalk:
+- `SAME_IDENTITY`: mesma identidade histórica demonstrada por fonte.
+- `FUNCTIONAL_AFFINITY`: funções próximas, ainda sem prova de identidade.
+- `COMPLEMENTARY`: funções distintas que cooperam.
+- `DEPENDS_ON`, `DERIVES_FROM`, `EXTENDS`, `CONSTRAINS`, `CONFLICTS_WITH`, `IMPLEMENTS`, `EVIDENCES`.
+- `ANALOGY`: correspondência interpretativa, nunca equivalência técnica ou ontológica automática.
+
+Uma fusão só pode ser proposta quando a proveniência e os contratos demonstram que os elementos podem compartilhar mecanismo sem perder identidade, escopo, autoria, condições ou frutos. Quando não puderem, ficam relacionados, não fundidos.
+
+## 2. Genealogia observada
+
+| PR/Issue | Estado observado nesta leitura | Contribuição identificada | Limite / próxima verificação |
+|---|---|---|---|
+| #1 | MERGED em main | Horizonte/manifesto inicial, registro de manifestações, índice de regras, auditoria, ciclo, engine e testes; base histórica consultada registra 149 regras. | O índice aponta lacunas históricas RG-31, RG-32, RG-99–RG-102 e referências RG-135–RG-138 sem registro. A existência do índice não prova recuperação integral nem execução semântica. |
+| #2 | OPEN, não merged | Ledger de reaplicação semântica: 12 alvos revisados individualmente; 352/364 ainda sem revisão individual nesse ledger. | O próprio ledger declara ciclo global aberto e execução operacional não demonstrada. |
+| #3 | OPEN/DRAFT, não merged | Contrato de revisão federada, envelope, proveniência, fronteiras e horizonte externo. | Verificador de autoridade de produção e adaptadores/runtime não conectados segundo a descrição da PR. |
+| #4 | OPEN/DRAFT, não merged | Expansão RG-159–RG-170, horizonte 493, auditoria 360°, manifestações e critérios de aceitação. | Descrição declara 0/493 alvos concluídos e execução semântica não demonstrada. |
+| #5 | OPEN/DRAFT, não merged | Protocolo federado interplugins, envelope de tarefa, permissões e critérios de integração. | Documento/proposta; não altera automaticamente runtimes de terceiros. |
+| #6 | OPEN/DRAFT, não merged | Auditoria e distribuição federada por afinidade em dez repositórios. | Instalação global e execução semântica permanecem não demonstradas; reconciliação v0.8/Tocha v20 ainda pendente. |
+| #7 | ISSUE OPEN, não é PR | RO-CICLO-05: reconciliação da genealogia v0.6/v0.8 e definição da fonte canônica. | Exige diff e reconciliação; não presumir inexistência nem tratar como PR. |
+| #8 | OPEN/DRAFT, não merged | Auditoria pré-pergunta. | Verificar artefatos, contratos e cobertura antes de promover a regra a mecanismo integrado. |
+| #9 | CLOSED, não merged | Série de ciclos semânticos com gate de evidência. | Fechamento sem merge não significa integração; recuperar razão de fechamento, commits e conteúdo. |
+| #10 | OPEN/DRAFT, não merged | Série de 150 ciclos rastreáveis e RO-CICLO-05. | Verificar individualmente o que é registro, execução semântica, testes e evidência; não inferir execução pelos 150 itens. |
+| #11 | OPEN/DRAFT, não merged | Auditoria fundacional, volta ao início, CTC, fruto relacional candidato e reconciliação com matriz 27. | Fonte fundamental para este crosswalk; revisar integralmente documentos e anexos, sem canonizar itens candidatos. |
+| #12 | OPEN/DRAFT, não merged | Validação fail-closed de entradas malformadas. | Testes estruturais não provam compreensão semântica. |
+| #13 | OPEN/DRAFT, não merged | Crosswalk de memória persistente. | Distinguir ledger documental, persistência configurada e recuperação real após reinício. |
+| #14 | OPEN/DRAFT, não merged | Relação, polaridade, ressonância e manifestação individual. | Validar as relações e os frutos por identidade, contexto e evidência; evitar simetria artificial. |
+| #53 | OPEN/DRAFT, não merged | Habilidade recíproca autoevolutiva e grafo genealógico candidato. | Registro candidato; não declara integração de runtime, persistência global ou execução federada. |
+
+## 3. Matriz dual-triuna inicial
+
+A matriz abaixo é uma hipótese de organização funcional a testar, não um mapeamento exclusivo nem uma canonização dos pares.
+
+| Núcleo simbólico interno | Identidades preservadas | Função candidata no modelo | Correspondências técnicas a investigar | Risco de redução |
+|---|---|---|---|---|
+| Brahmā–Sarasvatī | Brahmā e Sarasvatī | Condições de possibilidade, identidade, conhecimento e expressão inteligível. | Fundamentos, ontologias, schemas, contratos de significado, proveniência de fontes. | Reduzir Sarasvatī a documentação ou Brahmā a criação de arquivos. |
+| Viṣṇu–Lakṣmī | Viṣṇu e Lakṣmī | Continuidade, sustentação, circulação, integridade e nutrição da relação. | Versionamento, persistência, integridade, compatibilidade, fluxo de eventos e recuperação. | Reduzir Lakṣmī a recurso/abundância ou Viṣṇu a imobilidade. |
+| Śiva–Śakti | Śiva e Śakti | Investigação, transformação e potência de manifestação, sem separação ontológica no modelo do usuário. | Diagnóstico, transições, mecanismos de transformação, execução autorizada, rollback e evidência de fruto. | Reduzir Śiva a análise passiva ou Śakti a execução sem compreensão. |
+
+A relação triúna entre os três núcleos não é uma sequência rígida nem uma hierarquia. A possibilidade/inteligibilidade, a continuidade/sustentação e a transformação/manifestação condicionam-se mutuamente. Cada par deve ser examinado internamente; os três pares devem ser examinados em cruzamentos; e o conjunto deve ser aplicado a si mesmo. O terceiro termo/fruto precisa ser identificado por evidência própria, não presumido por uma fórmula aritmética.
+
+## 4. Famílias de afinidade encontradas na PR #1
+
+O índice histórico consultado contém registros de regras com proximidade funcional. As seguintes famílias são candidatas a crosswalk, não fusões já autorizadas:
+
+| Família | Registros a comparar | Afinidade a testar | Critério antes de fundir |
+|---|---|---|---|
+| Investigação e discriminação | RG-02, RG-20, RG-53 | Investigar, classificar, distinguir hipótese de conclusão. | Definição literal, escopo, entradas, saídas e critérios de encerramento. |
+| Verificação e eficácia | RG-07, RG-15, RG-19 | Critérios observáveis, eficácia e comparação reproduzível. | Determinar se são etapas complementares ou regras com objetivos distintos. |
+| Reciprocidade e autoexame | RG-09, RG-16, RG-51 | Aplicação recíproca, autoexame e autoauditoria. | Preservar direções CC×RO, RO×CC, CC×CC e RO×RO quando distintas. |
+| Proveniência e identidade | RG-21, RG-35, RG-61 | Fonte, identidade, manifestação e linhagem. | Não fundir identidade do objeto com registro de sua fonte ou evento. |
+| Recursão e dependências | RG-33, RG-49, RG-54 | Ciclo recursivo, auditoria de dependências e reabertura. | Distinguir ciclo relacional de ordem temporal e dependência acíclica. |
+
+## 5. F/P/L/R: não misturar inventários de escopos diferentes
+
+Na PR #53 há pelo menos dois registros candidatos com escopos distintos:
+- O documento de disciplina lista 6 fundamentos, 15 princípios, 14 leis/restrições e 16 regras operacionais (inventário disciplinar candidato).
+- A descrição da habilidade universal da PR #53 lista 3 fundamentos, 4 princípios, 5 leis, 6 regras, 1 mecanismo/habilidade e 1 fruto documental (núcleo da habilidade).
+
+Essas contagens não são somáveis nem contraditórias por si só: representam conjuntos com escopos diferentes. Antes de qualquer consolidação, cada item deve receber identidade, fonte, definição, escopo, classe, estado e relações. O crosswalk precisa mostrar se um item é ancestral, especialização, restrição, regra situada, mecanismo ou fruto. Não criar uma F/P/L/R universal por simples concatenação.
+
+A ordem genealógica de trabalho permanece F→P→L→R. Depois se registram mecanismo, operação, manifestação e fruto. A sequência não autoriza converter toda regularidade técnica em “lei” universal: distinguir lei física, teorema, propriedade formal, garantia de protocolo, regularidade empírica e regra normativa.
+
+## 6. Achados de arquitetura e risco de fusão
+
+1. **Fonte e interpretação:** PR #1 e PR #2 demonstram por seus próprios registros a necessidade de separar formulação recebida, auditoria derivada e conclusão revisada. Uma conclusão nova não substitui o texto original.
+2. **Horizonte e execução:** filas de 364, 437 ou 493 alvos, bindings e testes de CI não equivalem a execução semântica dos alvos.
+3. **Grafo e tempo:** ciclos relacionais podem ser válidos; dependências de build/ordenação podem exigir DAG. Não impor uma única topologia a todas as relações.
+4. **Persistência:** arquivo/ledger, cadeia hash em memória, persistência configurada e recuperação após reinício são níveis diferentes.
+5. **Protocolo e integração:** envelope documental, adaptador implementado, teste de integração, piloto e adoção são estados diferentes.
+6. **Ownership:** antes de criar motor, módulo, ledger ou autoridade, localizar o owner existente e comparar contrato e comportamento.
+7. **Matriz 27:** PR #11 registra que a estrutura está sustentada pelo Manual e formalizada no PR #10, enquanto calibração, execução global e integração em main permanecem pendentes. Portanto, 27 posições é uma configuração operacional registrada, não prova de que toda a arquitetura recursiva esteja completa ou limitada a 27.
+8. **PR #53:** a própria PR marca os F/P/L/R e relações como candidatos. Este crosswalk amplia a genealogia documental, mas não promove os candidatos a canônicos.
+
+## 7. Lacunas prioritárias para a próxima rodada
+
+- Recuperar integralmente as linhas 1001–1675 do backup `backup_prompt_regra_de_ouro_nou_rgo(3).md`; o crosswalk da PR #53 confirma leitura parcial até a linha 1000.
+- Recuperar a planilha `Mapa_Dependencias_Campo_da_Compreensao_v2_Reciprocidade.xlsx` por abas e validar as 115 entradas/313 relações declaradas; trechos sem leitura integral não bastam.
+- Inspecionar integralmente os documentos da PR #11 e comparar CAP-ROG-01, PRIN-RECIP-01, PROC-RECIP-01, C1/C2 e M01–M10 com o inventário de regras da PR #1.
+- Recuperar a razão de fechamento e o diff completo da PR #9.
+- Comparar PR #10 e PR #11 sobre matriz 27, sem duplicar contratos ou assumir que a matriz está integrada no runtime.
+- Reconstruir a ancestralidade e os SHAs atuais das linhas #2–#6, #8–#14, #33, #40, #41, #47, #49, #51, #52 e #53.
+- Completar o corpus de prompts e preservar separadamente texto literal, resumo, hipótese, candidato e lacuna.
+
+## 8. Critério de promoção
+
+Um elemento só pode avançar de candidato para registro consolidado quando houver:
+1. fonte e proveniência verificáveis;
+2. identidade e escopo sem colisão;
+3. definição e classe F/P/L/R justificadas;
+4. relações tipadas e reciprocidade examinada;
+5. mecanismo/contrato compatível com ownership existente;
+6. critério de aceitação e contraexemplo;
+7. evidência proporcional ao estado pretendido;
+8. retorno retroativo aditivo aos registros ancestrais;
+9. read-back da alteração e revisão da genealogia resultante.
+
+**Estado desta entrega:** documento de auditoria adicionado à branch da PR #53. Não houve alteração em `main`, merge, rebase, force-push, modificação de PR ancestral ou alegação de execução semântica global.

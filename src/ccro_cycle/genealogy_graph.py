@@ -152,6 +152,7 @@ def validate_genealogy_graph(graph: Any) -> dict[str, Any]:
             has_law = any(
                 edge.get("source_id") == node_id
                 and edge.get("relation") == "DERIVES_FROM"
+                and _text(edge.get("target_id"))
                 and edge.get("target_id") in node_by_id
                 and node_by_id[edge.get("target_id")].get("kind") == "LAW"
                 for edge in edges if isinstance(edge, Mapping)
@@ -189,7 +190,7 @@ def trace_foundations(graph: Mapping[str, Any], node_id: str) -> dict[str, Any]:
         item.get("id"): item for item in nodes
         if isinstance(item, Mapping) and _text(item.get("id"))
     }
-    if node_id not in node_by_id:
+    if not _text(node_id) or node_id not in node_by_id:
         return {"node_id": node_id, "foundation_ids": [], "gap_ids": [], "paths": [], "complete": False}
     outgoing: dict[str, list[str]] = {}
     for edge in edges if isinstance(edges, list) else []:

@@ -365,3 +365,109 @@ Invariante recebido: o símbolo orienta o desenho; código executado e testado p
 
 A “unidade de medida da relação” continua como requisito de pesquisa e especificação. Não inventar uma métrica única antes de identificar o que é medido, unidade, escala, direção, incerteza, custo e condições de validade.
 
+
+
+---
+
+## 4B. Addendum — reciprocidade entre perspectivas, reação em cadeia e continuidade do ciclo
+
+**Registro:** 2026-12-28, 23:28 (UTC−03:00).  
+**Origem:** nova orientação direta do usuário nesta interação.  
+**Estado:** RECEIVED / CROSS-CUTTING_CANDIDATE / NÃO_CANÔNICO_ATÉ_RECONCILIAÇÃO.  
+**Escopo:** ampliar a reconciliação sem substituir as seções anteriores, a genealogia ou os artefatos já existentes.
+
+### 4B.1 Perspectivas de amplitudes diferentes são entradas relacionais, não descartáveis
+
+O exemplo apresentado pelo usuário esclarece que duas formulações dos três núcleos podem expressar perspectivas com amplitudes diferentes. A perspectiva mais abrangente não deve descartar a menos abrangente: esta pode conter uma distinção, pergunta, regra ou fruto que ainda não foi incorporado pela primeira. A perspectiva menos abrangente, por sua vez, pode receber da mais ampla novos fundamentos e limites.
+
+A relação precisa preservar:
+- identidade, origem, contexto e escopo de cada perspectiva;
+- o que cada uma consegue explicar e o que não consegue;
+- diferenças de amplitude sem converter amplitude em prova automática de verdade;
+- avaliação recíproca A→B e B→A;
+- influência efetiva de cada perspectiva sobre a outra;
+- o terceiro elemento produzido pela relação, com identificador, estado epistêmico e evidência;
+- frutos, limites, divergências e condições de reabertura.
+
+A absorção é cumulativa e não destrutiva. Não equivale a declarar as duas perspectivas idênticas, igualmente abrangentes ou igualmente comprovadas. Uma perspectiva pode ser preservada como fonte histórica e investigativa mesmo quando outra a amplia, corrige ou restringe.
+
+### 4B.2 Estrutura dual e triúna em escalas aninhadas
+
+A formulação recebida mantém três núcleos duais e seis identidades — Brahmā–Sarasvatī, Viṣṇu–Lakṣmī e Śiva–Śakti — em relação triúna. Cada núcleo possui ciclo próprio de início, meio e fim; os ciclos relacionam-se e podem estar aninhados em ciclos de escala maior. O terceiro elemento de uma relação pode tornar-se unidade/polo de uma nova relação em outra escala.
+
+A afirmação de que essa gramática se repete em todas as dimensões, gêneros, graus e escalas é registrada como premissa ontológica/teológica do modelo e orientação de investigação. Sua tradução para software exige contratos e evidências por domínio; não deve ser declarada lei empírica universal por mera analogia.
+
+### 4B.3 Lacuna como gatilho de investigação e expansão em cadeia
+
+Uma estrutura que contenha apenas um rótulo — por exemplo, “Campo da Compreensão = consciência” — não deve ser tratada como definição completa quando faltam fundamento, princípios, leis, regras, mecanismos, relações e condições de operação.
+
+A ausência deve gerar um registro explícito de lacuna e perguntas de investigação. O procedimento proposto é:
+
+1. preservar exatamente o rótulo, a fonte e o contexto em que foi encontrado;
+2. marcar os elementos ausentes como UNKNOWN / SOURCE_MISSING / NOT_DEFINED, conforme o que a evidência permitir;
+3. investigar o que o elemento significa, de onde vem, com o que se relaciona e em que escala atua;
+4. identificar entradas, operações, saídas, precondições, dependências, efeitos, limites e modos de falha;
+5. derivar candidatos a fundamentos, princípios, leis e regras somente quando houver justificativa e proveniência;
+6. relacionar cada candidato a estruturas existentes, procurando equivalência, extensão, restrição, complemento, conflito, dependência ou relação desconhecida;
+7. investigar a cadeia de dependências produzida por cada nova regra, inclusive os fundamentos anteriores que ela exige;
+8. testar os mecanismos correspondentes e registrar o fruto observado, o fruto projetado e o que continua desconhecido.
+
+Uma lacuna pode revelar várias relações e perguntas dependentes, gerando uma expansão em cadeia do mapa da Escada. Isso não autoriza preencher automaticamente todos os nós nem promover cada pergunta a fundamento canônico. Cada nó novo precisa de identidade, proveniência, justificativa, estado e relação rastreável. A exploração pode ser ampla; a execução continua condicionada por permissão, tempo, custo, repetição, segurança e caráter da operação.
+
+### 4B.4 Modelo de grafo genealógico expansivo
+
+O inventário da Escada deve suportar uma rede de nós e relações, não apenas uma lista linear. Nós candidatos incluem fundamento, princípio, lei, regra, mecanismo, contrato, teste, evento, fruto, perspectiva, lacuna e degrau. Relações candidatas incluem:
+- DERIVES_FROM;
+- DEPENDS_ON;
+- SUPPORTS;
+- COMPLEMENTS;
+- EXTENDS;
+- NARROWS;
+- CONFLICTS_WITH;
+- APPLIES_TO;
+- RETROACTIVELY_UPDATES;
+- PRODUCES;
+- FEEDS_NEXT_CYCLE;
+- NOT_APPLICABLE_WITH_REASON.
+
+Cada aresta deve ter origem, direção, contexto, proveniência, estado, evidência e versão. Relações cíclicas são permitidas quando explicitamente identificadas como ciclo; não se deve quebrar uma relação real apenas para forçar o inventário a ser acíclico. A validação deve detectar ciclos não declarados, dependências órfãs, nós sem origem, frutos sem relação e arestas unidirecionais apresentadas falsamente como reciprocidade.
+
+A rede deve preservar tanto o histórico imutável da formulação original quanto as camadas retrospectivas de compreensão atualizada. Atualizar a interpretação não altera causalmente o passado nem reescreve o que a fonte dizia.
+
+### 4B.5 Regra de continuidade: não encerrar no início ou no meio
+
+O trabalho precisa manter uma posição explícita no ciclo início–meio–fim. Quando a operação estiver no meio, a resposta ou execução deve:
+- registrar o checkpoint e o estado exato;
+- preservar os resultados e limites já verificados;
+- identificar o próximo passo determinístico que pode ser executado;
+- continuar esse passo quando houver fonte, permissão e ferramenta disponíveis;
+- declarar bloqueio apenas para a parte realmente impedida, sem encerrar artificialmente as partes executáveis;
+- não declarar conclusão até cumprir os critérios de saída.
+
+Um comentário sobre o que deveria ser feito não substitui a execução disponível. Se a tarefa for extensa, a continuidade pode ser dividida em etapas rastreáveis, mas cada etapa deve deixar um resultado durável e uma posição de retomada.
+
+### 4B.6 Posição atualizada no ciclo — read-back em 2026-12-28, 23:28 (UTC−03:00)
+
+| Camada | Estado observado | Evidência e limite |
+|---|---|---|
+| Captura do Prompt-Mestre v4 | PARTIAL_SOURCE_CAPTURED | Seções 0–2 e parte da seção 3 recebidas; texto termina no meio de R9. P6/L6/R10–R12 e demais trechos não recebidos nesta captura. |
+| Reconstrução documental/código | PARTIAL_READ_BACK | PRs #47, #49 e #50 e artefatos associados consultados; isso não equivale à recuperação integral de todas as conversas ou de todos os repositórios listados no Prompt v4. |
+| Descida retrospectiva como API | REAL_BOUNDED | PR #49 contém `retroactively_apply_rule`, testes e empacotamento; CI push #52 e pull_request #53 reportados SUCCESS com 309 testes e wheel. |
+| Integração ao ciclo global | NOT_INTEGRATED | Read-back da PR #49 registra que `engine_v2.py` não importa/chama `rung_ladder.py` e que não há ledger persistido conectado à API. |
+| Reconciliação normativa v4 | IN_PROGRESS | Crosswalk parcial; IDs candidatos preservados; colisões e lacunas não resolvidas continuam explícitas. |
+| Descida sobre todo o histórico | PENDING / SCOPE_NOT_PROVEN | Não há prova de aplicação semântica a todo o corpus histórico. |
+| Manifestação federada/E2E | NOT_DEMONSTRATED | Não inferir integração global a partir de testes unitários, suíte ou wheel. |
+| Encerramento do ciclo | NOT_REACHED | Posição permanece MEIO. |
+
+### 4B.7 Próxima sequência executável
+
+1. Continuar a recuperação dos documentos, prompts, registros, schemas, validadores, testes e relações nos repositórios enumerados pelo usuário, preservando a distinção entre fonte primária, resumo recuperado e estado atual.
+2. Completar o crosswalk dos candidatos v4 recebidos, sem inventar o restante de R9 nem P6/L6/R10–R12.
+3. Auditar os mecanismos existentes da PR #49 contra a nova exigência de expansão em cadeia e reciprocidade entre perspectivas; reutilizar o que já está implementado e registrar lacunas reais.
+4. Identificar o menor caminho seguro para conectar a API de descida ao ciclo global, sem modificar `engine_v2.py` antes de entender seus contratos, dependências, estados, efeitos e testes.
+5. Atualizar a Escada por camadas versionadas, com nós e arestas rastreáveis, e executar os testes proporcionais a cada mudança.
+6. Ler de volta arquivos, SHAs, commits e CI; manter as PRs Draft e a main inalterada até revisão e autorização.
+
+**Regra de reabertura:** qualquer perspectiva nova, fonte recuperada, regra derivada, relação assimétrica, lacuna antes invisível, fruto adverso, falha de mecanismo ou mudança de contrato deve reabrir o escopo afetado e provocar nova descida aos fundamentos anteriores pertinentes.
+
+**Regra de encerramento:** o ciclo só termina no escopo declarado quando a fonte desse escopo foi reconciliada, os degraus anteriores pertinentes foram avaliados, os mecanismos foram manifestados e testados, os frutos e limites foram registrados e a própria reconciliação passou por autoauditoria.

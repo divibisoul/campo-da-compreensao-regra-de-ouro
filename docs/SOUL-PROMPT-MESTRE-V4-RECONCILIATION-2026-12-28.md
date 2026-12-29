@@ -115,7 +115,7 @@ Foi acrescentada a função `retroactively_apply_rule`:
 
 Testes em `tests/test_rung_ladder.py` cobrem aplicação a todos os degraus anteriores, preservação das camadas, fronteira evolutiva, avaliação explícita de não aplicabilidade, rejeição atômica de escopo incompleto e rejeição controlada de chaves de avaliação malformadas. O ciclo distingue degraus efetivamente aplicados dos avaliados como não aplicáveis, com contagens explícitas.
 
-**Estado atualizado após CI e readback:** REAL_BOUNDED para implementação, testes automatizados e empacotamento no HEAD `70e166b0db6234c1c4fc2d2f1eb48b4cb9dc0e4f`. A API `retroactively_apply_rule` ainda não é importada nem chamada por `engine_v2.py`; não há ledger persistido de degraus conectado a ela. Portanto, é uma capacidade de biblioteca testada, mas ainda opt-in: não comprova execução semântica em todo o histórico nem integração global do SOUL.
+**Estado atualizado após CI e readback:** REAL_BOUNDED para a API de descida, validador de reciprocidade entre perspectivas, testes automatizados e empacotamento no HEAD de código `3dc844caf069f51fa62ceea1a828d7b07978ce14`; 309 testes passaram nos workflows push e pull_request. A API `retroactively_apply_rule` ainda não é importada nem chamada por `engine_v2.py`; não há ledger persistido de degraus conectado a ela. Portanto, é uma capacidade de biblioteca testada, mas ainda opt-in: não comprova execução semântica em todo o histórico nem integração global do SOUL.
 
 ## 4. Diretriz transversal recebida: reciprocidade entre perspectivas de diferentes amplitudes
 
@@ -125,7 +125,7 @@ Testes em `tests/test_rung_ladder.py` cobrem aplicação a todos os degraus ante
 
 Uma perspectiva mais estreita não deve ser descartada apenas por ser menos abrangente. Ela pode conter observações, distinções ou regras que a perspectiva mais ampla ainda não reconheceu. A perspectiva mais ampla também pode revelar relações e limites que a perspectiva estreita não alcança. Ambas devem permanecer identificáveis e entrar em relação.
 
-Mecanismo proposto:
+Mecanismo de relação — proposta conceitual ainda não canônica, com validador estrutural implementado nesta branch:
 1. Preservar cada perspectiva com identidade, origem, contexto, escala, escopo e proveniência.
 2. Registrar o que cada perspectiva consegue observar, o que não alcança, seus fundamentos, pressupostos, evidências e limites.
 3. Comparar convergências, divergências, complementaridades e incompatibilidades sem fundir as identidades.
@@ -134,6 +134,8 @@ Mecanismo proposto:
 6. Produzir um registro relacional com identificador, contribuição de cada polo, lacunas, fruto emergente e estado epistêmico.
 7. Transformar frutos úteis em regras e mecanismos, aplicando-os retrospectivamente aos degraus pertinentes.
 8. Manter conflito aberto quando não houver evidência suficiente.
+9. No ciclo com domínio `perspective_comparison`, o validador `validate_dual_triad_cycle` chama `_validate_perspective_exchange`: exige dois polos com identidade distinta, escopo relativo explícito, proveniência de ambos, avaliação A→B e B→A, influência recíproca, ausência de descarte/equivalência/fusão automática e um terceiro elemento compartilhado com o fruto da relação.
+10. Cada direção deve ter resultado ou uma não aplicabilidade justificada; frutos só podem ser marcados como validados quando houver referências de evidência. A proposta permanece `PROPOSED_NOT_CANONIZED`.
 
 **Prevenção da falha do mecanismo:** acolher perspectivas não significa declarar todas igualmente verdadeiras, equivalentes ou compatíveis. Não realizar falsa harmonização, relativismo automático ou votação por quantidade de perspectivas. A qualidade da evidência, a coerência, o domínio e os limites de cada afirmação continuam examinados. Nenhuma perspectiva é descartada antes da investigação; nenhuma é promovida sem critério.
 
@@ -146,7 +148,7 @@ Mecanismo proposto:
 | Dual: dois polos complementares e identificáveis | `data/relational-core.v1.json`, `src/ccro_cycle/relational_core.py` | Contrato estrutural existente; não prova simbiose universal em runtime. |
 | Triúno: relação gera terceiro com ID | núcleo relacional, contratos de fruto e registros | Estrutura parcial existente; fruto depende de aplicação e evidência por caso. |
 | Cíclico: fim volta como entrada | engines, horizon, recovery registry e rung ladder | Ciclos e filas existem; não inferir execução de todos os alvos. |
-| Simbiótico: reciprocidade medida | producer/consumer, relation scopes e fruit status | Indicadores parciais; métrica de reciprocidade ainda não validada. |
+| Simbiótico: reciprocidade medida | producer/consumer, relation scopes, fruit status e validador de perspectivas | Reciprocidade A↔B é exigida estruturalmente no ciclo de perspectivas; métrica quantitativa de reciprocidade ainda não validada. |
 | Expansivo: escala anterior provada antes da seguinte | append sequencial de degraus e gates | Gate local existe; expansão federada global permanece pendente. |
 | Universal: regras auditam também a si mesmas | CC×CC, RO×RO, CC×RO, RO×CC nos contratos | Contrato estrutural; cobertura operacional total não demonstrada. |
 | 360°: eixos examinados em ida e volta | inventários e matrizes existentes | Escopo por passagem deve ser explícito; não declarar varredura integral sem evidência. |

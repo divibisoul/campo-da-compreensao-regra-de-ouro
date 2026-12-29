@@ -17,6 +17,7 @@ NODE_KINDS = {
     "SELF_CONTROL_ARCHITECTURE", "RULE_FAMILY_INVENTORY", "RULE_FAMILY",
     "FAILURE_MODE", "LIFECYCLE_STAGE", "RECURSIVE_RELATION",
     "DISCIPLINE_FPLR_INVENTORY", "DISCIPLINE_DOMAIN",
+    "DISCIPLINE_SOURCE_REGISTRY", "DISCIPLINE_SOURCE",
 }
 NODE_STATUSES = {
     "RECEIVED", "CANDIDATE", "REGISTERED", "IMPLEMENTED", "TESTED",
@@ -39,7 +40,7 @@ EDGE_RELATIONS = {
     "EVIDENCE_GATE", "RECURSIVE_AUDIT", "RETEST", "REPAIR_FEEDBACK",
     "PRESERVE_THEN_RETIRE", "HAS_RULE_FAMILY", "HAS_LIFECYCLE_ITEM",
     "MONITORS_FAILURE_MODE", "HAS_RECURSIVE_RELATION", "RELATES_TO",
-    "HAS_CANDIDATE_FPLR_RECORD", "HAS_DISCIPLINE_DOMAIN",
+    "HAS_CANDIDATE_FPLR_RECORD", "HAS_DISCIPLINE_DOMAIN", "HAS_PRIMARY_SOURCE",
 }
 EDGE_STATUSES = {
     "PROPOSED", "OBSERVED", "VALIDATED", "BLOCKED_SOURCE",
@@ -500,6 +501,57 @@ def validate_discipline_fplr_inventory(graph: Any) -> dict[str, Any]:
     return {"valid": not any(item["severity"] == "ERROR" for item in findings), "findings": findings, "skipped": False}
 
 
+
+def validate_discipline_primary_sources(graph: Any) -> dict[str, Any]:
+    """Validate retrieved sources while preventing premature F/P/L/R crosswalk."""
+    metadata = graph.get("discipline_primary_sources") if isinstance(graph, Mapping) else None
+    if metadata is None:
+        return {"valid": True, "findings": [], "skipped": True}
+    findings: list[dict[str, str]] = []
+    if not isinstance(metadata, Mapping):
+        return {"valid": False, "findings": [_finding("DISCIPLINE_SOURCE_METADATA_INVALID", "discipline_primary_sources", "Source registry metadata must be an object.")], "skipped": False}
+    nodes = graph.get("nodes", [])
+    node_by_id = {
+        item.get("id"): item for item in nodes
+        if isinstance(item, Mapping) and _text(item.get("id"))
+    } if isinstance(nodes, list) else {}
+    edges = graph.get("edges", [])
+    edge_set = {
+        (edge.get("source_id"), edge.get("target_id"), edge.get("relation"))
+        for edge in edges if isinstance(edge, Mapping)
+        and _text(edge.get("source_id")) and _text(edge.get("target_id")) and _text(edge.get("relation"))
+    } if isinstance(edges, list) else set()
+    registry_id = metadata.get("registry_node_id")
+    registry = node_by_id.get(registry_id) if _text(registry_id) else None
+    if not isinstance(registry, Mapping) or registry.get("kind") != "DISCIPLINE_SOURCE_REGISTRY":
+        findings.append(_finding("DISCIPLINE_SOURCE_REGISTRY_REQUIRED", "discipline_primary_sources.registry_node_id", "Primary source registry node must resolve."))
+    source_ids = metadata.get("source_node_ids")
+    if not isinstance(source_ids, list) or len(source_ids) != 13 or any(not _text(x) for x in source_ids):
+        findings.append(_finding("DISCIPLINE_SOURCE_COUNT_INVALID", "discipline_primary_sources.source_node_ids", "Exactly 13 retrieved source records must be represented."))
+    else:
+        for source_id in source_ids:
+            source = node_by_id.get(source_id)
+            if not isinstance(source, Mapping) or source.get("kind") != "DISCIPLINE_SOURCE":
+                findings.append(_finding("DISCIPLINE_SOURCE_NODE_INVALID", "nodes." + str(source_id), "Source record must resolve with kind DISCIPLINE_SOURCE."))
+                continue
+            record = source.get("source_record", {})
+            if source.get("status") != "RECEIVED" or source.get("crosswalk_state") != "UNMAPPED_SOURCE_REVIEW_PENDING":
+                findings.append(_finding("DISCIPLINE_SOURCE_PREMATURE_PROMOTION", "nodes." + str(source_id), "Retrieved sources remain received and unmapped until semantic review."))
+            if not _text(record.get("url")) or not _text(record.get("epistemic_type")) or not _text(record.get("source_type")):
+                findings.append(_finding("DISCIPLINE_SOURCE_METADATA_INCOMPLETE", "nodes." + str(source_id), "Each source needs URL, source type and epistemic type."))
+            if (registry_id, source_id, "HAS_PRIMARY_SOURCE") not in edge_set:
+                findings.append(_finding("DISCIPLINE_SOURCE_REGISTRY_EDGE_MISSING", "edges", "Registry-to-source edge missing for " + str(source_id) + "."))
+            if any(source == source_id and target.startswith(("DF-F","DF-P","DF-L","DF-R")) and relation in {"POTENTIAL_CROSSWALK_TO","SUPPORTS","DERIVES_FROM"} for source, target, relation in edge_set):
+                findings.append(_finding("DISCIPLINE_SOURCE_CROSSWALK_PREMATURE", "edges", "No source-to-F/P/L/R mapping is validated yet."))
+    if metadata.get("primary_source_per_df_fplr_record_mapped") != 0:
+        findings.append(_finding("DISCIPLINE_SOURCE_CROSSWALK_OVERCLAIM", "discipline_primary_sources.primary_source_per_df_fplr_record_mapped", "No individual DF-F/P/L/R record has a validated source mapping yet."))
+    gap_id = metadata.get("crosswalk_gap_node_id")
+    gap = node_by_id.get(gap_id) if _text(gap_id) else None
+    if not isinstance(gap, Mapping) or gap.get("kind") != "GAP" or gap.get("status") != "BLOCKED_SOURCE":
+        findings.append(_finding("DISCIPLINE_SOURCE_CROSSWALK_GAP_REQUIRED", "discipline_primary_sources.crosswalk_gap_node_id", "The unmapped source-to-record crosswalk must remain a blocked gap."))
+    return {"valid": not any(item["severity"] == "ERROR" for item in findings), "findings": findings, "skipped": False}
+
+
 def validate_genealogy_graph(graph: Any) -> dict[str, Any]:
     """Validate graph identities, provenance, edges and rule-to-foundation traceability."""
     findings: list[dict[str, str]] = []
@@ -667,6 +719,8 @@ def validate_genealogy_graph(graph: Any) -> dict[str, Any]:
         findings.extend(validate_rule_family_inventory(graph)["findings"])
     if "discipline_fplr_inventory" in graph:
         findings.extend(validate_discipline_fplr_inventory(graph)["findings"])
+    if "discipline_primary_sources" in graph:
+        findings.extend(validate_discipline_primary_sources(graph)["findings"])
 
     errors = [item for item in findings if item["severity"] == "ERROR"]
     return {

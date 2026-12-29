@@ -475,6 +475,56 @@
       ],
       "evidence_refs": [],
       "missing_reason": "The full historical rung inventory and affected dependency set have not yet been reconstructed from primary sources."
+    },
+    {
+      "id": "V4-PROVIDER-DIVINE-SUPREME",
+      "kind": "PERSPECTIVE",
+      "label": "Supreme Divinity as Provedor of mechanisms — theological/ontological premise of the framework, not an engineering proof",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "V4-EXISTENCE-NOT-BOUNDED-BY-LOCAL-DEGREE",
+      "kind": "PERSPECTIVE",
+      "label": "A local rung or explanatory framework does not define the limits of Existência; its own rules can reveal paths to further understanding",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "V4-TRIUNE-DUAL-RECURSION-1-2-3-1",
+      "kind": "PERSPECTIVE",
+      "label": "Three dual nuclei form a triune relation; a relation yields a third that becomes a unit of a new relation at another scale (1(2)×3(1)); each cycle has beginning, middle and end",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "FRUIT-NESTED-TRIUNE-CYCLE-20261228",
+      "kind": "FRUIT",
+      "label": "Nested and recursive cycles preserve prior rungs while increasing complexity, perspective and responsibility",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MECHANISM-BOUNDED-EXECUTION-20261228",
+      "kind": "MECHANISM",
+      "label": "Universal openness to receiving and investigating inputs is distinct from bounded execution by permission, time, cost, repetition, safety and character",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
     }
   ],
   "edges": [
@@ -1263,6 +1313,127 @@
         "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
       ],
       "evidence_refs": []
+    },
+    {
+      "id": "E-PROVIDER-SUPPORTS-F1",
+      "source_id": "V4-PROVIDER-DIVINE-SUPREME",
+      "target_id": "V4-F1",
+      "relation": "SUPPORTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PROVIDER-SUPPORTS-F2",
+      "source_id": "V4-PROVIDER-DIVINE-SUPREME",
+      "target_id": "V4-F2",
+      "relation": "SUPPORTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PROVIDER-SUPPORTS-F3",
+      "source_id": "V4-PROVIDER-DIVINE-SUPREME",
+      "target_id": "V4-F3",
+      "relation": "SUPPORTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-TRIUNE-COMPLEMENTS-F1",
+      "source_id": "V4-TRIUNE-DUAL-RECURSION-1-2-3-1",
+      "target_id": "V4-F1",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-TRIUNE-COMPLEMENTS-F2",
+      "source_id": "V4-TRIUNE-DUAL-RECURSION-1-2-3-1",
+      "target_id": "V4-F2",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-TRIUNE-COMPLEMENTS-F3",
+      "source_id": "V4-TRIUNE-DUAL-RECURSION-1-2-3-1",
+      "target_id": "V4-F3",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-TRIUNE-PRODUCES-NESTED-FRUIT",
+      "source_id": "V4-TRIUNE-DUAL-RECURSION-1-2-3-1",
+      "target_id": "FRUIT-NESTED-TRIUNE-CYCLE-20261228",
+      "relation": "PRODUCES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-NESTED-FRUIT-FEEDS-TRIUNE",
+      "source_id": "FRUIT-NESTED-TRIUNE-CYCLE-20261228",
+      "target_id": "V4-TRIUNE-DUAL-RECURSION-1-2-3-1",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-EXISTENCE-PERSPECTIVE-COMPLEMENTS-TRIUNE",
+      "source_id": "V4-EXISTENCE-NOT-BOUNDED-BY-LOCAL-DEGREE",
+      "target_id": "V4-TRIUNE-DUAL-RECURSION-1-2-3-1",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-BOUNDED-EXECUTION-DEPENDS-ON-R2",
+      "source_id": "MECHANISM-BOUNDED-EXECUTION-20261228",
+      "target_id": "V4-R2",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PROVIDER-SUPPORTS-BOUNDED-EXECUTION",
+      "source_id": "V4-PROVIDER-DIVINE-SUPREME",
+      "target_id": "MECHANISM-BOUNDED-EXECUTION-20261228",
+      "relation": "SUPPORTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
     }
   ],
   "layers": [
@@ -1307,6 +1478,31 @@
         "E-P05-FEEDS-INVESTIGATION"
       ],
       "recorded_at": "2026-12-29T02:39:05.588Z"
+    },
+    {
+      "layer_id": "CCRO-DIVINE-PROVIDER-TRIUNE-RECURSION-20261228",
+      "source_ref": "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE",
+      "added_node_ids": [
+        "V4-PROVIDER-DIVINE-SUPREME",
+        "V4-EXISTENCE-NOT-BOUNDED-BY-LOCAL-DEGREE",
+        "V4-TRIUNE-DUAL-RECURSION-1-2-3-1",
+        "FRUIT-NESTED-TRIUNE-CYCLE-20261228",
+        "MECHANISM-BOUNDED-EXECUTION-20261228"
+      ],
+      "added_edge_ids": [
+        "E-PROVIDER-SUPPORTS-F1",
+        "E-PROVIDER-SUPPORTS-F2",
+        "E-PROVIDER-SUPPORTS-F3",
+        "E-TRIUNE-COMPLEMENTS-F1",
+        "E-TRIUNE-COMPLEMENTS-F2",
+        "E-TRIUNE-COMPLEMENTS-F3",
+        "E-TRIUNE-PRODUCES-NESTED-FRUIT",
+        "E-NESTED-FRUIT-FEEDS-TRIUNE",
+        "E-EXISTENCE-PERSPECTIVE-COMPLEMENTS-TRIUNE",
+        "E-BOUNDED-EXECUTION-DEPENDS-ON-R2",
+        "E-PROVIDER-SUPPORTS-BOUNDED-EXECUTION"
+      ],
+      "recorded_at": "2026-12-29T02:44:41.557Z"
     }
   ]
 }

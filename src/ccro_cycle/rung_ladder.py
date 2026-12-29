@@ -454,6 +454,8 @@ def retroactively_apply_rule(
     if any(isinstance(item, dict) and item.get("cycle_id") == cycle_id for item in cycles):
         raise ValueError(f"retroactive cycle already exists: {cycle_id}")
 
+    applied_rung_ids: list[str] = []
+    not_applicable_rung_ids: list[str] = []
     for rung in rungs:
         rung_id = rung["rung_id"]
         application = applications_by_rung[rung_id]
@@ -469,6 +471,10 @@ def retroactively_apply_rule(
             )
         if status == "NOT_APPLICABLE_WITH_REASON" and not str(item.get("effect", "")).strip():
             raise ValueError(f"NOT_APPLICABLE_WITH_REASON requires a reason for {rung_id}")
+        if status == "APPLIED":
+            applied_rung_ids.append(rung_id)
+        else:
+            not_applicable_rung_ids.append(rung_id)
 
         existing_applications = rung.get("rule_applications")
         existing_layers = rung.get("layers")
@@ -498,7 +504,11 @@ def retroactively_apply_rule(
         "beginning": "A newly registered mandatory rule enters the retrospective cycle.",
         "middle": "Every existing rung receives an explicit application or reasoned non-applicability assessment.",
         "end": "The rule is appended to every existing rung without erasing prior layers or lowering the developmental frontier.",
-        "status": "APPLIED_TO_ALL_EXISTING_RUNGS",
+        "status": "ASSESSED_ALL_EXISTING_RUNGS",
+        "applied_rung_ids": applied_rung_ids,
+        "not_applicable_rung_ids": not_applicable_rung_ids,
+        "applied_count": len(applied_rung_ids),
+        "not_applicable_count": len(not_applicable_rung_ids),
         "recorded_at": _stamp(),
     })
     return result

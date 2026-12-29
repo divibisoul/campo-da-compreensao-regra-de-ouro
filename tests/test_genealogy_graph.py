@@ -1,0 +1,132 @@
+import json
+import unittest
+from copy import deepcopy
+from pathlib import Path
+
+from ccro_cycle.genealogy_graph import (
+    append_genealogy_layer,
+    expansion_frontier,
+    trace_foundations,
+    validate_genealogy_graph,
+)
+
+
+class GenealogyGraphTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        root = Path(__file__).resolve().parents[1]
+        cls.graph = json.loads(
+            (root / "data" / "ccro-prompt-v4-candidate-genealogy.v1.json").read_text(
+                encoding="utf-8"
+            )
+        )
+
+    def test_partial_v4_graph_validates_without_canonization(self):
+        result = validate_genealogy_graph(self.graph)
+        self.assertTrue(result["valid"], result["findings"])
+        self.assertEqual(self.graph["state"], "PROPOSED_NOT_CANONIZED")
+        self.assertGreaterEqual(result["node_count"], 30)
+        self.assertGreaterEqual(result["edge_count"], 40)
+
+    def test_rule_trace_reaches_its_foundation(self):
+        result = trace_foundations(self.graph, "V4-R1")
+        self.assertEqual(result["foundation_ids"], ["V4-F1"])
+        self.assertTrue(result["complete"])
+
+    def test_incomplete_rule_fragment_remains_a_gap(self):
+        result = trace_foundations(self.graph, "V4-R9-FRAGMENT")
+        self.assertEqual(result["gap_ids"], ["V4-R9-FRAGMENT"])
+        self.assertFalse(result["complete"])
+
+    def test_frontier_exposes_source_gaps_and_historical_candidates(self):
+        frontier = expansion_frontier(self.graph)
+        self.assertIn("V4-GAP-F3-SECOND-PRINCIPLE", frontier["gap_ids"])
+        self.assertIn("V4-GAP-L5-SECOND-RULE", frontier["gap_ids"])
+        self.assertIn("V2-SUMMARY-P6", frontier["candidate_ids"])
+        self.assertIn("V2-SUMMARY-R12", frontier["candidate_ids"])
+
+    def test_append_genealogy_layer_preserves_existing_history(self):
+        original = deepcopy(self.graph)
+        new_node = {
+            "id": "TEST-CASCADE-MECHANISM-01",
+            "kind": "MECHANISM",
+            "label": "Mechanism candidate derived from a new investigation",
+            "status": "CANDIDATE",
+            "provenance_refs": ["TEST_SOURCE_01"],
+            "evidence_refs": [],
+        }
+        new_edge = {
+            "id": "TEST-CASCADE-EDGE-01",
+            "source_id": "TEST-CASCADE-MECHANISM-01",
+            "target_id": "V4-R1",
+            "relation": "DEPENDS_ON",
+            "status": "PROPOSED",
+            "provenance_refs": ["TEST_SOURCE_01"],
+            "evidence_refs": [],
+        }
+        updated = append_genealogy_layer(
+            self.graph,
+            layer_id="TEST-LAYER-01",
+            source_ref="TEST_SOURCE_01",
+            nodes=[new_node],
+            edges=[new_edge],
+        )
+        self.assertEqual(len(updated["nodes"]), len(original["nodes"]) + 1)
+        self.assertEqual(len(updated["edges"]), len(original["edges"]) + 1)
+        self.assertEqual(len(original["nodes"]), len(self.graph["nodes"]))
+        self.assertEqual(updated["nodes"][:len(original["nodes"])], original["nodes"])
+        self.assertEqual(updated["edges"][:len(original["edges"])], original["edges"])
+        self.assertEqual(updated["layers"][-1]["added_node_ids"], ["TEST-CASCADE-MECHANISM-01"])
+
+    def test_append_cannot_overwrite_existing_node_identity(self):
+        node = deepcopy(self.graph["nodes"][0])
+        with self.assertRaisesRegex(ValueError, "replace or duplicate"):
+            append_genealogy_layer(
+                self.graph,
+                layer_id="TEST-LAYER-DUPLICATE",
+                source_ref="TEST_SOURCE_02",
+                nodes=[node],
+                edges=[],
+            )
+
+    def test_validated_edge_requires_evidence(self):
+        graph = deepcopy(self.graph)
+        graph["edges"][0]["status"] = "VALIDATED"
+        graph["edges"][0]["evidence_refs"] = []
+        result = validate_genealogy_graph(graph)
+        self.assertIn(
+            "GRAPH_VALIDATED_EDGE_WITHOUT_EVIDENCE",
+            {item["code"] for item in result["findings"]},
+        )
+
+    def test_unresolved_edge_endpoint_fails_closed(self):
+        graph = deepcopy(self.graph)
+        graph["edges"][0]["target_id"] = "MISSING-NODE"
+        result = validate_genealogy_graph(graph)
+        self.assertIn(
+            "GRAPH_EDGE_TARGET_UNRESOLVED",
+            {item["code"] for item in result["findings"]},
+        )
+
+    def test_gap_without_reason_fails_closed(self):
+        graph = deepcopy(self.graph)
+        gap = next(node for node in graph["nodes"] if node["kind"] == "GAP")
+        del gap["missing_reason"]
+        result = validate_genealogy_graph(graph)
+        self.assertIn(
+            "GRAPH_NODE_GAP_REASON_REQUIRED",
+            {item["code"] for item in result["findings"]},
+        )
+
+    def test_summary_only_historical_rules_remain_candidates(self):
+        result = validate_genealogy_graph(self.graph)
+        warning_codes = {item["code"] for item in result["findings"] if item["severity"] == "WARNING"}
+        self.assertIn("GRAPH_RULE_TRACE_BLOCKED_SOURCE", warning_codes)
+        self.assertEqual(
+            next(node for node in self.graph["nodes"] if node["id"] == "V2-SUMMARY-R10")["status"],
+            "CANDIDATE",
+        )
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -520,5 +520,24 @@ class GenealogyGraphTests(unittest.TestCase):
         self.assertEqual(set(metadata["recursive_relation_node_ids"]), {"CCRO-REL-01","CCRO-REL-02","CCRO-REL-03","CCRO-REL-04"})
         self.assertTrue(validate_genealogy_graph(self.graph)["valid"])
 
+
+    def test_cross_discipline_fplr_candidates_preserve_law_kinds_and_no_auto_parentage(self):
+        metadata = self.graph["discipline_fplr_inventory"]
+        nodes = {item["id"]: item for item in self.graph["nodes"]}
+        self.assertEqual(len(metadata["foundation_node_ids"]), 6)
+        self.assertEqual(len(metadata["principle_node_ids"]), 15)
+        self.assertEqual(len(metadata["law_node_ids"]), 14)
+        self.assertEqual(len(metadata["rule_node_ids"]), 16)
+        self.assertEqual(len(metadata["domain_catalog"]), 15)
+        for law_id in metadata["law_node_ids"]:
+            self.assertTrue(nodes[law_id]["law_kind"])
+            self.assertEqual(nodes[law_id]["status"], "CANDIDATE")
+        for rule_id in metadata["rule_node_ids"]:
+            self.assertEqual(nodes[rule_id]["source_detail_state"], "SUMMARY_ONLY")
+            self.assertFalse(any(e["source_id"] == rule_id and e["relation"] == "DERIVES_FROM" for e in self.graph["edges"]))
+        self.assertEqual(metadata["primary_source_per_record_recovered"], 0)
+        self.assertEqual(nodes["GAP-DISCIPLINE-PRIMARY-SOURCES-CROSSWALK"]["status"], "BLOCKED_SOURCE")
+        self.assertTrue(validate_genealogy_graph(self.graph)["valid"])
+
 if __name__ == "__main__":
     unittest.main()

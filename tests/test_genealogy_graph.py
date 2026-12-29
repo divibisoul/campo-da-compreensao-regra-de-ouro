@@ -535,7 +535,7 @@ class GenealogyGraphTests(unittest.TestCase):
         for rule_id in metadata["rule_node_ids"]:
             self.assertEqual(nodes[rule_id]["source_detail_state"], "SUMMARY_ONLY")
             self.assertFalse(any(e["source_id"] == rule_id and e["relation"] == "DERIVES_FROM" for e in self.graph["edges"]))
-        self.assertEqual(metadata["primary_source_per_record_recovered"], 0)
+        self.assertEqual(metadata["primary_source_per_record_recovered"], 1)
         self.assertEqual(nodes["GAP-DISCIPLINE-PRIMARY-SOURCES-CROSSWALK"]["status"], "BLOCKED_SOURCE")
         self.assertTrue(validate_genealogy_graph(self.graph)["valid"])
 
@@ -547,9 +547,9 @@ class GenealogyGraphTests(unittest.TestCase):
         for source_id in metadata["source_node_ids"]:
             self.assertEqual(nodes[source_id]["kind"], "DISCIPLINE_SOURCE")
             self.assertEqual(nodes[source_id]["status"], "RECEIVED")
-            self.assertIn(nodes[source_id]["crosswalk_state"], {"UNMAPPED_SOURCE_REVIEW_PENDING", "CANDIDATE_CROSSWALK_REVIEW_PENDING"})
+            self.assertIn(nodes[source_id]["crosswalk_state"], {"UNMAPPED_SOURCE_REVIEW_PENDING", "CANDIDATE_CROSSWALK_REVIEW_PENDING", "PARTIAL_CROSSWALK_VALIDATION"})
             self.assertTrue(nodes[source_id]["source_record"]["epistemic_type"])
-        self.assertEqual(metadata["primary_source_per_df_fplr_record_mapped"], 0)
+        self.assertEqual(metadata["primary_source_per_df_fplr_record_mapped"], 1)
         self.assertEqual(nodes["DISCIPLINE-SRC-14"]["source_record"]["epistemic_type"], "MATHEMATICAL_INFORMATION_THEORY")
         self.assertEqual(nodes["DISCIPLINE-SRC-17"]["source_record"]["epistemic_type"], "BIOPHYSICAL_NEURON_MODEL")
         self.assertEqual(nodes["DISCIPLINE-SRC-22"]["source_record"]["epistemic_type"], "EPISTEMOLOGICAL_PROPOSAL")
@@ -562,15 +562,31 @@ class GenealogyGraphTests(unittest.TestCase):
         metadata = self.graph["discipline_primary_sources"]
         nodes = {item["id"]: item for item in self.graph["nodes"]}
         edges = [e for e in self.graph["edges"] if e.get("crosswalk_state") == "CANDIDATE_UNVALIDATED"]
-        self.assertEqual(len(edges), 49)
-        self.assertEqual(metadata["candidate_crosswalk_count"], 49)
-        self.assertEqual(metadata["semantic_crosswalks_validated"], 0)
+        self.assertEqual(len(edges), 47)
+        self.assertEqual(metadata["candidate_crosswalk_count"], 47)
+        self.assertEqual(metadata["semantic_crosswalks_validated"], 2)
         for edge in edges:
             self.assertEqual(edge["relation"], "POTENTIAL_CROSSWALK_TO")
             self.assertEqual(edge["status"], "PROPOSED")
             for field in ("rationale", "non_equivalence", "assumptions", "scope_limit"):
                 self.assertTrue(edge[field])
         self.assertEqual(nodes["DISCIPLINE-SRC-02"]["crosswalk_state"], "CANDIDATE_CROSSWALK_REVIEW_PENDING")
+        self.assertTrue(validate_genealogy_graph(self.graph)["valid"])
+
+
+    def test_w3c_provenance_support_is_partially_validated_without_canonizing_df_p04(self):
+        nodes = {item["id"]: item for item in self.graph["nodes"]}
+        edges = {item["id"]: item for item in self.graph["edges"]}
+        for edge_id in ("XW-SRC02-DF-P04", "XW-SRC03-DF-P04"):
+            edge = edges[edge_id]
+            self.assertEqual(edge["relation"], "SUPPORTS")
+            self.assertEqual(edge["status"], "VALIDATED")
+            self.assertEqual(edge["crosswalk_state"], "VALIDATED_PARTIAL_SUPPORT")
+            self.assertTrue(edge["evidence_refs"])
+            self.assertEqual(edge["validation"]["decision"], "VALIDATED_PARTIAL_SUPPORT")
+        self.assertEqual(nodes["DF-P04"]["status"], "CANDIDATE")
+        self.assertEqual(nodes["DISCIPLINE-SRC-02"]["crosswalk_state"], "PARTIAL_CROSSWALK_VALIDATION")
+        self.assertEqual(nodes["DISCIPLINE-SRC-03"]["crosswalk_state"], "PARTIAL_CROSSWALK_VALIDATION")
         self.assertTrue(validate_genealogy_graph(self.graph)["valid"])
 
 if __name__ == "__main__":

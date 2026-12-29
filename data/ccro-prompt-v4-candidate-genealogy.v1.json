@@ -5329,6 +5329,146 @@
         "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
       ],
       "evidence_refs": []
+    },
+    {
+      "id": "GAP-001",
+      "kind": "GAP",
+      "label": "Lista literal completa das 77 perguntas mencionadas",
+      "status": "BLOCKED_SOURCE",
+      "missing_reason": "A fonte integral das 77 perguntas não foi recuperada.",
+      "source_detail_state": "SOURCE_GAP_PRESERVED",
+      "provenance_refs": [
+        "docs/ESTADO-INICIAL.md",
+        "records/sources/README.md",
+        "data/manifestations.v6.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "GAP-002",
+      "kind": "GAP",
+      "label": "Questionário de Fundação: 46 perguntas / 9 blocos",
+      "status": "BLOCKED_SOURCE",
+      "missing_reason": "O texto integral do questionário de 46 perguntas em 9 blocos não foi recuperado.",
+      "source_detail_state": "SOURCE_GAP_PRESERVED",
+      "provenance_refs": [
+        "docs/ESTADO-INICIAL.md",
+        "records/sources/README.md",
+        "data/manifestations.v6.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "GAP-003",
+      "kind": "GAP",
+      "label": "Prompt-Mestre do CC: 16 seções",
+      "status": "BLOCKED_SOURCE",
+      "missing_reason": "O texto integral do Prompt-Mestre com 16 seções não foi recuperado.",
+      "source_detail_state": "SOURCE_GAP_PRESERVED",
+      "provenance_refs": [
+        "docs/ESTADO-INICIAL.md",
+        "records/sources/README.md",
+        "data/manifestations.v6.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "GAP-004",
+      "kind": "GAP",
+      "label": "Nove fases SDTAN",
+      "status": "BLOCKED_SOURCE",
+      "missing_reason": "As definições canônicas das nove fases SDTAN não foram recuperadas; não inferir.",
+      "source_detail_state": "SOURCE_GAP_PRESERVED",
+      "provenance_refs": [
+        "docs/ESTADO-INICIAL.md",
+        "records/sources/README.md",
+        "data/manifestations.v6.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "GAP-005",
+      "kind": "GAP",
+      "label": "Oito estados",
+      "status": "BLOCKED_SOURCE",
+      "missing_reason": "O snapshot inicial marcava os oito estados como bloqueados. A manifestação v6 fornece oito nomes e significados recebidos, mas o crosswalk com a formulação canônica, critérios de transição e integração operacional ainda não foi reconciliado.",
+      "source_detail_state": "PARTIAL_RECOVERY_WITH_CANONICAL_CROSSWALK_PENDING",
+      "provenance_refs": [
+        "docs/ESTADO-INICIAL.md",
+        "records/sources/README.md",
+        "data/manifestations.v6.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "GAP-006",
+      "kind": "GAP",
+      "label": "Seis classes canônicas",
+      "status": "BLOCKED_SOURCE",
+      "missing_reason": "A manifestação v6 contém seis classes de nutrição internas ao modelo; não há evidência de que sejam equivalentes às seis classes canônicas mencionadas no inventário inicial.",
+      "source_detail_state": "PARTIAL_RECOVERY_WITH_CANONICAL_CROSSWALK_PENDING",
+      "provenance_refs": [
+        "docs/ESTADO-INICIAL.md",
+        "records/sources/README.md",
+        "data/manifestations.v6.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "GAP-007",
+      "kind": "GAP",
+      "label": "Formulações integrais de RG-31, RG-32 e RG-99–RG-102",
+      "status": "BLOCKED_SOURCE",
+      "missing_reason": "As formulações originais completas ainda precisam ser recuperadas; rotas alternativas não podem ser apresentadas como transcrições originais.",
+      "source_detail_state": "SOURCE_GAP_PRESERVED",
+      "provenance_refs": [
+        "docs/ESTADO-INICIAL.md",
+        "records/sources/README.md",
+        "data/manifestations.v6.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "GAP-008",
+      "kind": "GAP",
+      "label": "Colisão de namespace/proveniência RG-98",
+      "status": "UNKNOWN",
+      "missing_reason": "Há versões concorrentes; preservar ambas e reconciliar identidade, proveniência e decisão de namespace.",
+      "source_detail_state": "SOURCE_GAP_PRESERVED",
+      "provenance_refs": [
+        "docs/ESTADO-INICIAL.md",
+        "records/sources/README.md",
+        "data/manifestations.v6.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "GAP-009",
+      "kind": "GAP",
+      "label": "Contagens após P14–P16 e RG-98–RG-115",
+      "status": "UNKNOWN",
+      "missing_reason": "As contagens históricas precisam ser reconciliadas com os registros, versões e escopos correspondentes.",
+      "source_detail_state": "SOURCE_GAP_PRESERVED",
+      "provenance_refs": [
+        "docs/ESTADO-INICIAL.md",
+        "records/sources/README.md",
+        "data/manifestations.v6.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "GAP-010",
+      "kind": "GAP",
+      "label": "Persistência operacional das aplicações",
+      "status": "NOT_DEMONSTRATED",
+      "missing_reason": "Persistência documental de arquivos não prova persistência operacional de cada aplicação; exigir read-back, restart/recovery e evidência por operação.",
+      "source_detail_state": "SOURCE_GAP_PRESERVED",
+      "provenance_refs": [
+        "docs/ESTADO-INICIAL.md",
+        "records/sources/README.md",
+        "data/manifestations.v6.json"
+      ],
+      "evidence_refs": []
     }
   ],
   "edges": [
@@ -9523,6 +9663,126 @@
       "source_relation": "preserve_then_retire",
       "rationale": "Quarentena preserva sem descarte; aposentadoria encerra ciclo de vida de forma controlada.",
       "source_detail_state": "CANDIDATE_DEPENDENCY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "E-1-30-1-GAP-001",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "GAP-001",
+      "relation": "HAS_GAP",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/ESTADO-INICIAL.md",
+        "records/sources/README.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-GAP-002",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "GAP-002",
+      "relation": "HAS_GAP",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/ESTADO-INICIAL.md",
+        "records/sources/README.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-GAP-003",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "GAP-003",
+      "relation": "HAS_GAP",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/ESTADO-INICIAL.md",
+        "records/sources/README.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-GAP-004",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "GAP-004",
+      "relation": "HAS_GAP",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/ESTADO-INICIAL.md",
+        "records/sources/README.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-GAP-005",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "GAP-005",
+      "relation": "HAS_GAP",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/ESTADO-INICIAL.md",
+        "records/sources/README.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-GAP-006",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "GAP-006",
+      "relation": "HAS_GAP",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/ESTADO-INICIAL.md",
+        "records/sources/README.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-GAP-007",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "GAP-007",
+      "relation": "HAS_GAP",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/ESTADO-INICIAL.md",
+        "records/sources/README.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-GAP-008",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "GAP-008",
+      "relation": "HAS_GAP",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/ESTADO-INICIAL.md",
+        "records/sources/README.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-GAP-009",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "GAP-009",
+      "relation": "HAS_GAP",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/ESTADO-INICIAL.md",
+        "records/sources/README.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-GAP-010",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "GAP-010",
+      "relation": "HAS_GAP",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/ESTADO-INICIAL.md",
+        "records/sources/README.md"
+      ],
+      "evidence_refs": []
     }
   ],
   "layers": [
@@ -10066,6 +10326,35 @@
         "E-ORG-DEP-11"
       ],
       "recorded_at": "2026-12-29T23:55:00Z"
+    },
+    {
+      "layer_id": "INITIAL-SOURCE-GAPS-20261229",
+      "source_ref": "docs/ESTADO-INICIAL.md",
+      "added_node_ids": [
+        "GAP-001",
+        "GAP-002",
+        "GAP-003",
+        "GAP-004",
+        "GAP-005",
+        "GAP-006",
+        "GAP-007",
+        "GAP-008",
+        "GAP-009",
+        "GAP-010"
+      ],
+      "added_edge_ids": [
+        "E-1-30-1-GAP-001",
+        "E-1-30-1-GAP-002",
+        "E-1-30-1-GAP-003",
+        "E-1-30-1-GAP-004",
+        "E-1-30-1-GAP-005",
+        "E-1-30-1-GAP-006",
+        "E-1-30-1-GAP-007",
+        "E-1-30-1-GAP-008",
+        "E-1-30-1-GAP-009",
+        "E-1-30-1-GAP-010"
+      ],
+      "recorded_at": "2026-12-29T23:58:00Z"
     }
   ],
   "operation_topology": {
@@ -10187,6 +10476,18 @@
       "decisional": 1
     },
     "gate_1_equals_2_mapping_state": "BLOCKED_NO_SOURCE_EQUIVALENCE",
-    "state": "CANDIDATE"
+    "state": "CANDIDATE",
+    "historical_gap_node_ids": [
+      "GAP-001",
+      "GAP-002",
+      "GAP-003",
+      "GAP-004",
+      "GAP-005",
+      "GAP-006",
+      "GAP-007",
+      "GAP-008",
+      "GAP-009",
+      "GAP-010"
+    ]
   }
 }

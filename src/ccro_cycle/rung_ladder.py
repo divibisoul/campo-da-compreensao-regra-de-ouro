@@ -411,6 +411,8 @@ def retroactively_apply_rule(
     assessment. This prevents a new rule from silently bypassing earlier
     foundations while preserving the developmental frontier and all history.
     """
+    if not isinstance(ladder, dict):
+        raise ValueError("ladder must be a mapping")
     result = deepcopy(ladder)
     _require_text(rule_id, "rule_id")
     _require_text(cycle_id, "cycle_id")
@@ -430,6 +432,8 @@ def retroactively_apply_rule(
     rungs = result.get("rungs")
     if not isinstance(rungs, list) or not rungs:
         raise ValueError("retroactive descent requires existing rungs")
+    if any(not isinstance(rung, dict) for rung in rungs):
+        raise ValueError("every existing rung must be a mapping")
     expected_ids = [rung.get("rung_id") for rung in rungs]
     if any(not isinstance(rung_id, str) or not rung_id for rung_id in expected_ids):
         raise ValueError("every existing rung must have a stable rung_id")
@@ -457,19 +461,23 @@ def retroactively_apply_rule(
         if item.get("rule_id") != rule_id:
             raise ValueError(f"assessment for {rung_id} must reference {rule_id}")
         status = item.get("application_status")
-        if status not in {"APPLIED", "NOT_APPLICABLE_WITH_REASON"}:
+        if not isinstance(status, str) or status not in {"APPLIED", "NOT_APPLICABLE_WITH_REASON"}:
             raise ValueError(
                 f"assessment for {rung_id} must be APPLIED or NOT_APPLICABLE_WITH_REASON"
             )
         if status == "NOT_APPLICABLE_WITH_REASON" and not str(item.get("effect", "")).strip():
             raise ValueError(f"NOT_APPLICABLE_WITH_REASON requires a reason for {rung_id}")
 
-        start_index = len(rung.get("rule_applications", [])) + 1
+        existing_applications = rung.get("rule_applications")
+        existing_layers = rung.get("layers")
+        if not isinstance(existing_applications, list) or not isinstance(existing_layers, list):
+            raise ValueError(f"rung {rung_id} must preserve rule_applications and layers as lists")
+        start_index = len(existing_applications) + 1
         normalized = _normalize_rule_applications(
             result, [item], rung_id, start_index
         )[0]
-        rung.setdefault("rule_applications", []).append(normalized)
-        layer_no = len(rung.get("layers", [])) + 1
+        rung["rule_applications"].append(normalized)
+        layer_no = len(rung["layers"]) + 1
         rung["layers"].append({
             "layer_id": f"{rung_id}-LAYER-{layer_no:03d}",
             "pass_type": "RETROACTIVE_RULE_APPLICATION",

@@ -54,5 +54,11 @@ jobs:
           assert topology["valid"], topology["findings"]
           assert graph["operation_topology"]["duality"] == "AUDIT_AND_RESTRUCTURE"
           assert graph["operation_topology"]["triune"] == "DUAL_PLUS_EXECUTION"
-          print({"wheel": wheel.name, "genealogy_graph_packaged": True, "dual_triune_topology_valid": True})
+          import hashlib
+          source_path = Path("src/ccro_cycle/relational_core.py")
+          source_bytes = source_path.read_bytes()
+          git_blob_sha = hashlib.sha1(b"blob " + str(len(source_bytes)).encode() + b"\\0" + source_bytes).hexdigest()
+          declared = next(item["git_blob_sha1"] for item in graph["source_refs"] if item["path"] == "src/ccro_cycle/relational_core.py")
+          assert declared == git_blob_sha, {"declared": declared, "actual": git_blob_sha}
+          print({"wheel": wheel.name, "genealogy_graph_packaged": True, "dual_triune_topology_valid": True, "validator_provenance_valid": True})
           PY

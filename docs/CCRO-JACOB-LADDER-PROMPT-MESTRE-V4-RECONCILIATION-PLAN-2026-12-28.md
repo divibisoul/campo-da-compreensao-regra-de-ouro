@@ -629,3 +629,54 @@ A atualização central não prova que as demais pernas receberam a regra. A atu
 Continuar o inventário federado por repositório, começando pelos contratos e ownership reais de N03 (nexus-aeternum-fusion) e SARA, e depois mapear os dois projetos Next.js, Eternium- e jev-api. Em paralelo, recuperar os textos primários das cinco famílias de prompts e a continuação v2.0, mantendo as sínteses atuais como referências não literais. Nenhuma regra v4 será canonizada ou copiada para todos os repositórios antes do crosswalk e da prova.
 
 **Reabertura:** fonte literal recuperada, diferença entre perspectivas, novo artefato, dependência não mapeada, regra aplicável a novo repositório, assimetria, lacuna, falha de mecanismo, ou evidência que altere o ownership/contrato reabre o escopo pertinente.
+
+
+## 4E. Propagação inicial pelas pernas federadas — commits, PRs e evidência
+
+**Registro:** 2026-12-28/29 (UTC−03:00).  
+**Estado:** DOCUMENTATION_PROPAGATED_TO_ACTIVE_LINES / CODE_AND_CI_PARTIAL / GLOBAL_E2E_NOT_PROVEN.
+
+A síntese da perspectiva, da lacuna e da descida retrospectiva foi propagada de forma aditiva às linhas ativas identificadas nos sete repositórios do Prompt v4. A propagação não significa que todas as PRs históricas ou todos os componentes estejam concluídos; ela cobre as linhas diretamente relacionadas ao trabalho CC–RO/RO-CICLO identificado no inventário atual.
+
+| Perna | PR/branch | Atualização registrada | Evidência CI no commit atualizado | Limite |
+|---|---|---|---|---|
+| Governança central — plano | campo-da-compreensao-regra-de-ouro #50 — feat/ccro-jacob-v4-reconciliation-plan-20261228 | Documento de reconciliação, cinco famílias de prompts, mapa inicial de sete repositórios, perspectiva/lacuna/cascata e posição no ciclo. HEAD c96d71fb1849ad98d3bb22249e519ef8738cfd58. | Nenhum workflow encontrado para o commit documental. | Plano/documentação; não prova implementação nem CI. |
+| Governança central — descida | #49 — feat/ccro-jacobs-ladder-retroactive-descent-20261228 | API de biblioteca retroactively_apply_rule, auditoria de perspectiva recíproca e registro de escopo. HEAD documental d84ed89b46bfb7f46886d1253777d33c1ed63c3a. | Runs #52/#53 SUCCESS; 309 testes por workflow e wheel construído no commit de código indicado no corpo da PR. | engine_v2.py não chama a API; não há aplicação automática ao corpus histórico nem persistência federada comprovada. |
+| Governança central — grafo | #51 — feat/ccro-genealogy-cascade-graph-20261228 | Grafo append-only: 44 nós, 71 arestas, uma camada; adicionados 12 nós e 21 arestas para as cinco famílias de prompts, perspectivas recíprocas, fruto, lacuna e mecanismos de investigação/descida. HEAD 1f08d7a3bcc410b738a3e92438e04cc849a38b72. | Run push #9 (52434721397) SUCCESS; 325 testes; wheel construído e módulo do grafo confirmado no pacote. | Grafo candidato; não é ledger persistido nem integração automática com engine_v2.py. |
+| N03 — áudio/fala | nexus-aeternum-fusion #51 — integration/ccro-generative-governance-20261227 | Addendum de perspectivas, lacunas e descida; nota de reconciliação exata de topology/capability. HEAD documental de7d9353a2844483a159de11d91d72e20bdebcb6. | Nenhum workflow encontrado para a PR documental. | Não prova peer E2E nem provider ao vivo. Código atual declara seis peers; MESH_STATUS diz cinco. Registry declara sete implementados e quatro adapter-required; MESH_STATUS diz quatro handlers wired. Divergência preservada, não resolvida por inferência. |
+| SARA — continuidade/RGO | SARA #53 — integration/ccro-domain-capability-20261227-rgo | Addendum aditivo no contrato de governança; preserva CCRODomainAdapter, DecisionTrace, ProvenanceTracker e RGO existentes. HEAD documental 0a26e8bac1501937981a822ea3b9ec1c753d173a. | Run PR #22 (52434593494) SUCCESS; etapas de instalação do pacote pinado, verificação de ambiente e suíte SARA concluídas. | Não prova deployment ou federação E2E. |
+| N04 — ferramentas/UI | nextjs-ai-chatbots #53 — ro-ciclo-05/n04-tool-execution-evidence-2026-12-26 | Addendum para perspectivas, recibos de execução, lacunas e atualização retrospectiva; UI permanece projeção. HEAD documental 20476c7e196e60b9186f84ab741e7c96f0cef145. | Run PR #163 (52434598837) SUCCESS; regressões de proveniência, TypeScript e submodules concluídos. | Não prova transação externa real em todos os handlers nem persistência de scheduling. |
+| N05 — inferência/retrieval | nextjs-ai-chatbot #55 — ro-ciclo-05/n05-rgo-contract-parity-2026-12-26 | Addendum para comparação recíproca de fontes, terceiro artefato, lacunas e lineage de retrieval. HEAD documental 4cb5e3db8adca55369ae8a7e310f8585d080b486. | Run PR #7 (52434604050) SUCCESS; testes do adapter RGO canônico e TypeScript concluídos. | Não prova provider/peer E2E ou paridade semântica global fora dos contratos testados. |
+| N02 — raciocínio/providers | Eternium- #65 — ro-ciclo-05/n02-rgo-contract-parity-2026-12-26 | Addendum para perspectivas de raciocínio, proveniência, lacunas e fronteiras N02/N05/N06/N07. HEAD documental 15e74ae573fa268b2d4f16758850881e9af6218b. | Run PR #5 (52434611690) SUCCESS; adapter RGO canônico e TypeScript concluídos. | Não prova execução provider real nem peer E2E. |
+| JEV — decisão tipada | jev-api #5 — integration/reconcile-current-jev-front-2026-10-06 | Novo documento docs/CCRO_RELATIONAL_DECISION_GOVERNANCE.md, preservando JEV independente, autoridade de decisão e N07 como limite de execução. Commit b7c2561c29e46c82c9a6f6fed3bddb26d65be4ad. | Push #36 (52434626866), PR #20 (52434634201) e push #37 (52434634187) SUCCESS; contratos/fabric/resident runtime e identidade/submodules concluídos. | CI de contrato não prova uma transação JEV↔N07 real. |
+
+### 4E.1 Reconciliação de N03 — fato de código versus documentação
+
+No snapshot de main 3325cfa8960f4624a5e00d691edb6e0e92f4b3ef:
+- src/mesh/SoulMeshProtocol.ts e src/mesh/N03PeerRegistration.ts enumeram N01, N02, N04, N05, N06 e N07 — seis peers remotos.
+- MESH_STATUS.md e textos anteriores afirmam cinco relações. O estado correto é DISCREPANCY_RECORDED; não escolher um dos números sem reconciliar contrato e testes.
+- N03AudioCapabilityRegistry.ts lista sete capabilities com status implemented e quatro adapter-required; MESH_STATUS.md ainda relata quatro handlers canônicos wired.
+- N03MeshRuntime.ts preserva handlers legados e adiciona binding para audio.transcribe/audio.transform. Registry, binding, teste comportamental e provider live são níveis distintos.
+- SoulMeshPeerTransport.validatePeer aceita somente peer→N03; não foram encontrados call sites. A existência de canais IN/OUT não prova validação bidirecional.
+- N03PeerRegistration.ts tenta handshakes de saída para os seis peers e exige resposta correlacionada/identidade; o estado de sucesso real depende da resposta de cada peer.
+
+### 4E.2 O que foi realmente propagado
+
+- Documentação técnica aditiva foi registrada em N03, SARA, N04, N05, N02 e JEV.
+- O grafo central recebeu uma camada identificada para os cinco grupos de prompts, duas perspectivas de amplitudes diferentes, seu fruto relacional, uma lacuna de definição e mecanismos candidatos de investigação e descida.
+- Os registros históricos anteriores e os contratos locais não foram removidos ou substituídos.
+- Nenhuma PR foi mesclada; nenhuma branch main foi escrita.
+- Os textos integrais de conversas não foram copiados para os repositórios públicos. Foram registradas sínteses técnicas; a recuperação literal continua dependente de fontes privadas.
+
+### 4E.3 Pendências que continuam abertas
+
+1. Recuperar as fontes literais dos cinco prompts e a continuação do v4 após o fragmento R9. Os cinco nós de prompt permanecem SUMMARY_ONLY/CANDIDATE.
+2. Reconciliar o histórico das PRs centrais #33/#40/#41/#47/#48 sem fusão automática.
+3. Aplicar a descida retrospectiva a cada degrau histórico efetivamente recuperado; a API de biblioteca ainda não é chamada pelo engine global.
+4. Conectar o grafo a um ledger persistente com concorrência, idempotência, migração, retenção e recuperação testadas.
+5. Reconciliar os números de peers e handlers do N03 e obter traces bidirecionais reais.
+6. Provar SARA↔N03/N02/N04/N05/N07 com requests e responses correlacionados, não apenas contratos ou CI isolados.
+7. Verificar as demais branches/PRs relevantes e identificar dependências não cobertas pelo primeiro inventário.
+8. Atualizar as PRs centrais ancestrais somente após análise de impacto no encadeamento; não mover base branches nem reescrever ancestralidade às cegas.
+
+**Posição no ciclo após esta propagação: MEIO avançado.** A camada documental foi propagada às sete pernas enumeradas; o grafo candidato recebeu a camada dos cinco prompts; vários gates locais passaram. O FIM global ainda não foi atingido porque a reconciliação literal, a aplicação histórica, o ledger persistente e o E2E federado permanecem abertos.

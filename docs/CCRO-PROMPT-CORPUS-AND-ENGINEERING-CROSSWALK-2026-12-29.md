@@ -283,3 +283,10 @@ A branch cumulativa agora incorpora ao grafo CC–RO 21 nós e 39 relações der
 O grafo CC–RO resultante tem 115 nós e 206 relações; não é o mesmo grafo MAR de 115 nós e 313 relações. Não declarar importação integral do MAR. O crosswalk preserva M07 como auditor metacognitivo, M09 como orquestrador e PROC-RECIP-01 como processo coordenador proposto, sem M11.
 
 **Execução:** CI #40 no HEAD de código `99d391b3e09ee3aa5f3a1ef6b3661cfc308c1339` aprovou 339 testes, construção do wheel e validação de empacotamento/proveniência. O HEAD mais recente `310be169d90c726616478ed702f3999d64347f9d` possui CI #41 em andamento no momento deste registro. Esta evidência não equivale à integração runtime global.
+
+
+## 13. Estado do grafo após integração dos aliases RO
+
+Os 25 identificadores F_ro/P_ro/L_ro/R_ro da seção 12 da habilidade universal foram adicionados ao grafo como aliases de origem, com 39 arestas genealógicas candidatas, 31 crosswalks potenciais e um GAP explícito para R_ro-5 (Gate 1=2 universos). Vinte e quatro registros permanecem RECEIVED; R_ro-5 permanece BLOCKED_SOURCE. Nenhum alias foi promovido a ID global canônico. O grafo CC–RO passa a 141 nós/277 relações; este grafo não é o MAR v2 de 115 nós/313 relações.
+
+O inventário `CCRO-RULE-FAMILY-INVENTORY-001` contém 18 famílias conceituais, não 18 novos IDs RG. As associações a RG são candidatas e requerem Auditoria de Conflitos, Tocha, formulações originais e proveniência. Não alocar números RG por inferência. O snapshot registra 127 regras indexadas, 168 registros Tocha, 6 formulações canônicas ausentes, 4 IDs referenciados não registrados e 0 ciclos executados naquele inventário; não tratar esses números como estado atual sem reauditoria da fonte.

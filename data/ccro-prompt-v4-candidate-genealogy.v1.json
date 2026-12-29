@@ -7836,7 +7836,7 @@
       "kind": "GAP",
       "label": "Fontes recuperadas, mas crosswalk primário por registro DF-F/P/L/R ainda não reconciliado.",
       "status": "BLOCKED_SOURCE",
-      "missing_reason": "Foram recuperadas 13 fontes normativas, formais e científicas e registradas em DISCIPLINE-PRIMARY-SOURCE-REGISTER-001. Ainda não existe mapeamento validado de fonte primária para cada DF-F/P/L/R; cada vínculo exige extração de hipóteses, escopo, limites, evidência e revisão semântica. Não promover os 51 candidatos.",
+      "missing_reason": "Foram recuperadas 28 fontes normativas, formais, científicas, metodológicas e teóricas e registradas em DISCIPLINE-PRIMARY-SOURCE-REGISTER-001. Ainda não existe mapeamento validado de fonte primária para cada DF-F/P/L/R; cada vínculo exige extração de hipóteses, escopo, limites, evidência e revisão semântica. Não promover os 51 candidatos.",
       "provenance_refs": [
         "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
       ],
@@ -7849,7 +7849,7 @@
       "status": "RECEIVED",
       "source_detail_state": "PRIMARY_SOURCES_RETRIEVED_SEMANTIC_REVIEW_PENDING",
       "source_record": {
-        "source_count": 13,
+        "source_count": 28,
         "primary_source_per_df_fplr_record_mapped": 0,
         "semantic_crosswalks_validated": 0
       },
@@ -8372,6 +8372,629 @@
         "limitations": [
           "A quality model does not prove that a product meets the characteristics.",
           "The standard's criteria must be operationalized and measured; full text is copyrighted."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-14",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-14 — A Mathematical Theory of Communication",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-14",
+        "title": "A Mathematical Theory of Communication",
+        "authors": "Claude E. Shannon",
+        "year": 1948,
+        "publication_date": "1948-07 and 1948-10 (two-part article)",
+        "source_type": "FOUNDATIONAL_MATHEMATICAL_THEORY_PAPER",
+        "epistemic_type": "MATHEMATICAL_INFORMATION_THEORY",
+        "domain": [
+          "information theory",
+          "communications",
+          "statistics"
+        ],
+        "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+        "related_urls": [
+          "https://doi.org/10.1002/j.1538-7305.1948.tb00917.x"
+        ],
+        "doi": "10.1002/j.1538-7305.1948.tb01338.x",
+        "summary": "Develops a mathematical theory of communication, including information entropy, channel capacity and coding results across two parts of the 1948 paper.",
+        "supports": [
+          "quantitative information and uncertainty",
+          "communication channel capacity",
+          "coding and noise models"
+        ],
+        "limitations": [
+          "Information-theoretic information is not identical to semantic meaning or understanding.",
+          "The model's assumptions about sources and channels must be preserved."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-15",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-15 — Cybernetics: Or Control and Communication in the Animal and the Machine",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-15",
+        "title": "Cybernetics: Or Control and Communication in the Animal and the Machine",
+        "authors": "Norbert Wiener",
+        "year": 1948,
+        "publication_date": "1948",
+        "source_type": "FOUNDATIONAL_INTERDISCIPLINARY_BOOK",
+        "epistemic_type": "CYBERNETIC_THEORY_AND_SYNTHESIS",
+        "domain": [
+          "cybernetics",
+          "control theory",
+          "biology",
+          "communication"
+        ],
+        "url": "https://mitpress.mit.edu/9780262537841/cybernetics-or-control-and-communication-in-the-animal-and-the-machine/",
+        "doi": null,
+        "summary": "Foundational synthesis connecting control, feedback and communication in biological and mechanical systems.",
+        "supports": [
+          "feedback and control loops",
+          "information flow and regulation",
+          "cross-domain comparison of biological and engineered systems"
+        ],
+        "limitations": [
+          "A theoretical synthesis, not a single experimentally established law.",
+          "Analogies between organisms and machines require mechanism-specific evidence."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-16",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-16 — An Introduction to Cybernetics",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-16",
+        "title": "An Introduction to Cybernetics",
+        "authors": "W. Ross Ashby",
+        "year": 1956,
+        "publication_date": "1956",
+        "source_type": "FOUNDATIONAL_CYBERNETICS_BOOK",
+        "epistemic_type": "FORMAL_REGULATION_AND_VARIETY_THEORY",
+        "domain": [
+          "cybernetics",
+          "control theory",
+          "systems theory"
+        ],
+        "url": "https://www.ashby.info/bibliography.html",
+        "related_urls": [
+          "https://www.inist.org/Library/1956.Ashby.Introduction%20to%20Cybernetics.Chapman%20and%20Hall.pdf"
+        ],
+        "doi": null,
+        "summary": "Develops formal concepts of variety, regulation and requisite variety; the text derives a relation between disturbance variety, regulator variety and residual outcome variety under stated conditions.",
+        "supports": [
+          "regulation and requisite variety",
+          "feedback and variety attenuation",
+          "formalization of regulatory capacity"
+        ],
+        "limitations": [
+          "The law of requisite variety is conditional on the model and assumptions used in its derivation.",
+          "Do not turn the phrase into an unrestricted universal slogan."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-17",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-17 — A Quantitative Description of Membrane Current and Its Application to Conduction and Excitation in Nerve",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-17",
+        "title": "A Quantitative Description of Membrane Current and Its Application to Conduction and Excitation in Nerve",
+        "authors": "Alan L. Hodgkin and Andrew F. Huxley",
+        "year": 1952,
+        "publication_date": "1952-08-28",
+        "source_type": "PEER_REVIEWED_EXPERIMENTAL_AND_MODELING_PAPER",
+        "epistemic_type": "BIOPHYSICAL_NEURON_MODEL",
+        "domain": [
+          "neuroscience",
+          "neurophysiology",
+          "biophysics"
+        ],
+        "url": "https://doi.org/10.1113/jphysiol.1952.sp004764",
+        "doi": "10.1113/jphysiol.1952.sp004764",
+        "summary": "Quantitative model of ionic membrane currents and action-potential conduction, developed from experiments on the squid giant axon.",
+        "supports": [
+          "mechanistic ion-current models",
+          "membrane excitability and action potentials",
+          "model-to-measurement comparison"
+        ],
+        "limitations": [
+          "The original preparation was a particular axon system; parameters and mechanisms are not identical across all neuron types.",
+          "A biophysical model is not a complete theory of cognition or consciousness."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-18",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-18 — The Organization of Behavior: A Neuropsychological Theory",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-18",
+        "title": "The Organization of Behavior: A Neuropsychological Theory",
+        "authors": "Donald O. Hebb",
+        "year": 1949,
+        "publication_date": "1949",
+        "source_type": "FOUNDATIONAL_NEUROPSYCHOLOGY_BOOK",
+        "epistemic_type": "THEORETICAL_NEUROPSYCHOLOGICAL_MODEL",
+        "domain": [
+          "neuroscience",
+          "neuropsychology",
+          "learning"
+        ],
+        "url": "https://www.mpi.nl/publications/item2346268/organization-behavior-neuropsychological-theory",
+        "related_urls": [
+          "https://wellcomecollection.org/works/g4sfzum4"
+        ],
+        "doi": null,
+        "summary": "Proposes cell assemblies and phase sequences as a neuropsychological account of learning and thought, connecting repeated stimulation with changes in functional organization.",
+        "supports": [
+          "historical theory of neural assemblies",
+          "learning-related organization",
+          "bridging neural and behavioral levels"
+        ],
+        "limitations": [
+          "A foundational theory, not a universal experimentally proven rule for every form of plasticity.",
+          "Modern synaptic plasticity includes mechanisms and constraints beyond a simplified Hebbian slogan."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-19",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-19 — Causal Diagrams for Empirical Research",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-19",
+        "title": "Causal Diagrams for Empirical Research",
+        "authors": "Judea Pearl",
+        "year": 1995,
+        "publication_date": "1995-12-01",
+        "source_type": "PEER_REVIEWED_METHODS_PAPER",
+        "epistemic_type": "CAUSAL_INFERENCE_FRAMEWORK",
+        "domain": [
+          "causal inference",
+          "statistics",
+          "decision science"
+        ],
+        "url": "https://doi.org/10.1093/biomet/82.4.669",
+        "doi": "10.1093/biomet/82.4.669",
+        "summary": "Develops causal diagrams as a mathematical language combining statistical and subject-matter assumptions, including tests of whether causal effects are identifiable from observational data.",
+        "supports": [
+          "explicit causal assumptions",
+          "distinguishing association from causation",
+          "identifiability and design of additional observations or experiments"
+        ],
+        "limitations": [
+          "Causal conclusions depend on graph structure and assumptions; diagrams do not make hidden confounding disappear.",
+          "Not every causal question is identifiable from available observational data."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-20",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-20 — A Behavioral Model of Rational Choice",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-20",
+        "title": "A Behavioral Model of Rational Choice",
+        "authors": "Herbert A. Simon",
+        "year": 1955,
+        "publication_date": "1955-02",
+        "source_type": "PEER_REVIEWED_DECISION_THEORY_PAPER",
+        "epistemic_type": "BOUNDED_RATIONALITY_MODEL",
+        "domain": [
+          "decision theory",
+          "economics",
+          "cognitive science"
+        ],
+        "url": "https://doi.org/10.2307/1884852",
+        "doi": "10.2307/1884852",
+        "summary": "Models choice under limits on information and computation, challenging idealized assumptions of complete optimization.",
+        "supports": [
+          "bounded rationality",
+          "procedural decision-making",
+          "constraints on information and computation"
+        ],
+        "limitations": [
+          "A behavioral model, not a universal prescription for all decisions.",
+          "The model's assumptions and domain must be evaluated before transferring it to agents or organizations."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-21",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-21 — On the Origin of Species by Means of Natural Selection",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-21",
+        "title": "On the Origin of Species by Means of Natural Selection",
+        "authors": "Charles Darwin",
+        "year": 1859,
+        "publication_date": "1859",
+        "source_type": "FOUNDATIONAL_BIOLOGICAL_THEORY_BOOK",
+        "epistemic_type": "EVOLUTIONARY_THEORY",
+        "domain": [
+          "evolutionary biology",
+          "adaptation",
+          "ecology"
+        ],
+        "url": "https://wellcomecollection.org/works/ytv5whr6",
+        "related_urls": [
+          "https://www.gutenberg.org/files/22764/22764-h/22764-h.htm"
+        ],
+        "doi": null,
+        "summary": "Presents natural selection as a mechanism of evolutionary change through heritable variation and differential reproductive success, supported by comparative evidence available to Darwin.",
+        "supports": [
+          "population-level adaptation",
+          "heritable variation and selection",
+          "historical and comparative biological reasoning"
+        ],
+        "limitations": [
+          "Evolutionary theory has developed substantially since 1859; modern genetics and population biology add mechanisms and evidence.",
+          "Do not reduce evolution to individual striving or the slogan 'survival of the fittest'."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-22",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-22 — The Logic of Scientific Discovery",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-22",
+        "title": "The Logic of Scientific Discovery",
+        "authors": "Karl Popper",
+        "year": 1959,
+        "publication_date": "1959 (English edition; originally published in German in 1934)",
+        "source_type": "PHILOSOPHY_OF_SCIENCE_BOOK",
+        "epistemic_type": "EPISTEMOLOGICAL_PROPOSAL",
+        "domain": [
+          "epistemology",
+          "philosophy of science",
+          "scientific methodology"
+        ],
+        "url": "https://ci.nii.ac.jp/ncid/BA43938418?l=en",
+        "related_urls": [
+          "https://www.routledge.com/The-Logic-of-Scientific-Discovery/Popper-Popper/p/book/9780415278447"
+        ],
+        "doi": null,
+        "summary": "Develops a philosophy of scientific testing centered on falsifiability, severe tests and the distinction between corroboration and proof.",
+        "supports": [
+          "testability and refutability",
+          "explicit empirical risk of a claim",
+          "provisional rather than final validation"
+        ],
+        "limitations": [
+          "A philosophical proposal with substantial debate and later refinements.",
+          "Falsifiability is not a mechanical test that alone classifies every field or every meaningful claim."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-23",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-23 — ACM Code of Ethics and Professional Conduct",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-23",
+        "title": "ACM Code of Ethics and Professional Conduct",
+        "authors": "Association for Computing Machinery; ACM Code 2018 Task Force",
+        "year": 2018,
+        "publication_date": "Adopted 2018-06-22",
+        "source_type": "PROFESSIONAL_ETHICS_CODE",
+        "epistemic_type": "NORMATIVE_PROFESSIONAL_GUIDANCE",
+        "domain": [
+          "ethics",
+          "computer science",
+          "technology governance"
+        ],
+        "url": "https://www.acm.org/code-of-ethics",
+        "doi": null,
+        "summary": "Professional code expressing responsibilities of computing professionals, with principles concerning public good, harm avoidance, honesty, fairness, privacy and professional conduct.",
+        "supports": [
+          "normative decision criteria for computing professionals",
+          "responsibility and public-interest orientation",
+          "ethical review and remediation"
+        ],
+        "limitations": [
+          "A professional code, not a scientific law or substitute for applicable law.",
+          "Application requires contextual interpretation and accountable governance."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-24",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-24 — Syntactic Structures",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-24",
+        "title": "Syntactic Structures",
+        "authors": "Noam Chomsky",
+        "year": 1957,
+        "publication_date": "1957",
+        "source_type": "FOUNDATIONAL_LINGUISTICS_BOOK",
+        "epistemic_type": "GENERATIVE_GRAMMAR_THEORY",
+        "domain": [
+          "linguistics",
+          "formal language theory",
+          "cognitive science"
+        ],
+        "url": "https://doi.org/10.1515/9783112316009",
+        "doi": "10.1515/9783112316009",
+        "summary": "Introduces a formal generative approach to syntax and argues for the explanatory role of grammatical structure in language description.",
+        "supports": [
+          "formal representation of syntactic structure",
+          "generative models and language competence debates",
+          "relations between grammar and computation"
+        ],
+        "limitations": [
+          "A historically influential theory, not a settled universal account of language or cognition.",
+          "Later linguistic frameworks contest or revise central assumptions."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-25",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-25 — Autopoiesis and Cognition: The Realization of the Living",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-25",
+        "title": "Autopoiesis and Cognition: The Realization of the Living",
+        "authors": "Humberto R. Maturana and Francisco J. Varela",
+        "year": 1980,
+        "publication_date": "1980",
+        "source_type": "THEORETICAL_BIOLOGY_AND_PHILOSOPHY_BOOK",
+        "epistemic_type": "AUTOPOIETIC_SYSTEMS_THEORY",
+        "domain": [
+          "theoretical biology",
+          "cognition",
+          "philosophy of biology"
+        ],
+        "url": "https://doi.org/10.1007/978-94-009-8947-4",
+        "doi": "10.1007/978-94-009-8947-4",
+        "summary": "Develops autopoiesis as a theoretical account of the organization and self-production of living systems, connecting biological organization and cognition.",
+        "supports": [
+          "organizational closure and self-production as theoretical constructs",
+          "identity and organization of living systems",
+          "relations between cognition and biological organization"
+        ],
+        "limitations": [
+          "A theoretical framework with contested scope and interpretation; not a universally accepted biological law.",
+          "Do not equate computational self-modification with biological autopoiesis without a mechanism-level argument."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-26",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-26 — Theory of Games and Economic Behavior",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-26",
+        "title": "Theory of Games and Economic Behavior",
+        "authors": "John von Neumann and Oskar Morgenstern",
+        "year": 1944,
+        "publication_date": "1944",
+        "source_type": "FOUNDATIONAL_MATHEMATICAL_ECONOMICS_BOOK",
+        "epistemic_type": "FORMAL_STRATEGIC_INTERACTION_MODEL",
+        "domain": [
+          "game theory",
+          "economics",
+          "decision theory"
+        ],
+        "url": "https://press.princeton.edu/books/paperback/9780691130613/theory-of-games-and-economic-behavior",
+        "related_urls": [
+          "https://assets.press.princeton.edu/about_pup/PUP100/book/2cNeumann.pdf"
+        ],
+        "doi": null,
+        "summary": "Introduces a mathematical framework for strategic interaction and utility-based analysis, foundational to modern game theory.",
+        "supports": [
+          "strategic interdependence",
+          "formal incentives and payoff structures",
+          "decision analysis with interacting agents"
+        ],
+        "limitations": [
+          "Formal results depend on assumptions about players, strategies, information and utility.",
+          "Not a complete descriptive theory of all human or social behavior."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-27",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-27 — Time, Structure and Fluctuations",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-27",
+        "title": "Time, Structure and Fluctuations",
+        "authors": "Ilya Prigogine",
+        "year": 1977,
+        "publication_date": "1977-12-08",
+        "source_type": "NOBEL_LECTURE",
+        "epistemic_type": "NON_EQUILIBRIUM_THERMODYNAMICS_SYNTHESIS",
+        "domain": [
+          "thermodynamics",
+          "non-equilibrium systems",
+          "complexity"
+        ],
+        "url": "https://www.nobelprize.org/uploads/2018/06/prigogine-lecture.pdf",
+        "doi": null,
+        "summary": "Nobel lecture on the relation between time, fluctuations, structure and the second law of thermodynamics, emphasizing non-equilibrium processes.",
+        "supports": [
+          "irreversibility and non-equilibrium dynamics",
+          "fluctuations and structure formation",
+          "limits of equilibrium-only descriptions"
+        ],
+        "limitations": [
+          "A scientific synthesis and lecture, not a universal rule that every complex system self-organizes.",
+          "Specific claims must be tied to thermodynamic models and boundary conditions."
+        ],
+        "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+      },
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json",
+        "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-SRC-28",
+      "kind": "DISCIPLINE_SOURCE",
+      "label": "DISCIPLINE-SRC-28 — General System Theory: Foundations, Development, Applications",
+      "status": "RECEIVED",
+      "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING",
+      "source_record": {
+        "id": "DISCIPLINE-SRC-28",
+        "title": "General System Theory: Foundations, Development, Applications",
+        "authors": "Ludwig von Bertalanffy",
+        "year": 1968,
+        "publication_date": "1968",
+        "source_type": "FOUNDATIONAL_SYSTEMS_THEORY_BOOK",
+        "epistemic_type": "GENERAL_SYSTEMS_THEORY_SYNTHESIS",
+        "domain": [
+          "systems theory",
+          "biology",
+          "psychology",
+          "social sciences"
+        ],
+        "url": "https://books.google.com/books/about/General_system_theory.html?id=yepEAAAAIAAJ",
+        "related_urls": [
+          "https://openlibrary.org/books/OL19227353M/General_system_theory"
+        ],
+        "doi": null,
+        "summary": "Presents general systems theory across biological, psychological and social domains, including open systems, organization, interaction and system-level concepts.",
+        "supports": [
+          "cross-domain systems vocabulary",
+          "open-system and organization concepts",
+          "comparison of structural relations across fields"
+        ],
+        "limitations": [
+          "A broad theoretical synthesis, not a single predictive theorem or proof that all systems share identical mechanisms.",
+          "Analogies must be tested against the actual domain mechanisms."
         ],
         "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
       },
@@ -15206,6 +15829,171 @@
         "data/ccro-discipline-primary-sources.v1.json"
       ],
       "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-14",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-14",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-15",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-15",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-16",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-16",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-17",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-17",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-18",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-18",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-19",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-19",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-20",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-20",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-21",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-21",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-22",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-22",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-23",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-23",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-24",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-24",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-25",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-25",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-26",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-26",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-27",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-27",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-28",
+      "source_id": "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+      "target_id": "DISCIPLINE-SRC-28",
+      "relation": "HAS_PRIMARY_SOURCE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-discipline-primary-sources.v1.json"
+      ],
+      "evidence_refs": []
     }
   ],
   "layers": [
@@ -16109,6 +16897,45 @@
         "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-13"
       ],
       "recorded_at": "2026-12-29T23:59:50Z"
+    },
+    {
+      "layer_id": "DISCIPLINE-PRIMARY-SOURCES-SECOND-BATCH-20261229",
+      "source_ref": "data/ccro-discipline-primary-sources.v1.json",
+      "added_node_ids": [
+        "DISCIPLINE-SRC-14",
+        "DISCIPLINE-SRC-15",
+        "DISCIPLINE-SRC-16",
+        "DISCIPLINE-SRC-17",
+        "DISCIPLINE-SRC-18",
+        "DISCIPLINE-SRC-19",
+        "DISCIPLINE-SRC-20",
+        "DISCIPLINE-SRC-21",
+        "DISCIPLINE-SRC-22",
+        "DISCIPLINE-SRC-23",
+        "DISCIPLINE-SRC-24",
+        "DISCIPLINE-SRC-25",
+        "DISCIPLINE-SRC-26",
+        "DISCIPLINE-SRC-27",
+        "DISCIPLINE-SRC-28"
+      ],
+      "added_edge_ids": [
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-14",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-15",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-16",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-17",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-18",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-19",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-20",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-21",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-22",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-23",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-24",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-25",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-26",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-27",
+        "E-DISCIPLINE-SOURCE-REGISTER-DISCIPLINE-SRC-28"
+      ],
+      "recorded_at": "2026-12-29T23:59:55Z"
     }
   ],
   "operation_topology": {
@@ -16451,7 +17278,22 @@
       "DISCIPLINE-SRC-10",
       "DISCIPLINE-SRC-11",
       "DISCIPLINE-SRC-12",
-      "DISCIPLINE-SRC-13"
+      "DISCIPLINE-SRC-13",
+      "DISCIPLINE-SRC-14",
+      "DISCIPLINE-SRC-15",
+      "DISCIPLINE-SRC-16",
+      "DISCIPLINE-SRC-17",
+      "DISCIPLINE-SRC-18",
+      "DISCIPLINE-SRC-19",
+      "DISCIPLINE-SRC-20",
+      "DISCIPLINE-SRC-21",
+      "DISCIPLINE-SRC-22",
+      "DISCIPLINE-SRC-23",
+      "DISCIPLINE-SRC-24",
+      "DISCIPLINE-SRC-25",
+      "DISCIPLINE-SRC-26",
+      "DISCIPLINE-SRC-27",
+      "DISCIPLINE-SRC-28"
     ],
     "crosswalk_gap_node_id": "GAP-DISCIPLINE-PRIMARY-SOURCES-CROSSWALK",
     "primary_source_per_df_fplr_record_mapped": 0,

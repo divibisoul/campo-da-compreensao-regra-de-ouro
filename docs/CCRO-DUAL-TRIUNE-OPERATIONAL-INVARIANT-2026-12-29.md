@@ -138,3 +138,12 @@ Este documento e a atualização do grafo representam reconciliação documental
 - **Estado:** implementação documental e de código registrada; aprovação dos testes focados e do conjunto completo depende da execução de CI subsequente. Não declarar resolução global antes do read-back.
 
 Este finding é um exemplo da dualidade em operação: a auditoria identificou a inconsistência entre registros; a reestruturação corrigiu os dois lados e reforçou o validador; a execução de CI deverá verificar a correção e devolver seus resultados ao mesmo mapa.
+
+
+## 10. Finding de proveniência: atualização do validador exige atualizar o hash-fonte
+
+- **Finding:** `F-REL-002` — após a ampliação de `src/ccro_cycle/relational_core.py`, o hash Git blob declarado em `data/relational-core.v1.json` permaneceu no valor anterior.
+- **Efeito:** o preflight corretamente falhou fechado; os testes de engine retornaram `BLOCKED_RELATIONAL_CORE_PREFLIGHT`. Isso não foi tratado como falha arbitrária do motor: a referência de proveniência estava realmente desatualizada.
+- **Correção:** atualizado `source_refs[].git_blob_sha1` para o blob exato do validador e sincronizada novamente a cópia empacotada.
+- **Prevenção:** o workflow acrescenta verificação do Git blob SHA do validador contra o registro canônico, além dos testes focados.
+- **Estado:** correção gravada; read-back e nova execução CI necessários para promover o resultado.

@@ -47,3 +47,41 @@ Nenhuma das 13 fontes foi ainda ligada como suporte validado a um DF-F/P/L/R ind
 - Só depois propor crosswalks e testes no SOUL.
 
 O arquivo estruturado correspondente é `data/ccro-discipline-primary-sources.v1.json`.
+
+## Segunda expansão — sistemas, biologia, neurociência, epistemologia e humanidades
+
+| ID | Fonte | Tipo epistemológico | Domínio | Estado |
+|---|---|---|---|---|
+| DISCIPLINE-SRC-14 | [A Mathematical Theory of Communication](https://doi.org/10.1002/j.1538-7305.1948.tb01338.x) | MATHEMATICAL_INFORMATION_THEORY | information theory, communications, statistics | UNMAPPED_SOURCE_REVIEW_PENDING |
+| DISCIPLINE-SRC-15 | [Cybernetics: Or Control and Communication in the Animal and the Machine](https://mitpress.mit.edu/9780262537841/cybernetics-or-control-and-communication-in-the-animal-and-the-machine/) | CYBERNETIC_THEORY_AND_SYNTHESIS | cybernetics, control theory, biology, communication | UNMAPPED_SOURCE_REVIEW_PENDING |
+| DISCIPLINE-SRC-16 | [An Introduction to Cybernetics](https://www.ashby.info/bibliography.html) | FORMAL_REGULATION_AND_VARIETY_THEORY | cybernetics, control theory, systems theory | UNMAPPED_SOURCE_REVIEW_PENDING |
+| DISCIPLINE-SRC-17 | [A Quantitative Description of Membrane Current and Its Application to Conduction and Excitation in Nerve](https://doi.org/10.1113/jphysiol.1952.sp004764) | BIOPHYSICAL_NEURON_MODEL | neuroscience, neurophysiology, biophysics | UNMAPPED_SOURCE_REVIEW_PENDING |
+| DISCIPLINE-SRC-18 | [The Organization of Behavior: A Neuropsychological Theory](https://www.mpi.nl/publications/item2346268/organization-behavior-neuropsychological-theory) | THEORETICAL_NEUROPSYCHOLOGICAL_MODEL | neuroscience, neuropsychology, learning | UNMAPPED_SOURCE_REVIEW_PENDING |
+| DISCIPLINE-SRC-19 | [Causal Diagrams for Empirical Research](https://doi.org/10.1093/biomet/82.4.669) | CAUSAL_INFERENCE_FRAMEWORK | causal inference, statistics, decision science | UNMAPPED_SOURCE_REVIEW_PENDING |
+| DISCIPLINE-SRC-20 | [A Behavioral Model of Rational Choice](https://doi.org/10.2307/1884852) | BOUNDED_RATIONALITY_MODEL | decision theory, economics, cognitive science | UNMAPPED_SOURCE_REVIEW_PENDING |
+| DISCIPLINE-SRC-21 | [On the Origin of Species by Means of Natural Selection](https://wellcomecollection.org/works/ytv5whr6) | EVOLUTIONARY_THEORY | evolutionary biology, adaptation, ecology | UNMAPPED_SOURCE_REVIEW_PENDING |
+| DISCIPLINE-SRC-22 | [The Logic of Scientific Discovery](https://ci.nii.ac.jp/ncid/BA43938418?l=en) | EPISTEMOLOGICAL_PROPOSAL | epistemology, philosophy of science, scientific methodology | UNMAPPED_SOURCE_REVIEW_PENDING |
+| DISCIPLINE-SRC-23 | [ACM Code of Ethics and Professional Conduct](https://www.acm.org/code-of-ethics) | NORMATIVE_PROFESSIONAL_GUIDANCE | ethics, computer science, technology governance | UNMAPPED_SOURCE_REVIEW_PENDING |
+| DISCIPLINE-SRC-24 | [Syntactic Structures](https://doi.org/10.1515/9783112316009) | GENERATIVE_GRAMMAR_THEORY | linguistics, formal language theory, cognitive science | UNMAPPED_SOURCE_REVIEW_PENDING |
+| DISCIPLINE-SRC-25 | [Autopoiesis and Cognition: The Realization of the Living](https://doi.org/10.1007/978-94-009-8947-4) | AUTOPOIETIC_SYSTEMS_THEORY | theoretical biology, cognition, philosophy of biology | UNMAPPED_SOURCE_REVIEW_PENDING |
+| DISCIPLINE-SRC-26 | [Theory of Games and Economic Behavior](https://press.princeton.edu/books/paperback/9780691130613/theory-of-games-and-economic-behavior) | FORMAL_STRATEGIC_INTERACTION_MODEL | game theory, economics, decision theory | UNMAPPED_SOURCE_REVIEW_PENDING |
+| DISCIPLINE-SRC-27 | [Time, Structure and Fluctuations](https://www.nobelprize.org/uploads/2018/06/prigogine-lecture.pdf) | NON_EQUILIBRIUM_THERMODYNAMICS_SYNTHESIS | thermodynamics, non-equilibrium systems, complexity | UNMAPPED_SOURCE_REVIEW_PENDING |
+| DISCIPLINE-SRC-28 | [General System Theory: Foundations, Development, Applications](https://books.google.com/books/about/General_system_theory.html?id=yepEAAAAIAAJ) | GENERAL_SYSTEMS_THEORY_SYNTHESIS | systems theory, biology, psychology, social sciences | UNMAPPED_SOURCE_REVIEW_PENDING |
+
+### Distinções adicionais
+
+- **Shannon:** informação matemática, entropia e capacidade de canal não são sinônimos de significado semântico.
+- **Wiener e Ashby:** cibernética, feedback e variedade regulatória exigem preservar as hipóteses e o modelo de controle; não transformar “variedade requerida” em slogan sem condições.
+- **Hodgkin–Huxley e Hebb:** um modelo biofísico de potencial de ação e uma teoria neuropsicológica de assemblies são tipos diferentes de evidência; nenhum é uma lei universal de cognição.
+- **Pearl:** diagramas causais explicitam pressupostos e identificabilidade; correlação isolada não autoriza causalidade.
+- **Simon:** racionalidade limitada é modelo descritivo/teórico, não uma regra normativa para toda decisão.
+- **Darwin:** seleção natural é uma teoria biológica sustentada e desenvolvida desde 1859; não deve ser reduzida a uma metáfora de competição individual.
+- **Popper:** falsificabilidade é uma proposta epistemológica influente e debatida, não um algoritmo único para separar todo conhecimento válido de inválido.
+- **ACM:** código profissional normativo, não lei científica nem substituto da legislação aplicável.
+- **Chomsky:** teoria gerativa influente e contestada; não assumir equivalência com arquitetura de linguagem de IA.
+- **Maturana–Varela:** autopoiese é uma teoria de organização biológica; não equiparar auto-modificação de software à vida sem mecanismo demonstrado.
+- **Von Neumann–Morgenstern:** teoria formal de interações estratégicas depende de pressupostos de jogadores, estratégias, informação e utilidade.
+- **Prigogine:** estruturas dissipativas e não-equilíbrio dependem de condições termodinâmicas; não implicam auto-organização universal.
+- **Bertalanffy:** teoria geral de sistemas é uma síntese transversal; semelhança estrutural não prova identidade de mecanismos.
+
+O registro passa a conter 28 fontes em 15 áreas de conhecimento relacionadas. Nenhuma fonte foi ainda vinculada como suporte validado a um DF-F/P/L/R individual; o estado continua `UNMAPPED_SOURCE_REVIEW_PENDING`.

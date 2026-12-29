@@ -129,6 +129,31 @@ class GenealogyGraphTests(unittest.TestCase):
 
 
 
+    def test_provider_and_triune_recursion_remain_received_not_engineering_proof(self):
+        provider = next(item for item in self.graph["nodes"] if item["id"] == "V4-PROVIDER-DIVINE-SUPREME")
+        existence = next(item for item in self.graph["nodes"] if item["id"] == "V4-EXISTENCE-NOT-BOUNDED-BY-LOCAL-DEGREE")
+        triune = next(item for item in self.graph["nodes"] if item["id"] == "V4-TRIUNE-DUAL-RECURSION-1-2-3-1")
+        self.assertEqual(provider["status"], "RECEIVED")
+        self.assertEqual(existence["status"], "RECEIVED")
+        self.assertEqual(triune["status"], "RECEIVED")
+        self.assertTrue(all(
+            edge["status"] == "PROPOSED"
+            for edge in self.graph["edges"]
+            if edge["source_id"] in {provider["id"], existence["id"], triune["id"]}
+        ))
+
+    def test_triune_cycle_yields_fruit_and_execution_boundary_depends_on_r2(self):
+        relations = {
+            (edge["source_id"], edge["target_id"], edge["relation"])
+            for edge in self.graph["edges"]
+        }
+        triune = "V4-TRIUNE-DUAL-RECURSION-1-2-3-1"
+        fruit = "FRUIT-NESTED-TRIUNE-CYCLE-20261228"
+        bounded = "MECHANISM-BOUNDED-EXECUTION-20261228"
+        self.assertIn((triune, fruit, "PRODUCES"), relations)
+        self.assertIn((fruit, triune, "FEEDS_NEXT_CYCLE"), relations)
+        self.assertIn((bounded, "V4-R2", "DEPENDS_ON"), relations)
+
     def test_five_prompt_families_are_preserved_as_summary_candidates(self):
         prompt_ids = [f"PROMPT-FAMILY-0{i}-202612{d}" for i, d in enumerate(
             ["24", "25", "26", "27", "28"], start=1

@@ -5469,6 +5469,1401 @@
         "data/manifestations.v6.json"
       ],
       "evidence_refs": []
+    },
+    {
+      "id": "CCRO-RULE-FAMILY-INVENTORY-001",
+      "kind": "RULE_FAMILY_INVENTORY",
+      "label": "Inventário de 18 famílias CCRO; associações candidatas, não equivalências nem IDs RG.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SNAPSHOT_INVENTORY_NOT_RG_CANONIZATION",
+      "source_record": {
+        "family_count": 18
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FAM-01",
+      "kind": "RULE_FAMILY",
+      "label": "CCRO-FAM-01 — Inclusão universal",
+      "status": "CANDIDATE",
+      "source_detail_state": "CONCEPTUAL_FAMILY_NOT_RG_ID",
+      "candidate_rg_ids": [
+        "RG-26",
+        "RG-43",
+        "RG-45",
+        "RG-117"
+      ],
+      "candidate_organ_ids": [
+        "RO-ORG-01",
+        "RO-ORG-02",
+        "RO-ORG-03",
+        "RO-ORG-08",
+        "RO-ORG-11",
+        "RO-ORG-15",
+        "RO-ORG-17"
+      ],
+      "source_record": {
+        "id": "CCRO-FAM-01",
+        "name": "Inclusão universal",
+        "definition": "Nenhuma perspectiva, acontecimento, erro, diferença ou consequência é excluída previamente da investigação. Acolher não significa aprovar, obedecer ou executar indiscriminadamente.",
+        "candidate_rg_ids": [
+          "RG-26",
+          "RG-43",
+          "RG-45",
+          "RG-117"
+        ],
+        "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+        "mapping_rationale": "Diferença não é ameaça; preservar cobertura plural; não fechar universo prematuramente; declarar parcialidade.",
+        "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+        "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+        "candidate_organ_ids": [
+          "RO-ORG-01",
+          "RO-ORG-02",
+          "RO-ORG-03",
+          "RO-ORG-08",
+          "RO-ORG-11",
+          "RO-ORG-15",
+          "RO-ORG-17"
+        ],
+        "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+        "organ_mapping_rationale": "Discriminador, consentimento e limite determinam o que entra, o escopo autorizado e as fronteiras; quarentena preserva sem descartar; recusa/resposta proporcional protegem contra uso indiscriminado."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FAM-02",
+      "kind": "RULE_FAMILY",
+      "label": "CCRO-FAM-02 — Autoraplicação",
+      "status": "CANDIDATE",
+      "source_detail_state": "CONCEPTUAL_FAMILY_NOT_RG_ID",
+      "candidate_rg_ids": [
+        "RG-09",
+        "RG-16",
+        "RG-51",
+        "RG-97",
+        "RG-123"
+      ],
+      "candidate_organ_ids": [
+        "RO-ORG-10",
+        "RO-ORG-13",
+        "RO-ORG-16",
+        "RO-ORG-18"
+      ],
+      "source_record": {
+        "id": "CCRO-FAM-02",
+        "name": "Autoraplicação",
+        "definition": "Toda regra deve ser confrontada com o próprio agente, procedimento e sistema que a formulam ou aplicam.",
+        "candidate_rg_ids": [
+          "RG-09",
+          "RG-16",
+          "RG-51",
+          "RG-97",
+          "RG-123"
+        ],
+        "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+        "mapping_rationale": "Mudanças CC/RO recíprocas; revisar a si mesmo com evidência; autoauditar e autoaplicar.",
+        "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+        "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+        "candidate_organ_ids": [
+          "RO-ORG-10",
+          "RO-ORG-13",
+          "RO-ORG-16",
+          "RO-ORG-18"
+        ],
+        "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+        "organ_mapping_rationale": "Meta-portão e auto-check aplicam auditoria aos próprios critérios e ao auditor; detecção reensaiável e anti-fabricação exigem revisão baseada em evidência."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FAM-03",
+      "kind": "RULE_FAMILY",
+      "label": "CCRO-FAM-03 — Indissociabilidade CC–RO",
+      "status": "CANDIDATE",
+      "source_detail_state": "CONCEPTUAL_FAMILY_NOT_RG_ID",
+      "candidate_rg_ids": [
+        "RG-09",
+        "RG-41",
+        "RG-96",
+        "RG-98"
+      ],
+      "candidate_organ_ids": [
+        "RO-ORG-01",
+        "RO-ORG-04",
+        "RO-ORG-07",
+        "RO-ORG-10",
+        "RO-ORG-13"
+      ],
+      "source_record": {
+        "id": "CCRO-FAM-03",
+        "name": "Indissociabilidade CC–RO",
+        "definition": "Compreensão e Regra de Ouro são distintas, mas devem operar reciprocamente; uma não substitui a outra.",
+        "candidate_rg_ids": [
+          "RG-09",
+          "RG-41",
+          "RG-96",
+          "RG-98"
+        ],
+        "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+        "mapping_rationale": "Reciprocidade CC/RO; não separar ontologicamente; incorporar após processamento RO e compreensão CC.",
+        "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+        "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+        "candidate_organ_ids": [
+          "RO-ORG-01",
+          "RO-ORG-04",
+          "RO-ORG-07",
+          "RO-ORG-10",
+          "RO-ORG-13"
+        ],
+        "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+        "organ_mapping_rationale": "Discriminador, veredito provisório, ordem de portão, meta-portão e auto-check são mecanismos candidatos para preservar distinções CC–RO enquanto verificam reciprocidade e revisão."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FAM-04",
+      "kind": "RULE_FAMILY",
+      "label": "CCRO-FAM-04 — Dualidade e 3×1",
+      "status": "CANDIDATE",
+      "source_detail_state": "CONCEPTUAL_FAMILY_NOT_RG_ID",
+      "candidate_rg_ids": [
+        "RG-27",
+        "RG-29",
+        "RG-41",
+        "RG-88"
+      ],
+      "candidate_organ_ids": [
+        "RO-ORG-01",
+        "RO-ORG-02",
+        "RO-ORG-03",
+        "RO-ORG-07",
+        "RO-ORG-15"
+      ],
+      "source_record": {
+        "id": "CCRO-FAM-04",
+        "name": "Dualidade e 3×1",
+        "definition": "Polos distintos permanecem identificáveis, enquanto a relação/fruto emergente constitui um terceiro campo sem fundir as identidades.",
+        "candidate_rg_ids": [
+          "RG-27",
+          "RG-29",
+          "RG-41",
+          "RG-88"
+        ],
+        "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+        "mapping_rationale": "Não reificar entrelaçamento; reconhecer simultaneidade; não separar ontologicamente; correspondência triádica não funde identidades.",
+        "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+        "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+        "candidate_organ_ids": [
+          "RO-ORG-01",
+          "RO-ORG-02",
+          "RO-ORG-03",
+          "RO-ORG-07",
+          "RO-ORG-15"
+        ],
+        "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+        "organ_mapping_rationale": "Discriminador, consentimento, limite e ordem de portão preservam polos/escopos; resposta proporcional trata o fruto relacional sem fundir identidades."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FAM-05",
+      "kind": "RULE_FAMILY",
+      "label": "CCRO-FAM-05 — Recursividade triúna",
+      "status": "CANDIDATE",
+      "source_detail_state": "CONCEPTUAL_FAMILY_NOT_RG_ID",
+      "candidate_rg_ids": [
+        "RG-09",
+        "RG-33",
+        "RG-51",
+        "RG-97"
+      ],
+      "candidate_organ_ids": [
+        "RO-ORG-10",
+        "RO-ORG-13",
+        "RO-ORG-16"
+      ],
+      "source_record": {
+        "id": "CCRO-FAM-05",
+        "name": "Recursividade triúna",
+        "definition": "As relações e capacidades devem poder revisar a si mesmas recursivamente, preservando origem e resultado.",
+        "candidate_rg_ids": [
+          "RG-09",
+          "RG-33",
+          "RG-51",
+          "RG-97"
+        ],
+        "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+        "mapping_rationale": "Mudança recíproca; ciclo recursivo; autoauditoria; autoaplicação.",
+        "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+        "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+        "candidate_organ_ids": [
+          "RO-ORG-10",
+          "RO-ORG-13",
+          "RO-ORG-16"
+        ],
+        "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+        "organ_mapping_rationale": "Meta-portão, auto-check e detecção reensaiável são os órgãos candidatos para recursividade e revisão da própria regra."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FAM-06",
+      "kind": "RULE_FAMILY",
+      "label": "CCRO-FAM-06 — Simultaneidade",
+      "status": "CANDIDATE",
+      "source_detail_state": "CONCEPTUAL_FAMILY_NOT_RG_ID",
+      "candidate_rg_ids": [
+        "RG-29",
+        "RG-63",
+        "RG-82"
+      ],
+      "candidate_organ_ids": [
+        "RO-ORG-04",
+        "RO-ORG-07",
+        "RO-ORG-15",
+        "RO-ORG-16"
+      ],
+      "source_record": {
+        "id": "CCRO-FAM-06",
+        "name": "Simultaneidade",
+        "definition": "Movimentos e dimensões relacionados podem coexistir; não devem ser forçados a uma sequência linear quando a evidência não exige isso.",
+        "candidate_rg_ids": [
+          "RG-29",
+          "RG-63",
+          "RG-82"
+        ],
+        "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+        "mapping_rationale": "Simultaneidade do entrelaçamento; não linearidade; manifestação integral sem inferir completude documental.",
+        "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+        "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+        "candidate_organ_ids": [
+          "RO-ORG-04",
+          "RO-ORG-07",
+          "RO-ORG-15",
+          "RO-ORG-16"
+        ],
+        "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+        "organ_mapping_rationale": "Veredito provisório, precedência lógica e reensaio permitem coordenar movimentos simultâneos sem fechamento prematuro."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FAM-07",
+      "kind": "RULE_FAMILY",
+      "label": "CCRO-FAM-07 — Preservação de identidade",
+      "status": "CANDIDATE",
+      "source_detail_state": "CONCEPTUAL_FAMILY_NOT_RG_ID",
+      "candidate_rg_ids": [
+        "RG-11",
+        "RG-35",
+        "RG-61",
+        "RG-116"
+      ],
+      "candidate_organ_ids": [
+        "RO-ORG-05",
+        "RO-ORG-06",
+        "RO-ORG-11",
+        "RO-ORG-14",
+        "RO-ORG-18",
+        "RO-ORG-19"
+      ],
+      "source_record": {
+        "id": "CCRO-FAM-07",
+        "name": "Preservação de identidade",
+        "definition": "Toda incorporação ou evolução preserva a identidade, namespace, proveniência e versões anteriores dos elementos envolvidos.",
+        "candidate_rg_ids": [
+          "RG-11",
+          "RG-35",
+          "RG-61",
+          "RG-116"
+        ],
+        "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+        "mapping_rationale": "Singularidade; namespace; fonte sem apagar identidade; versões concorrentes.",
+        "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+        "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+        "candidate_organ_ids": [
+          "RO-ORG-05",
+          "RO-ORG-06",
+          "RO-ORG-11",
+          "RO-ORG-14",
+          "RO-ORG-18",
+          "RO-ORG-19"
+        ],
+        "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+        "organ_mapping_rationale": "Aposentadoria, registro, quarentena e assinatura preservam identidade, origem e ciclo de vida; anti-fabricação e correção gravada preservam a evidência."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FAM-08",
+      "kind": "RULE_FAMILY",
+      "label": "CCRO-FAM-08 — Acolhimento universal com discernimento",
+      "status": "CANDIDATE",
+      "source_detail_state": "CONCEPTUAL_FAMILY_NOT_RG_ID",
+      "candidate_rg_ids": [
+        "RG-17",
+        "RG-24",
+        "RG-26",
+        "RG-43"
+      ],
+      "candidate_organ_ids": [
+        "RO-ORG-02",
+        "RO-ORG-03",
+        "RO-ORG-08",
+        "RO-ORG-11",
+        "RO-ORG-15"
+      ],
+      "source_record": {
+        "id": "CCRO-FAM-08",
+        "name": "Acolhimento universal com discernimento",
+        "definition": "A investigação acolhe diferenças e ocorrências sem converter acolhimento em aprovação, obediência ou permissão para dano.",
+        "candidate_rg_ids": [
+          "RG-17",
+          "RG-24",
+          "RG-26",
+          "RG-43"
+        ],
+        "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+        "mapping_rationale": "Autonomia/dignidade; preservação com contenção de dano; diferença não é ameaça; pluralidade.",
+        "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+        "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+        "candidate_organ_ids": [
+          "RO-ORG-02",
+          "RO-ORG-03",
+          "RO-ORG-08",
+          "RO-ORG-11",
+          "RO-ORG-15"
+        ],
+        "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+        "organ_mapping_rationale": "Consentimento e limite acolhem sem violar escopo; quarentena preserva; recusa e resposta proporcional contêm dano sem descarte universal."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FAM-09",
+      "kind": "RULE_FAMILY",
+      "label": "CCRO-FAM-09 — Metabolização evolutiva",
+      "status": "CANDIDATE",
+      "source_detail_state": "CONCEPTUAL_FAMILY_NOT_RG_ID",
+      "candidate_rg_ids": [
+        "RG-00",
+        "RG-01",
+        "RG-02",
+        "RG-07",
+        "RG-10",
+        "RG-20",
+        "RG-33",
+        "RG-50",
+        "RG-115",
+        "RG-119"
+      ],
+      "candidate_organ_ids": [
+        "RO-ORG-12",
+        "RO-ORG-13",
+        "RO-ORG-16",
+        "RO-ORG-19"
+      ],
+      "source_record": {
+        "id": "CCRO-FAM-09",
+        "name": "Metabolização evolutiva",
+        "definition": "Erros e descobertas devem ser processados em aprendizado verificável, sem apagar histórico nem presumir evolução automática.",
+        "candidate_rg_ids": [
+          "RG-00",
+          "RG-01",
+          "RG-02",
+          "RG-07",
+          "RG-10",
+          "RG-20",
+          "RG-33",
+          "RG-50",
+          "RG-115",
+          "RG-119"
+        ],
+        "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+        "mapping_rationale": "Transmutar com origem/efeito; investigar causa; verificar eficácia/reincidência; erro como combustível sem autorizar dano.",
+        "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+        "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+        "candidate_organ_ids": [
+          "RO-ORG-12",
+          "RO-ORG-13",
+          "RO-ORG-16",
+          "RO-ORG-19"
+        ],
+        "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+        "organ_mapping_rationale": "Falso positivo com reparo, auto-check e detecção reensaiável metabolizam erro em correção; correção gravada preserva o fruto."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FAM-10",
+      "kind": "RULE_FAMILY",
+      "label": "CCRO-FAM-10 — Causalidade e consequências",
+      "status": "CANDIDATE",
+      "source_detail_state": "CONCEPTUAL_FAMILY_NOT_RG_ID",
+      "candidate_rg_ids": [
+        "RG-00",
+        "RG-02",
+        "RG-12",
+        "RG-13",
+        "RG-49",
+        "RG-78"
+      ],
+      "candidate_organ_ids": [
+        "RO-ORG-06",
+        "RO-ORG-12",
+        "RO-ORG-14",
+        "RO-ORG-15",
+        "RO-ORG-18",
+        "RO-ORG-19"
+      ],
+      "source_record": {
+        "id": "CCRO-FAM-10",
+        "name": "Causalidade e consequências",
+        "definition": "Investigar causas, múltiplas causas, efeitos, dependências e responsabilidades antes de corrigir ou atribuir.",
+        "candidate_rg_ids": [
+          "RG-00",
+          "RG-02",
+          "RG-12",
+          "RG-13",
+          "RG-49",
+          "RG-78"
+        ],
+        "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+        "mapping_rationale": "Origem/efeito; causa antes de corrigir; não presumir causa única; reprodução não é atribuição; dependências e responsabilidade retrospectiva.",
+        "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+        "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+        "candidate_organ_ids": [
+          "RO-ORG-06",
+          "RO-ORG-12",
+          "RO-ORG-14",
+          "RO-ORG-15",
+          "RO-ORG-18",
+          "RO-ORG-19"
+        ],
+        "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+        "organ_mapping_rationale": "Registro de presença e assinatura sustentam origem; reparo corrige classificação; resposta proporcional e anti-fabricação limitam atribuição sem evidência."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FAM-11",
+      "kind": "RULE_FAMILY",
+      "label": "CCRO-FAM-11 — Vacina recursiva",
+      "status": "CANDIDATE",
+      "source_detail_state": "CONCEPTUAL_FAMILY_NOT_RG_ID",
+      "candidate_rg_ids": [
+        "RG-07",
+        "RG-10",
+        "RG-33",
+        "RG-49",
+        "RG-51",
+        "RG-54",
+        "RG-59",
+        "RG-97"
+      ],
+      "candidate_organ_ids": [
+        "RO-ORG-10",
+        "RO-ORG-13",
+        "RO-ORG-16",
+        "RO-ORG-19"
+      ],
+      "source_record": {
+        "id": "CCRO-FAM-11",
+        "name": "Vacina recursiva",
+        "definition": "Cada falha gera investigação, correção, verificação e prevenção de reincidência; a própria prevenção também é auditada.",
+        "candidate_rg_ids": [
+          "RG-07",
+          "RG-10",
+          "RG-33",
+          "RG-49",
+          "RG-51",
+          "RG-54",
+          "RG-59",
+          "RG-97"
+        ],
+        "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+        "mapping_rationale": "Eficácia/reincidência; aprendizado por falha; ciclo recursivo; revisar dependências; autoauditar.",
+        "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+        "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+        "candidate_organ_ids": [
+          "RO-ORG-10",
+          "RO-ORG-13",
+          "RO-ORG-16",
+          "RO-ORG-19"
+        ],
+        "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+        "organ_mapping_rationale": "Meta-portão e auto-check vacinam o auditor; reensaio verifica reincidência; correção gravada preserva a prevenção."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FAM-12",
+      "kind": "RULE_FAMILY",
+      "label": "CCRO-FAM-12 — Escada cumulativa",
+      "status": "CANDIDATE",
+      "source_detail_state": "CONCEPTUAL_FAMILY_NOT_RG_ID",
+      "candidate_rg_ids": [
+        "RG-01",
+        "RG-33",
+        "RG-60",
+        "RG-113",
+        "RG-116",
+        "RG-122",
+        "RG-125"
+      ],
+      "candidate_organ_ids": [
+        "RO-ORG-05",
+        "RO-ORG-06",
+        "RO-ORG-14",
+        "RO-ORG-16",
+        "RO-ORG-19"
+      ],
+      "source_record": {
+        "id": "CCRO-FAM-12",
+        "name": "Escada cumulativa",
+        "definition": "Cada degrau preserva sua origem e permanece ativo; avançar acrescenta camadas sem apagar fundamentos anteriores.",
+        "candidate_rg_ids": [
+          "RG-01",
+          "RG-33",
+          "RG-60",
+          "RG-113",
+          "RG-116",
+          "RG-122",
+          "RG-125"
+        ],
+        "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+        "mapping_rationale": "Histórico preservado; ciclo recursivo; continuidade; retomada por estado/proveniência; versões; handoff; espiral persistente.",
+        "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+        "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+        "candidate_organ_ids": [
+          "RO-ORG-05",
+          "RO-ORG-06",
+          "RO-ORG-14",
+          "RO-ORG-16",
+          "RO-ORG-19"
+        ],
+        "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+        "organ_mapping_rationale": "Ciclo de vida, registro, assinatura, reensaio e correção gravada preservam degraus, origem, revisões e evidências acumuladas."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FAM-13",
+      "kind": "RULE_FAMILY",
+      "label": "CCRO-FAM-13 — Reinterpretação retroativa",
+      "status": "CANDIDATE",
+      "source_detail_state": "CONCEPTUAL_FAMILY_NOT_RG_ID",
+      "candidate_rg_ids": [
+        "RG-49",
+        "RG-78",
+        "RG-107",
+        "RG-113",
+        "RG-116",
+        "RG-120"
+      ],
+      "candidate_organ_ids": [
+        "RO-ORG-04",
+        "RO-ORG-10",
+        "RO-ORG-12",
+        "RO-ORG-16",
+        "RO-ORG-17"
+      ],
+      "source_record": {
+        "id": "CCRO-FAM-13",
+        "name": "Reinterpretação retroativa",
+        "definition": "Nova compreensão revisa interpretações, dependências e decisões ainda modificáveis, sem alegar alteração causal do passado.",
+        "candidate_rg_ids": [
+          "RG-49",
+          "RG-78",
+          "RG-107",
+          "RG-113",
+          "RG-116",
+          "RG-120"
+        ],
+        "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+        "mapping_rationale": "Reauditar conclusões após mudança de premissa; responsabilidade retrospectiva; conflitos; retomada; versões; reconciliação.",
+        "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+        "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+        "candidate_organ_ids": [
+          "RO-ORG-04",
+          "RO-ORG-10",
+          "RO-ORG-12",
+          "RO-ORG-16",
+          "RO-ORG-17"
+        ],
+        "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+        "organ_mapping_rationale": "Veredito provisório, meta-portão, reparo e reensaio permitem revisar conclusões antigas; tom provisório explicita incerteza."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FAM-14",
+      "kind": "RULE_FAMILY",
+      "label": "CCRO-FAM-14 — Proveniência",
+      "status": "CANDIDATE",
+      "source_detail_state": "CONCEPTUAL_FAMILY_NOT_RG_ID",
+      "candidate_rg_ids": [
+        "RG-21",
+        "RG-61",
+        "RG-65",
+        "RG-75",
+        "RG-94",
+        "RG-104",
+        "RG-110",
+        "RG-113",
+        "RG-116",
+        "RG-120",
+        "RG-121",
+        "RG-122"
+      ],
+      "candidate_organ_ids": [
+        "RO-ORG-06",
+        "RO-ORG-14",
+        "RO-ORG-18",
+        "RO-ORG-19"
+      ],
+      "source_record": {
+        "id": "CCRO-FAM-14",
+        "name": "Proveniência",
+        "definition": "Toda regra, afirmação, relação, alteração e evidência deve apontar sua origem e cadeia de responsabilidade.",
+        "candidate_rg_ids": [
+          "RG-21",
+          "RG-61",
+          "RG-65",
+          "RG-75",
+          "RG-94",
+          "RG-104",
+          "RG-110",
+          "RG-113",
+          "RG-116",
+          "RG-120",
+          "RG-121",
+          "RG-122"
+        ],
+        "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+        "mapping_rationale": "Proveniência comprovada; fonte preservada; correspondência apontada; evidência proporcional; inventário; retomada; persistência e handoff.",
+        "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+        "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+        "candidate_organ_ids": [
+          "RO-ORG-06",
+          "RO-ORG-14",
+          "RO-ORG-18",
+          "RO-ORG-19"
+        ],
+        "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+        "organ_mapping_rationale": "Registro, assinatura, anti-fabricação e correção gravada formam a cadeia candidata de presença, origem, evidência e persistência."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FAM-15",
+      "kind": "RULE_FAMILY",
+      "label": "CCRO-FAM-15 — Manifestação obrigatória",
+      "status": "CANDIDATE",
+      "source_detail_state": "CONCEPTUAL_FAMILY_NOT_RG_ID",
+      "candidate_rg_ids": [
+        "RG-05",
+        "RG-06",
+        "RG-07",
+        "RG-38",
+        "RG-39",
+        "RG-59",
+        "RG-69",
+        "RG-80",
+        "RG-81",
+        "RG-84",
+        "RG-85",
+        "RG-96",
+        "RG-97"
+      ],
+      "candidate_organ_ids": [
+        "RO-ORG-06",
+        "RO-ORG-13",
+        "RO-ORG-16",
+        "RO-ORG-18",
+        "RO-ORG-19"
+      ],
+      "source_record": {
+        "id": "CCRO-FAM-15",
+        "name": "Manifestação obrigatória",
+        "definition": "Reconhecer ou especificar uma regra não basta; ela deve alterar comportamento/procedimento e ter cobertura, teste e evidência.",
+        "candidate_rg_ids": [
+          "RG-05",
+          "RG-06",
+          "RG-07",
+          "RG-38",
+          "RG-39",
+          "RG-59",
+          "RG-69",
+          "RG-80",
+          "RG-81",
+          "RG-84",
+          "RG-85",
+          "RG-96",
+          "RG-97"
+        ],
+        "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+        "mapping_rationale": "Prevenção acionável; corrigir com segurança; aplicar na ingestão; verificar cobertura; distinguir estado declarado de operação.",
+        "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+        "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+        "candidate_organ_ids": [
+          "RO-ORG-06",
+          "RO-ORG-13",
+          "RO-ORG-16",
+          "RO-ORG-18",
+          "RO-ORG-19"
+        ],
+        "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+        "organ_mapping_rationale": "Registro, auto-check, reensaio, anti-fabricação e correção gravada distinguem declaração, execução, verificação e prova persistida."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FAM-16",
+      "kind": "RULE_FAMILY",
+      "label": "CCRO-FAM-16 — Continuidade e recuperação",
+      "status": "CANDIDATE",
+      "source_detail_state": "CONCEPTUAL_FAMILY_NOT_RG_ID",
+      "candidate_rg_ids": [
+        "RG-34",
+        "RG-35",
+        "RG-36",
+        "RG-37",
+        "RG-60",
+        "RG-69",
+        "RG-80",
+        "RG-104",
+        "RG-105",
+        "RG-106",
+        "RG-111",
+        "RG-112",
+        "RG-113",
+        "RG-116",
+        "RG-120",
+        "RG-121",
+        "RG-122",
+        "RG-125"
+      ],
+      "candidate_organ_ids": [
+        "RO-ORG-05",
+        "RO-ORG-06",
+        "RO-ORG-11",
+        "RO-ORG-14",
+        "RO-ORG-16",
+        "RO-ORG-19"
+      ],
+      "source_record": {
+        "id": "CCRO-FAM-16",
+        "name": "Continuidade e recuperação",
+        "definition": "O trabalho deve ser retomável por identidade, estado, proveniência, dependências, evidências e próxima ação, sem depender de memória transitória.",
+        "candidate_rg_ids": [
+          "RG-34",
+          "RG-35",
+          "RG-36",
+          "RG-37",
+          "RG-60",
+          "RG-69",
+          "RG-80",
+          "RG-104",
+          "RG-105",
+          "RG-106",
+          "RG-111",
+          "RG-112",
+          "RG-113",
+          "RG-116",
+          "RG-120",
+          "RG-121",
+          "RG-122",
+          "RG-125"
+        ],
+        "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+        "mapping_rationale": "Contagem íntegra; identidade; reconciliação; assimilação; continuidade; retomada; persistência e handoff.",
+        "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+        "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+        "candidate_organ_ids": [
+          "RO-ORG-05",
+          "RO-ORG-06",
+          "RO-ORG-11",
+          "RO-ORG-14",
+          "RO-ORG-16",
+          "RO-ORG-19"
+        ],
+        "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+        "organ_mapping_rationale": "Ciclo de vida, registro, quarentena, assinatura, reensaio e correção gravada sustentam retomada, preservação e recuperação."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FAM-17",
+      "kind": "RULE_FAMILY",
+      "label": "CCRO-FAM-17 — Perspectivas próprias",
+      "status": "CANDIDATE",
+      "source_detail_state": "CONCEPTUAL_FAMILY_NOT_RG_ID",
+      "candidate_rg_ids": [
+        "RG-11",
+        "RG-14",
+        "RG-19",
+        "RG-22",
+        "RG-26",
+        "RG-40",
+        "RG-43",
+        "RG-45",
+        "RG-46",
+        "RG-53",
+        "RG-56",
+        "RG-71",
+        "RG-73",
+        "RG-88",
+        "RG-91",
+        "RG-94",
+        "RG-98"
+      ],
+      "candidate_organ_ids": [
+        "RO-ORG-01",
+        "RO-ORG-02",
+        "RO-ORG-03",
+        "RO-ORG-04",
+        "RO-ORG-08",
+        "RO-ORG-09",
+        "RO-ORG-17"
+      ],
+      "source_record": {
+        "id": "CCRO-FAM-17",
+        "name": "Perspectivas próprias",
+        "definition": "Perspectivas, tradições, experiências e níveis de conhecimento devem ser examinados em seu contexto sem serem fundidos ou reduzidos.",
+        "candidate_rg_ids": [
+          "RG-11",
+          "RG-14",
+          "RG-19",
+          "RG-22",
+          "RG-26",
+          "RG-40",
+          "RG-43",
+          "RG-45",
+          "RG-46",
+          "RG-53",
+          "RG-56",
+          "RG-71",
+          "RG-73",
+          "RG-88",
+          "RG-91",
+          "RG-94",
+          "RG-98"
+        ],
+        "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+        "mapping_rationale": "Singularidade; experiência versus interpretação; comparação contextual; mapa/território; pluralidade; limites do observador.",
+        "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+        "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+        "candidate_organ_ids": [
+          "RO-ORG-01",
+          "RO-ORG-02",
+          "RO-ORG-03",
+          "RO-ORG-04",
+          "RO-ORG-08",
+          "RO-ORG-09",
+          "RO-ORG-17"
+        ],
+        "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+        "organ_mapping_rationale": "Discriminador, consentimento, limite, veredito, recusa, silêncio honesto e tom provisório preservam perspectivas, escopo, ausência de achados e incerteza."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FAM-18",
+      "kind": "RULE_FAMILY",
+      "label": "CCRO-FAM-18 — Evolução do Campo",
+      "status": "CANDIDATE",
+      "source_detail_state": "CONCEPTUAL_FAMILY_NOT_RG_ID",
+      "candidate_rg_ids": [
+        "RG-29",
+        "RG-33",
+        "RG-40",
+        "RG-45",
+        "RG-47",
+        "RG-56",
+        "RG-63",
+        "RG-64",
+        "RG-73",
+        "RG-76",
+        "RG-77",
+        "RG-82",
+        "RG-83",
+        "RG-108",
+        "RG-114",
+        "RG-118"
+      ],
+      "candidate_organ_ids": [
+        "RO-ORG-04",
+        "RO-ORG-07",
+        "RO-ORG-10",
+        "RO-ORG-13",
+        "RO-ORG-15",
+        "RO-ORG-16"
+      ],
+      "source_record": {
+        "id": "CCRO-FAM-18",
+        "name": "Evolução do Campo",
+        "definition": "A arquitetura deve ampliar sua capacidade de perceber relações, complementaridades, escalas e manifestações sem fechar prematuramente o Campo.",
+        "candidate_rg_ids": [
+          "RG-29",
+          "RG-33",
+          "RG-40",
+          "RG-45",
+          "RG-47",
+          "RG-56",
+          "RG-63",
+          "RG-64",
+          "RG-73",
+          "RG-76",
+          "RG-77",
+          "RG-82",
+          "RG-83",
+          "RG-108",
+          "RG-114",
+          "RG-118"
+        ],
+        "mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+        "mapping_rationale": "Simultaneidade; ciclo; limites do observador; abertura; arquitetura acompanha manifestação; complementaridade; escalas 3D.",
+        "manifestation_state": "NOT_AUDITED_PER_RUNTIME_COMPONENT",
+        "target_component_mapping": "PENDING_19_ORGAN_AND_N01_N07_SARA_CROSSWALK",
+        "candidate_organ_ids": [
+          "RO-ORG-04",
+          "RO-ORG-07",
+          "RO-ORG-10",
+          "RO-ORG-13",
+          "RO-ORG-15",
+          "RO-ORG-16"
+        ],
+        "organ_mapping_state": "CANDIDATE_ASSOCIATION_REQUIRES_DEPENDENCY_AUDIT",
+        "organ_mapping_rationale": "Veredito provisório, ordem de portão, meta-portão, auto-check, resposta proporcional e reensaio sustentam evolução controlada e revisável."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FAIL-01",
+      "kind": "FAILURE_MODE",
+      "label": "CCRO-FAIL-01 — Linearização: forçar uma sequência rígida onde relações simultâneas coexistem.",
+      "status": "RECEIVED",
+      "failure_family": "PROCESS_FAILURE",
+      "source_detail_state": "RECEIVED_NOT_VALIDATED",
+      "source_record": {
+        "id": "CCRO-FAIL-01",
+        "name": "Linearização",
+        "description": "forçar uma sequência rígida onde relações simultâneas coexistem."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FAIL-02",
+      "kind": "FAILURE_MODE",
+      "label": "CCRO-FAIL-02 — Compartimentalização: isolar componentes e perder relações, dependências ou frutos emergentes.",
+      "status": "RECEIVED",
+      "failure_family": "PROCESS_FAILURE",
+      "source_detail_state": "RECEIVED_NOT_VALIDATED",
+      "source_record": {
+        "id": "CCRO-FAIL-02",
+        "name": "Compartimentalização",
+        "description": "isolar componentes e perder relações, dependências ou frutos emergentes."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FAIL-03",
+      "kind": "FAILURE_MODE",
+      "label": "CCRO-FAIL-03 — Confusão entre descoberta e interpretação: promover uma leitura ou hipótese a fato sem evidência.",
+      "status": "RECEIVED",
+      "failure_family": "PROCESS_FAILURE",
+      "source_detail_state": "RECEIVED_NOT_VALIDATED",
+      "source_record": {
+        "id": "CCRO-FAIL-03",
+        "name": "Confusão entre descoberta e interpretação",
+        "description": "promover uma leitura ou hipótese a fato sem evidência."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FAIL-04",
+      "kind": "FAILURE_MODE",
+      "label": "CCRO-FAIL-04 — Confusão entre especificação e aplicação: declarar manifestação por existir uma formulação ou documento.",
+      "status": "RECEIVED",
+      "failure_family": "PROCESS_FAILURE",
+      "source_detail_state": "RECEIVED_NOT_VALIDATED",
+      "source_record": {
+        "id": "CCRO-FAIL-04",
+        "name": "Confusão entre especificação e aplicação",
+        "description": "declarar manifestação por existir uma formulação ou documento."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FAIL-05",
+      "kind": "FAILURE_MODE",
+      "label": "CCRO-FAIL-05 — Falha de continuidade: perder estado, proveniência, pendências ou dependências entre conversas, processos e núcleos.",
+      "status": "RECEIVED",
+      "failure_family": "PROCESS_FAILURE",
+      "source_detail_state": "RECEIVED_NOT_VALIDATED",
+      "source_record": {
+        "id": "CCRO-FAIL-05",
+        "name": "Falha de continuidade",
+        "description": "perder estado, proveniência, pendências ou dependências entre conversas, processos e núcleos."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-LIFECYCLE-01",
+      "kind": "LIFECYCLE_STAGE",
+      "label": "CCRO-LIFECYCLE-01 — capture_original_formulation_and_provenance",
+      "status": "CANDIDATE",
+      "source_order": 1,
+      "ordering_state": "SOURCE_LIST_ORDER_ONLY_NOT_CANONICAL_RO_SEQUENCE",
+      "source_detail_state": "REQUIRED_LIFECYCLE_ITEM_NOT_EXECUTED",
+      "source_record": {
+        "source_text": "capture_original_formulation_and_provenance",
+        "source_order": 1
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-LIFECYCLE-02",
+      "kind": "LIFECYCLE_STAGE",
+      "label": "CCRO-LIFECYCLE-02 — assign_stable_identity_without_premature_rg_number",
+      "status": "CANDIDATE",
+      "source_order": 2,
+      "ordering_state": "SOURCE_LIST_ORDER_ONLY_NOT_CANONICAL_RO_SEQUENCE",
+      "source_detail_state": "REQUIRED_LIFECYCLE_ITEM_NOT_EXECUTED",
+      "source_record": {
+        "source_text": "assign_stable_identity_without_premature_rg_number",
+        "source_order": 2
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-LIFECYCLE-03",
+      "kind": "LIFECYCLE_STAGE",
+      "label": "CCRO-LIFECYCLE-03 — specify_scope_relations_dependencies_and_epistemic_state",
+      "status": "CANDIDATE",
+      "source_order": 3,
+      "ordering_state": "SOURCE_LIST_ORDER_ONLY_NOT_CANONICAL_RO_SEQUENCE",
+      "source_detail_state": "REQUIRED_LIFECYCLE_ITEM_NOT_EXECUTED",
+      "source_record": {
+        "source_text": "specify_scope_relations_dependencies_and_epistemic_state",
+        "source_order": 3
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-LIFECYCLE-04",
+      "kind": "LIFECYCLE_STAGE",
+      "label": "CCRO-LIFECYCLE-04 — run_conflict_and_overlap_audit",
+      "status": "CANDIDATE",
+      "source_order": 4,
+      "ordering_state": "SOURCE_LIST_ORDER_ONLY_NOT_CANONICAL_RO_SEQUENCE",
+      "source_detail_state": "REQUIRED_LIFECYCLE_ITEM_NOT_EXECUTED",
+      "source_record": {
+        "source_text": "run_conflict_and_overlap_audit",
+        "source_order": 4
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-LIFECYCLE-05",
+      "kind": "LIFECYCLE_STAGE",
+      "label": "CCRO-LIFECYCLE-05 — map_to_existing_organs_and_runtime_owners",
+      "status": "CANDIDATE",
+      "source_order": 5,
+      "ordering_state": "SOURCE_LIST_ORDER_ONLY_NOT_CANONICAL_RO_SEQUENCE",
+      "source_detail_state": "REQUIRED_LIFECYCLE_ITEM_NOT_EXECUTED",
+      "source_record": {
+        "source_text": "map_to_existing_organs_and_runtime_owners",
+        "source_order": 5
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-LIFECYCLE-06",
+      "kind": "LIFECYCLE_STAGE",
+      "label": "CCRO-LIFECYCLE-06 — implement_additively_in_existing_authority",
+      "status": "CANDIDATE",
+      "source_order": 6,
+      "ordering_state": "SOURCE_LIST_ORDER_ONLY_NOT_CANONICAL_RO_SEQUENCE",
+      "source_detail_state": "REQUIRED_LIFECYCLE_ITEM_NOT_EXECUTED",
+      "source_record": {
+        "source_text": "implement_additively_in_existing_authority",
+        "source_order": 6
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-LIFECYCLE-07",
+      "kind": "LIFECYCLE_STAGE",
+      "label": "CCRO-LIFECYCLE-07 — test_behavior_and_failure_recovery",
+      "status": "CANDIDATE",
+      "source_order": 7,
+      "ordering_state": "SOURCE_LIST_ORDER_ONLY_NOT_CANONICAL_RO_SEQUENCE",
+      "source_detail_state": "REQUIRED_LIFECYCLE_ITEM_NOT_EXECUTED",
+      "source_record": {
+        "source_text": "test_behavior_and_failure_recovery",
+        "source_order": 7
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-LIFECYCLE-08",
+      "kind": "LIFECYCLE_STAGE",
+      "label": "CCRO-LIFECYCLE-08 — record_external_evidence",
+      "status": "CANDIDATE",
+      "source_order": 8,
+      "ordering_state": "SOURCE_LIST_ORDER_ONLY_NOT_CANONICAL_RO_SEQUENCE",
+      "source_detail_state": "REQUIRED_LIFECYCLE_ITEM_NOT_EXECUTED",
+      "source_record": {
+        "source_text": "record_external_evidence",
+        "source_order": 8
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-LIFECYCLE-09",
+      "kind": "LIFECYCLE_STAGE",
+      "label": "CCRO-LIFECYCLE-09 — revisit_original_step_without_erasing_identity",
+      "status": "CANDIDATE",
+      "source_order": 9,
+      "ordering_state": "SOURCE_LIST_ORDER_ONLY_NOT_CANONICAL_RO_SEQUENCE",
+      "source_detail_state": "REQUIRED_LIFECYCLE_ITEM_NOT_EXECUTED",
+      "source_record": {
+        "source_text": "revisit_original_step_without_erasing_identity",
+        "source_order": 9
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-LIFECYCLE-10",
+      "kind": "LIFECYCLE_STAGE",
+      "label": "CCRO-LIFECYCLE-10 — update_crosswalk_and_tocha_only_after_reconciliation",
+      "status": "CANDIDATE",
+      "source_order": 10,
+      "ordering_state": "SOURCE_LIST_ORDER_ONLY_NOT_CANONICAL_RO_SEQUENCE",
+      "source_detail_state": "REQUIRED_LIFECYCLE_ITEM_NOT_EXECUTED",
+      "source_record": {
+        "source_text": "update_crosswalk_and_tocha_only_after_reconciliation",
+        "source_order": 10
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-REL-01",
+      "kind": "RECURSIVE_RELATION",
+      "label": "CCRO-REL-01 — CC × RO: compreensão examina a regra e a regra orienta a manifestação da compreensão; reciprocidade preserva distinções.",
+      "status": "RECEIVED",
+      "source_detail_state": "RELATIONAL_FORMULATION_RECEIVED_RUNTIME_NOT_DEMONSTRATED",
+      "source_record": {
+        "id": "CCRO-REL-01",
+        "expression": "CC × RO",
+        "meaning": "compreensão examina a regra e a regra orienta a manifestação da compreensão; reciprocidade preserva distinções."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-REL-02",
+      "kind": "RECURSIVE_RELATION",
+      "label": "CCRO-REL-02 — RO × CC: a Regra de Ouro deve processar a compreensão recebida, enquanto a compreensão verifica efeitos e coerência.",
+      "status": "RECEIVED",
+      "source_detail_state": "RELATIONAL_FORMULATION_RECEIVED_RUNTIME_NOT_DEMONSTRATED",
+      "source_record": {
+        "id": "CCRO-REL-02",
+        "expression": "RO × CC",
+        "meaning": "a Regra de Ouro deve processar a compreensão recebida, enquanto a compreensão verifica efeitos e coerência."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-REL-03",
+      "kind": "RECURSIVE_RELATION",
+      "label": "CCRO-REL-03 — CC × CC: a compreensão revisa, amplia e relaciona a si mesma sem apagar a origem.",
+      "status": "RECEIVED",
+      "source_detail_state": "RELATIONAL_FORMULATION_RECEIVED_RUNTIME_NOT_DEMONSTRATED",
+      "source_record": {
+        "id": "CCRO-REL-03",
+        "expression": "CC × CC",
+        "meaning": "a compreensão revisa, amplia e relaciona a si mesma sem apagar a origem."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-REL-04",
+      "kind": "RECURSIVE_RELATION",
+      "label": "CCRO-REL-04 — RO × RO: a regra examina sua própria aplicação, consistência, prevenção e efeitos recursivamente.",
+      "status": "RECEIVED",
+      "source_detail_state": "RELATIONAL_FORMULATION_RECEIVED_RUNTIME_NOT_DEMONSTRATED",
+      "source_record": {
+        "id": "CCRO-REL-04",
+        "expression": "RO × RO",
+        "meaning": "a regra examina sua própria aplicação, consistência, prevenção e efeitos recursivamente."
+      },
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "GAP-CCRO-FAM-RG-CROSSWALK",
+      "kind": "GAP",
+      "label": "Crosswalk das 18 famílias para RG/Tocha não reconciliado.",
+      "status": "BLOCKED_SOURCE",
+      "missing_reason": "Os candidate_rg_ids são associações que exigem Auditoria de Conflitos, recuperação das formulações originais, reconciliação com a Tocha e validação de proveniência. Não criar RG IDs nem promover associações por inferência.",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
     }
   ],
   "edges": [
@@ -9783,6 +11178,1792 @@
         "records/sources/README.md"
       ],
       "evidence_refs": []
+    },
+    {
+      "id": "E-FAMILY-REGISTRY-CCRO-FAM-01",
+      "source_id": "CCRO-RULE-FAMILY-INVENTORY-001",
+      "target_id": "CCRO-FAM-01",
+      "relation": "HAS_RULE_FAMILY",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FAM-01-ORG-RO-ORG-01",
+      "source_id": "CCRO-FAM-01",
+      "target_id": "RO-ORG-01",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-01-ORG-RO-ORG-02",
+      "source_id": "CCRO-FAM-01",
+      "target_id": "RO-ORG-02",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-01-ORG-RO-ORG-03",
+      "source_id": "CCRO-FAM-01",
+      "target_id": "RO-ORG-03",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-01-ORG-RO-ORG-08",
+      "source_id": "CCRO-FAM-01",
+      "target_id": "RO-ORG-08",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-01-ORG-RO-ORG-11",
+      "source_id": "CCRO-FAM-01",
+      "target_id": "RO-ORG-11",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-01-ORG-RO-ORG-15",
+      "source_id": "CCRO-FAM-01",
+      "target_id": "RO-ORG-15",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-01-ORG-RO-ORG-17",
+      "source_id": "CCRO-FAM-01",
+      "target_id": "RO-ORG-17",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-FAMILY-REGISTRY-CCRO-FAM-02",
+      "source_id": "CCRO-RULE-FAMILY-INVENTORY-001",
+      "target_id": "CCRO-FAM-02",
+      "relation": "HAS_RULE_FAMILY",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FAM-02-ORG-RO-ORG-10",
+      "source_id": "CCRO-FAM-02",
+      "target_id": "RO-ORG-10",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-02-ORG-RO-ORG-13",
+      "source_id": "CCRO-FAM-02",
+      "target_id": "RO-ORG-13",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-02-ORG-RO-ORG-16",
+      "source_id": "CCRO-FAM-02",
+      "target_id": "RO-ORG-16",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-02-ORG-RO-ORG-18",
+      "source_id": "CCRO-FAM-02",
+      "target_id": "RO-ORG-18",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-FAMILY-REGISTRY-CCRO-FAM-03",
+      "source_id": "CCRO-RULE-FAMILY-INVENTORY-001",
+      "target_id": "CCRO-FAM-03",
+      "relation": "HAS_RULE_FAMILY",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FAM-03-ORG-RO-ORG-01",
+      "source_id": "CCRO-FAM-03",
+      "target_id": "RO-ORG-01",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-03-ORG-RO-ORG-04",
+      "source_id": "CCRO-FAM-03",
+      "target_id": "RO-ORG-04",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-03-ORG-RO-ORG-07",
+      "source_id": "CCRO-FAM-03",
+      "target_id": "RO-ORG-07",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-03-ORG-RO-ORG-10",
+      "source_id": "CCRO-FAM-03",
+      "target_id": "RO-ORG-10",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-03-ORG-RO-ORG-13",
+      "source_id": "CCRO-FAM-03",
+      "target_id": "RO-ORG-13",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-FAMILY-REGISTRY-CCRO-FAM-04",
+      "source_id": "CCRO-RULE-FAMILY-INVENTORY-001",
+      "target_id": "CCRO-FAM-04",
+      "relation": "HAS_RULE_FAMILY",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FAM-04-ORG-RO-ORG-01",
+      "source_id": "CCRO-FAM-04",
+      "target_id": "RO-ORG-01",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-04-ORG-RO-ORG-02",
+      "source_id": "CCRO-FAM-04",
+      "target_id": "RO-ORG-02",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-04-ORG-RO-ORG-03",
+      "source_id": "CCRO-FAM-04",
+      "target_id": "RO-ORG-03",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-04-ORG-RO-ORG-07",
+      "source_id": "CCRO-FAM-04",
+      "target_id": "RO-ORG-07",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-04-ORG-RO-ORG-15",
+      "source_id": "CCRO-FAM-04",
+      "target_id": "RO-ORG-15",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-FAMILY-REGISTRY-CCRO-FAM-05",
+      "source_id": "CCRO-RULE-FAMILY-INVENTORY-001",
+      "target_id": "CCRO-FAM-05",
+      "relation": "HAS_RULE_FAMILY",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FAM-05-ORG-RO-ORG-10",
+      "source_id": "CCRO-FAM-05",
+      "target_id": "RO-ORG-10",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-05-ORG-RO-ORG-13",
+      "source_id": "CCRO-FAM-05",
+      "target_id": "RO-ORG-13",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-05-ORG-RO-ORG-16",
+      "source_id": "CCRO-FAM-05",
+      "target_id": "RO-ORG-16",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-FAMILY-REGISTRY-CCRO-FAM-06",
+      "source_id": "CCRO-RULE-FAMILY-INVENTORY-001",
+      "target_id": "CCRO-FAM-06",
+      "relation": "HAS_RULE_FAMILY",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FAM-06-ORG-RO-ORG-04",
+      "source_id": "CCRO-FAM-06",
+      "target_id": "RO-ORG-04",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-06-ORG-RO-ORG-07",
+      "source_id": "CCRO-FAM-06",
+      "target_id": "RO-ORG-07",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-06-ORG-RO-ORG-15",
+      "source_id": "CCRO-FAM-06",
+      "target_id": "RO-ORG-15",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-06-ORG-RO-ORG-16",
+      "source_id": "CCRO-FAM-06",
+      "target_id": "RO-ORG-16",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-FAMILY-REGISTRY-CCRO-FAM-07",
+      "source_id": "CCRO-RULE-FAMILY-INVENTORY-001",
+      "target_id": "CCRO-FAM-07",
+      "relation": "HAS_RULE_FAMILY",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FAM-07-ORG-RO-ORG-05",
+      "source_id": "CCRO-FAM-07",
+      "target_id": "RO-ORG-05",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-07-ORG-RO-ORG-06",
+      "source_id": "CCRO-FAM-07",
+      "target_id": "RO-ORG-06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-07-ORG-RO-ORG-11",
+      "source_id": "CCRO-FAM-07",
+      "target_id": "RO-ORG-11",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-07-ORG-RO-ORG-14",
+      "source_id": "CCRO-FAM-07",
+      "target_id": "RO-ORG-14",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-07-ORG-RO-ORG-18",
+      "source_id": "CCRO-FAM-07",
+      "target_id": "RO-ORG-18",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-07-ORG-RO-ORG-19",
+      "source_id": "CCRO-FAM-07",
+      "target_id": "RO-ORG-19",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-FAMILY-REGISTRY-CCRO-FAM-08",
+      "source_id": "CCRO-RULE-FAMILY-INVENTORY-001",
+      "target_id": "CCRO-FAM-08",
+      "relation": "HAS_RULE_FAMILY",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FAM-08-ORG-RO-ORG-02",
+      "source_id": "CCRO-FAM-08",
+      "target_id": "RO-ORG-02",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-08-ORG-RO-ORG-03",
+      "source_id": "CCRO-FAM-08",
+      "target_id": "RO-ORG-03",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-08-ORG-RO-ORG-08",
+      "source_id": "CCRO-FAM-08",
+      "target_id": "RO-ORG-08",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-08-ORG-RO-ORG-11",
+      "source_id": "CCRO-FAM-08",
+      "target_id": "RO-ORG-11",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-08-ORG-RO-ORG-15",
+      "source_id": "CCRO-FAM-08",
+      "target_id": "RO-ORG-15",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-FAMILY-REGISTRY-CCRO-FAM-09",
+      "source_id": "CCRO-RULE-FAMILY-INVENTORY-001",
+      "target_id": "CCRO-FAM-09",
+      "relation": "HAS_RULE_FAMILY",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FAM-09-ORG-RO-ORG-12",
+      "source_id": "CCRO-FAM-09",
+      "target_id": "RO-ORG-12",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-09-ORG-RO-ORG-13",
+      "source_id": "CCRO-FAM-09",
+      "target_id": "RO-ORG-13",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-09-ORG-RO-ORG-16",
+      "source_id": "CCRO-FAM-09",
+      "target_id": "RO-ORG-16",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-09-ORG-RO-ORG-19",
+      "source_id": "CCRO-FAM-09",
+      "target_id": "RO-ORG-19",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-FAMILY-REGISTRY-CCRO-FAM-10",
+      "source_id": "CCRO-RULE-FAMILY-INVENTORY-001",
+      "target_id": "CCRO-FAM-10",
+      "relation": "HAS_RULE_FAMILY",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FAM-10-ORG-RO-ORG-06",
+      "source_id": "CCRO-FAM-10",
+      "target_id": "RO-ORG-06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-10-ORG-RO-ORG-12",
+      "source_id": "CCRO-FAM-10",
+      "target_id": "RO-ORG-12",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-10-ORG-RO-ORG-14",
+      "source_id": "CCRO-FAM-10",
+      "target_id": "RO-ORG-14",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-10-ORG-RO-ORG-15",
+      "source_id": "CCRO-FAM-10",
+      "target_id": "RO-ORG-15",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-10-ORG-RO-ORG-18",
+      "source_id": "CCRO-FAM-10",
+      "target_id": "RO-ORG-18",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-10-ORG-RO-ORG-19",
+      "source_id": "CCRO-FAM-10",
+      "target_id": "RO-ORG-19",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-FAMILY-REGISTRY-CCRO-FAM-11",
+      "source_id": "CCRO-RULE-FAMILY-INVENTORY-001",
+      "target_id": "CCRO-FAM-11",
+      "relation": "HAS_RULE_FAMILY",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FAM-11-ORG-RO-ORG-10",
+      "source_id": "CCRO-FAM-11",
+      "target_id": "RO-ORG-10",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-11-ORG-RO-ORG-13",
+      "source_id": "CCRO-FAM-11",
+      "target_id": "RO-ORG-13",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-11-ORG-RO-ORG-16",
+      "source_id": "CCRO-FAM-11",
+      "target_id": "RO-ORG-16",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-11-ORG-RO-ORG-19",
+      "source_id": "CCRO-FAM-11",
+      "target_id": "RO-ORG-19",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-FAMILY-REGISTRY-CCRO-FAM-12",
+      "source_id": "CCRO-RULE-FAMILY-INVENTORY-001",
+      "target_id": "CCRO-FAM-12",
+      "relation": "HAS_RULE_FAMILY",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FAM-12-ORG-RO-ORG-05",
+      "source_id": "CCRO-FAM-12",
+      "target_id": "RO-ORG-05",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-12-ORG-RO-ORG-06",
+      "source_id": "CCRO-FAM-12",
+      "target_id": "RO-ORG-06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-12-ORG-RO-ORG-14",
+      "source_id": "CCRO-FAM-12",
+      "target_id": "RO-ORG-14",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-12-ORG-RO-ORG-16",
+      "source_id": "CCRO-FAM-12",
+      "target_id": "RO-ORG-16",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-12-ORG-RO-ORG-19",
+      "source_id": "CCRO-FAM-12",
+      "target_id": "RO-ORG-19",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-FAMILY-REGISTRY-CCRO-FAM-13",
+      "source_id": "CCRO-RULE-FAMILY-INVENTORY-001",
+      "target_id": "CCRO-FAM-13",
+      "relation": "HAS_RULE_FAMILY",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FAM-13-ORG-RO-ORG-04",
+      "source_id": "CCRO-FAM-13",
+      "target_id": "RO-ORG-04",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-13-ORG-RO-ORG-10",
+      "source_id": "CCRO-FAM-13",
+      "target_id": "RO-ORG-10",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-13-ORG-RO-ORG-12",
+      "source_id": "CCRO-FAM-13",
+      "target_id": "RO-ORG-12",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-13-ORG-RO-ORG-16",
+      "source_id": "CCRO-FAM-13",
+      "target_id": "RO-ORG-16",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-13-ORG-RO-ORG-17",
+      "source_id": "CCRO-FAM-13",
+      "target_id": "RO-ORG-17",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-FAMILY-REGISTRY-CCRO-FAM-14",
+      "source_id": "CCRO-RULE-FAMILY-INVENTORY-001",
+      "target_id": "CCRO-FAM-14",
+      "relation": "HAS_RULE_FAMILY",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FAM-14-ORG-RO-ORG-06",
+      "source_id": "CCRO-FAM-14",
+      "target_id": "RO-ORG-06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-14-ORG-RO-ORG-14",
+      "source_id": "CCRO-FAM-14",
+      "target_id": "RO-ORG-14",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-14-ORG-RO-ORG-18",
+      "source_id": "CCRO-FAM-14",
+      "target_id": "RO-ORG-18",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-14-ORG-RO-ORG-19",
+      "source_id": "CCRO-FAM-14",
+      "target_id": "RO-ORG-19",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-FAMILY-REGISTRY-CCRO-FAM-15",
+      "source_id": "CCRO-RULE-FAMILY-INVENTORY-001",
+      "target_id": "CCRO-FAM-15",
+      "relation": "HAS_RULE_FAMILY",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FAM-15-ORG-RO-ORG-06",
+      "source_id": "CCRO-FAM-15",
+      "target_id": "RO-ORG-06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-15-ORG-RO-ORG-13",
+      "source_id": "CCRO-FAM-15",
+      "target_id": "RO-ORG-13",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-15-ORG-RO-ORG-16",
+      "source_id": "CCRO-FAM-15",
+      "target_id": "RO-ORG-16",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-15-ORG-RO-ORG-18",
+      "source_id": "CCRO-FAM-15",
+      "target_id": "RO-ORG-18",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-15-ORG-RO-ORG-19",
+      "source_id": "CCRO-FAM-15",
+      "target_id": "RO-ORG-19",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-FAMILY-REGISTRY-CCRO-FAM-16",
+      "source_id": "CCRO-RULE-FAMILY-INVENTORY-001",
+      "target_id": "CCRO-FAM-16",
+      "relation": "HAS_RULE_FAMILY",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FAM-16-ORG-RO-ORG-05",
+      "source_id": "CCRO-FAM-16",
+      "target_id": "RO-ORG-05",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-16-ORG-RO-ORG-06",
+      "source_id": "CCRO-FAM-16",
+      "target_id": "RO-ORG-06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-16-ORG-RO-ORG-11",
+      "source_id": "CCRO-FAM-16",
+      "target_id": "RO-ORG-11",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-16-ORG-RO-ORG-14",
+      "source_id": "CCRO-FAM-16",
+      "target_id": "RO-ORG-14",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-16-ORG-RO-ORG-16",
+      "source_id": "CCRO-FAM-16",
+      "target_id": "RO-ORG-16",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-16-ORG-RO-ORG-19",
+      "source_id": "CCRO-FAM-16",
+      "target_id": "RO-ORG-19",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-FAMILY-REGISTRY-CCRO-FAM-17",
+      "source_id": "CCRO-RULE-FAMILY-INVENTORY-001",
+      "target_id": "CCRO-FAM-17",
+      "relation": "HAS_RULE_FAMILY",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FAM-17-ORG-RO-ORG-01",
+      "source_id": "CCRO-FAM-17",
+      "target_id": "RO-ORG-01",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-17-ORG-RO-ORG-02",
+      "source_id": "CCRO-FAM-17",
+      "target_id": "RO-ORG-02",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-17-ORG-RO-ORG-03",
+      "source_id": "CCRO-FAM-17",
+      "target_id": "RO-ORG-03",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-17-ORG-RO-ORG-04",
+      "source_id": "CCRO-FAM-17",
+      "target_id": "RO-ORG-04",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-17-ORG-RO-ORG-08",
+      "source_id": "CCRO-FAM-17",
+      "target_id": "RO-ORG-08",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-17-ORG-RO-ORG-09",
+      "source_id": "CCRO-FAM-17",
+      "target_id": "RO-ORG-09",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-17-ORG-RO-ORG-17",
+      "source_id": "CCRO-FAM-17",
+      "target_id": "RO-ORG-17",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-FAMILY-REGISTRY-CCRO-FAM-18",
+      "source_id": "CCRO-RULE-FAMILY-INVENTORY-001",
+      "target_id": "CCRO-FAM-18",
+      "relation": "HAS_RULE_FAMILY",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FAM-18-ORG-RO-ORG-04",
+      "source_id": "CCRO-FAM-18",
+      "target_id": "RO-ORG-04",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-18-ORG-RO-ORG-07",
+      "source_id": "CCRO-FAM-18",
+      "target_id": "RO-ORG-07",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-18-ORG-RO-ORG-10",
+      "source_id": "CCRO-FAM-18",
+      "target_id": "RO-ORG-10",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-18-ORG-RO-ORG-13",
+      "source_id": "CCRO-FAM-18",
+      "target_id": "RO-ORG-13",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-18-ORG-RO-ORG-15",
+      "source_id": "CCRO-FAM-18",
+      "target_id": "RO-ORG-15",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-CCRO-FAM-18-ORG-RO-ORG-16",
+      "source_id": "CCRO-FAM-18",
+      "target_id": "RO-ORG-16",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_ASSOCIATION_REQUIRES_AC",
+      "rationale": "Associação candidata declarada no inventário; requer Auditoria de Conflitos."
+    },
+    {
+      "id": "E-FAMILY-REGISTRY-GAP",
+      "source_id": "CCRO-RULE-FAMILY-INVENTORY-001",
+      "target_id": "GAP-CCRO-FAM-RG-CROSSWALK",
+      "relation": "HAS_GAP",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRO6-MONITORS-CCRO-FAIL-01",
+      "source_id": "P_ro-6",
+      "target_id": "CCRO-FAIL-01",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_CROSSWALK_NOT_EQUIVALENCE",
+      "rationale": "Modo de falha do processo; não confundir com os cinco riscos de Autoimunidade."
+    },
+    {
+      "id": "E-PRO6-MONITORS-CCRO-FAIL-02",
+      "source_id": "P_ro-6",
+      "target_id": "CCRO-FAIL-02",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_CROSSWALK_NOT_EQUIVALENCE",
+      "rationale": "Modo de falha do processo; não confundir com os cinco riscos de Autoimunidade."
+    },
+    {
+      "id": "E-PRO6-MONITORS-CCRO-FAIL-03",
+      "source_id": "P_ro-6",
+      "target_id": "CCRO-FAIL-03",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_CROSSWALK_NOT_EQUIVALENCE",
+      "rationale": "Modo de falha do processo; não confundir com os cinco riscos de Autoimunidade."
+    },
+    {
+      "id": "E-PRO6-MONITORS-CCRO-FAIL-04",
+      "source_id": "P_ro-6",
+      "target_id": "CCRO-FAIL-04",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_CROSSWALK_NOT_EQUIVALENCE",
+      "rationale": "Modo de falha do processo; não confundir com os cinco riscos de Autoimunidade."
+    },
+    {
+      "id": "E-PRO6-MONITORS-CCRO-FAIL-05",
+      "source_id": "P_ro-6",
+      "target_id": "CCRO-FAIL-05",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "CANDIDATE_CROSSWALK_NOT_EQUIVALENCE",
+      "rationale": "Modo de falha do processo; não confundir com os cinco riscos de Autoimunidade."
+    },
+    {
+      "id": "E-CAP-LIFECYCLE-01",
+      "source_id": "CAP-ROG-01",
+      "target_id": "CCRO-LIFECYCLE-01",
+      "relation": "HAS_LIFECYCLE_ITEM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "REQUIRED_LIFECYCLE_ITEM_NOT_CANONICAL_RO_ORDER"
+    },
+    {
+      "id": "E-CAP-LIFECYCLE-02",
+      "source_id": "CAP-ROG-01",
+      "target_id": "CCRO-LIFECYCLE-02",
+      "relation": "HAS_LIFECYCLE_ITEM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "REQUIRED_LIFECYCLE_ITEM_NOT_CANONICAL_RO_ORDER"
+    },
+    {
+      "id": "E-CAP-LIFECYCLE-03",
+      "source_id": "CAP-ROG-01",
+      "target_id": "CCRO-LIFECYCLE-03",
+      "relation": "HAS_LIFECYCLE_ITEM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "REQUIRED_LIFECYCLE_ITEM_NOT_CANONICAL_RO_ORDER"
+    },
+    {
+      "id": "E-CAP-LIFECYCLE-04",
+      "source_id": "CAP-ROG-01",
+      "target_id": "CCRO-LIFECYCLE-04",
+      "relation": "HAS_LIFECYCLE_ITEM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "REQUIRED_LIFECYCLE_ITEM_NOT_CANONICAL_RO_ORDER"
+    },
+    {
+      "id": "E-CAP-LIFECYCLE-05",
+      "source_id": "CAP-ROG-01",
+      "target_id": "CCRO-LIFECYCLE-05",
+      "relation": "HAS_LIFECYCLE_ITEM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "REQUIRED_LIFECYCLE_ITEM_NOT_CANONICAL_RO_ORDER"
+    },
+    {
+      "id": "E-CAP-LIFECYCLE-06",
+      "source_id": "CAP-ROG-01",
+      "target_id": "CCRO-LIFECYCLE-06",
+      "relation": "HAS_LIFECYCLE_ITEM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "REQUIRED_LIFECYCLE_ITEM_NOT_CANONICAL_RO_ORDER"
+    },
+    {
+      "id": "E-CAP-LIFECYCLE-07",
+      "source_id": "CAP-ROG-01",
+      "target_id": "CCRO-LIFECYCLE-07",
+      "relation": "HAS_LIFECYCLE_ITEM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "REQUIRED_LIFECYCLE_ITEM_NOT_CANONICAL_RO_ORDER"
+    },
+    {
+      "id": "E-CAP-LIFECYCLE-08",
+      "source_id": "CAP-ROG-01",
+      "target_id": "CCRO-LIFECYCLE-08",
+      "relation": "HAS_LIFECYCLE_ITEM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "REQUIRED_LIFECYCLE_ITEM_NOT_CANONICAL_RO_ORDER"
+    },
+    {
+      "id": "E-CAP-LIFECYCLE-09",
+      "source_id": "CAP-ROG-01",
+      "target_id": "CCRO-LIFECYCLE-09",
+      "relation": "HAS_LIFECYCLE_ITEM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "REQUIRED_LIFECYCLE_ITEM_NOT_CANONICAL_RO_ORDER"
+    },
+    {
+      "id": "E-CAP-LIFECYCLE-10",
+      "source_id": "CAP-ROG-01",
+      "target_id": "CCRO-LIFECYCLE-10",
+      "relation": "HAS_LIFECYCLE_ITEM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "REQUIRED_LIFECYCLE_ITEM_NOT_CANONICAL_RO_ORDER"
+    },
+    {
+      "id": "E-CCRO-REL-01-TO-CCRO-FIELD-COMPREHENSION",
+      "source_id": "CCRO-REL-01",
+      "target_id": "CCRO-FIELD-COMPREHENSION",
+      "relation": "RELATES_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-REL-01-TO-CAP-ROG-01",
+      "source_id": "CCRO-REL-01",
+      "target_id": "CAP-ROG-01",
+      "relation": "RELATES_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-REL-02-TO-CAP-ROG-01",
+      "source_id": "CCRO-REL-02",
+      "target_id": "CAP-ROG-01",
+      "relation": "RELATES_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-REL-02-TO-CCRO-FIELD-COMPREHENSION",
+      "source_id": "CCRO-REL-02",
+      "target_id": "CCRO-FIELD-COMPREHENSION",
+      "relation": "RELATES_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-REL-03-TO-CCRO-FIELD-COMPREHENSION",
+      "source_id": "CCRO-REL-03",
+      "target_id": "CCRO-FIELD-COMPREHENSION",
+      "relation": "RELATES_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-REL-04-TO-CAP-ROG-01",
+      "source_id": "CCRO-REL-04",
+      "target_id": "CAP-ROG-01",
+      "relation": "RELATES_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-REL-04-TO-PROC-RECIP-01",
+      "source_id": "CCRO-REL-04",
+      "target_id": "PROC-RECIP-01",
+      "relation": "RELATES_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
     }
   ],
   "layers": [
@@ -10355,6 +13536,186 @@
         "E-1-30-1-GAP-010"
       ],
       "recorded_at": "2026-12-29T23:58:00Z"
+    },
+    {
+      "layer_id": "RULE-FAMILY-RECURSIVE-RELATIONS-AND-LIFECYCLE-20261229",
+      "source_ref": "data/ccro-rule-family-inventory.v1.json",
+      "added_node_ids": [
+        "CCRO-RULE-FAMILY-INVENTORY-001",
+        "CCRO-FAM-01",
+        "CCRO-FAM-02",
+        "CCRO-FAM-03",
+        "CCRO-FAM-04",
+        "CCRO-FAM-05",
+        "CCRO-FAM-06",
+        "CCRO-FAM-07",
+        "CCRO-FAM-08",
+        "CCRO-FAM-09",
+        "CCRO-FAM-10",
+        "CCRO-FAM-11",
+        "CCRO-FAM-12",
+        "CCRO-FAM-13",
+        "CCRO-FAM-14",
+        "CCRO-FAM-15",
+        "CCRO-FAM-16",
+        "CCRO-FAM-17",
+        "CCRO-FAM-18",
+        "CCRO-FAIL-01",
+        "CCRO-FAIL-02",
+        "CCRO-FAIL-03",
+        "CCRO-FAIL-04",
+        "CCRO-FAIL-05",
+        "CCRO-LIFECYCLE-01",
+        "CCRO-LIFECYCLE-02",
+        "CCRO-LIFECYCLE-03",
+        "CCRO-LIFECYCLE-04",
+        "CCRO-LIFECYCLE-05",
+        "CCRO-LIFECYCLE-06",
+        "CCRO-LIFECYCLE-07",
+        "CCRO-LIFECYCLE-08",
+        "CCRO-LIFECYCLE-09",
+        "CCRO-LIFECYCLE-10",
+        "CCRO-REL-01",
+        "CCRO-REL-02",
+        "CCRO-REL-03",
+        "CCRO-REL-04",
+        "GAP-CCRO-FAM-RG-CROSSWALK"
+      ],
+      "added_edge_ids": [
+        "E-FAMILY-REGISTRY-CCRO-FAM-01",
+        "E-CCRO-FAM-01-ORG-RO-ORG-01",
+        "E-CCRO-FAM-01-ORG-RO-ORG-02",
+        "E-CCRO-FAM-01-ORG-RO-ORG-03",
+        "E-CCRO-FAM-01-ORG-RO-ORG-08",
+        "E-CCRO-FAM-01-ORG-RO-ORG-11",
+        "E-CCRO-FAM-01-ORG-RO-ORG-15",
+        "E-CCRO-FAM-01-ORG-RO-ORG-17",
+        "E-FAMILY-REGISTRY-CCRO-FAM-02",
+        "E-CCRO-FAM-02-ORG-RO-ORG-10",
+        "E-CCRO-FAM-02-ORG-RO-ORG-13",
+        "E-CCRO-FAM-02-ORG-RO-ORG-16",
+        "E-CCRO-FAM-02-ORG-RO-ORG-18",
+        "E-FAMILY-REGISTRY-CCRO-FAM-03",
+        "E-CCRO-FAM-03-ORG-RO-ORG-01",
+        "E-CCRO-FAM-03-ORG-RO-ORG-04",
+        "E-CCRO-FAM-03-ORG-RO-ORG-07",
+        "E-CCRO-FAM-03-ORG-RO-ORG-10",
+        "E-CCRO-FAM-03-ORG-RO-ORG-13",
+        "E-FAMILY-REGISTRY-CCRO-FAM-04",
+        "E-CCRO-FAM-04-ORG-RO-ORG-01",
+        "E-CCRO-FAM-04-ORG-RO-ORG-02",
+        "E-CCRO-FAM-04-ORG-RO-ORG-03",
+        "E-CCRO-FAM-04-ORG-RO-ORG-07",
+        "E-CCRO-FAM-04-ORG-RO-ORG-15",
+        "E-FAMILY-REGISTRY-CCRO-FAM-05",
+        "E-CCRO-FAM-05-ORG-RO-ORG-10",
+        "E-CCRO-FAM-05-ORG-RO-ORG-13",
+        "E-CCRO-FAM-05-ORG-RO-ORG-16",
+        "E-FAMILY-REGISTRY-CCRO-FAM-06",
+        "E-CCRO-FAM-06-ORG-RO-ORG-04",
+        "E-CCRO-FAM-06-ORG-RO-ORG-07",
+        "E-CCRO-FAM-06-ORG-RO-ORG-15",
+        "E-CCRO-FAM-06-ORG-RO-ORG-16",
+        "E-FAMILY-REGISTRY-CCRO-FAM-07",
+        "E-CCRO-FAM-07-ORG-RO-ORG-05",
+        "E-CCRO-FAM-07-ORG-RO-ORG-06",
+        "E-CCRO-FAM-07-ORG-RO-ORG-11",
+        "E-CCRO-FAM-07-ORG-RO-ORG-14",
+        "E-CCRO-FAM-07-ORG-RO-ORG-18",
+        "E-CCRO-FAM-07-ORG-RO-ORG-19",
+        "E-FAMILY-REGISTRY-CCRO-FAM-08",
+        "E-CCRO-FAM-08-ORG-RO-ORG-02",
+        "E-CCRO-FAM-08-ORG-RO-ORG-03",
+        "E-CCRO-FAM-08-ORG-RO-ORG-08",
+        "E-CCRO-FAM-08-ORG-RO-ORG-11",
+        "E-CCRO-FAM-08-ORG-RO-ORG-15",
+        "E-FAMILY-REGISTRY-CCRO-FAM-09",
+        "E-CCRO-FAM-09-ORG-RO-ORG-12",
+        "E-CCRO-FAM-09-ORG-RO-ORG-13",
+        "E-CCRO-FAM-09-ORG-RO-ORG-16",
+        "E-CCRO-FAM-09-ORG-RO-ORG-19",
+        "E-FAMILY-REGISTRY-CCRO-FAM-10",
+        "E-CCRO-FAM-10-ORG-RO-ORG-06",
+        "E-CCRO-FAM-10-ORG-RO-ORG-12",
+        "E-CCRO-FAM-10-ORG-RO-ORG-14",
+        "E-CCRO-FAM-10-ORG-RO-ORG-15",
+        "E-CCRO-FAM-10-ORG-RO-ORG-18",
+        "E-CCRO-FAM-10-ORG-RO-ORG-19",
+        "E-FAMILY-REGISTRY-CCRO-FAM-11",
+        "E-CCRO-FAM-11-ORG-RO-ORG-10",
+        "E-CCRO-FAM-11-ORG-RO-ORG-13",
+        "E-CCRO-FAM-11-ORG-RO-ORG-16",
+        "E-CCRO-FAM-11-ORG-RO-ORG-19",
+        "E-FAMILY-REGISTRY-CCRO-FAM-12",
+        "E-CCRO-FAM-12-ORG-RO-ORG-05",
+        "E-CCRO-FAM-12-ORG-RO-ORG-06",
+        "E-CCRO-FAM-12-ORG-RO-ORG-14",
+        "E-CCRO-FAM-12-ORG-RO-ORG-16",
+        "E-CCRO-FAM-12-ORG-RO-ORG-19",
+        "E-FAMILY-REGISTRY-CCRO-FAM-13",
+        "E-CCRO-FAM-13-ORG-RO-ORG-04",
+        "E-CCRO-FAM-13-ORG-RO-ORG-10",
+        "E-CCRO-FAM-13-ORG-RO-ORG-12",
+        "E-CCRO-FAM-13-ORG-RO-ORG-16",
+        "E-CCRO-FAM-13-ORG-RO-ORG-17",
+        "E-FAMILY-REGISTRY-CCRO-FAM-14",
+        "E-CCRO-FAM-14-ORG-RO-ORG-06",
+        "E-CCRO-FAM-14-ORG-RO-ORG-14",
+        "E-CCRO-FAM-14-ORG-RO-ORG-18",
+        "E-CCRO-FAM-14-ORG-RO-ORG-19",
+        "E-FAMILY-REGISTRY-CCRO-FAM-15",
+        "E-CCRO-FAM-15-ORG-RO-ORG-06",
+        "E-CCRO-FAM-15-ORG-RO-ORG-13",
+        "E-CCRO-FAM-15-ORG-RO-ORG-16",
+        "E-CCRO-FAM-15-ORG-RO-ORG-18",
+        "E-CCRO-FAM-15-ORG-RO-ORG-19",
+        "E-FAMILY-REGISTRY-CCRO-FAM-16",
+        "E-CCRO-FAM-16-ORG-RO-ORG-05",
+        "E-CCRO-FAM-16-ORG-RO-ORG-06",
+        "E-CCRO-FAM-16-ORG-RO-ORG-11",
+        "E-CCRO-FAM-16-ORG-RO-ORG-14",
+        "E-CCRO-FAM-16-ORG-RO-ORG-16",
+        "E-CCRO-FAM-16-ORG-RO-ORG-19",
+        "E-FAMILY-REGISTRY-CCRO-FAM-17",
+        "E-CCRO-FAM-17-ORG-RO-ORG-01",
+        "E-CCRO-FAM-17-ORG-RO-ORG-02",
+        "E-CCRO-FAM-17-ORG-RO-ORG-03",
+        "E-CCRO-FAM-17-ORG-RO-ORG-04",
+        "E-CCRO-FAM-17-ORG-RO-ORG-08",
+        "E-CCRO-FAM-17-ORG-RO-ORG-09",
+        "E-CCRO-FAM-17-ORG-RO-ORG-17",
+        "E-FAMILY-REGISTRY-CCRO-FAM-18",
+        "E-CCRO-FAM-18-ORG-RO-ORG-04",
+        "E-CCRO-FAM-18-ORG-RO-ORG-07",
+        "E-CCRO-FAM-18-ORG-RO-ORG-10",
+        "E-CCRO-FAM-18-ORG-RO-ORG-13",
+        "E-CCRO-FAM-18-ORG-RO-ORG-15",
+        "E-CCRO-FAM-18-ORG-RO-ORG-16",
+        "E-FAMILY-REGISTRY-GAP",
+        "E-PRO6-MONITORS-CCRO-FAIL-01",
+        "E-PRO6-MONITORS-CCRO-FAIL-02",
+        "E-PRO6-MONITORS-CCRO-FAIL-03",
+        "E-PRO6-MONITORS-CCRO-FAIL-04",
+        "E-PRO6-MONITORS-CCRO-FAIL-05",
+        "E-CAP-LIFECYCLE-01",
+        "E-CAP-LIFECYCLE-02",
+        "E-CAP-LIFECYCLE-03",
+        "E-CAP-LIFECYCLE-04",
+        "E-CAP-LIFECYCLE-05",
+        "E-CAP-LIFECYCLE-06",
+        "E-CAP-LIFECYCLE-07",
+        "E-CAP-LIFECYCLE-08",
+        "E-CAP-LIFECYCLE-09",
+        "E-CAP-LIFECYCLE-10",
+        "E-CCRO-REL-01-TO-CCRO-FIELD-COMPREHENSION",
+        "E-CCRO-REL-01-TO-CAP-ROG-01",
+        "E-CCRO-REL-02-TO-CAP-ROG-01",
+        "E-CCRO-REL-02-TO-CCRO-FIELD-COMPREHENSION",
+        "E-CCRO-REL-03-TO-CCRO-FIELD-COMPREHENSION",
+        "E-CCRO-REL-04-TO-CAP-ROG-01",
+        "E-CCRO-REL-04-TO-PROC-RECIP-01"
+      ],
+      "recorded_at": "2026-12-29T23:59:00Z"
     }
   ],
   "operation_topology": {
@@ -10489,5 +13850,55 @@
       "GAP-009",
       "GAP-010"
     ]
+  },
+  "rule_family_inventory": {
+    "registry_node_id": "CCRO-RULE-FAMILY-INVENTORY-001",
+    "family_node_ids": [
+      "CCRO-FAM-01",
+      "CCRO-FAM-02",
+      "CCRO-FAM-03",
+      "CCRO-FAM-04",
+      "CCRO-FAM-05",
+      "CCRO-FAM-06",
+      "CCRO-FAM-07",
+      "CCRO-FAM-08",
+      "CCRO-FAM-09",
+      "CCRO-FAM-10",
+      "CCRO-FAM-11",
+      "CCRO-FAM-12",
+      "CCRO-FAM-13",
+      "CCRO-FAM-14",
+      "CCRO-FAM-15",
+      "CCRO-FAM-16",
+      "CCRO-FAM-17",
+      "CCRO-FAM-18"
+    ],
+    "failure_mode_node_ids": [
+      "CCRO-FAIL-01",
+      "CCRO-FAIL-02",
+      "CCRO-FAIL-03",
+      "CCRO-FAIL-04",
+      "CCRO-FAIL-05"
+    ],
+    "lifecycle_stage_node_ids": [
+      "CCRO-LIFECYCLE-01",
+      "CCRO-LIFECYCLE-02",
+      "CCRO-LIFECYCLE-03",
+      "CCRO-LIFECYCLE-04",
+      "CCRO-LIFECYCLE-05",
+      "CCRO-LIFECYCLE-06",
+      "CCRO-LIFECYCLE-07",
+      "CCRO-LIFECYCLE-08",
+      "CCRO-LIFECYCLE-09",
+      "CCRO-LIFECYCLE-10"
+    ],
+    "recursive_relation_node_ids": [
+      "CCRO-REL-01",
+      "CCRO-REL-02",
+      "CCRO-REL-03",
+      "CCRO-REL-04"
+    ],
+    "rg_crosswalk_gap_node_id": "GAP-CCRO-FAM-RG-CROSSWALK",
+    "snapshot_metrics": {}
   }
 }

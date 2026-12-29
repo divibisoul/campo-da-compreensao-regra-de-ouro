@@ -107,6 +107,13 @@ jobs:
           source_meta = graph["discipline_primary_sources"]
           assert len(source_meta["source_node_ids"]) == 28
           assert source_meta["primary_source_per_df_fplr_record_mapped"] == 0
+          assert source_meta["candidate_crosswalk_count"] == 49
+          assert source_meta["semantic_crosswalks_validated"] == 0
+          assert all(
+              edge["status"] == "PROPOSED" and edge["crosswalk_state"] == "CANDIDATE_UNVALIDATED"
+              and edge.get("rationale") and edge.get("non_equivalence")
+              for edge in graph["edges"] if edge.get("crosswalk_state") == "CANDIDATE_UNVALIDATED"
+          )
           assert "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001" in nodes
           assert nodes["DISCIPLINE-SRC-04"]["source_record"]["epistemic_type"] == "IMPOSSIBILITY_RESULT_UNDER_STATED_MODEL"
           assert nodes["DISCIPLINE-SRC-10"]["source_record"]["source_type"] == "VOLUNTARY_PUBLIC_RISK_FRAMEWORK"

@@ -252,3 +252,14 @@ O próprio documento pode falhar por: cadeia local inconsistente; conflito com I
 - **IA:** a operação de auditoria produz um artefato verificável; o resultado não é reivindicação de consciência ou autoalteração do modelo, mas uma mudança documental concreta no repositório.
 
 **Estado final do artefato:** DOCUMENTAL_MANIFESTED / RUNTIME_NOT_VALIDATED / REOPENABLE.
+
+
+## 9. Addendum — perspectivas, lacunas e retorno aos degraus anteriores
+
+Esta linha documental também deve preservar perspectivas de amplitudes diferentes. Uma perspectiva mais estreita pode contribuir com uma distinção ou evidência que a mais ampla ainda não contém; a mais ampla pode, por sua vez, atualizar a compreensão da anterior. A troca precisa ser examinada em ambos os sentidos e produzir um terceiro registro identificado, sem descarte ou equivalência automática.
+
+Um rótulo sem definição, mecanismo ou proveniência deve permanecer GAP/UNKNOWN/NOT_DEFINED. A lacuna abre investigação em cadeia, não preenchimento por intuição. Toda nova compreensão deve ser aplicada retrospectivamente aos degraus anteriores que dela dependem, preservando versões e genealogia.
+
+As PRs filhas #49 e #51 contêm, respectivamente, a API de descida retrospectiva e o grafo candidato append-only. Esses artefatos são complementares a este documento, não substituem os sete mecanismos aqui descritos e não provam integração global.
+
+**Estado:** documentação aditiva; sem merge, sem alteração na main e sem alegação de runtime/E2E.

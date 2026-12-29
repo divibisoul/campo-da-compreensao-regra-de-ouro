@@ -274,3 +274,12 @@ A aba de reciprocidade explicita ferramenta→Campo, Campo→ferramenta, ferrame
 A desambiguação obrigatória agora distingue: (a) duas frentes de auditoria em 51.3; (b) três frentes de investigação em 51.7; (c) assimilação universal no adendo 49; (d) causa–efeito no adendo 50; (e) auditoria↔reestruturação como dualidade operacional atual; (f) dual+execução como triuno. Os itens (a)–(d) não são sinônimos de (e) ou (f).
 
 Os snapshots NOU-RGO e o protocolo RGO-00..12 permanecem históricos/propostos, com seus próprios limites de evidência. A recuperação dos arquivos não promove automaticamente os seus mecanismos a runtime atual.
+
+
+## 12. Integração parcial do MAR ao grafo CC–RO — estado verificável
+
+A branch cumulativa agora incorpora ao grafo CC–RO 21 nós e 39 relações derivados da aba `Reciprocidade_v1`, dos módulos M01–M10 e das funções DG-01–DG-07. Os registros preservam seus IDs originais e estados: `CAP-ROG-01` (capacidade conceitual), `PRIN-RECIP-01` (princípio proposto), `PROC-RECIP-01` (processo não implementado), M01–M10 (definições recebidas) e DG-01–DG-07 (especificações funcionais recebidas).
+
+O grafo CC–RO resultante tem 115 nós e 206 relações; não é o mesmo grafo MAR de 115 nós e 313 relações. Não declarar importação integral do MAR. O crosswalk preserva M07 como auditor metacognitivo, M09 como orquestrador e PROC-RECIP-01 como processo coordenador proposto, sem M11.
+
+**Execução:** CI #40 no HEAD de código `99d391b3e09ee3aa5f3a1ef6b3661cfc308c1339` aprovou 339 testes, construção do wheel e validação de empacotamento/proveniência. O HEAD mais recente `310be169d90c726616478ed702f3999d64347f9d` possui CI #41 em andamento no momento deste registro. Esta evidência não equivale à integração runtime global.

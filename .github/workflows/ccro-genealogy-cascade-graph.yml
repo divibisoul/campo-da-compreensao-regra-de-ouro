@@ -126,6 +126,9 @@ jobs:
           assert len(validated_prov) == 2
           assert all(e["relation"] == "SUPPORTS" and e["status"] == "VALIDATED" and e["evidence_refs"] for e in validated_prov)
           assert nodes["DF-P04"]["status"] == "CANDIDATE"
+          assert nodes["DF-P04"]["source_support_state"] == "PARTIAL_VALIDATED"
+          assert len(nodes["DF-P04"]["source_support_edge_ids"]) == 2
+          assert nodes["DISCIPLINE-PRIMARY-SOURCE-REGISTER-001"]["source_record"]["primary_source_per_df_fplr_record_mapped"] == 1
           assert all(f"GAP-{i:03d}" in nodes for i in range(1, 11))
           assert nodes["GAP-004"]["status"] == "BLOCKED_SOURCE"
           assert nodes["GAP-010"]["status"] == "NOT_DEMONSTRATED"

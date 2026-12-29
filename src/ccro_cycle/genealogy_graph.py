@@ -40,6 +40,7 @@ def _finding(code: str, path: str, detail: str, severity: str = "ERROR") -> dict
 
 
 
+
 def validate_ccro_operation_topology(graph: Any) -> dict[str, Any]:
     """Validate the declared CC–RO dual and triune operation topology.
 
@@ -83,19 +84,23 @@ def validate_ccro_operation_topology(graph: Any) -> dict[str, Any]:
                 field + " must equal " + expected + "."
             ))
 
+    def safe_id(field: str) -> str | None:
+        value = metadata.get(field)
+        return value if _text(value) else None
+
+    ids = {field: safe_id(field) for field in (
+        "audit_node_id", "restructure_node_id", "dual_node_id",
+        "execution_node_id", "triune_node_id", "cc_field_node_id",
+        "ro_field_node_id", "relational_field_node_id", "skill_node_id",
+    )}
+
     raw_nodes = graph.get("nodes", [])
     node_by_id = {
         item.get("id"): item for item in raw_nodes
         if isinstance(item, Mapping) and _text(item.get("id"))
     } if isinstance(raw_nodes, list) else {}
-    node_fields = (
-        "audit_node_id", "restructure_node_id", "dual_node_id",
-        "execution_node_id", "triune_node_id", "cc_field_node_id",
-        "ro_field_node_id", "relational_field_node_id", "skill_node_id",
-    )
-    for field in node_fields:
-        node_id = metadata.get(field)
-        if _text(node_id) and node_id not in node_by_id:
+    for field, node_id in ids.items():
+        if node_id and node_id not in node_by_id:
             findings.append(_finding(
                 "OPERATION_TOPOLOGY_NODE_REQUIRED",
                 "operation_topology." + field,
@@ -106,8 +111,8 @@ def validate_ccro_operation_topology(graph: Any) -> dict[str, Any]:
         "audit_node_id", "restructure_node_id", "dual_node_id",
         "execution_node_id", "triune_node_id",
     ):
-        node_id = metadata.get(field)
-        node = node_by_id.get(node_id) if _text(node_id) else None
+        node_id = ids[field]
+        node = node_by_id.get(node_id) if node_id else None
         if isinstance(node, Mapping) and node.get("kind") != "MECHANISM":
             findings.append(_finding(
                 "OPERATION_TOPOLOGY_NODE_KIND_INVALID",
@@ -115,25 +120,30 @@ def validate_ccro_operation_topology(graph: Any) -> dict[str, Any]:
                 "Operational function nodes must use kind MECHANISM."
             ))
 
-    audit_id = metadata.get("audit_node_id")
-    restructure_id = metadata.get("restructure_node_id")
-    dual_id = metadata.get("dual_node_id")
-    execution_id = metadata.get("execution_node_id")
-    triune_id = metadata.get("triune_node_id")
-    relational_id = metadata.get("relational_field_node_id")
-    if audit_id == restructure_id or dual_id == audit_id or dual_id == restructure_id:
+    audit_id = ids["audit_node_id"]
+    restructure_id = ids["restructure_node_id"]
+    dual_id = ids["dual_node_id"]
+    execution_id = ids["execution_node_id"]
+    triune_id = ids["triune_node_id"]
+    relational_id = ids["relational_field_node_id"]
+    if all((audit_id, restructure_id, dual_id)) and (
+        audit_id == restructure_id or dual_id == audit_id or dual_id == restructure_id
+    ):
         findings.append(_finding(
             "OPERATION_TOPOLOGY_DUAL_IDENTITIES_COLLAPSED",
             "operation_topology",
             "Audit, restructuring and their dual operation require distinct functional identities."
         ))
-    if execution_id == audit_id or execution_id == restructure_id or execution_id == dual_id or execution_id == relational_id:
+    if execution_id and (
+        execution_id == audit_id or execution_id == restructure_id
+        or execution_id == dual_id or execution_id == relational_id
+    ):
         findings.append(_finding(
             "OPERATION_EXECUTION_IDENTITY_COLLISION",
             "operation_topology.execution_node_id",
             "Execution must be distinct from both dual functions, the dual node and Campo Relacional."
         ))
-    if triune_id == dual_id or triune_id == execution_id:
+    if triune_id and (triune_id == dual_id or triune_id == execution_id):
         findings.append(_finding(
             "OPERATION_TOPOLOGY_TRIUNE_IDENTITY_COLLISION",
             "operation_topology.triune_node_id",
@@ -154,11 +164,11 @@ def validate_ccro_operation_topology(graph: Any) -> dict[str, Any]:
         (restructure_id, audit_id, "COMPLEMENTS"),
         (dual_id, audit_id, "DEPENDS_ON"),
         (dual_id, restructure_id, "DEPENDS_ON"),
-        (dual_id, metadata.get("cc_field_node_id"), "APPLIES_TO"),
-        (dual_id, metadata.get("ro_field_node_id"), "APPLIES_TO"),
+        (dual_id, ids["cc_field_node_id"], "APPLIES_TO"),
+        (dual_id, ids["ro_field_node_id"], "APPLIES_TO"),
         (triune_id, dual_id, "DEPENDS_ON"),
         (triune_id, execution_id, "DEPENDS_ON"),
-        (metadata.get("skill_node_id"), triune_id, "DEPENDS_ON"),
+        (ids["skill_node_id"], triune_id, "DEPENDS_ON"),
     ]
     for source_id, target_id, relation in required_edges:
         if (source_id, target_id, relation) not in edge_set:
@@ -167,9 +177,6 @@ def validate_ccro_operation_topology(graph: Any) -> dict[str, Any]:
                 "edges",
                 "Missing relation: " + str(source_id) + " -> " + str(target_id) + " [" + relation + "]."
             ))
-
-    if "operation_topology" in graph:
-        findings.extend(validate_ccro_operation_topology(graph)["findings"])
 
     errors = [item for item in findings if item["severity"] == "ERROR"]
     return {
@@ -320,6 +327,9 @@ def validate_genealogy_graph(graph: Any) -> dict[str, Any]:
                         findings.append(_finding("GRAPH_RULE_LAW_TRACE_REQUIRED", "nodes." + node_id, "A rule must point to its source law."))
                     if not trace["foundation_ids"]:
                         findings.append(_finding("GRAPH_RULE_FOUNDATION_TRACE_REQUIRED", "nodes." + node_id, "A rule must be traceable to at least one foundation or explicitly remain a GAP node."))
+
+    if "operation_topology" in graph:
+        findings.extend(validate_ccro_operation_topology(graph)["findings"])
 
     errors = [item for item in findings if item["severity"] == "ERROR"]
     return {

@@ -571,7 +571,7 @@ class DualTriadCycleTests(unittest.TestCase):
             "scope_relation": "NESTED",
             "perspectives": [
                 {
-                    "id": "PERSPECTIVE-NARROW",
+                    "id": "A",
                     "origin_ref": "CURRENT_USER_MESSAGE",
                     "context": "The user's more limited example within the current CC-RO discussion.",
                     "scope": "A narrower interpretation of the relational model.",
@@ -584,7 +584,7 @@ class DualTriadCycleTests(unittest.TestCase):
                     "unknowns": ["Historical crosswalk to all prior formulations remains open."],
                 },
                 {
-                    "id": "PERSPECTIVE-BROAD",
+                    "id": "B",
                     "origin_ref": "CURRENT_ASSISTANT_MESSAGE",
                     "context": "The assistant's broader functional interpretation in the current CC-RO discussion.",
                     "scope": "A broader functional interpretation of the relational model.",
@@ -829,6 +829,30 @@ class DualTriadCycleTests(unittest.TestCase):
         cycle["perspective_exchange"] = self.valid_perspective_exchange()
         self.assertIn(
             "PERSPECTIVE_DOMAIN_MISMATCH",
+            {item["code"] for item in validate_dual_triad_cycle(cycle)["findings"]},
+        )
+
+    def test_perspective_identities_and_third_element_match_the_dual_cycle(self):
+        from ccro_cycle.relational_core import validate_dual_triad_cycle
+        cycle = self.valid_cycle()
+        cycle["domain"] = "perspective_comparison"
+        exchange = self.valid_perspective_exchange()
+        cycle["poles"][0]["id"] = "OTHER"
+        cycle["relation"]["fruit_ref"] = "OTHER-FRUIT"
+        cycle["perspective_exchange"] = exchange
+        codes = {item["code"] for item in validate_dual_triad_cycle(cycle)["findings"]}
+        self.assertIn("PERSPECTIVE_POLE_IDENTITY_MISMATCH", codes)
+        self.assertIn("PERSPECTIVE_THIRD_ELEMENT_REF_MISMATCH", codes)
+
+    def test_perspective_provenance_must_cover_both_origins(self):
+        from ccro_cycle.relational_core import validate_dual_triad_cycle
+        cycle = self.valid_cycle()
+        cycle["domain"] = "perspective_comparison"
+        exchange = self.valid_perspective_exchange()
+        exchange["provenance_refs"] = ["CURRENT_USER_MESSAGE"]
+        cycle["perspective_exchange"] = exchange
+        self.assertIn(
+            "PERSPECTIVE_ORIGIN_PROVENANCE_INCOMPLETE",
             {item["code"] for item in validate_dual_triad_cycle(cycle)["findings"]},
         )
 

@@ -129,6 +129,45 @@ class GenealogyGraphTests(unittest.TestCase):
 
 
 
+    def test_six_divine_identities_remain_distinct_and_reciprocal(self):
+        ids = [
+            "DIVINE-BRAHMA-IDENTITY", "DIVINE-SARASWATI-IDENTITY",
+            "DIVINE-VISHNU-IDENTITY", "DIVINE-LAKSHMI-IDENTITY",
+            "DIVINE-SHIVA-IDENTITY", "DIVINE-SHAKTI-IDENTITY",
+        ]
+        nodes = {item["id"]: item for item in self.graph["nodes"]}
+        for node_id in ids:
+            self.assertIn(node_id, nodes)
+            self.assertEqual(nodes[node_id]["kind"], "PERSPECTIVE")
+            self.assertEqual(nodes[node_id]["status"], "RECEIVED")
+        relations = {
+            (edge["source_id"], edge["target_id"], edge["relation"])
+            for edge in self.graph["edges"]
+        }
+        for a, b in [
+            (ids[0], ids[1]), (ids[2], ids[3]), (ids[4], ids[5])
+        ]:
+            self.assertIn((a, b, "COMPLEMENTS"), relations)
+            self.assertIn((b, a, "COMPLEMENTS"), relations)
+
+    def test_each_dual_nucleus_has_its_own_cycle_and_all_three_relate(self):
+        cycles = [
+            "CYCLE-BRAHMA-SARASWATI",
+            "CYCLE-VISHNU-LAKSHMI",
+            "CYCLE-SHIVA-SHAKTI",
+        ]
+        nodes = {item["id"]: item for item in self.graph["nodes"]}
+        for cycle in cycles:
+            self.assertIn(cycle, nodes)
+            self.assertIn("beginning, middle and end", nodes[cycle]["label"])
+        relations = {
+            (edge["source_id"], edge["target_id"], edge["relation"])
+            for edge in self.graph["edges"]
+        }
+        self.assertIn((cycles[0], cycles[1], "FEEDS_NEXT_CYCLE"), relations)
+        self.assertIn((cycles[1], cycles[2], "FEEDS_NEXT_CYCLE"), relations)
+        self.assertIn((cycles[2], cycles[0], "FEEDS_NEXT_CYCLE"), relations)
+
     def test_provider_and_triune_recursion_remain_received_not_engineering_proof(self):
         provider = next(item for item in self.graph["nodes"] if item["id"] == "V4-PROVIDER-DIVINE-SUPREME")
         existence = next(item for item in self.graph["nodes"] if item["id"] == "V4-EXISTENCE-NOT-BOUNDED-BY-LOCAL-DEGREE")

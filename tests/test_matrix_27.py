@@ -1,4 +1,6 @@
+import json
 import unittest
+from pathlib import Path
 
 from ccro_cycle.matrix_27 import load_27_position_matrix, validate_27_position_matrix
 
@@ -11,6 +13,11 @@ class Unified27PositionMatrixTests(unittest.TestCase):
         self.assertEqual(result["position_count"], 27)
         self.assertEqual(result["matrix_count"], 3)
         self.assertEqual(result["audit_law_count"], 8)
+
+    def test_packaged_matrix_matches_canonical_repository_artifact(self):
+        root = Path(__file__).resolve().parents[1]
+        canonical = json.loads((root / "data" / "ccro-27-position-matrix.v1.json").read_text(encoding="utf-8"))
+        self.assertEqual(load_27_position_matrix(), canonical)
 
     def test_missing_position_fails_closed(self):
         model = load_27_position_matrix()

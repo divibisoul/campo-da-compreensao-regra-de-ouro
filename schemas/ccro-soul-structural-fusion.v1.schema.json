@@ -513,6 +513,62 @@
           },
           "governance_refs": {
             "type": "object"
+          },
+          "matrix_governance": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "matrix_id",
+              "inheritance_mode",
+              "dual_nucleus_refs",
+              "inherited_layers",
+              "local_translation_required",
+              "runtime_binding_state",
+              "feedback_route",
+              "conflict_policy"
+            ],
+            "properties": {
+              "matrix_id": {
+                "const": "CCRO-27-POSITION-UNIFIED-001"
+              },
+              "inheritance_mode": {
+                "const": "REFERENCE_INHERITANCE"
+              },
+              "dual_nucleus_refs": {
+                "const": [
+                  "BRAHMA_SARASWATI",
+                  "VISHNU_LAKSHMI",
+                  "SHIVA_SHAKTI"
+                ]
+              },
+              "inherited_layers": {
+                "const": [
+                  "FOUNDATIONS",
+                  "PRINCIPLES",
+                  "LAWS",
+                  "SITUATED_RULES",
+                  "CROSS_FRUITS",
+                  "POSITIONS",
+                  "AUDIT_LAWS"
+                ]
+              },
+              "local_translation_required": {
+                "const": true
+              },
+              "runtime_binding_state": {
+                "enum": [
+                  "PENDING_OWNER_ADAPTER",
+                  "CONTRACT_BOUND",
+                  "RUNTIME_OBSERVED"
+                ]
+              },
+              "feedback_route": {
+                "const": "RETURN_TO_CCRO_WITH_PROVENANCE_AND_EVIDENCE"
+              },
+              "conflict_policy": {
+                "const": "PAUSE_AFFECTED_OPERATION_AND_ESCALATE_TO_CCRO"
+              }
+            }
           }
         },
         "additionalProperties": false
@@ -679,6 +735,35 @@
             "PARTIALLY_MAPPED",
             "IMPLEMENTED",
             "VERIFIED"
+          ]
+        }
+      }
+    },
+    "operational_matrix_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_id",
+        "schema_path",
+        "data_path",
+        "status"
+      ],
+      "properties": {
+        "record_id": {
+          "const": "CCRO-27-POSITION-UNIFIED-001"
+        },
+        "schema_path": {
+          "const": "schemas/ccro-27-position-matrix.v1.schema.json"
+        },
+        "data_path": {
+          "const": "data/ccro-27-position-matrix.v1.json"
+        },
+        "status": {
+          "enum": [
+            "CANDIDATE_NOT_CANONIZED",
+            "STRUCTURALLY_VALIDATED",
+            "PARTIALLY_VALIDATED",
+            "VALIDATED"
           ]
         }
       }

@@ -361,4 +361,4 @@ O registro distingue:
 
 Os dois suportes W3C confirmam apenas a parte de proveniência/linhagem do DF-P04. DF-P04 permanece CANDIDATE; não houve promoção do princípio nem criação de relação DERIVES_FROM. As 8 fontes sem proposta de relação continuam explicitamente não mapeadas. O gap global permanece BLOCKED_SOURCE.
 
-O grafo CC–RO está em **329 nós e 616 relações**. CI #112 aprovou **354 testes**; as suítes focadas, o wheel 0.7.0 e a verificação de proveniência também passaram. O CI verifica o estado das relações e a evidência anexada, não transforma os 47 candidatos em verdade.
+O grafo CC–RO está em **329 nós e 616 relações**. CI #119 aprovou **354 testes**; as suítes focadas, o wheel 0.7.0 e a verificação de proveniência também passaram. O CI verifica o estado das relações e a evidência anexada, não transforma os 47 candidatos em verdade.

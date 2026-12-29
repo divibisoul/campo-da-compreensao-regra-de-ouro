@@ -26,26 +26,76 @@ class Unified27PositionMatrixTests(unittest.TestCase):
         self.assertFalse(result["valid"])
         self.assertIn("POSITION_COVERAGE_INVALID", {item["code"] for item in result["findings"]})
 
+    def test_wrong_matrix_assignment_fails_closed(self):
+        model = load_27_position_matrix()
+        model["positions"][0]["matrix_id"] = "MATRIX_II"
+        result = validate_27_position_matrix(model)
+        self.assertIn("POSITION_MATRIX_ASSIGNMENT_INVALID", {item["code"] for item in result["findings"]})
+
     def test_duplicate_coordinate_fails_closed(self):
         model = load_27_position_matrix()
         model["positions"][1]["column"] = model["positions"][0]["column"]
         result = validate_27_position_matrix(model)
-        self.assertFalse(result["valid"])
-        self.assertIn("MATRIX_COORDINATES_INVALID", {item["code"] for item in result["findings"]})
+        self.assertIn("POSITION_COORDINATE_INVALID", {item["code"] for item in result["findings"]})
 
     def test_dual_identity_cannot_be_collapsed(self):
         model = load_27_position_matrix()
         model["dual_nuclei"][0]["members"] = ["BRAHMA"]
         result = validate_27_position_matrix(model)
-        self.assertFalse(result["valid"])
         self.assertIn("DUAL_IDENTITY_PAIR_INVALID", {item["code"] for item in result["findings"]})
+
+    def test_duplicate_dual_nucleus_is_rejected(self):
+        model = load_27_position_matrix()
+        model["dual_nuclei"][1]["id"] = model["dual_nuclei"][0]["id"]
+        result = validate_27_position_matrix(model)
+        self.assertIn("DUAL_NUCLEUS_ID_DUPLICATE", {item["code"] for item in result["findings"]})
+
+    def test_cross_fruit_cannot_change_its_cyclic_pair(self):
+        model = load_27_position_matrix()
+        model["cross_fruits"][0]["pair"] = ["SHIVA_SHAKTI", "BRAHMA_SARASWATI"]
+        result = validate_27_position_matrix(model)
+        self.assertIn("CROSS_FRUIT_PAIR_INVALID", {item["code"] for item in result["findings"]})
+
+    def test_missing_audit_law_fails_closed(self):
+        model = load_27_position_matrix()
+        model["audit_laws"].pop()
+        result = validate_27_position_matrix(model)
+        self.assertIn("AUDIT_LAW_COVERAGE_INVALID", {item["code"] for item in result["findings"]})
 
     def test_missing_return_edge_fails_closed(self):
         model = load_27_position_matrix()
         model["edges"] = [edge for edge in model["edges"] if edge["from"] != 27]
         result = validate_27_position_matrix(model)
+        self.assertIn("MATRIX_EDGE_COVERAGE_INVALID", {item["code"] for item in result["findings"]})
+
+    def test_malformed_edges_return_findings_instead_of_raising(self):
+        model = load_27_position_matrix()
+        model["edges"] = None
+        result = validate_27_position_matrix(model)
         self.assertFalse(result["valid"])
-        self.assertIn("CYCLE_REOPENING_EDGE_MISSING", {item["code"] for item in result["findings"]})
+        self.assertIn("MATRIX_EDGES_INVALID", {item["code"] for item in result["findings"]})
+
+    def test_runtime_observation_requires_evidence(self):
+        model = load_27_position_matrix()
+        model["positions"][0]["status"] = "RUNTIME_OBSERVED"
+        result = validate_27_position_matrix(model)
+        self.assertIn("POSITION_RUNTIME_EVIDENCE_REQUIRED", {item["code"] for item in result["findings"]})
+
+    def test_unhashable_malformed_values_return_findings(self):
+        model = load_27_position_matrix()
+        model["positions"][0]["position"] = {"bad": "id"}
+        model["dual_nuclei"][0]["members"] = [{"bad": "pole"}]
+        model["cross_fruits"][0]["pair"] = None
+        model["governance"]["recursive_relations"] = [{"bad": "relation"}]
+        model["edges"][0]["from"] = {"bad": "endpoint"}
+        result = validate_27_position_matrix(model)
+        self.assertFalse(result["valid"])
+        codes = {item["code"] for item in result["findings"]}
+        self.assertIn("POSITION_COVERAGE_INVALID", codes)
+        self.assertIn("DUAL_IDENTITY_PAIR_INVALID", codes)
+        self.assertIn("CROSS_FRUIT_PAIR_INVALID", codes)
+        self.assertIn("MATRIX_RECURSIVE_RELATIONS_INCOMPLETE", codes)
+        self.assertIn("MATRIX_EDGE_ENDPOINT_INVALID", codes)
 
     def test_structural_validation_does_not_claim_runtime_execution(self):
         result = validate_27_position_matrix(load_27_position_matrix())

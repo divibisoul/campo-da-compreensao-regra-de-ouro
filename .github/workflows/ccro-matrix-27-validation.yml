@@ -1,0 +1,76 @@
+name: CCRO 27-Position Matrix Federation Gate
+
+on:
+  push:
+    branches:
+      - feat/ccro-27-matrix-federation-binding-20261229
+  pull_request:
+    branches:
+      - feat/ccro-27-position-operational-matrix-20261229
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  matrix-federation:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install package and schema validator
+        run: |
+          python -m pip install -e .
+          python -m pip install "jsonschema>=4.21,<5"
+      - name: Run full unit and contract suite
+        run: python -m unittest discover -s tests -v
+      - name: Validate all central schemas and registries
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from jsonschema import Draft202012Validator
+          from ccro_cycle.matrix_27 import load_27_position_matrix, validate_27_position_matrix
+          from ccro_cycle.structural_fusion import validate_registry
+
+          pairs = [
+              ("schemas/ccro-27-position-matrix.v1.schema.json", "data/ccro-27-position-matrix.v1.json"),
+              ("schemas/ccro-soul-structural-fusion.v1.schema.json", "data/ccro-soul-structural-fusion.v1.json"),
+              ("schemas/soul-dual-triad-fabric.v1.schema.json", "data/soul-dual-triad-fabric.v1.json"),
+          ]
+          for schema_path, data_path in pairs:
+              schema = json.loads(Path(schema_path).read_text(encoding="utf-8"))
+              data = json.loads(Path(data_path).read_text(encoding="utf-8"))
+              Draft202012Validator.check_schema(schema)
+              Draft202012Validator(schema).validate(data)
+              print({"schema": schema_path, "data": data_path, "valid": True})
+
+          matrix = load_27_position_matrix()
+          matrix_result = validate_27_position_matrix(matrix)
+          assert matrix_result["valid"], matrix_result["findings"]
+          registry = json.loads(Path("data/ccro-soul-structural-fusion.v1.json").read_text(encoding="utf-8"))
+          registry_result = validate_registry(registry)
+          assert registry_result["valid"], registry_result["findings"]
+          assert len(registry["nuclei"]) == 8
+          assert all(n["matrix_governance"]["runtime_binding_state"] == "PENDING_OWNER_ADAPTER" for n in registry["nuclei"])
+          assert all(p["status"] == "PROPOSED_NOT_EXECUTED" for p in matrix["positions"])
+          print({"matrix_positions": matrix_result["position_count"], "audit_laws": matrix_result["audit_law_count"], "federated_nuclei": registry_result["nucleus_count"], "runtime_binding": "PENDING_OWNER_ADAPTER", "semantic_execution": False})
+          PY
+      - name: Build wheel and verify packaged matrix resource
+        run: |
+          python -m pip wheel . --no-deps --wheel-dir dist
+          python - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          wheel = next(Path("dist").glob("ccro_cycle_engine-*.whl"))
+          resource = "ccro_cycle/data/ccro-27-position-matrix.v1.json"
+          with ZipFile(wheel) as archive:
+              packaged = archive.read(resource)
+          source = Path("data/ccro-27-position-matrix.v1.json").read_bytes()
+          assert packaged == source, "wheel matrix resource differs from canonical source"
+          print({"wheel": wheel.name, "matrix_resource": resource, "byte_identical": True})
+          PY

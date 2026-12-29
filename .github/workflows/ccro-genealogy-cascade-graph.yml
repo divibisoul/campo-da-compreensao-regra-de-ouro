@@ -58,7 +58,7 @@ jobs:
           relational_model = json.loads(Path("data/relational-core.v1.json").read_text(encoding="utf-8"))
           for relative_path in ("src/ccro_cycle/relational_core.py", "tests/test_generative_genealogy.py"):
               source_bytes = Path(relative_path).read_bytes()
-              git_blob_sha = hashlib.sha1(b"blob " + str(len(source_bytes)).encode() + b"\\0" + source_bytes).hexdigest()
+              git_blob_sha = hashlib.sha1(b"blob " + str(len(source_bytes)).encode() + b"\0" + source_bytes).hexdigest()
               declared = next(item["git_blob_sha1"] for item in relational_model["source_refs"] if item["path"] == relative_path)
               assert declared == git_blob_sha, {"path": relative_path, "declared": declared, "actual": git_blob_sha}
           print({"wheel": wheel.name, "genealogy_graph_packaged": True, "dual_triune_topology_valid": True, "source_provenance_valid": True})

@@ -1,0 +1,39 @@
+name: CCRO Genealogy Cascade Graph Gate
+
+on:
+  push:
+    branches:
+      - feat/ccro-genealogy-cascade-graph-20261228
+
+permissions:
+  contents: read
+
+jobs:
+  genealogy-cascade-graph:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install package
+        run: python -m pip install -e .
+      - name: Run complete unit test suite
+        run: python -m unittest discover -s tests -v
+      - name: Build distributable wheel
+        run: python -m pip wheel . --no-deps --wheel-dir dist
+      - name: Verify genealogy graph module is packaged
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+
+          wheel = next(Path("dist").glob("ccro_cycle_engine-*.whl"))
+          with ZipFile(wheel) as archive:
+              module = archive.read("ccro_cycle/genealogy_graph.py").decode("utf-8")
+          assert "def validate_genealogy_graph(" in module
+          assert "def append_genealogy_layer(" in module
+          print({"wheel": wheel.name, "genealogy_graph_packaged": True})
+          PY

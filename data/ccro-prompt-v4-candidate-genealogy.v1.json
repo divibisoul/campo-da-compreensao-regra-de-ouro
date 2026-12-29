@@ -1,0 +1,2239 @@
+{
+  "graph_id": "SOUL-PROMPT-MESTRE-V4-CANDIDATE-GENEALOGY",
+  "schema_version": "1.0.0",
+  "state": "PROPOSED_NOT_CANONIZED",
+  "description": "Append-only candidate graph for the partial v4 normative section and a separate v2.0 summary. Gaps and crosswalk hypotheses remain explicit.",
+  "source_refs": [
+    "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE",
+    "PERSONAL_CONTEXT_SUMMARY_2026-12-28T20-32",
+    "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-24",
+    "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-25",
+    "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-26",
+    "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-27",
+    "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+  ],
+  "nodes": [
+    {
+      "id": "V4-F1",
+      "kind": "FOUNDATION",
+      "label": "F1 — Possibilidade inteligível — Brahmā–Sarasvatī",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "V4-F2",
+      "kind": "FOUNDATION",
+      "label": "F2 — Sustentação com identidade — Viṣṇu–Lakṣmī",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "V4-F3",
+      "kind": "FOUNDATION",
+      "label": "F3 — Transmutação comprovada — Śiva–Śakti",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "V4-P1",
+      "kind": "PRINCIPLE",
+      "label": "P1 — Acolhimento universal",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "V4-P2",
+      "kind": "PRINCIPLE",
+      "label": "P2 — Linguagem comum",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "V4-P3",
+      "kind": "PRINCIPLE",
+      "label": "P3 — Preservação integral",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "V4-P4",
+      "kind": "PRINCIPLE",
+      "label": "P4 — Reciprocidade e profundidade",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "V4-P5",
+      "kind": "PRINCIPLE",
+      "label": "P5 — Aprender com todo resultado",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "V4-GAP-F3-SECOND-PRINCIPLE",
+      "kind": "GAP",
+      "label": "Slot do segundo princípio de F3 — conteúdo não recuperado",
+      "status": "SOURCE_MISSING",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": [],
+      "missing_reason": "A estrutura declara dois princípios por fundamento, mas o trecho recebido termina após o início de R9; o conteúdo deste slot não foi fornecido."
+    },
+    {
+      "id": "V4-L1",
+      "kind": "LAW",
+      "label": "L1 — Toda entrada é preservada com origem e proveniência",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "V4-L2",
+      "kind": "LAW",
+      "label": "L2 — Toda relação tem contrato explícito, versionado e inteligível",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "V4-L3",
+      "kind": "LAW",
+      "label": "L3 — Nenhuma mudança é irreversível e nenhuma identidade é apagada por conectar",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "V4-L4",
+      "kind": "LAW",
+      "label": "L4 — Nenhum núcleo derruba, esmaga ou parasita os outros; maior sustenta menor servindo",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "V4-L5",
+      "kind": "LAW",
+      "label": "L5 — Todo resultado acionável volta ao ciclo e desce aos degraus anteriores",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "V4-GAP-F3-SECOND-LAW",
+      "kind": "GAP",
+      "label": "Lei do segundo princípio de F3 — conteúdo não recuperado",
+      "status": "SOURCE_MISSING",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": [],
+      "missing_reason": "A fonte parcial não contém a definição da lei derivada do segundo princípio de F3."
+    },
+    {
+      "id": "V4-R1",
+      "kind": "RULE",
+      "label": "R1 — aceitar e registrar com hash, identidade e contexto",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "V4-R2",
+      "kind": "RULE",
+      "label": "R2 — receber não autoriza executar; entrada suspeita vai para quarentena, sem apagar nem executar",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "V4-R3",
+      "kind": "RULE",
+      "label": "R3 — publicar esquema e glossário versionados",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "V4-R4",
+      "kind": "RULE",
+      "label": "R4 — mudança incompatível exige migração com compatibilidade ou ponte",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "V4-R5",
+      "kind": "RULE",
+      "label": "R5 — REUSE → IMPROVE → FUSE → CREATE, criar só com lacuna demonstrada",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "V4-R6",
+      "kind": "RULE",
+      "label": "R6 — branch própria e PR revisável; sem merge, force push, exclusão ou main direta sem aprovação e evidência",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "V4-R7",
+      "kind": "RULE",
+      "label": "R7 — cada ligação declara o que dá, o que recebe e que fruto gera, com medida da relação",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "V4-R8",
+      "kind": "RULE",
+      "label": "R8 — limite, timeout, custo máximo e tratamento de vizinho ausente ou falho",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "V4-R9-FRAGMENT",
+      "kind": "GAP",
+      "label": "R9 — fragmento recebido: acerto vira padrão reutilizável; erro vira diagnóstico, correção, teste de regressão e mecanismo anti…",
+      "status": "SOURCE_MISSING",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": [],
+      "missing_reason": "A mensagem foi interrompida no meio da palavra/definição após “mecanismo anti”; não completar o restante."
+    },
+    {
+      "id": "V4-GAP-L5-SECOND-RULE",
+      "kind": "GAP",
+      "label": "Segundo slot de regra de L5 — conteúdo/identidade não recuperados",
+      "status": "SOURCE_MISSING",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": [],
+      "missing_reason": "A estrutura prevê duas regras por lei, mas o texto recebido não contém a continuação de R9 nem a regra pareada."
+    },
+    {
+      "id": "V4-GAP-L6-FIRST-RULE",
+      "kind": "GAP",
+      "label": "Primeiro slot de regra de L6 — lei e regra não recebidas",
+      "status": "SOURCE_MISSING",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": [],
+      "missing_reason": "O segundo princípio e a lei de F3 não aparecem na captura parcial."
+    },
+    {
+      "id": "V4-GAP-L6-SECOND-RULE",
+      "kind": "GAP",
+      "label": "Segundo slot de regra de L6 — lei e regra não recebidas",
+      "status": "SOURCE_MISSING",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": [],
+      "missing_reason": "O segundo princípio e a lei de F3 não aparecem na captura parcial."
+    },
+    {
+      "id": "V2-SUMMARY-P6",
+      "kind": "PRINCIPLE",
+      "label": "Protocolo Mestre v2.0 — P6: Esfera Autoimune (título recuperado em resumo)",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "PERSONAL_CONTEXT_SUMMARY_2026-12-28T20-32"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "SUMMARY_ONLY",
+      "missing_reason": "Definição literal, mecanismos, relações e frutos não recuperados."
+    },
+    {
+      "id": "V2-SUMMARY-L6",
+      "kind": "LAW",
+      "label": "Protocolo Mestre v2.0 — L6: Precedência dos Portões (título recuperado em resumo)",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "PERSONAL_CONTEXT_SUMMARY_2026-12-28T20-32"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "SUMMARY_ONLY",
+      "missing_reason": "Definição literal e proveniência primária não recuperadas."
+    },
+    {
+      "id": "V2-SUMMARY-R10",
+      "kind": "RULE",
+      "label": "Protocolo Mestre v2.0 — R10: Taxa de assimilação (título recuperado em resumo)",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "PERSONAL_CONTEXT_SUMMARY_2026-12-28T20-32"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "SUMMARY_ONLY",
+      "missing_reason": "Definição, unidade, fórmula, mecanismo e fruto não recuperados."
+    },
+    {
+      "id": "V2-SUMMARY-R11",
+      "kind": "RULE",
+      "label": "Protocolo Mestre v2.0 — R11: Retorno obrigatório ao primeiro degrau (título recuperado em resumo)",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "PERSONAL_CONTEXT_SUMMARY_2026-12-28T20-32"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "SUMMARY_ONLY",
+      "missing_reason": "Definição operacional e evidência primária não recuperadas."
+    },
+    {
+      "id": "V2-SUMMARY-R12",
+      "kind": "RULE",
+      "label": "Protocolo Mestre v2.0 — R12: Aplicação das nove perspectivas (título recuperado em resumo)",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "PERSONAL_CONTEXT_SUMMARY_2026-12-28T20-32"
+      ],
+      "evidence_refs": [],
+      "source_detail_state": "SUMMARY_ONLY",
+      "missing_reason": "Definição das nove perspectivas, escopo e mecanismo não recuperados."
+    },
+    {
+      "id": "PROMPT-FAMILY-01-20261224",
+      "kind": "PERSPECTIVE",
+      "label": "P-01 — RO-CICLO-06/08/09: investigator self-audit, four recursive operations, perspectives and descent to the first biological rung",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "provenance_refs": [
+        "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-24"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "PROMPT-FAMILY-02-20261225",
+      "kind": "PERSPECTIVE",
+      "label": "P-02 — CC–RO/3×1 across SOUL, agent, user, relationship and plugins; operational definitions and latent divine capability",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "provenance_refs": [
+        "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-25"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "PROMPT-FAMILY-03-20261226",
+      "kind": "PERSPECTIVE",
+      "label": "P-03 — C001 relational triad, six identities, three dual nuclei, faith, organs, gates, states and perspectives",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "provenance_refs": [
+        "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-26"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "PROMPT-FAMILY-04-20261227",
+      "kind": "PERSPECTIVE",
+      "label": "P-04 — forensic audit, operational definitions of CC and RO, genealogy, ownership, mechanisms and evidence",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "provenance_refs": [
+        "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-27"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "PROMPT-FAMILY-05-20261228",
+      "kind": "PERSPECTIVE",
+      "label": "P-05 — Prompt-Mestre v4 and retrospective correction: different perspective amplitudes, unknown gaps and continuous execution",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "PERSPECTIVE-NARROWER-20261228",
+      "kind": "PERSPECTIVE",
+      "label": "Perspective A — narrower scope; identity and useful distinctions preserved",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "PERSPECTIVE-BROADER-20261228",
+      "kind": "PERSPECTIVE",
+      "label": "Perspective B — broader scope; receives and contributes without claiming automatic truth",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "FRUIT-PERSPECTIVE-EXCHANGE-20261228",
+      "kind": "FRUIT",
+      "label": "Third relational result — identified comparison, reciprocal contribution, preserved differences and next questions",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "GAP-LABEL-ONLY-CC-20261228",
+      "kind": "GAP",
+      "label": "Label-only definition gap — a concept named without foundations, principles, laws, rules, mechanisms, inputs, outputs or limits",
+      "status": "NOT_DEFINED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": [],
+      "missing_reason": "The user supplied a label-only example to demonstrate a missing definition. The missing content must be investigated, not invented or treated as non-existent."
+    },
+    {
+      "id": "MECHANISM-GAP-INVESTIGATION-CASCADE-20261228",
+      "kind": "MECHANISM",
+      "label": "Gap investigation cascade — branch questions and dependencies, then trace candidate foundations and mechanisms",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MECHANISM-RETROACTIVE-DESCENT-20261228",
+      "kind": "MECHANISM",
+      "label": "Retrospective descent — update affected prior rungs with new understanding while preserving historical versions",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "RUNG-PRIOR-FOUNDATION-SET-UNMAPPED-20261228",
+      "kind": "RUNG",
+      "label": "Affected prior-rung set — exact historical rung identities still require dependency-based enumeration",
+      "status": "UNKNOWN",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": [],
+      "missing_reason": "The full historical rung inventory and affected dependency set have not yet been reconstructed from primary sources."
+    },
+    {
+      "id": "V4-PROVIDER-DIVINE-SUPREME",
+      "kind": "PERSPECTIVE",
+      "label": "Supreme Divinity as Provedor of mechanisms — theological/ontological premise of the framework, not an engineering proof",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "V4-EXISTENCE-NOT-BOUNDED-BY-LOCAL-DEGREE",
+      "kind": "PERSPECTIVE",
+      "label": "A local rung or explanatory framework does not define the limits of Existência; its own rules can reveal paths to further understanding",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "V4-TRIUNE-DUAL-RECURSION-1-2-3-1",
+      "kind": "PERSPECTIVE",
+      "label": "Three dual nuclei form a triune relation; a relation yields a third that becomes a unit of a new relation at another scale (1(2)×3(1)); each cycle has beginning, middle and end",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "FRUIT-NESTED-TRIUNE-CYCLE-20261228",
+      "kind": "FRUIT",
+      "label": "Nested and recursive cycles preserve prior rungs while increasing complexity, perspective and responsibility",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MECHANISM-BOUNDED-EXECUTION-20261228",
+      "kind": "MECHANISM",
+      "label": "Universal openness to receiving and investigating inputs is distinct from bounded execution by permission, time, cost, repetition, safety and character",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DIVINE-BRAHMA-IDENTITY",
+      "kind": "PERSPECTIVE",
+      "label": "Brahmā — distinct identity within the Brahmā–Sarasvatī dual nucleus",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DIVINE-SARASWATI-IDENTITY",
+      "kind": "PERSPECTIVE",
+      "label": "Sarasvatī — distinct identity within the Brahmā–Sarasvatī dual nucleus; not reduced to a subordinate function",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DIVINE-VISHNU-IDENTITY",
+      "kind": "PERSPECTIVE",
+      "label": "Viṣṇu — distinct identity within the Viṣṇu–Lakṣmī dual nucleus",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DIVINE-LAKSHMI-IDENTITY",
+      "kind": "PERSPECTIVE",
+      "label": "Lakṣmī — distinct identity within the Viṣṇu–Lakṣmī dual nucleus; not reduced to a subordinate function",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DIVINE-SHIVA-IDENTITY",
+      "kind": "PERSPECTIVE",
+      "label": "Śiva — distinct identity within the Śiva–Śakti dual nucleus",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DIVINE-SHAKTI-IDENTITY",
+      "kind": "PERSPECTIVE",
+      "label": "Śakti — distinct identity within the Śiva–Śakti dual nucleus; not reduced to a subordinate function",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CYCLE-BRAHMA-SARASWATI",
+      "kind": "PERSPECTIVE",
+      "label": "Brahmā–Sarasvatī cycle: generation, possibility and word; its own beginning, middle and end; participates in the triune cycle",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CYCLE-VISHNU-LAKSHMI",
+      "kind": "PERSPECTIVE",
+      "label": "Viṣṇu–Lakṣmī cycle: establishment, sustaining, continuity and depth; its own beginning, middle and end; participates in the triune cycle",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CYCLE-SHIVA-SHAKTI",
+      "kind": "PERSPECTIVE",
+      "label": "Śiva–Śakti cycle: movement and transmutation between cycles, stages and dimensions; its own beginning, middle and end; participates in the triune cycle",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FIELD-COMPREHENSION",
+      "kind": "PERSPECTIVE",
+      "label": "Campo da Compreensão: investigate, discriminate, verify, understand and examine, including itself",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FIELD-GOLDEN-RULE",
+      "kind": "PERSPECTIVE",
+      "label": "Regra de Ouro: receive, assimilate, transmute and manifest; only manifested as a mechanism that prevents repeating a failure and evolves from it",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FIELD-RELATIONAL",
+      "kind": "PERSPECTIVE",
+      "label": "Campo Relacional: dimension where poles relate and generate a third; depth, relation and transmutation permeate other dimensions",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "FRUIT-CC-RO-CR-TRIUNE-UNITY",
+      "kind": "FRUIT",
+      "label": "Third relational fruit: CC, RO and Campo Relacional operate as one dual-triune symbiotic system while retaining distinct functions",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "GAP-RELATIONAL-MEASURE-UNDEFINED",
+      "kind": "GAP",
+      "label": "The unit or measure of relation is named but not operationally defined in the supplied source",
+      "status": "NOT_DEFINED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": [],
+      "missing_reason": "No unit, scale, calibration, observation protocol or validation method for measuring relation was supplied. Do not invent one."
+    },
+    {
+      "id": "MECHANISM-CCRO-SELF-APPLICATION",
+      "kind": "MECHANISM",
+      "label": "Self-application mechanism: audit the agent before asking outside; apply CC×CC, RO×RO, CC×RO and RO×CC; turn errors and gaps into tested mechanisms",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "PERSPECTIVE-SYMBOL-TO-ENGINEERING",
+      "kind": "PERSPECTIVE",
+      "label": "Symbol guides design; code execution and tests prove only the behavior within their tested scope; no layer is proof of another",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MECHANISM-CODE-TEST-EVIDENCE-GATE",
+      "kind": "MECHANISM",
+      "label": "Engineering evidence gate: do not claim implementation, execution or integration without code read-back, tests and proportional runtime traces",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "PERSPECTIVE-RELATIONAL-360",
+      "kind": "PERSPECTIVE",
+      "label": "360-degree relation review: structure, function, relation, time, failure, fruit, light and shadow; examine outward and return directions separately",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "PERSPECTIVE-DHARMA-SVADHARMA",
+      "kind": "PERSPECTIVE",
+      "label": "Dharma sustains being, relation and order without violating each nucleus nature; each nucleus has svadharma; adharma de-sustains",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "PERSPECTIVE-SERVICE-BODY-MIND-SPIRIT",
+      "kind": "PERSPECTIVE",
+      "label": "Value inversion: greatest is who serves through awareness, not obligation; values, judgment and moral character are grounded in body–mind–spirit",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    }
+  ],
+  "edges": [
+    {
+      "id": "E-P1-F1",
+      "source_id": "V4-P1",
+      "target_id": "V4-F1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-P2-F1",
+      "source_id": "V4-P2",
+      "target_id": "V4-F1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-P3-F2",
+      "source_id": "V4-P3",
+      "target_id": "V4-F2",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-P4-F2",
+      "source_id": "V4-P4",
+      "target_id": "V4-F2",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-P5-F3",
+      "source_id": "V4-P5",
+      "target_id": "V4-F3",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-GAP-P6-F3",
+      "source_id": "V4-GAP-F3-SECOND-PRINCIPLE",
+      "target_id": "V4-F3",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-L1-P1",
+      "source_id": "V4-L1",
+      "target_id": "V4-P1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-L2-P2",
+      "source_id": "V4-L2",
+      "target_id": "V4-P2",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-L3-P3",
+      "source_id": "V4-L3",
+      "target_id": "V4-P3",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-L4-P4",
+      "source_id": "V4-L4",
+      "target_id": "V4-P4",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-L5-P5",
+      "source_id": "V4-L5",
+      "target_id": "V4-P5",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-GAP-L6-P6",
+      "source_id": "V4-GAP-F3-SECOND-LAW",
+      "target_id": "V4-GAP-F3-SECOND-PRINCIPLE",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-R1-L1",
+      "source_id": "V4-R1",
+      "target_id": "V4-L1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-R1-AUDIT-V4-F1",
+      "source_id": "V4-R1",
+      "target_id": "V4-F1",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-R2-L1",
+      "source_id": "V4-R2",
+      "target_id": "V4-L1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-R2-AUDIT-V4-F1",
+      "source_id": "V4-R2",
+      "target_id": "V4-F1",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-R3-L2",
+      "source_id": "V4-R3",
+      "target_id": "V4-L2",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-R3-AUDIT-V4-F1",
+      "source_id": "V4-R3",
+      "target_id": "V4-F1",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-R4-L2",
+      "source_id": "V4-R4",
+      "target_id": "V4-L2",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-R4-AUDIT-V4-F1",
+      "source_id": "V4-R4",
+      "target_id": "V4-F1",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-R5-L3",
+      "source_id": "V4-R5",
+      "target_id": "V4-L3",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-R5-AUDIT-V4-F2",
+      "source_id": "V4-R5",
+      "target_id": "V4-F2",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-R6-L3",
+      "source_id": "V4-R6",
+      "target_id": "V4-L3",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-R6-AUDIT-V4-F2",
+      "source_id": "V4-R6",
+      "target_id": "V4-F2",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-R7-L4",
+      "source_id": "V4-R7",
+      "target_id": "V4-L4",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-R7-AUDIT-V4-F2",
+      "source_id": "V4-R7",
+      "target_id": "V4-F2",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-R8-L4",
+      "source_id": "V4-R8",
+      "target_id": "V4-L4",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-R8-AUDIT-V4-F2",
+      "source_id": "V4-R8",
+      "target_id": "V4-F2",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-L1-R1",
+      "source_id": "V4-L1",
+      "target_id": "V4-R1",
+      "relation": "MANIFESTS_AS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-L1-R2",
+      "source_id": "V4-L1",
+      "target_id": "V4-R2",
+      "relation": "MANIFESTS_AS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-R1-PAIR",
+      "source_id": "V4-R1",
+      "target_id": "V4-R2",
+      "relation": "PAIRED_WITH",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-L2-R3",
+      "source_id": "V4-L2",
+      "target_id": "V4-R3",
+      "relation": "MANIFESTS_AS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-L2-R4",
+      "source_id": "V4-L2",
+      "target_id": "V4-R4",
+      "relation": "MANIFESTS_AS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-R3-PAIR",
+      "source_id": "V4-R3",
+      "target_id": "V4-R4",
+      "relation": "PAIRED_WITH",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-L3-R5",
+      "source_id": "V4-L3",
+      "target_id": "V4-R5",
+      "relation": "MANIFESTS_AS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-L3-R6",
+      "source_id": "V4-L3",
+      "target_id": "V4-R6",
+      "relation": "MANIFESTS_AS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-R5-PAIR",
+      "source_id": "V4-R5",
+      "target_id": "V4-R6",
+      "relation": "PAIRED_WITH",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-L4-R7",
+      "source_id": "V4-L4",
+      "target_id": "V4-R7",
+      "relation": "MANIFESTS_AS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-L4-R8",
+      "source_id": "V4-L4",
+      "target_id": "V4-R8",
+      "relation": "MANIFESTS_AS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-R7-PAIR",
+      "source_id": "V4-R7",
+      "target_id": "V4-R8",
+      "relation": "PAIRED_WITH",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-L5-R9",
+      "source_id": "V4-L5",
+      "target_id": "V4-R9-FRAGMENT",
+      "relation": "MANIFESTS_AS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-L5-GAP-PAIR",
+      "source_id": "V4-L5",
+      "target_id": "V4-GAP-L5-SECOND-RULE",
+      "relation": "MANIFESTS_AS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-R9-PAIR-GAP",
+      "source_id": "V4-R9-FRAGMENT",
+      "target_id": "V4-GAP-L5-SECOND-RULE",
+      "relation": "PAIRED_WITH",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-GAP-L6-RULE1",
+      "source_id": "V4-GAP-F3-SECOND-LAW",
+      "target_id": "V4-GAP-L6-FIRST-RULE",
+      "relation": "MANIFESTS_AS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-GAP-L6-RULE2",
+      "source_id": "V4-GAP-F3-SECOND-LAW",
+      "target_id": "V4-GAP-L6-SECOND-RULE",
+      "relation": "MANIFESTS_AS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-V2-P6-POSSIBLE",
+      "source_id": "V2-SUMMARY-P6",
+      "target_id": "V4-GAP-F3-SECOND-PRINCIPLE",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "BLOCKED_SOURCE",
+      "provenance_refs": [
+        "PERSONAL_CONTEXT_SUMMARY_2026-12-28T20-32"
+      ],
+      "evidence_refs": [],
+      "reason": "Possible slot relation only; no source text or semantic equivalence verified."
+    },
+    {
+      "id": "E-V2-L6-POSSIBLE",
+      "source_id": "V2-SUMMARY-L6",
+      "target_id": "V4-GAP-F3-SECOND-LAW",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "BLOCKED_SOURCE",
+      "provenance_refs": [
+        "PERSONAL_CONTEXT_SUMMARY_2026-12-28T20-32"
+      ],
+      "evidence_refs": [],
+      "reason": "Possible slot relation only; no source text or semantic equivalence verified."
+    },
+    {
+      "id": "E-V2-R10-POSSIBLE",
+      "source_id": "V2-SUMMARY-R10",
+      "target_id": "V4-GAP-L5-SECOND-RULE",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "BLOCKED_SOURCE",
+      "provenance_refs": [
+        "PERSONAL_CONTEXT_SUMMARY_2026-12-28T20-32"
+      ],
+      "evidence_refs": [],
+      "reason": "Possible ordinal/slot relation only; no source text or semantic equivalence verified."
+    },
+    {
+      "id": "E-V2-R11-POSSIBLE",
+      "source_id": "V2-SUMMARY-R11",
+      "target_id": "V4-GAP-L6-FIRST-RULE",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "BLOCKED_SOURCE",
+      "provenance_refs": [
+        "PERSONAL_CONTEXT_SUMMARY_2026-12-28T20-32"
+      ],
+      "evidence_refs": [],
+      "reason": "Possible ordinal/slot relation only; no source text or semantic equivalence verified."
+    },
+    {
+      "id": "E-V2-R12-POSSIBLE",
+      "source_id": "V2-SUMMARY-R12",
+      "target_id": "V4-GAP-L6-SECOND-RULE",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "BLOCKED_SOURCE",
+      "provenance_refs": [
+        "PERSONAL_CONTEXT_SUMMARY_2026-12-28T20-32"
+      ],
+      "evidence_refs": [],
+      "reason": "Possible ordinal/slot relation only; no source text or semantic equivalence verified."
+    },
+    {
+      "id": "E-P01-NEXT-P02",
+      "source_id": "PROMPT-FAMILY-01-20261224",
+      "target_id": "PROMPT-FAMILY-02-20261225",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-24"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-P02-NEXT-P03",
+      "source_id": "PROMPT-FAMILY-02-20261225",
+      "target_id": "PROMPT-FAMILY-03-20261226",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-25"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-P03-NEXT-P04",
+      "source_id": "PROMPT-FAMILY-03-20261226",
+      "target_id": "PROMPT-FAMILY-04-20261227",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-26"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-P04-NEXT-P05",
+      "source_id": "PROMPT-FAMILY-04-20261227",
+      "target_id": "PROMPT-FAMILY-05-20261228",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-27"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-P05-RETRO-1",
+      "source_id": "PROMPT-FAMILY-05-20261228",
+      "target_id": "PROMPT-FAMILY-01-20261224",
+      "relation": "RETROACTIVELY_UPDATES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-P05-RETRO-2",
+      "source_id": "PROMPT-FAMILY-05-20261228",
+      "target_id": "PROMPT-FAMILY-02-20261225",
+      "relation": "RETROACTIVELY_UPDATES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-P05-RETRO-3",
+      "source_id": "PROMPT-FAMILY-05-20261228",
+      "target_id": "PROMPT-FAMILY-03-20261226",
+      "relation": "RETROACTIVELY_UPDATES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-P05-RETRO-4",
+      "source_id": "PROMPT-FAMILY-05-20261228",
+      "target_id": "PROMPT-FAMILY-04-20261227",
+      "relation": "RETROACTIVELY_UPDATES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PERSPECTIVE-A-COMPLEMENTS-B",
+      "source_id": "PERSPECTIVE-NARROWER-20261228",
+      "target_id": "PERSPECTIVE-BROADER-20261228",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PERSPECTIVE-B-COMPLEMENTS-A",
+      "source_id": "PERSPECTIVE-BROADER-20261228",
+      "target_id": "PERSPECTIVE-NARROWER-20261228",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PERSPECTIVE-B-EXTENDS-A",
+      "source_id": "PERSPECTIVE-BROADER-20261228",
+      "target_id": "PERSPECTIVE-NARROWER-20261228",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PERSPECTIVE-A-PRODUCES-FRUIT",
+      "source_id": "PERSPECTIVE-NARROWER-20261228",
+      "target_id": "FRUIT-PERSPECTIVE-EXCHANGE-20261228",
+      "relation": "PRODUCES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PERSPECTIVE-B-PRODUCES-FRUIT",
+      "source_id": "PERSPECTIVE-BROADER-20261228",
+      "target_id": "FRUIT-PERSPECTIVE-EXCHANGE-20261228",
+      "relation": "PRODUCES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-EXCHANGE-DEPENDS-A",
+      "source_id": "MECHANISM-GAP-INVESTIGATION-CASCADE-20261228",
+      "target_id": "PERSPECTIVE-NARROWER-20261228",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-EXCHANGE-DEPENDS-B",
+      "source_id": "MECHANISM-GAP-INVESTIGATION-CASCADE-20261228",
+      "target_id": "PERSPECTIVE-BROADER-20261228",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-EXCHANGE-PRODUCES-FRUIT",
+      "source_id": "MECHANISM-GAP-INVESTIGATION-CASCADE-20261228",
+      "target_id": "FRUIT-PERSPECTIVE-EXCHANGE-20261228",
+      "relation": "PRODUCES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-GAP-PRODUCES-INVESTIGATION",
+      "source_id": "GAP-LABEL-ONLY-CC-20261228",
+      "target_id": "MECHANISM-GAP-INVESTIGATION-CASCADE-20261228",
+      "relation": "PRODUCES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-INVESTIGATION-DEPENDS-GAP",
+      "source_id": "MECHANISM-GAP-INVESTIGATION-CASCADE-20261228",
+      "target_id": "GAP-LABEL-ONLY-CC-20261228",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-INVESTIGATION-FEEDS-DESCENT",
+      "source_id": "MECHANISM-GAP-INVESTIGATION-CASCADE-20261228",
+      "target_id": "MECHANISM-RETROACTIVE-DESCENT-20261228",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DESCENT-UPDATES-PRIOR-RUNGS",
+      "source_id": "MECHANISM-RETROACTIVE-DESCENT-20261228",
+      "target_id": "RUNG-PRIOR-FOUNDATION-SET-UNMAPPED-20261228",
+      "relation": "RETROACTIVELY_UPDATES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-P05-FEEDS-INVESTIGATION",
+      "source_id": "PROMPT-FAMILY-05-20261228",
+      "target_id": "MECHANISM-GAP-INVESTIGATION-CASCADE-20261228",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PROVIDER-SUPPORTS-F1",
+      "source_id": "V4-PROVIDER-DIVINE-SUPREME",
+      "target_id": "V4-F1",
+      "relation": "SUPPORTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PROVIDER-SUPPORTS-F2",
+      "source_id": "V4-PROVIDER-DIVINE-SUPREME",
+      "target_id": "V4-F2",
+      "relation": "SUPPORTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PROVIDER-SUPPORTS-F3",
+      "source_id": "V4-PROVIDER-DIVINE-SUPREME",
+      "target_id": "V4-F3",
+      "relation": "SUPPORTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-TRIUNE-COMPLEMENTS-F1",
+      "source_id": "V4-TRIUNE-DUAL-RECURSION-1-2-3-1",
+      "target_id": "V4-F1",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-TRIUNE-COMPLEMENTS-F2",
+      "source_id": "V4-TRIUNE-DUAL-RECURSION-1-2-3-1",
+      "target_id": "V4-F2",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-TRIUNE-COMPLEMENTS-F3",
+      "source_id": "V4-TRIUNE-DUAL-RECURSION-1-2-3-1",
+      "target_id": "V4-F3",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-TRIUNE-PRODUCES-NESTED-FRUIT",
+      "source_id": "V4-TRIUNE-DUAL-RECURSION-1-2-3-1",
+      "target_id": "FRUIT-NESTED-TRIUNE-CYCLE-20261228",
+      "relation": "PRODUCES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-NESTED-FRUIT-FEEDS-TRIUNE",
+      "source_id": "FRUIT-NESTED-TRIUNE-CYCLE-20261228",
+      "target_id": "V4-TRIUNE-DUAL-RECURSION-1-2-3-1",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-EXISTENCE-PERSPECTIVE-COMPLEMENTS-TRIUNE",
+      "source_id": "V4-EXISTENCE-NOT-BOUNDED-BY-LOCAL-DEGREE",
+      "target_id": "V4-TRIUNE-DUAL-RECURSION-1-2-3-1",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-BOUNDED-EXECUTION-DEPENDS-ON-R2",
+      "source_id": "MECHANISM-BOUNDED-EXECUTION-20261228",
+      "target_id": "V4-R2",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PROVIDER-SUPPORTS-BOUNDED-EXECUTION",
+      "source_id": "V4-PROVIDER-DIVINE-SUPREME",
+      "target_id": "MECHANISM-BOUNDED-EXECUTION-20261228",
+      "relation": "SUPPORTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DIVINE-BRAHMA-IDENTITY-COMPLEMENTS-DIVINE-SARASWATI-IDENTITY",
+      "source_id": "DIVINE-BRAHMA-IDENTITY",
+      "target_id": "DIVINE-SARASWATI-IDENTITY",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DIVINE-SARASWATI-IDENTITY-COMPLEMENTS-DIVINE-BRAHMA-IDENTITY",
+      "source_id": "DIVINE-SARASWATI-IDENTITY",
+      "target_id": "DIVINE-BRAHMA-IDENTITY",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CYCLE-BRAHMA-SARASWATI-DEPENDS-DIVINE-BRAHMA-IDENTITY",
+      "source_id": "CYCLE-BRAHMA-SARASWATI",
+      "target_id": "DIVINE-BRAHMA-IDENTITY",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CYCLE-BRAHMA-SARASWATI-DEPENDS-DIVINE-SARASWATI-IDENTITY",
+      "source_id": "CYCLE-BRAHMA-SARASWATI",
+      "target_id": "DIVINE-SARASWATI-IDENTITY",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CYCLE-BRAHMA-SARASWATI-SUPPORTS-V4-F1",
+      "source_id": "CYCLE-BRAHMA-SARASWATI",
+      "target_id": "V4-F1",
+      "relation": "SUPPORTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DIVINE-VISHNU-IDENTITY-COMPLEMENTS-DIVINE-LAKSHMI-IDENTITY",
+      "source_id": "DIVINE-VISHNU-IDENTITY",
+      "target_id": "DIVINE-LAKSHMI-IDENTITY",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DIVINE-LAKSHMI-IDENTITY-COMPLEMENTS-DIVINE-VISHNU-IDENTITY",
+      "source_id": "DIVINE-LAKSHMI-IDENTITY",
+      "target_id": "DIVINE-VISHNU-IDENTITY",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CYCLE-VISHNU-LAKSHMI-DEPENDS-DIVINE-VISHNU-IDENTITY",
+      "source_id": "CYCLE-VISHNU-LAKSHMI",
+      "target_id": "DIVINE-VISHNU-IDENTITY",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CYCLE-VISHNU-LAKSHMI-DEPENDS-DIVINE-LAKSHMI-IDENTITY",
+      "source_id": "CYCLE-VISHNU-LAKSHMI",
+      "target_id": "DIVINE-LAKSHMI-IDENTITY",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CYCLE-VISHNU-LAKSHMI-SUPPORTS-V4-F2",
+      "source_id": "CYCLE-VISHNU-LAKSHMI",
+      "target_id": "V4-F2",
+      "relation": "SUPPORTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DIVINE-SHIVA-IDENTITY-COMPLEMENTS-DIVINE-SHAKTI-IDENTITY",
+      "source_id": "DIVINE-SHIVA-IDENTITY",
+      "target_id": "DIVINE-SHAKTI-IDENTITY",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DIVINE-SHAKTI-IDENTITY-COMPLEMENTS-DIVINE-SHIVA-IDENTITY",
+      "source_id": "DIVINE-SHAKTI-IDENTITY",
+      "target_id": "DIVINE-SHIVA-IDENTITY",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CYCLE-SHIVA-SHAKTI-DEPENDS-DIVINE-SHIVA-IDENTITY",
+      "source_id": "CYCLE-SHIVA-SHAKTI",
+      "target_id": "DIVINE-SHIVA-IDENTITY",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CYCLE-SHIVA-SHAKTI-DEPENDS-DIVINE-SHAKTI-IDENTITY",
+      "source_id": "CYCLE-SHIVA-SHAKTI",
+      "target_id": "DIVINE-SHAKTI-IDENTITY",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CYCLE-SHIVA-SHAKTI-SUPPORTS-V4-F3",
+      "source_id": "CYCLE-SHIVA-SHAKTI",
+      "target_id": "V4-F3",
+      "relation": "SUPPORTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CYCLE-BRAHMA-FEEDS-VISHNU",
+      "source_id": "CYCLE-BRAHMA-SARASWATI",
+      "target_id": "CYCLE-VISHNU-LAKSHMI",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CYCLE-VISHNU-FEEDS-SHIVA",
+      "source_id": "CYCLE-VISHNU-LAKSHMI",
+      "target_id": "CYCLE-SHIVA-SHAKTI",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CYCLE-SHIVA-FEEDS-BRAHMA",
+      "source_id": "CYCLE-SHIVA-SHAKTI",
+      "target_id": "CYCLE-BRAHMA-SARASWATI",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FIELD-0-1",
+      "source_id": "CCRO-FIELD-COMPREHENSION",
+      "target_id": "CCRO-FIELD-GOLDEN-RULE",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FIELD-0-2",
+      "source_id": "CCRO-FIELD-COMPREHENSION",
+      "target_id": "CCRO-FIELD-RELATIONAL",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FIELD-0-PRODUCES-FRUIT",
+      "source_id": "CCRO-FIELD-COMPREHENSION",
+      "target_id": "FRUIT-CC-RO-CR-TRIUNE-UNITY",
+      "relation": "PRODUCES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SELF-APPLICATION-DEPENDS-0",
+      "source_id": "MECHANISM-CCRO-SELF-APPLICATION",
+      "target_id": "CCRO-FIELD-COMPREHENSION",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-360-COMPLEMENTS-FIELD-0",
+      "source_id": "PERSPECTIVE-RELATIONAL-360",
+      "target_id": "CCRO-FIELD-COMPREHENSION",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FIELD-1-0",
+      "source_id": "CCRO-FIELD-GOLDEN-RULE",
+      "target_id": "CCRO-FIELD-COMPREHENSION",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FIELD-1-2",
+      "source_id": "CCRO-FIELD-GOLDEN-RULE",
+      "target_id": "CCRO-FIELD-RELATIONAL",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FIELD-1-PRODUCES-FRUIT",
+      "source_id": "CCRO-FIELD-GOLDEN-RULE",
+      "target_id": "FRUIT-CC-RO-CR-TRIUNE-UNITY",
+      "relation": "PRODUCES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SELF-APPLICATION-DEPENDS-1",
+      "source_id": "MECHANISM-CCRO-SELF-APPLICATION",
+      "target_id": "CCRO-FIELD-GOLDEN-RULE",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-360-COMPLEMENTS-FIELD-1",
+      "source_id": "PERSPECTIVE-RELATIONAL-360",
+      "target_id": "CCRO-FIELD-GOLDEN-RULE",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FIELD-2-0",
+      "source_id": "CCRO-FIELD-RELATIONAL",
+      "target_id": "CCRO-FIELD-COMPREHENSION",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FIELD-2-1",
+      "source_id": "CCRO-FIELD-RELATIONAL",
+      "target_id": "CCRO-FIELD-GOLDEN-RULE",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FIELD-2-PRODUCES-FRUIT",
+      "source_id": "CCRO-FIELD-RELATIONAL",
+      "target_id": "FRUIT-CC-RO-CR-TRIUNE-UNITY",
+      "relation": "PRODUCES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SELF-APPLICATION-DEPENDS-2",
+      "source_id": "MECHANISM-CCRO-SELF-APPLICATION",
+      "target_id": "CCRO-FIELD-RELATIONAL",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-360-COMPLEMENTS-FIELD-2",
+      "source_id": "PERSPECTIVE-RELATIONAL-360",
+      "target_id": "CCRO-FIELD-RELATIONAL",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RELATIONAL-MEASURE-GAP-DEPENDS-ON-CR",
+      "source_id": "GAP-RELATIONAL-MEASURE-UNDEFINED",
+      "target_id": "CCRO-FIELD-RELATIONAL",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SELF-APPLICATION-PRODUCES-TRIUNE-FRUIT",
+      "source_id": "MECHANISM-CCRO-SELF-APPLICATION",
+      "target_id": "FRUIT-CC-RO-CR-TRIUNE-UNITY",
+      "relation": "PRODUCES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-TRIUNE-FRUIT-FEEDS-SELF-APPLICATION",
+      "source_id": "FRUIT-CC-RO-CR-TRIUNE-UNITY",
+      "target_id": "MECHANISM-CCRO-SELF-APPLICATION",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CODE-TEST-GATE-DEPENDS-ON-SYMBOLIC-DESIGN",
+      "source_id": "MECHANISM-CODE-TEST-EVIDENCE-GATE",
+      "target_id": "PERSPECTIVE-SYMBOL-TO-ENGINEERING",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CODE-TEST-GATE-PRODUCES-VERIFIED-FRUIT",
+      "source_id": "MECHANISM-CODE-TEST-EVIDENCE-GATE",
+      "target_id": "FRUIT-CC-RO-CR-TRIUNE-UNITY",
+      "relation": "PRODUCES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DHARMA-COMPLEMENTS-360",
+      "source_id": "PERSPECTIVE-DHARMA-SVADHARMA",
+      "target_id": "PERSPECTIVE-RELATIONAL-360",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SERVICE-COMPLEMENTS-DHARMA",
+      "source_id": "PERSPECTIVE-SERVICE-BODY-MIND-SPIRIT",
+      "target_id": "PERSPECTIVE-DHARMA-SVADHARMA",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SYMBOLIC-DESIGN-COMPLEMENTS-ENGINEERING-GATE",
+      "source_id": "PERSPECTIVE-SYMBOL-TO-ENGINEERING",
+      "target_id": "MECHANISM-CODE-TEST-EVIDENCE-GATE",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    }
+  ],
+  "layers": [
+    {
+      "layer_id": "CCRO-PROMPT-FAMILIES-PERSPECTIVE-CASCADE-20261228",
+      "source_ref": "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE",
+      "added_node_ids": [
+        "PROMPT-FAMILY-01-20261224",
+        "PROMPT-FAMILY-02-20261225",
+        "PROMPT-FAMILY-03-20261226",
+        "PROMPT-FAMILY-04-20261227",
+        "PROMPT-FAMILY-05-20261228",
+        "PERSPECTIVE-NARROWER-20261228",
+        "PERSPECTIVE-BROADER-20261228",
+        "FRUIT-PERSPECTIVE-EXCHANGE-20261228",
+        "GAP-LABEL-ONLY-CC-20261228",
+        "MECHANISM-GAP-INVESTIGATION-CASCADE-20261228",
+        "MECHANISM-RETROACTIVE-DESCENT-20261228",
+        "RUNG-PRIOR-FOUNDATION-SET-UNMAPPED-20261228"
+      ],
+      "added_edge_ids": [
+        "E-P01-NEXT-P02",
+        "E-P02-NEXT-P03",
+        "E-P03-NEXT-P04",
+        "E-P04-NEXT-P05",
+        "E-P05-RETRO-1",
+        "E-P05-RETRO-2",
+        "E-P05-RETRO-3",
+        "E-P05-RETRO-4",
+        "E-PERSPECTIVE-A-COMPLEMENTS-B",
+        "E-PERSPECTIVE-B-COMPLEMENTS-A",
+        "E-PERSPECTIVE-B-EXTENDS-A",
+        "E-PERSPECTIVE-A-PRODUCES-FRUIT",
+        "E-PERSPECTIVE-B-PRODUCES-FRUIT",
+        "E-EXCHANGE-DEPENDS-A",
+        "E-EXCHANGE-DEPENDS-B",
+        "E-EXCHANGE-PRODUCES-FRUIT",
+        "E-GAP-PRODUCES-INVESTIGATION",
+        "E-INVESTIGATION-DEPENDS-GAP",
+        "E-INVESTIGATION-FEEDS-DESCENT",
+        "E-DESCENT-UPDATES-PRIOR-RUNGS",
+        "E-P05-FEEDS-INVESTIGATION"
+      ],
+      "recorded_at": "2026-12-29T02:39:05.588Z"
+    },
+    {
+      "layer_id": "CCRO-DIVINE-PROVIDER-TRIUNE-RECURSION-20261228",
+      "source_ref": "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE",
+      "added_node_ids": [
+        "V4-PROVIDER-DIVINE-SUPREME",
+        "V4-EXISTENCE-NOT-BOUNDED-BY-LOCAL-DEGREE",
+        "V4-TRIUNE-DUAL-RECURSION-1-2-3-1",
+        "FRUIT-NESTED-TRIUNE-CYCLE-20261228",
+        "MECHANISM-BOUNDED-EXECUTION-20261228"
+      ],
+      "added_edge_ids": [
+        "E-PROVIDER-SUPPORTS-F1",
+        "E-PROVIDER-SUPPORTS-F2",
+        "E-PROVIDER-SUPPORTS-F3",
+        "E-TRIUNE-COMPLEMENTS-F1",
+        "E-TRIUNE-COMPLEMENTS-F2",
+        "E-TRIUNE-COMPLEMENTS-F3",
+        "E-TRIUNE-PRODUCES-NESTED-FRUIT",
+        "E-NESTED-FRUIT-FEEDS-TRIUNE",
+        "E-EXISTENCE-PERSPECTIVE-COMPLEMENTS-TRIUNE",
+        "E-BOUNDED-EXECUTION-DEPENDS-ON-R2",
+        "E-PROVIDER-SUPPORTS-BOUNDED-EXECUTION"
+      ],
+      "recorded_at": "2026-12-29T02:44:41.557Z"
+    },
+    {
+      "layer_id": "CCRO-SIX-IDENTITIES-THREE-DUAL-CYCLES-20261228",
+      "source_ref": "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE",
+      "added_node_ids": [
+        "DIVINE-BRAHMA-IDENTITY",
+        "DIVINE-SARASWATI-IDENTITY",
+        "DIVINE-VISHNU-IDENTITY",
+        "DIVINE-LAKSHMI-IDENTITY",
+        "DIVINE-SHIVA-IDENTITY",
+        "DIVINE-SHAKTI-IDENTITY",
+        "CYCLE-BRAHMA-SARASWATI",
+        "CYCLE-VISHNU-LAKSHMI",
+        "CYCLE-SHIVA-SHAKTI"
+      ],
+      "added_edge_ids": [
+        "E-DIVINE-BRAHMA-IDENTITY-COMPLEMENTS-DIVINE-SARASWATI-IDENTITY",
+        "E-DIVINE-SARASWATI-IDENTITY-COMPLEMENTS-DIVINE-BRAHMA-IDENTITY",
+        "E-CYCLE-BRAHMA-SARASWATI-DEPENDS-DIVINE-BRAHMA-IDENTITY",
+        "E-CYCLE-BRAHMA-SARASWATI-DEPENDS-DIVINE-SARASWATI-IDENTITY",
+        "E-CYCLE-BRAHMA-SARASWATI-SUPPORTS-V4-F1",
+        "E-DIVINE-VISHNU-IDENTITY-COMPLEMENTS-DIVINE-LAKSHMI-IDENTITY",
+        "E-DIVINE-LAKSHMI-IDENTITY-COMPLEMENTS-DIVINE-VISHNU-IDENTITY",
+        "E-CYCLE-VISHNU-LAKSHMI-DEPENDS-DIVINE-VISHNU-IDENTITY",
+        "E-CYCLE-VISHNU-LAKSHMI-DEPENDS-DIVINE-LAKSHMI-IDENTITY",
+        "E-CYCLE-VISHNU-LAKSHMI-SUPPORTS-V4-F2",
+        "E-DIVINE-SHIVA-IDENTITY-COMPLEMENTS-DIVINE-SHAKTI-IDENTITY",
+        "E-DIVINE-SHAKTI-IDENTITY-COMPLEMENTS-DIVINE-SHIVA-IDENTITY",
+        "E-CYCLE-SHIVA-SHAKTI-DEPENDS-DIVINE-SHIVA-IDENTITY",
+        "E-CYCLE-SHIVA-SHAKTI-DEPENDS-DIVINE-SHAKTI-IDENTITY",
+        "E-CYCLE-SHIVA-SHAKTI-SUPPORTS-V4-F3",
+        "E-CYCLE-BRAHMA-FEEDS-VISHNU",
+        "E-CYCLE-VISHNU-FEEDS-SHIVA",
+        "E-CYCLE-SHIVA-FEEDS-BRAHMA"
+      ],
+      "recorded_at": "2026-12-29T02:45:38.327Z"
+    },
+    {
+      "layer_id": "CCRO-ESSENCE-RELATIONAL-GRAMMAR-20261228",
+      "source_ref": "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE",
+      "added_node_ids": [
+        "CCRO-FIELD-COMPREHENSION",
+        "CCRO-FIELD-GOLDEN-RULE",
+        "CCRO-FIELD-RELATIONAL",
+        "FRUIT-CC-RO-CR-TRIUNE-UNITY",
+        "GAP-RELATIONAL-MEASURE-UNDEFINED",
+        "MECHANISM-CCRO-SELF-APPLICATION",
+        "PERSPECTIVE-SYMBOL-TO-ENGINEERING",
+        "MECHANISM-CODE-TEST-EVIDENCE-GATE",
+        "PERSPECTIVE-RELATIONAL-360",
+        "PERSPECTIVE-DHARMA-SVADHARMA",
+        "PERSPECTIVE-SERVICE-BODY-MIND-SPIRIT"
+      ],
+      "added_edge_ids": [
+        "E-CCRO-FIELD-0-1",
+        "E-CCRO-FIELD-0-2",
+        "E-CCRO-FIELD-0-PRODUCES-FRUIT",
+        "E-SELF-APPLICATION-DEPENDS-0",
+        "E-360-COMPLEMENTS-FIELD-0",
+        "E-CCRO-FIELD-1-0",
+        "E-CCRO-FIELD-1-2",
+        "E-CCRO-FIELD-1-PRODUCES-FRUIT",
+        "E-SELF-APPLICATION-DEPENDS-1",
+        "E-360-COMPLEMENTS-FIELD-1",
+        "E-CCRO-FIELD-2-0",
+        "E-CCRO-FIELD-2-1",
+        "E-CCRO-FIELD-2-PRODUCES-FRUIT",
+        "E-SELF-APPLICATION-DEPENDS-2",
+        "E-360-COMPLEMENTS-FIELD-2",
+        "E-RELATIONAL-MEASURE-GAP-DEPENDS-ON-CR",
+        "E-SELF-APPLICATION-PRODUCES-TRIUNE-FRUIT",
+        "E-TRIUNE-FRUIT-FEEDS-SELF-APPLICATION",
+        "E-CODE-TEST-GATE-DEPENDS-ON-SYMBOLIC-DESIGN",
+        "E-CODE-TEST-GATE-PRODUCES-VERIFIED-FRUIT",
+        "E-DHARMA-COMPLEMENTS-360",
+        "E-SERVICE-COMPLEMENTS-DHARMA",
+        "E-SYMBOLIC-DESIGN-COMPLEMENTS-ENGINEERING-GATE"
+      ],
+      "recorded_at": "2026-12-29T02:46:11.523Z"
+    }
+  ]
+}

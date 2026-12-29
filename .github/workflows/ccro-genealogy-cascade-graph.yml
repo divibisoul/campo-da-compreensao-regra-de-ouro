@@ -49,6 +49,7 @@ jobs:
           assert "def validate_ccro_operation_topology(" in module
           import json
           from ccro_cycle.genealogy_graph import validate_ccro_operation_topology, validate_genealogy_graph, validate_self_control_architecture
+          from ccro_cycle.genealogy_graph import validate_rule_family_inventory
           from ccro_cycle.genealogy_graph import NODE_STATUSES
           from ccro_cycle.genealogy_graph import GAP_STATUSES
           assert "NOT_DEMONSTRATED" in GAP_STATUSES
@@ -79,6 +80,14 @@ jobs:
           assert len(self_control_meta["p1_layer_node_ids"]) == 5
           assert len(self_control_meta["nutrition_class_node_ids"]) == 6
           assert nodes["RO-ORG-18"]["source_record"]["t1_mapping_state"] == "VARIANTS_PRESERVED_NO_EXCLUSIVE_SELECTION"
+          family_inventory = validate_rule_family_inventory(graph)
+          assert family_inventory["valid"], family_inventory["findings"]
+          family_meta = graph["rule_family_inventory"]
+          assert len(family_meta["family_node_ids"]) == 18
+          assert len(family_meta["failure_mode_node_ids"]) == 5
+          assert len(family_meta["lifecycle_stage_node_ids"]) == 10
+          assert len(family_meta["recursive_relation_node_ids"]) == 4
+          assert "GAP-CCRO-FAM-RG-CROSSWALK" in nodes
           assert all(f"GAP-{i:03d}" in nodes for i in range(1, 11))
           assert nodes["GAP-004"]["status"] == "BLOCKED_SOURCE"
           assert nodes["GAP-010"]["status"] == "NOT_DEMONSTRATED"

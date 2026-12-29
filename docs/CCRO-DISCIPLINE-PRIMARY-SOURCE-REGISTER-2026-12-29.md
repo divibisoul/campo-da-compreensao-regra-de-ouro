@@ -86,63 +86,63 @@ O arquivo estruturado correspondente é `data/ccro-discipline-primary-sources.v1
 
 O registro passa a conter 28 fontes em 15 áreas de conhecimento relacionadas. Nenhuma fonte foi ainda vinculada como suporte validado a um DF-F/P/L/R individual; o estado continua `UNMAPPED_SOURCE_REVIEW_PENDING`.
 
-## Crosswalks candidatos por mecanismo — ainda não validados
+## Crosswalks de fonte para F/P/L/R — estados distintos
 
-Foram propostos 49 vínculos de fonte para registros DF-F/P/L/R. Cada vínculo tem ID próprio, justificativa, não-equivalência, pressupostos e limite de escopo. Todos permanecem `PROPOSED / CANDIDATE_UNVALIDATED`; zero foram promovidos a suporte validado.
+Foram registrados 49 vínculos fonte→registro DF-F/P/L/R. Após revisão das Recomendações W3C, o estado é **47 candidatos não validados e 2 suportes parciais validados**. Cada relação possui identidade, justificativa, não-equivalência, pressupostos e limite de escopo.
 
-| ID | Fonte | Registro candidato | Mecanismo que motiva a relação |
-|---|---|---|---|
-| XW-SRC02-DF-P04 | DISCIPLINE-SRC-02 | DF-P04 | O PROV-DM define entidades, atividades, agentes e derivações para expressar proveniência; isso oferece um mecanismo concreto para linhagem de registros. |
-| XW-SRC02-DF-R03 | DISCIPLINE-SRC-02 | DF-R03 | PROV-DM tipa relações de proveniência e suas direções, oferecendo uma base formal para exigir tipo, contexto e linhagem em arestas. |
-| XW-SRC03-DF-P04 | DISCIPLINE-SRC-03 | DF-P04 | PROV-O formaliza classes e propriedades interoperáveis para representar proveniência e extensão por domínio. |
-| XW-SRC03-DF-R03 | DISCIPLINE-SRC-03 | DF-R03 | PROV-O oferece propriedades tipadas e extensíveis para relações entre entidades, atividades e agentes. |
-| XW-SRC04-DF-L04 | DISCIPLINE-SRC-04 | DF-L04 | A prova CAP formaliza limites de consistência e disponibilidade sob partições em um modelo assíncrono. |
-| XW-SRC04-DF-P06 | DISCIPLINE-SRC-04 | DF-P06 | O resultado CAP mostra por que partições e falhas parciais precisam ser tratadas explicitamente no desenho distribuído. |
-| XW-SRC04-DF-R06 | DISCIPLINE-SRC-04 | DF-R06 | O artigo evidencia a necessidade de declarar modelo de rede, consistência e comportamento durante partições em integrações distribuídas. |
-| XW-SRC05-DF-L02 | DISCIPLINE-SRC-05 | DF-L02 | Turing fornece um modelo formal de computação e resultados sobre limites de decisão algorítmica. |
-| XW-SRC05-DF-P12 | DISCIPLINE-SRC-05 | DF-P12 | O trabalho de Turing torna explícitos modelo de máquina, codificação e hipóteses ao estabelecer resultados de computabilidade. |
-| XW-SRC06-DF-L03 | DISCIPLINE-SRC-06 | DF-L03 | Cook estabelece reduções polinomiais e um resultado fundamental de completude que fundamenta a classificação de complexidade. |
-| XW-SRC06-DF-P12 | DISCIPLINE-SRC-06 | DF-P12 | O resultado de Cook depende de classes, reduções e modelos definidos, ilustrando a necessidade de declarar hipóteses formais. |
-| XW-SRC07-DF-L04 | DISCIPLINE-SRC-07 | DF-L04 | FLP demonstra limites de terminação para consenso determinístico em um modelo assíncrono com processo defeituoso. |
-| XW-SRC07-DF-P06 | DISCIPLINE-SRC-07 | DF-P06 | FLP mostra que projeto resiliente precisa explicitar falhas, liveness e garantias de progresso. |
-| XW-SRC07-DF-R06 | DISCIPLINE-SRC-07 | DF-R06 | O resultado justifica declarar owner, timeouts, retries e comportamento de falha em integrações que dependem de consenso. |
-| XW-SRC10-DF-P11 | DISCIPLINE-SRC-10 | DF-P11 | O NIST AI RMF inclui governança, responsabilidades e gestão de risco ao longo do ciclo de vida de IA. |
-| XW-SRC10-DF-P15 | DISCIPLINE-SRC-10 | DF-P15 | O RMF orienta responsabilidades, accountability e consideração dos impactos sobre pessoas e sociedade. |
-| XW-SRC10-DF-R09 | DISCIPLINE-SRC-10 | DF-R09 | O RMF fornece orientação de governança para responsabilidades e controles sobre sistemas de IA e seus usos. |
-| XW-SRC10-DF-R13 | DISCIPLINE-SRC-10 | DF-R13 | O RMF organiza atividades de mapear, medir e gerenciar riscos, apoiando avaliações com escopo e critérios explícitos. |
-| XW-SRC11-DF-P15 | DISCIPLINE-SRC-11 | DF-P15 | O perfil GAI identifica riscos e ações sugeridas que envolvem pessoas, usos e contextos ao longo do ciclo de vida. |
-| XW-SRC11-DF-R13 | DISCIPLINE-SRC-11 | DF-R13 | O perfil NIST GAI oferece categorias de risco e ações sugeridas que podem alimentar avaliações documentadas. |
-| XW-SRC12-DF-P07 | DISCIPLINE-SRC-12 | DF-P07 | O SSDF recomenda integrar práticas seguras ao ciclo de desenvolvimento e reduzir vulnerabilidades por mudanças repetíveis. |
-| XW-SRC12-DF-P11 | DISCIPLINE-SRC-12 | DF-P11 | O SSDF inclui práticas de proteção de ambientes, ferramentas e artefatos de desenvolvimento. |
-| XW-SRC12-DF-R06 | DISCIPLINE-SRC-12 | DF-R06 | O SSDF orienta práticas de segurança e gestão de fornecedores no desenvolvimento, complementando contratos de integração. |
-| XW-SRC12-DF-R07 | DISCIPLINE-SRC-12 | DF-R07 | O SSDF trata proteção e integridade de componentes e artefatos, relevante para controles de mudança e recuperação. |
-| XW-SRC13-DF-F05 | DISCIPLINE-SRC-13 | DF-F05 | ISO/IEC 25010 fornece um modelo de características de qualidade que podem ser especificadas e avaliadas. |
-| XW-SRC13-DF-P05 | DISCIPLINE-SRC-13 | DF-P05 | O modelo de qualidade pode apoiar separação entre requisitos de qualidade, implementação, avaliação e resultados. |
-| XW-SRC13-DF-R13 | DISCIPLINE-SRC-13 | DF-R13 | ISO/IEC 25010 fornece características para estruturar escopo e critérios de avaliação de produto. |
-| XW-SRC14-DF-F04 | DISCIPLINE-SRC-14 | DF-F04 | Shannon formaliza informação, incerteza e capacidade de canal, apoiando a dimensão quantitativa da representação. |
-| XW-SRC15-DF-F03 | DISCIPLINE-SRC-15 | DF-F03 | A cibernética de Wiener descreve feedback e regulação em sistemas biológicos e mecânicos, oferecendo um modelo para estados e respostas. |
-| XW-SRC15-DF-P02 | DISCIPLINE-SRC-15 | DF-P02 | Feedback e regulação oferecem mecanismos para corrigir desvios e preservar invariantes de funcionamento. |
-| XW-SRC15-DF-P06 | DISCIPLINE-SRC-15 | DF-P06 | A cibernética destaca perturbação, ruído e resposta regulatória em sistemas com feedback. |
-| XW-SRC16-DF-P06 | DISCIPLINE-SRC-16 | DF-P06 | A lei da variedade requerida relaciona variedade do regulador, perturbação e variedade residual sob condições formais. |
-| XW-SRC19-DF-L14 | DISCIPLINE-SRC-19 | DF-L14 | Pearl formaliza diagramas causais e condições de identificabilidade, distinguindo inferência causal de associação estatística. |
-| XW-SRC19-DF-P09 | DISCIPLINE-SRC-19 | DF-P09 | Diagramas causais ajudam a separar dependências temporais e causais de ciclos genéricos em grafos relacionais. |
-| XW-SRC19-DF-R03 | DISCIPLINE-SRC-19 | DF-R03 | A abordagem de Pearl usa relações e condições explícitas para que inferências sejam válidas sob hipóteses declaradas. |
-| XW-SRC20-DF-F06 | DISCIPLINE-SRC-20 | DF-F06 | Simon descreve limites de informação e capacidade de cálculo na escolha, apoiando a consideração de recursos finitos. |
-| XW-SRC20-DF-P12 | DISCIPLINE-SRC-20 | DF-P12 | O modelo de Simon explicita simplificações e limites que condicionam o processo de escolha. |
-| XW-SRC22-DF-P12 | DISCIPLINE-SRC-22 | DF-P12 | Popper enfatiza hipóteses testáveis e risco empírico, apoiando a explicitação de condições e limites. |
-| XW-SRC22-DF-P14 | DISCIPLINE-SRC-22 | DF-P14 | A crítica por contraexemplos pode atualizar hipóteses sem apagar formulações históricas anteriores. |
-| XW-SRC22-DF-R10 | DISCIPLINE-SRC-22 | DF-R10 | A distinção entre corroboração e prova apoia estados de validação provisórios e reabríveis. |
-| XW-SRC23-DF-P11 | DISCIPLINE-SRC-23 | DF-P11 | O código ACM estabelece princípios profissionais sobre evitar dano, honestidade, justiça, privacidade e responsabilidade. |
-| XW-SRC23-DF-P15 | DISCIPLINE-SRC-23 | DF-P15 | O código ACM orienta a consideração do bem público e dos stakeholders afetados por sistemas computacionais. |
-| XW-SRC23-DF-R09 | DISCIPLINE-SRC-23 | DF-R09 | O código ACM fornece critérios normativos para responsabilidade e conduta de profissionais e operadores. |
-| XW-SRC24-DF-F04 | DISCIPLINE-SRC-24 | DF-F04 | A gramática formal de Chomsky trata representação estrutural da linguagem, oferecendo um caso de estudo para modelos formais de representação. |
-| XW-SRC24-DF-P01 | DISCIPLINE-SRC-24 | DF-P01 | A distinção entre estrutura gramatical e expressão observável ilustra a necessidade de separar representação e instância. |
-| XW-SRC26-DF-F06 | DISCIPLINE-SRC-26 | DF-F06 | A teoria dos jogos formaliza decisões estratégicas sob conjuntos de estratégias e estruturas de utilidade. |
-| XW-SRC26-DF-P12 | DISCIPLINE-SRC-26 | DF-P12 | Os resultados de teoria dos jogos dependem de hipóteses explícitas sobre preferências, informação e racionalidade. |
-| XW-SRC28-DF-F02 | DISCIPLINE-SRC-28 | DF-F02 | A teoria geral de sistemas fornece vocabulário para relações, organização e interdependência entre componentes. |
-| XW-SRC28-DF-P03 | DISCIPLINE-SRC-28 | DF-P03 | A comparação sistêmica pode revelar correspondências estruturais, desde que as relações sejam tipadas e não inferidas por nomes. |
+| ID | Fonte | Registro candidato | Relação/estado | Mecanismo que motiva a relação |
+|---|---|---|---|---|
+| XW-SRC02-DF-P04 | DISCIPLINE-SRC-02 | DF-P04 | SUPPORTS / VALIDATED_PARTIAL_SUPPORT | O PROV-DM define entidades, atividades, agentes e derivações para expressar proveniência; isso oferece um mecanismo concreto para linhagem de registros. |
+| XW-SRC02-DF-R03 | DISCIPLINE-SRC-02 | DF-R03 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | PROV-DM tipa relações de proveniência e suas direções, oferecendo uma base formal para exigir tipo, contexto e linhagem em arestas. |
+| XW-SRC03-DF-P04 | DISCIPLINE-SRC-03 | DF-P04 | SUPPORTS / VALIDATED_PARTIAL_SUPPORT | PROV-O formaliza classes e propriedades interoperáveis para representar proveniência e extensão por domínio. |
+| XW-SRC03-DF-R03 | DISCIPLINE-SRC-03 | DF-R03 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | PROV-O oferece propriedades tipadas e extensíveis para relações entre entidades, atividades e agentes. |
+| XW-SRC04-DF-L04 | DISCIPLINE-SRC-04 | DF-L04 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | A prova CAP formaliza limites de consistência e disponibilidade sob partições em um modelo assíncrono. |
+| XW-SRC04-DF-P06 | DISCIPLINE-SRC-04 | DF-P06 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | O resultado CAP mostra por que partições e falhas parciais precisam ser tratadas explicitamente no desenho distribuído. |
+| XW-SRC04-DF-R06 | DISCIPLINE-SRC-04 | DF-R06 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | O artigo evidencia a necessidade de declarar modelo de rede, consistência e comportamento durante partições em integrações distribuídas. |
+| XW-SRC05-DF-L02 | DISCIPLINE-SRC-05 | DF-L02 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | Turing fornece um modelo formal de computação e resultados sobre limites de decisão algorítmica. |
+| XW-SRC05-DF-P12 | DISCIPLINE-SRC-05 | DF-P12 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | O trabalho de Turing torna explícitos modelo de máquina, codificação e hipóteses ao estabelecer resultados de computabilidade. |
+| XW-SRC06-DF-L03 | DISCIPLINE-SRC-06 | DF-L03 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | Cook estabelece reduções polinomiais e um resultado fundamental de completude que fundamenta a classificação de complexidade. |
+| XW-SRC06-DF-P12 | DISCIPLINE-SRC-06 | DF-P12 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | O resultado de Cook depende de classes, reduções e modelos definidos, ilustrando a necessidade de declarar hipóteses formais. |
+| XW-SRC07-DF-L04 | DISCIPLINE-SRC-07 | DF-L04 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | FLP demonstra limites de terminação para consenso determinístico em um modelo assíncrono com processo defeituoso. |
+| XW-SRC07-DF-P06 | DISCIPLINE-SRC-07 | DF-P06 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | FLP mostra que projeto resiliente precisa explicitar falhas, liveness e garantias de progresso. |
+| XW-SRC07-DF-R06 | DISCIPLINE-SRC-07 | DF-R06 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | O resultado justifica declarar owner, timeouts, retries e comportamento de falha em integrações que dependem de consenso. |
+| XW-SRC10-DF-P11 | DISCIPLINE-SRC-10 | DF-P11 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | O NIST AI RMF inclui governança, responsabilidades e gestão de risco ao longo do ciclo de vida de IA. |
+| XW-SRC10-DF-P15 | DISCIPLINE-SRC-10 | DF-P15 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | O RMF orienta responsabilidades, accountability e consideração dos impactos sobre pessoas e sociedade. |
+| XW-SRC10-DF-R09 | DISCIPLINE-SRC-10 | DF-R09 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | O RMF fornece orientação de governança para responsabilidades e controles sobre sistemas de IA e seus usos. |
+| XW-SRC10-DF-R13 | DISCIPLINE-SRC-10 | DF-R13 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | O RMF organiza atividades de mapear, medir e gerenciar riscos, apoiando avaliações com escopo e critérios explícitos. |
+| XW-SRC11-DF-P15 | DISCIPLINE-SRC-11 | DF-P15 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | O perfil GAI identifica riscos e ações sugeridas que envolvem pessoas, usos e contextos ao longo do ciclo de vida. |
+| XW-SRC11-DF-R13 | DISCIPLINE-SRC-11 | DF-R13 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | O perfil NIST GAI oferece categorias de risco e ações sugeridas que podem alimentar avaliações documentadas. |
+| XW-SRC12-DF-P07 | DISCIPLINE-SRC-12 | DF-P07 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | O SSDF recomenda integrar práticas seguras ao ciclo de desenvolvimento e reduzir vulnerabilidades por mudanças repetíveis. |
+| XW-SRC12-DF-P11 | DISCIPLINE-SRC-12 | DF-P11 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | O SSDF inclui práticas de proteção de ambientes, ferramentas e artefatos de desenvolvimento. |
+| XW-SRC12-DF-R06 | DISCIPLINE-SRC-12 | DF-R06 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | O SSDF orienta práticas de segurança e gestão de fornecedores no desenvolvimento, complementando contratos de integração. |
+| XW-SRC12-DF-R07 | DISCIPLINE-SRC-12 | DF-R07 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | O SSDF trata proteção e integridade de componentes e artefatos, relevante para controles de mudança e recuperação. |
+| XW-SRC13-DF-F05 | DISCIPLINE-SRC-13 | DF-F05 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | ISO/IEC 25010 fornece um modelo de características de qualidade que podem ser especificadas e avaliadas. |
+| XW-SRC13-DF-P05 | DISCIPLINE-SRC-13 | DF-P05 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | O modelo de qualidade pode apoiar separação entre requisitos de qualidade, implementação, avaliação e resultados. |
+| XW-SRC13-DF-R13 | DISCIPLINE-SRC-13 | DF-R13 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | ISO/IEC 25010 fornece características para estruturar escopo e critérios de avaliação de produto. |
+| XW-SRC14-DF-F04 | DISCIPLINE-SRC-14 | DF-F04 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | Shannon formaliza informação, incerteza e capacidade de canal, apoiando a dimensão quantitativa da representação. |
+| XW-SRC15-DF-F03 | DISCIPLINE-SRC-15 | DF-F03 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | A cibernética de Wiener descreve feedback e regulação em sistemas biológicos e mecânicos, oferecendo um modelo para estados e respostas. |
+| XW-SRC15-DF-P02 | DISCIPLINE-SRC-15 | DF-P02 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | Feedback e regulação oferecem mecanismos para corrigir desvios e preservar invariantes de funcionamento. |
+| XW-SRC15-DF-P06 | DISCIPLINE-SRC-15 | DF-P06 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | A cibernética destaca perturbação, ruído e resposta regulatória em sistemas com feedback. |
+| XW-SRC16-DF-P06 | DISCIPLINE-SRC-16 | DF-P06 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | A lei da variedade requerida relaciona variedade do regulador, perturbação e variedade residual sob condições formais. |
+| XW-SRC19-DF-L14 | DISCIPLINE-SRC-19 | DF-L14 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | Pearl formaliza diagramas causais e condições de identificabilidade, distinguindo inferência causal de associação estatística. |
+| XW-SRC19-DF-P09 | DISCIPLINE-SRC-19 | DF-P09 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | Diagramas causais ajudam a separar dependências temporais e causais de ciclos genéricos em grafos relacionais. |
+| XW-SRC19-DF-R03 | DISCIPLINE-SRC-19 | DF-R03 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | A abordagem de Pearl usa relações e condições explícitas para que inferências sejam válidas sob hipóteses declaradas. |
+| XW-SRC20-DF-F06 | DISCIPLINE-SRC-20 | DF-F06 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | Simon descreve limites de informação e capacidade de cálculo na escolha, apoiando a consideração de recursos finitos. |
+| XW-SRC20-DF-P12 | DISCIPLINE-SRC-20 | DF-P12 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | O modelo de Simon explicita simplificações e limites que condicionam o processo de escolha. |
+| XW-SRC22-DF-P12 | DISCIPLINE-SRC-22 | DF-P12 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | Popper enfatiza hipóteses testáveis e risco empírico, apoiando a explicitação de condições e limites. |
+| XW-SRC22-DF-P14 | DISCIPLINE-SRC-22 | DF-P14 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | A crítica por contraexemplos pode atualizar hipóteses sem apagar formulações históricas anteriores. |
+| XW-SRC22-DF-R10 | DISCIPLINE-SRC-22 | DF-R10 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | A distinção entre corroboração e prova apoia estados de validação provisórios e reabríveis. |
+| XW-SRC23-DF-P11 | DISCIPLINE-SRC-23 | DF-P11 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | O código ACM estabelece princípios profissionais sobre evitar dano, honestidade, justiça, privacidade e responsabilidade. |
+| XW-SRC23-DF-P15 | DISCIPLINE-SRC-23 | DF-P15 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | O código ACM orienta a consideração do bem público e dos stakeholders afetados por sistemas computacionais. |
+| XW-SRC23-DF-R09 | DISCIPLINE-SRC-23 | DF-R09 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | O código ACM fornece critérios normativos para responsabilidade e conduta de profissionais e operadores. |
+| XW-SRC24-DF-F04 | DISCIPLINE-SRC-24 | DF-F04 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | A gramática formal de Chomsky trata representação estrutural da linguagem, oferecendo um caso de estudo para modelos formais de representação. |
+| XW-SRC24-DF-P01 | DISCIPLINE-SRC-24 | DF-P01 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | A distinção entre estrutura gramatical e expressão observável ilustra a necessidade de separar representação e instância. |
+| XW-SRC26-DF-F06 | DISCIPLINE-SRC-26 | DF-F06 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | A teoria dos jogos formaliza decisões estratégicas sob conjuntos de estratégias e estruturas de utilidade. |
+| XW-SRC26-DF-P12 | DISCIPLINE-SRC-26 | DF-P12 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | Os resultados de teoria dos jogos dependem de hipóteses explícitas sobre preferências, informação e racionalidade. |
+| XW-SRC28-DF-F02 | DISCIPLINE-SRC-28 | DF-F02 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | A teoria geral de sistemas fornece vocabulário para relações, organização e interdependência entre componentes. |
+| XW-SRC28-DF-P03 | DISCIPLINE-SRC-28 | DF-P03 | POTENTIAL_CROSSWALK_TO / CANDIDATE_UNVALIDATED | A comparação sistêmica pode revelar correspondências estruturais, desde que as relações sejam tipadas e não inferidas por nomes. |
 
-Os crosswalks não formam relações genealógicas F→P→L→R. São hipóteses de suporte/afinidade funcional entre uma fonte e um registro candidato. A revisão deve verificar a fonte integral, hipóteses, domínio, contraexemplos e limites antes de qualquer promoção.
+Os crosswalks não formam relações genealógicas F→P→L→R. São hipóteses de suporte funcional entre fonte e registro candidato. Os dois suportes W3C são parciais: DF-P04 permanece CANDIDATE, e os crosswalks para DF-R03 permanecem candidatos porque PROV não impõe todos os campos exigidos pela regra. Nenhuma relação DERIVES_FROM foi criada a partir dessas fontes.
 
 ## Revisão semântica 01 — proveniência W3C
 

@@ -1895,11 +1895,18 @@ def validate_dual_triad_cycle(cycle: Any, max_depth: int = 64) -> dict[str, Any]
                         "Provenance must include the origin of both perspectives.",
                     ))
             relation = cycle.get("relation")
-            if isinstance(relation, Mapping) and relation.get("fruit_ref") != exchange.get("fruit_ref"):
-                findings.append(_cycle_finding(
-                    "PERSPECTIVE_THIRD_ELEMENT_REF_MISMATCH", "perspective_exchange.fruit_ref",
-                    "The perspective relation and dual-cycle relation must reference the same third element.",
-                ))
+            if isinstance(relation, Mapping):
+                directions = relation.get("directions")
+                if not isinstance(directions, list) or set(value for value in directions if isinstance(value, str)) != set(DUAL_DIRECTIONS):
+                    findings.append(_cycle_finding(
+                        "PERSPECTIVE_RELATION_NOT_RECIPROCAL", "relation.directions",
+                        "A perspective-comparison relation must preserve both A_TO_B and B_TO_A directions.",
+                    ))
+                if relation.get("fruit_ref") != exchange.get("fruit_ref"):
+                    findings.append(_cycle_finding(
+                        "PERSPECTIVE_THIRD_ELEMENT_REF_MISMATCH", "perspective_exchange.fruit_ref",
+                        "The perspective relation and dual-cycle relation must reference the same third element.",
+                    ))
     elif "perspective_exchange" in cycle:
         findings.append(_cycle_finding(
             "PERSPECTIVE_DOMAIN_MISMATCH", "perspective_exchange",

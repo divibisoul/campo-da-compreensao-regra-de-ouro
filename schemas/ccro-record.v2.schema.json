@@ -1,0 +1,1500 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://divibisoul.github.io/campo-da-compreensao-regra-de-ouro/schemas/ccro-record.v2.schema.json",
+  "title": "CC–RO Ontological Record v2 — simultaneous 1–2–3–6 topology",
+  "description": "Additive, non-canonical internal CC–RO model. It formalizes six distinct identities in three inseparable pairs while preserving epistemic boundaries and separating Field, Law, situated Rule, Relation and Fruit.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "record_id",
+    "epistemic_scope",
+    "model_status",
+    "implementation_state",
+    "theological_scope",
+    "ontology_equation",
+    "nuclei",
+    "aspects",
+    "field_containment",
+    "law_rule_distinction",
+    "relations",
+    "fruit_contract",
+    "provenance",
+    "fundamento",
+    "principio",
+    "lei_regra",
+    "required_relations"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "2.0.0"
+    },
+    "record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "epistemic_scope": {
+      "const": "INTERNAL_CCRO_MODEL"
+    },
+    "model_status": {
+      "type": "string",
+      "enum": [
+        "DRAFT_BRANCH_ONLY",
+        "REVIEW_REQUIRED",
+        "ACCEPTED_INTERNAL_MODEL"
+      ]
+    },
+    "implementation_state": {
+      "type": "string",
+      "enum": [
+        "STRUCTURAL_ONLY_NOT_EXECUTED",
+        "SCHEMA_VALIDATED",
+        "TESTED",
+        "INTEGRATED",
+        "OPERATIVE_WITH_EVIDENCE"
+      ]
+    },
+    "theological_scope": {
+      "const": "USER_DEFINED_SYNTHESIS_NOT_UNIVERSAL_HINDU_CANON"
+    },
+    "ontology_equation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "notation",
+        "equivalence_kind",
+        "simultaneous",
+        "dimensions",
+        "arithmetic_identity"
+      ],
+      "properties": {
+        "notation": {
+          "const": "1 ≡ 2 ≡ 3 ≡ 6"
+        },
+        "equivalence_kind": {
+          "const": "SIMULTANEOUS_ONTOLOGICAL_DIMENSIONS"
+        },
+        "simultaneous": {
+          "const": true
+        },
+        "dimensions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "unity",
+            "duality",
+            "triune",
+            "sixfold"
+          ],
+          "properties": {
+            "unity": {
+              "const": "ONE_UNDIVIDED_REALITY"
+            },
+            "duality": {
+              "const": "THREE_INSEPARABLE_POLAR_PAIRS"
+            },
+            "triune": {
+              "const": "OPENING_COHERENCE_TRANSMUTATION"
+            },
+            "sixfold": {
+              "const": "SIX_DISTINCT_IDENTITIES_IN_THREE_PAIRS"
+            }
+          }
+        },
+        "arithmetic_identity": {
+          "const": false
+        },
+        "interpretive_note": {
+          "type": "string"
+        }
+      }
+    },
+    "nuclei": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "prefixItems": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "members",
+            "function",
+            "epistemic_status"
+          ],
+          "properties": {
+            "id": {
+              "const": "BRAHMA_SARASWATI"
+            },
+            "members": {
+              "const": [
+                "BRAHMA",
+                "SARASWATI"
+              ]
+            },
+            "function": {
+              "type": "string",
+              "minLength": 1
+            },
+            "epistemic_status": {
+              "type": "string",
+              "enum": [
+                "USER_MODEL_PREMISE",
+                "MODEL_INTERPRETATION",
+                "TRADITION_SOURCE_SUPPORTED",
+                "HYPOTHESIS",
+                "UNRESOLVED"
+              ]
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "members",
+            "function",
+            "epistemic_status"
+          ],
+          "properties": {
+            "id": {
+              "const": "VISHNU_LAKSHMI"
+            },
+            "members": {
+              "const": [
+                "VISHNU",
+                "LAKSHMI"
+              ]
+            },
+            "function": {
+              "type": "string",
+              "minLength": 1
+            },
+            "epistemic_status": {
+              "type": "string",
+              "enum": [
+                "USER_MODEL_PREMISE",
+                "MODEL_INTERPRETATION",
+                "TRADITION_SOURCE_SUPPORTED",
+                "HYPOTHESIS",
+                "UNRESOLVED"
+              ]
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "members",
+            "function",
+            "epistemic_status"
+          ],
+          "properties": {
+            "id": {
+              "const": "SHIVA_SHAKTI"
+            },
+            "members": {
+              "const": [
+                "SHIVA",
+                "SHAKTI"
+              ]
+            },
+            "function": {
+              "type": "string",
+              "minLength": 1
+            },
+            "epistemic_status": {
+              "type": "string",
+              "enum": [
+                "USER_MODEL_PREMISE",
+                "MODEL_INTERPRETATION",
+                "TRADITION_SOURCE_SUPPORTED",
+                "HYPOTHESIS",
+                "UNRESOLVED"
+              ]
+            }
+          }
+        }
+      ],
+      "items": false
+    },
+    "aspects": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "brahma",
+        "sarasvati",
+        "vishnu",
+        "lakshmi",
+        "shiva",
+        "shakti"
+      ],
+      "properties": {
+        "brahma": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "identity",
+            "pair_id",
+            "essence",
+            "self_relation",
+            "light",
+            "shadow",
+            "operational_signature",
+            "audit_question",
+            "epistemic_status"
+          ],
+          "properties": {
+            "identity": {
+              "const": "BRAHMA"
+            },
+            "pair_id": {
+              "const": "BRAHMA_SARASWATI"
+            },
+            "essence": {
+              "type": "string",
+              "minLength": 1
+            },
+            "self_relation": {
+              "type": "string",
+              "minLength": 1
+            },
+            "light": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "description",
+                "signals"
+              ],
+              "properties": {
+                "description": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "signals": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "shadow": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "description",
+                "signals",
+                "handling"
+              ],
+              "properties": {
+                "description": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "signals": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "handling": {
+                  "type": "string",
+                  "const": "DIAGNOSTICALLY_ACKNOWLEDGE_AND_INTEGRATE_NOT_ENACT_AS_GOAL"
+                }
+              }
+            },
+            "operational_signature": {
+              "type": "string",
+              "minLength": 1
+            },
+            "audit_question": {
+              "type": "string",
+              "minLength": 1
+            },
+            "epistemic_status": {
+              "type": "string",
+              "enum": [
+                "USER_MODEL_PREMISE",
+                "MODEL_INTERPRETATION",
+                "TRADITION_SOURCE_SUPPORTED",
+                "HYPOTHESIS",
+                "UNRESOLVED"
+              ]
+            }
+          }
+        },
+        "sarasvati": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "identity",
+            "pair_id",
+            "essence",
+            "self_relation",
+            "light",
+            "shadow",
+            "operational_signature",
+            "audit_question",
+            "epistemic_status"
+          ],
+          "properties": {
+            "identity": {
+              "const": "SARASWATI"
+            },
+            "pair_id": {
+              "const": "BRAHMA_SARASWATI"
+            },
+            "essence": {
+              "type": "string",
+              "minLength": 1
+            },
+            "self_relation": {
+              "type": "string",
+              "minLength": 1
+            },
+            "light": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "description",
+                "signals"
+              ],
+              "properties": {
+                "description": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "signals": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "shadow": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "description",
+                "signals",
+                "handling"
+              ],
+              "properties": {
+                "description": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "signals": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "handling": {
+                  "type": "string",
+                  "const": "DIAGNOSTICALLY_ACKNOWLEDGE_AND_INTEGRATE_NOT_ENACT_AS_GOAL"
+                }
+              }
+            },
+            "operational_signature": {
+              "type": "string",
+              "minLength": 1
+            },
+            "audit_question": {
+              "type": "string",
+              "minLength": 1
+            },
+            "epistemic_status": {
+              "type": "string",
+              "enum": [
+                "USER_MODEL_PREMISE",
+                "MODEL_INTERPRETATION",
+                "TRADITION_SOURCE_SUPPORTED",
+                "HYPOTHESIS",
+                "UNRESOLVED"
+              ]
+            }
+          }
+        },
+        "vishnu": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "identity",
+            "pair_id",
+            "essence",
+            "self_relation",
+            "light",
+            "shadow",
+            "operational_signature",
+            "audit_question",
+            "epistemic_status"
+          ],
+          "properties": {
+            "identity": {
+              "const": "VISHNU"
+            },
+            "pair_id": {
+              "const": "VISHNU_LAKSHMI"
+            },
+            "essence": {
+              "type": "string",
+              "minLength": 1
+            },
+            "self_relation": {
+              "type": "string",
+              "minLength": 1
+            },
+            "light": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "description",
+                "signals"
+              ],
+              "properties": {
+                "description": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "signals": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "shadow": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "description",
+                "signals",
+                "handling"
+              ],
+              "properties": {
+                "description": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "signals": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "handling": {
+                  "type": "string",
+                  "const": "DIAGNOSTICALLY_ACKNOWLEDGE_AND_INTEGRATE_NOT_ENACT_AS_GOAL"
+                }
+              }
+            },
+            "operational_signature": {
+              "type": "string",
+              "minLength": 1
+            },
+            "audit_question": {
+              "type": "string",
+              "minLength": 1
+            },
+            "epistemic_status": {
+              "type": "string",
+              "enum": [
+                "USER_MODEL_PREMISE",
+                "MODEL_INTERPRETATION",
+                "TRADITION_SOURCE_SUPPORTED",
+                "HYPOTHESIS",
+                "UNRESOLVED"
+              ]
+            }
+          }
+        },
+        "lakshmi": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "identity",
+            "pair_id",
+            "essence",
+            "self_relation",
+            "light",
+            "shadow",
+            "operational_signature",
+            "audit_question",
+            "epistemic_status"
+          ],
+          "properties": {
+            "identity": {
+              "const": "LAKSHMI"
+            },
+            "pair_id": {
+              "const": "VISHNU_LAKSHMI"
+            },
+            "essence": {
+              "type": "string",
+              "minLength": 1
+            },
+            "self_relation": {
+              "type": "string",
+              "minLength": 1
+            },
+            "light": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "description",
+                "signals"
+              ],
+              "properties": {
+                "description": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "signals": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "shadow": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "description",
+                "signals",
+                "handling"
+              ],
+              "properties": {
+                "description": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "signals": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "handling": {
+                  "type": "string",
+                  "const": "DIAGNOSTICALLY_ACKNOWLEDGE_AND_INTEGRATE_NOT_ENACT_AS_GOAL"
+                }
+              }
+            },
+            "operational_signature": {
+              "type": "string",
+              "minLength": 1
+            },
+            "audit_question": {
+              "type": "string",
+              "minLength": 1
+            },
+            "epistemic_status": {
+              "type": "string",
+              "enum": [
+                "USER_MODEL_PREMISE",
+                "MODEL_INTERPRETATION",
+                "TRADITION_SOURCE_SUPPORTED",
+                "HYPOTHESIS",
+                "UNRESOLVED"
+              ]
+            }
+          }
+        },
+        "shiva": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "identity",
+            "pair_id",
+            "essence",
+            "self_relation",
+            "light",
+            "shadow",
+            "operational_signature",
+            "audit_question",
+            "epistemic_status"
+          ],
+          "properties": {
+            "identity": {
+              "const": "SHIVA"
+            },
+            "pair_id": {
+              "const": "SHIVA_SHAKTI"
+            },
+            "essence": {
+              "type": "string",
+              "minLength": 1
+            },
+            "self_relation": {
+              "type": "string",
+              "minLength": 1
+            },
+            "light": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "description",
+                "signals"
+              ],
+              "properties": {
+                "description": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "signals": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "shadow": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "description",
+                "signals",
+                "handling"
+              ],
+              "properties": {
+                "description": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "signals": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "handling": {
+                  "type": "string",
+                  "const": "DIAGNOSTICALLY_ACKNOWLEDGE_AND_INTEGRATE_NOT_ENACT_AS_GOAL"
+                }
+              }
+            },
+            "operational_signature": {
+              "type": "string",
+              "minLength": 1
+            },
+            "audit_question": {
+              "type": "string",
+              "minLength": 1
+            },
+            "epistemic_status": {
+              "type": "string",
+              "enum": [
+                "USER_MODEL_PREMISE",
+                "MODEL_INTERPRETATION",
+                "TRADITION_SOURCE_SUPPORTED",
+                "HYPOTHESIS",
+                "UNRESOLVED"
+              ]
+            }
+          }
+        },
+        "shakti": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "identity",
+            "pair_id",
+            "essence",
+            "self_relation",
+            "light",
+            "shadow",
+            "operational_signature",
+            "audit_question",
+            "epistemic_status"
+          ],
+          "properties": {
+            "identity": {
+              "const": "SHAKTI"
+            },
+            "pair_id": {
+              "const": "SHIVA_SHAKTI"
+            },
+            "essence": {
+              "type": "string",
+              "minLength": 1
+            },
+            "self_relation": {
+              "type": "string",
+              "minLength": 1
+            },
+            "light": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "description",
+                "signals"
+              ],
+              "properties": {
+                "description": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "signals": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "shadow": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "description",
+                "signals",
+                "handling"
+              ],
+              "properties": {
+                "description": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "signals": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "handling": {
+                  "type": "string",
+                  "const": "DIAGNOSTICALLY_ACKNOWLEDGE_AND_INTEGRATE_NOT_ENACT_AS_GOAL"
+                }
+              }
+            },
+            "operational_signature": {
+              "type": "string",
+              "minLength": 1
+            },
+            "audit_question": {
+              "type": "string",
+              "minLength": 1
+            },
+            "epistemic_status": {
+              "type": "string",
+              "enum": [
+                "USER_MODEL_PREMISE",
+                "MODEL_INTERPRETATION",
+                "TRADITION_SOURCE_SUPPORTED",
+                "HYPOTHESIS",
+                "UNRESOLVED"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "field_containment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "origin_model",
+        "field_kind",
+        "field_definition",
+        "containment_rule",
+        "field_is_external_container",
+        "cc_ro_position"
+      ],
+      "properties": {
+        "origin_model": {
+          "const": "RELATIONAL_EXTENSION_OF_THE_SIX_ASPECTS"
+        },
+        "field_kind": {
+          "const": "EMERGENT_RELATIONAL_EXTENT"
+        },
+        "field_definition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "containment_rule": {
+          "const": "FIELD_AND_ITS_LAWS_ARE_MODELED_WITHIN_THE_RELATIONAL_EXTENT_OF_THE_SIX_ASPECTS"
+        },
+        "field_is_external_container": {
+          "const": false
+        },
+        "cc_ro_position": {
+          "const": "OPERATIONAL_GOVERNANCE_AND_SELF_AUDIT_NOT_A_FOURTH_DIVINE_NUCLEUS"
+        }
+      }
+    },
+    "law_rule_distinction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "law",
+        "situated_rule",
+        "crystallization",
+        "context_required",
+        "law_categories"
+      ],
+      "properties": {
+        "law": {
+          "type": "string",
+          "minLength": 1
+        },
+        "situated_rule": {
+          "type": "string",
+          "minLength": 1
+        },
+        "crystallization": {
+          "const": "SITUATED_EXPRESSION_OF_LAW_AND_RELATIONS_UNDER_EXPLICIT_CONTEXT"
+        },
+        "context_required": {
+          "const": true
+        },
+        "law_categories": {
+          "type": "array",
+          "minItems": 5,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": [
+              "RELATIONAL_REGULARITY",
+              "NATURAL_PHYSICAL",
+              "LOGICAL_MATHEMATICAL",
+              "SYSTEMIC",
+              "JURIDICAL_NORMATIVE"
+            ]
+          }
+        }
+      }
+    },
+    "relations": {
+      "type": "array",
+      "minItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "scope",
+          "participants",
+          "conditions",
+          "fruit_ref",
+          "fruit_status",
+          "fruit_classification",
+          "epistemic_status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope": {
+            "type": "string",
+            "enum": [
+              "PAIR_INTERNAL",
+              "CROSS_NUCLEUS",
+              "CENTER_FIELD",
+              "FAITH_RELATION",
+              "OTHER_RELATIONAL_SCOPE"
+            ]
+          },
+          "participants": {
+            "type": "array",
+            "minItems": 2,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "conditions": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          },
+          "fruit_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fruit_status": {
+            "type": "string",
+            "enum": [
+              "NOT_OBSERVED",
+              "PENDING",
+              "OBSERVED",
+              "BLOCKED"
+            ]
+          },
+          "fruit_classification": {
+            "type": "string",
+            "enum": [
+              "INDETERMINATE",
+              "POSITIVE",
+              "NEGATIVE",
+              "MIXED",
+              "NOT_ASSESSED"
+            ]
+          },
+          "epistemic_status": {
+            "type": "string",
+            "enum": [
+              "USER_MODEL_PREMISE",
+              "MODEL_INTERPRETATION",
+              "TRADITION_SOURCE_SUPPORTED",
+              "HYPOTHESIS",
+              "UNRESOLVED"
+            ]
+          }
+        }
+      },
+      "allOf": [
+        {
+          "contains": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "const": "REL-BS-001"
+              }
+            },
+            "required": [
+              "id"
+            ]
+          },
+          "minContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "const": "REL-VL-001"
+              }
+            },
+            "required": [
+              "id"
+            ]
+          },
+          "minContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "const": "REL-SS-001"
+              }
+            },
+            "required": [
+              "id"
+            ]
+          },
+          "minContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "const": "REL-BS-VL-001"
+              }
+            },
+            "required": [
+              "id"
+            ]
+          },
+          "minContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "const": "REL-VL-SS-001"
+              }
+            },
+            "required": [
+              "id"
+            ]
+          },
+          "minContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "const": "REL-SS-BS-001"
+              }
+            },
+            "required": [
+              "id"
+            ]
+          },
+          "minContains": 1
+        }
+      ]
+    },
+    "fruit_contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "separate_from_relation",
+        "separate_from_rule",
+        "policy",
+        "pending_reference_policy"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "PROPOSED_NOT_CANONICAL",
+            "RECONCILIATION_REQUIRED",
+            "ACCEPTED_INTERNAL_CONTRACT"
+          ]
+        },
+        "separate_from_relation": {
+          "const": true
+        },
+        "separate_from_rule": {
+          "const": true
+        },
+        "policy": {
+          "const": "REUSE_EXISTING_FUSION_AND_HORIZON_UPDATE_CONTRACTS_NO_PARALLEL_FRUIT_LEDGER"
+        },
+        "pending_reference_policy": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "origin",
+        "source_refs",
+        "interpretive_boundary",
+        "created_from"
+      ],
+      "properties": {
+        "origin": {
+          "const": "USER_SUPPLIED_ONTOLOGICAL_SYNTHESIS"
+        },
+        "source_refs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "uri",
+              "role",
+              "verification_state"
+            ],
+            "properties": {
+              "uri": {
+                "type": "string",
+                "format": "uri"
+              },
+              "role": {
+                "type": "string",
+                "minLength": 1
+              },
+              "verification_state": {
+                "type": "string",
+                "enum": [
+                  "USER_SUPPLIED_NOT_INDEPENDENTLY_VERIFIED",
+                  "REVIEWED",
+                  "SOURCE_SUPPORTED",
+                  "UNAVAILABLE"
+                ]
+              }
+            }
+          }
+        },
+        "interpretive_boundary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "created_from": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "fundamento": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "brahma",
+        "sarasvati"
+      ],
+      "properties": {
+        "brahma": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "abertura_possibilidade"
+          ],
+          "properties": {
+            "abertura_possibilidade": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "aspect_ref",
+                "definition",
+                "light_ref",
+                "shadow_ref",
+                "audit_question",
+                "epistemic_status"
+              ],
+              "properties": {
+                "aspect_ref": {
+                  "const": "BRAHMA"
+                },
+                "definition": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "light_ref": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "shadow_ref": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "audit_question": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "epistemic_status": {
+                  "type": "string",
+                  "enum": [
+                    "USER_MODEL_PREMISE",
+                    "MODEL_INTERPRETATION",
+                    "TRADITION_SOURCE_SUPPORTED",
+                    "HYPOTHESIS",
+                    "UNRESOLVED"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "sarasvati": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "inteligibilidade_vac"
+          ],
+          "properties": {
+            "inteligibilidade_vac": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "aspect_ref",
+                "definition",
+                "light_ref",
+                "shadow_ref",
+                "audit_question",
+                "epistemic_status"
+              ],
+              "properties": {
+                "aspect_ref": {
+                  "const": "SARASVATI"
+                },
+                "definition": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "light_ref": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "shadow_ref": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "audit_question": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "epistemic_status": {
+                  "type": "string",
+                  "enum": [
+                    "USER_MODEL_PREMISE",
+                    "MODEL_INTERPRETATION",
+                    "TRADITION_SOURCE_SUPPORTED",
+                    "HYPOTHESIS",
+                    "UNRESOLVED"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "principio": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "vishnu",
+        "lakshmi"
+      ],
+      "properties": {
+        "vishnu": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "coerencia_antaryamin"
+          ],
+          "properties": {
+            "coerencia_antaryamin": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "aspect_ref",
+                "definition",
+                "light_ref",
+                "shadow_ref",
+                "audit_question",
+                "epistemic_status"
+              ],
+              "properties": {
+                "aspect_ref": {
+                  "const": "VISHNU"
+                },
+                "definition": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "light_ref": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "shadow_ref": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "audit_question": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "epistemic_status": {
+                  "type": "string",
+                  "enum": [
+                    "USER_MODEL_PREMISE",
+                    "MODEL_INTERPRETATION",
+                    "TRADITION_SOURCE_SUPPORTED",
+                    "HYPOTHESIS",
+                    "UNRESOLVED"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "lakshmi": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "nutricao_proporcional"
+          ],
+          "properties": {
+            "nutricao_proporcional": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "aspect_ref",
+                "definition",
+                "light_ref",
+                "shadow_ref",
+                "audit_question",
+                "epistemic_status"
+              ],
+              "properties": {
+                "aspect_ref": {
+                  "const": "LAKSHMI"
+                },
+                "definition": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "light_ref": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "shadow_ref": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "audit_question": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "epistemic_status": {
+                  "type": "string",
+                  "enum": [
+                    "USER_MODEL_PREMISE",
+                    "MODEL_INTERPRETATION",
+                    "TRADITION_SOURCE_SUPPORTED",
+                    "HYPOTHESIS",
+                    "UNRESOLVED"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "lei_regra": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "shiva",
+        "shakti"
+      ],
+      "properties": {
+        "shiva": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "limite_prakasha"
+          ],
+          "properties": {
+            "limite_prakasha": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "aspect_ref",
+                "definition",
+                "light_ref",
+                "shadow_ref",
+                "audit_question",
+                "epistemic_status"
+              ],
+              "properties": {
+                "aspect_ref": {
+                  "const": "SHIVA"
+                },
+                "definition": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "light_ref": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "shadow_ref": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "audit_question": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "epistemic_status": {
+                  "type": "string",
+                  "enum": [
+                    "USER_MODEL_PREMISE",
+                    "MODEL_INTERPRETATION",
+                    "TRADITION_SOURCE_SUPPORTED",
+                    "HYPOTHESIS",
+                    "UNRESOLVED"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "shakti": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "execucao_spanda"
+          ],
+          "properties": {
+            "execucao_spanda": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "aspect_ref",
+                "definition",
+                "light_ref",
+                "shadow_ref",
+                "audit_question",
+                "epistemic_status"
+              ],
+              "properties": {
+                "aspect_ref": {
+                  "const": "SHAKTI"
+                },
+                "definition": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "light_ref": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "shadow_ref": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "audit_question": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "epistemic_status": {
+                  "type": "string",
+                  "enum": [
+                    "USER_MODEL_PREMISE",
+                    "MODEL_INTERPRETATION",
+                    "TRADITION_SOURCE_SUPPORTED",
+                    "HYPOTHESIS",
+                    "UNRESOLVED"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "required_relations": {
+      "const": [
+        "REL-BS-001",
+        "REL-VL-001",
+        "REL-SS-001",
+        "REL-BS-VL-001",
+        "REL-VL-SS-001",
+        "REL-SS-BS-001"
+      ]
+    }
+  }
+}

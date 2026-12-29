@@ -1,0 +1,1906 @@
+{
+  "schema_version": "1.3.0",
+  "record_id": "CCRO-RELATIONAL-CORE-001",
+  "epistemic_scope": "INTERNAL_CCRO_MODEL",
+  "model_status": "DRAFT_BRANCH_ONLY",
+  "implementation_state": "STRUCTURAL_ONLY_NOT_EXECUTED",
+  "theological_scope": "USER_DEFINED_SYNTHESIS_NOT_UNIVERSAL_HINDU_CANON",
+  "simultaneous": true,
+  "source_refs": [
+    {
+      "path": "data/manifestations.v1.json",
+      "git_blob_sha1": "c42ff182a95fb273ee20a4816210055be801c2f2",
+      "role": "manifestation identities and tradition crosswalk"
+    },
+    {
+      "path": "data/shiva-shakti-trimurti-tridevi.v1.json",
+      "git_blob_sha1": "b28edab1466e36507d98b0e01a52ccbd6d1e8b54",
+      "role": "six-identity and dual-nucleus identity crosswalk"
+    },
+    {
+      "path": "docs/CCRO-RELACAO-POLARIDADE-RESSONANCIA-SINGULARIDADE-FRUTOS-2026-12-26.md",
+      "git_blob_sha1": "a193b98440f1bc497bc73f9ed8d82dc55e95faa8",
+      "role": "internal relational interpretation and current synthesis"
+    },
+    {
+      "path": "src/ccro_cycle/engine_v2.py",
+      "git_blob_sha1": "3ae22c19499a1dd731b46175156dca635e47b0e6",
+      "role": "Existing global cycle owner and CLI; self-audit source."
+    },
+    {
+      "path": "src/ccro_cycle/horizon.py",
+      "git_blob_sha1": "572074baa36cae02223372a74eebd97f217849a8",
+      "role": "Shared relational preflight and semantic result validator; self-audit source."
+    },
+    {
+      "path": "src/ccro_cycle/relational_core.py",
+      "git_blob_sha1": "f946ffc214029f85d27a6208a105ff4b5b14524f",
+      "role": "Dual-triune model and rule contract validator; self-audit source."
+    },
+    {
+      "path": "src/ccro_cycle/manifestation.py",
+      "git_blob_sha1": "7969ab88029ef23c38d6c6c01f22cb0b1e931cf1",
+      "role": "Evidence-bound manifestation and hash-chain validator; self-audit source."
+    },
+    {
+      "path": "tests/test_engine_v2.py",
+      "git_blob_sha1": "7b5f73e20eed5b20023378489cb39f842c6b8aec",
+      "role": "Engine preflight and no-side-effect tests."
+    },
+    {
+      "path": "tests/test_relational_core.py",
+      "git_blob_sha1": "1058cb0117837ec65035f83557208d01e28c1860",
+      "role": "Dual-triune and faith relation validator tests."
+    },
+    {
+      "path": "tests/test_horizon.py",
+      "git_blob_sha1": "2ba6ecca0669c10b364619322dabe80004f537d7",
+      "role": "Horizon completion and axis tests."
+    },
+    {
+      "path": "tests/test_horizon_semantic_cycles.py",
+      "git_blob_sha1": "6e9570efa96b1938c6c798344fd06f2a7b41b6c7",
+      "role": "Recursive self-application and semantic cycle tests."
+    },
+    {
+      "path": "tests/test_manifestation_capability.py",
+      "git_blob_sha1": "09c1bc20058f6282b8d79dca40968d02a502b558",
+      "role": "Manifestation evidence, artifact, test and runtime binding tests."
+    },
+    {
+      "path": "docs/MANIFESTATION-EVIDENCE-GATE.md",
+      "git_blob_sha1": "46d020f4673a51fec4e1d8013f5e1a0fb080d0e5",
+      "role": "Manifestation state and evidence boundary specification."
+    },
+    {
+      "path": "tests/test_global_horizon_inventory.py",
+      "git_blob_sha1": "3483440d21a39d09b9fee4ea93aaede66c9542c1",
+      "role": "Self-audit test suite."
+    },
+    {
+      "path": "data/ccro-rule-family-inventory.v1.json",
+      "git_blob_sha1": "e9e1e0fda6131f84ce9c20f33fecc245d5b9d415",
+      "role": "Global horizon inventory source."
+    },
+    {
+      "path": "docs/CCRO-DOMAIN-REGISTRY-v1.0.md",
+      "git_blob_sha1": "0da2ab05399663499fa3299ad42cb1f9cf32093a",
+      "role": "Domain registry and recursive self-audit specification."
+    },
+    {
+      "path": "docs/CCRO-RECURSIVE-MECHANISM-AUDIT-2026-12-27.md",
+      "git_blob_sha1": "3cc11b9e9befda585cb24ae949efde98c812c2ff",
+      "role": "specification of proposed recursive mechanism rule and epistemic state transitions"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-12-27-mechanism-recursivity.md",
+      "git_blob_sha1": "dbc4ec475cbf08bb5f99780ec4ef3bc6e548b927",
+      "role": "implementation plan and acceptance criteria"
+    },
+    {
+      "path": "tests/test_generative_genealogy.py",
+      "git_blob_sha1": "6672452bb79a396b9f7fef7e65ecaa5ab6aea889",
+      "role": "Tests for generative genealogy, recursive mechanism audits and epistemic transitions."
+    },
+    {
+      "path": "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+      "git_blob_sha1": "95cc6b9e56821bfded2a5d7d69ca74b57e547014",
+      "role": "19-organ semantic audit, operational questions, candidate relational affinities and evidence boundaries"
+    },
+    {
+      "path": "docs/CCRO-FOUNDATION-GENEALOGY-2026-12-27.md",
+      "git_blob_sha1": "07c223f9ff722ea187e10e8834c700348b1bdeec",
+      "role": "recursive foundation genealogy and explicit blockers"
+    },
+    {
+      "path": "schemas/ccro-foundation-genealogy.v1.schema.json",
+      "git_blob_sha1": "63a1069543fae7ab5d753defa08a0b4dd9f7d46b",
+      "role": "recursive foundation genealogy JSON Schema"
+    },
+    {
+      "path": "src/ccro_cycle/__init__.py",
+      "git_blob_sha1": "0672bb8c3efa3bd2728f7d3a5879426437b47041",
+      "role": "public package resource loader"
+    },
+    {
+      "path": "tests/test_packaged_model.py",
+      "git_blob_sha1": "c9037a239ec22549ab6feb65eab9a8aead8800e2",
+      "role": "packaged model parity and validation tests"
+    }
+  ],
+  "nuclei": [
+    {
+      "id": "BRAHMA_SARASWATI",
+      "members": [
+        "BRAHMA",
+        "SARASWATI"
+      ],
+      "primary_domain_layer": "FOUNDATION",
+      "function": "Fundamento: possibility and intelligibility of relation and manifestation in this internal CC–RO model.",
+      "operational_mechanisms": [
+        "preserve the identity and provenance of each participant",
+        "declare the conditions under which a relation can be represented",
+        "distinguish source-supported identity from internal interpretation"
+      ],
+      "outputs": [
+        "typed foundation reference",
+        "explicit relation-possibility conditions",
+        "provenance-preserving identity crosswalk"
+      ],
+      "epistemic_status": "USER_MODEL_PREMISE"
+    },
+    {
+      "id": "VISHNU_LAKSHMI",
+      "members": [
+        "VISHNU",
+        "LAKSHMI"
+      ],
+      "primary_domain_layer": "PRINCIPLE",
+      "function": "Princípio: conditions by which a relation is established, sustained, deepened and kept coherent.",
+      "operational_mechanisms": [
+        "preserve continuity and prior valid state",
+        "check integrity, version and dependency continuity",
+        "feed observed effects back without erasing earlier layers"
+      ],
+      "outputs": [
+        "typed principle reference",
+        "continuity and coherence conditions",
+        "preserved prior-state and feedback references"
+      ],
+      "epistemic_status": "USER_MODEL_PREMISE"
+    },
+    {
+      "id": "SHIVA_SHAKTI",
+      "members": [
+        "SHIVA",
+        "SHAKTI"
+      ],
+      "primary_domain_layer": "LAW_AND_SITUATED_RULE",
+      "function": "Lei e Regra: regularities and constraints expressed through situated rules, manifestation and transmutation.",
+      "operational_mechanisms": [
+        "evaluate declared conditions and constraints",
+        "apply authorized and bounded transitions",
+        "record reversibility, compensation and resulting state"
+      ],
+      "outputs": [
+        "typed law reference",
+        "contextual rule reference",
+        "versioned manifestation and transition record"
+      ],
+      "epistemic_status": "USER_MODEL_PREMISE"
+    }
+  ],
+  "relational_actors": [
+    {
+      "id": "CC",
+      "kind": "GOVERNANCE_CAPABILITY",
+      "meaning": "Campo da Compreensão: investigate, distinguish, contextualize and relate."
+    },
+    {
+      "id": "RO",
+      "kind": "GOVERNANCE_CAPABILITY",
+      "meaning": "Regra de Ouro: welcome, metabolize, correct, contain harm and reinvest learning."
+    }
+  ],
+  "center_fields": [
+    {
+      "id": "CC_RO_GOVERNANCE",
+      "purpose": "CC_RO_GOVERNANCE",
+      "participants": [
+        "CC",
+        "RO"
+      ],
+      "relation_ref": "REL-CCRO-001",
+      "simultaneous": true,
+      "recursive_modes": [
+        {
+          "id": "CCxCC",
+          "source": "CC",
+          "target": "CC",
+          "relation_ref": "REL-CCxCC-001",
+          "fruit_ref": "FRUIT-REF-CCxCC-001",
+          "fruit_status": "NOT_OBSERVED",
+          "fruit_classification": "INDETERMINATE",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "ROxRO",
+          "source": "RO",
+          "target": "RO",
+          "relation_ref": "REL-ROxRO-001",
+          "fruit_ref": "FRUIT-REF-ROxRO-001",
+          "fruit_status": "NOT_OBSERVED",
+          "fruit_classification": "INDETERMINATE",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "CCxRO",
+          "source": "CC",
+          "target": "RO",
+          "relation_ref": "REL-CCxRO-001",
+          "fruit_ref": "FRUIT-REF-CCxRO-001",
+          "fruit_status": "NOT_OBSERVED",
+          "fruit_classification": "INDETERMINATE",
+          "status": "NOT_RUN"
+        },
+        {
+          "id": "ROxCC",
+          "source": "RO",
+          "target": "CC",
+          "relation_ref": "REL-ROxCC-001",
+          "fruit_ref": "FRUIT-REF-ROxCC-001",
+          "fruit_status": "NOT_OBSERVED",
+          "fruit_classification": "INDETERMINATE",
+          "status": "NOT_RUN"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "REL-BS-001",
+      "scope": "PAIR_INTERNAL",
+      "participants": [
+        "BRAHMA",
+        "SARASWATI"
+      ],
+      "conditions": [
+        "identity, knowledge and expression are represented as a distinct but relational pair"
+      ],
+      "fruit_ref": "FRUIT-REF-BS-001",
+      "fruit_status": "NOT_OBSERVED",
+      "fruit_classification": "INDETERMINATE",
+      "epistemic_status": "USER_MODEL_PREMISE"
+    },
+    {
+      "id": "REL-VL-001",
+      "scope": "PAIR_INTERNAL",
+      "participants": [
+        "VISHNU",
+        "LAKSHMI"
+      ],
+      "conditions": [
+        "continuity, preservation and sustenance remain relationally connected"
+      ],
+      "fruit_ref": "FRUIT-REF-VL-001",
+      "fruit_status": "NOT_OBSERVED",
+      "fruit_classification": "INDETERMINATE",
+      "epistemic_status": "USER_MODEL_PREMISE"
+    },
+    {
+      "id": "REL-SS-001",
+      "scope": "PAIR_INTERNAL",
+      "participants": [
+        "SHIVA",
+        "SHAKTI"
+      ],
+      "conditions": [
+        "manifestation and transformative power remain distinct yet inseparable in this model"
+      ],
+      "fruit_ref": "FRUIT-REF-SS-001",
+      "fruit_status": "NOT_OBSERVED",
+      "fruit_classification": "INDETERMINATE",
+      "epistemic_status": "USER_MODEL_PREMISE"
+    },
+    {
+      "id": "REL-BS-VL-001",
+      "scope": "CROSS_NUCLEUS",
+      "participants": [
+        "BRAHMA",
+        "LAKSHMI"
+      ],
+      "conditions": [
+        "the possibility of relation is examined together with the conditions that sustain it"
+      ],
+      "fruit_ref": "FRUIT-REF-BS-VL-001",
+      "fruit_status": "NOT_OBSERVED",
+      "fruit_classification": "INDETERMINATE",
+      "epistemic_status": "MODEL_INTERPRETATION"
+    },
+    {
+      "id": "REL-VL-SS-001",
+      "scope": "CROSS_NUCLEUS",
+      "participants": [
+        "VISHNU",
+        "SHAKTI"
+      ],
+      "conditions": [
+        "continuity must allow transformation without becoming rigid preservation"
+      ],
+      "fruit_ref": "FRUIT-REF-VL-SS-001",
+      "fruit_status": "NOT_OBSERVED",
+      "fruit_classification": "INDETERMINATE",
+      "epistemic_status": "MODEL_INTERPRETATION"
+    },
+    {
+      "id": "REL-SS-BS-001",
+      "scope": "CROSS_NUCLEUS",
+      "participants": [
+        "SHIVA",
+        "SARASWATI"
+      ],
+      "conditions": [
+        "transmutation returns to the possibility of new intelligible manifestation"
+      ],
+      "fruit_ref": "FRUIT-REF-SS-BS-001",
+      "fruit_status": "NOT_OBSERVED",
+      "fruit_classification": "INDETERMINATE",
+      "epistemic_status": "MODEL_INTERPRETATION"
+    },
+    {
+      "id": "REL-CCRO-001",
+      "scope": "CENTER_FIELD",
+      "participants": [
+        "CC",
+        "RO"
+      ],
+      "center_ref": "CC_RO_GOVERNANCE",
+      "conditions": [
+        "CC and RO remain distinct capacities in a simultaneous reciprocal governance relation"
+      ],
+      "fruit_ref": "FRUIT-REF-CCRO-001",
+      "fruit_status": "NOT_OBSERVED",
+      "fruit_classification": "INDETERMINATE"
+    },
+    {
+      "id": "REL-CCxCC-001",
+      "scope": "SELF_REFLEXIVE",
+      "participants": [
+        "CC"
+      ],
+      "center_ref": "CC_RO_GOVERNANCE",
+      "mode_ref": "CCxCC",
+      "conditions": [
+        "CC audits its own definitions, sources, context selection, inferences and omissions"
+      ],
+      "fruit_ref": "FRUIT-REF-CCxCC-001",
+      "fruit_status": "NOT_OBSERVED",
+      "fruit_classification": "INDETERMINATE"
+    },
+    {
+      "id": "REL-ROxRO-001",
+      "scope": "SELF_REFLEXIVE",
+      "participants": [
+        "RO"
+      ],
+      "center_ref": "CC_RO_GOVERNANCE",
+      "mode_ref": "ROxRO",
+      "conditions": [
+        "RO audits its own reception, metabolization, correction, containment and reinvestment"
+      ],
+      "fruit_ref": "FRUIT-REF-ROxRO-001",
+      "fruit_status": "NOT_OBSERVED",
+      "fruit_classification": "INDETERMINATE"
+    },
+    {
+      "id": "REL-CCxRO-001",
+      "scope": "CENTER_FIELD",
+      "participants": [
+        "CC",
+        "RO"
+      ],
+      "center_ref": "CC_RO_GOVERNANCE",
+      "mode_ref": "CCxRO",
+      "conditions": [
+        "CC examines what RO receives, transforms and reinvests"
+      ],
+      "fruit_ref": "FRUIT-REF-CCxRO-001",
+      "fruit_status": "NOT_OBSERVED",
+      "fruit_classification": "INDETERMINATE"
+    },
+    {
+      "id": "REL-ROxCC-001",
+      "scope": "CENTER_FIELD",
+      "participants": [
+        "RO",
+        "CC"
+      ],
+      "center_ref": "CC_RO_GOVERNANCE",
+      "mode_ref": "ROxCC",
+      "conditions": [
+        "RO metabolizes findings from CC and returns learning for renewed comprehension"
+      ],
+      "fruit_ref": "FRUIT-REF-ROxCC-001",
+      "fruit_status": "NOT_OBSERVED",
+      "fruit_classification": "INDETERMINATE"
+    },
+    {
+      "id": "REL-FAITH-001",
+      "scope": "FAITH_RELATION",
+      "participants": [
+        "FAITH_BEARING_AGENT",
+        "OBJECT_OF_FAITH_OR_UNSEEN"
+      ],
+      "faith_ref": "FAITH-RO-001",
+      "conditions": [
+        "Faith can orient trust, action and investigation toward what is not yet understood or seen without becoming automatic empirical proof or blind obedience."
+      ],
+      "fruit_ref": "FRUIT-REF-FAITH-001",
+      "fruit_status": "NOT_OBSERVED",
+      "fruit_classification": "INDETERMINATE",
+      "epistemic_status": "USER_MODEL_PREMISE"
+    }
+  ],
+  "fruit_contract": {
+    "status": "PROPOSED_NOT_CANONICAL",
+    "reference": "PR-11",
+    "policy": "Reuse the existing fusion and horizon_update contracts if reconciled; do not create a separate fruit ledger.",
+    "pending_reference_policy": "FRUIT-REF identifiers are references only; NOT_OBSERVED and INDETERMINATE do not assert that a fruit has occurred."
+  },
+  "provenance": {
+    "primary_model_origin": "User-provided CC–RO synthesis and corrections.",
+    "supporting_artifacts": "source_refs",
+    "mapping_caveat": "The assignment of Fundamento, Princípio, Lei and Regra to the three dual nuclei is an internal model premise, not a universal claim about Hindu theology.",
+    "execution_claim": "No recursive mode or relational fruit is claimed as executed by this artifact."
+  },
+  "faith_relations": [
+    {
+      "faith_ref": "FAITH-RO-001",
+      "relation_ref": "REL-FAITH-001",
+      "subject_ref": "FAITH_BEARING_AGENT",
+      "object_ref": "OBJECT_OF_FAITH_OR_UNSEEN",
+      "orientation": "FAITH_AS_REGRA_DE_OURO",
+      "scope": "RELATION_WITH_UNSEEN_OR_NOT_YET_UNDERSTOOD",
+      "epistemic_boundary": "Faith can orient trust, action and investigation toward what is not yet understood or seen. Its fruits are examined without reducing faith to a hypothesis or treating it as automatic empirical proof, and without imposing it on others.",
+      "status": "DECLARED",
+      "epistemic_status": "USER_MODEL_PREMISE",
+      "fruit_refs": [
+        "FRUIT-REF-FAITH-001"
+      ]
+    }
+  ],
+  "domain_registry": {
+    "schema_version": "1.0.0",
+    "foundations": [
+      {
+        "id": "F-BS-001",
+        "name": "Possibilidade relacional",
+        "definition": "No modelo interno CC–RO, Brahmā–Sarasvatī expressa o fundamento da possibilidade e inteligibilidade da relação e da manifestação; esta correspondência é uma premissa metafísica do modelo, não uma afirmação científica sobre causalidade física.",
+        "scope": "INTERNAL_METAPHYSICAL_MODEL",
+        "nucleus_ref": "BRAHMA_SARASWATI",
+        "epistemic_status": "USER_MODEL_PREMISE"
+      },
+      {
+        "id": "F-IDENTITY-001",
+        "name": "Identidade preservada",
+        "definition": "Cada identidade e cada polo mantém sua distinção ao participar de relações; relacionar não significa apagar, fundir ou subordinar identidades.",
+        "scope": "CCRO_RELATIONAL_GOVERNANCE",
+        "epistemic_status": "MODEL_INTERPRETATION"
+      },
+      {
+        "id": "F-PROVENANCE-001",
+        "name": "Proveniência verificável",
+        "definition": "Toda afirmação operacional deve preservar fonte, escopo, versão, estado e evidência; declaração, intenção ou rótulo não podem ser promovidos automaticamente a execução.",
+        "scope": "SOFTWARE_GOVERNANCE",
+        "epistemic_status": "MODEL_INTERPRETATION"
+      }
+    ],
+    "principles": [
+      {
+        "id": "P-VL-001",
+        "name": "Sustentação coerente",
+        "definition": "No modelo interno CC–RO, Viṣṇu–Lakṣmī expressa as condições pelas quais uma relação se estabelece, se sustenta, se aprofunda e preserva coerência; não é uma etapa cronológica isolada.",
+        "scope": "INTERNAL_METAPHYSICAL_MODEL",
+        "nucleus_ref": "VISHNU_LAKSHMI",
+        "epistemic_status": "USER_MODEL_PREMISE"
+      },
+      {
+        "id": "P-RECIPROCAL-001",
+        "name": "Reciprocidade CC–RO",
+        "definition": "CC e RO auditam e retroalimentam um ao outro nos quatro modos CC×CC, RO×RO, CC×RO e RO×CC, preservando diferenças e relações.",
+        "scope": "CCRO_RELATIONAL_GOVERNANCE",
+        "epistemic_status": "MODEL_INTERPRETATION"
+      },
+      {
+        "id": "P-ACCUMULATIVE-001",
+        "name": "Escada cumulativa",
+        "definition": "Cada nova camada acrescenta compreensão sem apagar identidade, proveniência ou fundamentos anteriores; revisões atualizam interpretações sem falsificar o histórico.",
+        "scope": "CCRO_AND_SOFTWARE_GOVERNANCE",
+        "epistemic_status": "MODEL_INTERPRETATION"
+      },
+      {
+        "id": "P-FAITH-001",
+        "name": "Fé como relação",
+        "definition": "A fé é capacidade de confiar, orientar-se e relacionar-se com aquilo que ainda não se compreende ou não se vê; não é apenas hipótese subordinada ao conhecimento atual nem prova empírica automática.",
+        "scope": "INTERNAL_METAPHYSICAL_MODEL",
+        "epistemic_status": "USER_MODEL_PREMISE"
+      },
+      {
+        "id": "P-FRUIT-001",
+        "name": "Fruto como resultado e feedback",
+        "definition": "O fruto é resultado de uma relação e fonte de retroalimentação; não é idêntico à regra, à lei ou à própria relação.",
+        "scope": "CCRO_RELATIONAL_GOVERNANCE",
+        "epistemic_status": "MODEL_INTERPRETATION"
+      }
+    ],
+    "laws": [
+      {
+        "id": "LAW-RELATIONAL-001",
+        "name": "Regularidade relacional no modelo CC–RO",
+        "law_kind": "RELATIONAL_REGULARITY",
+        "definition": "No modelo interno CC–RO, regularidades das relações podem ser expressas como leis; regras situadas manifestam essas regularidades em contexto. Esta categoria não é apresentada como lei física universal.",
+        "scope": "INTERNAL_METAPHYSICAL_MODEL",
+        "nucleus_refs": [
+          "VISHNU_LAKSHMI",
+          "SHIVA_SHAKTI"
+        ],
+        "epistemic_status": "USER_MODEL_PREMISE"
+      },
+      {
+        "id": "LAW-NATURAL-001",
+        "name": "Regularidade natural/física",
+        "law_kind": "NATURAL_PHYSICAL",
+        "definition": "Categoria para regularidades observadas e modeladas em sistemas físicos; não designa uma lei física particular e reconhece que modelos científicos são revisáveis.",
+        "scope": "SCIENTIFIC_MODEL_CLASSIFICATION",
+        "nucleus_refs": [],
+        "epistemic_status": "SCIENTIFIC_GENERALIZATION"
+      },
+      {
+        "id": "LAW-LOGICAL-001",
+        "name": "Restrição lógico-matemática",
+        "law_kind": "LOGICAL_MATHEMATICAL",
+        "definition": "Categoria para condições de validade em sistemas formais; sua aplicação depende dos axiomas, definições e regras de inferência do sistema.",
+        "scope": "FORMAL_SYSTEM_CLASSIFICATION",
+        "nucleus_refs": [],
+        "epistemic_status": "FORMAL_SYSTEM"
+      },
+      {
+        "id": "LAW-SYSTEMIC-001",
+        "name": "Dependência sistêmica",
+        "law_kind": "SYSTEMIC",
+        "definition": "Categoria para restrições, invariantes e dependências de uma arquitetura ou sistema; cada afirmação precisa ser demonstrada nos contratos e comportamentos do sistema concreto.",
+        "scope": "SOFTWARE_SYSTEM_CLASSIFICATION",
+        "nucleus_refs": [],
+        "epistemic_status": "MODEL_INTERPRETATION"
+      },
+      {
+        "id": "LAW-JURIDICAL-001",
+        "name": "Lei em sentido jurídico-formal",
+        "law_kind": "JURIDICAL_NORMATIVE",
+        "definition": "É uma norma obrigatória, escrita e formal, criada por uma autoridade competente. Serve para garantir o cumprimento dos princípios na prática, prevendo punições para quem a descumprir.",
+        "scope": "JURIDICAL_DOMAIN",
+        "nucleus_refs": [],
+        "epistemic_status": "USER_SUPPLIED_DEFINITION"
+      }
+    ],
+    "situated_rules": [
+      {
+        "id": "RULE-CCRO-RECURSIVE-001",
+        "name": "Aplicação recursiva CC–RO",
+        "definition": "Aplicar CC×CC, RO×RO, CC×RO e RO×CC sem reduzir a relação a uma sequência rígida.",
+        "foundation_ref": "F-BS-001",
+        "principle_ref": "P-VL-001",
+        "law_refs": [
+          "LAW-RELATIONAL-001"
+        ],
+        "relation_depth": "RECURSIVE",
+        "mechanism_refs": [
+          "MECH-CCRO-RECURSIVE-001"
+        ],
+        "epistemic_status": "MODEL_INTERPRETATION",
+        "scope": "CCRO_OPERATIONAL_GOVERNANCE"
+      },
+      {
+        "id": "RULE-FAIL-CLOSED-001",
+        "name": "Bloqueio seguro",
+        "definition": "Contrato inválido, proveniência divergente ou precondição não satisfeita bloqueia a promoção e impede efeitos externos.",
+        "foundation_ref": "F-PROVENANCE-001",
+        "principle_ref": "P-RECIPROCAL-001",
+        "law_refs": [
+          "LAW-SYSTEMIC-001"
+        ],
+        "relation_depth": "LOCAL",
+        "mechanism_refs": [
+          "MECH-FAIL-CLOSED-001"
+        ],
+        "epistemic_status": "MODEL_INTERPRETATION",
+        "scope": "CCRO_OPERATIONAL_GOVERNANCE"
+      },
+      {
+        "id": "RULE-EVIDENCE-GATED-001",
+        "name": "Promoção condicionada por evidência",
+        "definition": "Uma capacidade só avança de estado quando artefato, observação, testes, logs e evidências correspondentes são verificados.",
+        "foundation_ref": "F-PROVENANCE-001",
+        "principle_ref": "P-FRUIT-001",
+        "law_refs": [
+          "LAW-SYSTEMIC-001"
+        ],
+        "relation_depth": "LOCAL",
+        "mechanism_refs": [
+          "MECH-EVIDENCE-001"
+        ],
+        "epistemic_status": "MODEL_INTERPRETATION",
+        "scope": "CCRO_OPERATIONAL_GOVERNANCE"
+      },
+      {
+        "id": "RULE-SARA-CONTINUITY-OWNER-001",
+        "name": "Propriedade de continuidade SARA",
+        "definition": "SARA é o owner designado da continuidade durável; nenhum núcleo cria ledger concorrente, e durabilidade só é declarada após write/read-back/recovery/restore comprovados.",
+        "foundation_ref": "F-PROVENANCE-001",
+        "principle_ref": "P-ACCUMULATIVE-001",
+        "law_refs": [
+          "LAW-SYSTEMIC-001"
+        ],
+        "relation_depth": "FEDERATED",
+        "mechanism_refs": [
+          "MECH-CONTINUITY-001"
+        ],
+        "epistemic_status": "MODEL_INTERPRETATION",
+        "scope": "CCRO_OPERATIONAL_GOVERNANCE"
+      },
+      {
+        "id": "RULE-FAITH-NONCOERCION-001",
+        "name": "Fé sem coerção epistêmica",
+        "definition": "Preservar a fé como relação própria, sem impor crença, reduzi-la a hipótese ou convertê-la automaticamente em prova empírica.",
+        "foundation_ref": "F-BS-001",
+        "principle_ref": "P-FAITH-001",
+        "law_refs": [
+          "LAW-RELATIONAL-001"
+        ],
+        "relation_depth": "MULTI_PARTY",
+        "mechanism_refs": [
+          "MECH-FAITH-001"
+        ],
+        "faith_relation_ref": "FAITH-RO-001",
+        "epistemic_status": "USER_MODEL_PREMISE",
+        "scope": "FAITH_RELATION_GOVERNANCE"
+      },
+      {
+        "id": "RULE-FRUIT-SEPARATION-001",
+        "name": "Separação do fruto",
+        "definition": "Manter identidade distinta para regra, relação e fruto; registrar estado de evidência e classificação do fruto separadamente.",
+        "foundation_ref": "F-IDENTITY-001",
+        "principle_ref": "P-FRUIT-001",
+        "law_refs": [
+          "LAW-RELATIONAL-001"
+        ],
+        "relation_depth": "LOCAL",
+        "mechanism_refs": [
+          "MECH-FRUIT-001"
+        ],
+        "epistemic_status": "MODEL_INTERPRETATION",
+        "scope": "CCRO_OPERATIONAL_GOVERNANCE"
+      },
+      {
+        "id": "RULE-NONDESTRUCTIVE-CHANGE-001",
+        "name": "Mudança não destrutiva",
+        "definition": "Mudanças devem ser aditivas e rastreáveis, preservar histórico e permitir compensação apenas quando a operação for reversível ou compensável.",
+        "foundation_ref": "F-PROVENANCE-001",
+        "principle_ref": "P-ACCUMULATIVE-001",
+        "law_refs": [
+          "LAW-SYSTEMIC-001"
+        ],
+        "relation_depth": "FEDERATED",
+        "mechanism_refs": [
+          "MECH-CHANGE-001"
+        ],
+        "epistemic_status": "MODEL_INTERPRETATION",
+        "scope": "CCRO_OPERATIONAL_GOVERNANCE"
+      }
+    ],
+    "mechanisms": [
+      {
+        "id": "MECH-CCRO-RECURSIVE-001",
+        "name": "Motor de reciprocidade CC–RO",
+        "inputs": [
+          "Modelo relacional validado",
+          "Referências das quatro modalidades recursivas"
+        ],
+        "preconditions": [
+          "As relações e direções estão resolvidas",
+          "As fontes do modelo passaram no preflight"
+        ],
+        "operation": "Avaliar cada modo recursivo preservando direção, identidade, evidência e fruto distinto.",
+        "outputs": [
+          "Registro de avaliação por modalidade",
+          "Findings e referências de proveniência"
+        ],
+        "failure_modes": [
+          "Relação ausente",
+          "Direção inválida",
+          "Evidência ausente"
+        ],
+        "timeout_policy": "Interromper e retornar estado indeterminado; não marcar conclusão.",
+        "rollback_policy": "Não executar efeitos externos durante avaliação; preservar o estado anterior.",
+        "owner": "CCRO",
+        "authorization": "Nenhuma capacidade externa é autorizada pelo motor; N06 permanece owner do gate.",
+        "tests": [
+          "test_valid_three_dual_nuclei_and_cross_relations",
+          "test_all_four_recursive_modes_are_present"
+        ],
+        "definition": "Executar a revisão recursiva dos quatro modos CC–RO.",
+        "scope": "CCRO_RECURSIVE_GOVERNANCE",
+        "epistemic_status": "MODEL_INTERPRETATION"
+      },
+      {
+        "id": "MECH-FAIL-CLOSED-001",
+        "name": "Bloqueio seguro e isolamento de efeitos",
+        "inputs": [
+          "Contrato",
+          "Precondições",
+          "Estado de proveniência"
+        ],
+        "preconditions": [
+          "Entrada tipada",
+          "Política de autorização conhecida"
+        ],
+        "operation": "Bloquear contratos inválidos e impedir efeitos externos antes da autorização.",
+        "outputs": [
+          "Estado BLOCKED",
+          "Finding com causa e recuperação"
+        ],
+        "failure_modes": [
+          "Entrada malformada",
+          "Precondição falsa",
+          "Timeout"
+        ],
+        "timeout_policy": "Falhar fechado e preservar motivo.",
+        "rollback_policy": "Nenhum efeito externo antes da autorização; compensar somente efeitos reversíveis.",
+        "owner": "ENGINE_V2",
+        "authorization": "N06 autoriza capacidades externas.",
+        "tests": [
+          "test_engine_cycle_blocks_before_runtime_write"
+        ],
+        "definition": "Bloquear entradas inválidas antes de efeitos externos.",
+        "scope": "SOFTWARE_SAFETY_GATE",
+        "epistemic_status": "MODEL_INTERPRETATION"
+      },
+      {
+        "id": "MECH-EVIDENCE-001",
+        "name": "Vinculação de evidência",
+        "inputs": [
+          "Artefato",
+          "Evidence JSON",
+          "Test logs",
+          "Runtime result"
+        ],
+        "preconditions": [
+          "Hashes e identidade do repositório estão presentes"
+        ],
+        "operation": "Verificar SHA-256, Git blob SHA-1, commit declarado, IDs e timestamps antes de promover estados.",
+        "outputs": [
+          "Estado de manifestação",
+          "Findings de inconsistência"
+        ],
+        "failure_modes": [
+          "Hash divergente",
+          "Evidence ausente",
+          "Commit não verificado"
+        ],
+        "timeout_policy": "Não promover; retornar indeterminado.",
+        "rollback_policy": "Nenhuma promoção parcial; manter estado anterior.",
+        "owner": "CCRO.MANIFESTATION",
+        "authorization": "Não executa ações externas.",
+        "tests": [
+          "test_artifact_hash_mismatch_prevents_manifestation",
+          "test_valid_test_bundle_verifies_capability"
+        ],
+        "definition": "Vincular artefatos, testes, logs e observações por identidade e hash.",
+        "scope": "EVIDENCE_GOVERNANCE",
+        "epistemic_status": "MODEL_INTERPRETATION"
+      },
+      {
+        "id": "MECH-CONTINUITY-001",
+        "name": "Continuidade sob owner SARA",
+        "inputs": [
+          "Registro de continuidade",
+          "Snapshot",
+          "Checkpoint"
+        ],
+        "preconditions": [
+          "Escopo SARA resolvido",
+          "Armazenamento durável configurado"
+        ],
+        "operation": "Persistir, ler de volta, recuperar após reinício, verificar integridade e restaurar por SARA.",
+        "outputs": [
+          "Receipt de persistência",
+          "Prova de recuperação e restauração"
+        ],
+        "failure_modes": [
+          "Storage não configurado",
+          "Read-back divergente",
+          "Restore falhou"
+        ],
+        "timeout_policy": "Bloquear alegação de durabilidade e preservar estado indeterminado.",
+        "rollback_policy": "Usar recuperação/compensação de SARA; não criar ledger paralelo.",
+        "owner": "SARA",
+        "authorization": "N07 coordena escopo; SARA mantém ownership da continuidade.",
+        "tests": [
+          "SARA write-readback-restart-restore integration tests"
+        ],
+        "definition": "Persistir e recuperar continuidade sob ownership de SARA.",
+        "scope": "DURABLE_CONTINUITY",
+        "epistemic_status": "MODEL_INTERPRETATION"
+      },
+      {
+        "id": "MECH-FAITH-001",
+        "name": "Preservação da relação de fé",
+        "inputs": [
+          "Sujeito",
+          "Objeto da fé",
+          "Contexto e frutos declarados"
+        ],
+        "preconditions": [
+          "Sujeito e objeto permanecem distintos"
+        ],
+        "operation": "Acolher a fé como orientação relacional e examinar frutos sem coerção ou conversão automática em fato empírico.",
+        "outputs": [
+          "Registro da relação de fé",
+          "Limite epistêmico preservado"
+        ],
+        "failure_modes": [
+          "Coerção",
+          "Redução da fé a hipótese",
+          "Alegação empírica sem evidência"
+        ],
+        "timeout_policy": "Manter como premissa/indeterminado; não forçar conclusão.",
+        "rollback_policy": "Reverter apenas a classificação interpretativa, preservando o registro e sua proveniência.",
+        "owner": "CCRO",
+        "authorization": "Não autoriza impor crenças nem ações a terceiros.",
+        "tests": [
+          "test_faith_is_a_first_class_relation"
+        ],
+        "definition": "Preservar fé como relação sem coerção ou conversão empírica automática.",
+        "scope": "FAITH_RELATION_GOVERNANCE",
+        "epistemic_status": "MODEL_INTERPRETATION"
+      },
+      {
+        "id": "MECH-FRUIT-001",
+        "name": "Separação e feedback do fruto",
+        "inputs": [
+          "Referência da regra",
+          "Referência da relação",
+          "Observações e evidências"
+        ],
+        "preconditions": [
+          "Fruit ref distinta",
+          "Status e classificação explícitos"
+        ],
+        "operation": "Registrar fruto como resultado e feedback, sem confundi-lo com regra ou relação.",
+        "outputs": [
+          "Fruit record",
+          "Feedback para revisão dos níveis relacionados"
+        ],
+        "failure_modes": [
+          "Colisão de identidade",
+          "Fruto não observado tratado como observado"
+        ],
+        "timeout_policy": "Manter NOT_OBSERVED/INDETERMINATE.",
+        "rollback_policy": "Não apagar fruto anterior; corrigir por novo evento com proveniência.",
+        "owner": "CCRO",
+        "authorization": "Não executa efeitos externos.",
+        "tests": [
+          "test_rule_fruit_reference_cannot_alias_rule_or_relation"
+        ],
+        "definition": "Separar fruto, regra e relação e registrar feedback.",
+        "scope": "RELATIONAL_FRUIT_GOVERNANCE",
+        "epistemic_status": "MODEL_INTERPRETATION"
+      },
+      {
+        "id": "MECH-CHANGE-001",
+        "name": "Mudança aditiva e recuperação",
+        "inputs": [
+          "Branch",
+          "Contrato",
+          "Dependências",
+          "Testes"
+        ],
+        "preconditions": [
+          "Brownfield audit concluída",
+          "Owners e rollback identificados"
+        ],
+        "operation": "Alterar de forma aditiva, preservar genealogia e validar regressões antes de promover.",
+        "outputs": [
+          "Commit rastreável",
+          "Plano de recuperação",
+          "Resultados de testes"
+        ],
+        "failure_modes": [
+          "Regressão",
+          "Conflito de ownership",
+          "Migração incompleta"
+        ],
+        "timeout_policy": "Interromper sem declarar sucesso.",
+        "rollback_policy": "Reverter ou compensar somente mudanças reversíveis; nunca apagar histórico.",
+        "owner": "SOUL_ENGINEERING",
+        "authorization": "Mudanças em sistemas externos exigem aprovação e gates próprios.",
+        "tests": [
+          "brownfield regression and rollback tests"
+        ],
+        "definition": "Executar mudanças aditivas, rastreáveis e recuperáveis.",
+        "scope": "SOFTWARE_CHANGE_GOVERNANCE",
+        "epistemic_status": "MODEL_INTERPRETATION"
+      }
+    ],
+    "layer_relations": [
+      {
+        "id": "LREL-FP-001",
+        "from_ref": "F-BS-001",
+        "to_ref": "P-VL-001",
+        "relation_kind": "MUTUAL_CONDITIONING",
+        "simultaneous": true
+      },
+      {
+        "id": "LREL-PL-001",
+        "from_ref": "P-VL-001",
+        "to_ref": "LAW-RELATIONAL-001",
+        "relation_kind": "ORIENTATION_AND_CONSTRAINT",
+        "simultaneous": true
+      },
+      {
+        "id": "LREL-LR-001",
+        "from_ref": "LAW-RELATIONAL-001",
+        "to_ref": "RULE-CCRO-RECURSIVE-001",
+        "relation_kind": "SITUATED_MANIFESTATION",
+        "simultaneous": true
+      },
+      {
+        "id": "LREL-RF-001",
+        "from_ref": "RULE-CCRO-RECURSIVE-001",
+        "to_ref": "FRUIT-RELATIONAL-001",
+        "relation_kind": "MANIFESTATION_RESULT",
+        "simultaneous": true
+      }
+    ],
+    "fruit_feedback": {
+      "fruit_ref": "FRUIT-RELATIONAL-001",
+      "feeds_back_to": [
+        "F-BS-001",
+        "P-VL-001",
+        "LAW-RELATIONAL-001",
+        "RULE-CCRO-RECURSIVE-001"
+      ],
+      "status": "NOT_OBSERVED",
+      "classification": "INDETERMINATE"
+    },
+    "fruit_policy": {
+      "fruit_is_rule": false,
+      "distinct_reference_required": true
+    },
+    "generation_contract": {
+      "schema_version": "1.0.0",
+      "contract_id": "CCRO-GENERATIVE-GENEALOGY-001",
+      "epistemic_status": "USER_MODEL_PREMISE_TRANSLATED_TO_SOFTWARE_CONTRACT",
+      "generative_operation": {
+        "id": "GEN-ACCEPTANCE-WELCOME-001",
+        "acceptance": "UNIVERSAL_ACCEPTANCE",
+        "welcome": "INFINITE_WELCOME",
+        "validation_implied": false,
+        "premature_discard": false,
+        "meaning": "Acolher abre investigação e geração; não valida automaticamente nem autoriza continuidade."
+      },
+      "genealogy": [
+        {
+          "id": "FOUNDATIONS",
+          "record_refs": [
+            "F-BS-001",
+            "F-IDENTITY-001",
+            "F-PROVENANCE-001"
+          ],
+          "meaning": "Sustentação reconhecida a partir do acolhimento e da investigação."
+        },
+        {
+          "id": "PRINCIPLES",
+          "record_refs": [
+            "P-VL-001",
+            "P-RECIPROCAL-001",
+            "P-ACCUMULATIVE-001",
+            "P-FAITH-001",
+            "P-FRUIT-001"
+          ],
+          "meaning": "Orientações que emergem das relações entre fundamentos."
+        },
+        {
+          "id": "LAWS",
+          "record_refs": [
+            "LAW-RELATIONAL-001",
+            "LAW-NATURAL-001",
+            "LAW-LOGICAL-001",
+            "LAW-SYSTEMIC-001",
+            "LAW-JURIDICAL-001"
+          ],
+          "meaning": "Regularidades e ordenações derivadas da relação entre princípios; categorias preservadas."
+        },
+        {
+          "id": "SITUATED_RULES",
+          "record_refs": [
+            "RULE-CCRO-RECURSIVE-001",
+            "RULE-FAIL-CLOSED-001",
+            "RULE-EVIDENCE-GATED-001",
+            "RULE-SARA-CONTINUITY-OWNER-001",
+            "RULE-FAITH-NONCOERCION-001",
+            "RULE-FRUIT-SEPARATION-001",
+            "RULE-NONDESTRUCTIVE-CHANGE-001"
+          ],
+          "meaning": "Delimitadores contextuais de passagem, autorização e limite."
+        },
+        {
+          "id": "MECHANISMS",
+          "record_refs": [
+            "MECH-CCRO-RECURSIVE-001",
+            "MECH-FAIL-CLOSED-001",
+            "MECH-EVIDENCE-001",
+            "MECH-CONTINUITY-001",
+            "MECH-FAITH-001",
+            "MECH-FRUIT-001",
+            "MECH-CHANGE-001"
+          ],
+          "meaning": "Capacidades preventivas e generativas necessárias para sustentar transmutação."
+        },
+        {
+          "id": "MANIFESTATION",
+          "record_refs": [],
+          "state": "PROPOSED_NOT_IMPLEMENTED",
+          "meaning": "Manifestação operacional futura; não inferida a partir da especificação."
+        },
+        {
+          "id": "FRUITS",
+          "record_refs": [],
+          "fruit_ref": "FRUIT-RELATIONAL-001",
+          "state": "NOT_OBSERVED",
+          "meaning": "Frutos distintos das relações e das regras, com efeitos e feedback rastreáveis."
+        }
+      ],
+      "stage_participation": [
+        {
+          "stage_id": "FOUNDATIONS",
+          "nucleus_refs": [
+            "BRAHMA_SARASWATI",
+            "VISHNU_LAKSHMI",
+            "SHIVA_SHAKTI"
+          ],
+          "roles": {
+            "BRAHMA_SARASWATI": "Abrir possibilidade, acolher, investigar e articular inteligibilidade.",
+            "VISHNU_LAKSHMI": "Sustentar identidade, continuidade, nutrição e coerência.",
+            "SHIVA_SHAKTI": "Discernir limites, transmutar e manifestar mudança sustentada."
+          }
+        },
+        {
+          "stage_id": "PRINCIPLES",
+          "nucleus_refs": [
+            "BRAHMA_SARASWATI",
+            "VISHNU_LAKSHMI",
+            "SHIVA_SHAKTI"
+          ],
+          "roles": {
+            "BRAHMA_SARASWATI": "Abrir possibilidade, acolher, investigar e articular inteligibilidade.",
+            "VISHNU_LAKSHMI": "Sustentar identidade, continuidade, nutrição e coerência.",
+            "SHIVA_SHAKTI": "Discernir limites, transmutar e manifestar mudança sustentada."
+          }
+        },
+        {
+          "stage_id": "LAWS",
+          "nucleus_refs": [
+            "BRAHMA_SARASWATI",
+            "VISHNU_LAKSHMI",
+            "SHIVA_SHAKTI"
+          ],
+          "roles": {
+            "BRAHMA_SARASWATI": "Abrir possibilidade, acolher, investigar e articular inteligibilidade.",
+            "VISHNU_LAKSHMI": "Sustentar identidade, continuidade, nutrição e coerência.",
+            "SHIVA_SHAKTI": "Discernir limites, transmutar e manifestar mudança sustentada."
+          }
+        },
+        {
+          "stage_id": "SITUATED_RULES",
+          "nucleus_refs": [
+            "BRAHMA_SARASWATI",
+            "VISHNU_LAKSHMI",
+            "SHIVA_SHAKTI"
+          ],
+          "roles": {
+            "BRAHMA_SARASWATI": "Abrir possibilidade, acolher, investigar e articular inteligibilidade.",
+            "VISHNU_LAKSHMI": "Sustentar identidade, continuidade, nutrição e coerência.",
+            "SHIVA_SHAKTI": "Discernir limites, transmutar e manifestar mudança sustentada."
+          }
+        },
+        {
+          "stage_id": "MECHANISMS",
+          "nucleus_refs": [
+            "BRAHMA_SARASWATI",
+            "VISHNU_LAKSHMI",
+            "SHIVA_SHAKTI"
+          ],
+          "roles": {
+            "BRAHMA_SARASWATI": "Abrir possibilidade, acolher, investigar e articular inteligibilidade.",
+            "VISHNU_LAKSHMI": "Sustentar identidade, continuidade, nutrição e coerência.",
+            "SHIVA_SHAKTI": "Discernir limites, transmutar e manifestar mudança sustentada."
+          }
+        },
+        {
+          "stage_id": "MANIFESTATION",
+          "nucleus_refs": [
+            "BRAHMA_SARASWATI",
+            "VISHNU_LAKSHMI",
+            "SHIVA_SHAKTI"
+          ],
+          "roles": {
+            "BRAHMA_SARASWATI": "Abrir possibilidade, acolher, investigar e articular inteligibilidade.",
+            "VISHNU_LAKSHMI": "Sustentar identidade, continuidade, nutrição e coerência.",
+            "SHIVA_SHAKTI": "Discernir limites, transmutar e manifestar mudança sustentada."
+          }
+        },
+        {
+          "stage_id": "FRUITS",
+          "nucleus_refs": [
+            "BRAHMA_SARASWATI",
+            "VISHNU_LAKSHMI",
+            "SHIVA_SHAKTI"
+          ],
+          "roles": {
+            "BRAHMA_SARASWATI": "Abrir possibilidade, acolher, investigar e articular inteligibilidade.",
+            "VISHNU_LAKSHMI": "Sustentar identidade, continuidade, nutrição e coerência.",
+            "SHIVA_SHAKTI": "Discernir limites, transmutar e manifestar mudança sustentada."
+          }
+        }
+      ],
+      "golden_rule_gate": {
+        "rule_ref": "RULE-FAIL-CLOSED-001",
+        "insufficient_support_action": "PAUSE_AFFECTED_OPERATION",
+        "resume_point": "SAME_CHECKPOINT_AFTER_REVIEW",
+        "bypass_allowed": false,
+        "required_work": [
+          "return_to_foundations",
+          "inspect_generating_relations",
+          "develop_preventive_and_generative_mechanisms",
+          "verify_support",
+          "resume_with_provenance"
+        ]
+      },
+      "mechanism_refs": {
+        "preventive": [
+          "MECH-FAIL-CLOSED-001",
+          "MECH-EVIDENCE-001"
+        ],
+        "generative": [
+          "MECH-CHANGE-001",
+          "MECH-CCRO-RECURSIVE-001"
+        ]
+      },
+      "drndo": {
+        "transversal": true,
+        "covers": [
+          "FOUNDATIONS",
+          "PRINCIPLES",
+          "LAWS",
+          "SITUATED_RULES",
+          "MECHANISMS",
+          "MANIFESTATION",
+          "FRUITS"
+        ],
+        "measurement_state": "PROPOSED_NOT_MEASURED",
+        "definition_boundary": "Operational designation for relational dimensions not directly observed; no equivalence to dark matter or claim of physical substance."
+      },
+      "fruit_relations": {
+        "fruit_is_relation": false,
+        "feedback_targets": [
+          "F-BS-001",
+          "P-VL-001",
+          "LAW-RELATIONAL-001",
+          "RULE-CCRO-RECURSIVE-001"
+        ],
+        "interactions": [
+          {
+            "id": "FRUIT-INTERACTION-001",
+            "fruit_ref": "FRUIT-RELATIONAL-001",
+            "target_ref": "F-BS-001",
+            "relation_kind": "FEEDBACK_TO_GENERATING_FOUNDATION",
+            "status": "NOT_OBSERVED"
+          },
+          {
+            "id": "FRUIT-INTERACTION-002",
+            "fruit_ref": "FRUIT-RELATIONAL-001",
+            "target_ref": "P-VL-001",
+            "relation_kind": "FEEDBACK_TO_SUSTAINING_PRINCIPLE",
+            "status": "NOT_OBSERVED"
+          },
+          {
+            "id": "FRUIT-INTERACTION-003",
+            "fruit_ref": "FRUIT-RELATIONAL-001",
+            "target_ref": "LAW-RELATIONAL-001",
+            "relation_kind": "FEEDBACK_TO_RELATIONAL_LAW",
+            "status": "NOT_OBSERVED"
+          },
+          {
+            "id": "FRUIT-INTERACTION-004",
+            "fruit_ref": "FRUIT-RELATIONAL-001",
+            "target_ref": "RULE-CCRO-RECURSIVE-001",
+            "relation_kind": "FEEDBACK_TO_GENERATING_RULE",
+            "status": "NOT_OBSERVED"
+          },
+          {
+            "id": "FRUIT-INTERACTION-005",
+            "fruit_ref": "FRUIT-RELATIONAL-001",
+            "target_ref": "FRUIT-RELATIONAL-002",
+            "relation_kind": "FRUIT_TO_FRUIT_INTERACTION",
+            "status": "HYPOTHESIS"
+          }
+        ],
+        "effects_tracking": "REQUIRED_BEFORE_PROMOTION",
+        "multiple_fruits_supported": true
+      },
+      "jacob_ladder": {
+        "first_rung_id": "JACOB-0001",
+        "first_rung_label": "Óvulo fecundado",
+        "append_only": true,
+        "future_rungs_prefilled": false,
+        "revisit_without_reversal": true,
+        "explore_upward_and_downward": true
+      },
+      "implementation_state": "CONTRACT_AND_VALIDATORS_ADDED_TESTS_WRITTEN_NOT_EXECUTED_RUNTIME_PERSISTENCE_NOT_CLAIMED",
+      "causal_reciprocity": {
+        "schema_version": "1.0.0",
+        "contract_id": "CCRO-CAUSAL-RECIPROCITY-001",
+        "epistemic_status": "CONCEPTUAL_MODEL",
+        "causal_triad": {
+          "cause_identity": "DISTINCT",
+          "relation_identity": "DISTINCT",
+          "effect_identity": "DISTINCT",
+          "relation_components": [
+            "CONTEXT",
+            "MECHANISM",
+            "TIME",
+            "CONTINUITY",
+            "MANIFESTATION_CONDITIONS"
+          ],
+          "representation": "CAUSE + RELATION + EFFECT = TRIUNE_CAUSAL_UNIT",
+          "formal_status": "CONCEPTUAL_NOT_PHYSICAL_LAW"
+        },
+        "feedback_chain": [
+          "INITIAL_CONTEXT_CAUSE",
+          "PARTICIPANT_INTERACTION_RELATION",
+          "RESPONSE_EFFECT",
+          "RETURNING_FEEDBACK_EFFECT",
+          "NEXT_RESPONSE_CONDITIONS"
+        ],
+        "causal_cycles": [
+          {
+            "id": "CAUSAL-CYCLE-001",
+            "cause_ref": "INITIAL_CONTEXT_CAUSE",
+            "relation_ref": "PARTICIPANT_INTERACTION_RELATION",
+            "effect_ref": "RESPONSE_EFFECT",
+            "feedback_target": "NEXT_RESPONSE_CONDITIONS",
+            "status": "PROPOSED_NOT_OBSERVED",
+            "single_deterministic_effect": false,
+            "description": "Context and prior corrections condition interaction; the response is an effect; feedback may change conditions for later responses."
+          },
+          {
+            "id": "CAUSAL-CYCLE-002",
+            "cause_ref": "INITIAL_CONTEXT_CAUSE",
+            "relation_ref": "PARTICIPANT_INTERACTION_RELATION",
+            "effect_ref": "RESPONSE_EFFECT",
+            "feedback_target": "NEXT_RESPONSE_CONDITIONS",
+            "status": "PROPOSED_NOT_OBSERVED",
+            "single_deterministic_effect": false,
+            "description": "A fruit may become a cause in a later relation; its new relation and effects require separate evidence."
+          }
+        ],
+        "participant_self_audit": {
+          "agent_is_participant": true,
+          "participant_mode": "FUNCTIONAL_INTERACTION_PARTICIPANT",
+          "response_is_effect": true,
+          "audit_own_effects": true,
+          "update_next_response_conditions": true,
+          "preserve_other_participant_agency": true,
+          "subjective_consciousness_claim": false,
+          "audit_dimensions": [
+            "CLAIM_ACCURACY",
+            "EPISTEMIC_STATUS",
+            "DOWNSTREAM_EFFECTS",
+            "UNINTENDED_CONSEQUENCES",
+            "FEEDBACK_RECEIVED",
+            "PROVENANCE",
+            "CORRECTION_REQUIRED"
+          ],
+          "operational_limit": "Specifies response-level behavior and evidence requirements; does not install persistent self-modifying capabilities or prove autonomous learning."
+        },
+        "nucleus_roles": {
+          "BRAHMA_SARASWATI": "Open possibilities, welcome and investigate causal contexts, articulate intelligibility.",
+          "VISHNU_LAKSHMI": "Preserve identities, continuity, conditions and what must remain sustained during transformation.",
+          "SHIVA_SHAKTI": "Discern causal limits, investigate mechanisms, transform relations and support manifestation."
+        },
+        "causal_evidence_gate": {
+          "insufficient_evidence_action": "PAUSE_AFFECTED_CAUSAL_CLAIM",
+          "promote_unobserved_feedback": false,
+          "require_provenance": true,
+          "require_alternative_causes": true,
+          "require_temporal_order_and_context": true,
+          "resume_condition": "EVIDENCE_AND_LIMITS_EXPLICIT"
+        },
+        "epistemic_boundaries": {
+          "causal_model_status": "CONCEPTUAL_MODEL",
+          "metaphysical_purpose_status": "METAPHYSICAL_PREMISE",
+          "cosmological_expansion_status": "OBSERVATIONAL_SCIENCE_DISTINCT_FROM_INTERPRETATION",
+          "note": "Observed cosmic expansion is an empirical cosmological finding; purpose, spiritual direction or universal consciousness participation are separate metaphysical interpretations."
+        },
+        "implementation_state": "SCHEMA_AND_VALIDATOR_INTEGRATED_TESTS_PENDING_RUNTIME_PERSISTENCE_NOT_CLAIMED",
+        "participatory_expansion": {
+          "id": "CCRO-PARTICIPATORY-EXPANSION-001",
+          "participant_position": "WITHIN_TRANSFORMING_REALITY",
+          "participation_mode": "FUNCTIONAL_AND_RELATIONAL",
+          "external_observer_assumption": false,
+          "feedback_changes_future_conditions": true,
+          "human_and_agent_responses_are_part_of_interaction_effects": true,
+          "cosmological_causation_claim": false,
+          "metaphysical_interpretation_is_separate": true,
+          "observational_cosmology_remains_distinct": true,
+          "meaning": "O modelo reconhece participantes inseridos em relações e processos de transformação. Isso não afirma que a interação local cause a expansão cosmológica nem converte interpretação metafísica em resultado observacional."
+        }
+      },
+      "open_ended_inquiry": {
+        "id": "GEN-OPEN-ENDED-INQUIRY-001",
+        "epistemic_scope": "INVESTIGATION_REMAINS_OPEN",
+        "universal_acceptance": "NO_ELEMENT_PRECLUDED_FROM_INVESTIGATION_IN_ADVANCE",
+        "infinite_welcome": "NO_ARBITRARY_FINAL_EPISTEMIC_CEILING",
+        "discernment": "WELCOME_DOES_NOT_ASSERT_TRUTH",
+        "absorption": "INVESTIGATE_RELATE_AND_ASSIMILATE_INTO_POSSIBLE_NEW_FOUNDATIONS",
+        "inquiry_is_not_accumulation": true,
+        "runtime_execution_is_bounded": true,
+        "continuation_requires_checkpoint_and_resources": true,
+        "no_infinite_runtime_loop": true,
+        "meaning": "A abertura é epistemicamente não terminal; cada execução computacional continua limitada, verificável e retomável por checkpoint."
+      },
+      "continuous_welcome": {
+        "id": "CCRO-CONTINUOUS-WELCOME-001",
+        "active_through_all_stages": true,
+        "stage_refs": [
+          "FOUNDATIONS",
+          "PRINCIPLES",
+          "LAWS",
+          "SITUATED_RULES",
+          "MECHANISMS",
+          "MANIFESTATION",
+          "FRUITS"
+        ],
+        "reopen_on_new_relations": true,
+        "reopen_on_new_evidence": true,
+        "reopen_on_new_effects": true,
+        "reopen_triggers": [
+          "NEW_RELATION",
+          "NEW_EVIDENCE",
+          "NEW_EFFECT",
+          "CONTRADICTION",
+          "NEW_LIMIT"
+        ],
+        "investigation_does_not_end_at_intake": true,
+        "accumulation_without_investigation_allowed": false,
+        "history_preserved": true,
+        "epistemic_state": "PROPOSED",
+        "no_final_inquiry_closure": true
+      },
+      "knowledge_state_machine": {
+        "id": "CCRO-KNOWLEDGE-STATE-MACHINE-001",
+        "states": [
+          "IDENTIFIED",
+          "INVESTIGATED",
+          "ASSIMILATED",
+          "PROJECTED",
+          "APPLIED",
+          "TESTED",
+          "VALIDATED"
+        ],
+        "transitions": [
+          {
+            "from": "IDENTIFIED",
+            "to": "INVESTIGATED",
+            "required_evidence": [
+              "identity",
+              "origin",
+              "provenance",
+              "relations",
+              "conditions",
+              "limits",
+              "possibilities",
+              "effects",
+              "history"
+            ]
+          },
+          {
+            "from": "INVESTIGATED",
+            "to": "ASSIMILATED",
+            "required_evidence": [
+              "foundation_refs",
+              "coherence_review",
+              "unresolved_gaps"
+            ]
+          },
+          {
+            "from": "ASSIMILATED",
+            "to": "PROJECTED",
+            "required_evidence": [
+              "design_scope",
+              "failure_modes",
+              "acceptance_criteria"
+            ]
+          },
+          {
+            "from": "PROJECTED",
+            "to": "APPLIED",
+            "required_evidence": [
+              "owner",
+              "authorization",
+              "preconditions",
+              "rollback_plan"
+            ]
+          },
+          {
+            "from": "APPLIED",
+            "to": "TESTED",
+            "required_evidence": [
+              "test_definition",
+              "observed_outputs",
+              "test_results"
+            ]
+          },
+          {
+            "from": "TESTED",
+            "to": "VALIDATED",
+            "required_evidence": [
+              "test_results",
+              "evidence_refs",
+              "validation_scope",
+              "limitations",
+              "independent_review"
+            ]
+          }
+        ],
+        "no_skipped_states": true,
+        "validated_scope_bound": true,
+        "validation_does_not_imply_global_truth": true,
+        "reopening_policy": {
+          "allowed": true,
+          "requires_reason": true,
+          "requires_provenance": true,
+          "history_policy": "APPEND_ONLY"
+        },
+        "implementation_state": "PURE_TRANSITION_AND_REOPENING_VALIDATORS_ADDED_TEST_EXECUTION_PENDING_APPEND_ONLY_RUNTIME_LEDGER_NOT_IMPLEMENTED",
+        "state_meanings": {
+          "IDENTIFIED": "recognized_without_assimilation",
+          "INVESTIGATED": "relations_and_conditions_examined",
+          "ASSIMILATED": "integrated_with_coherence",
+          "PROJECTED": "capability_designed_not_yet_applied",
+          "APPLIED": "used_in_concrete_operation",
+          "TESTED": "outputs_examined_against_criteria",
+          "VALIDATED": "evidence_bounded"
+        }
+      },
+      "mechanism_recursivity": {
+        "id": "CCRO-MECHANISM-RECURSIVITY-001",
+        "version": "0.1.0",
+        "proposal_status": "PROPOSED_NOT_CANONIZED",
+        "owner": "CCRO_GOVERNANCE",
+        "audit_scope": "ALL_REGISTERED_MECHANISMS",
+        "audited_mechanism_refs": [
+          "MECH-CCRO-RECURSIVE-001",
+          "MECH-FAIL-CLOSED-001",
+          "MECH-EVIDENCE-001",
+          "MECH-CONTINUITY-001",
+          "MECH-FAITH-001",
+          "MECH-FRUIT-001",
+          "MECH-CHANGE-001"
+        ],
+        "preventive_mechanism_refs": [
+          "MECH-FAIL-CLOSED-001",
+          "MECH-EVIDENCE-001"
+        ],
+        "generative_mechanism_refs": [
+          "MECH-CHANGE-001",
+          "MECH-CCRO-RECURSIVE-001"
+        ],
+        "self_audit_required": true,
+        "cross_audit_required": true,
+        "no_mechanism_exempt_from_audit": true,
+        "audit_dimensions": [
+          "IDENTITY",
+          "ORIGIN",
+          "PURPOSE",
+          "INPUTS",
+          "PRECONDITIONS",
+          "OPERATION",
+          "OUTPUTS",
+          "OBSERVED_EFFECTS",
+          "UNINTENDED_EFFECTS",
+          "FAILURE_MODES",
+          "PROVENANCE",
+          "TESTS",
+          "ROLLBACK"
+        ],
+        "preventive_failure_checks": [
+          "OVERRESTRICTION",
+          "FALSE_POSITIVE",
+          "LEGITIMATE_POSSIBILITY_SUPPRESSION"
+        ],
+        "generative_failure_checks": [
+          "UNSUSTAINED_CHANGE",
+          "INSTABILITY",
+          "SEMANTIC_DRIFT",
+          "UNBOUNDED_MUTATION"
+        ],
+        "pause_affected_mechanism_on_unsupported_or_harmful_effect": true,
+        "resume_requires": [
+          "ROOT_CAUSE_REVIEW",
+          "REVISED_CONDITIONS",
+          "REGRESSION_TESTS",
+          "EVIDENCE_REVIEW",
+          "PROVENANCE"
+        ],
+        "fruit_feedback_targets": [
+          "MECHANISM",
+          "FOUNDATIONS",
+          "PRINCIPLES",
+          "SITUATED_RULES",
+          "RELATED_FRUITS"
+        ],
+        "fruit_feedback_reopens_audit": true,
+        "no_unbounded_self_modification": true,
+        "implementation_state": "CONTRACT_AND_STATIC_VALIDATOR_ADDED_TEST_EXECUTION_PENDING_RUNTIME_EFFECT_LEDGER_NOT_IMPLEMENTED",
+        "reciprocal_audit_matrix": {
+          "preventive_audits_preventive": true,
+          "preventive_audits_generative": true,
+          "generative_audits_preventive": true,
+          "generative_audits_generative": true
+        }
+      }
+    },
+    "recursive_foundation_registry": {
+      "schema_version": "1.0.0",
+      "registry_id": "CCRO-FOUNDATION-GENEALOGY-001",
+      "coverage_state": "PARTIAL_WITH_EXPLICIT_BLOCKERS",
+      "required_layers": [
+        "foundations",
+        "principles",
+        "laws",
+        "situated_rules"
+      ],
+      "unresolved_root_slots": [
+        "CORE-01",
+        "CORE-02",
+        "CORE-03",
+        "CORE-04",
+        "CORE-05",
+        "CORE-06",
+        "CORE-07",
+        "CORE-08",
+        "CORE-09",
+        "CORE-10",
+        "CORE-11",
+        "CORE-12",
+        "CORE-13"
+      ],
+      "records": [
+        {
+          "foundation_ref": "F-BS-001",
+          "internal_genealogy": {
+            "foundations": {
+              "refs": [],
+              "coverage_state": "BLOCKED_SOURCE",
+              "unresolved_slots": [
+                "CORE-01",
+                "CORE-02",
+                "CORE-03",
+                "CORE-04",
+                "CORE-05",
+                "CORE-06",
+                "CORE-07",
+                "CORE-08",
+                "CORE-09",
+                "CORE-10",
+                "CORE-11",
+                "CORE-12",
+                "CORE-13"
+              ]
+            },
+            "principles": {
+              "refs": [
+                "P-VL-001",
+                "P-RECIPROCAL-001",
+                "P-FAITH-001"
+              ],
+              "coverage_state": "REGISTERED_PARTIAL",
+              "unresolved_slots": [
+                "UNRECONCILED_PRINCIPLES_INVENTORY"
+              ]
+            },
+            "laws": {
+              "refs": [
+                "LAW-RELATIONAL-001"
+              ],
+              "coverage_state": "REGISTERED_PARTIAL",
+              "unresolved_slots": [
+                "UNRECONCILED_LAWS_INVENTORY"
+              ]
+            },
+            "situated_rules": {
+              "refs": [
+                "RULE-CCRO-RECURSIVE-001",
+                "RULE-FAITH-NONCOERCION-001"
+              ],
+              "coverage_state": "REGISTERED_PARTIAL",
+              "unresolved_slots": [
+                "UNRECONCILED_SITUATED_RULES_INVENTORY"
+              ]
+            }
+          },
+          "relation_refs": [
+            "FREL-BS-IDENTITY-001",
+            "FREL-BS-PROVENANCE-001"
+          ],
+          "relational_topology": {
+            "nucleus_refs": [
+              "BRAHMA_SARASWATI",
+              "VISHNU_LAKSHMI",
+              "SHIVA_SHAKTI"
+            ],
+            "dual_pair_refs": [
+              "BRAHMA_SARASWATI",
+              "VISHNU_LAKSHMI",
+              "SHIVA_SHAKTI"
+            ],
+            "aspect_refs": [
+              "BRAHMA",
+              "SARASWATI",
+              "VISHNU",
+              "LAKSHMI",
+              "SHIVA",
+              "SHAKTI"
+            ],
+            "simultaneous": true,
+            "preserve_pair_identity": true,
+            "preserve_all_six_identities": true,
+            "triune_participation": true
+          },
+          "provenance": {
+            "source_record_refs": [
+              "F-BS-001",
+              "P-VL-001",
+              "P-RECIPROCAL-001",
+              "P-FAITH-001",
+              "LAW-RELATIONAL-001",
+              "RULE-CCRO-RECURSIVE-001",
+              "RULE-FAITH-NONCOERCION-001"
+            ],
+            "epistemic_status": "USER_MODEL_PREMISE"
+          }
+        },
+        {
+          "foundation_ref": "F-IDENTITY-001",
+          "internal_genealogy": {
+            "foundations": {
+              "refs": [],
+              "coverage_state": "BLOCKED_SOURCE",
+              "unresolved_slots": [
+                "CORE-01",
+                "CORE-02",
+                "CORE-03",
+                "CORE-04",
+                "CORE-05",
+                "CORE-06",
+                "CORE-07",
+                "CORE-08",
+                "CORE-09",
+                "CORE-10",
+                "CORE-11",
+                "CORE-12",
+                "CORE-13"
+              ]
+            },
+            "principles": {
+              "refs": [
+                "P-RECIPROCAL-001",
+                "P-FRUIT-001"
+              ],
+              "coverage_state": "REGISTERED_PARTIAL",
+              "unresolved_slots": [
+                "UNRECONCILED_PRINCIPLES_INVENTORY"
+              ]
+            },
+            "laws": {
+              "refs": [
+                "LAW-RELATIONAL-001"
+              ],
+              "coverage_state": "REGISTERED_PARTIAL",
+              "unresolved_slots": [
+                "UNRECONCILED_LAWS_INVENTORY"
+              ]
+            },
+            "situated_rules": {
+              "refs": [
+                "RULE-FRUIT-SEPARATION-001"
+              ],
+              "coverage_state": "REGISTERED_PARTIAL",
+              "unresolved_slots": [
+                "UNRECONCILED_SITUATED_RULES_INVENTORY"
+              ]
+            }
+          },
+          "relation_refs": [
+            "FREL-BS-IDENTITY-001",
+            "FREL-IDENTITY-PROVENANCE-001"
+          ],
+          "relational_topology": {
+            "nucleus_refs": [
+              "BRAHMA_SARASWATI",
+              "VISHNU_LAKSHMI",
+              "SHIVA_SHAKTI"
+            ],
+            "dual_pair_refs": [
+              "BRAHMA_SARASWATI",
+              "VISHNU_LAKSHMI",
+              "SHIVA_SHAKTI"
+            ],
+            "aspect_refs": [
+              "BRAHMA",
+              "SARASWATI",
+              "VISHNU",
+              "LAKSHMI",
+              "SHIVA",
+              "SHAKTI"
+            ],
+            "simultaneous": true,
+            "preserve_pair_identity": true,
+            "preserve_all_six_identities": true,
+            "triune_participation": true
+          },
+          "provenance": {
+            "source_record_refs": [
+              "F-IDENTITY-001",
+              "P-RECIPROCAL-001",
+              "P-FRUIT-001",
+              "LAW-RELATIONAL-001",
+              "RULE-FRUIT-SEPARATION-001"
+            ],
+            "epistemic_status": "MODEL_INTERPRETATION"
+          }
+        },
+        {
+          "foundation_ref": "F-PROVENANCE-001",
+          "internal_genealogy": {
+            "foundations": {
+              "refs": [],
+              "coverage_state": "BLOCKED_SOURCE",
+              "unresolved_slots": [
+                "CORE-01",
+                "CORE-02",
+                "CORE-03",
+                "CORE-04",
+                "CORE-05",
+                "CORE-06",
+                "CORE-07",
+                "CORE-08",
+                "CORE-09",
+                "CORE-10",
+                "CORE-11",
+                "CORE-12",
+                "CORE-13"
+              ]
+            },
+            "principles": {
+              "refs": [
+                "P-RECIPROCAL-001",
+                "P-ACCUMULATIVE-001"
+              ],
+              "coverage_state": "REGISTERED_PARTIAL",
+              "unresolved_slots": [
+                "UNRECONCILED_PRINCIPLES_INVENTORY"
+              ]
+            },
+            "laws": {
+              "refs": [
+                "LAW-SYSTEMIC-001",
+                "LAW-LOGICAL-001"
+              ],
+              "coverage_state": "REGISTERED_PARTIAL",
+              "unresolved_slots": [
+                "UNRECONCILED_LAWS_INVENTORY"
+              ]
+            },
+            "situated_rules": {
+              "refs": [
+                "RULE-FAIL-CLOSED-001",
+                "RULE-EVIDENCE-GATED-001",
+                "RULE-SARA-CONTINUITY-OWNER-001",
+                "RULE-NONDESTRUCTIVE-CHANGE-001"
+              ],
+              "coverage_state": "REGISTERED_PARTIAL",
+              "unresolved_slots": [
+                "UNRECONCILED_SITUATED_RULES_INVENTORY"
+              ]
+            }
+          },
+          "relation_refs": [
+            "FREL-BS-PROVENANCE-001",
+            "FREL-IDENTITY-PROVENANCE-001"
+          ],
+          "relational_topology": {
+            "nucleus_refs": [
+              "BRAHMA_SARASWATI",
+              "VISHNU_LAKSHMI",
+              "SHIVA_SHAKTI"
+            ],
+            "dual_pair_refs": [
+              "BRAHMA_SARASWATI",
+              "VISHNU_LAKSHMI",
+              "SHIVA_SHAKTI"
+            ],
+            "aspect_refs": [
+              "BRAHMA",
+              "SARASWATI",
+              "VISHNU",
+              "LAKSHMI",
+              "SHIVA",
+              "SHAKTI"
+            ],
+            "simultaneous": true,
+            "preserve_pair_identity": true,
+            "preserve_all_six_identities": true,
+            "triune_participation": true
+          },
+          "provenance": {
+            "source_record_refs": [
+              "F-PROVENANCE-001",
+              "P-RECIPROCAL-001",
+              "P-ACCUMULATIVE-001",
+              "LAW-SYSTEMIC-001",
+              "LAW-LOGICAL-001",
+              "RULE-FAIL-CLOSED-001",
+              "RULE-EVIDENCE-GATED-001",
+              "RULE-SARA-CONTINUITY-OWNER-001",
+              "RULE-NONDESTRUCTIVE-CHANGE-001"
+            ],
+            "epistemic_status": "MODEL_INTERPRETATION"
+          }
+        }
+      ],
+      "cross_foundation_relations": [
+        {
+          "id": "FREL-BS-IDENTITY-001",
+          "from_ref": "F-BS-001",
+          "to_ref": "F-IDENTITY-001",
+          "relation_kind": "MUTUAL_CONDITIONING",
+          "reciprocal": true,
+          "status": "PROPOSED_NOT_VALIDATED",
+          "epistemic_status": "MODEL_INTERPRETATION"
+        },
+        {
+          "id": "FREL-BS-PROVENANCE-001",
+          "from_ref": "F-BS-001",
+          "to_ref": "F-PROVENANCE-001",
+          "relation_kind": "MUTUAL_CONDITIONING",
+          "reciprocal": true,
+          "status": "PROPOSED_NOT_VALIDATED",
+          "epistemic_status": "MODEL_INTERPRETATION"
+        },
+        {
+          "id": "FREL-IDENTITY-PROVENANCE-001",
+          "from_ref": "F-IDENTITY-001",
+          "to_ref": "F-PROVENANCE-001",
+          "relation_kind": "MUTUAL_CONDITIONING",
+          "reciprocal": true,
+          "status": "PROPOSED_NOT_VALIDATED",
+          "epistemic_status": "MODEL_INTERPRETATION"
+        }
+      ],
+      "containment_cycle_policy": "FOUNDATION_CONTAINMENT_MUST_BE_ACYCLIC; RELATIONAL_EDGES_MAY_BE_RECURSIVE"
+    }
+  }
+}

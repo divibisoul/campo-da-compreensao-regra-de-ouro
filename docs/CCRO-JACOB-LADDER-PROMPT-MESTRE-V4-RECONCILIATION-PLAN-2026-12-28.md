@@ -517,3 +517,115 @@ Os seis repositórios adicionais enumerados no Prompt v4 foram consultados por m
 
 O repositório central campo-da-compreensao-regra-de-ouro também está público. Em respeito à regra do usuário, nenhum histórico exportado, transcrição pessoal ou backup de prompts foi copiado para repositório público. Este documento contém somente síntese técnica e referências de recuperação, sem reproduzir conversas privadas. Qualquer histórico exportado deverá permanecer exclusivamente em repositório privado.
 
+
+
+## 4D. Perspectiva adicional — amplitude, lacuna, expansão em cadeia e continuidade federada
+
+**Registro:** 2026-12-28, 23:33 (UTC−03:00).  
+**Origem:** orientação adicional do usuário nesta interação, após a captura parcial do Prompt-Mestre v4.  
+**Estado:** RECEIVED / CROSS-CUTTING_CANDIDATE / NÃO_CANÔNICO_ATÉ_RECONCILIAÇÃO.  
+**Natureza:** síntese técnica sanitizada; não é exportação literal de histórico pessoal.
+
+### 4D.1 Perspectivas de amplitudes diferentes devem ser preservadas e relacionadas
+
+Uma perspectiva menos abrangente não é descartável por ser menor, anterior ou incompleta. Pode conter uma distinção, pergunta, mecanismo ou fruto que a perspectiva mais ampla ainda não incorporou. A perspectiva mais ampla, por sua vez, pode fornecer novos fundamentos e relações que expandem a anterior.
+
+A relação deve ser bidirecional e triúna:
+- A→B: o que A acrescenta, questiona ou revela em B;
+- B→A: o que B acrescenta, questiona ou revela em A;
+- A×B→C: registro identificável do fruto, mudança, divergência ou nova pergunta produzida.
+
+Não converter amplitude em prova automática de verdade. Não declarar perspectivas equivalentes, igualmente abrangentes ou igualmente comprovadas sem evidência. Preservar identidade, origem, contexto, limites e proveniência de cada uma.
+
+### 4D.2 Lacuna não é necessariamente erro nem inexistência
+
+Quando um artefato contém somente um rótulo — por exemplo, “Campo da Compreensão = consciência” — sem definição, fundamentos, princípios, leis, regras, mecanismos, entradas, saídas, relações e limites, o estado correto não é preencher por intuição nem declarar que o conceito não existe.
+
+Registrar a lacuna com estado explícito (por exemplo, UNKNOWN, SOURCE_MISSING ou NOT_DEFINED, conforme a evidência) e abrir uma investigação:
+1. preservar o rótulo original, fonte, data e contexto;
+2. listar exatamente o que está definido e o que falta;
+3. formular perguntas sobre significado, origem, função, relações, escala e manifestação;
+4. identificar entradas, operações, saídas, precondições, dependências, efeitos, limites e modos de falha;
+5. derivar candidatos a fundamentos, princípios, leis e regras somente com justificativa e proveniência;
+6. relacionar candidatos aos registros existentes;
+7. seguir a cadeia de dependências em ambas as direções;
+8. testar mecanismos e registrar frutos observados, projetados e desconhecidos.
+
+A lacuna é uma oportunidade latente de investigação, não autorização para inventar conteúdo. A abertura investigativa pode ser ampla; a execução continua condicionada por permissão, tempo, custo, repetição, segurança e caráter.
+
+### 4D.3 Expansão em cadeia e grafo da Escada
+
+Uma regra recém-identificada pode exigir outras regras, que dependem de princípios e fundamentos, os quais podem revelar lacunas em degraus anteriores. O trabalho deve, portanto, suportar expansão em cadeia sem pré-preencher todos os nós.
+
+Modelo de grafo a reconciliar:
+- nós: perspectiva, lacuna, degrau, fundamento, princípio, lei, regra, mecanismo, contrato, teste, evento, fruto e ciclo;
+- arestas: DERIVES_FROM, DEPENDS_ON, SUPPORTS, COMPLEMENTS, EXTENDS, NARROWS, CONFLICTS_WITH, APPLIES_TO, RETROACTIVELY_UPDATES, PRODUCES e FEEDS_NEXT_CYCLE;
+- metadados por nó/aresta: identidade, origem, versão, direção, contexto, estado, evidência, proprietário e condição de reabertura.
+
+Ciclos declarados são permitidos; dependências órfãs, origens ausentes, frutos sem relação e reciprocidade presumida sem trace devem ser detectados. Uma nova regra deve ser rastreável até os fundamentos que a sustentam; cada fundamento deve ser auditável a partir das regras que o manifestam.
+
+### 4D.4 Continuidade do trabalho — posição exata no ciclo
+
+O trabalho não deve parar em comentário enquanto houver próximo passo executável. Deve manter checkpoint, posição e saída esperada:
+
+| Fase | Estado após esta orientação | Evidência / próximo gate |
+|---|---|---|
+| INÍCIO — capturar e preservar fontes | PARTIAL / HISTORICAL_SUMMARIES_RECOVERED | Prompt v4 recebido parcialmente; continuação v2.0 conhecida apenas por títulos recuperados; não completar trechos ausentes. |
+| INÍCIO — reconstruir genealogia | PARTIAL_READ_BACK | PRs e documentos centrais lidos; resumos históricos recuperados; inventário integral dos prompts e de todos os repositórios ainda não provado. |
+| MEIO — reconciliar cinco famílias de prompts | IN_PROGRESS | Crosswalk abaixo; diferenças e sobreposições ainda precisam ser vinculadas a fontes primárias e artefatos. |
+| MEIO — mapear repositórios e ownership | INITIAL_READ_ONLY | READMEs dos seis repositórios adicionais consultados; código, branches de trabalho, contratos e dependências internas ainda não auditados. |
+| MEIO — descer e expandir degraus | NOT_COMPLETE | Exige mapa de nós/arestas e avaliação retrospectiva por dependência. |
+| FIM — implementar e testar em cada linha pertinente | NOT_STARTED_FOR_THIS_ADDENDUM | Não propagar alterações cegamente; primeiro identificar owner, contrato, branch e prova exigida em cada repositório. |
+| FIM — read-back, frutos e novo ciclo | NOT_REACHED | Não declarar integração federada nem conclusão global. |
+
+**Posição atual: MEIO — reconciliação histórica e mapeamento federado inicial.** O início foi parcialmente executado; a fase intermediária continua ativa; o fim não foi alcançado.
+
+### 4D.5 Cinco famílias de prompts/diretrizes recuperadas — síntese não literal
+
+Esta tabela é uma reconstrução semântica baseada em contexto recuperado, não uma transcrição integral. A fonte literal de cada conversa deve permanecer preservada em local privado quando disponível; não copiar histórico exportado pessoal para repositório público.
+
+| Ordem | Data/contexto | Requisitos substantivos recuperados | Relação e pendência |
+|---|---|---|---|
+| P-01 | 2026-12-24 — RO-CICLO-06/08/09 | Autoauditar primeiro o investigador; contar falhas, regras e degraus; retroagir ao óvulo fecundado; aplicar quatro operações e perspectivas; acolher falhas sem culpa; não confundir expansão conceitual com execução. | Base de autoauditoria e descida multiescala; recuperar fontes literais e matrizes originais. |
+| P-02 | 2026-12-25 — CC–RO/3×1 e Habilidade Divina | Aplicar ao SOUL inteiro, incluindo agente, usuário, relação, núcleos e plugins; definir o que CC e RO são/fazem/como operam; tratar problemas como oportunidades latentes; preservar genealogia e não resumir/apagar. | Relaciona-se a PR #169 e registros de 54 resumos; PR #169 e seu conteúdo precisam de read-back atual antes de qualquer propagação. |
+| P-03 | 2026-12-26 — C001/CC–RO e estrutura triúna | 3×1 como agente–outro–relação; seis identidades/três núcleos duais; fé e fundamento; 19 órgãos, portões, estados, perspectivas/posições e operações recursivas; sobrepor sem anular; ciclos e retroalimentação. | Matrizes, contagens e ordem de estudo exigem recuperação de fonte, contexto e compatibilidade com registros posteriores. |
+| P-04 | 2026-12-27 — auditoria forense e definições | Começar por definições, fundamentos, relações, proveniência e evidência; CC: perceber, acolher, reconhecer, investigar, relacionar, discernir, assimilar, compreender e integrar; RO: converter capacidades em mecanismos, consequências, manifestação, frutos e evolução; cada núcleo é simultaneamente dual e participa do triúno. | Exige comparar a sequência conceitual com contratos, 19 órgãos, código, testes e ownership reais. |
+| P-05 | 2026-12-28/29 — descida retrospectiva e Prompt-Mestre v4 | Não limitar Existência ao degrau atual; preservar perspectivas de amplitudes diferentes; lacunas podem gerar investigação e expansão em cadeia; subir amplia perspectiva e responsabilidade; descer atualiza fundamentos sem apagar versões; executar início–meio–fim; todos os repositórios/linhas pertinentes devem receber atualizações justificadas. | Prompt v4 é fonte parcial e sua seção 3 termina no meio de R9; cadeias normativas continuam candidatas. A atualização deve alcançar cada linha pertinente após reconciliação, não por cópia indiscriminada. |
+
+**Regra de fusão dos cinco prompts:** sobrepor e relacionar os cinco conjuntos de requisitos, mantendo proveniência, autoria, data, versão, diferenças e estados. “Fusão” significa construir crosswalk e dependências; não apagar textos anteriores, não colapsar versões e não declarar canônico o que ainda é candidato.
+
+### 4D.6 Inventário inicial dos repositórios enumerados no Prompt v4
+
+Leitura somente de README na branch padrão, realizada em 2026-12-28. Isto é inventário inicial, não auditoria integral de código.
+
+| Repositório | Evidência observada no README | Relação candidata com SOUL | Estado |
+|---|---|---|---|
+| campo-da-compreensao-regra-de-ouro | README da branch padrão contém apenas o título do projeto; branch/PRs documentais carregam a genealogia CC–RO. | Governança normativa, Escada, genealogia e regras centrais. | LEITURA PARCIAL |
+| nexus-aeternum-fusion | README identifica N03, sistema auditivo/fala, Mesh K6 e capacidades com adapters/runtime pendentes explicitamente declarados. | Núcleo N03 e contratos de áudio/fala; mapear peers e ownership antes de propagar regras. | LEITURA README |
+| SARA | README declara SARA 3.1, 42 módulos/8 camadas, ciclo regenerativo de 12 fases, rastreabilidade e serviço HTTP/federação. | Sistema regenerativo e possível executor/ledger; verificar runtime e integração real. | LEITURA README |
+| nextjs-ai-chatbots | README é template Chat SDK/Next.js com provedores e persistência descritos. | Aplicação de interface/chat; relação com SOUL ainda não demonstrada. | LEITURA README |
+| nextjs-ai-chatbot | README retornou o mesmo blob SHA do repositório anterior (44a8cb208c5a2e8f9085877be23a0b42383691d7). | Possível duplicação/linha paralela; não fundir nem presumir identidade sem comparar árvores, commits e ownership. | LEITURA README |
+| Eternium- | README descreve app gerado no AI Studio, execução local com Node e GEMINI_API_KEY. | Aplicação/experimento Gemini; integração com SOUL não demonstrada. | LEITURA README |
+| jev-api | README descreve modelo de decisões tipadas independente, com estado compartilhado, perguntas, confidence e revisão humana. | Serviço externo/linha separada; preservar sua identidade e não tratá-lo como núcleo adicional sem decisão explícita. | LEITURA README |
+
+**Limites do inventário:** os seis repositórios adicionais foram encontrados com metadados de branch padrão main; a leitura dos READMEs não demonstra código atual, branch ativa, PRs, dependências, contratos, execução ou integração E2E. Os repositórios listados estavam públicos na consulta. A instrução de manter histórico exportado pessoal somente em repositório privado prevalece: nenhum texto literal de conversa ou backup pessoal foi copiado para estes repositórios públicos.
+
+### 4D.7 Critério de propagação federada
+
+Não replicar a mesma regra em todos os repositórios sem verificar se ela se aplica. Para cada fundamento/regra candidata:
+1. identificar os repositórios e componentes realmente dependentes;
+2. identificar o owner e a fonte canônica de cada contrato;
+3. classificar a relação (APPLIES_TO, DEPENDS_ON, COMPLEMENTS, NOT_APPLICABLE_WITH_REASON ou UNKNOWN);
+4. criar atualização aditiva na branch própria de cada linha pertinente;
+5. preservar identidade, commits, PRs e versões anteriores;
+6. testar localmente e em CI no escopo possível;
+7. provar reciprocidade e fluxo E2E somente com traces de ida e volta;
+8. registrar read-back, SHAs, limites e reopen triggers.
+
+A atualização central não prova que as demais pernas receberam a regra. A atualização de um repositório não autoriza afirmar atualização dos outros. A federação só é manifestada quando cada relação crítica tem contrato, execução e evidência proporcionais.
+
+### 4D.8 Próximo passo determinístico
+
+Continuar o inventário federado por repositório, começando pelos contratos e ownership reais de N03 (nexus-aeternum-fusion) e SARA, e depois mapear os dois projetos Next.js, Eternium- e jev-api. Em paralelo, recuperar os textos primários das cinco famílias de prompts e a continuação v2.0, mantendo as sínteses atuais como referências não literais. Nenhuma regra v4 será canonizada ou copiada para todos os repositórios antes do crosswalk e da prova.
+
+**Reabertura:** fonte literal recuperada, diferença entre perspectivas, novo artefato, dependência não mapeada, regra aplicável a novo repositório, assimetria, lacuna, falha de mecanismo, ou evidência que altere o ownership/contrato reabre o escopo pertinente.

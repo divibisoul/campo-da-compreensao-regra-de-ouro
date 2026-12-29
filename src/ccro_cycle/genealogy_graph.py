@@ -142,8 +142,17 @@ def validate_genealogy_graph(graph: Any) -> dict[str, Any]:
         if status == "NOT_APPLICABLE_WITH_REASON" and not _text(edge.get("reason")):
             findings.append(_finding("GRAPH_EDGE_NOT_APPLICABLE_REASON_REQUIRED", path + ".reason", "A non-applicable relation requires a reason."))
         if relation == "MANIFESTS_AS" and source in node_by_id and target in node_by_id:
-            if node_by_id[source].get("kind") != "LAW" or node_by_id[target].get("kind") not in {"RULE", "GAP"}:
-                findings.append(_finding("GRAPH_MANIFESTS_AS_TYPE_INVALID", path, "MANIFESTS_AS must connect a LAW to a RULE or an explicit GAP slot."))
+            source_kind = node_by_id[source].get("kind")
+            target_kind = node_by_id[target].get("kind")
+            # An unresolved law slot may point only to an unresolved rule slot.
+            # This preserves the dependency chain without claiming the missing law exists.
+            valid_manifest = (
+                source_kind == "LAW" and target_kind in {"RULE", "GAP"}
+            ) or (
+                source_kind == "GAP" and target_kind == "GAP"
+            )
+            if not valid_manifest:
+                findings.append(_finding("GRAPH_MANIFESTS_AS_TYPE_INVALID", path, "MANIFESTS_AS must connect LAW to RULE/GAP, or an unresolved LAW slot to an unresolved RULE slot."))
 
     for node_id, node in node_by_id.items():
         if node_id not in related:
@@ -196,7 +205,8 @@ def trace_foundations(graph: Mapping[str, Any], node_id: str) -> dict[str, Any]:
     for edge in edges if isinstance(edges, list) else []:
         if not isinstance(edge, Mapping):
             continue
-        if edge.get("relation") in TRACE_RELATIONS and _text(edge.get("source_id")) and _text(edge.get("target_id")):
+        relation = edge.get("relation")
+        if isinstance(relation, str) and relation in TRACE_RELATIONS and _text(edge.get("source_id")) and _text(edge.get("target_id")):
             outgoing.setdefault(edge["source_id"], []).append(edge["target_id"])
 
     paths: list[list[str]] = []

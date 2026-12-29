@@ -299,3 +299,10 @@ O grafo CC–RO agora contém 18 nós `RULE_FAMILY` distintos de IDs RG, cinco m
 Os dez itens de ciclo de vida mantêm sua ordem na fonte, mas não formam uma sequência canônica da Regra de Ouro. Os cinco modos de falha do processo não são os cinco riscos da Esfera Autoimune. O crosswalk das famílias para RG/Tocha permanece GAP até Auditoria de Conflitos e recuperação das formulações originais.
 
 O grafo CC–RO está em 247 nós/486 relações. CI #70 aprovou 350 testes completos e todas as verificações focadas, wheel e proveniência. Isso valida os contratos estruturais no escopo do repositório, não as associações candidatas nem runtime federado global.
+
+
+## 15. Registro candidato interdisciplinar F/P/L/R
+
+O grafo agora preserva 51 candidatos transversais: 6 fundamentos, 15 princípios, 14 leis/restrições e 16 regras, além de 15 domínios nomeados no catálogo. Todos permanecem `CANDIDATE / SUMMARY_ONLY`; não foram inventados IDs canônicos para os domínios sem ID na fonte. As 14 leis conservam o tipo epistemológico individual (`law_kind`). Nenhuma genealogia F→P→L→R foi criada sem fonte primária por item.
+
+O gap `GAP-DISCIPLINE-PRIMARY-SOURCES-CROSSWALK` impede promoção antes de recuperar fontes primárias, escopo, limites, condições de falha, evidência e relações semânticas. CI #76 aprovou 351 testes e o pacote 0.7.0; isso valida estrutura e preservação, não validação científica dos candidatos. O grafo CC–RO tem 300 nós/538 relações.

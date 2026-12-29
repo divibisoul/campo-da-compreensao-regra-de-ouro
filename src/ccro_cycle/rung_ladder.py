@@ -397,6 +397,122 @@ def expand_space_time_model(
     return result
 
 
+
+def retroactively_apply_rule(
+    ladder: dict[str, Any],
+    *,
+    rule_id: str,
+    cycle_id: str,
+    applications_by_rung: dict[str, dict[str, Any]],
+) -> dict[str, Any]:
+    """Apply a newly registered mandatory rule to every existing rung, append-only.
+
+    Each rung must receive an explicit APPLIED or NOT_APPLICABLE_WITH_REASON
+    assessment. This prevents a new rule from silently bypassing earlier
+    foundations while preserving the developmental frontier and all history.
+    """
+    if not isinstance(ladder, dict):
+        raise ValueError("ladder must be a mapping")
+    result = deepcopy(ladder)
+    _require_text(rule_id, "rule_id")
+    _require_text(cycle_id, "cycle_id")
+
+    definitions = result.get("rule_definitions")
+    known_rule_ids = {
+        item.get("rule_id")
+        for item in definitions
+        if isinstance(item, dict) and isinstance(item.get("rule_id"), str)
+    } if isinstance(definitions, list) else set()
+    if rule_id not in known_rule_ids:
+        raise ValueError(f"rule definition missing: {rule_id}")
+    mandatory = result.get("mandatory_rule_ids")
+    if not isinstance(mandatory, list) or rule_id not in mandatory:
+        raise ValueError("retroactive rule must be registered as mandatory first")
+
+    rungs = result.get("rungs")
+    if not isinstance(rungs, list) or not rungs:
+        raise ValueError("retroactive descent requires existing rungs")
+    if any(not isinstance(rung, dict) for rung in rungs):
+        raise ValueError("every existing rung must be a mapping")
+    expected_ids = [rung.get("rung_id") for rung in rungs]
+    if any(not isinstance(rung_id, str) or not rung_id for rung_id in expected_ids):
+        raise ValueError("every existing rung must have a stable rung_id")
+    if len(expected_ids) != len(set(expected_ids)):
+        raise ValueError("existing rung IDs must be unique")
+    if not isinstance(applications_by_rung, dict):
+        raise ValueError("applications_by_rung must be a mapping")
+    if any(not isinstance(key, str) or not key for key in applications_by_rung):
+        raise ValueError("application assessment keys must be non-empty rung IDs")
+    if set(applications_by_rung) != set(expected_ids):
+        missing = sorted(set(expected_ids) - set(applications_by_rung))
+        extra = sorted(set(applications_by_rung) - set(expected_ids))
+        raise ValueError(f"every existing rung requires an explicit assessment; missing={missing}; extra={extra}")
+
+    cycles = result.setdefault("retroactive_cycles", [])
+    if not isinstance(cycles, list):
+        raise ValueError("retroactive_cycles must be a list")
+    if any(isinstance(item, dict) and item.get("cycle_id") == cycle_id for item in cycles):
+        raise ValueError(f"retroactive cycle already exists: {cycle_id}")
+
+    applied_rung_ids: list[str] = []
+    not_applicable_rung_ids: list[str] = []
+    for rung in rungs:
+        rung_id = rung["rung_id"]
+        application = applications_by_rung[rung_id]
+        if not isinstance(application, dict):
+            raise ValueError(f"assessment for {rung_id} must be a mapping")
+        item = deepcopy(application)
+        if item.get("rule_id") != rule_id:
+            raise ValueError(f"assessment for {rung_id} must reference {rule_id}")
+        status = item.get("application_status")
+        if not isinstance(status, str) or status not in {"APPLIED", "NOT_APPLICABLE_WITH_REASON"}:
+            raise ValueError(
+                f"assessment for {rung_id} must be APPLIED or NOT_APPLICABLE_WITH_REASON"
+            )
+        if status == "NOT_APPLICABLE_WITH_REASON" and not str(item.get("effect", "")).strip():
+            raise ValueError(f"NOT_APPLICABLE_WITH_REASON requires a reason for {rung_id}")
+        if status == "APPLIED":
+            applied_rung_ids.append(rung_id)
+        else:
+            not_applicable_rung_ids.append(rung_id)
+
+        existing_applications = rung.get("rule_applications")
+        existing_layers = rung.get("layers")
+        if not isinstance(existing_applications, list) or not isinstance(existing_layers, list):
+            raise ValueError(f"rung {rung_id} must preserve rule_applications and layers as lists")
+        start_index = len(existing_applications) + 1
+        normalized = _normalize_rule_applications(
+            result, [item], rung_id, start_index
+        )[0]
+        rung["rule_applications"].append(normalized)
+        layer_no = len(rung["layers"]) + 1
+        rung["layers"].append({
+            "layer_id": f"{rung_id}-LAYER-{layer_no:03d}",
+            "pass_type": "RETROACTIVE_RULE_APPLICATION",
+            "direction": "DESCENDING",
+            "content": item["effect"],
+            "provenance": item["source_ref"],
+            "recorded_at": _stamp(),
+            "rule_application_layer_id": normalized["layer_id"],
+        })
+
+    cycles.append({
+        "cycle_id": cycle_id,
+        "rule_id": rule_id,
+        "direction": "DESCENDING",
+        "target_rung_ids": expected_ids,
+        "beginning": "A newly registered mandatory rule enters the retrospective cycle.",
+        "middle": "Every existing rung receives an explicit application or reasoned non-applicability assessment.",
+        "end": "The rule is appended to every existing rung without erasing prior layers or lowering the developmental frontier.",
+        "status": "ASSESSED_ALL_EXISTING_RUNGS",
+        "applied_rung_ids": applied_rung_ids,
+        "not_applicable_rung_ids": not_applicable_rung_ids,
+        "applied_count": len(applied_rung_ids),
+        "not_applicable_count": len(not_applicable_rung_ids),
+        "recorded_at": _stamp(),
+    })
+    return result
+
 def validate_ladder(ladder: dict[str, Any]) -> list[str]:
     findings: list[str] = []
     rungs = ladder.get("rungs")

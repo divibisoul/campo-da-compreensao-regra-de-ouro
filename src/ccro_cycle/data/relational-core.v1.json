@@ -34,7 +34,7 @@
     },
     {
       "path": "src/ccro_cycle/relational_core.py",
-      "git_blob_sha1": "7c4b6ad478bdf24c3dc15037ff73dab177fd1037",
+      "git_blob_sha1": "800f38ea69c1b990f53da0de8e8e61b3ec572801",
       "role": "Dual-triune model and rule contract validator; self-audit source."
     },
     {
@@ -49,7 +49,7 @@
     },
     {
       "path": "tests/test_relational_core.py",
-      "git_blob_sha1": "3c89629a652c485b3a8f90030c73700dfc056451",
+      "git_blob_sha1": "859afe3f6081186e2e1b48a13f8dbbbe1e6ae0b4",
       "role": "Dual-triune and faith relation validator tests."
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "path": "tests/test_horizon_semantic_cycles.py",
-      "git_blob_sha1": "bfe7f4a8630f5026de8129ab8569eba80ab39ffb",
+      "git_blob_sha1": "a701ddd1c008fedf3e77143a5aed937baa5bc723",
       "role": "Recursive self-application and semantic cycle tests."
     },
     {

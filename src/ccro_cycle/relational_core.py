@@ -1597,6 +1597,176 @@ def _cycle_text(value: Any) -> bool:
     return isinstance(value, str) and bool(value.strip())
 
 
+def _validate_perspective_exchange(exchange: Any) -> dict[str, Any]:
+    """Validate reciprocal exchange without collapsing or prematurely promoting perspectives."""
+    findings: list[dict[str, str]] = []
+    path = "perspective_exchange"
+    if not isinstance(exchange, Mapping):
+        return {"valid": False, "findings": [_cycle_finding(
+            "PERSPECTIVE_EXCHANGE_REQUIRED", path,
+            "A perspective-comparison cycle requires an explicit exchange record.",
+        )]}
+
+    if exchange.get("proposal_status") != "PROPOSED_NOT_CANONIZED":
+        findings.append(_cycle_finding(
+            "PERSPECTIVE_PROPOSAL_PREMATURELY_CANONIZED", path + ".proposal_status",
+            "The exchange remains a proposal until historical reconciliation and evidence-backed review.",
+        ))
+    scope_relation = exchange.get("scope_relation")
+    if not isinstance(scope_relation, str) or scope_relation not in {"NESTED", "PARTIAL_OVERLAP", "INCOMPARABLE", "UNASSESSED"}:
+        findings.append(_cycle_finding(
+            "PERSPECTIVE_SCOPE_RELATION_INVALID", path + ".scope_relation",
+            "Scope relation must be explicit without assuming that every pair is hierarchically comparable.",
+        ))
+
+    perspectives = exchange.get("perspectives")
+    perspective_ids: list[str] = []
+    if not isinstance(perspectives, list) or len(perspectives) != 2:
+        findings.append(_cycle_finding(
+            "PERSPECTIVE_PAIR_REQUIRED", path + ".perspectives",
+            "A pairwise comparison requires exactly two separately identified perspectives.",
+        ))
+        perspectives = perspectives if isinstance(perspectives, list) else []
+    required_text = ("id", "origin_ref", "context", "scope")
+    required_lists = ("foundation_refs", "claim_refs", "evidence_refs", "limitations", "unknowns")
+    allowed_relative_scopes = {"NARROWER", "BROADER", "INCOMPARABLE"}
+    for index, perspective in enumerate(perspectives):
+        item_path = path + ".perspectives[" + str(index) + "]"
+        if not isinstance(perspective, Mapping):
+            findings.append(_cycle_finding(
+                "PERSPECTIVE_RECORD_INVALID", item_path,
+                "Perspective entries must be objects; malformed entries are rejected without exceptions.",
+            ))
+            continue
+        for key in required_text:
+            if not _cycle_text(perspective.get(key)):
+                findings.append(_cycle_finding(
+                    "PERSPECTIVE_FIELD_REQUIRED", item_path + "." + key,
+                    key + " must be a non-empty string.",
+                ))
+        pid = perspective.get("id")
+        if _cycle_text(pid):
+            perspective_ids.append(pid)
+        relative_scope = perspective.get("relative_scope")
+        if not isinstance(relative_scope, str) or relative_scope not in allowed_relative_scopes:
+            findings.append(_cycle_finding(
+                "PERSPECTIVE_RELATIVE_SCOPE_INVALID", item_path + ".relative_scope",
+                "Relative scope must be NARROWER, BROADER or INCOMPARABLE.",
+            ))
+        epistemic_status = perspective.get("epistemic_status")
+        if not isinstance(epistemic_status, str) or epistemic_status not in ALLOWED_DOMAIN_EPISTEMIC_STATES:
+            findings.append(_cycle_finding(
+                "PERSPECTIVE_EPISTEMIC_STATUS_INVALID", item_path + ".epistemic_status",
+                "Perspective epistemic status must use an explicit domain state.",
+            ))
+        for key in required_lists:
+            values = perspective.get(key)
+            if not isinstance(values, list) or any(not isinstance(value, str) or not value.strip() for value in values):
+                findings.append(_cycle_finding(
+                    "PERSPECTIVE_LIST_INVALID", item_path + "." + key,
+                    key + " must be an array of non-empty strings; an empty array is explicit, not missing.",
+                ))
+    if len(perspective_ids) != len(set(perspective_ids)):
+        findings.append(_cycle_finding(
+            "PERSPECTIVE_IDENTITIES_COLLAPSED", path + ".perspectives",
+            "The two perspectives must retain distinct stable identities.",
+        ))
+    if exchange.get("scope_relation") == "NESTED":
+        scopes = [item.get("relative_scope") for item in perspectives if isinstance(item, Mapping) and isinstance(item.get("relative_scope"), str)]
+        if set(scopes) != {"NARROWER", "BROADER"}:
+            findings.append(_cycle_finding(
+                "NESTED_PERSPECTIVE_ORDER_UNRESOLVED", path + ".perspectives",
+                "A nested comparison must identify one narrower and one broader perspective.",
+            ))
+
+    for key, expected in (
+        ("preserve_both_identities", True),
+        ("discard_before_investigation", False),
+        ("automatic_equivalence", False),
+        ("automatic_merge", False),
+        ("feedback_updates_both", True),
+    ):
+        if exchange.get(key) is not expected:
+            findings.append(_cycle_finding(
+                "PERSPECTIVE_RECIPROCITY_POLICY_INVALID", path + "." + key,
+                "Perspective exchange must preserve identity, avoid premature discard/equivalence/merge and update both directions.",
+            ))
+
+    comparison = exchange.get("comparison")
+    if not isinstance(comparison, Mapping):
+        findings.append(_cycle_finding(
+            "PERSPECTIVE_COMPARISON_REQUIRED", path + ".comparison",
+            "Both directional assessments are required.",
+        ))
+        comparison = {}
+    for direction in ("A_TO_B", "B_TO_A"):
+        item = comparison.get(direction)
+        item_path = path + ".comparison." + direction
+        if not isinstance(item, Mapping):
+            findings.append(_cycle_finding(
+                "PERSPECTIVE_DIRECTION_ASSESSMENT_REQUIRED", item_path,
+                "Each direction must be assessed or explicitly marked not applicable with a reason.",
+            ))
+            continue
+        status = item.get("status")
+        if not isinstance(status, str) or status not in {"ASSESSED", "NOT_APPLICABLE_WITH_REASON"}:
+            findings.append(_cycle_finding(
+                "PERSPECTIVE_DIRECTION_STATUS_INVALID", item_path + ".status",
+                "Directional status must be ASSESSED or NOT_APPLICABLE_WITH_REASON.",
+            ))
+        if status == "ASSESSED" and not _cycle_text(item.get("result")):
+            findings.append(_cycle_finding(
+                "PERSPECTIVE_ASSESSMENT_RESULT_REQUIRED", item_path + ".result",
+                "An assessed direction requires an explicit result, including when it finds no new contribution.",
+            ))
+        if status == "NOT_APPLICABLE_WITH_REASON" and not _cycle_text(item.get("reason")):
+            findings.append(_cycle_finding(
+                "PERSPECTIVE_NOT_APPLICABLE_REASON_REQUIRED", item_path + ".reason",
+                "A non-applicable direction requires a reason.",
+            ))
+        for key in (
+            "new_observations", "candidate_foundation_refs", "candidate_principle_refs",
+            "candidate_law_refs", "candidate_rule_refs", "candidate_affected_rung_refs",
+        ):
+            values = item.get(key)
+            if not isinstance(values, list) or any(not isinstance(value, str) or not value.strip() for value in values):
+                findings.append(_cycle_finding(
+                    "PERSPECTIVE_ASSESSMENT_LIST_INVALID", item_path + "." + key,
+                    key + " must be an explicit array of non-empty strings.",
+                ))
+
+    if not _cycle_text(exchange.get("fruit_ref")):
+        findings.append(_cycle_finding(
+            "PERSPECTIVE_THIRD_ELEMENT_REQUIRED", path + ".fruit_ref",
+            "The relation must reserve an independent third-element/fruit identity.",
+        ))
+    fruit_status = exchange.get("fruit_status")
+    if not isinstance(fruit_status, str) or fruit_status not in ALLOWED_FRUIT_STATUSES:
+        findings.append(_cycle_finding(
+            "PERSPECTIVE_FRUIT_STATUS_INVALID", path + ".fruit_status",
+            "Fruit status must distinguish hypothesis, observation, validation and non-observation.",
+        ))
+    fruit_evidence = exchange.get("fruit_evidence_refs")
+    if not isinstance(fruit_evidence, list) or any(not isinstance(value, str) or not value.strip() for value in fruit_evidence):
+        findings.append(_cycle_finding(
+            "PERSPECTIVE_FRUIT_EVIDENCE_INVALID", path + ".fruit_evidence_refs",
+            "Fruit evidence references must be an explicit array of non-empty strings.",
+        ))
+    elif fruit_status == "VALIDATED" and not fruit_evidence:
+        findings.append(_cycle_finding(
+            "PERSPECTIVE_VALIDATED_FRUIT_WITHOUT_EVIDENCE", path + ".fruit_evidence_refs",
+            "A validated fruit requires evidence references.",
+        ))
+    provenance = exchange.get("provenance_refs")
+    if not isinstance(provenance, list) or not provenance or any(not isinstance(value, str) or not value.strip() for value in provenance):
+        findings.append(_cycle_finding(
+            "PERSPECTIVE_PROVENANCE_REQUIRED", path + ".provenance_refs",
+            "Perspective comparison requires source provenance.",
+        ))
+    errors = [item for item in findings if item["severity"] == "ERROR"]
+    return {"valid": not errors, "error_count": len(errors), "findings": findings}
+
+
 def validate_dual_triad_cycle(cycle: Any, max_depth: int = 64) -> dict[str, Any]:
     """Validate two distinct poles, their first-class relation and three simultaneous modes."""
     findings: list[dict[str, str]] = []
@@ -1697,6 +1867,52 @@ def validate_dual_triad_cycle(cycle: Any, max_depth: int = 64) -> dict[str, Any]
             if not isinstance(actual, list) or any(not isinstance(x, str) for x in actual) or set(actual) != values:
                 findings.append(_cycle_finding("AXIS_FRAME_INVALID", "axes." + axis, "Axis must preserve its canonical three coordinates."))
 
+    perspective_exchange_valid: bool | None = None
+    if cycle.get("domain") == "perspective_comparison":
+        exchange = cycle.get("perspective_exchange")
+        perspective_result = _validate_perspective_exchange(exchange)
+        perspective_exchange_valid = perspective_result["valid"]
+        findings.extend(
+            {**item, "path": "perspective_exchange." + item["path"]}
+            for item in perspective_result["findings"]
+        )
+        if isinstance(exchange, Mapping):
+            perspectives = exchange.get("perspectives")
+            poles = cycle.get("poles")
+            if isinstance(perspectives, list) and len(perspectives) == 2 and all(isinstance(item, Mapping) for item in perspectives):
+                perspective_ids = [item.get("id") for item in perspectives]
+                pole_ids = [item.get("id") for item in poles] if isinstance(poles, list) and all(isinstance(item, Mapping) for item in poles) else []
+                if all(_cycle_text(value) for value in perspective_ids) and perspective_ids != pole_ids:
+                    findings.append(_cycle_finding(
+                        "PERSPECTIVE_POLE_IDENTITY_MISMATCH", "perspective_exchange.perspectives",
+                        "Perspective A/B identities must match the dual-cycle pole order A/B.",
+                    ))
+                origins = [item.get("origin_ref") for item in perspectives]
+                provenance = exchange.get("provenance_refs")
+                if all(_cycle_text(value) for value in origins) and isinstance(provenance, list) and not set(origins).issubset(set(value for value in provenance if isinstance(value, str))):
+                    findings.append(_cycle_finding(
+                        "PERSPECTIVE_ORIGIN_PROVENANCE_INCOMPLETE", "perspective_exchange.provenance_refs",
+                        "Provenance must include the origin of both perspectives.",
+                    ))
+            relation = cycle.get("relation")
+            if isinstance(relation, Mapping):
+                directions = relation.get("directions")
+                if not isinstance(directions, list) or set(value for value in directions if isinstance(value, str)) != set(DUAL_DIRECTIONS):
+                    findings.append(_cycle_finding(
+                        "PERSPECTIVE_RELATION_NOT_RECIPROCAL", "relation.directions",
+                        "A perspective-comparison relation must preserve both A_TO_B and B_TO_A directions.",
+                    ))
+                if relation.get("fruit_ref") != exchange.get("fruit_ref"):
+                    findings.append(_cycle_finding(
+                        "PERSPECTIVE_THIRD_ELEMENT_REF_MISMATCH", "perspective_exchange.fruit_ref",
+                        "The perspective relation and dual-cycle relation must reference the same third element.",
+                    ))
+    elif "perspective_exchange" in cycle:
+        findings.append(_cycle_finding(
+            "PERSPECTIVE_DOMAIN_MISMATCH", "perspective_exchange",
+            "Perspective exchange metadata is only accepted on a perspective_comparison cycle.",
+        ))
+
     coordinates = cycle.get("active_coordinates", [])
     if not isinstance(coordinates, list):
         findings.append(_cycle_finding("ACTIVE_COORDINATES_INVALID", "active_coordinates", "Active coordinates must be an array."))
@@ -1709,7 +1925,7 @@ def validate_dual_triad_cycle(cycle: Any, max_depth: int = 64) -> dict[str, Any]
     if not _cycle_text(cycle.get("epistemic_status")):
         findings.append(_cycle_finding("CYCLE_EPISTEMIC_STATUS_REQUIRED", "epistemic_status", "Epistemic status must be explicit."))
     errors = [x for x in findings if x["severity"] == "ERROR"]
-    return {"valid": not errors, "error_count": len(errors), "warning_count": len(findings)-len(errors), "findings": findings, "cell_count": 27}
+    return {"valid": not errors, "error_count": len(errors), "warning_count": len(findings)-len(errors), "findings": findings, "cell_count": 27, "perspective_exchange_valid": perspective_exchange_valid}
 
 
 def validate_dual_triad_fabric(fabric: Any, max_depth: int = 64) -> dict[str, Any]:

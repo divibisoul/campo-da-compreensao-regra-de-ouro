@@ -162,3 +162,18 @@ Não se declara habilidade metafísica adquirida por uma IA. A manifestação de
 A investigação reabre diante de novo erro, conflito, evidência adversa, mudança relevante de SHA, falha do schema, falha do teste, alteração de owner/contrato/runtime, recuperação de fonte canônica ou fruto/efeito adverso que modifique as conclusões.
 
 A regra de encerramento é: não basta o mecanismo proteger o sistema; ele precisa provar que não se tornou um novo ponto cego.
+
+
+## 8. Addendum — perspectivas de amplitude, lacunas e descida retrospectiva
+
+A autoaplicação da Regra de Ouro também deve reabrir quando surgir uma perspectiva de amplitude diferente, uma lacuna de definição ou uma nova dependência que altere a compreensão de mecanismos já registrados.
+
+- Preservar cada perspectiva com identidade, origem, escopo e estado epistêmico. Comparar A→B e B→A; registrar o terceiro fruto separadamente. Não descartar, fundir ou declarar equivalência automaticamente.
+- Tratar rótulo sem definição como GAP/UNKNOWN/NOT_DEFINED, não como inexistência nem como autorização para inventar. Abrir investigações ramificadas e rastrear dependências.
+- Toda regra acionável nova deve ser avaliada em relação aos degraus anteriores. A atualização é aditiva e retrospectiva; não reescreve o estado histórico.
+- A API de descida retroativa e o grafo genealógico são mecanismos especializados registrados nas PRs filhas #49 e #51. Sua existência não significa que o engine global já os execute.
+- Acolhimento universal da entrada não remove gates de autorização, segurança, custo, permissão ou caráter.
+
+**Reopen triggers adicionais:** perspectiva divergente com contribuição recíproca; lacuna que revele novas dependências; nova regra que exija descida; mudança em ownership/contrato/proveniência/CI de uma perna federada; confusão entre registrar entrada e autorizar execução.
+
+O conjunto de sete mecanismos REC-01..REC-07 permanece preservado. Este addendum amplia a reabertura global sem criar um oitavo mecanismo duplicado.

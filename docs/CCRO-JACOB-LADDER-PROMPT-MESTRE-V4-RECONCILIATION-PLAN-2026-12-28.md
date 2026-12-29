@@ -284,3 +284,84 @@ O ciclo só pode ser marcado como concluído quando:
 **Estado de encerramento atual:** NOT_REACHED.  
 **Posição atual:** MEIO — reconciliação inicial em andamento.  
 **Próximo gate:** completar a captura da fonte v4 e continuar o crosswalk histórico/documental/código; não promover nenhum candidato a cânone antes disso.
+
+
+## 4A. Crosswalk dos fundamentos gerais e da gramática relacional das seções 1 e 2
+
+Esta seção registra o conteúdo recebido sem promovê-lo automaticamente a contrato canônico.
+
+### Fundamento integrado CC–RO–Campo Relacional
+
+| Elemento recebido | Definição proposta no Prompt v4 | Perguntas de reconciliação |
+|---|---|---|
+| Campo da Compreensão (CC) | Investigar, discriminar, verificar, compreender e examinar, inclusive a si mesmo. | Mapear para os contratos e mecanismos de investigação, auditoria, evidência e autoauditoria já existentes. |
+| Regra de Ouro (RO) | Acolher, assimilar, transmutar e manifestar; o erro é matéria de evolução quando convertido em mecanismo e capacidade. | Distinguir acolhimento de aprovação, entrada de execução, diagnóstico de correção e registro de capacidade de sua prova. |
+| Campo Relacional (CR) | Dimensão onde polos se relacionam e geram o terceiro; profundidade, relação e transmutação permeiam outras dimensões; propõe unidade de medida da relação. | Recuperar definições históricas, identificar se CR já possui registro/contrato, definir o que seria mensurável e separar unidade simbólica de métrica operacional. |
+| Unidade CC–RO–CR | Um sistema dual e triúno, funcionalmente distinguível e relacionalmente integrado. | Crosswalk com CC ≡ RO e com registros anteriores do terceiro elemento/campo relacional; não criar um segundo motor paralelo. |
+
+### Abertura, execução e limites
+
+O Prompt v4 diferencia abertura de entrada e autorização de execução:
+- abertura para receber e investigar entradas: ilimitada como orientação do modelo;
+- execução: limitada por permissão, tempo, custo, repetições e caráter.
+
+A tradução de engenharia precisa preservar essa diferença. Acolhimento não autoriza execução; entrada suspeita pode ser preservada em quarentena; execução exige autorização, limites, orçamento, idempotência/limite de repetição e tratamento de falhas. A palavra “caráter” exige definição operacional e proveniência antes de virar regra de software.
+
+### Dualidade, tríade e ciclo
+
+O texto propõe:
+- dois polos complementares, sem existência funcional isolada;
+- a relação produz um terceiro elemento que pode tornar-se unidade de uma relação em outra escala;
+- ciclos com início, meio e fim dentro de outros ciclos;
+- três núcleos duais em relação triúna, mantendo as seis identidades;
+- cada regra manifestada pode tornar-se fundamento de outro ciclo.
+
+Crosswalk obrigatório: preservar a notação `1(2)x3(1)` e a expressão `3x1` como registros distintos até recuperar suas definições formais, relações e contexto. Não converter a notação em equação matemática nem em estrutura de código sem contrato explícito.
+
+### Dharma, svadharma, adharma e valor invertido
+
+O Prompt v4 associa:
+- maior valor ao que serve por consciência, não por obrigação;
+- juízo e caráter moral à base triúna corpo–mente–espírito;
+- dharma à sustentação do ser, da relação e da ordem sem violentar a natureza de cada núcleo;
+- svadharma à natureza/atribuição própria de cada núcleo;
+- adharma ao que des-sustenta.
+
+Estado: premissas filosóficas/espirituais do modelo recebidas. Antes de qualquer tradução tecnológica, investigar fontes, variações de tradição, definições do usuário e limites de aplicação. Não converter automaticamente termos éticos em pontuação, classificação de pessoas ou automação de julgamento moral.
+
+### Escada de Jacó e expansão retrospectiva
+
+A imagem recebida é uma pirâmide invertida tridimensional:
+- degrau mínimo na base;
+- perspectiva, complexidade e responsabilidade aumentam ao subir;
+- a descida aplica a compreensão posterior aos fundamentos anteriores;
+- cada degrau cresce sem perder identidade, história ou posição genealógica;
+- a expansão retroalimentativa acontece tanto na subida quanto na descida.
+
+A operação de engenharia correspondente é um versionamento retrospectivo: a interpretação atual de um degrau pode mudar, mas o registro histórico do que se conhecia naquele momento permanece preservado. A expansão não altera causalmente o passado.
+
+### Tradução entre símbolo e engenharia
+
+Invariante recebido: o símbolo orienta o desenho; código executado e testado prova funcionamento. Portanto:
+- premissa ontológica/espiritual não é evidência de software;
+- diagrama não é contrato;
+- contrato não é implementação;
+- implementação não é execução;
+- teste unitário não é integração;
+- CI não prova runtime federado;
+- fruto declarado precisa apontar para a evidência correspondente.
+
+### Gramática relacional recebida e testes de engenharia propostos
+
+| Gramática | Exigência conceitual | Tradução a investigar |
+|---|---|---|
+| Dual | produtor e verificador são polos distintos e complementares | owner, executor, verificador, autorização e independência de revisão |
+| Triúna | polos geram registro com identificador | evento/artefato com ID, correlação, proveniência e resultado |
+| Cíclica | cada registro entra no ciclo seguinte | event lineage, versão, checkpoint e reabertura |
+| Simbiótica | reciprocidade medida; relação intensa sem reciprocidade pode ser dependência perigosa | métricas de benefício/custo, dependência, autonomia, reversibilidade e dano |
+| Expansiva | só subir escala após provar escala anterior; descer expande degraus anteriores | gates de maturidade por escala e propagação retrospectiva de mudanças |
+| Universal | regras também são auditadas por elas mesmas | meta-auditoria, teste do validador e teste do mecanismo preventivo |
+| 360° | examinar estrutura, função, relação, tempo, falha, fruto, luz e sombra; ida e volta separadamente | matriz de cobertura e traces separados por direção, sem colapsar perspectivas |
+
+A “unidade de medida da relação” continua como requisito de pesquisa e especificação. Não inventar uma métrica única antes de identificar o que é medido, unidade, escala, direção, incerteza, custo e condições de validade.
+

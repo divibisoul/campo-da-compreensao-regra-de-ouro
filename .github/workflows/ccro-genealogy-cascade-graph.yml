@@ -108,6 +108,9 @@ jobs:
           assert len(source_meta["source_node_ids"]) == 13
           assert source_meta["primary_source_per_df_fplr_record_mapped"] == 0
           assert "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001" in nodes
+          assert nodes["DISCIPLINE-SRC-04"]["source_record"]["epistemic_type"] == "IMPOSSIBILITY_RESULT_UNDER_STATED_MODEL"
+          assert nodes["DISCIPLINE-SRC-10"]["source_record"]["source_type"] == "VOLUNTARY_PUBLIC_RISK_FRAMEWORK"
+          assert nodes["DISCIPLINE-SRC-01"]["source_record"]["source_type"] == "CONSENSUS_BASED_BODY_OF_KNOWLEDGE"
           assert all(f"GAP-{i:03d}" in nodes for i in range(1, 11))
           assert nodes["GAP-004"]["status"] == "BLOCKED_SOURCE"
           assert nodes["GAP-010"]["status"] == "NOT_DEMONSTRATED"

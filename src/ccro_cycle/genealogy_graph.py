@@ -321,6 +321,16 @@ def validate_self_control_architecture(graph: Any) -> dict[str, Any]:
     gap = node_by_id.get(gap_id) if _text(gap_id) else None
     if not isinstance(gap, Mapping) or gap.get("kind") != "GAP" or gap.get("status") != "BLOCKED_SOURCE":
         findings.append(_finding("SELF_CONTROL_ORGAN_DEPENDENCY_GAP_REQUIRED", "self_control_architecture.dependency_gap_node_id", "The unenumerated twelfth dependency must remain an explicit blocked source gap."))
+    historical_gap_ids = metadata.get("historical_gap_node_ids")
+    if not isinstance(historical_gap_ids, list) or len(historical_gap_ids) != 10:
+        findings.append(_finding("SELF_CONTROL_HISTORICAL_GAPS_REQUIRED", "self_control_architecture.historical_gap_node_ids", "The ten initial source gaps must remain represented."))
+    else:
+        for gap_id in historical_gap_ids:
+            gap_node = node_by_id.get(gap_id)
+            if not isinstance(gap_node, Mapping) or gap_node.get("kind") != "GAP":
+                findings.append(_finding("SELF_CONTROL_HISTORICAL_GAP_INVALID", "nodes." + str(gap_id), "Historical source gap must resolve as a GAP node."))
+            if (center_id, gap_id, "HAS_GAP") not in edge_set:
+                findings.append(_finding("SELF_CONTROL_HISTORICAL_GAP_EDGE_REQUIRED", "edges", "The 1-30-1 architecture must retain the historical gap: " + str(gap_id) + "."))
 
     rro5 = node_by_id.get("R_ro-5", {})
     if isinstance(rro5, Mapping) and rro5.get("gate_mapping_state") != "BLOCKED_NO_SOURCE_EQUIVALENCE":

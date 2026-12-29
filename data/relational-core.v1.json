@@ -546,6 +546,13 @@
         "definition": "O fruto é resultado de uma relação e fonte de retroalimentação; não é idêntico à regra, à lei ou à própria relação.",
         "scope": "CCRO_RELATIONAL_GOVERNANCE",
         "epistemic_status": "MODEL_INTERPRETATION"
+      },
+      {
+        "id": "P-UNIVERSAL-COVERAGE-001",
+        "name": "Cobertura recíproca universal",
+        "definition": "Toda aplicação CC–RO deve examinar reciprocamente Campo e Regra em todas as dimensões pertinentes do objeto e do próprio processo, declarando escopo, dimensões não aplicáveis, lacunas e relações retroalimentadas; cobertura não presume verdade nem execução.",
+        "scope": "CCRO_RELATIONAL_GOVERNANCE",
+        "epistemic_status": "MODEL_INTERPRETATION"
       }
     ],
     "laws": [
@@ -708,6 +715,23 @@
         "relation_depth": "FEDERATED",
         "mechanism_refs": [
           "MECH-CHANGE-001"
+        ],
+        "epistemic_status": "MODEL_INTERPRETATION",
+        "scope": "CCRO_OPERATIONAL_GOVERNANCE"
+      },
+      {
+        "id": "RULE-UNIVERSAL-CCRO-APPLICATION-001",
+        "name": "Aplicação universal recíproca CC–RO",
+        "definition": "Em cada operação autorizada, aplicar CC à RO e RO ao CC, incluindo CC×CC, RO×RO, CC×RO e RO×CC; examinar objeto, agente, fundamentos, princípios, leis, regras, identidades, relações, perspectivas, dimensões, instrumentos, operações, registros e frutos pertinentes; declarar lacunas e não aplicabilidades; preservar proveniência; transformar somente dentro do escopo autorizado; testar, observar e validar sem saltar estados.",
+        "foundation_ref": "F-PROVENANCE-001",
+        "principle_ref": "P-UNIVERSAL-COVERAGE-001",
+        "law_refs": [
+          "LAW-SYSTEMIC-001",
+          "LAW-RELATIONAL-001"
+        ],
+        "relation_depth": "RECURSIVE",
+        "mechanism_refs": [
+          "MECH-CCRO-RECURSIVE-001"
         ],
         "epistemic_status": "MODEL_INTERPRETATION",
         "scope": "CCRO_OPERATIONAL_GOVERNANCE"
@@ -975,6 +999,34 @@
         "to_ref": "FRUIT-RELATIONAL-001",
         "relation_kind": "MANIFESTATION_RESULT",
         "simultaneous": true
+      },
+      {
+        "id": "LREL-FP-UNIVERSAL-001",
+        "from_ref": "F-PROVENANCE-001",
+        "to_ref": "P-UNIVERSAL-COVERAGE-001",
+        "relation_kind": "MUTUAL_CONDITIONING",
+        "simultaneous": true
+      },
+      {
+        "id": "LREL-PL-UNIVERSAL-001",
+        "from_ref": "P-UNIVERSAL-COVERAGE-001",
+        "to_ref": "LAW-SYSTEMIC-001",
+        "relation_kind": "ORIENTATION_AND_CONSTRAINT",
+        "simultaneous": true
+      },
+      {
+        "id": "LREL-LR-UNIVERSAL-001",
+        "from_ref": "LAW-SYSTEMIC-001",
+        "to_ref": "RULE-UNIVERSAL-CCRO-APPLICATION-001",
+        "relation_kind": "SITUATED_MANIFESTATION",
+        "simultaneous": true
+      },
+      {
+        "id": "LREL-RF-UNIVERSAL-001",
+        "from_ref": "RULE-UNIVERSAL-CCRO-APPLICATION-001",
+        "to_ref": "FRUIT-RELATIONAL-001",
+        "relation_kind": "MANIFESTATION_RESULT",
+        "simultaneous": true
       }
     ],
     "fruit_feedback": {
@@ -983,7 +1035,8 @@
         "F-BS-001",
         "P-VL-001",
         "LAW-RELATIONAL-001",
-        "RULE-CCRO-RECURSIVE-001"
+        "RULE-CCRO-RECURSIVE-001",
+        "RULE-UNIVERSAL-CCRO-APPLICATION-001"
       ],
       "status": "NOT_OBSERVED",
       "classification": "INDETERMINATE"
@@ -1021,7 +1074,8 @@
             "P-RECIPROCAL-001",
             "P-ACCUMULATIVE-001",
             "P-FAITH-001",
-            "P-FRUIT-001"
+            "P-FRUIT-001",
+            "P-UNIVERSAL-COVERAGE-001"
           ],
           "meaning": "Orientações que emergem das relações entre fundamentos."
         },
@@ -1045,7 +1099,8 @@
             "RULE-SARA-CONTINUITY-OWNER-001",
             "RULE-FAITH-NONCOERCION-001",
             "RULE-FRUIT-SEPARATION-001",
-            "RULE-NONDESTRUCTIVE-CHANGE-001"
+            "RULE-NONDESTRUCTIVE-CHANGE-001",
+            "RULE-UNIVERSAL-CCRO-APPLICATION-001"
           ],
           "meaning": "Delimitadores contextuais de passagem, autorização e limite."
         },
@@ -1812,7 +1867,8 @@
             "principles": {
               "refs": [
                 "P-RECIPROCAL-001",
-                "P-ACCUMULATIVE-001"
+                "P-ACCUMULATIVE-001",
+                "P-UNIVERSAL-COVERAGE-001"
               ],
               "coverage_state": "REGISTERED_PARTIAL",
               "unresolved_slots": [
@@ -1834,7 +1890,8 @@
                 "RULE-FAIL-CLOSED-001",
                 "RULE-EVIDENCE-GATED-001",
                 "RULE-SARA-CONTINUITY-OWNER-001",
-                "RULE-NONDESTRUCTIVE-CHANGE-001"
+                "RULE-NONDESTRUCTIVE-CHANGE-001",
+                "RULE-UNIVERSAL-CCRO-APPLICATION-001"
               ],
               "coverage_state": "REGISTERED_PARTIAL",
               "unresolved_slots": [
@@ -1880,7 +1937,9 @@
               "RULE-FAIL-CLOSED-001",
               "RULE-EVIDENCE-GATED-001",
               "RULE-SARA-CONTINUITY-OWNER-001",
-              "RULE-NONDESTRUCTIVE-CHANGE-001"
+              "RULE-NONDESTRUCTIVE-CHANGE-001",
+              "P-UNIVERSAL-COVERAGE-001",
+              "RULE-UNIVERSAL-CCRO-APPLICATION-001"
             ],
             "epistemic_status": "MODEL_INTERPRETATION"
           }

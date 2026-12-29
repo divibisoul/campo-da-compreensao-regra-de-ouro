@@ -706,3 +706,49 @@ Os sete repositórios enumerados no Prompt v4 estão atualmente com visibilidade
 **Estado:** a síntese técnica deste plano não contém exportação literal de conversas. Foi identificada uma fonte arquivística existente em branch pública com indicadores de conteúdo pessoal; não foi copiada, editada, removida ou reproduzida aqui. A revisão/migração dessa fonte permanece BLOCKED_PRIVACY até autorização explícita.
 
 **Posição atual do ciclo: MEIO avançado, com portão de privacidade aberto.** A propagação documental e o grafo candidato avançaram; a sincronização da genealogia empilhada, a reconciliação literal, a aplicação histórica e a prova federada continuam pendentes.
+
+
+## 4G. Expansão do grafo — essência CC–RO, Campo Relacional e seis identidades
+
+**Estado:** APPENDED / READ_BACK / CI_SUCCESS.  
+**PR:** #51, branch feat/ccro-genealogy-cascade-graph-20261228.  
+**HEAD:** 27197e9e197950d9b757aa15433434a625b62f85.
+
+O grafo candidato foi ampliado em quatro camadas append-only:
+1. Cinco famílias de prompts, perspectivas de amplitudes diferentes, fruto relacional, lacuna label-only e mecanismos de investigação/descida.
+2. Divindade Suprema como Provedor (premissa teológica), limite do degrau local, estrutura triúna 1(2)×3(1), fruto recursivo e limite de execução.
+3. Seis identidades distintas — Brahmā, Sarasvatī, Viṣṇu, Lakṣmī, Śiva e Śakti — com três pares recíprocos e três ciclos próprios, cada um com início, meio e fim.
+4. Campo da Compreensão, Regra de Ouro e Campo Relacional como um sistema com funções distintas; fruto triúno; lacuna explícita para a unidade de medida da relação; mecanismo de autoaplicação; separação entre símbolo/design e prova de engenharia; perspectiva 360°; Dharma/Svadharma e valor do serviço ligado a corpo–mente–espírito.
+
+**Read-back:** 69 nós, 123 arestas, quatro camadas; o último acréscimo desta etapa contém 11 nós e 23 arestas. Os seis nomes divinos são identidades separadas; as relações complementares são bidirecionais. As premissas teológicas/ontológicas permanecem RECEIVED, arestas PROPOSED, e não são apresentadas como evidência científica ou de runtime.
+
+**CI:** run push #15 (52435658104) SUCCESS; 331 testes; build de wheel e verificação de empacotamento do módulo genealogy_graph concluídos.
+
+A unidade de medida da relação permanece NOT_DEFINED. Nenhum valor, escala ou fórmula foi inventado. O grafo não é ainda um ledger persistente e não é chamado pelo engine global.
+
+## 4H. Última propagação de domínio — distinção CC/RO/CR por proprietário
+
+Os documentos de N03, SARA, N04, N05, N02 e JEV receberam uma seção de mapeamento funcional local. Cada seção:
+- distingue CC, RO e Campo Relacional sem afirmar identidade literal entre software e metafísica;
+- mantém a propriedade e o limite de execução do respectivo repositório;
+- registra a unidade de medida da relação como não definida;
+- preserva que o símbolo orienta o desenho e que código/teste/trace provam apenas o comportamento técnico dentro do escopo observado.
+
+| Repositório/PR | Último commit documental | CI deste último commit |
+|---|---|---|
+| N03 / nexus-aeternum-fusion #51 | b3bd62d6bd534501d877fdd74c3f3983121376a8 | Nenhum workflow encontrado para o commit documental. |
+| SARA #53 | c90c5bc18e8ef83ebe0a22af3aa94fcfa6c78de0 | PR workflow #24 (52435700612) estava queued na última consulta. |
+| N04 / nextjs-ai-chatbots #53 | f9d575fe6a2a1bca5bb75f7ded58461bc68534d3 | PR workflow #165 (52435705208) estava queued na última consulta. |
+| N05 / nextjs-ai-chatbot #55 | 34dee4b8b4d5a9944cf490dc373306bdcf2aa8b5 | PR workflow #9 (52435708945) estava queued na última consulta. |
+| N02 / Eternium- #65 | 3be980300ae71d53ab01323c5b87b330fddde1b8 | Nenhum workflow encontrado para o commit documental; o commit anterior de adapter tinha CI SUCCESS. |
+| JEV / jev-api #5 | a34f347e77e134f258fb33f928dca281f6fccba8 | Nenhum workflow encontrado para o commit documental; o commit anterior de fabric/contract tinha CI SUCCESS. |
+
+**Nota de escopo:** os workflows de SARA/N04/N05 estavam em fila, não aprovados. Os resultados anteriores (SARA #22, N04 #163, N05 #7, N02 #5 e JEV #36/#20/#37) continuam evidência dos commits anteriores, não substituem a execução no último commit documental.
+
+## 4I. Checkpoint final desta rodada
+
+- INÍCIO: fontes e cinco famílias recuperadas em síntese; prompts literais e a continuação do v4 após R9 não estão integralmente disponíveis.
+- MEIO: crosswalk, grafo de 69 nós/123 arestas, quatro camadas, atualizações documentais em sete repositórios e updates nas PRs ancestrais/filhas foram executados e lidos de volta.
+- FIM: não alcançado. Faltam sincronização autorizada das bases empilhadas, recuperação de fontes literais privadas, aplicação retroativa a cada rung histórico, ledger persistente, prova E2E federada e revisão de privacidade do arquivo arquivístico já existente em branch pública.
+
+**Posição:** MEIO avançado, com alguns subciclos locais concluídos (CI de grafo, autoaplicação e estrutural) e o ciclo global ainda aberto. A próxima ação não é reiniciar nem repetir comentários: é fechar os workflows pendentes de SARA/N04/N05, depois reconciliar as bases empilhadas sem rebase/merge não autorizado e resolver o portão de privacidade com o proprietário.

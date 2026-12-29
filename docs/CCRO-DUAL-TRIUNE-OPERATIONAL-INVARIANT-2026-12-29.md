@@ -254,3 +254,34 @@ Foram adicionados 21 nós e 39 relações. As relações preservam o contrato do
 **Contagens não intercambiáveis:** o grafo CC–RO desta branch tem agora 115 nós e 206 relações; a planilha MAR v2 tem 115 nós e 313 relações. A igualdade de número de nós é coincidência, não identidade de grafos. Os 21 registros integrados não representam importação integral dos 115 nós/313 vínculos do MAR.
 
 **Estado:** registros e relações recebidos/candidatos; não promover M01–M10 ou DG-01–DG-07 a runtime atual sem evidência própria.
+
+
+## 15. Integração genealógica dos 25 identificadores F_ro/P_ro/L_ro/R_ro
+
+Os 25 identificadores de origem da seção 12 da habilidade universal foram acrescentados ao grafo como aliases recebidos, sem convertê-los em IDs globais canônicos:
+
+- 6 fundamentos: `F_ro-1..F_ro-6`;
+- 7 princípios: `P_ro-1..P_ro-7`;
+- 7 leis/restrições: `L_ro-1..L_ro-7`;
+- 5 regras: `R_ro-1..R_ro-5`.
+
+Foram adicionados 39 vínculos genealógicos F→P→L→R candidatos, 31 crosswalks potenciais e um vínculo para a lacuna do Gate 1=2 universos. O total da camada é 26 nós (25 aliases + 1 GAP) e 71 arestas.
+
+- 24 registros permanecem `RECEIVED`, aguardando crosswalk e revisão semântica.
+- `R_ro-5` permanece `BLOCKED_SOURCE`; U1/U2/U3, independência das evidências, regra de contagem e escopo do gate não foram recuperados.
+- `GAP-RO-GATE-1-2-UNIVERSES` preserva a lacuna sem inventar as definições.
+- As arestas `DERIVES_FROM` e `POTENTIAL_CROSSWALK_TO` estão `PROPOSED`; a estrutura não promove os aliases a cânone.
+
+O grafo CC–RO está agora em 141 nós e 277 relações. Isso ainda não representa importação integral do mapa MAR de 115 nós/313 relações nem integração dos 19 órgãos/3 portões no runtime.
+
+## 16. Famílias de regras: não confundir famílias com IDs canônicos
+
+`data/ccro-rule-family-inventory.v1.json` preserva 18 famílias conceituais (`CCRO-FAM-01..18`), quatro relações recursivas, cinco modos de falha conhecidos, dez etapas de ciclo de vida requeridas, cinco bloqueadores globais e onze candidatos de dependência de órgãos.
+
+O próprio inventário declara que:
+- os 18 IDs de família não são IDs RG;
+- as associações candidatas a RG não são equivalências;
+- nenhum novo número RG foi alocado;
+- promoção exige Auditoria de Conflitos, formulação original, reconciliação com a Tocha, proveniência e revisão das sobreposições.
+
+O snapshot de origem registra 127 regras indexadas, 168 registros na Tocha v20, 6 formulações canônicas ausentes, 4 IDs referenciados não registrados e zero regras com ciclo executado naquele inventário. Esses números são um snapshot datado da fonte, não uma medição atual do HEAD. As famílias e seus crosswalks devem ser reconciliados com a Tocha, 19 órgãos e owners reais antes de integração adicional.

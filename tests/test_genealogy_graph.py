@@ -585,6 +585,8 @@ class GenealogyGraphTests(unittest.TestCase):
             self.assertTrue(edge["evidence_refs"])
             self.assertEqual(edge["validation"]["decision"], "VALIDATED_PARTIAL_SUPPORT")
         self.assertEqual(nodes["DF-P04"]["status"], "CANDIDATE")
+        self.assertEqual(nodes["DF-P04"]["source_support_state"], "PARTIAL_VALIDATED")
+        self.assertEqual(len(nodes["DF-P04"]["source_support_edge_ids"]), 2)
         self.assertEqual(nodes["DISCIPLINE-SRC-02"]["crosswalk_state"], "PARTIAL_CROSSWALK_VALIDATION")
         self.assertEqual(nodes["DISCIPLINE-SRC-03"]["crosswalk_state"], "PARTIAL_CROSSWALK_VALIDATION")
         self.assertTrue(validate_genealogy_graph(self.graph)["valid"])

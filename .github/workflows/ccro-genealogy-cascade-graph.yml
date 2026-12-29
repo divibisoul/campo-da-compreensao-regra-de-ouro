@@ -50,6 +50,8 @@ jobs:
           import json
           from ccro_cycle.genealogy_graph import validate_ccro_operation_topology, validate_genealogy_graph, validate_self_control_architecture
           from ccro_cycle.genealogy_graph import NODE_STATUSES
+          from ccro_cycle.genealogy_graph import GAP_STATUSES
+          assert "NOT_DEMONSTRATED" in GAP_STATUSES
           assert "NOT_DEMONSTRATED" in NODE_STATUSES
           graph = json.loads(Path("data/ccro-prompt-v4-candidate-genealogy.v1.json").read_text(encoding="utf-8"))
           topology = validate_ccro_operation_topology(graph)

@@ -100,3 +100,48 @@ Reabrir quando:
 ## 10. Limite atual
 
 Este documento e o grafo candidato registram a habilidade e sua genealogia. O próximo estágio de manifestação técnica requer integração explícita com o motor e persistência existentes, testes unitários/contratuais e evidência de execução. Nenhuma dessas etapas é presumida concluída por este registro.
+
+## 11. Reconciliação aditiva com registros anteriores — 2026-12-29
+
+Esta seção não cria fundamentos, princípios, leis ou regras paralelos quando já existe registro anterior funcionalmente correspondente. Ela liga a habilidade candidata aos artefatos recuperados e mantém separados os estados documental, estrutural e de runtime.
+
+### 11.1 Relações genealógicas identificadas
+
+| Registro anterior | Relação com esta habilidade | Tratamento |
+|---|---|---|
+| `CAP-ROG-01` no Mapa de Dependências v2 | A Regra de Ouro já aparece como capacidade intrínseca do Campo, com auditoria, preservação, diagnóstico, correção proporcional, transformação, teste, reauditoria e prevenção. | Reutilizar; ampliar sua reciprocidade com o CC sem duplicar a capacidade. |
+| `PRIN-RECIP-01` no Mapa de Dependências v2 | Já declara que capacidades são examinadas e aperfeiçoadas pelo Campo e que o Campo utiliza capacidades para examinar seus próprios componentes. | Tratar como ancestral conceitual direto de `CCRO-UE-P1/P2`; preservar a formulação anterior. |
+| `PROC-RECIP-01` no Mapa de Dependências v2 | Processo coordenador proposto para investigação mútua, sem implementação. | Relacionar à habilidade como mecanismo candidato; não declarar runtime. |
+| Seções 1–45 do backup mestre NOU-RGO | Lei fundamental, C1/C2, M01–M10, contratos, evidência, persistência, autoauditoria, reconciliação e fechamento. | Base operacional anterior; não substituir nem renumerar. |
+| Seções 46–49 do backup mestre NOU-RGO | Conversão evolutiva de falhas, propagação sistêmica, autoaplicação e posição rastreável do executor. | Dependências funcionais da nova habilidade; testar integração, não presumir. |
+| Seção 50 do backup mestre NOU-RGO | Inventário P01–P32, sobreposição de domínios, limites de T01–T14 e classificação de relações. | Reutilizar como mapa de conhecimento; preservar lacunas e estados. |
+| Seção 51 do backup mestre NOU-RGO | Decomposição de claims, vínculo exato à fonte, tipagem de afirmações e estados epistêmicos. | Reutilizar como contrato de proveniência e evidência. |
+| Mapa de Dependências v2 | 115 nós e 313 relações declaradas; integração recíproca conceitual/proposta, não runtime. | Fonte relacional prioritária para crosswalk; revalidar o arquivo e cada aresta antes de promoção. |
+| Genealogia recursiva de fundamentos no branch de trabalho | Três fundamentos registrados parcialmente, relações entre pares propostas e CORE-01..13 bloqueados por fonte. | Reutilizar a estrutura; não preencher raízes ausentes por inferência. |
+
+### 11.2 Relações F/P/L/R a preservar e investigar
+
+- `CCRO-UE-F1` relaciona-se a `CAP-ROG-01` e `PRIN-RECIP-01`: a capacidade e o princípio já reconhecem a reciprocidade entre Campo e capacidade.
+- `CCRO-UE-F2` relaciona-se à topologia 1–2–3–6, à expansão recursiva e à política de não impor container externo. A reconciliação precisa preservar as diferenças entre topologia ontológica, grafo de relações e genealogia.
+- `CCRO-UE-F3` relaciona-se a C1, M10, Evidence Binding, estados epistêmicos e ao princípio de que fruto é distinto de regra, relação ou mecanismo.
+- `CCRO-UE-P1` amplia `PRIN-RECIP-01` ao explicitar as quatro direções CC×CC, RO×RO, CC×RO e RO×CC.
+- `CCRO-UE-P2` relaciona-se ao escaneamento multilateral DG-04 e às dimensões transversais do mapa; cobertura deve ser declarada, não presumida.
+- `CCRO-UE-P3` relaciona-se a Unknown != Empty, aos estados epistêmicos e à regra de não converter possibilidade em fato.
+- `CCRO-UE-P4` relaciona-se a C1, M10, hash chain, grafo genealógico e retroalimentação sistêmica.
+- `CCRO-UE-L1/L2` devem ser verificadas contra `PROC-RECIP-01` e os contratos de cobertura existentes antes de qualquer canonização.
+- `CCRO-UE-L3/L4/L5` devem ser reconciliadas com Evidence Binding, persistência append-only, auditoria da própria Regra e ciclo de autoaplicação.
+- `CCRO-UE-R1..R6` são regras de aplicação propostas para os contratos existentes; não substituem regras históricas RG nem alteram M01–M10.
+
+### 11.3 Estado das fontes e lacunas que permanecem abertas
+
+- O Mapa de Dependências v2 declara 115 nós e 313 relações, mas sua própria aba LEIA-ME classifica a integração recíproca como conceitual/proposta; isso não prova execução.
+- CORE-01..CORE-13 permanecem sem nomes e proveniência canônica recuperados.
+- T01..T14 permanecem sem definições canônicas; CTC-01..14 são lentes provisórias e não devem substituí-las.
+- O Questionário de Fundação de 46 perguntas, os 77 itens e o Prompt-Mestre de 16 seções foram referidos em registros, mas seu texto literal integral não foi recuperado nesta rodada.
+- O inventário principal de regras na branch main apresenta 149 registros em 153 posições possíveis, com RG-135..RG-138 sem registro e formulações originais de RG-31, RG-32 e RG-99..RG-102 ausentes no material consultado.
+- Os 19 órgãos, três portões, oito estados, nove fases SDTAN e seis classes não podem ser considerados semanticamente completos apenas por seus slots existirem.
+- O documento candidato desta habilidade não demonstra integração no motor, ledger persistente, execução federada ou E2E.
+
+### 11.4 Estado desta reconciliação
+
+`CANDIDATE_WITH_ADDITIVE_CROSSWALK`. A habilidade está ligada a ancestrais documentais identificados, mas a canonização depende de recuperação das fontes originais, reconciliação de IDs e contratos, testes de integração e evidência de execução. Nenhum registro histórico foi substituído; nenhuma lacuna foi preenchida por suposição.

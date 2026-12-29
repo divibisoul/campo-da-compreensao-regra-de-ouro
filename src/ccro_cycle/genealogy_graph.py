@@ -468,7 +468,6 @@ def validate_discipline_fplr_inventory(graph: Any) -> dict[str, Any]:
         ("principle_node_ids", 15, "PRINCIPLE"),
         ("law_node_ids", 14, "LAW"),
         ("rule_node_ids", 16, "RULE"),
-        ("domain_node_ids", 15, "DISCIPLINE_DOMAIN"),
     )
     for field, count, kind in specs:
         values = metadata.get(field)
@@ -482,15 +481,16 @@ def validate_discipline_fplr_inventory(graph: Any) -> dict[str, Any]:
                 continue
             if node.get("status") != "CANDIDATE" or node.get("source_detail_state") != "SUMMARY_ONLY":
                 findings.append(_finding("DISCIPLINE_FPLR_PREMATURE_PROMOTION", "nodes." + str(node_id), "Cross-disciplinary records remain candidate/summary-only until primary sources and crosswalks are reviewed."))
-            if (registry_id, node_id, "HAS_CANDIDATE_FPLR_RECORD") not in edge_set and kind != "DISCIPLINE_DOMAIN":
+            if (registry_id, node_id, "HAS_CANDIDATE_FPLR_RECORD") not in edge_set:
                 findings.append(_finding("DISCIPLINE_FPLR_REGISTRY_EDGE_MISSING", "edges", "Inventory-to-record edge missing for " + str(node_id) + "."))
-            if kind == "DISCIPLINE_DOMAIN" and (registry_id, node_id, "HAS_DISCIPLINE_DOMAIN") not in edge_set:
-                findings.append(_finding("DISCIPLINE_DOMAIN_EDGE_MISSING", "edges", "Inventory-to-domain edge missing for " + str(node_id) + "."))
             if kind == "LAW" and not _text(node.get("law_kind")):
                 findings.append(_finding("DISCIPLINE_LAW_KIND_REQUIRED", "nodes." + str(node_id), "Every candidate law/restriction must preserve its epistemic class."))
             if kind == "RULE":
                 if any(source == node_id and relation == "DERIVES_FROM" for source, target, relation in edge_set):
                     findings.append(_finding("DISCIPLINE_RULE_CROSSWALK_PREMATURE", "nodes." + str(node_id), "No parent law is asserted until the primary-source crosswalk is reviewed."))
+    domain_catalog = metadata.get("domain_catalog")
+    if not isinstance(domain_catalog, list) or len(domain_catalog) != 15 or any(not isinstance(item, Mapping) or not _text(item.get("name")) for item in domain_catalog):
+        findings.append(_finding("DISCIPLINE_DOMAIN_CATALOG_INVALID", "discipline_fplr_inventory.domain_catalog", "The 15 discipline domains must be preserved as source names without inventing canonical IDs."))
     gap_id = metadata.get("primary_source_gap_node_id")
     gap = node_by_id.get(gap_id) if _text(gap_id) else None
     if not isinstance(gap, Mapping) or gap.get("kind") != "GAP" or gap.get("status") != "BLOCKED_SOURCE":

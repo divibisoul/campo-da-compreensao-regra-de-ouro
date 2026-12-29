@@ -78,21 +78,23 @@ def validate_genealogy_graph(graph: Any) -> dict[str, Any]:
             findings.append(_finding("GRAPH_NODE_ID_DUPLICATE", path + ".id", "Node IDs must be unique."))
         else:
             node_by_id[node_id] = node
-        if node.get("kind") not in NODE_KINDS:
+        kind = node.get("kind")
+        status_value = node.get("status")
+        if not isinstance(kind, str) or kind not in NODE_KINDS:
             findings.append(_finding("GRAPH_NODE_KIND_INVALID", path + ".kind", "Node kind is not supported."))
-        if node.get("status") not in NODE_STATUSES:
+        if not isinstance(status_value, str) or status_value not in NODE_STATUSES:
             findings.append(_finding("GRAPH_NODE_STATUS_INVALID", path + ".status", "Node status is not supported."))
         refs = node.get("provenance_refs")
         if not isinstance(refs, list) or any(not _text(ref) for ref in refs) or not refs:
             findings.append(_finding("GRAPH_NODE_PROVENANCE_REQUIRED", path + ".provenance_refs", "Every node requires at least one provenance reference, including an explicit reference to a source gap."))
-        if node.get("status") in {"SOURCE_MISSING", "NOT_DEFINED", "UNKNOWN", "BLOCKED_SOURCE"} and not _text(node.get("missing_reason")):
+        if isinstance(status_value, str) and status_value in {"SOURCE_MISSING", "NOT_DEFINED", "UNKNOWN", "BLOCKED_SOURCE"} and not _text(node.get("missing_reason")):
             findings.append(_finding("GRAPH_NODE_GAP_REASON_REQUIRED", path + ".missing_reason", "Unknown or source-blocked nodes require an explicit reason."))
         evidence = node.get("evidence_refs", [])
         if not isinstance(evidence, list) or any(not _text(ref) for ref in evidence):
             findings.append(_finding("GRAPH_NODE_EVIDENCE_INVALID", path + ".evidence_refs", "evidence_refs must be a list of non-empty strings."))
-        if node.get("status") in {"TESTED", "OBSERVED"} and not evidence:
+        if isinstance(status_value, str) and status_value in {"TESTED", "OBSERVED"} and not evidence:
             findings.append(_finding("GRAPH_NODE_EVIDENCE_REQUIRED", path + ".evidence_refs", "TESTED or OBSERVED nodes require evidence references."))
-        if node.get("kind") == "GAP" and node.get("status") not in {"SOURCE_MISSING", "NOT_DEFINED", "UNKNOWN", "BLOCKED_SOURCE"}:
+        if kind == "GAP" and (not isinstance(status_value, str) or status_value not in {"SOURCE_MISSING", "NOT_DEFINED", "UNKNOWN", "BLOCKED_SOURCE"}):
             findings.append(_finding("GRAPH_GAP_STATUS_INVALID", path + ".status", "A GAP node must remain explicitly unresolved."))
 
     edge_ids: set[str] = set()
@@ -115,9 +117,9 @@ def validate_genealogy_graph(graph: Any) -> dict[str, Any]:
         target = edge.get("target_id")
         relation = edge.get("relation")
         status = edge.get("status")
-        if relation not in EDGE_RELATIONS:
+        if not isinstance(relation, str) or relation not in EDGE_RELATIONS:
             findings.append(_finding("GRAPH_EDGE_RELATION_INVALID", path + ".relation", "Edge relation is not supported."))
-        if status not in EDGE_STATUSES:
+        if not isinstance(status, str) or status not in EDGE_STATUSES:
             findings.append(_finding("GRAPH_EDGE_STATUS_INVALID", path + ".status", "Edge status is not supported."))
         if _text(source) and source not in node_by_id:
             findings.append(_finding("GRAPH_EDGE_SOURCE_UNRESOLVED", path + ".source_id", "Edge source does not resolve to a node."))
@@ -210,7 +212,8 @@ def trace_foundations(graph: Mapping[str, Any], node_id: str) -> dict[str, Any]:
             foundations.add(current)
             paths.append(next_path)
             return
-        if kind == "GAP" or node.get("status") in {"SOURCE_MISSING", "NOT_DEFINED", "UNKNOWN", "BLOCKED_SOURCE"}:
+        status = node.get("status")
+        if kind == "GAP" or (isinstance(status, str) and status in {"SOURCE_MISSING", "NOT_DEFINED", "UNKNOWN", "BLOCKED_SOURCE"}):
             gaps.add(current)
             paths.append(next_path)
             return

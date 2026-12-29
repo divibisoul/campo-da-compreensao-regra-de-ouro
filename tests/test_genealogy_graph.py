@@ -390,5 +390,23 @@ class GenealogyGraphTests(unittest.TestCase):
         self.assertIn(("CAP-ROG-01", "CCRO-OP-TRIUNE", "POTENTIAL_CROSSWALK_TO"), edges)
         self.assertTrue(validate_genealogy_graph(self.graph)["valid"])
 
+
+    def test_ro_received_fplr_aliases_form_candidate_genealogy_without_canonization(self):
+        nodes = {item["id"]: item for item in self.graph["nodes"]}
+        expected = {
+            **{f"F_ro-{i}": "FOUNDATION" for i in range(1, 7)},
+            **{f"P_ro-{i}": "PRINCIPLE" for i in range(1, 8)},
+            **{f"L_ro-{i}": "LAW" for i in range(1, 8)},
+            **{f"R_ro-{i}": "RULE" for i in range(1, 6)},
+        }
+        for node_id, kind in expected.items():
+            self.assertIn(node_id, nodes)
+            self.assertEqual(nodes[node_id]["kind"], kind)
+            self.assertEqual(nodes[node_id]["source_detail_state"], "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID")
+        self.assertEqual(nodes["R_ro-5"]["status"], "BLOCKED_SOURCE")
+        self.assertIn("U1, U2 e U3", nodes["R_ro-5"]["missing_reason"])
+        self.assertEqual(nodes["GAP-RO-GATE-1-2-UNIVERSES"]["kind"], "GAP")
+        self.assertTrue(validate_genealogy_graph(self.graph)["valid"])
+
 if __name__ == "__main__":
     unittest.main()

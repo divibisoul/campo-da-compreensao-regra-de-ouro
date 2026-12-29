@@ -329,3 +329,21 @@ Cada fonte preserva tipo epistemológico, escopo, o que sustenta e limitações.
 **Nenhuma das 13 fontes foi ainda mapeada como suporte validado a um DF-F/P/L/R individual.** O gap de crosswalk permanece BLOCKED_SOURCE; o catálogo de 51 candidatos continua SUMMARY_ONLY. Não há promoção por semelhança lexical.
 
 O grafo CC–RO está em **314 nós e 552 relações**. CI #84 aprovou **352 testes**, incluindo o novo contrato de fontes primárias, todas as suítes focadas, wheel 0.7.0, paridade do modelo empacotado e proveniência.
+
+
+## 20. Segunda expansão interdisciplinar de fontes
+
+O registro externo foi ampliado de 13 para **28 fontes** em 15 áreas relacionadas, acrescentando informação, cibernética, variedade regulatória, neurofisiologia, neuropsicologia, inferência causal, decisão, evolução, epistemologia, ética computacional, linguística, autopoiese, teoria dos jogos, termodinâmica fora do equilíbrio e teoria geral dos sistemas.
+
+Foram adicionados 15 nós `DISCIPLINE_SOURCE` com tipo epistemológico e limitações explícitas. Exemplos de distinções preservadas:
+- Shannon: informação matemática ≠ significado semântico.
+- Ashby: variedade requerida sob hipóteses de regulação ≠ slogan universal.
+- Hodgkin–Huxley: modelo biofísico de um sistema neuronal específico ≠ lei de toda cognição.
+- Pearl: inferência causal depende de pressupostos e identificabilidade.
+- Popper: proposta epistemológica influente ≠ algoritmo universal de validação.
+- Maturana–Varela: autopoiese biológica ≠ auto-modificação de software.
+- Prigogine: não-equilíbrio e estruturas dissipativas dependem de condições físicas.
+
+As 28 fontes permanecem `UNMAPPED_SOURCE_REVIEW_PENDING`; nenhuma foi promovida a suporte validado de um DF-F/P/L/R individual. O crosswalk exige extração de hipóteses, escopo, limitações e mecanismo.
+
+O grafo CC–RO passa a **329 nós e 567 relações**. CI #94 aprovou 352 testes completos, suítes focadas, wheel 0.7.0 e proveniência. A aprovação valida o registro e seus contratos, não a verdade universal dos candidatos.

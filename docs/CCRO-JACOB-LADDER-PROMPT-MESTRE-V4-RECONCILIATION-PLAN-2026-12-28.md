@@ -688,7 +688,7 @@ No snapshot de main 3325cfa8960f4624a5e00d691edb6e0e92f4b3ef:
 |---|---|---|---|
 | #33 — genealogia geradora | feat/ccro-generative-genealogy-20261227 | Commit 7bf0663103a01d9f846b884908fcd9f4b6f55af9 no documento principal: perspectivas, lacunas e descida retrospectiva. | Nenhum workflow encontrado para esse commit documental. |
 | #40 — genealogia dos fundamentos | integration/ccro-foundation-genealogy-20261227-final-check | Commit 28af71b547befc337cc818345a2009ba349e2314 no documento principal: preservação de perspectivas, lacunas e retorno aos degraus anteriores. | Nenhum workflow encontrado para esse commit documental. |
-| #41 — fusão estrutural | feat/ccro-soul-structural-fusion-20261228 | Commit fbcc757d3b4580e5c9ffc98669314abcd4f86336 no documento de arquitetura. | Run push #56 (52435170634) estava em execução na última consulta; aguardar resultado. |
+| #41 — fusão estrutural | feat/ccro-soul-structural-fusion-20261228 | Commit fbcc757d3b4580e5c9ffc98669314abcd4f86336 no documento de arquitetura. | Run push #56 (52435170634) concluído SUCCESS. |
 | #47 — autoaplicação da RO | feat/ccro-ro-self-application-recovery-20261228 | Registro global ampliado para 10 gatilhos de reabertura; sete mecanismos originais preservados. Commits 2b85a14749a3c7cbb0a5bb161f5f5368c07e15ad, 867496db0bbcefc1927a28d9e770b870a24ad610 e 8cf52904f8004cac5f7e995ec7ea219b089e63db. | Push #28 (52435117982) e pull_request #29 (52435123272): SUCCESS; testes do gate e validação JSON Schema Draft 2020-12 passaram. |
 | #48 — reparação documental | feat/ccro-ro-self-application-repair-20261228 | Commit f5207e570d3f697df7a03f3ad3f37c40efa96867 acrescenta perspectivas, lacunas e descida retrospectiva ao documento. | Nenhum workflow encontrado para esse commit documental. |
 

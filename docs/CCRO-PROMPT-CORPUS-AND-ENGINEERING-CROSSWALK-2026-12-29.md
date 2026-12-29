@@ -260,3 +260,17 @@ Portanto:
 4. Identificar duplicatas, especializações, extensões, tensões e contradições por relações tipadas.
 5. Recuperar os prompts literais ausentes da Biblioteca/conversas de origem; manter os 54 resumos como alvos, nunca como substitutos.
 6. Atualizar aditivamente a genealogia candidata e seus crosswalks; qualquer integração runtime exige contrato, ownership, testes e read-back próprios.
+
+
+
+## 11. Reauditoria cruzada das versões-fonte e do mapa MAR — 2026-12-29
+
+A comparação integral dos quatro arquivos-fonte do repositório confirmou uma linhagem aditiva, mas também uma colisão de numeração no arquivo sem sufixo. Os hashes, contagens e aliases estáveis estão registrados em `docs/CCRO-DUAL-TRIUNE-OPERATIONAL-INVARIANT-2026-12-29.md`, seções 11–13. Não renumerar nem fundir silenciosamente as fontes.
+
+A planilha `Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt` representa 115 nós, 313 relações e 23 casos listados; a aba `Arestas_298` e a aba `18_Testes` conservam nomes históricos desatualizados. O MAR v1.1 anterior registra 112 nós, 298 relações e 18 casos. A versão v2 adiciona a aba `Reciprocidade_v1`, que documenta `CAP-ROG-01`, `PRIN-RECIP-01` e `PROC-RECIP-01` em estado conceitual/proposto, sem runtime. O mapa mantém CORE-01..13, T01..T14 e matriz histórica bloqueados por fonte; P01..P32 são heterogêneos e não podem preencher as raízes por inferência.
+
+A aba de reciprocidade explicita ferramenta→Campo, Campo→ferramenta, ferramenta↔ferramenta e Campo→si mesmo. Ela também preserva M07 como Núcleo Metacognitivo e PROC-RECIP-01 como processo coordenador proposto, não M11. Esses registros serão crosswalkados com CCRO-UE sem duplicação.
+
+A desambiguação obrigatória agora distingue: (a) duas frentes de auditoria em 51.3; (b) três frentes de investigação em 51.7; (c) assimilação universal no adendo 49; (d) causa–efeito no adendo 50; (e) auditoria↔reestruturação como dualidade operacional atual; (f) dual+execução como triuno. Os itens (a)–(d) não são sinônimos de (e) ou (f).
+
+Os snapshots NOU-RGO e o protocolo RGO-00..12 permanecem históricos/propostos, com seus próprios limites de evidência. A recuperação dos arquivos não promove automaticamente os seus mecanismos a runtime atual.

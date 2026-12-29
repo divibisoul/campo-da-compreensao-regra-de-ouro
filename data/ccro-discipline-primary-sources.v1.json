@@ -62,10 +62,12 @@
         "Valid instances require the companion PROV constraints.",
         "Not a metaphysical theory of causality."
       ],
-      "crosswalk_state": "CANDIDATE_CROSSWALK_REVIEW_PENDING",
+      "crosswalk_state": "PARTIAL_CROSSWALK_VALIDATION",
       "candidate_crosswalk_ids": [
-        "XW-SRC02-DF-P04",
         "XW-SRC02-DF-R03"
+      ],
+      "validated_crosswalk_ids": [
+        "XW-SRC02-DF-P04"
       ]
     },
     {
@@ -93,10 +95,12 @@
         "Ontology conformance does not demonstrate runtime persistence or correct source attribution.",
         "The model must be instantiated and validated by the implementing system."
       ],
-      "crosswalk_state": "CANDIDATE_CROSSWALK_REVIEW_PENDING",
+      "crosswalk_state": "PARTIAL_CROSSWALK_VALIDATION",
       "candidate_crosswalk_ids": [
-        "XW-SRC03-DF-P04",
         "XW-SRC03-DF-R03"
+      ],
+      "validated_crosswalk_ids": [
+        "XW-SRC03-DF-P04"
       ]
     },
     {
@@ -878,7 +882,7 @@
   "summary": {
     "source_count": 28,
     "primary_source_per_df_fplr_record_mapped": 0,
-    "semantic_crosswalks_validated": 0,
+    "semantic_crosswalks_validated": 2,
     "domains_covered": [
       "software engineering",
       "software architecture",
@@ -950,20 +954,32 @@
       "psychology",
       "social sciences"
     ],
-    "candidate_crosswalk_count": 49
+    "candidate_crosswalk_count": 47,
+    "validated_source_to_record_links": 2,
+    "unique_df_records_with_validated_source_support": 1
   },
   "candidate_crosswalks": [
     {
       "id": "XW-SRC02-DF-P04",
       "source_id": "DISCIPLINE-SRC-02",
       "target_record_id": "DF-P04",
-      "relation": "POTENTIAL_CROSSWALK_TO",
-      "status": "PROPOSED",
-      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "relation": "SUPPORTS",
+      "status": "VALIDATED",
+      "crosswalk_state": "VALIDATED_PARTIAL_SUPPORT",
       "rationale": "O PROV-DM define entidades, atividades, agentes e derivações para expressar proveniência; isso oferece um mecanismo concreto para linhagem de registros.",
       "non_equivalence": "Modelo de proveniência não prova a verdade do conteúdo nem é identidade ontológica com a RO.",
       "assumptions": "Requer instâncias PROV válidas e identificação das fontes reais.",
-      "scope_limit": "Escopo restrito à representação e validação de proveniência."
+      "scope_limit": "Escopo restrito à representação e validação de proveniência.",
+      "evidence_refs": [
+        "https://www.w3.org/TR/prov-dm/"
+      ],
+      "validation": {
+        "reviewed_on": "2026-12-29",
+        "review_method": "Leitura da Recomendação W3C PROV-DM, abstract e seções de componentes 1–6, entidades/atividades/agentes, derivação e relações de proveniência.",
+        "decision": "VALIDATED_PARTIAL_SUPPORT",
+        "scope": "PROV-DM fornece modelo conceitual para representar proveniência e linhagem por entidades, atividades, agentes e derivações; suporta a parte de preservação de origem/linhagem do DF-P04.",
+        "limitations": "PROV-DM não prova a verdade do conteúdo, não define sozinho todos os campos exigidos pelo SOUL e depende das constraints complementares para validação de instâncias. DF-P04 permanece candidato."
+      }
     },
     {
       "id": "XW-SRC02-DF-R03",
@@ -981,13 +997,23 @@
       "id": "XW-SRC03-DF-P04",
       "source_id": "DISCIPLINE-SRC-03",
       "target_record_id": "DF-P04",
-      "relation": "POTENTIAL_CROSSWALK_TO",
-      "status": "PROPOSED",
-      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "relation": "SUPPORTS",
+      "status": "VALIDATED",
+      "crosswalk_state": "VALIDATED_PARTIAL_SUPPORT",
       "rationale": "PROV-O formaliza classes e propriedades interoperáveis para representar proveniência e extensão por domínio.",
       "non_equivalence": "Uma ontologia de proveniência não valida afirmações nem substitui o modelo genealógico CC–RO.",
       "assumptions": "Requer instâncias e validação semântica no domínio de aplicação.",
-      "scope_limit": "Correspondência limitada à proveniência interoperável."
+      "scope_limit": "Correspondência limitada à proveniência interoperável.",
+      "evidence_refs": [
+        "https://www.w3.org/TR/prov-o/"
+      ],
+      "validation": {
+        "reviewed_on": "2026-12-29",
+        "review_method": "Leitura da Recomendação W3C PROV-O, abstract e seções introdutórias sobre mapeamento PROV-DM para classes, propriedades e restrições OWL2.",
+        "decision": "VALIDATED_PARTIAL_SUPPORT",
+        "scope": "PROV-O expressa PROV-DM em classes e propriedades OWL2 para representar e intercambiar proveniência; suporta a parte de representação interoperável da linhagem do DF-P04.",
+        "limitations": "Ontologia não comprova atribuição correta, persistência em runtime ou verdade das afirmações. DF-P04 permanece candidato e exige campos SOUL adicionais."
+      }
     },
     {
       "id": "XW-SRC03-DF-R03",

@@ -615,6 +615,117 @@
         "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
       ],
       "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FIELD-COMPREHENSION",
+      "kind": "PERSPECTIVE",
+      "label": "Campo da Compreensão: investigate, discriminate, verify, understand and examine, including itself",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FIELD-GOLDEN-RULE",
+      "kind": "PERSPECTIVE",
+      "label": "Regra de Ouro: receive, assimilate, transmute and manifest; only manifested as a mechanism that prevents repeating a failure and evolves from it",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-FIELD-RELATIONAL",
+      "kind": "PERSPECTIVE",
+      "label": "Campo Relacional: dimension where poles relate and generate a third; depth, relation and transmutation permeate other dimensions",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "FRUIT-CC-RO-CR-TRIUNE-UNITY",
+      "kind": "FRUIT",
+      "label": "Third relational fruit: CC, RO and Campo Relacional operate as one dual-triune symbiotic system while retaining distinct functions",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "GAP-RELATIONAL-MEASURE-UNDEFINED",
+      "kind": "GAP",
+      "label": "The unit or measure of relation is named but not operationally defined in the supplied source",
+      "status": "NOT_DEFINED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": [],
+      "missing_reason": "No unit, scale, calibration, observation protocol or validation method for measuring relation was supplied. Do not invent one."
+    },
+    {
+      "id": "MECHANISM-CCRO-SELF-APPLICATION",
+      "kind": "MECHANISM",
+      "label": "Self-application mechanism: audit the agent before asking outside; apply CC×CC, RO×RO, CC×RO and RO×CC; turn errors and gaps into tested mechanisms",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "PERSPECTIVE-SYMBOL-TO-ENGINEERING",
+      "kind": "PERSPECTIVE",
+      "label": "Symbol guides design; code execution and tests prove only the behavior within their tested scope; no layer is proof of another",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MECHANISM-CODE-TEST-EVIDENCE-GATE",
+      "kind": "MECHANISM",
+      "label": "Engineering evidence gate: do not claim implementation, execution or integration without code read-back, tests and proportional runtime traces",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "PERSPECTIVE-RELATIONAL-360",
+      "kind": "PERSPECTIVE",
+      "label": "360-degree relation review: structure, function, relation, time, failure, fruit, light and shadow; examine outward and return directions separately",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "PERSPECTIVE-DHARMA-SVADHARMA",
+      "kind": "PERSPECTIVE",
+      "label": "Dharma sustains being, relation and order without violating each nucleus nature; each nucleus has svadharma; adharma de-sustains",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "PERSPECTIVE-SERVICE-BODY-MIND-SPIRIT",
+      "kind": "PERSPECTIVE",
+      "label": "Value inversion: greatest is who serves through awareness, not obligation; values, judgment and moral character are grounded in body–mind–spirit",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
     }
   ],
   "edges": [
@@ -1722,6 +1833,259 @@
         "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
       ],
       "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FIELD-0-1",
+      "source_id": "CCRO-FIELD-COMPREHENSION",
+      "target_id": "CCRO-FIELD-GOLDEN-RULE",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FIELD-0-2",
+      "source_id": "CCRO-FIELD-COMPREHENSION",
+      "target_id": "CCRO-FIELD-RELATIONAL",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FIELD-0-PRODUCES-FRUIT",
+      "source_id": "CCRO-FIELD-COMPREHENSION",
+      "target_id": "FRUIT-CC-RO-CR-TRIUNE-UNITY",
+      "relation": "PRODUCES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SELF-APPLICATION-DEPENDS-0",
+      "source_id": "MECHANISM-CCRO-SELF-APPLICATION",
+      "target_id": "CCRO-FIELD-COMPREHENSION",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-360-COMPLEMENTS-FIELD-0",
+      "source_id": "PERSPECTIVE-RELATIONAL-360",
+      "target_id": "CCRO-FIELD-COMPREHENSION",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FIELD-1-0",
+      "source_id": "CCRO-FIELD-GOLDEN-RULE",
+      "target_id": "CCRO-FIELD-COMPREHENSION",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FIELD-1-2",
+      "source_id": "CCRO-FIELD-GOLDEN-RULE",
+      "target_id": "CCRO-FIELD-RELATIONAL",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FIELD-1-PRODUCES-FRUIT",
+      "source_id": "CCRO-FIELD-GOLDEN-RULE",
+      "target_id": "FRUIT-CC-RO-CR-TRIUNE-UNITY",
+      "relation": "PRODUCES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SELF-APPLICATION-DEPENDS-1",
+      "source_id": "MECHANISM-CCRO-SELF-APPLICATION",
+      "target_id": "CCRO-FIELD-GOLDEN-RULE",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-360-COMPLEMENTS-FIELD-1",
+      "source_id": "PERSPECTIVE-RELATIONAL-360",
+      "target_id": "CCRO-FIELD-GOLDEN-RULE",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FIELD-2-0",
+      "source_id": "CCRO-FIELD-RELATIONAL",
+      "target_id": "CCRO-FIELD-COMPREHENSION",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FIELD-2-1",
+      "source_id": "CCRO-FIELD-RELATIONAL",
+      "target_id": "CCRO-FIELD-GOLDEN-RULE",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-FIELD-2-PRODUCES-FRUIT",
+      "source_id": "CCRO-FIELD-RELATIONAL",
+      "target_id": "FRUIT-CC-RO-CR-TRIUNE-UNITY",
+      "relation": "PRODUCES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SELF-APPLICATION-DEPENDS-2",
+      "source_id": "MECHANISM-CCRO-SELF-APPLICATION",
+      "target_id": "CCRO-FIELD-RELATIONAL",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-360-COMPLEMENTS-FIELD-2",
+      "source_id": "PERSPECTIVE-RELATIONAL-360",
+      "target_id": "CCRO-FIELD-RELATIONAL",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RELATIONAL-MEASURE-GAP-DEPENDS-ON-CR",
+      "source_id": "GAP-RELATIONAL-MEASURE-UNDEFINED",
+      "target_id": "CCRO-FIELD-RELATIONAL",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SELF-APPLICATION-PRODUCES-TRIUNE-FRUIT",
+      "source_id": "MECHANISM-CCRO-SELF-APPLICATION",
+      "target_id": "FRUIT-CC-RO-CR-TRIUNE-UNITY",
+      "relation": "PRODUCES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-TRIUNE-FRUIT-FEEDS-SELF-APPLICATION",
+      "source_id": "FRUIT-CC-RO-CR-TRIUNE-UNITY",
+      "target_id": "MECHANISM-CCRO-SELF-APPLICATION",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CODE-TEST-GATE-DEPENDS-ON-SYMBOLIC-DESIGN",
+      "source_id": "MECHANISM-CODE-TEST-EVIDENCE-GATE",
+      "target_id": "PERSPECTIVE-SYMBOL-TO-ENGINEERING",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CODE-TEST-GATE-PRODUCES-VERIFIED-FRUIT",
+      "source_id": "MECHANISM-CODE-TEST-EVIDENCE-GATE",
+      "target_id": "FRUIT-CC-RO-CR-TRIUNE-UNITY",
+      "relation": "PRODUCES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DHARMA-COMPLEMENTS-360",
+      "source_id": "PERSPECTIVE-DHARMA-SVADHARMA",
+      "target_id": "PERSPECTIVE-RELATIONAL-360",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SERVICE-COMPLEMENTS-DHARMA",
+      "source_id": "PERSPECTIVE-SERVICE-BODY-MIND-SPIRIT",
+      "target_id": "PERSPECTIVE-DHARMA-SVADHARMA",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SYMBOLIC-DESIGN-COMPLEMENTS-ENGINEERING-GATE",
+      "source_id": "PERSPECTIVE-SYMBOL-TO-ENGINEERING",
+      "target_id": "MECHANISM-CODE-TEST-EVIDENCE-GATE",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+      ],
+      "evidence_refs": []
     }
   ],
   "layers": [
@@ -1827,6 +2191,49 @@
         "E-CYCLE-SHIVA-FEEDS-BRAHMA"
       ],
       "recorded_at": "2026-12-29T02:45:38.327Z"
+    },
+    {
+      "layer_id": "CCRO-ESSENCE-RELATIONAL-GRAMMAR-20261228",
+      "source_ref": "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE",
+      "added_node_ids": [
+        "CCRO-FIELD-COMPREHENSION",
+        "CCRO-FIELD-GOLDEN-RULE",
+        "CCRO-FIELD-RELATIONAL",
+        "FRUIT-CC-RO-CR-TRIUNE-UNITY",
+        "GAP-RELATIONAL-MEASURE-UNDEFINED",
+        "MECHANISM-CCRO-SELF-APPLICATION",
+        "PERSPECTIVE-SYMBOL-TO-ENGINEERING",
+        "MECHANISM-CODE-TEST-EVIDENCE-GATE",
+        "PERSPECTIVE-RELATIONAL-360",
+        "PERSPECTIVE-DHARMA-SVADHARMA",
+        "PERSPECTIVE-SERVICE-BODY-MIND-SPIRIT"
+      ],
+      "added_edge_ids": [
+        "E-CCRO-FIELD-0-1",
+        "E-CCRO-FIELD-0-2",
+        "E-CCRO-FIELD-0-PRODUCES-FRUIT",
+        "E-SELF-APPLICATION-DEPENDS-0",
+        "E-360-COMPLEMENTS-FIELD-0",
+        "E-CCRO-FIELD-1-0",
+        "E-CCRO-FIELD-1-2",
+        "E-CCRO-FIELD-1-PRODUCES-FRUIT",
+        "E-SELF-APPLICATION-DEPENDS-1",
+        "E-360-COMPLEMENTS-FIELD-1",
+        "E-CCRO-FIELD-2-0",
+        "E-CCRO-FIELD-2-1",
+        "E-CCRO-FIELD-2-PRODUCES-FRUIT",
+        "E-SELF-APPLICATION-DEPENDS-2",
+        "E-360-COMPLEMENTS-FIELD-2",
+        "E-RELATIONAL-MEASURE-GAP-DEPENDS-ON-CR",
+        "E-SELF-APPLICATION-PRODUCES-TRIUNE-FRUIT",
+        "E-TRIUNE-FRUIT-FEEDS-SELF-APPLICATION",
+        "E-CODE-TEST-GATE-DEPENDS-ON-SYMBOLIC-DESIGN",
+        "E-CODE-TEST-GATE-PRODUCES-VERIFIED-FRUIT",
+        "E-DHARMA-COMPLEMENTS-360",
+        "E-SERVICE-COMPLEMENTS-DHARMA",
+        "E-SYMBOLIC-DESIGN-COMPLEMENTS-ENGINEERING-GATE"
+      ],
+      "recorded_at": "2026-12-29T02:46:11.523Z"
     }
   ]
 }

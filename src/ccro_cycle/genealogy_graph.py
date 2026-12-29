@@ -16,6 +16,7 @@ NODE_KINDS = {
     "CLAIM_STATE", "AUDIT_DIMENSION", "P1_LAYER", "NUTRITION_CLASS",
     "SELF_CONTROL_ARCHITECTURE", "RULE_FAMILY_INVENTORY", "RULE_FAMILY",
     "FAILURE_MODE", "LIFECYCLE_STAGE", "RECURSIVE_RELATION",
+    "DISCIPLINE_FPLR_INVENTORY", "DISCIPLINE_DOMAIN",
 }
 NODE_STATUSES = {
     "RECEIVED", "CANDIDATE", "REGISTERED", "IMPLEMENTED", "TESTED",
@@ -38,6 +39,7 @@ EDGE_RELATIONS = {
     "EVIDENCE_GATE", "RECURSIVE_AUDIT", "RETEST", "REPAIR_FEEDBACK",
     "PRESERVE_THEN_RETIRE", "HAS_RULE_FAMILY", "HAS_LIFECYCLE_ITEM",
     "MONITORS_FAILURE_MODE", "HAS_RECURSIVE_RELATION", "RELATES_TO",
+    "HAS_CANDIDATE_FPLR_RECORD", "HAS_DISCIPLINE_DOMAIN",
 }
 EDGE_STATUSES = {
     "PROPOSED", "OBSERVED", "VALIDATED", "BLOCKED_SOURCE",
@@ -434,6 +436,70 @@ def validate_rule_family_inventory(graph: Any) -> dict[str, Any]:
     return {"valid": not any(item["severity"] == "ERROR" for item in findings), "findings": findings, "skipped": False}
 
 
+
+def validate_discipline_fplr_inventory(graph: Any) -> dict[str, Any]:
+    """Keep cross-disciplinary F/P/L/R candidates typed and unpromoted."""
+    metadata = graph.get("discipline_fplr_inventory") if isinstance(graph, Mapping) else None
+    if metadata is None:
+        return {"valid": True, "findings": [], "skipped": True}
+    findings: list[dict[str, str]] = []
+    if not isinstance(metadata, Mapping):
+        return {"valid": False, "findings": [_finding(
+            "DISCIPLINE_FPLR_METADATA_INVALID", "discipline_fplr_inventory",
+            "discipline_fplr_inventory must be an object."
+        )], "skipped": False}
+    nodes = graph.get("nodes", [])
+    node_by_id = {
+        item.get("id"): item for item in nodes
+        if isinstance(item, Mapping) and _text(item.get("id"))
+    } if isinstance(nodes, list) else {}
+    edges = graph.get("edges", [])
+    edge_set = {
+        (edge.get("source_id"), edge.get("target_id"), edge.get("relation"))
+        for edge in edges if isinstance(edge, Mapping)
+        and _text(edge.get("source_id")) and _text(edge.get("target_id")) and _text(edge.get("relation"))
+    } if isinstance(edges, list) else set()
+    registry_id = metadata.get("registry_node_id")
+    registry = node_by_id.get(registry_id) if _text(registry_id) else None
+    if not isinstance(registry, Mapping) or registry.get("kind") != "DISCIPLINE_FPLR_INVENTORY":
+        findings.append(_finding("DISCIPLINE_FPLR_REGISTRY_REQUIRED", "discipline_fplr_inventory.registry_node_id", "Discipline FPLR inventory node must resolve."))
+    specs = (
+        ("foundation_node_ids", 6, "FOUNDATION"),
+        ("principle_node_ids", 15, "PRINCIPLE"),
+        ("law_node_ids", 14, "LAW"),
+        ("rule_node_ids", 16, "RULE"),
+        ("domain_node_ids", 15, "DISCIPLINE_DOMAIN"),
+    )
+    for field, count, kind in specs:
+        values = metadata.get(field)
+        if not isinstance(values, list) or len(values) != count or any(not _text(v) for v in values):
+            findings.append(_finding("DISCIPLINE_FPLR_COUNT_INVALID", "discipline_fplr_inventory." + field, field + " must contain exactly " + str(count) + " source IDs."))
+            continue
+        for node_id in values:
+            node = node_by_id.get(node_id)
+            if not isinstance(node, Mapping) or node.get("kind") != kind:
+                findings.append(_finding("DISCIPLINE_FPLR_NODE_INVALID", "nodes." + str(node_id), "Candidate record must retain kind " + kind + "."))
+                continue
+            if node.get("status") != "CANDIDATE" or node.get("source_detail_state") != "SUMMARY_ONLY":
+                findings.append(_finding("DISCIPLINE_FPLR_PREMATURE_PROMOTION", "nodes." + str(node_id), "Cross-disciplinary records remain candidate/summary-only until primary sources and crosswalks are reviewed."))
+            if (registry_id, node_id, "HAS_CANDIDATE_FPLR_RECORD") not in edge_set and kind != "DISCIPLINE_DOMAIN":
+                findings.append(_finding("DISCIPLINE_FPLR_REGISTRY_EDGE_MISSING", "edges", "Inventory-to-record edge missing for " + str(node_id) + "."))
+            if kind == "DISCIPLINE_DOMAIN" and (registry_id, node_id, "HAS_DISCIPLINE_DOMAIN") not in edge_set:
+                findings.append(_finding("DISCIPLINE_DOMAIN_EDGE_MISSING", "edges", "Inventory-to-domain edge missing for " + str(node_id) + "."))
+            if kind == "LAW" and not _text(node.get("law_kind")):
+                findings.append(_finding("DISCIPLINE_LAW_KIND_REQUIRED", "nodes." + str(node_id), "Every candidate law/restriction must preserve its epistemic class."))
+            if kind == "RULE":
+                if any(source == node_id and relation == "DERIVES_FROM" for source, target, relation in edge_set):
+                    findings.append(_finding("DISCIPLINE_RULE_CROSSWALK_PREMATURE", "nodes." + str(node_id), "No parent law is asserted until the primary-source crosswalk is reviewed."))
+    gap_id = metadata.get("primary_source_gap_node_id")
+    gap = node_by_id.get(gap_id) if _text(gap_id) else None
+    if not isinstance(gap, Mapping) or gap.get("kind") != "GAP" or gap.get("status") != "BLOCKED_SOURCE":
+        findings.append(_finding("DISCIPLINE_PRIMARY_SOURCE_GAP_REQUIRED", "discipline_fplr_inventory.primary_source_gap_node_id", "Primary-source and F/P/L/R crosswalk gaps must remain explicit."))
+    if metadata.get("primary_source_per_record_recovered") != 0:
+        findings.append(_finding("DISCIPLINE_PRIMARY_SOURCE_OVERCLAIM", "discipline_fplr_inventory.primary_source_per_record_recovered", "The candidate register contains no primary source per record yet."))
+    return {"valid": not any(item["severity"] == "ERROR" for item in findings), "findings": findings, "skipped": False}
+
+
 def validate_genealogy_graph(graph: Any) -> dict[str, Any]:
     """Validate graph identities, provenance, edges and rule-to-foundation traceability."""
     findings: list[dict[str, str]] = []
@@ -599,6 +665,8 @@ def validate_genealogy_graph(graph: Any) -> dict[str, Any]:
         findings.extend(validate_self_control_architecture(graph)["findings"])
     if "rule_family_inventory" in graph:
         findings.extend(validate_rule_family_inventory(graph)["findings"])
+    if "discipline_fplr_inventory" in graph:
+        findings.extend(validate_discipline_fplr_inventory(graph)["findings"])
 
     errors = [item for item in findings if item["severity"] == "ERROR"]
     return {

@@ -147,3 +147,5 @@ Este finding é um exemplo da dualidade em operação: a auditoria identificou a
 - **Correção:** atualizado `source_refs[].git_blob_sha1` para o blob exato do validador e sincronizada novamente a cópia empacotada.
 - **Prevenção:** o workflow acrescenta verificação do Git blob SHA do validador contra o registro canônico, além dos testes focados.
 - **Estado:** correção gravada; read-back e nova execução CI necessários para promover o resultado.
+
+- **Extensão do finding F-REL-002:** a lista de fontes também inclui `tests/test_generative_genealogy.py`; como esse teste foi ampliado para verificar a cobertura dos frutos, seu Git blob SHA também foi atualizado no modelo canônico. A cópia empacotada foi ressincronizada após ambas as atualizações. O preflight deve verificar os dois hashes, não apenas o módulo.

@@ -347,3 +347,18 @@ Foram adicionados 15 nós `DISCIPLINE_SOURCE` com tipo epistemológico e limita�
 As 28 fontes permanecem `UNMAPPED_SOURCE_REVIEW_PENDING`; nenhuma foi promovida a suporte validado de um DF-F/P/L/R individual. O crosswalk exige extração de hipóteses, escopo, limitações e mecanismo.
 
 O grafo CC–RO passa a **329 nós e 567 relações**. CI #94 aprovou 352 testes completos, suítes focadas, wheel 0.7.0 e proveniência. A aprovação valida o registro e seus contratos, não a verdade universal dos candidatos.
+
+
+## 21. Crosswalks de fonte para F/P/L/R — proposta sem promoção
+
+Foram registrados **49 crosswalks candidatos** entre 20 fontes e registros DF-F/P/L/R. Cada aresta tem identidade própria, justificativa de mecanismo, não-equivalência, pressupostos e limite de escopo. Todas permanecem `POTENTIAL_CROSSWALK_TO / PROPOSED / CANDIDATE_UNVALIDATED`.
+
+O registro distingue:
+- fonte recuperada;
+- relação candidata;
+- suporte semântico validado;
+- relação genealógica F→P→L→R.
+
+Esses estados não são intercambiáveis. **Zero crosswalks foram validados semanticamente** e nenhuma fonte foi promovida a fundamento, princípio, lei ou regra canônica. As 8 fontes sem proposta de relação continuam explicitamente não mapeadas. O gap de validação permanece BLOCKED_SOURCE.
+
+O grafo CC–RO está em **329 nós e 616 relações**. CI #103 aprovou **353 testes**; as suítes focadas, o wheel 0.7.0 e a verificação de proveniência também passaram. O CI verifica que os 49 vínculos permaneçam candidatos, não que sejam verdadeiros.

@@ -460,5 +460,63 @@ class RungLadderTests(unittest.TestCase):
         self.assertNotIn("retroactive_cycles", registered)
 
 
+    def test_retroactive_descent_fails_closed_on_malformed_nested_inputs(self):
+        new_rule = {
+            "rule_id": "RG-RETRO-MALFORMED",
+            "principle": "Retornar aos fundamentos anteriores.",
+            "foundation": "A origem e as camadas são preservadas.",
+            "purpose": "Impedir omissão na descida.",
+            "source_ref": "TEST_SOURCE",
+            "epistemic_status": "TEST_PROPOSAL",
+            "status": "DOCUMENTED_PROPOSAL",
+        }
+        registered = register_rule_definition(self.ladder, new_rule)
+        malformed_status = {
+            "JACOB-0001": {
+                "rule_id": "RG-RETRO-MALFORMED",
+                "principle": "P",
+                "foundation": "F",
+                "purpose": "O",
+                "mechanism": "M",
+                "effect": "E",
+                "source_ref": "S",
+                "epistemic_status": "TEST",
+                "application_status": [],
+            }
+        }
+        with self.assertRaisesRegex(ValueError, "must be APPLIED or NOT_APPLICABLE_WITH_REASON"):
+            retroactively_apply_rule(
+                registered,
+                rule_id="RG-RETRO-MALFORMED",
+                cycle_id="DESCENT-MALFORMED-001",
+                applications_by_rung=malformed_status,
+            )
+
+        malformed_ladder = deepcopy(registered)
+        malformed_ladder["rungs"][0]["layers"] = None
+        valid_assessment = {
+            "JACOB-0001": {
+                "rule_id": "RG-RETRO-MALFORMED",
+                "principle": "P",
+                "foundation": "F",
+                "purpose": "O",
+                "mechanism": "M",
+                "effect": "E",
+                "source_ref": "S",
+                "epistemic_status": "TEST",
+                "application_status": "APPLIED",
+            }
+        }
+        with self.assertRaisesRegex(ValueError, "must preserve rule_applications and layers as lists"):
+            retroactively_apply_rule(
+                malformed_ladder,
+                rule_id="RG-RETRO-MALFORMED",
+                cycle_id="DESCENT-MALFORMED-002",
+                applications_by_rung=valid_assessment,
+            )
+        self.assertIsNone(malformed_ladder["rungs"][0]["layers"])
+        self.assertNotIn("retroactive_cycles", malformed_ladder)
+
+
 if __name__ == "__main__":
     unittest.main()

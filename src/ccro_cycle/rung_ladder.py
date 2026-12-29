@@ -441,6 +441,8 @@ def retroactively_apply_rule(
         raise ValueError("existing rung IDs must be unique")
     if not isinstance(applications_by_rung, dict):
         raise ValueError("applications_by_rung must be a mapping")
+    if any(not isinstance(key, str) or not key for key in applications_by_rung):
+        raise ValueError("application assessment keys must be non-empty rung IDs")
     if set(applications_by_rung) != set(expected_ids):
         missing = sorted(set(expected_ids) - set(applications_by_rung))
         extra = sorted(set(applications_by_rung) - set(expected_ids))

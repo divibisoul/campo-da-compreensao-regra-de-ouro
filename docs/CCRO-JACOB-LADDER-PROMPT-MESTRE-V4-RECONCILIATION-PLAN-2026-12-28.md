@@ -737,11 +737,11 @@ Os documentos de N03, SARA, N04, N05, N02 e JEV receberam uma seção de mapeame
 | Repositório/PR | Último commit documental | CI deste último commit |
 |---|---|---|
 | N03 / nexus-aeternum-fusion #51 | b3bd62d6bd534501d877fdd74c3f3983121376a8 | Nenhum workflow encontrado para o commit documental. |
-| SARA #53 | c90c5bc18e8ef83ebe0a22af3aa94fcfa6c78de0 | PR workflow #24 (52435700612) estava queued na última consulta. |
-| N04 / nextjs-ai-chatbots #53 | f9d575fe6a2a1bca5bb75f7ded58461bc68534d3 | PR workflow #165 (52435705208) estava queued na última consulta. |
-| N05 / nextjs-ai-chatbot #55 | 34dee4b8b4d5a9944cf490dc373306bdcf2aa8b5 | PR workflow #9 (52435708945) estava queued na última consulta. |
-| N02 / Eternium- #65 | 3be980300ae71d53ab01323c5b87b330fddde1b8 | Nenhum workflow encontrado para o commit documental; o commit anterior de adapter tinha CI SUCCESS. |
-| JEV / jev-api #5 | a34f347e77e134f258fb33f928dca281f6fccba8 | Nenhum workflow encontrado para o commit documental; o commit anterior de fabric/contract tinha CI SUCCESS. |
+| SARA #53 | c90c5bc18e8ef83ebe0a22af3aa94fcfa6c78de0 | PR workflow #24 (52435700612) concluído SUCCESS; instalação do pacote pinado, verificação de ambiente e suíte SARA passaram. |
+| N04 / nextjs-ai-chatbots #53 | f9d575fe6a2a1bca5bb75f7ded58461bc68534d3 | PR workflow #165 (52435705208) concluído SUCCESS; regressões de proveniência, TypeScript e submodules passaram. |
+| N05 / nextjs-ai-chatbot #55 | 34dee4b8b4d5a9944cf490dc373306bdcf2aa8b5 | PR workflow #9 (52435708945) concluído SUCCESS; testes do adapter RGO canônico e TypeScript passaram. |
+| N02 / Eternium- #65 | 3be980300ae71d53ab01323c5b87b330fddde1b8 | PR workflow #7 (52435712737) concluído SUCCESS; validação do adapter RGO canônico e TypeScript passaram. |
+| JEV / jev-api #5 | a34f347e77e134f258fb33f928dca281f6fccba8 | PR workflow #22 (52435717120) e push #41 (52435717129) concluídos SUCCESS; identidade, submodules, registry, fabric e resident runtime passaram. |
 
 **Nota de escopo:** os workflows de SARA/N04/N05 estavam em fila, não aprovados. Os resultados anteriores (SARA #22, N04 #163, N05 #7, N02 #5 e JEV #36/#20/#37) continuam evidência dos commits anteriores, não substituem a execução no último commit documental.
 
@@ -752,3 +752,16 @@ Os documentos de N03, SARA, N04, N05, N02 e JEV receberam uma seção de mapeame
 - FIM: não alcançado. Faltam sincronização autorizada das bases empilhadas, recuperação de fontes literais privadas, aplicação retroativa a cada rung histórico, ledger persistente, prova E2E federada e revisão de privacidade do arquivo arquivístico já existente em branch pública.
 
 **Posição:** MEIO avançado, com alguns subciclos locais concluídos (CI de grafo, autoaplicação e estrutural) e o ciclo global ainda aberto. A próxima ação não é reiniciar nem repetir comentários: é fechar os workflows pendentes de SARA/N04/N05, depois reconciliar as bases empilhadas sem rebase/merge não autorizado e resolver o portão de privacidade com o proprietário.
+
+
+## 4J. Fechamento dos workflows da última propagação documental
+
+Read-back dos commits mais recentes:
+- SARA #53 HEAD c90c5bc18e8ef83ebe0a22af3aa94fcfa6c78de0 — run PR #24 SUCCESS.
+- N04 #53 HEAD f9d575fe6a2a1bca5bb75f7ded58461bc68534d3 — run PR #165 SUCCESS.
+- N05 #55 HEAD 34dee4b8b4d5a9944cf490dc373306bdcf2aa8b5 — run PR #9 SUCCESS.
+- N02 #65 HEAD 3be980300ae71d53ab01323c5b87b330fddde1b8 — run PR #7 SUCCESS.
+- JEV #5 HEAD a34f347e77e134f258fb33f928dca281f6fccba8 — run PR #22 and push #41 SUCCESS.
+- N03 #51 HEAD b3bd62d6bd534501d877fdd74c3f3983121376a8 — documentação lida de volta; nenhum workflow associado ao commit documental.
+
+Os workflows acima validam os respectivos escopos locais. Nenhum deles, isoladamente ou em conjunto, prova federação E2E entre os sete repositórios.

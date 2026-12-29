@@ -832,6 +832,25 @@ class DualTriadCycleTests(unittest.TestCase):
             {item["code"] for item in validate_dual_triad_cycle(cycle)["findings"]},
         )
 
+    def test_malformed_perspective_enum_values_fail_closed_without_exception(self):
+        from ccro_cycle.relational_core import validate_dual_triad_cycle
+        cycle = self.valid_cycle()
+        cycle["domain"] = "perspective_comparison"
+        exchange = self.valid_perspective_exchange()
+        exchange["scope_relation"] = []
+        exchange["perspectives"][0]["relative_scope"] = []
+        exchange["perspectives"][1]["epistemic_status"] = {}
+        exchange["comparison"]["A_TO_B"]["status"] = []
+        exchange["fruit_status"] = []
+        cycle["perspective_exchange"] = exchange
+        result = validate_dual_triad_cycle(cycle)
+        codes = {item["code"] for item in result["findings"]}
+        self.assertIn("PERSPECTIVE_SCOPE_RELATION_INVALID", codes)
+        self.assertIn("PERSPECTIVE_RELATIVE_SCOPE_INVALID", codes)
+        self.assertIn("PERSPECTIVE_EPISTEMIC_STATUS_INVALID", codes)
+        self.assertIn("PERSPECTIVE_DIRECTION_STATUS_INVALID", codes)
+        self.assertIn("PERSPECTIVE_FRUIT_STATUS_INVALID", codes)
+
 
 if __name__ == "__main__":
     unittest.main()

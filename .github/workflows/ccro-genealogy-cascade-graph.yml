@@ -37,5 +37,12 @@ jobs:
           assert "def validate_genealogy_graph(" in module
           assert "def append_genealogy_layer(" in module
           assert "def validate_ccro_operation_topology(" in module
-          print({"wheel": wheel.name, "genealogy_graph_packaged": True})
+          import json
+          from ccro_cycle.genealogy_graph import validate_ccro_operation_topology
+          graph = json.loads(Path("data/ccro-prompt-v4-candidate-genealogy.v1.json").read_text(encoding="utf-8"))
+          topology = validate_ccro_operation_topology(graph)
+          assert topology["valid"], topology["findings"]
+          assert graph["operation_topology"]["duality"] == "AUDIT_AND_RESTRUCTURE"
+          assert graph["operation_topology"]["triune"] == "DUAL_PLUS_EXECUTION"
+          print({"wheel": wheel.name, "genealogy_graph_packaged": True, "dual_triune_topology_valid": True})
           PY

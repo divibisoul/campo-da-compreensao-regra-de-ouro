@@ -236,3 +236,21 @@ Esses registros históricos são preservados com suas datas, escopos e limites. 
 7. Validação runtime de cada módulo M01–M10 no HEAD atual; snapshots históricos não bastam.
 
 Essas lacunas permanecem como `BLOCKED_SOURCE` ou `NOT_DEMONSTRATED`, não como ausência de conceito.
+
+
+## 14. Crosswalk do MAR integrado ao grafo CC–RO
+
+A linha cumulativa agora preserva no grafo existente, sem substituir os registros ancestrais:
+
+- `SYSTEM-GLOBAL` como organismo integrador documental;
+- `CAP-ROG-01` como capacidade;
+- `PRIN-RECIP-01` como princípio;
+- `PROC-RECIP-01` como processo proposto;
+- M01–M10 como mecanismos/módulos recebidos;
+- DG-01–DG-07 como funções digestivas recebidas.
+
+Foram adicionados 21 nós e 39 relações. As relações preservam o contrato do mapa v2: M07 audita a capacidade; PROC-RECIP-01 coordena a revisão recíproca sem duplicar M07; M09 é apenas um crosswalk potencial do processo coordenador; CAP-ROG-01 usa somente os módulos indicados pelo mapa; PRIN-RECIP-01 tem crosswalk candidato com CCRO-UE-P1/P4. A capacidade também possui crosswalks candidatos para a RO e a operação dual-triuna.
+
+**Contagens não intercambiáveis:** o grafo CC–RO desta branch tem agora 115 nós e 206 relações; a planilha MAR v2 tem 115 nós e 313 relações. A igualdade de número de nós é coincidência, não identidade de grafos. Os 21 registros integrados não representam importação integral dos 115 nós/313 vínculos do MAR.
+
+**Estado:** registros e relações recebidos/candidatos; não promover M01–M10 ou DG-01–DG-07 a runtime atual sem evidência própria.

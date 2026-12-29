@@ -204,3 +204,59 @@ A expressão “Habilidade Divina” permanece registrada como formulação onto
 ## 9. Estado do fruto
 
 Este arquivo é um **fruto documental manifestado** no branch da PR #53. Não representa integração runtime, E2E federado, canonização, nem recuperação integral de todas as fontes históricas. Lacunas acima permanecem abertas e devem ser reabertas quando suas fontes forem recuperadas.
+
+
+## 10. Reauditoria de recuperação do corpus — 2026-12-29
+
+Esta seção acrescenta evidência de recuperação sem substituir os inventários anteriores. O objetivo é distinguir **arquivo-fonte recuperado** de **mensagem individual de prompt recuperada** e de **revisão semântica concluída**.
+
+### 10.1 Backups mestres NOU-RGO efetivamente recuperados
+
+Os quatro artefatos abaixo foram buscados diretamente no branch desta PR e seus conteúdos completos foram retornados pelo GitHub. Linhas e SHAs são identificadores observados no read-back desta rodada:
+
+| Artefato | Linhas | Blob SHA | Estado de recuperação |
+|---|---:|---|---|
+| `records/sources/backup_prompt_regra_de_ouro_nou_rgo.md` | 1818 | `c2083e8f896307874205344fbbe5ee2f0de514d3` | FONTE LITERAL RECUPERADA; leitura estrutural completa, revisão semântica item a item ainda pendente |
+| `records/sources/backup_prompt_regra_de_ouro_nou_rgo_versao-1.md` | 1258 | `c2e5745f00d04e8830894194a6ee5ff7592a2091` | FONTE LITERAL RECUPERADA; leitura estrutural completa, revisão semântica item a item ainda pendente |
+| `records/sources/backup_prompt_regra_de_ouro_nou_rgo_versao-2.md` | 1487 | `11404c8c03eff1115ad734df664cebff4d226782` | FONTE LITERAL RECUPERADA; leitura estrutural completa, revisão semântica item a item ainda pendente |
+| `records/sources/backup_prompt_regra_de_ouro_nou_rgo_versao-3.md` | 1677 | `bf71311d325bc73128e3d4a27e27faf9ae17ab89` | FONTE LITERAL RECUPERADA; leitura estrutural completa, revisão semântica item a item ainda pendente |
+
+As versões não devem ser fundidas como se fossem cópias idênticas. Preservar cada versão, diferenças, ordem e proveniência. A existência de quatro backups não significa quatro prompts independentes: são versões de uma linhagem documental.
+
+O backup mestre atual contém seções 0–51, incluindo a Lei Fundamental, constantes, universalidade, NOU-RGO, contratos, descoberta, evidência, causa-raiz, Error-to-Gold, ciclo de capacidade, REUSE→IMPROVE→FUSE→CREATE, dez módulos, Event Bus, máquina de estados, enforcement, fila, anti-loop, closure, cobertura, persistência, hash chain, rollback, segurança, autoauditoria, reconstrução, conversão evolutiva das falhas, propagação, métrica, posição do executor, sobreposição de domínios e auditoria forense. A presença de uma seção não prova que todos os mecanismos nela descritos estejam implementados.
+
+### 10.2 Índice de prompts históricos
+
+O arquivo `data/prompts.index.json` foi recuperado integralmente e declara:
+- `reported_total = 54`;
+- `literal_messages_recovered = 0`;
+- 54 itens indexados, todos com `inventory_state = PARCIAL_DECLARADO` e `literal_source_recovered = false`.
+
+Os resumos dos 54 itens são pistas de localização e agrupamento, não transcrições. Não podem ser promovidos a prompts literais nem usados para reconstruir palavras ausentes. O Questionário de Fundação (46 perguntas), o inventário de 77 itens e o Prompt-Mestre de 16 seções continuam sem seus textos literais integrais recuperados nesta fonte.
+
+### 10.3 Outras fontes de prompt e protocolo identificadas
+
+- `docs/SOUL-PROMPT-MESTRE-V4-RECONCILIATION-2026-12-28.md`: reconciliação parcial e explicitamente não canônica; registra truncamento do v4 em R9 e lacunas F3/P5/L5/R9 em diante.
+- `records/sources/protocol.md`: fonte histórica do protocolo, a reconciliar com os backups mestres e contratos atuais.
+- `docs/PLANO-DE-RECONSTRUCAO.md`: estabelece recuperação de fontes, indexação literal com IDs, reconciliação de contagens, matriz ciclo×regra×alvo×versão×aplicação×evidência e só então implementação.
+- `data/ccro-prompt-v4-candidate-genealogy.v1.json`: grafo candidato recuperado com 89 nós, 158 arestas e cinco camadas no HEAD desta PR; inclui a camada de habilidade recíproca de 20 nós e 35 relações. A contagem estrutural não equivale a validação semântica de todas as arestas.
+
+### 10.4 Correção do estado de recuperação
+
+A leitura integral dos quatro backups NOU-RGO nesta rodada corrige a afirmação anterior de que a leitura do backup principal estava limitada às primeiras 1000 linhas. O que foi concluído aqui é a recuperação e leitura estrutural dos quatro arquivos; não foi concluída a reconciliação semântica de cada regra, cada prompt, cada duplicata, cada divergência ou cada relação.
+
+Portanto:
+- **REAL — recuperado:** quatro backups integrais e o índice de 54 resumos.
+- **REAL — estrutural:** seções e famílias de mecanismos identificadas nos backups.
+- **PENDENTE — semântico:** comparação linha a linha das quatro versões e extração de claims atômicos F/P/L/R.
+- **LACUNA:** texto literal dos 54 prompts individuais, Questionário de 46 perguntas, lista de 77 itens e Prompt-Mestre completo de 16 seções.
+- **NÃO DEMONSTRADO:** que todos os prompts possíveis do histórico estejam presentes no índice; a busca atual cobre os artefatos recuperáveis neste repositório, não todas as conversas ou bibliotecas externas.
+
+### 10.5 Próximo trabalho de reconciliação
+
+1. Comparar as quatro versões NOU-RGO por seção e por afirmação, mantendo cada fonte e delta.
+2. Extrair claims atômicos com trecho literal, versão, seção, identidade, classe F/P/L/R (ou NÃO CLASSIFICADO), estado epistêmico e evidência.
+3. Relacionar cada claim aos IDs já existentes no grafo e nos índices de regras; não criar novo ID se houver ancestral funcional.
+4. Identificar duplicatas, especializações, extensões, tensões e contradições por relações tipadas.
+5. Recuperar os prompts literais ausentes da Biblioteca/conversas de origem; manter os 54 resumos como alvos, nunca como substitutos.
+6. Atualizar aditivamente a genealogia candidata e seus crosswalks; qualquer integração runtime exige contrato, ownership, testes e read-back próprios.

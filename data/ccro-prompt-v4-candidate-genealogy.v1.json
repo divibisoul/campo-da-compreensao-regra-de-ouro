@@ -1553,7 +1553,8 @@
         "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
       ],
       "evidence_refs": [],
-      "missing_reason": "Definições de U1, U2 e U3, regra de contagem, independência das evidências e escopo do gate não foram recuperados."
+      "missing_reason": "Definições de U1, U2 e U3, regra de contagem, independência das evidências e escopo do gate não foram recuperados.",
+      "gate_mapping_state": "BLOCKED_NO_SOURCE_EQUIVALENCE"
     },
     {
       "id": "GAP-RO-GATE-1-2-UNIVERSES",

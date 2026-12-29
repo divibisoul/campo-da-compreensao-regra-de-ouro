@@ -129,6 +129,19 @@ class GenealogyGraphTests(unittest.TestCase):
 
 
 
+    def test_unresolved_law_slot_can_manifest_only_to_unresolved_rule_slot(self):
+        result = validate_genealogy_graph(self.graph)
+        self.assertTrue(result["valid"], result["findings"])
+
+        graph = deepcopy(self.graph)
+        edge = next(item for item in graph["edges"] if item["id"] == "E-GAP-L6-RULE1")
+        edge["target_id"] = "V4-R1"
+        result = validate_genealogy_graph(graph)
+        self.assertIn(
+            "GRAPH_MANIFESTS_AS_TYPE_INVALID",
+            {item["code"] for item in result["findings"]},
+        )
+
     def test_malformed_node_and_edge_enums_fail_closed_without_exception(self):
         graph = deepcopy(self.graph)
         graph["nodes"][0]["kind"] = []

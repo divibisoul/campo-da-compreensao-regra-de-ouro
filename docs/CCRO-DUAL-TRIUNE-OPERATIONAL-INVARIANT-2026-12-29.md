@@ -351,14 +351,14 @@ O grafo CC–RO passa a **329 nós e 567 relações**. CI #94 aprovou 352 testes
 
 ## 21. Crosswalks de fonte para F/P/L/R — proposta sem promoção
 
-Foram registrados **49 crosswalks candidatos** entre 20 fontes e registros DF-F/P/L/R. Cada aresta tem identidade própria, justificativa de mecanismo, não-equivalência, pressupostos e limite de escopo. Todas permanecem `POTENTIAL_CROSSWALK_TO / PROPOSED / CANDIDATE_UNVALIDATED`.
+Foram registrados 49 crosswalks fonte→DF-F/P/L/R entre 20 fontes. Após revisão direta das Recomendações W3C PROV-DM e PROV-O, o estado é **47 candidatos não validados e 2 suportes parciais validados** para DF-P04. Cada relação possui identidade, justificativa de mecanismo, não-equivalência, pressupostos e limite de escopo.
 
 O registro distingue:
 - fonte recuperada;
 - relação candidata;
-- suporte semântico validado;
+- suporte semântico parcial validado;
 - relação genealógica F→P→L→R.
 
-Esses estados não são intercambiáveis. **Zero crosswalks foram validados semanticamente** e nenhuma fonte foi promovida a fundamento, princípio, lei ou regra canônica. As 8 fontes sem proposta de relação continuam explicitamente não mapeadas. O gap de validação permanece BLOCKED_SOURCE.
+Os dois suportes W3C confirmam apenas a parte de proveniência/linhagem do DF-P04. DF-P04 permanece CANDIDATE; não houve promoção do princípio nem criação de relação DERIVES_FROM. As 8 fontes sem proposta de relação continuam explicitamente não mapeadas. O gap global permanece BLOCKED_SOURCE.
 
-O grafo CC–RO está em **329 nós e 616 relações**. CI #103 aprovou **353 testes**; as suítes focadas, o wheel 0.7.0 e a verificação de proveniência também passaram. O CI verifica que os 49 vínculos permaneçam candidatos, não que sejam verdadeiros.
+O grafo CC–RO está em **329 nós e 616 relações**. CI #112 aprovou **354 testes**; as suítes focadas, o wheel 0.7.0 e a verificação de proveniência também passaram. O CI verifica o estado das relações e a evidência anexada, não transforma os 47 candidatos em verdade.

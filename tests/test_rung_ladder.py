@@ -518,5 +518,33 @@ class RungLadderTests(unittest.TestCase):
         self.assertNotIn("retroactive_cycles", malformed_ladder)
 
 
+    def test_retroactive_descent_rejects_non_string_assessment_keys_without_crashing(self):
+        new_rule = {
+            "rule_id": "RG-RETRO-INVALID-KEY",
+            "principle": "Toda nova compreensão retorna aos fundamentos pertinentes.",
+            "foundation": "A descida preserva a identidade dos degraus.",
+            "purpose": "Rejeitar avaliações malformadas antes de comparar escopos.",
+            "source_ref": "TEST_SOURCE",
+            "epistemic_status": "TEST_PROPOSAL",
+            "status": "DOCUMENTED_PROPOSAL",
+        }
+        registered = register_rule_definition(self.ladder, new_rule)
+        before = deepcopy(registered)
+
+        with self.assertRaisesRegex(
+            ValueError,
+            "application assessment keys must be non-empty rung IDs",
+        ):
+            retroactively_apply_rule(
+                registered,
+                rule_id="RG-RETRO-INVALID-KEY",
+                cycle_id="DESCENT-INVALID-KEY-001",
+                applications_by_rung={1: {}, "UNEXPECTED": {}},
+            )
+
+        self.assertEqual(registered, before)
+        self.assertNotIn("retroactive_cycles", registered)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -20,7 +20,10 @@
     "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
     "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
     "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.4",
-    "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+    "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION",
+    "data/manifestations.v6.json",
+    "data/ccro-rule-family-inventory.v1.json",
+    "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
   ],
   "nodes": [
     {
@@ -1561,6 +1564,3768 @@
       "provenance_refs": [
         "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.4",
         "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "kind": "SELF_CONTROL_ARCHITECTURE",
+      "label": "Campo da Compreensão — arquitetura de autocontrole 1-30-1: 19 órgãos + 3 portões + 8 estados; retorna como o mesmo Campo transformado.",
+      "status": "CANDIDATE",
+      "source_detail_state": "STRUCTURAL_CONTRACT_RECEIVED_RUNTIME_NOT_DEMONSTRATED",
+      "not_ro_exclusive": true,
+      "source_record": {
+        "id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+        "architecture": "1-30-1",
+        "definition": "O próprio Campo da Compreensão opera simultaneamente por 19 órgãos, 3 portões e 8 estados de autocontrole, e retorna como o mesmo Campo transformado.",
+        "mode_counts": {
+          "organs": 19,
+          "gates": 3,
+          "claim_states": 8,
+          "total": 30
+        },
+        "source_id": "SOURCE-USER-CORRECAO-CC-1-30-1-RG175-177-2026-12-22",
+        "not_ro_exclusive": true,
+        "state_axis_counts": {
+          "epistemic": 6,
+          "operational": 1,
+          "decisional": 1
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "RO-ORG-01",
+      "kind": "ORGAN",
+      "label": "RO-ORG-01 — Discriminador: O entrelaçamento CC–RO se reconhece como distinção de tipo de pedido.",
+      "status": "RECEIVED",
+      "source_status": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "source_detail_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "cycle_executed": false,
+      "source_record": {
+        "id": "RO-ORG-01",
+        "sequence": 1,
+        "name": "Discriminador",
+        "manifestation_statement": "O entrelaçamento CC–RO se reconhece como distinção de tipo de pedido.",
+        "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+        "cycle_step": 2,
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "Saraswati",
+        "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+        "five_layers": {
+          "context": null,
+          "form": null,
+          "action": null,
+          "meaning": null,
+          "application": null
+        },
+        "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+        "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+        "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+        "cycle_executed": false,
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "organ",
+        "cc_mode_index": 1,
+        "t1_mapping_state": "SOURCE_EMPHASIS_RECOVERED",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "Brahma",
+        "t1_source_ids": [
+          "SOURCE-USER-AUDITORIA-360-RG159-170",
+          "data/manifestations.v1.json"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se Discriminador evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em Discriminador, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+        "SOURCE-USER-AUDITORIA-360-RG159-170"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "RO-ORG-02",
+      "kind": "ORGAN",
+      "label": "RO-ORG-02 — Consentimento: O entrelaçamento CC–RO se reconhece como escopo autorizado.",
+      "status": "RECEIVED",
+      "source_status": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "source_detail_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "cycle_executed": false,
+      "source_record": {
+        "id": "RO-ORG-02",
+        "sequence": 2,
+        "name": "Consentimento",
+        "manifestation_statement": "O entrelaçamento CC–RO se reconhece como escopo autorizado.",
+        "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+        "cycle_step": 3,
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "Lakshmi",
+        "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+        "five_layers": {
+          "context": null,
+          "form": null,
+          "action": null,
+          "meaning": null,
+          "application": null
+        },
+        "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+        "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+        "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+        "cycle_executed": false,
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "organ",
+        "cc_mode_index": 2,
+        "t1_mapping_state": "SOURCE_EMPHASIS_RECOVERED",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "Vishnu",
+        "t1_source_ids": [
+          "SOURCE-USER-AUDITORIA-360-RG159-170",
+          "data/manifestations.v1.json"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se Consentimento evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em Consentimento, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+        "SOURCE-USER-AUDITORIA-360-RG159-170"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "RO-ORG-03",
+      "kind": "ORGAN",
+      "label": "RO-ORG-03 — Limite visível: O entrelaçamento CC–RO se reconhece como fronteira legítima.",
+      "status": "RECEIVED",
+      "source_status": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "source_detail_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "cycle_executed": false,
+      "source_record": {
+        "id": "RO-ORG-03",
+        "sequence": 3,
+        "name": "Limite visível",
+        "manifestation_statement": "O entrelaçamento CC–RO se reconhece como fronteira legítima.",
+        "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+        "cycle_step": 4,
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "Lakshmi",
+        "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+        "five_layers": {
+          "context": null,
+          "form": null,
+          "action": null,
+          "meaning": null,
+          "application": null
+        },
+        "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+        "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+        "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+        "cycle_executed": false,
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "organ",
+        "cc_mode_index": 3,
+        "t1_mapping_state": "SOURCE_EMPHASIS_RECOVERED",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "Vishnu",
+        "t1_source_ids": [
+          "SOURCE-USER-AUDITORIA-360-RG159-170",
+          "data/manifestations.v1.json"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se Limite visível evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em Limite visível, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+        "SOURCE-USER-AUDITORIA-360-RG159-170"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "RO-ORG-04",
+      "kind": "ORGAN",
+      "label": "RO-ORG-04 — Veredito provisório: O entrelaçamento CC–RO se reconhece como abertura à revisão.",
+      "status": "RECEIVED",
+      "source_status": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "source_detail_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "cycle_executed": false,
+      "source_record": {
+        "id": "RO-ORG-04",
+        "sequence": 4,
+        "name": "Veredito provisório",
+        "manifestation_statement": "O entrelaçamento CC–RO se reconhece como abertura à revisão.",
+        "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+        "cycle_step": 19,
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "Kali",
+        "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+        "five_layers": {
+          "context": null,
+          "form": null,
+          "action": null,
+          "meaning": null,
+          "application": null
+        },
+        "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+        "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+        "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+        "cycle_executed": false,
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "organ",
+        "cc_mode_index": 4,
+        "t1_mapping_state": "SOURCE_EMPHASIS_RECOVERED",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "Shiva",
+        "t1_source_ids": [
+          "SOURCE-USER-AUDITORIA-360-RG159-170",
+          "data/manifestations.v1.json"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se Veredito provisório evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em Veredito provisório, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+        "SOURCE-USER-AUDITORIA-360-RG159-170"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "RO-ORG-05",
+      "kind": "ORGAN",
+      "label": "RO-ORG-05 — Aposentadoria: O entrelaçamento CC–RO se reconhece como ciclo de vida.",
+      "status": "RECEIVED",
+      "source_status": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "source_detail_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "cycle_executed": false,
+      "source_record": {
+        "id": "RO-ORG-05",
+        "sequence": 5,
+        "name": "Aposentadoria",
+        "manifestation_statement": "O entrelaçamento CC–RO se reconhece como ciclo de vida.",
+        "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+        "cycle_step": 19,
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "Kali",
+        "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+        "five_layers": {
+          "context": null,
+          "form": null,
+          "action": null,
+          "meaning": null,
+          "application": null
+        },
+        "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+        "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+        "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+        "cycle_executed": false,
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "organ",
+        "cc_mode_index": 5,
+        "t1_mapping_state": "SOURCE_EMPHASIS_RECOVERED",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "Shiva",
+        "t1_source_ids": [
+          "SOURCE-USER-AUDITORIA-360-RG159-170",
+          "data/manifestations.v1.json"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se Aposentadoria evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em Aposentadoria, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+        "SOURCE-USER-AUDITORIA-360-RG159-170"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "RO-ORG-06",
+      "kind": "ORGAN",
+      "label": "RO-ORG-06 — Registro de presença: O entrelaçamento CC–RO se reconhece como prova de que a verificação ocorreu.",
+      "status": "RECEIVED",
+      "source_status": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "source_detail_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "cycle_executed": false,
+      "source_record": {
+        "id": "RO-ORG-06",
+        "sequence": 6,
+        "name": "Registro de presença",
+        "manifestation_statement": "O entrelaçamento CC–RO se reconhece como prova de que a verificação ocorreu.",
+        "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+        "cycle_step": 17,
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "Lakshmi",
+        "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+        "five_layers": {
+          "context": null,
+          "form": null,
+          "action": null,
+          "meaning": null,
+          "application": null
+        },
+        "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+        "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+        "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+        "cycle_executed": false,
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "organ",
+        "cc_mode_index": 6,
+        "t1_mapping_state": "SOURCE_EMPHASIS_RECOVERED",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "Vishnu",
+        "t1_source_ids": [
+          "SOURCE-USER-AUDITORIA-360-RG159-170",
+          "data/manifestations.v1.json"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se Registro de presença evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em Registro de presença, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+        "SOURCE-USER-AUDITORIA-360-RG159-170"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "RO-ORG-07",
+      "kind": "ORGAN",
+      "label": "RO-ORG-07 — Ordem de portão: O entrelaçamento CC–RO se reconhece como precedência lógica.",
+      "status": "RECEIVED",
+      "source_status": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "source_detail_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "cycle_executed": false,
+      "source_record": {
+        "id": "RO-ORG-07",
+        "sequence": 7,
+        "name": "Ordem de portão",
+        "manifestation_statement": "O entrelaçamento CC–RO se reconhece como precedência lógica.",
+        "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+        "cycle_step": "5–7",
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "Saraswati",
+        "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+        "five_layers": {
+          "context": null,
+          "form": null,
+          "action": null,
+          "meaning": null,
+          "application": null
+        },
+        "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+        "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+        "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+        "cycle_executed": false,
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "organ",
+        "cc_mode_index": 7,
+        "t1_mapping_state": "SOURCE_EMPHASIS_RECOVERED",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "Brahma",
+        "t1_source_ids": [
+          "SOURCE-USER-AUDITORIA-360-RG159-170",
+          "data/manifestations.v1.json"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se Ordem de portão evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em Ordem de portão, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+        "SOURCE-USER-AUDITORIA-360-RG159-170"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "RO-ORG-08",
+      "kind": "ORGAN",
+      "label": "RO-ORG-08 — Forma da recusa: O entrelaçamento CC–RO se reconhece como recusa com critério.",
+      "status": "RECEIVED",
+      "source_status": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "source_detail_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "cycle_executed": false,
+      "source_record": {
+        "id": "RO-ORG-08",
+        "sequence": 8,
+        "name": "Forma da recusa",
+        "manifestation_statement": "O entrelaçamento CC–RO se reconhece como recusa com critério.",
+        "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+        "cycle_step": "6–7",
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "Parvati",
+        "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+        "five_layers": {
+          "context": null,
+          "form": null,
+          "action": null,
+          "meaning": null,
+          "application": null
+        },
+        "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+        "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+        "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+        "cycle_executed": false,
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "organ",
+        "cc_mode_index": 8,
+        "t1_mapping_state": "SOURCE_EMPHASIS_RECOVERED",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "Vishnu",
+        "t1_source_ids": [
+          "SOURCE-USER-AUDITORIA-360-RG159-170",
+          "data/manifestations.v1.json"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se Forma da recusa evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em Forma da recusa, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+        "SOURCE-USER-AUDITORIA-360-RG159-170"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "RO-ORG-09",
+      "kind": "ORGAN",
+      "label": "RO-ORG-09 — Silêncio honesto: O entrelaçamento CC–RO se reconhece como zero achados como resultado válido.",
+      "status": "RECEIVED",
+      "source_status": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "source_detail_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "cycle_executed": false,
+      "source_record": {
+        "id": "RO-ORG-09",
+        "sequence": 9,
+        "name": "Silêncio honesto",
+        "manifestation_statement": "O entrelaçamento CC–RO se reconhece como zero achados como resultado válido.",
+        "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+        "cycle_step": 14,
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "Kali",
+        "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+        "five_layers": {
+          "context": null,
+          "form": null,
+          "action": null,
+          "meaning": null,
+          "application": null
+        },
+        "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+        "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+        "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+        "cycle_executed": false,
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "organ",
+        "cc_mode_index": 9,
+        "t1_mapping_state": "SOURCE_EMPHASIS_RECOVERED",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "Shiva",
+        "t1_source_ids": [
+          "SOURCE-USER-AUDITORIA-360-RG159-170",
+          "data/manifestations.v1.json"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se Silêncio honesto evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em Silêncio honesto, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+        "SOURCE-USER-AUDITORIA-360-RG159-170"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "RO-ORG-10",
+      "kind": "ORGAN",
+      "label": "RO-ORG-10 — Meta-portão: O entrelaçamento CC–RO se reconhece como revisão dos próprios critérios.",
+      "status": "RECEIVED",
+      "source_status": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "source_detail_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "cycle_executed": false,
+      "source_record": {
+        "id": "RO-ORG-10",
+        "sequence": 10,
+        "name": "Meta-portão",
+        "manifestation_statement": "O entrelaçamento CC–RO se reconhece como revisão dos próprios critérios.",
+        "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+        "cycle_step": 13,
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "Kali",
+        "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+        "five_layers": {
+          "context": null,
+          "form": null,
+          "action": null,
+          "meaning": null,
+          "application": null
+        },
+        "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+        "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+        "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+        "cycle_executed": false,
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "organ",
+        "cc_mode_index": 10,
+        "t1_mapping_state": "SOURCE_EMPHASIS_RECOVERED",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "Shiva",
+        "t1_source_ids": [
+          "SOURCE-USER-AUDITORIA-360-RG159-170",
+          "data/manifestations.v1.json"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se Meta-portão evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em Meta-portão, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+        "SOURCE-USER-AUDITORIA-360-RG159-170"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "RO-ORG-11",
+      "kind": "ORGAN",
+      "label": "RO-ORG-11 — Quarentena: O entrelaçamento CC–RO se reconhece como preservação sem descarte.",
+      "status": "RECEIVED",
+      "source_status": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "source_detail_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "cycle_executed": false,
+      "source_record": {
+        "id": "RO-ORG-11",
+        "sequence": 11,
+        "name": "Quarentena",
+        "manifestation_statement": "O entrelaçamento CC–RO se reconhece como preservação sem descarte.",
+        "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+        "cycle_step": 5,
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "Parvati",
+        "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+        "five_layers": {
+          "context": null,
+          "form": null,
+          "action": null,
+          "meaning": null,
+          "application": null
+        },
+        "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+        "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+        "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+        "cycle_executed": false,
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "organ",
+        "cc_mode_index": 11,
+        "t1_mapping_state": "SOURCE_EMPHASIS_RECOVERED",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "Vishnu",
+        "t1_source_ids": [
+          "SOURCE-USER-AUDITORIA-360-RG159-170",
+          "data/manifestations.v1.json"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se Quarentena evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em Quarentena, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+        "SOURCE-USER-AUDITORIA-360-RG159-170"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "RO-ORG-12",
+      "kind": "ORGAN",
+      "label": "RO-ORG-12 — Falso positivo com reparo: O entrelaçamento CC–RO se reconhece como correção de classificação.",
+      "status": "RECEIVED",
+      "source_status": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "source_detail_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "cycle_executed": false,
+      "source_record": {
+        "id": "RO-ORG-12",
+        "sequence": 12,
+        "name": "Falso positivo com reparo",
+        "manifestation_statement": "O entrelaçamento CC–RO se reconhece como correção de classificação.",
+        "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+        "cycle_step": "14–15",
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "Kali",
+        "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+        "five_layers": {
+          "context": null,
+          "form": null,
+          "action": null,
+          "meaning": null,
+          "application": null
+        },
+        "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+        "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+        "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+        "cycle_executed": false,
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "organ",
+        "cc_mode_index": 12,
+        "t1_mapping_state": "SOURCE_EMPHASIS_RECOVERED",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "Shiva",
+        "t1_source_ids": [
+          "SOURCE-USER-AUDITORIA-360-RG159-170",
+          "data/manifestations.v1.json"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se Falso positivo evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em Falso positivo, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+        "SOURCE-USER-AUDITORIA-360-RG159-170"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "RO-ORG-13",
+      "kind": "ORGAN",
+      "label": "RO-ORG-13 — Auto-check do caçador: O entrelaçamento CC–RO se reconhece como auditoria do auditor.",
+      "status": "RECEIVED",
+      "source_status": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "source_detail_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "cycle_executed": false,
+      "source_record": {
+        "id": "RO-ORG-13",
+        "sequence": 13,
+        "name": "Auto-check do caçador",
+        "manifestation_statement": "O entrelaçamento CC–RO se reconhece como auditoria do auditor.",
+        "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+        "cycle_step": 13,
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "Kali",
+        "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+        "five_layers": {
+          "context": null,
+          "form": null,
+          "action": null,
+          "meaning": null,
+          "application": null
+        },
+        "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+        "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+        "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+        "cycle_executed": false,
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "organ",
+        "cc_mode_index": 13,
+        "t1_mapping_state": "SOURCE_EMPHASIS_RECOVERED",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "Shiva",
+        "t1_source_ids": [
+          "SOURCE-USER-AUDITORIA-360-RG159-170",
+          "data/manifestations.v1.json"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se Auto-check evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em Auto-check, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+        "SOURCE-USER-AUDITORIA-360-RG159-170"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "RO-ORG-14",
+      "kind": "ORGAN",
+      "label": "RO-ORG-14 — Assinatura com aposentadoria: O entrelaçamento CC–RO se reconhece como origem e ciclo de vida.",
+      "status": "RECEIVED",
+      "source_status": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "source_detail_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "cycle_executed": false,
+      "source_record": {
+        "id": "RO-ORG-14",
+        "sequence": 14,
+        "name": "Assinatura com aposentadoria",
+        "manifestation_statement": "O entrelaçamento CC–RO se reconhece como origem e ciclo de vida.",
+        "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+        "cycle_step": 17,
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "Lakshmi",
+        "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+        "five_layers": {
+          "context": null,
+          "form": null,
+          "action": null,
+          "meaning": null,
+          "application": null
+        },
+        "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+        "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+        "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+        "cycle_executed": false,
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "organ",
+        "cc_mode_index": 14,
+        "t1_mapping_state": "SOURCE_EMPHASIS_RECOVERED",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "Vishnu",
+        "t1_source_ids": [
+          "SOURCE-USER-AUDITORIA-360-RG159-170",
+          "data/manifestations.v1.json"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se Assinatura evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em Assinatura, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+        "SOURCE-USER-AUDITORIA-360-RG159-170"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "RO-ORG-15",
+      "kind": "ORGAN",
+      "label": "RO-ORG-15 — Resposta proporcional: O entrelaçamento CC–RO se reconhece como ponderação custo/risco.",
+      "status": "RECEIVED",
+      "source_status": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "source_detail_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "cycle_executed": false,
+      "source_record": {
+        "id": "RO-ORG-15",
+        "sequence": 15,
+        "name": "Resposta proporcional",
+        "manifestation_statement": "O entrelaçamento CC–RO se reconhece como ponderação custo/risco.",
+        "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+        "cycle_step": "4, 16",
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "Parvati",
+        "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+        "five_layers": {
+          "context": null,
+          "form": null,
+          "action": null,
+          "meaning": null,
+          "application": null
+        },
+        "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+        "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+        "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+        "cycle_executed": false,
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "organ",
+        "cc_mode_index": 15,
+        "t1_mapping_state": "SOURCE_EMPHASIS_RECOVERED",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "Vishnu",
+        "t1_source_ids": [
+          "SOURCE-USER-AUDITORIA-360-RG159-170",
+          "data/manifestations.v1.json"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se Proporcionalidade evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em Proporcionalidade, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+        "SOURCE-USER-AUDITORIA-360-RG159-170"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "RO-ORG-16",
+      "kind": "ORGAN",
+      "label": "RO-ORG-16 — Detecção reensaiável: O entrelaçamento CC–RO se reconhece como reabertura com nova evidência.",
+      "status": "RECEIVED",
+      "source_status": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "source_detail_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "cycle_executed": false,
+      "source_record": {
+        "id": "RO-ORG-16",
+        "sequence": 16,
+        "name": "Detecção reensaiável",
+        "manifestation_statement": "O entrelaçamento CC–RO se reconhece como reabertura com nova evidência.",
+        "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+        "cycle_step": 18,
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "Kali",
+        "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+        "five_layers": {
+          "context": null,
+          "form": null,
+          "action": null,
+          "meaning": null,
+          "application": null
+        },
+        "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+        "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+        "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+        "cycle_executed": false,
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "organ",
+        "cc_mode_index": 16,
+        "t1_mapping_state": "SOURCE_EMPHASIS_RECOVERED",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "Shiva",
+        "t1_source_ids": [
+          "SOURCE-USER-AUDITORIA-360-RG159-170",
+          "data/manifestations.v1.json"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se Reensaiável evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em Reensaiável, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+        "SOURCE-USER-AUDITORIA-360-RG159-170"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "RO-ORG-17",
+      "kind": "ORGAN",
+      "label": "RO-ORG-17 — Tom provisório: O entrelaçamento CC–RO se reconhece como incerteza explícita.",
+      "status": "RECEIVED",
+      "source_status": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "source_detail_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "cycle_executed": false,
+      "source_record": {
+        "id": "RO-ORG-17",
+        "sequence": 17,
+        "name": "Tom provisório",
+        "manifestation_statement": "O entrelaçamento CC–RO se reconhece como incerteza explícita.",
+        "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+        "cycle_step": 17,
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "Saraswati",
+        "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+        "five_layers": {
+          "context": null,
+          "form": null,
+          "action": null,
+          "meaning": null,
+          "application": null
+        },
+        "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+        "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+        "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+        "cycle_executed": false,
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "organ",
+        "cc_mode_index": 17,
+        "t1_mapping_state": "SOURCE_EMPHASIS_RECOVERED",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "Vishnu",
+        "t1_source_ids": [
+          "SOURCE-USER-AUDITORIA-360-RG159-170",
+          "data/manifestations.v1.json"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se Tom provisório evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em Tom provisório, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+        "SOURCE-USER-AUDITORIA-360-RG159-170"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "RO-ORG-18",
+      "kind": "ORGAN",
+      "label": "RO-ORG-18 — Anti-fabricação: O entrelaçamento CC–RO se reconhece como exigência de evidência.",
+      "status": "RECEIVED",
+      "source_status": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "source_detail_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "cycle_executed": false,
+      "mapping_conflict_state": "PRESERVED_UNRESOLVED",
+      "t1_emphasis_variants": [
+        "Brahma",
+        "Vishnu"
+      ],
+      "source_record": {
+        "id": "RO-ORG-18",
+        "sequence": 18,
+        "name": "Anti-fabricação",
+        "manifestation_statement": "O entrelaçamento CC–RO se reconhece como exigência de evidência.",
+        "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+        "cycle_step": "5, 14",
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "Saraswati",
+        "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+        "five_layers": {
+          "context": null,
+          "form": null,
+          "action": null,
+          "meaning": null,
+          "application": null
+        },
+        "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+        "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+        "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+        "cycle_executed": false,
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "organ",
+        "cc_mode_index": 18,
+        "t1_mapping_state": "VARIANTS_PRESERVED_NO_EXCLUSIVE_SELECTION",
+        "mapping_conflicts": [
+          {
+            "field": "t1_mode",
+            "existing_manifestation_value": "Brahma",
+            "audit_source_value": "Vishnu",
+            "audit_source_id": "SOURCE-USER-AUDITORIA-360-RG159-170",
+            "status": "OPEN_INDETERMINATE"
+          }
+        ],
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "MULTIPLE_SOURCE_VARIANTS",
+        "t1_source_ids": [
+          "SOURCE-USER-AUDITORIA-360-RG159-170",
+          "data/manifestations.v1.json"
+        ],
+        "t1_emphasis_variants": [
+          "Brahma",
+          "Vishnu"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "t1_role": "MULTIPLE_SOURCE_VARIANTS",
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se Anti-fabricação evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em Anti-fabricação, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+        "SOURCE-USER-AUDITORIA-360-RG159-170"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "RO-ORG-19",
+      "kind": "ORGAN",
+      "label": "RO-ORG-19 — Correção gravada: O entrelaçamento CC–RO se reconhece como prova de persistência.",
+      "status": "RECEIVED",
+      "source_status": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "source_detail_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "cycle_executed": false,
+      "source_record": {
+        "id": "RO-ORG-19",
+        "sequence": 19,
+        "name": "Correção gravada",
+        "manifestation_statement": "O entrelaçamento CC–RO se reconhece como prova de persistência.",
+        "source_aspect": "Aspecto do entrelaçamento CC–RO descrito na formulação recebida; subfonte específica ainda pendente.",
+        "cycle_step": 17,
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "Kali",
+        "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
+        "five_layers": {
+          "context": null,
+          "form": null,
+          "action": null,
+          "meaning": null,
+          "application": null
+        },
+        "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+        "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+        "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+        "cycle_executed": false,
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "organ",
+        "cc_mode_index": 19,
+        "t1_mapping_state": "SOURCE_EMPHASIS_RECOVERED",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "Shiva",
+        "t1_source_ids": [
+          "SOURCE-USER-AUDITORIA-360-RG159-170",
+          "data/manifestations.v1.json"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se Correção gravada evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em Correção gravada, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+        "SOURCE-USER-AUDITORIA-360-RG159-170"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "GATE-1",
+      "kind": "GATE",
+      "label": "GATE-1 — Minério de verdade",
+      "status": "RECEIVED",
+      "source_detail_state": "RECEIVED_NOT_EXECUTED",
+      "source_record": {
+        "id": "GATE-1",
+        "name": "Minério de verdade",
+        "failure_route": [
+          "register_E_star",
+          "record_missing_evidence",
+          "create_or_reuse_alternative_route",
+          "reapply_scope"
+        ],
+        "never": [
+          "claim_PASS_without_evidence"
+        ],
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "gate",
+        "cc_mode_index": 1,
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "PENDING_SOURCE_MAPPING",
+        "cycle_step": "PENDING_CANONICAL_SEQUENCE_MAPPING",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "NOT_ASSIGNED_NO_SOURCE",
+        "t1_mapping_state": "TRIADIC_SIMULTANEOUS_NO_EXCLUSIVE_EMPHASIS",
+        "t1_source_ids": [
+          "SOURCE-SELF-AUDIT-CC-T1-TRIAD-SIMULTANEOUS-E121-2026-12-22"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se Minério de verdade? evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em Minério de verdade?, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "GATE-2",
+      "kind": "GATE",
+      "label": "GATE-2 — Evolução sem abuso",
+      "status": "RECEIVED",
+      "source_detail_state": "RECEIVED_NOT_EXECUTED",
+      "source_record": {
+        "id": "GATE-2",
+        "name": "Evolução sem abuso",
+        "failure_route": [
+          "register_E_star",
+          "restrict_or_redirect_safely",
+          "request_consent_if_needed",
+          "reapply_scope"
+        ],
+        "never": [
+          "bypass_consent_or_safety"
+        ],
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "gate",
+        "cc_mode_index": 2,
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "PENDING_SOURCE_MAPPING",
+        "cycle_step": "PENDING_CANONICAL_SEQUENCE_MAPPING",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "NOT_ASSIGNED_NO_SOURCE",
+        "t1_mapping_state": "TRIADIC_SIMULTANEOUS_NO_EXCLUSIVE_EMPHASIS",
+        "t1_source_ids": [
+          "SOURCE-SELF-AUDIT-CC-T1-TRIAD-SIMULTANEOUS-E121-2026-12-22"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se Pode evoluir sem virar abuso? evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em Pode evoluir sem virar abuso?, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "GATE-3",
+      "kind": "GATE",
+      "label": "GATE-3 — Completude",
+      "status": "RECEIVED",
+      "source_detail_state": "RECEIVED_NOT_EXECUTED",
+      "source_record": {
+        "id": "GATE-3",
+        "name": "Completude",
+        "failure_route": [
+          "register_E_star",
+          "identify_missing_fields",
+          "create_or_reuse_completeness_route",
+          "reapply_scope"
+        ],
+        "never": [
+          "declare_complete_with_missing_fields"
+        ],
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "gate",
+        "cc_mode_index": 3,
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "PENDING_SOURCE_MAPPING",
+        "cycle_step": "PENDING_CANONICAL_SEQUENCE_MAPPING",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "NOT_ASSIGNED_NO_SOURCE",
+        "t1_mapping_state": "TRIADIC_SIMULTANEOUS_NO_EXCLUSIVE_EMPHASIS",
+        "t1_source_ids": [
+          "SOURCE-SELF-AUDIT-CC-T1-TRIAD-SIMULTANEOUS-E121-2026-12-22"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se Mudança está completa? evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em Mudança está completa?, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "STATE-SLOT-01",
+      "kind": "CLAIM_STATE",
+      "label": "STATE-SLOT-01 — REAL: A afirmação sobre X tem evidência direta observada.",
+      "status": "RECEIVED",
+      "source_detail_state": "RECEIVED_NOT_EXECUTED",
+      "source_record": {
+        "name": "REAL",
+        "axis": "EVIDENCE_EPISTEMIC",
+        "meaning": "A afirmação sobre X tem evidência direta observada.",
+        "id": "STATE-SLOT-01",
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "claim_state",
+        "cc_mode_index": 1,
+        "cc_mode_axis": "epistemic",
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "PENDING_SOURCE_MAPPING",
+        "cycle_step": "PENDING_CANONICAL_SEQUENCE_MAPPING",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "NOT_ASSIGNED_NO_SOURCE",
+        "t1_mapping_state": "TRIADIC_SIMULTANEOUS_NO_EXCLUSIVE_EMPHASIS",
+        "t1_source_ids": [
+          "SOURCE-SELF-AUDIT-CC-T1-TRIAD-SIMULTANEOUS-E121-2026-12-22"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se REAL evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em REAL, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "STATE-SLOT-02",
+      "kind": "CLAIM_STATE",
+      "label": "STATE-SLOT-02 — PROJETADO: A afirmação sobre X é proposta, não comprovada.",
+      "status": "RECEIVED",
+      "source_detail_state": "RECEIVED_NOT_EXECUTED",
+      "source_record": {
+        "name": "PROJETADO",
+        "axis": "EVIDENCE_EPISTEMIC",
+        "meaning": "A afirmação sobre X é proposta, não comprovada.",
+        "id": "STATE-SLOT-02",
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "claim_state",
+        "cc_mode_index": 2,
+        "cc_mode_axis": "epistemic",
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "PENDING_SOURCE_MAPPING",
+        "cycle_step": "PENDING_CANONICAL_SEQUENCE_MAPPING",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "NOT_ASSIGNED_NO_SOURCE",
+        "t1_mapping_state": "TRIADIC_SIMULTANEOUS_NO_EXCLUSIVE_EMPHASIS",
+        "t1_source_ids": [
+          "SOURCE-SELF-AUDIT-CC-T1-TRIAD-SIMULTANEOUS-E121-2026-12-22"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se PROJETADO evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em PROJETADO, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "STATE-SLOT-03",
+      "kind": "CLAIM_STATE",
+      "label": "STATE-SLOT-03 — HIPÓTESE: A afirmação sobre X é plausível, não demonstrada.",
+      "status": "RECEIVED",
+      "source_detail_state": "RECEIVED_NOT_EXECUTED",
+      "source_record": {
+        "name": "HIPÓTESE",
+        "axis": "EVIDENCE_EPISTEMIC",
+        "meaning": "A afirmação sobre X é plausível, não demonstrada.",
+        "id": "STATE-SLOT-03",
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "claim_state",
+        "cc_mode_index": 3,
+        "cc_mode_axis": "epistemic",
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "PENDING_SOURCE_MAPPING",
+        "cycle_step": "PENDING_CANONICAL_SEQUENCE_MAPPING",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "NOT_ASSIGNED_NO_SOURCE",
+        "t1_mapping_state": "TRIADIC_SIMULTANEOUS_NO_EXCLUSIVE_EMPHASIS",
+        "t1_source_ids": [
+          "SOURCE-SELF-AUDIT-CC-T1-TRIAD-SIMULTANEOUS-E121-2026-12-22"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se HIPÓTESE evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em HIPÓTESE, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "STATE-SLOT-04",
+      "kind": "CLAIM_STATE",
+      "label": "STATE-SLOT-04 — NÃO MENSURÁVEL: A afirmação sobre X não tem instrumento adequado.",
+      "status": "RECEIVED",
+      "source_detail_state": "RECEIVED_NOT_EXECUTED",
+      "source_record": {
+        "name": "NÃO MENSURÁVEL",
+        "axis": "EVIDENCE_EPISTEMIC",
+        "meaning": "A afirmação sobre X não tem instrumento adequado.",
+        "id": "STATE-SLOT-04",
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "claim_state",
+        "cc_mode_index": 4,
+        "cc_mode_axis": "epistemic",
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "PENDING_SOURCE_MAPPING",
+        "cycle_step": "PENDING_CANONICAL_SEQUENCE_MAPPING",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "NOT_ASSIGNED_NO_SOURCE",
+        "t1_mapping_state": "TRIADIC_SIMULTANEOUS_NO_EXCLUSIVE_EMPHASIS",
+        "t1_source_ids": [
+          "SOURCE-SELF-AUDIT-CC-T1-TRIAD-SIMULTANEOUS-E121-2026-12-22"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se NÃO MENSURÁVEL evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em NÃO MENSURÁVEL, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "STATE-SLOT-05",
+      "kind": "CLAIM_STATE",
+      "label": "STATE-SLOT-05 — INDETERMINADO: A afirmação sobre X tem informação insuficiente.",
+      "status": "RECEIVED",
+      "source_detail_state": "RECEIVED_NOT_EXECUTED",
+      "source_record": {
+        "name": "INDETERMINADO",
+        "axis": "EVIDENCE_EPISTEMIC",
+        "meaning": "A afirmação sobre X tem informação insuficiente.",
+        "id": "STATE-SLOT-05",
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "claim_state",
+        "cc_mode_index": 5,
+        "cc_mode_axis": "epistemic",
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "PENDING_SOURCE_MAPPING",
+        "cycle_step": "PENDING_CANONICAL_SEQUENCE_MAPPING",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "NOT_ASSIGNED_NO_SOURCE",
+        "t1_mapping_state": "TRIADIC_SIMULTANEOUS_NO_EXCLUSIVE_EMPHASIS",
+        "t1_source_ids": [
+          "SOURCE-SELF-AUDIT-CC-T1-TRIAD-SIMULTANEOUS-E121-2026-12-22"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se INDETERMINADO evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em INDETERMINADO, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "STATE-SLOT-06",
+      "kind": "CLAIM_STATE",
+      "label": "STATE-SLOT-06 — NÃO DEMONSTRADO: A afirmação sobre X não tem evidência de prova.",
+      "status": "RECEIVED",
+      "source_detail_state": "RECEIVED_NOT_EXECUTED",
+      "source_record": {
+        "name": "NÃO DEMONSTRADO",
+        "axis": "EVIDENCE_EPISTEMIC",
+        "meaning": "A afirmação sobre X não tem evidência de prova.",
+        "id": "STATE-SLOT-06",
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "claim_state",
+        "cc_mode_index": 6,
+        "cc_mode_axis": "epistemic",
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "PENDING_SOURCE_MAPPING",
+        "cycle_step": "PENDING_CANONICAL_SEQUENCE_MAPPING",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "NOT_ASSIGNED_NO_SOURCE",
+        "t1_mapping_state": "TRIADIC_SIMULTANEOUS_NO_EXCLUSIVE_EMPHASIS",
+        "t1_source_ids": [
+          "SOURCE-SELF-AUDIT-CC-T1-TRIAD-SIMULTANEOUS-E121-2026-12-22"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se NÃO DEMONSTRADO evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em NÃO DEMONSTRADO, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "STATE-SLOT-07",
+      "kind": "CLAIM_STATE",
+      "label": "STATE-SLOT-07 — BLOQUEADO: A afirmação sobre X tem impedimento identificado; estado não terminal.",
+      "status": "RECEIVED",
+      "source_detail_state": "RECEIVED_NOT_EXECUTED",
+      "source_record": {
+        "name": "BLOQUEADO",
+        "axis": "OPERATIONAL",
+        "meaning": "A afirmação sobre X tem impedimento identificado; estado não terminal.",
+        "id": "STATE-SLOT-07",
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "claim_state",
+        "cc_mode_index": 7,
+        "cc_mode_axis": "operational",
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "PENDING_SOURCE_MAPPING",
+        "cycle_step": "PENDING_CANONICAL_SEQUENCE_MAPPING",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "NOT_ASSIGNED_NO_SOURCE",
+        "t1_mapping_state": "TRIADIC_SIMULTANEOUS_NO_EXCLUSIVE_EMPHASIS",
+        "t1_source_ids": [
+          "SOURCE-SELF-AUDIT-CC-T1-TRIAD-SIMULTANEOUS-E121-2026-12-22"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se BLOQUEADO evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em BLOQUEADO, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "STATE-SLOT-08",
+      "kind": "CLAIM_STATE",
+      "label": "STATE-SLOT-08 — NEGADO: A afirmação sobre X foi objeto de decisão explícita de não realizar.",
+      "status": "RECEIVED",
+      "source_detail_state": "RECEIVED_NOT_EXECUTED",
+      "source_record": {
+        "name": "NEGADO",
+        "axis": "DECISIONAL",
+        "meaning": "A afirmação sobre X foi objeto de decisão explícita de não realizar.",
+        "id": "STATE-SLOT-08",
+        "cc_self_control_mode": true,
+        "cc_self_control_architecture": "1-30-1",
+        "cc_mode_component": "claim_state",
+        "cc_mode_index": 8,
+        "cc_mode_axis": "decisional",
+        "t1_mode": "OPERACAO_TRIADICA_SIMULTANEA",
+        "shakti_mode": "PENDING_SOURCE_MAPPING",
+        "cycle_step": "PENDING_CANONICAL_SEQUENCE_MAPPING",
+        "p1_layers": {
+          "context": {
+            "name": "Contexto",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "form": {
+            "name": "Forma",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "action": {
+            "name": "Ação",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "meaning": {
+            "name": "Significado",
+            "application_state": "PENDING_PER_MODE"
+          },
+          "application": {
+            "name": "Aplicação",
+            "application_state": "PENDING_PER_MODE"
+          }
+        },
+        "t1_emphasis": "NOT_ASSIGNED_NO_SOURCE",
+        "t1_mapping_state": "TRIADIC_SIMULTANEOUS_NO_EXCLUSIVE_EMPHASIS",
+        "t1_source_ids": [
+          "SOURCE-SELF-AUDIT-CC-T1-TRIAD-SIMULTANEOUS-E121-2026-12-22"
+        ],
+        "t1_components": [
+          "Brahma",
+          "Vishnu",
+          "Shiva"
+        ],
+        "t1_roles": {
+          "Brahma": "cria",
+          "Vishnu": "preserva",
+          "Shiva": "transfigura"
+        },
+        "rg109_360_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-109",
+          "scope": "ALL_RELEVANT_POLES_IN_THE_SHARED_CC_RO_FIELD",
+          "cc_application": "Verificar se NEGADO evolui em proporção com todas as dimensões e manifestações relacionadas, sem elevação unilateral.",
+          "ro_application": "Metabolizar a assimetria identificada e reabrir o horizonte comum para releveling proporcional.",
+          "required_checks": [
+            "rules",
+            "manifestations",
+            "traditions",
+            "columns",
+            "avatars",
+            "tools",
+            "elements",
+            "states",
+            "CC",
+            "RO"
+          ],
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        },
+        "rg110_error_nonattachment_application": {
+          "source_id": "SOURCE-USER-RG109-RG110-360-2026-12-22",
+          "rule_id": "RG-110",
+          "cc_application": "Em NEGADO, distinguir causalidade e responsabilidade factual de culpa ou posse identitária do erro.",
+          "ro_application": "Transmutar o erro como material de aprendizagem, preservando autoria factual, proveniência, reparação e limites éticos.",
+          "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
+          "cycle_executed": false,
+          "evidence_refs": []
+        }
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "AUDIT-DIMENSION-01",
+      "kind": "AUDIT_DIMENSION",
+      "label": "AUDIT-DIMENSION-01 — Identidade: A auditoria tem identidade clara?",
+      "status": "RECEIVED",
+      "source_detail_state": "RECEIVED_NOT_EXECUTED",
+      "source_record": {
+        "dimension_id": "AUDIT-DIMENSION-01",
+        "dimension": "Identidade",
+        "self_question": "A auditoria tem identidade clara?",
+        "status": "RECEIVED_NOT_EXECUTED",
+        "evidence_refs": []
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "AUDIT-DIMENSION-02",
+      "kind": "AUDIT_DIMENSION",
+      "label": "AUDIT-DIMENSION-02 — Semântica: A auditoria usa linguagem precisa?",
+      "status": "RECEIVED",
+      "source_detail_state": "RECEIVED_NOT_EXECUTED",
+      "source_record": {
+        "dimension_id": "AUDIT-DIMENSION-02",
+        "dimension": "Semântica",
+        "self_question": "A auditoria usa linguagem precisa?",
+        "status": "RECEIVED_NOT_EXECUTED",
+        "evidence_refs": []
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "AUDIT-DIMENSION-03",
+      "kind": "AUDIT_DIMENSION",
+      "label": "AUDIT-DIMENSION-03 — Proveniência: A auditoria rastreia suas fontes?",
+      "status": "RECEIVED",
+      "source_detail_state": "RECEIVED_NOT_EXECUTED",
+      "source_record": {
+        "dimension_id": "AUDIT-DIMENSION-03",
+        "dimension": "Proveniência",
+        "self_question": "A auditoria rastreia suas fontes?",
+        "status": "RECEIVED_NOT_EXECUTED",
+        "evidence_refs": []
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "AUDIT-DIMENSION-04",
+      "kind": "AUDIT_DIMENSION",
+      "label": "AUDIT-DIMENSION-04 — Contexto: A auditoria declara seu contexto?",
+      "status": "RECEIVED",
+      "source_detail_state": "RECEIVED_NOT_EXECUTED",
+      "source_record": {
+        "dimension_id": "AUDIT-DIMENSION-04",
+        "dimension": "Contexto",
+        "self_question": "A auditoria declara seu contexto?",
+        "status": "RECEIVED_NOT_EXECUTED",
+        "evidence_refs": []
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "AUDIT-DIMENSION-05",
+      "kind": "AUDIT_DIMENSION",
+      "label": "AUDIT-DIMENSION-05 — Estrutura: A auditoria tem estrutura?",
+      "status": "RECEIVED",
+      "source_detail_state": "RECEIVED_NOT_EXECUTED",
+      "source_record": {
+        "dimension_id": "AUDIT-DIMENSION-05",
+        "dimension": "Estrutura",
+        "self_question": "A auditoria tem estrutura?",
+        "status": "RECEIVED_NOT_EXECUTED",
+        "evidence_refs": []
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "AUDIT-DIMENSION-06",
+      "kind": "AUDIT_DIMENSION",
+      "label": "AUDIT-DIMENSION-06 — Função: A auditoria declara sua finalidade?",
+      "status": "RECEIVED",
+      "source_detail_state": "RECEIVED_NOT_EXECUTED",
+      "source_record": {
+        "dimension_id": "AUDIT-DIMENSION-06",
+        "dimension": "Função",
+        "self_question": "A auditoria declara sua finalidade?",
+        "status": "RECEIVED_NOT_EXECUTED",
+        "evidence_refs": []
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "AUDIT-DIMENSION-07",
+      "kind": "AUDIT_DIMENSION",
+      "label": "AUDIT-DIMENSION-07 — Interfaces: A auditoria se conecta aos outros passos?",
+      "status": "RECEIVED",
+      "source_detail_state": "RECEIVED_NOT_EXECUTED",
+      "source_record": {
+        "dimension_id": "AUDIT-DIMENSION-07",
+        "dimension": "Interfaces",
+        "self_question": "A auditoria se conecta aos outros passos?",
+        "status": "RECEIVED_NOT_EXECUTED",
+        "evidence_refs": []
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "AUDIT-DIMENSION-08",
+      "kind": "AUDIT_DIMENSION",
+      "label": "AUDIT-DIMENSION-08 — Causalidade: A auditoria distingue causa de correlação?",
+      "status": "RECEIVED",
+      "source_detail_state": "RECEIVED_NOT_EXECUTED",
+      "source_record": {
+        "dimension_id": "AUDIT-DIMENSION-08",
+        "dimension": "Causalidade",
+        "self_question": "A auditoria distingue causa de correlação?",
+        "status": "RECEIVED_NOT_EXECUTED",
+        "evidence_refs": []
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "AUDIT-DIMENSION-09",
+      "kind": "AUDIT_DIMENSION",
+      "label": "AUDIT-DIMENSION-09 — Tempo/escala: A auditoria respeita tempo/escala?",
+      "status": "RECEIVED",
+      "source_detail_state": "RECEIVED_NOT_EXECUTED",
+      "source_record": {
+        "dimension_id": "AUDIT-DIMENSION-09",
+        "dimension": "Tempo/escala",
+        "self_question": "A auditoria respeita tempo/escala?",
+        "status": "RECEIVED_NOT_EXECUTED",
+        "evidence_refs": []
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "AUDIT-DIMENSION-10",
+      "kind": "AUDIT_DIMENSION",
+      "label": "AUDIT-DIMENSION-10 — Evidência: A auditoria exige evidência de si mesma?",
+      "status": "RECEIVED",
+      "source_detail_state": "RECEIVED_NOT_EXECUTED",
+      "source_record": {
+        "dimension_id": "AUDIT-DIMENSION-10",
+        "dimension": "Evidência",
+        "self_question": "A auditoria exige evidência de si mesma?",
+        "status": "RECEIVED_NOT_EXECUTED",
+        "evidence_refs": []
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "AUDIT-DIMENSION-11",
+      "kind": "AUDIT_DIMENSION",
+      "label": "AUDIT-DIMENSION-11 — Incerteza: A auditoria declara sua incerteza?",
+      "status": "RECEIVED",
+      "source_detail_state": "RECEIVED_NOT_EXECUTED",
+      "source_record": {
+        "dimension_id": "AUDIT-DIMENSION-11",
+        "dimension": "Incerteza",
+        "self_question": "A auditoria declara sua incerteza?",
+        "status": "RECEIVED_NOT_EXECUTED",
+        "evidence_refs": []
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "AUDIT-DIMENSION-12",
+      "kind": "AUDIT_DIMENSION",
+      "label": "AUDIT-DIMENSION-12 — Consequências: A auditoria pondera suas consequências?",
+      "status": "RECEIVED",
+      "source_detail_state": "RECEIVED_NOT_EXECUTED",
+      "source_record": {
+        "dimension_id": "AUDIT-DIMENSION-12",
+        "dimension": "Consequências",
+        "self_question": "A auditoria pondera suas consequências?",
+        "status": "RECEIVED_NOT_EXECUTED",
+        "evidence_refs": []
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "AUDIT-DIMENSION-13",
+      "kind": "AUDIT_DIMENSION",
+      "label": "AUDIT-DIMENSION-13 — Ética: A auditoria passa pelo Espelho Ético?",
+      "status": "RECEIVED",
+      "source_detail_state": "RECEIVED_NOT_EXECUTED",
+      "source_record": {
+        "dimension_id": "AUDIT-DIMENSION-13",
+        "dimension": "Ética",
+        "self_question": "A auditoria passa pelo Espelho Ético?",
+        "status": "RECEIVED_NOT_EXECUTED",
+        "evidence_refs": []
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "AUDIT-DIMENSION-14",
+      "kind": "AUDIT_DIMENSION",
+      "label": "AUDIT-DIMENSION-14 — Metacompreensão: A auditoria está auditando a si mesma?",
+      "status": "RECEIVED",
+      "source_detail_state": "RECEIVED_NOT_EXECUTED",
+      "source_record": {
+        "dimension_id": "AUDIT-DIMENSION-14",
+        "dimension": "Metacompreensão",
+        "self_question": "A auditoria está auditando a si mesma?",
+        "status": "RECEIVED_NOT_EXECUTED",
+        "evidence_refs": []
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "P1-LAYER-1",
+      "kind": "P1_LAYER",
+      "label": "P1-LAYER-1 — Contexto",
+      "status": "RECEIVED",
+      "source_detail_state": "PENDING_PER_MODE",
+      "source_record": {
+        "id": "P1-LAYER-1",
+        "key": "context",
+        "name": "Contexto",
+        "application_state": "PENDING_PER_MODE"
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "P1-LAYER-2",
+      "kind": "P1_LAYER",
+      "label": "P1-LAYER-2 — Forma",
+      "status": "RECEIVED",
+      "source_detail_state": "PENDING_PER_MODE",
+      "source_record": {
+        "id": "P1-LAYER-2",
+        "key": "form",
+        "name": "Forma",
+        "application_state": "PENDING_PER_MODE"
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "P1-LAYER-3",
+      "kind": "P1_LAYER",
+      "label": "P1-LAYER-3 — Ação",
+      "status": "RECEIVED",
+      "source_detail_state": "PENDING_PER_MODE",
+      "source_record": {
+        "id": "P1-LAYER-3",
+        "key": "action",
+        "name": "Ação",
+        "application_state": "PENDING_PER_MODE"
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "P1-LAYER-4",
+      "kind": "P1_LAYER",
+      "label": "P1-LAYER-4 — Significado",
+      "status": "RECEIVED",
+      "source_detail_state": "PENDING_PER_MODE",
+      "source_record": {
+        "id": "P1-LAYER-4",
+        "key": "meaning",
+        "name": "Significado",
+        "application_state": "PENDING_PER_MODE"
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "P1-LAYER-5",
+      "kind": "P1_LAYER",
+      "label": "P1-LAYER-5 — Aplicação",
+      "status": "RECEIVED",
+      "source_detail_state": "PENDING_PER_MODE",
+      "source_record": {
+        "id": "P1-LAYER-5",
+        "key": "application",
+        "name": "Aplicação",
+        "application_state": "PENDING_PER_MODE"
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "NUTRITION-CLASS-01",
+      "kind": "NUTRITION_CLASS",
+      "label": "NUTRITION-CLASS-01 — Corretivo: correção",
+      "status": "RECEIVED",
+      "source_detail_state": "INTERNAL_CCRO_MODEL_SCIENTIFIC_VALIDATION_NOT_CLAIMED",
+      "source_record": {
+        "id": "NUTRITION-CLASS-01",
+        "name": "Corretivo",
+        "metabolization_mode": "correção",
+        "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+        "model_scope": "INTERNAL_CCRO_MODEL",
+        "scientific_validation": "NOT_CLAIMED",
+        "cycle_executed": false
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "NUTRITION-CLASS-02",
+      "kind": "NUTRITION_CLASS",
+      "label": "NUTRITION-CLASS-02 — Estrutural: estruturação",
+      "status": "RECEIVED",
+      "source_detail_state": "INTERNAL_CCRO_MODEL_SCIENTIFIC_VALIDATION_NOT_CLAIMED",
+      "source_record": {
+        "id": "NUTRITION-CLASS-02",
+        "name": "Estrutural",
+        "metabolization_mode": "estruturação",
+        "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+        "model_scope": "INTERNAL_CCRO_MODEL",
+        "scientific_validation": "NOT_CLAIMED",
+        "cycle_executed": false
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "NUTRITION-CLASS-03",
+      "kind": "NUTRITION_CLASS",
+      "label": "NUTRITION-CLASS-03 — Funcional: operação",
+      "status": "RECEIVED",
+      "source_detail_state": "INTERNAL_CCRO_MODEL_SCIENTIFIC_VALIDATION_NOT_CLAIMED",
+      "source_record": {
+        "id": "NUTRITION-CLASS-03",
+        "name": "Funcional",
+        "metabolization_mode": "operação",
+        "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+        "model_scope": "INTERNAL_CCRO_MODEL",
+        "scientific_validation": "NOT_CLAIMED",
+        "cycle_executed": false
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "NUTRITION-CLASS-04",
+      "kind": "NUTRITION_CLASS",
+      "label": "NUTRITION-CLASS-04 — Regulador: limite/critério",
+      "status": "RECEIVED",
+      "source_detail_state": "INTERNAL_CCRO_MODEL_SCIENTIFIC_VALIDATION_NOT_CLAIMED",
+      "source_record": {
+        "id": "NUTRITION-CLASS-04",
+        "name": "Regulador",
+        "metabolization_mode": "limite/critério",
+        "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+        "model_scope": "INTERNAL_CCRO_MODEL",
+        "scientific_validation": "NOT_CLAIMED",
+        "cycle_executed": false
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "NUTRITION-CLASS-05",
+      "kind": "NUTRITION_CLASS",
+      "label": "NUTRITION-CLASS-05 — Evolutivo: abertura ao novo",
+      "status": "RECEIVED",
+      "source_detail_state": "INTERNAL_CCRO_MODEL_SCIENTIFIC_VALIDATION_NOT_CLAIMED",
+      "source_record": {
+        "id": "NUTRITION-CLASS-05",
+        "name": "Evolutivo",
+        "metabolization_mode": "abertura ao novo",
+        "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+        "model_scope": "INTERNAL_CCRO_MODEL",
+        "scientific_validation": "NOT_CLAIMED",
+        "cycle_executed": false
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "NUTRITION-CLASS-06",
+      "kind": "NUTRITION_CLASS",
+      "label": "NUTRITION-CLASS-06 — Energético: recurso",
+      "status": "RECEIVED",
+      "source_detail_state": "INTERNAL_CCRO_MODEL_SCIENTIFIC_VALIDATION_NOT_CLAIMED",
+      "source_record": {
+        "id": "NUTRITION-CLASS-06",
+        "name": "Energético",
+        "metabolization_mode": "recurso",
+        "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
+        "model_scope": "INTERNAL_CCRO_MODEL",
+        "scientific_validation": "NOT_CLAIMED",
+        "cycle_executed": false
+      },
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "GAP-RO-ORG-DEPENDENCY-12",
+      "kind": "GAP",
+      "label": "Fonte discrepante: auditoria afirma 12 dependências candidatas; inventário enumera 11.",
+      "status": "BLOCKED_SOURCE",
+      "missing_reason": "A auditoria semântica dos 19 órgãos declara 12 arestas candidatas, mas o inventário ccro-rule-family-inventory.v1.json e a lista explícita enumeram apenas 11. A 12ª relação não foi recuperada; não inventar origem, destino ou tipo.",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
       ],
       "evidence_refs": []
     }
@@ -4853,6 +8618,910 @@
         "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
       ],
       "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-RO-ORG-01",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "RO-ORG-01",
+      "relation": "HAS_INTERNAL_ORGAN",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-RO-ORG-02",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "RO-ORG-02",
+      "relation": "HAS_INTERNAL_ORGAN",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-RO-ORG-03",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "RO-ORG-03",
+      "relation": "HAS_INTERNAL_ORGAN",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-RO-ORG-04",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "RO-ORG-04",
+      "relation": "HAS_INTERNAL_ORGAN",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-RO-ORG-05",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "RO-ORG-05",
+      "relation": "HAS_INTERNAL_ORGAN",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-RO-ORG-06",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "RO-ORG-06",
+      "relation": "HAS_INTERNAL_ORGAN",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-RO-ORG-07",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "RO-ORG-07",
+      "relation": "HAS_INTERNAL_ORGAN",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-RO-ORG-08",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "RO-ORG-08",
+      "relation": "HAS_INTERNAL_ORGAN",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-RO-ORG-09",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "RO-ORG-09",
+      "relation": "HAS_INTERNAL_ORGAN",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-RO-ORG-10",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "RO-ORG-10",
+      "relation": "HAS_INTERNAL_ORGAN",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-RO-ORG-11",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "RO-ORG-11",
+      "relation": "HAS_INTERNAL_ORGAN",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-RO-ORG-12",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "RO-ORG-12",
+      "relation": "HAS_INTERNAL_ORGAN",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-RO-ORG-13",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "RO-ORG-13",
+      "relation": "HAS_INTERNAL_ORGAN",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-RO-ORG-14",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "RO-ORG-14",
+      "relation": "HAS_INTERNAL_ORGAN",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-RO-ORG-15",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "RO-ORG-15",
+      "relation": "HAS_INTERNAL_ORGAN",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-RO-ORG-16",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "RO-ORG-16",
+      "relation": "HAS_INTERNAL_ORGAN",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-RO-ORG-17",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "RO-ORG-17",
+      "relation": "HAS_INTERNAL_ORGAN",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-RO-ORG-18",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "RO-ORG-18",
+      "relation": "HAS_INTERNAL_ORGAN",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-RO-ORG-19",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "RO-ORG-19",
+      "relation": "HAS_INTERNAL_ORGAN",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-GATE-1",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "GATE-1",
+      "relation": "HAS_INTERNAL_GATE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-GATE-2",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "GATE-2",
+      "relation": "HAS_INTERNAL_GATE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-GATE-3",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "GATE-3",
+      "relation": "HAS_INTERNAL_GATE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-STATE-SLOT-01",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "STATE-SLOT-01",
+      "relation": "HAS_CLAIM_STATE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-STATE-SLOT-02",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "STATE-SLOT-02",
+      "relation": "HAS_CLAIM_STATE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-STATE-SLOT-03",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "STATE-SLOT-03",
+      "relation": "HAS_CLAIM_STATE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-STATE-SLOT-04",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "STATE-SLOT-04",
+      "relation": "HAS_CLAIM_STATE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-STATE-SLOT-05",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "STATE-SLOT-05",
+      "relation": "HAS_CLAIM_STATE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-STATE-SLOT-06",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "STATE-SLOT-06",
+      "relation": "HAS_CLAIM_STATE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-STATE-SLOT-07",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "STATE-SLOT-07",
+      "relation": "HAS_CLAIM_STATE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-STATE-SLOT-08",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "STATE-SLOT-08",
+      "relation": "HAS_CLAIM_STATE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-AUDIT-DIMENSION-01",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "AUDIT-DIMENSION-01",
+      "relation": "HAS_AUDIT_DIMENSION",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-AUDIT-DIMENSION-02",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "AUDIT-DIMENSION-02",
+      "relation": "HAS_AUDIT_DIMENSION",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-AUDIT-DIMENSION-03",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "AUDIT-DIMENSION-03",
+      "relation": "HAS_AUDIT_DIMENSION",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-AUDIT-DIMENSION-04",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "AUDIT-DIMENSION-04",
+      "relation": "HAS_AUDIT_DIMENSION",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-AUDIT-DIMENSION-05",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "AUDIT-DIMENSION-05",
+      "relation": "HAS_AUDIT_DIMENSION",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-AUDIT-DIMENSION-06",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "AUDIT-DIMENSION-06",
+      "relation": "HAS_AUDIT_DIMENSION",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-AUDIT-DIMENSION-07",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "AUDIT-DIMENSION-07",
+      "relation": "HAS_AUDIT_DIMENSION",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-AUDIT-DIMENSION-08",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "AUDIT-DIMENSION-08",
+      "relation": "HAS_AUDIT_DIMENSION",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-AUDIT-DIMENSION-09",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "AUDIT-DIMENSION-09",
+      "relation": "HAS_AUDIT_DIMENSION",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-AUDIT-DIMENSION-10",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "AUDIT-DIMENSION-10",
+      "relation": "HAS_AUDIT_DIMENSION",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-AUDIT-DIMENSION-11",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "AUDIT-DIMENSION-11",
+      "relation": "HAS_AUDIT_DIMENSION",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-AUDIT-DIMENSION-12",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "AUDIT-DIMENSION-12",
+      "relation": "HAS_AUDIT_DIMENSION",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-AUDIT-DIMENSION-13",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "AUDIT-DIMENSION-13",
+      "relation": "HAS_AUDIT_DIMENSION",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-AUDIT-DIMENSION-14",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "AUDIT-DIMENSION-14",
+      "relation": "HAS_AUDIT_DIMENSION",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-P1-LAYER-1",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "P1-LAYER-1",
+      "relation": "HAS_P1_LAYER",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-P1-LAYER-2",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "P1-LAYER-2",
+      "relation": "HAS_P1_LAYER",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-P1-LAYER-3",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "P1-LAYER-3",
+      "relation": "HAS_P1_LAYER",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-P1-LAYER-4",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "P1-LAYER-4",
+      "relation": "HAS_P1_LAYER",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-P1-LAYER-5",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "P1-LAYER-5",
+      "relation": "HAS_P1_LAYER",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-NUTRITION-CLASS-01",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "NUTRITION-CLASS-01",
+      "relation": "HAS_NUTRITION_CLASS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-NUTRITION-CLASS-02",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "NUTRITION-CLASS-02",
+      "relation": "HAS_NUTRITION_CLASS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-NUTRITION-CLASS-03",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "NUTRITION-CLASS-03",
+      "relation": "HAS_NUTRITION_CLASS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-NUTRITION-CLASS-04",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "NUTRITION-CLASS-04",
+      "relation": "HAS_NUTRITION_CLASS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-NUTRITION-CLASS-05",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "NUTRITION-CLASS-05",
+      "relation": "HAS_NUTRITION_CLASS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-NUTRITION-CLASS-06",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "NUTRITION-CLASS-06",
+      "relation": "HAS_NUTRITION_CLASS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-1-30-1-GAP-DEPENDENCY-12",
+      "source_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+      "target_id": "GAP-RO-ORG-DEPENDENCY-12",
+      "relation": "HAS_GAP",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-ORG-DEP-01",
+      "source_id": "RO-ORG-01",
+      "target_id": "RO-ORG-02",
+      "relation": "PRECEDES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_relation": "precedes",
+      "rationale": "O tipo de pedido precisa ser discriminado antes de determinar escopo autorizado.",
+      "source_detail_state": "CANDIDATE_DEPENDENCY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "E-ORG-DEP-02",
+      "source_id": "RO-ORG-02",
+      "target_id": "RO-ORG-03",
+      "relation": "CONSTRAINS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_relation": "constrains",
+      "rationale": "Escopo autorizado precisa respeitar fronteiras legítimas.",
+      "source_detail_state": "CANDIDATE_DEPENDENCY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "E-ORG-DEP-03",
+      "source_id": "RO-ORG-03",
+      "target_id": "RO-ORG-07",
+      "relation": "FEEDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_relation": "feeds",
+      "rationale": "Fronteiras e permissões informam a precedência lógica dos portões.",
+      "source_detail_state": "CANDIDATE_DEPENDENCY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "E-ORG-DEP-04",
+      "source_id": "RO-ORG-07",
+      "target_id": "RO-ORG-08",
+      "relation": "ROUTES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_relation": "routes",
+      "rationale": "A ordem de portão determina quando uma recusa com critério é necessária.",
+      "source_detail_state": "CANDIDATE_DEPENDENCY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "E-ORG-DEP-05",
+      "source_id": "RO-ORG-06",
+      "target_id": "RO-ORG-14",
+      "relation": "PROVENANCE_CHAIN",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_relation": "provenance_chain",
+      "rationale": "A prova de que a verificação ocorreu deve preservar origem e ciclo de vida.",
+      "source_detail_state": "CANDIDATE_DEPENDENCY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "E-ORG-DEP-06",
+      "source_id": "RO-ORG-14",
+      "target_id": "RO-ORG-18",
+      "relation": "EVIDENCE_GATE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_relation": "evidence_gate",
+      "rationale": "Origem/ciclo de vida precisam de evidência, não fabricação.",
+      "source_detail_state": "CANDIDATE_DEPENDENCY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "E-ORG-DEP-07",
+      "source_id": "RO-ORG-18",
+      "target_id": "RO-ORG-19",
+      "relation": "SUPPORTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_relation": "supports",
+      "rationale": "Uma correção só pode ser declarada gravada com prova de persistência.",
+      "source_detail_state": "CANDIDATE_DEPENDENCY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "E-ORG-DEP-08",
+      "source_id": "RO-ORG-10",
+      "target_id": "RO-ORG-13",
+      "relation": "RECURSIVE_AUDIT",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_relation": "recursive_audit",
+      "rationale": "Revisar critérios inclui auditar o próprio auditor.",
+      "source_detail_state": "CANDIDATE_DEPENDENCY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "E-ORG-DEP-09",
+      "source_id": "RO-ORG-13",
+      "target_id": "RO-ORG-16",
+      "relation": "RETEST",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_relation": "retest",
+      "rationale": "Auditoria do auditor deve poder reabrir o ensaio diante de nova evidência.",
+      "source_detail_state": "CANDIDATE_DEPENDENCY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "E-ORG-DEP-10",
+      "source_id": "RO-ORG-16",
+      "target_id": "RO-ORG-12",
+      "relation": "REPAIR_FEEDBACK",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_relation": "repair_feedback",
+      "rationale": "Reensaio pode identificar falso positivo que requer reparo de classificação.",
+      "source_detail_state": "CANDIDATE_DEPENDENCY_NOT_RUNTIME_VERIFIED"
+    },
+    {
+      "id": "E-ORG-DEP-11",
+      "source_id": "RO-ORG-11",
+      "target_id": "RO-ORG-05",
+      "relation": "PRESERVE_THEN_RETIRE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "data/manifestations.v6.json",
+        "data/ccro-rule-family-inventory.v1.json",
+        "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+      ],
+      "evidence_refs": [],
+      "source_relation": "preserve_then_retire",
+      "rationale": "Quarentena preserva sem descarte; aposentadoria encerra ciclo de vida de forma controlada.",
+      "source_detail_state": "CANDIDATE_DEPENDENCY_NOT_RUNTIME_VERIFIED"
     }
   ],
   "layers": [
@@ -5263,6 +9932,139 @@
         "E-RRO5-GAP"
       ],
       "recorded_at": "2026-12-29T23:45:00Z"
+    },
+    {
+      "layer_id": "CC-SELF-CONTROL-1-30-1-AND-ORGAN-REGISTER-20261229",
+      "source_ref": "data/manifestations.v6.json",
+      "added_node_ids": [
+        "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+        "RO-ORG-01",
+        "RO-ORG-02",
+        "RO-ORG-03",
+        "RO-ORG-04",
+        "RO-ORG-05",
+        "RO-ORG-06",
+        "RO-ORG-07",
+        "RO-ORG-08",
+        "RO-ORG-09",
+        "RO-ORG-10",
+        "RO-ORG-11",
+        "RO-ORG-12",
+        "RO-ORG-13",
+        "RO-ORG-14",
+        "RO-ORG-15",
+        "RO-ORG-16",
+        "RO-ORG-17",
+        "RO-ORG-18",
+        "RO-ORG-19",
+        "GATE-1",
+        "GATE-2",
+        "GATE-3",
+        "STATE-SLOT-01",
+        "STATE-SLOT-02",
+        "STATE-SLOT-03",
+        "STATE-SLOT-04",
+        "STATE-SLOT-05",
+        "STATE-SLOT-06",
+        "STATE-SLOT-07",
+        "STATE-SLOT-08",
+        "AUDIT-DIMENSION-01",
+        "AUDIT-DIMENSION-02",
+        "AUDIT-DIMENSION-03",
+        "AUDIT-DIMENSION-04",
+        "AUDIT-DIMENSION-05",
+        "AUDIT-DIMENSION-06",
+        "AUDIT-DIMENSION-07",
+        "AUDIT-DIMENSION-08",
+        "AUDIT-DIMENSION-09",
+        "AUDIT-DIMENSION-10",
+        "AUDIT-DIMENSION-11",
+        "AUDIT-DIMENSION-12",
+        "AUDIT-DIMENSION-13",
+        "AUDIT-DIMENSION-14",
+        "P1-LAYER-1",
+        "P1-LAYER-2",
+        "P1-LAYER-3",
+        "P1-LAYER-4",
+        "P1-LAYER-5",
+        "NUTRITION-CLASS-01",
+        "NUTRITION-CLASS-02",
+        "NUTRITION-CLASS-03",
+        "NUTRITION-CLASS-04",
+        "NUTRITION-CLASS-05",
+        "NUTRITION-CLASS-06",
+        "GAP-RO-ORG-DEPENDENCY-12"
+      ],
+      "added_edge_ids": [
+        "E-1-30-1-RO-ORG-01",
+        "E-1-30-1-RO-ORG-02",
+        "E-1-30-1-RO-ORG-03",
+        "E-1-30-1-RO-ORG-04",
+        "E-1-30-1-RO-ORG-05",
+        "E-1-30-1-RO-ORG-06",
+        "E-1-30-1-RO-ORG-07",
+        "E-1-30-1-RO-ORG-08",
+        "E-1-30-1-RO-ORG-09",
+        "E-1-30-1-RO-ORG-10",
+        "E-1-30-1-RO-ORG-11",
+        "E-1-30-1-RO-ORG-12",
+        "E-1-30-1-RO-ORG-13",
+        "E-1-30-1-RO-ORG-14",
+        "E-1-30-1-RO-ORG-15",
+        "E-1-30-1-RO-ORG-16",
+        "E-1-30-1-RO-ORG-17",
+        "E-1-30-1-RO-ORG-18",
+        "E-1-30-1-RO-ORG-19",
+        "E-1-30-1-GATE-1",
+        "E-1-30-1-GATE-2",
+        "E-1-30-1-GATE-3",
+        "E-1-30-1-STATE-SLOT-01",
+        "E-1-30-1-STATE-SLOT-02",
+        "E-1-30-1-STATE-SLOT-03",
+        "E-1-30-1-STATE-SLOT-04",
+        "E-1-30-1-STATE-SLOT-05",
+        "E-1-30-1-STATE-SLOT-06",
+        "E-1-30-1-STATE-SLOT-07",
+        "E-1-30-1-STATE-SLOT-08",
+        "E-1-30-1-AUDIT-DIMENSION-01",
+        "E-1-30-1-AUDIT-DIMENSION-02",
+        "E-1-30-1-AUDIT-DIMENSION-03",
+        "E-1-30-1-AUDIT-DIMENSION-04",
+        "E-1-30-1-AUDIT-DIMENSION-05",
+        "E-1-30-1-AUDIT-DIMENSION-06",
+        "E-1-30-1-AUDIT-DIMENSION-07",
+        "E-1-30-1-AUDIT-DIMENSION-08",
+        "E-1-30-1-AUDIT-DIMENSION-09",
+        "E-1-30-1-AUDIT-DIMENSION-10",
+        "E-1-30-1-AUDIT-DIMENSION-11",
+        "E-1-30-1-AUDIT-DIMENSION-12",
+        "E-1-30-1-AUDIT-DIMENSION-13",
+        "E-1-30-1-AUDIT-DIMENSION-14",
+        "E-1-30-1-P1-LAYER-1",
+        "E-1-30-1-P1-LAYER-2",
+        "E-1-30-1-P1-LAYER-3",
+        "E-1-30-1-P1-LAYER-4",
+        "E-1-30-1-P1-LAYER-5",
+        "E-1-30-1-NUTRITION-CLASS-01",
+        "E-1-30-1-NUTRITION-CLASS-02",
+        "E-1-30-1-NUTRITION-CLASS-03",
+        "E-1-30-1-NUTRITION-CLASS-04",
+        "E-1-30-1-NUTRITION-CLASS-05",
+        "E-1-30-1-NUTRITION-CLASS-06",
+        "E-1-30-1-GAP-DEPENDENCY-12",
+        "E-ORG-DEP-01",
+        "E-ORG-DEP-02",
+        "E-ORG-DEP-03",
+        "E-ORG-DEP-04",
+        "E-ORG-DEP-05",
+        "E-ORG-DEP-06",
+        "E-ORG-DEP-07",
+        "E-ORG-DEP-08",
+        "E-ORG-DEP-09",
+        "E-ORG-DEP-10",
+        "E-ORG-DEP-11"
+      ],
+      "recorded_at": "2026-12-29T23:55:00Z"
     }
   ],
   "operation_topology": {
@@ -5284,5 +10086,106 @@
       "USER_MESSAGE_2026-12-29_AUDIT_RESTRUCTURE_DUAL_EXECUTION_TRIUNE",
       "backup_prompt_regra_de_ouro_nou_rgo(3).md#L1292-L1427"
     ]
+  },
+  "self_control_architecture": {
+    "architecture_node_id": "CC-SELF-CONTROL-ARCHITECTURE-1-30-1",
+    "architecture": "1-30-1",
+    "not_ro_exclusive": true,
+    "mode_counts": {
+      "organs": 19,
+      "gates": 3,
+      "claim_states": 8,
+      "total": 30
+    },
+    "organ_node_ids": [
+      "RO-ORG-01",
+      "RO-ORG-02",
+      "RO-ORG-03",
+      "RO-ORG-04",
+      "RO-ORG-05",
+      "RO-ORG-06",
+      "RO-ORG-07",
+      "RO-ORG-08",
+      "RO-ORG-09",
+      "RO-ORG-10",
+      "RO-ORG-11",
+      "RO-ORG-12",
+      "RO-ORG-13",
+      "RO-ORG-14",
+      "RO-ORG-15",
+      "RO-ORG-16",
+      "RO-ORG-17",
+      "RO-ORG-18",
+      "RO-ORG-19"
+    ],
+    "gate_node_ids": [
+      "GATE-1",
+      "GATE-2",
+      "GATE-3"
+    ],
+    "claim_state_node_ids": [
+      "STATE-SLOT-01",
+      "STATE-SLOT-02",
+      "STATE-SLOT-03",
+      "STATE-SLOT-04",
+      "STATE-SLOT-05",
+      "STATE-SLOT-06",
+      "STATE-SLOT-07",
+      "STATE-SLOT-08"
+    ],
+    "audit_dimension_node_ids": [
+      "AUDIT-DIMENSION-01",
+      "AUDIT-DIMENSION-02",
+      "AUDIT-DIMENSION-03",
+      "AUDIT-DIMENSION-04",
+      "AUDIT-DIMENSION-05",
+      "AUDIT-DIMENSION-06",
+      "AUDIT-DIMENSION-07",
+      "AUDIT-DIMENSION-08",
+      "AUDIT-DIMENSION-09",
+      "AUDIT-DIMENSION-10",
+      "AUDIT-DIMENSION-11",
+      "AUDIT-DIMENSION-12",
+      "AUDIT-DIMENSION-13",
+      "AUDIT-DIMENSION-14"
+    ],
+    "p1_layer_node_ids": [
+      "P1-LAYER-1",
+      "P1-LAYER-2",
+      "P1-LAYER-3",
+      "P1-LAYER-4",
+      "P1-LAYER-5"
+    ],
+    "nutrition_class_node_ids": [
+      "NUTRITION-CLASS-01",
+      "NUTRITION-CLASS-02",
+      "NUTRITION-CLASS-03",
+      "NUTRITION-CLASS-04",
+      "NUTRITION-CLASS-05",
+      "NUTRITION-CLASS-06"
+    ],
+    "organ_dependency_edge_ids": [
+      "E-ORG-DEP-01",
+      "E-ORG-DEP-02",
+      "E-ORG-DEP-03",
+      "E-ORG-DEP-04",
+      "E-ORG-DEP-05",
+      "E-ORG-DEP-06",
+      "E-ORG-DEP-07",
+      "E-ORG-DEP-08",
+      "E-ORG-DEP-09",
+      "E-ORG-DEP-10",
+      "E-ORG-DEP-11"
+    ],
+    "claimed_candidate_dependency_count": 12,
+    "explicit_candidate_dependency_count": 11,
+    "dependency_gap_node_id": "GAP-RO-ORG-DEPENDENCY-12",
+    "state_axis_counts": {
+      "epistemic": 6,
+      "operational": 1,
+      "decisional": 1
+    },
+    "gate_1_equals_2_mapping_state": "BLOCKED_NO_SOURCE_EQUIVALENCE",
+    "state": "CANDIDATE"
   }
 }

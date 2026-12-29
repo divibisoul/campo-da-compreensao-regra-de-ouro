@@ -1003,6 +1003,11 @@
     "Falha do schema, teste ou CI desta própria camada de recuperação.",
     "Mudança de estado em PR, branch, proteção, owner, contrato ou runtime.",
     "Fonte canônica nova para órgãos, COREs, lentes, classes ou portões.",
-    "Evidência de fruto observado ou de efeito adverso que altere uma conclusão."
+    "Evidência de fruto observado ou de efeito adverso que altere uma conclusão.",
+    "Perspectiva de amplitude diferente, fonte divergente ou contribuição recíproca A→B/B→A que altere a compreensão atual.",
+    "Lacuna UNKNOWN, SOURCE_MISSING ou NOT_DEFINED que revele novas dependências, perguntas, regras, princípios ou fundamentos.",
+    "Nova regra ou mecanismo que exija descida retrospectiva e atualização dos degraus anteriores, preservando versões e proveniência.",
+    "Mudança de ownership, contrato, proveniência, CI ou status em qualquer perna federada do SOUL.",
+    "Confusão entre acolher/registrar uma entrada e autorizar sua execução."
   ]
 }

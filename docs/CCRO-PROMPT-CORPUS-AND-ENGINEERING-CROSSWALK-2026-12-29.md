@@ -320,3 +320,10 @@ As fontes foram recuperadas, mas ainda não foram associadas a DF-F/P/L/R indivi
 O registro de fontes foi ampliado para 28 itens em 15 áreas, incluindo informação, cibernética, teoria da regulação, neurofisiologia, neuropsicologia, causalidade, decisão, evolução, epistemologia, ética, linguística, autopoiese, teoria dos jogos, termodinâmica e teoria geral dos sistemas. Cada novo nó preserva tipo epistemológico, escopo e limitações.
 
 Nenhuma das 28 fontes está ainda mapeada como suporte validado a DF-F/P/L/R individual. O crosswalk continua bloqueado até revisão por fonte. O grafo está em 329 nós/567 relações; CI #94 aprovou 352 testes completos, wheel e proveniência.
+
+
+## 18. Crosswalks candidatos de fontes para F/P/L/R
+
+Foram adicionadas 49 arestas `POTENTIAL_CROSSWALK_TO`, conectando 20 das 28 fontes a registros DF-F/P/L/R. Cada aresta possui justificativa, não-equivalência, pressupostos e limite de escopo; todas são `PROPOSED / CANDIDATE_UNVALIDATED`. Oito fontes continuam sem proposta de crosswalk.
+
+O registro mantém `semantic_crosswalks_validated = 0`. Nenhuma relação foi promovida a `SUPPORTS` ou `DERIVES_FROM`; não foi criada genealogia F→P→L→R por inferência. O gap de revisão continua BLOCKED_SOURCE. CI #103 aprovou 353 testes e verifica explicitamente que esses vínculos permaneçam candidatos. Grafo: 329 nós/616 relações.

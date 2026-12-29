@@ -48,12 +48,14 @@ jobs:
           assert "def append_genealogy_layer(" in module
           assert "def validate_ccro_operation_topology(" in module
           import json
-          from ccro_cycle.genealogy_graph import validate_ccro_operation_topology, validate_genealogy_graph
+          from ccro_cycle.genealogy_graph import validate_ccro_operation_topology, validate_genealogy_graph, validate_self_control_architecture
           graph = json.loads(Path("data/ccro-prompt-v4-candidate-genealogy.v1.json").read_text(encoding="utf-8"))
           topology = validate_ccro_operation_topology(graph)
           assert topology["valid"], topology["findings"]
           genealogy = validate_genealogy_graph(graph)
           assert genealogy["valid"], genealogy["findings"]
+          self_control = validate_self_control_architecture(graph)
+          assert self_control["valid"], self_control["findings"]
           assert graph["operation_topology"]["duality"] == "AUDIT_AND_RESTRUCTURE"
           assert graph["operation_topology"]["triune"] == "DUAL_PLUS_EXECUTION"
           nodes = {item["id"]: item for item in graph["nodes"]}
@@ -67,6 +69,12 @@ jobs:
           assert all(node_id in nodes for node_id in ro_alias_ids)
           assert nodes["R_ro-5"]["status"] == "BLOCKED_SOURCE"
           assert "GAP-RO-GATE-1-2-UNIVERSES" in nodes
+          self_control_meta = graph["self_control_architecture"]
+          assert self_control_meta["mode_counts"] == {"organs": 19, "gates": 3, "claim_states": 8, "total": 30}
+          assert len(self_control_meta["audit_dimension_node_ids"]) == 14
+          assert len(self_control_meta["p1_layer_node_ids"]) == 5
+          assert len(self_control_meta["nutrition_class_node_ids"]) == 6
+          assert nodes["RO-ORG-18"]["source_record"]["t1_mapping_state"] == "VARIANTS_PRESERVED_NO_EXCLUSIVE_SELECTION"
           assert nodes["R_ro-5"]["kind"] == "RULE"
           assert ("R_ro-5", "GAP-RO-GATE-1-2-UNIVERSES", "DEPENDS_ON") in {
               (edge["source_id"], edge["target_id"], edge["relation"]) for edge in graph["edges"]

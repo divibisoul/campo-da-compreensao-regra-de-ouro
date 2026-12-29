@@ -471,3 +471,49 @@ Um comentário sobre o que deveria ser feito não substitui a execução dispon�
 **Regra de reabertura:** qualquer perspectiva nova, fonte recuperada, regra derivada, relação assimétrica, lacuna antes invisível, fruto adverso, falha de mecanismo ou mudança de contrato deve reabrir o escopo afetado e provocar nova descida aos fundamentos anteriores pertinentes.
 
 **Regra de encerramento:** o ciclo só termina no escopo declarado quando a fonte desse escopo foi reconciliada, os degraus anteriores pertinentes foram avaliados, os mecanismos foram manifestados e testados, os frutos e limites foram registrados e a própria reconciliação passou por autoauditoria.
+
+
+## 4C. Recuperação histórica adicional — Protocolo Mestre v2.0 (continuação)
+
+**Origem recuperada:** contexto de conversa de 2026-12-28, aproximadamente 20:32 (UTC−03:00).  
+**Estado:** HISTORICAL_REFERENCE_RECOVERED_AS_SUMMARY / VERBATIM_SOURCE_NOT_RECOVERED / NÃO_CANÔNICO.  
+**Importância:** esta recuperação amplia a genealogia disponível, mas não completa automaticamente o Prompt-Mestre v4.
+
+O contexto recuperado indica que houve uma mensagem do usuário intitulada **“PROTOCOLO MESTRE — v2.0 (CONTINUAÇÃO)”**, na qual foi afirmado que P6, L6 e R10–R12 possuíam definições, mecanismos, relações e frutos explícitos. Uma resposta do assistente às 20:32:39 consolidou uma estrutura com os seguintes títulos:
+
+| Identificador histórico mencionado | Título recuperado | Estado da recuperação |
+|---|---|---|
+| P6 | Esfera Autoimune | TÍTULO_RECUPERADO / TEXTO_LITERAL_AUSENTE |
+| L6 | Precedência dos Portões | TÍTULO_RECUPERADO / TEXTO_LITERAL_AUSENTE |
+| R10 | Taxa de assimilação | TÍTULO_RECUPERADO / TEXTO_LITERAL_AUSENTE |
+| R11 | Retorno obrigatório ao primeiro degrau | TÍTULO_RECUPERADO / TEXTO_LITERAL_AUSENTE |
+| R12 | Aplicação das nove perspectivas | TÍTULO_RECUPERADO / TEXTO_LITERAL_AUSENTE |
+
+O registro de contexto também indica que a consolidação anterior reproduziu F3, P5, L5 e R9, mas não preserva aqui o texto literal integral. A busca pelo conteúdo exato da mensagem original não recuperou uma transcrição correspondente. Portanto:
+- os títulos acima são pistas genealógicas recuperadas, não definições verificadas;
+- não atribuir a redação da consolidação ao usuário sem a fonte literal;
+- não preencher mecanismos, relações, frutos ou critérios apenas a partir dos títulos;
+- não transportar automaticamente esses identificadores para o Prompt-Mestre v4;
+- comparar a continuação v2.0 com o trecho v4 quando as fontes literais forem recuperadas;
+- manter as diferenças de versão, data, autoria e contexto explícitas.
+
+### 4C.1 Hipóteses de relação a investigar — não equivalências
+
+- “Esfera Autoimune” pode relacionar-se à prevenção dual da falha original e da falha do mecanismo preventivo; essa relação ainda precisa ser comprovada no texto de origem.
+- “Precedência dos Portões” pode relacionar-se à ordem e às condições dos gates já registrados; não se presume identidade com a precedência atualmente implementada.
+- “Taxa de assimilação” pode relacionar-se à unidade de medida da relação ou à maturação de frutos; domínio, unidade, fórmula e validade não foram recuperados.
+- “Retorno obrigatório ao primeiro degrau” pode relacionar-se à descida retrospectiva implementada na PR #49; equivalência operacional não está demonstrada.
+- “Aplicação das nove perspectivas” pode relacionar-se à gramática de perspectivas e ao inventário de nove owners/campos; não presumir que “nove perspectivas” e “nove owners” sejam o mesmo conjunto.
+
+Cada relação acima deve permanecer UNKNOWN ou CANDIDATE até comparação com fonte primária, contrato e implementação.
+
+### 4C.2 Efeito na posição do ciclo
+
+A recuperação dos títulos reduz a incerteza sobre a existência histórica de material posterior a R9 em uma versão anterior, mas não remove o bloqueio da captura literal v4. A posição permanece **MEIO — reconstrução genealógica e reconciliação**. Próximo passo: recuperar o texto integral da continuação v2.0 e compará-lo com o v4, preservando autoria, versão e diferenças; na ausência da fonte, manter a lacuna sem reconstrução especulativa.
+
+### 4C.3 Privacidade e localização dos registros
+
+Os seis repositórios adicionais enumerados no Prompt v4 foram consultados por metadados e todos foram encontrados como públicos: nexus-aeternum-fusion, SARA, nextjs-ai-chatbots, nextjs-ai-chatbot, Eternium- e jev-api. As buscas de código executadas para termos CCRO/Escada de Jacó/NOU-RGO não retornaram resultados nessas consultas; isso não prova ausência de conteúdo, pois a pesquisa depende do índice e cobre a branch padrão.
+
+O repositório central campo-da-compreensao-regra-de-ouro também está público. Em respeito à regra do usuário, nenhum histórico exportado, transcrição pessoal ou backup de prompts foi copiado para repositório público. Este documento contém somente síntese técnica e referências de recuperação, sem reproduzir conversas privadas. Qualquer histórico exportado deverá permanecer exclusivamente em repositório privado.
+

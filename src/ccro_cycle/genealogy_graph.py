@@ -526,8 +526,8 @@ def validate_discipline_primary_sources(graph: Any) -> dict[str, Any]:
     if not isinstance(registry, Mapping) or registry.get("kind") != "DISCIPLINE_SOURCE_REGISTRY":
         findings.append(_finding("DISCIPLINE_SOURCE_REGISTRY_REQUIRED", "discipline_primary_sources.registry_node_id", "Primary source registry node must resolve."))
     source_ids = metadata.get("source_node_ids")
-    if not isinstance(source_ids, list) or len(source_ids) != 13 or any(not _text(x) for x in source_ids):
-        findings.append(_finding("DISCIPLINE_SOURCE_COUNT_INVALID", "discipline_primary_sources.source_node_ids", "Exactly 13 retrieved source records must be represented."))
+    if not isinstance(source_ids, list) or len(source_ids) != 28 or any(not _text(x) for x in source_ids):
+        findings.append(_finding("DISCIPLINE_SOURCE_COUNT_INVALID", "discipline_primary_sources.source_node_ids", "Exactly 28 retrieved source records must be represented."))
     else:
         for source_id in source_ids:
             source = node_by_id.get(source_id)

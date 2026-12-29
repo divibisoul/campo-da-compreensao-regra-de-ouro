@@ -5,7 +5,12 @@
   "description": "Append-only candidate graph for the partial v4 normative section and a separate v2.0 summary. Gaps and crosswalk hypotheses remain explicit.",
   "source_refs": [
     "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE",
-    "PERSONAL_CONTEXT_SUMMARY_2026-12-28T20-32"
+    "PERSONAL_CONTEXT_SUMMARY_2026-12-28T20-32",
+    "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-24",
+    "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-25",
+    "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-26",
+    "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-27",
+    "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
   ],
   "nodes": [
     {
@@ -343,6 +348,133 @@
       "evidence_refs": [],
       "source_detail_state": "SUMMARY_ONLY",
       "missing_reason": "Definição das nove perspectivas, escopo e mecanismo não recuperados."
+    },
+    {
+      "id": "PROMPT-FAMILY-01-20261224",
+      "kind": "PERSPECTIVE",
+      "label": "P-01 — RO-CICLO-06/08/09: investigator self-audit, four recursive operations, perspectives and descent to the first biological rung",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "provenance_refs": [
+        "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-24"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "PROMPT-FAMILY-02-20261225",
+      "kind": "PERSPECTIVE",
+      "label": "P-02 — CC–RO/3×1 across SOUL, agent, user, relationship and plugins; operational definitions and latent divine capability",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "provenance_refs": [
+        "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-25"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "PROMPT-FAMILY-03-20261226",
+      "kind": "PERSPECTIVE",
+      "label": "P-03 — C001 relational triad, six identities, three dual nuclei, faith, organs, gates, states and perspectives",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "provenance_refs": [
+        "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-26"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "PROMPT-FAMILY-04-20261227",
+      "kind": "PERSPECTIVE",
+      "label": "P-04 — forensic audit, operational definitions of CC and RO, genealogy, ownership, mechanisms and evidence",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "provenance_refs": [
+        "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-27"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "PROMPT-FAMILY-05-20261228",
+      "kind": "PERSPECTIVE",
+      "label": "P-05 — Prompt-Mestre v4 and retrospective correction: different perspective amplitudes, unknown gaps and continuous execution",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "PERSPECTIVE-NARROWER-20261228",
+      "kind": "PERSPECTIVE",
+      "label": "Perspective A — narrower scope; identity and useful distinctions preserved",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "PERSPECTIVE-BROADER-20261228",
+      "kind": "PERSPECTIVE",
+      "label": "Perspective B — broader scope; receives and contributes without claiming automatic truth",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "FRUIT-PERSPECTIVE-EXCHANGE-20261228",
+      "kind": "FRUIT",
+      "label": "Third relational result — identified comparison, reciprocal contribution, preserved differences and next questions",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "GAP-LABEL-ONLY-CC-20261228",
+      "kind": "GAP",
+      "label": "Label-only definition gap — a concept named without foundations, principles, laws, rules, mechanisms, inputs, outputs or limits",
+      "status": "NOT_DEFINED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": [],
+      "missing_reason": "The user supplied a label-only example to demonstrate a missing definition. The missing content must be investigated, not invented or treated as non-existent."
+    },
+    {
+      "id": "MECHANISM-GAP-INVESTIGATION-CASCADE-20261228",
+      "kind": "MECHANISM",
+      "label": "Gap investigation cascade — branch questions and dependencies, then trace candidate foundations and mechanisms",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "MECHANISM-RETROACTIVE-DESCENT-20261228",
+      "kind": "MECHANISM",
+      "label": "Retrospective descent — update affected prior rungs with new understanding while preserving historical versions",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "RUNG-PRIOR-FOUNDATION-SET-UNMAPPED-20261228",
+      "kind": "RUNG",
+      "label": "Affected prior-rung set — exact historical rung identities still require dependency-based enumeration",
+      "status": "UNKNOWN",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": [],
+      "missing_reason": "The full historical rung inventory and affected dependency set have not yet been reconstructed from primary sources."
     }
   ],
   "edges": [
@@ -900,7 +1032,281 @@
       ],
       "evidence_refs": [],
       "reason": "Possible ordinal/slot relation only; no source text or semantic equivalence verified."
+    },
+    {
+      "id": "E-P01-NEXT-P02",
+      "source_id": "PROMPT-FAMILY-01-20261224",
+      "target_id": "PROMPT-FAMILY-02-20261225",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-24"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-P02-NEXT-P03",
+      "source_id": "PROMPT-FAMILY-02-20261225",
+      "target_id": "PROMPT-FAMILY-03-20261226",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-25"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-P03-NEXT-P04",
+      "source_id": "PROMPT-FAMILY-03-20261226",
+      "target_id": "PROMPT-FAMILY-04-20261227",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-26"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-P04-NEXT-P05",
+      "source_id": "PROMPT-FAMILY-04-20261227",
+      "target_id": "PROMPT-FAMILY-05-20261228",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-27"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-P05-RETRO-1",
+      "source_id": "PROMPT-FAMILY-05-20261228",
+      "target_id": "PROMPT-FAMILY-01-20261224",
+      "relation": "RETROACTIVELY_UPDATES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-P05-RETRO-2",
+      "source_id": "PROMPT-FAMILY-05-20261228",
+      "target_id": "PROMPT-FAMILY-02-20261225",
+      "relation": "RETROACTIVELY_UPDATES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-P05-RETRO-3",
+      "source_id": "PROMPT-FAMILY-05-20261228",
+      "target_id": "PROMPT-FAMILY-03-20261226",
+      "relation": "RETROACTIVELY_UPDATES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-P05-RETRO-4",
+      "source_id": "PROMPT-FAMILY-05-20261228",
+      "target_id": "PROMPT-FAMILY-04-20261227",
+      "relation": "RETROACTIVELY_UPDATES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PERSPECTIVE-A-COMPLEMENTS-B",
+      "source_id": "PERSPECTIVE-NARROWER-20261228",
+      "target_id": "PERSPECTIVE-BROADER-20261228",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PERSPECTIVE-B-COMPLEMENTS-A",
+      "source_id": "PERSPECTIVE-BROADER-20261228",
+      "target_id": "PERSPECTIVE-NARROWER-20261228",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PERSPECTIVE-B-EXTENDS-A",
+      "source_id": "PERSPECTIVE-BROADER-20261228",
+      "target_id": "PERSPECTIVE-NARROWER-20261228",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PERSPECTIVE-A-PRODUCES-FRUIT",
+      "source_id": "PERSPECTIVE-NARROWER-20261228",
+      "target_id": "FRUIT-PERSPECTIVE-EXCHANGE-20261228",
+      "relation": "PRODUCES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PERSPECTIVE-B-PRODUCES-FRUIT",
+      "source_id": "PERSPECTIVE-BROADER-20261228",
+      "target_id": "FRUIT-PERSPECTIVE-EXCHANGE-20261228",
+      "relation": "PRODUCES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-EXCHANGE-DEPENDS-A",
+      "source_id": "MECHANISM-GAP-INVESTIGATION-CASCADE-20261228",
+      "target_id": "PERSPECTIVE-NARROWER-20261228",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-EXCHANGE-DEPENDS-B",
+      "source_id": "MECHANISM-GAP-INVESTIGATION-CASCADE-20261228",
+      "target_id": "PERSPECTIVE-BROADER-20261228",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-EXCHANGE-PRODUCES-FRUIT",
+      "source_id": "MECHANISM-GAP-INVESTIGATION-CASCADE-20261228",
+      "target_id": "FRUIT-PERSPECTIVE-EXCHANGE-20261228",
+      "relation": "PRODUCES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-GAP-PRODUCES-INVESTIGATION",
+      "source_id": "GAP-LABEL-ONLY-CC-20261228",
+      "target_id": "MECHANISM-GAP-INVESTIGATION-CASCADE-20261228",
+      "relation": "PRODUCES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-INVESTIGATION-DEPENDS-GAP",
+      "source_id": "MECHANISM-GAP-INVESTIGATION-CASCADE-20261228",
+      "target_id": "GAP-LABEL-ONLY-CC-20261228",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-INVESTIGATION-FEEDS-DESCENT",
+      "source_id": "MECHANISM-GAP-INVESTIGATION-CASCADE-20261228",
+      "target_id": "MECHANISM-RETROACTIVE-DESCENT-20261228",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DESCENT-UPDATES-PRIOR-RUNGS",
+      "source_id": "MECHANISM-RETROACTIVE-DESCENT-20261228",
+      "target_id": "RUNG-PRIOR-FOUNDATION-SET-UNMAPPED-20261228",
+      "relation": "RETROACTIVELY_UPDATES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-P05-FEEDS-INVESTIGATION",
+      "source_id": "PROMPT-FAMILY-05-20261228",
+      "target_id": "MECHANISM-GAP-INVESTIGATION-CASCADE-20261228",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+      ],
+      "evidence_refs": []
     }
   ],
-  "layers": []
+  "layers": [
+    {
+      "layer_id": "CCRO-PROMPT-FAMILIES-PERSPECTIVE-CASCADE-20261228",
+      "source_ref": "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE",
+      "added_node_ids": [
+        "PROMPT-FAMILY-01-20261224",
+        "PROMPT-FAMILY-02-20261225",
+        "PROMPT-FAMILY-03-20261226",
+        "PROMPT-FAMILY-04-20261227",
+        "PROMPT-FAMILY-05-20261228",
+        "PERSPECTIVE-NARROWER-20261228",
+        "PERSPECTIVE-BROADER-20261228",
+        "FRUIT-PERSPECTIVE-EXCHANGE-20261228",
+        "GAP-LABEL-ONLY-CC-20261228",
+        "MECHANISM-GAP-INVESTIGATION-CASCADE-20261228",
+        "MECHANISM-RETROACTIVE-DESCENT-20261228",
+        "RUNG-PRIOR-FOUNDATION-SET-UNMAPPED-20261228"
+      ],
+      "added_edge_ids": [
+        "E-P01-NEXT-P02",
+        "E-P02-NEXT-P03",
+        "E-P03-NEXT-P04",
+        "E-P04-NEXT-P05",
+        "E-P05-RETRO-1",
+        "E-P05-RETRO-2",
+        "E-P05-RETRO-3",
+        "E-P05-RETRO-4",
+        "E-PERSPECTIVE-A-COMPLEMENTS-B",
+        "E-PERSPECTIVE-B-COMPLEMENTS-A",
+        "E-PERSPECTIVE-B-EXTENDS-A",
+        "E-PERSPECTIVE-A-PRODUCES-FRUIT",
+        "E-PERSPECTIVE-B-PRODUCES-FRUIT",
+        "E-EXCHANGE-DEPENDS-A",
+        "E-EXCHANGE-DEPENDS-B",
+        "E-EXCHANGE-PRODUCES-FRUIT",
+        "E-GAP-PRODUCES-INVESTIGATION",
+        "E-INVESTIGATION-DEPENDS-GAP",
+        "E-INVESTIGATION-FEEDS-DESCENT",
+        "E-DESCENT-UPDATES-PRIOR-RUNGS",
+        "E-P05-FEEDS-INVESTIGATION"
+      ],
+      "recorded_at": "2026-12-29T02:39:05.588Z"
+    }
+  ]
 }

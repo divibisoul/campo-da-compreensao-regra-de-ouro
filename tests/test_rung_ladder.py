@@ -16,6 +16,7 @@ from src.ccro_cycle.rung_ladder import (
     enrich_rung,
     expand_space_time_model,
     register_rule_definition,
+    retroactively_apply_rule,
     validate_ladder,
 )
 
@@ -342,6 +343,121 @@ class RungLadderTests(unittest.TestCase):
                 provenance="SOURCE",
                 rule_applications=[incomplete],
             )
+
+
+    def test_new_rule_descends_to_every_prior_rung_without_erasure(self):
+        advanced = append_rung(
+            self.ladder,
+            rung_id="JACOB-0002",
+            label="Segundo degrau de teste",
+            source_id="SRC-02",
+            content="Descoberta sustentada para o segundo degrau.",
+            provenance="TEST_SOURCE_02",
+            rule_applications=all_nine_rule_applications("TEST_SOURCE_02"),
+        )
+        original_layers = {
+            rung["rung_id"]: deepcopy(rung["layers"])
+            for rung in advanced["rungs"]
+        }
+        new_rule = {
+            "rule_id": "RG-RETRO-001",
+            "principle": "Toda nova compreensão pertinente retorna aos fundamentos anteriores.",
+            "foundation": "A perspectiva ampliada altera a compreensão atual dos degraus anteriores sem reescrever sua história.",
+            "purpose": "Impedir que um novo fundamento fique isolado no degrau em que surgiu.",
+            "source_ref": "USER_PROMPT_MASTER_V4_PARTIAL",
+            "epistemic_status": "PROPOSED_NOT_CANONICAL",
+            "status": "DOCUMENTED_PROPOSAL",
+        }
+        registered = register_rule_definition(advanced, new_rule)
+
+        def application(rung_id, status, effect):
+            return {
+                "rule_id": "RG-RETRO-001",
+                "principle": "Aplicar a nova compreensão aos fundamentos anteriores pertinentes.",
+                "foundation": "Cada degrau preserva sua identidade e recebe uma camada retrospectiva.",
+                "purpose": "Ampliar a fundação sem apagar a proveniência.",
+                "mechanism": f"Avaliar explicitamente RG-RETRO-001 em {rung_id}.",
+                "effect": effect,
+                "source_ref": f"USER_PROMPT_MASTER_V4_PARTIAL:{rung_id}",
+                "epistemic_status": "PROPOSED_NOT_CANONICAL",
+                "application_status": status,
+            }
+
+        descended = retroactively_apply_rule(
+            registered,
+            rule_id="RG-RETRO-001",
+            cycle_id="DESCENT-RG-RETRO-001-001",
+            applications_by_rung={
+                "JACOB-0001": application(
+                    "JACOB-0001", "APPLIED",
+                    "Aplicada: o primeiro degrau recebeu nova camada de compreensão.",
+                ),
+                "JACOB-0002": application(
+                    "JACOB-0002", "NOT_APPLICABLE_WITH_REASON",
+                    "Não aplicável neste recorte específico: a evidência apresentada não altera esta dimensão do segundo degrau.",
+                ),
+            },
+        )
+
+        self.assertEqual(validate_ladder(descended), [])
+        self.assertEqual(descended["current_rung_id"], "JACOB-0002")
+        self.assertEqual(descended["known_rung_count"], 2)
+        self.assertEqual(len(descended["retroactive_cycles"]), 1)
+        self.assertEqual(
+            descended["retroactive_cycles"][0]["target_rung_ids"],
+            ["JACOB-0001", "JACOB-0002"],
+        )
+        for rung in descended["rungs"]:
+            self.assertEqual(rung["layers"][:len(original_layers[rung["rung_id"]])], original_layers[rung["rung_id"]])
+            self.assertEqual(rung["layers"][-1]["direction"], "DESCENDING")
+            self.assertEqual(rung["layers"][-1]["pass_type"], "RETROACTIVE_RULE_APPLICATION")
+            self.assertEqual(
+                rung["rule_applications"][-1]["rule_id"],
+                "RG-RETRO-001",
+            )
+
+    def test_retroactive_descent_rejects_missing_prior_rung_atomically(self):
+        advanced = append_rung(
+            self.ladder,
+            rung_id="JACOB-0002",
+            label="Segundo degrau de teste",
+            source_id="SRC-02",
+            content="Descoberta sustentada para o segundo degrau.",
+            provenance="TEST_SOURCE_02",
+            rule_applications=all_nine_rule_applications("TEST_SOURCE_02"),
+        )
+        new_rule = {
+            "rule_id": "RG-RETRO-002",
+            "principle": "Retornar aos degraus anteriores.",
+            "foundation": "A história é preservada.",
+            "purpose": "Aplicar a nova regra retrospectivamente.",
+            "source_ref": "TEST_SOURCE",
+            "epistemic_status": "TEST_PROPOSAL",
+            "status": "DOCUMENTED_PROPOSAL",
+        }
+        registered = register_rule_definition(advanced, new_rule)
+        before = deepcopy(registered)
+        with self.assertRaisesRegex(ValueError, "every existing rung requires an explicit assessment"):
+            retroactively_apply_rule(
+                registered,
+                rule_id="RG-RETRO-002",
+                cycle_id="DESCENT-RG-RETRO-002-001",
+                applications_by_rung={
+                    "JACOB-0001": {
+                        "rule_id": "RG-RETRO-002",
+                        "principle": "P",
+                        "foundation": "F",
+                        "purpose": "O",
+                        "mechanism": "M",
+                        "effect": "E",
+                        "source_ref": "S",
+                        "epistemic_status": "TEST",
+                        "application_status": "APPLIED",
+                    }
+                },
+            )
+        self.assertEqual(registered, before)
+        self.assertNotIn("retroactive_cycles", registered)
 
 
 if __name__ == "__main__":

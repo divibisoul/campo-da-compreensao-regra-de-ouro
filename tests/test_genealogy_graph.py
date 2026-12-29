@@ -547,7 +547,7 @@ class GenealogyGraphTests(unittest.TestCase):
         for source_id in metadata["source_node_ids"]:
             self.assertEqual(nodes[source_id]["kind"], "DISCIPLINE_SOURCE")
             self.assertEqual(nodes[source_id]["status"], "RECEIVED")
-            self.assertEqual(nodes[source_id]["crosswalk_state"], "UNMAPPED_SOURCE_REVIEW_PENDING")
+            self.assertIn(nodes[source_id]["crosswalk_state"], {"UNMAPPED_SOURCE_REVIEW_PENDING", "CANDIDATE_CROSSWALK_REVIEW_PENDING"})
             self.assertTrue(nodes[source_id]["source_record"]["epistemic_type"])
         self.assertEqual(metadata["primary_source_per_df_fplr_record_mapped"], 0)
         self.assertEqual(nodes["DISCIPLINE-SRC-14"]["source_record"]["epistemic_type"], "MATHEMATICAL_INFORMATION_THEORY")

@@ -143,3 +143,18 @@ Foram propostos 49 vínculos de fonte para registros DF-F/P/L/R. Cada vínculo t
 | XW-SRC28-DF-P03 | DISCIPLINE-SRC-28 | DF-P03 | A comparação sistêmica pode revelar correspondências estruturais, desde que as relações sejam tipadas e não inferidas por nomes. |
 
 Os crosswalks não formam relações genealógicas F→P→L→R. São hipóteses de suporte/afinidade funcional entre uma fonte e um registro candidato. A revisão deve verificar a fonte integral, hipóteses, domínio, contraexemplos e limites antes de qualquer promoção.
+
+## Revisão semântica 01 — proveniência W3C
+
+Duas relações passaram de candidatas a suporte parcial validado, após leitura das Recomendações W3C:
+
+| Crosswalk | Relação | Evidência | Escopo validado |
+|---|---|---|---|
+| XW-SRC02-DF-P04 | `SUPPORTS / VALIDATED_PARTIAL_SUPPORT` | [PROV-DM](https://www.w3.org/TR/prov-dm/) | Entidades, atividades, agentes, derivações e relações de proveniência sustentam a parte de origem/linhagem de DF-P04. |
+| XW-SRC03-DF-P04 | `SUPPORTS / VALIDATED_PARTIAL_SUPPORT` | [PROV-O](https://www.w3.org/TR/prov-o/) | Classes, propriedades e restrições OWL2 oferecem representação interoperável do modelo PROV, sustentando a parte de representação da linhagem de DF-P04. |
+
+A decisão é parcial: PROV-DM define proveniência como informação sobre entidades, atividades e agentes envolvidos na produção de dados/artefatos e organiza seis componentes, incluindo derivação e responsabilidade; PROV-O expressa o modelo por classes e propriedades OWL2 para representação e intercâmbio. Nenhum dos dois prova a verdade do conteúdo, a correção da atribuição ou a persistência operacional do SOUL. PROV-DM remete a uma especificação complementar de constraints para validar instâncias.
+
+Os dois vínculos para DF-R03 continuam candidatos: o modelo tipa relações, mas não impõe por si só todos os campos exigidos pelo DF-R03 (tipo, direção, contexto, proveniência e estado de evidência). O próprio DF-P04 continua `CANDIDATE`; validar suporte parcial não canoniza o princípio.
+
+Estado após a revisão: 47 crosswalks candidatos, 2 suportes parciais validados, 0 relações genealógicas F→P→L→R promovidas por essa revisão.

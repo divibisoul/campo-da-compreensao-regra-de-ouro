@@ -460,5 +460,18 @@ class GenealogyGraphTests(unittest.TestCase):
         self.assertEqual(gap["status"], "BLOCKED_SOURCE")
         self.assertEqual(len(metadata["organ_dependency_edge_ids"]), 11)
 
+
+    def test_ten_initial_source_gaps_remain_explicit_and_not_promoted(self):
+        nodes = {item["id"]: item for item in self.graph["nodes"]}
+        expected = {f"GAP-{i:03d}" for i in range(1, 11)}
+        self.assertTrue(expected.issubset(nodes))
+        self.assertEqual(nodes["GAP-004"]["status"], "BLOCKED_SOURCE")
+        self.assertEqual(nodes["GAP-005"]["source_detail_state"], "PARTIAL_RECOVERY_WITH_CANONICAL_CROSSWALK_PENDING")
+        self.assertEqual(nodes["GAP-006"]["source_detail_state"], "PARTIAL_RECOVERY_WITH_CANONICAL_CROSSWALK_PENDING")
+        self.assertEqual(nodes["GAP-008"]["status"], "UNKNOWN")
+        self.assertEqual(nodes["GAP-009"]["status"], "UNKNOWN")
+        self.assertEqual(nodes["GAP-010"]["status"], "NOT_DEMONSTRATED")
+        self.assertTrue(validate_genealogy_graph(self.graph)["valid"])
+
 if __name__ == "__main__":
     unittest.main()

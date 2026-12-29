@@ -23,6 +23,14 @@ jobs:
         run: python -m pip install -e .
       - name: Run genealogy graph tests (focused dual-triune gate)
         run: python -m unittest discover -s tests -p "test_genealogy_graph.py" -v
+      - name: Run generative genealogy and fruit-feedback tests
+        run: python -m unittest discover -s tests -p "test_generative_genealogy.py" -v
+      - name: Run engine integration tests
+        run: python -m unittest discover -s tests -p "test_engine_v2.py" -v
+      - name: Run semantic horizon-cycle tests
+        run: python -m unittest discover -s tests -p "test_horizon_semantic_cycles.py" -v
+      - name: Run packaged relational-model parity tests
+        run: python -m unittest discover -s tests -p "test_packaged_model.py" -v
       - name: Run complete unit test suite
         run: python -m unittest discover -s tests -v
       - name: Build distributable wheel

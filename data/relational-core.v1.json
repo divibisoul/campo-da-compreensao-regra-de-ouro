@@ -1267,7 +1267,8 @@
           "F-BS-001",
           "P-VL-001",
           "LAW-RELATIONAL-001",
-          "RULE-CCRO-RECURSIVE-001"
+          "RULE-CCRO-RECURSIVE-001",
+          "RULE-UNIVERSAL-CCRO-APPLICATION-001"
         ],
         "interactions": [
           {
@@ -1304,6 +1305,13 @@
             "target_ref": "FRUIT-RELATIONAL-002",
             "relation_kind": "FRUIT_TO_FRUIT_INTERACTION",
             "status": "HYPOTHESIS"
+          },
+          {
+            "id": "FRUIT-INTERACTION-006",
+            "fruit_ref": "FRUIT-RELATIONAL-001",
+            "target_ref": "RULE-UNIVERSAL-CCRO-APPLICATION-001",
+            "relation_kind": "FEEDBACK_TO_UNIVERSAL_APPLICATION_RULE",
+            "status": "NOT_OBSERVED"
           }
         ],
         "effects_tracking": "REQUIRED_BEFORE_PROMOTION",

@@ -365,7 +365,11 @@ def validate_rule_family_inventory(graph: Any) -> dict[str, Any]:
     edges = graph.get("edges", [])
     edge_set = {
         (edge.get("source_id"), edge.get("target_id"), edge.get("relation"))
-        for edge in edges if isinstance(edge, Mapping)
+        for edge in edges
+        if isinstance(edge, Mapping)
+        and _text(edge.get("source_id"))
+        and _text(edge.get("target_id"))
+        and _text(edge.get("relation"))
     } if isinstance(edges, list) else set()
     registry_id = metadata.get("registry_node_id")
     registry = node_by_id.get(registry_id) if _text(registry_id) else None
@@ -376,6 +380,9 @@ def validate_rule_family_inventory(graph: Any) -> dict[str, Any]:
         findings.append(_finding("RULE_FAMILY_COUNT_INVALID", "rule_family_inventory.family_node_ids", "Exactly 18 conceptual rule-family nodes must be represented."))
     else:
         for family_id in family_ids:
+            if not _text(family_id):
+                findings.append(_finding("RULE_FAMILY_NODE_INVALID", "rule_family_inventory.family_node_ids", "Family ID must be non-empty text."))
+                continue
             family = node_by_id.get(family_id)
             if not isinstance(family, Mapping) or family.get("kind") != "RULE_FAMILY":
                 findings.append(_finding("RULE_FAMILY_NODE_INVALID", "nodes." + str(family_id), "Family must remain a RULE_FAMILY, not an RG rule."))
@@ -383,7 +390,14 @@ def validate_rule_family_inventory(graph: Any) -> dict[str, Any]:
             record = family.get("source_record", {})
             if record.get("mapping_state") != "CANDIDATE_ASSOCIATION_REQUIRES_AC":
                 findings.append(_finding("RULE_FAMILY_MAPPING_PREMATURE", "nodes." + str(family_id), "Candidate associations require Auditoria de Conflitos before promotion."))
-            for organ_id in record.get("candidate_organ_ids", []):
+            candidate_organs = record.get("candidate_organ_ids", [])
+            if not isinstance(candidate_organs, list):
+                findings.append(_finding("RULE_FAMILY_ORGAN_CROSSWALK_INVALID", "nodes." + str(family_id), "candidate_organ_ids must be a list."))
+                continue
+            for organ_id in candidate_organs:
+                if not _text(organ_id):
+                    findings.append(_finding("RULE_FAMILY_ORGAN_CROSSWALK_INVALID", "nodes." + str(family_id), "Candidate organ IDs must be non-empty text."))
+                    continue
                 if (family_id, organ_id, "POTENTIAL_CROSSWALK_TO") not in edge_set:
                     findings.append(_finding("RULE_FAMILY_ORGAN_CROSSWALK_MISSING", "edges", "Missing candidate family-to-organ crosswalk: " + str(family_id) + " -> " + str(organ_id) + "."))
     failure_ids = metadata.get("failure_mode_node_ids")
@@ -402,7 +416,7 @@ def validate_rule_family_inventory(graph: Any) -> dict[str, Any]:
             stage = node_by_id.get(lifecycle_id)
             if not isinstance(stage, Mapping) or stage.get("kind") != "LIFECYCLE_STAGE" or stage.get("ordering_state") != "SOURCE_LIST_ORDER_ONLY_NOT_CANONICAL_RO_SEQUENCE" or stage.get("source_order") != index:
                 findings.append(_finding("RULE_FAMILY_LIFECYCLE_ORDER_OVERCLAIM", "nodes." + str(lifecycle_id), "Preserve source order without converting it into a canonical RO sequence."))
-        lifecycle_set = set(lifecycle_ids)
+        lifecycle_set = {value for value in lifecycle_ids if _text(value)}
         if any(source in lifecycle_set and target in lifecycle_set and relation == "PRECEDES" for source, target, relation in edge_set):
             findings.append(_finding("RULE_FAMILY_LIFECYCLE_LINEARIZED", "edges", "No canonical PRECEDES chain may be inferred from the source list order."))
     recursive_ids = metadata.get("recursive_relation_node_ids")

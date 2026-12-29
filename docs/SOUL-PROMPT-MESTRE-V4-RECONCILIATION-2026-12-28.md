@@ -113,9 +113,9 @@ Foi acrescentada a função `retroactively_apply_rule`:
 - usa `ASSESSED_ALL_EXISTING_RUNGS` quando todos os degraus foram avaliados, sem declarar aplicação efetiva onde houve `NOT_APPLICABLE_WITH_REASON`;
 - preserva a fronteira evolutiva atual.
 
-Testes acrescentados em `tests/test_rung_ladder.py` cobrem aplicação a todos os degraus anteriores, preservação das camadas, fronteira evolutiva, avaliação explícita de não aplicabilidade e rejeição atômica de escopo incompleto.
+Testes em `tests/test_rung_ladder.py` cobrem aplicação a todos os degraus anteriores, preservação das camadas, fronteira evolutiva, avaliação explícita de não aplicabilidade, rejeição atômica de escopo incompleto e rejeição controlada de chaves de avaliação malformadas. O ciclo distingue degraus efetivamente aplicados dos avaliados como não aplicáveis, com contagens explícitas.
 
-**Estado no momento deste documento:** IMPLEMENTED_UNVERIFIED até CI e readback. A função não comprova execução semântica em todos os degraus históricos nem integração global do SOUL.
+**Estado atualizado após CI e readback:** REAL_BOUNDED para implementação, testes automatizados e empacotamento no HEAD `70e166b0db6234c1c4fc2d2f1eb48b4cb9dc0e4f`. A função não comprova execução semântica em todos os degraus históricos nem integração global do SOUL.
 
 ## 4. Diretriz transversal recebida: reciprocidade entre perspectivas de diferentes amplitudes
 
@@ -199,7 +199,7 @@ O novo mecanismo em `retroactively_apply_rule` cobre a aplicação explícita de
 4. A métrica da relação não está operacionalmente definida.
 5. Feedback E2E, reciprocidade medida e integração federada não foram provados.
 6. A aplicação retrospectiva ao corpus histórico completo não foi executada.
-7. Testes locais/CI deste commit ainda precisam ser observados; não confundir código escrito com teste aprovado.
+7. CI observado no HEAD `70e166b0db6234c1c4fc2d2f1eb48b4cb9dc0e4f`: push run #15 (`52430065191`) e pull_request run #16 (`52430069492`) SUCCESS; ambos executaram 297 testes, construíram o wheel e confirmaram o empacotamento de `retroactively_apply_rule`. Isso não comprova execução semântica sobre todo o corpus histórico nem integração federada E2E.
 8. A reconciliação integral dos prompts históricos requer fontes acessíveis e política de privacidade adequada; não reproduzir backups pessoais em repositório público.
 
 ## 10. Critérios de promoção e reabertura

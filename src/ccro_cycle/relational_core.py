@@ -1612,7 +1612,8 @@ def _validate_perspective_exchange(exchange: Any) -> dict[str, Any]:
             "PERSPECTIVE_PROPOSAL_PREMATURELY_CANONIZED", path + ".proposal_status",
             "The exchange remains a proposal until historical reconciliation and evidence-backed review.",
         ))
-    if exchange.get("scope_relation") not in {"NESTED", "PARTIAL_OVERLAP", "INCOMPARABLE", "UNASSESSED"}:
+    scope_relation = exchange.get("scope_relation")
+    if not isinstance(scope_relation, str) or scope_relation not in {"NESTED", "PARTIAL_OVERLAP", "INCOMPARABLE", "UNASSESSED"}:
         findings.append(_cycle_finding(
             "PERSPECTIVE_SCOPE_RELATION_INVALID", path + ".scope_relation",
             "Scope relation must be explicit without assuming that every pair is hierarchically comparable.",
@@ -1646,12 +1647,14 @@ def _validate_perspective_exchange(exchange: Any) -> dict[str, Any]:
         pid = perspective.get("id")
         if _cycle_text(pid):
             perspective_ids.append(pid)
-        if perspective.get("relative_scope") not in allowed_relative_scopes:
+        relative_scope = perspective.get("relative_scope")
+        if not isinstance(relative_scope, str) or relative_scope not in allowed_relative_scopes:
             findings.append(_cycle_finding(
                 "PERSPECTIVE_RELATIVE_SCOPE_INVALID", item_path + ".relative_scope",
                 "Relative scope must be NARROWER, BROADER or INCOMPARABLE.",
             ))
-        if perspective.get("epistemic_status") not in ALLOWED_DOMAIN_EPISTEMIC_STATES:
+        epistemic_status = perspective.get("epistemic_status")
+        if not isinstance(epistemic_status, str) or epistemic_status not in ALLOWED_DOMAIN_EPISTEMIC_STATES:
             findings.append(_cycle_finding(
                 "PERSPECTIVE_EPISTEMIC_STATUS_INVALID", item_path + ".epistemic_status",
                 "Perspective epistemic status must use an explicit domain state.",
@@ -1669,7 +1672,7 @@ def _validate_perspective_exchange(exchange: Any) -> dict[str, Any]:
             "The two perspectives must retain distinct stable identities.",
         ))
     if exchange.get("scope_relation") == "NESTED":
-        scopes = [item.get("relative_scope") for item in perspectives if isinstance(item, Mapping)]
+        scopes = [item.get("relative_scope") for item in perspectives if isinstance(item, Mapping) and isinstance(item.get("relative_scope"), str)]
         if set(scopes) != {"NARROWER", "BROADER"}:
             findings.append(_cycle_finding(
                 "NESTED_PERSPECTIVE_ORDER_UNRESOLVED", path + ".perspectives",
@@ -1706,7 +1709,7 @@ def _validate_perspective_exchange(exchange: Any) -> dict[str, Any]:
             ))
             continue
         status = item.get("status")
-        if status not in {"ASSESSED", "NOT_APPLICABLE_WITH_REASON"}:
+        if not isinstance(status, str) or status not in {"ASSESSED", "NOT_APPLICABLE_WITH_REASON"}:
             findings.append(_cycle_finding(
                 "PERSPECTIVE_DIRECTION_STATUS_INVALID", item_path + ".status",
                 "Directional status must be ASSESSED or NOT_APPLICABLE_WITH_REASON.",
@@ -1737,7 +1740,8 @@ def _validate_perspective_exchange(exchange: Any) -> dict[str, Any]:
             "PERSPECTIVE_THIRD_ELEMENT_REQUIRED", path + ".fruit_ref",
             "The relation must reserve an independent third-element/fruit identity.",
         ))
-    if exchange.get("fruit_status") not in ALLOWED_FRUIT_STATUSES:
+    fruit_status = exchange.get("fruit_status")
+    if not isinstance(fruit_status, str) or fruit_status not in ALLOWED_FRUIT_STATUSES:
         findings.append(_cycle_finding(
             "PERSPECTIVE_FRUIT_STATUS_INVALID", path + ".fruit_status",
             "Fruit status must distinguish hypothesis, observation, validation and non-observation.",
@@ -1748,7 +1752,7 @@ def _validate_perspective_exchange(exchange: Any) -> dict[str, Any]:
             "PERSPECTIVE_FRUIT_EVIDENCE_INVALID", path + ".fruit_evidence_refs",
             "Fruit evidence references must be an explicit array of non-empty strings.",
         ))
-    elif exchange.get("fruit_status") == "VALIDATED" and not fruit_evidence:
+    elif fruit_status == "VALIDATED" and not fruit_evidence:
         findings.append(_cycle_finding(
             "PERSPECTIVE_VALIDATED_FRUIT_WITHOUT_EVIDENCE", path + ".fruit_evidence_refs",
             "A validated fruit requires evidence references.",

@@ -428,5 +428,37 @@ class GenealogyGraphTests(unittest.TestCase):
             {item["code"] for item in result_without_gap["findings"]},
         )
 
+
+    def test_self_control_architecture_preserves_19_organs_3_gates_8_states_and_related_axes(self):
+        result = validate_genealogy_graph(self.graph)
+        self.assertTrue(result["valid"], result["findings"])
+        metadata = self.graph["self_control_architecture"]
+        self.assertEqual(metadata["architecture"], "1-30-1")
+        self.assertTrue(metadata["not_ro_exclusive"])
+        self.assertEqual(metadata["mode_counts"], {"organs": 19, "gates": 3, "claim_states": 8, "total": 30})
+        self.assertEqual(len(metadata["audit_dimension_node_ids"]), 14)
+        self.assertEqual(len(metadata["p1_layer_node_ids"]), 5)
+        self.assertEqual(len(metadata["nutrition_class_node_ids"]), 6)
+
+    def test_ro_org18_brahma_vishnu_conflict_is_preserved(self):
+        nodes = {item["id"]: item for item in self.graph["nodes"]}
+        record = nodes["RO-ORG-18"]["source_record"]
+        self.assertEqual(set(record["t1_emphasis_variants"]), {"Brahma", "Vishnu"})
+        self.assertEqual(record["t1_mapping_state"], "VARIANTS_PRESERVED_NO_EXCLUSIVE_SELECTION")
+
+    def test_gate_1_equals_2_universes_is_not_mapped_to_manifest_gate_1(self):
+        nodes = {item["id"]: item for item in self.graph["nodes"]}
+        self.assertEqual(nodes["R_ro-5"]["gate_mapping_state"], "BLOCKED_NO_SOURCE_EQUIVALENCE")
+        self.assertEqual(nodes["GATE-1"]["source_record"]["name"], "Minério de verdade")
+        self.assertFalse(any(edge["source_id"] == "R_ro-5" and edge["target_id"] == "GATE-1" for edge in self.graph["edges"]))
+
+    def test_organ_dependency_count_discrepancy_is_preserved_not_fabricated(self):
+        metadata = self.graph["self_control_architecture"]
+        self.assertEqual(metadata["claimed_candidate_dependency_count"], 12)
+        self.assertEqual(metadata["explicit_candidate_dependency_count"], 11)
+        gap = next(node for node in self.graph["nodes"] if node["id"] == metadata["dependency_gap_node_id"])
+        self.assertEqual(gap["status"], "BLOCKED_SOURCE")
+        self.assertEqual(len(metadata["organ_dependency_edge_ids"]), 11)
+
 if __name__ == "__main__":
     unittest.main()

@@ -51,6 +51,7 @@ jobs:
           from ccro_cycle.genealogy_graph import validate_ccro_operation_topology, validate_genealogy_graph, validate_self_control_architecture
           from ccro_cycle.genealogy_graph import validate_rule_family_inventory
           from ccro_cycle.genealogy_graph import validate_discipline_fplr_inventory
+          from ccro_cycle.genealogy_graph import validate_discipline_primary_sources
           from ccro_cycle.genealogy_graph import NODE_STATUSES
           from ccro_cycle.genealogy_graph import GAP_STATUSES
           assert "NOT_DEMONSTRATED" in GAP_STATUSES
@@ -101,6 +102,12 @@ jobs:
           assert len(discipline_meta["rule_node_ids"]) == 16
           assert len(discipline_meta["domain_catalog"]) == 15
           assert discipline_meta["primary_source_per_record_recovered"] == 0
+          primary_sources = validate_discipline_primary_sources(graph)
+          assert primary_sources["valid"], primary_sources["findings"]
+          source_meta = graph["discipline_primary_sources"]
+          assert len(source_meta["source_node_ids"]) == 13
+          assert source_meta["primary_source_per_df_fplr_record_mapped"] == 0
+          assert "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001" in nodes
           assert all(f"GAP-{i:03d}" in nodes for i in range(1, 11))
           assert nodes["GAP-004"]["status"] == "BLOCKED_SOURCE"
           assert nodes["GAP-010"]["status"] == "NOT_DEMONSTRATED"

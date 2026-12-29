@@ -115,7 +115,7 @@ Foi acrescentada a função `retroactively_apply_rule`:
 
 Testes em `tests/test_rung_ladder.py` cobrem aplicação a todos os degraus anteriores, preservação das camadas, fronteira evolutiva, avaliação explícita de não aplicabilidade, rejeição atômica de escopo incompleto e rejeição controlada de chaves de avaliação malformadas. O ciclo distingue degraus efetivamente aplicados dos avaliados como não aplicáveis, com contagens explícitas.
 
-**Estado atualizado após CI e readback:** REAL_BOUNDED para implementação, testes automatizados e empacotamento no HEAD `70e166b0db6234c1c4fc2d2f1eb48b4cb9dc0e4f`. A função não comprova execução semântica em todos os degraus históricos nem integração global do SOUL.
+**Estado atualizado após CI e readback:** REAL_BOUNDED para implementação, testes automatizados e empacotamento no HEAD `70e166b0db6234c1c4fc2d2f1eb48b4cb9dc0e4f`. A API `retroactively_apply_rule` ainda não é importada nem chamada por `engine_v2.py`; não há ledger persistido de degraus conectado a ela. Portanto, é uma capacidade de biblioteca testada, mas ainda opt-in: não comprova execução semântica em todo o histórico nem integração global do SOUL.
 
 ## 4. Diretriz transversal recebida: reciprocidade entre perspectivas de diferentes amplitudes
 

@@ -1869,12 +1869,37 @@ def validate_dual_triad_cycle(cycle: Any, max_depth: int = 64) -> dict[str, Any]
 
     perspective_exchange_valid: bool | None = None
     if cycle.get("domain") == "perspective_comparison":
-        perspective_result = _validate_perspective_exchange(cycle.get("perspective_exchange"))
+        exchange = cycle.get("perspective_exchange")
+        perspective_result = _validate_perspective_exchange(exchange)
         perspective_exchange_valid = perspective_result["valid"]
         findings.extend(
             {**item, "path": "perspective_exchange." + item["path"]}
             for item in perspective_result["findings"]
         )
+        if isinstance(exchange, Mapping):
+            perspectives = exchange.get("perspectives")
+            poles = cycle.get("poles")
+            if isinstance(perspectives, list) and len(perspectives) == 2 and all(isinstance(item, Mapping) for item in perspectives):
+                perspective_ids = [item.get("id") for item in perspectives]
+                pole_ids = [item.get("id") for item in poles] if isinstance(poles, list) and all(isinstance(item, Mapping) for item in poles) else []
+                if all(_cycle_text(value) for value in perspective_ids) and perspective_ids != pole_ids:
+                    findings.append(_cycle_finding(
+                        "PERSPECTIVE_POLE_IDENTITY_MISMATCH", "perspective_exchange.perspectives",
+                        "Perspective A/B identities must match the dual-cycle pole order A/B.",
+                    ))
+                origins = [item.get("origin_ref") for item in perspectives]
+                provenance = exchange.get("provenance_refs")
+                if all(_cycle_text(value) for value in origins) and isinstance(provenance, list) and not set(origins).issubset(set(value for value in provenance if isinstance(value, str))):
+                    findings.append(_cycle_finding(
+                        "PERSPECTIVE_ORIGIN_PROVENANCE_INCOMPLETE", "perspective_exchange.provenance_refs",
+                        "Provenance must include the origin of both perspectives.",
+                    ))
+            relation = cycle.get("relation")
+            if isinstance(relation, Mapping) and relation.get("fruit_ref") != exchange.get("fruit_ref"):
+                findings.append(_cycle_finding(
+                    "PERSPECTIVE_THIRD_ELEMENT_REF_MISMATCH", "perspective_exchange.fruit_ref",
+                    "The perspective relation and dual-cycle relation must reference the same third element.",
+                ))
     elif "perspective_exchange" in cycle:
         findings.append(_cycle_finding(
             "PERSPECTIVE_DOMAIN_MISMATCH", "perspective_exchange",

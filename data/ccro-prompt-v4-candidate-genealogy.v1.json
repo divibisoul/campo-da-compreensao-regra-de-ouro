@@ -15,7 +15,12 @@
     "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
     "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
     "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
-    "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+    "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5",
+    "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.1",
+    "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+    "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+    "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.4",
+    "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
   ],
   "nodes": [
     {
@@ -1243,6 +1248,319 @@
       "source_detail_state": "FUNCTIONAL_SPECIFICATION_NOT_RUNTIME",
       "provenance_refs": [
         "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Digestão_DG"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "F_ro-1",
+      "kind": "FOUNDATION",
+      "label": "Unidade relacional: CC ≡ RO; metabolização e compreensão como funções do mesmo organismo relacional.",
+      "status": "RECEIVED",
+      "source_detail_state": "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.1",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "F_ro-2",
+      "kind": "FOUNDATION",
+      "label": "Tudo está no Todo: absorção é reconhecimento de relação interna; erro, acerto e desconhecido pertencem ao campo investigado.",
+      "status": "RECEIVED",
+      "source_detail_state": "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.1",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "F_ro-3",
+      "kind": "FOUNDATION",
+      "label": "Ciclo dual-triúno: operação dual e triúna em escalas diversas.",
+      "status": "RECEIVED",
+      "source_detail_state": "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.1",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "F_ro-4",
+      "kind": "FOUNDATION",
+      "label": "Preservação integral (C1): não remover sem registro de aposentadoria e proveniência.",
+      "status": "RECEIVED",
+      "source_detail_state": "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.1",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "F_ro-5",
+      "kind": "FOUNDATION",
+      "label": "Assimilação universal (C2): entrada deve ter caminho de diagnóstico, assimilação e capacidade reutilizável.",
+      "status": "RECEIVED",
+      "source_detail_state": "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.1",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "F_ro-6",
+      "kind": "FOUNDATION",
+      "label": "Validação provisória: validação é reabrível e deve ter reopen_trigger.",
+      "status": "RECEIVED",
+      "source_detail_state": "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.1",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "P_ro-1",
+      "kind": "PRINCIPLE",
+      "label": "REUSE → IMPROVE → FUSE → CREATE.",
+      "status": "RECEIVED",
+      "source_detail_state": "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "P_ro-2",
+      "kind": "PRINCIPLE",
+      "label": "Fusão por relacionamento funcional, não por nomes.",
+      "status": "RECEIVED",
+      "source_detail_state": "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "P_ro-3",
+      "kind": "PRINCIPLE",
+      "label": "Não inventar: sem fonte canônica, reservar identificador e declarar lacuna.",
+      "status": "RECEIVED",
+      "source_detail_state": "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "P_ro-4",
+      "kind": "PRINCIPLE",
+      "label": "Proveniência: afirmação conserva origem e estado epistemológico.",
+      "status": "RECEIVED",
+      "source_detail_state": "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "P_ro-5",
+      "kind": "PRINCIPLE",
+      "label": "Separação funcional sem separação ontológica.",
+      "status": "RECEIVED",
+      "source_detail_state": "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "P_ro-6",
+      "kind": "PRINCIPLE",
+      "label": "Esfera Autoimune: membrana seletiva para Autoagressão, Rigidez, Instabilidade, Circularidade e Saturação.",
+      "status": "RECEIVED",
+      "source_detail_state": "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "P_ro-7",
+      "kind": "PRINCIPLE",
+      "label": "Reabertura programada: revisão planejada, não somente reativa.",
+      "status": "RECEIVED",
+      "source_detail_state": "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "L_ro-1",
+      "kind": "LAW",
+      "label": "C1: nenhum componente removido sem aposentadoria registrada.",
+      "status": "RECEIVED",
+      "source_detail_state": "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "L_ro-2",
+      "kind": "LAW",
+      "label": "C2: toda entrada tem caminho de assimilação.",
+      "status": "RECEIVED",
+      "source_detail_state": "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "L_ro-3",
+      "kind": "LAW",
+      "label": "Reabertura: todo VALIDATED possui reopen_trigger.",
+      "status": "RECEIVED",
+      "source_detail_state": "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "L_ro-4",
+      "kind": "LAW",
+      "label": "Contrato ≠ capacidade: schema/contrato não prova execução; capacidade exige teste de runtime.",
+      "status": "RECEIVED",
+      "source_detail_state": "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "L_ro-5",
+      "kind": "LAW",
+      "label": "Genealogia precede implementação: rastrear origem e cadeia F→P→L→R.",
+      "status": "RECEIVED",
+      "source_detail_state": "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "L_ro-6",
+      "kind": "LAW",
+      "label": "Sem Elevador: não saltar dependências e fundamentos; não interpretar como degraus lineares fixos.",
+      "status": "RECEIVED",
+      "source_detail_state": "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "L_ro-7",
+      "kind": "LAW",
+      "label": "Transformação retrospectiva altera compreensão do histórico, não o fato bruto.",
+      "status": "RECEIVED",
+      "source_detail_state": "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "R_ro-1",
+      "kind": "RULE",
+      "label": "Aplicar a si mesmo: IA, usuário e projeto estão no escopo do Campo, respeitando escopo, autorização e permissões do executor.",
+      "status": "RECEIVED",
+      "source_detail_state": "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.4",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "R_ro-2",
+      "kind": "RULE",
+      "label": "Manifestar, não descrever: produzir artefato e declarar qual fruto foi realmente produzido.",
+      "status": "RECEIVED",
+      "source_detail_state": "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.4",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "R_ro-3",
+      "kind": "RULE",
+      "label": "Registrar o novo fundamento ao manifestar mecanismo, sem canonizar automaticamente fundamento derivado de implementação.",
+      "status": "RECEIVED",
+      "source_detail_state": "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.4",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "R_ro-4",
+      "kind": "RULE",
+      "label": "Crosswalk linha a linha em fusões que alterem identidade ou contratos, preservando conflitos e distinções.",
+      "status": "RECEIVED",
+      "source_detail_state": "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.4",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "R_ro-5",
+      "kind": "RULE",
+      "label": "Gate 1 = 2 universos: evidência de pelo menos dois de três universos (U1/U2/U3).",
+      "status": "BLOCKED_SOURCE",
+      "source_detail_state": "ALIAS_OF_ORIGIN_NOT_CANONICAL_GLOBAL_ID",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.4",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "missing_reason": "Definições de U1, U2 e U3, regra de contagem, independência das evidências e escopo do gate não foram recuperados."
+    },
+    {
+      "id": "GAP-RO-GATE-1-2-UNIVERSES",
+      "kind": "GAP",
+      "label": "Fonte ausente: definições e contrato operacional dos universos U1/U2/U3 para Gate 1 = 2 universos.",
+      "status": "BLOCKED_SOURCE",
+      "missing_reason": "Não foram recuperadas definições canônicas de U1/U2/U3, independência das evidências, regra de contagem e escopo do gate.",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.4",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
       ],
       "evidence_refs": []
     }
@@ -3683,6 +4001,858 @@
         "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
       ],
       "evidence_refs": []
+    },
+    {
+      "id": "E-PRO1-F1",
+      "source_id": "P_ro-1",
+      "target_id": "F_ro-1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRO1-F4",
+      "source_id": "P_ro-1",
+      "target_id": "F_ro-4",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRO1-F5",
+      "source_id": "P_ro-1",
+      "target_id": "F_ro-5",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRO2-F1",
+      "source_id": "P_ro-2",
+      "target_id": "F_ro-1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRO2-F3",
+      "source_id": "P_ro-2",
+      "target_id": "F_ro-3",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRO3-F2",
+      "source_id": "P_ro-3",
+      "target_id": "F_ro-2",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRO3-F4",
+      "source_id": "P_ro-3",
+      "target_id": "F_ro-4",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRO3-F6",
+      "source_id": "P_ro-3",
+      "target_id": "F_ro-6",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRO4-F4",
+      "source_id": "P_ro-4",
+      "target_id": "F_ro-4",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRO4-F6",
+      "source_id": "P_ro-4",
+      "target_id": "F_ro-6",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRO5-F1",
+      "source_id": "P_ro-5",
+      "target_id": "F_ro-1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRO5-F3",
+      "source_id": "P_ro-5",
+      "target_id": "F_ro-3",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRO6-F1",
+      "source_id": "P_ro-6",
+      "target_id": "F_ro-1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRO6-F3",
+      "source_id": "P_ro-6",
+      "target_id": "F_ro-3",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRO6-F6",
+      "source_id": "P_ro-6",
+      "target_id": "F_ro-6",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRO7-F6",
+      "source_id": "P_ro-7",
+      "target_id": "F_ro-6",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-LRO1-P4",
+      "source_id": "L_ro-1",
+      "target_id": "P_ro-4",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-LRO1-P3",
+      "source_id": "L_ro-1",
+      "target_id": "P_ro-3",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-LRO2-P1",
+      "source_id": "L_ro-2",
+      "target_id": "P_ro-1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-LRO2-P2",
+      "source_id": "L_ro-2",
+      "target_id": "P_ro-2",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-LRO3-P7",
+      "source_id": "L_ro-3",
+      "target_id": "P_ro-7",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-LRO3-P4",
+      "source_id": "L_ro-3",
+      "target_id": "P_ro-4",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-LRO4-P3",
+      "source_id": "L_ro-4",
+      "target_id": "P_ro-3",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-LRO4-P4",
+      "source_id": "L_ro-4",
+      "target_id": "P_ro-4",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-LRO5-P4",
+      "source_id": "L_ro-5",
+      "target_id": "P_ro-4",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-LRO5-P1",
+      "source_id": "L_ro-5",
+      "target_id": "P_ro-1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-LRO6-P4",
+      "source_id": "L_ro-6",
+      "target_id": "P_ro-4",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-LRO6-P2",
+      "source_id": "L_ro-6",
+      "target_id": "P_ro-2",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-LRO6-P5",
+      "source_id": "L_ro-6",
+      "target_id": "P_ro-5",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-LRO7-P4",
+      "source_id": "L_ro-7",
+      "target_id": "P_ro-4",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-LRO7-P1",
+      "source_id": "L_ro-7",
+      "target_id": "P_ro-1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RRO1-L3",
+      "source_id": "R_ro-1",
+      "target_id": "L_ro-3",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RRO1-L5",
+      "source_id": "R_ro-1",
+      "target_id": "L_ro-5",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RRO2-L3",
+      "source_id": "R_ro-2",
+      "target_id": "L_ro-3",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RRO2-L4",
+      "source_id": "R_ro-2",
+      "target_id": "L_ro-4",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RRO3-L1",
+      "source_id": "R_ro-3",
+      "target_id": "L_ro-1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RRO3-L5",
+      "source_id": "R_ro-3",
+      "target_id": "L_ro-5",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RRO4-L1",
+      "source_id": "R_ro-4",
+      "target_id": "L_ro-1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RRO4-L5",
+      "source_id": "R_ro-4",
+      "target_id": "L_ro-5",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-FRO1-X-F1",
+      "source_id": "F_ro-1",
+      "target_id": "CCRO-UE-F1",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-FRO2-X-F2",
+      "source_id": "F_ro-2",
+      "target_id": "CCRO-UE-F2",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-FRO3-X-F2",
+      "source_id": "F_ro-3",
+      "target_id": "CCRO-UE-F2",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-FRO3-X-TRIUNE",
+      "source_id": "F_ro-3",
+      "target_id": "CCRO-OP-TRIUNE",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-FRO4-X-F3",
+      "source_id": "F_ro-4",
+      "target_id": "CCRO-UE-F3",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-FRO4-X-R4",
+      "source_id": "F_ro-4",
+      "target_id": "CCRO-UE-R4",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-FRO5-X-CAP",
+      "source_id": "F_ro-5",
+      "target_id": "CAP-ROG-01",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-FRO5-X-P2",
+      "source_id": "F_ro-5",
+      "target_id": "CCRO-UE-P2",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-FRO6-X-F3",
+      "source_id": "F_ro-6",
+      "target_id": "CCRO-UE-F3",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-FRO6-X-L3",
+      "source_id": "F_ro-6",
+      "target_id": "CCRO-UE-L3",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRO1-X-CAP",
+      "source_id": "P_ro-1",
+      "target_id": "CAP-ROG-01",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRO1-X-P4",
+      "source_id": "P_ro-1",
+      "target_id": "CCRO-UE-P4",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRO2-X-P1",
+      "source_id": "P_ro-2",
+      "target_id": "CCRO-UE-P1",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRO3-X-P3",
+      "source_id": "P_ro-3",
+      "target_id": "CCRO-UE-P3",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRO4-X-F3",
+      "source_id": "P_ro-4",
+      "target_id": "CCRO-UE-F3",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRO4-X-P4",
+      "source_id": "P_ro-4",
+      "target_id": "CCRO-UE-P4",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRO5-X-F1",
+      "source_id": "P_ro-5",
+      "target_id": "CCRO-UE-F1",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRO6-X-P6",
+      "source_id": "P_ro-6",
+      "target_id": "V2-SUMMARY-P6",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRO7-X-P4",
+      "source_id": "P_ro-7",
+      "target_id": "CCRO-UE-P4",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-LRO1-X-R4",
+      "source_id": "L_ro-1",
+      "target_id": "CCRO-UE-R4",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-LRO2-X-P2",
+      "source_id": "L_ro-2",
+      "target_id": "CCRO-UE-P2",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-LRO3-X-L3",
+      "source_id": "L_ro-3",
+      "target_id": "CCRO-UE-L3",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-LRO4-X-F3",
+      "source_id": "L_ro-4",
+      "target_id": "CCRO-UE-F3",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-LRO5-X-R1",
+      "source_id": "L_ro-5",
+      "target_id": "CCRO-UE-R1",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-LRO6-X-F2",
+      "source_id": "L_ro-6",
+      "target_id": "CCRO-UE-F2",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-LRO7-X-P4",
+      "source_id": "L_ro-7",
+      "target_id": "CCRO-UE-P4",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-LRO7-X-L4",
+      "source_id": "L_ro-7",
+      "target_id": "CCRO-UE-L4",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RRO1-X-L5",
+      "source_id": "R_ro-1",
+      "target_id": "CCRO-UE-L5",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RRO2-X-L3",
+      "source_id": "R_ro-2",
+      "target_id": "CCRO-UE-L3",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RRO3-X-R1",
+      "source_id": "R_ro-3",
+      "target_id": "CCRO-UE-R1",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RRO4-X-R4",
+      "source_id": "R_ro-4",
+      "target_id": "CCRO-UE-R4",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RRO5-GAP",
+      "source_id": "R_ro-5",
+      "target_id": "GAP-RO-GATE-1-2-UNIVERSES",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
     }
   ],
   "layers": [
@@ -3987,6 +5157,112 @@
         "E-MAR-HAS-DG07"
       ],
       "recorded_at": "2026-12-29T23:30:00Z"
+    },
+    {
+      "layer_id": "RO-FPLR-ALIASES-AND-CROSSWALK-20261229",
+      "source_ref": "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12",
+      "added_node_ids": [
+        "F_ro-1",
+        "F_ro-2",
+        "F_ro-3",
+        "F_ro-4",
+        "F_ro-5",
+        "F_ro-6",
+        "P_ro-1",
+        "P_ro-2",
+        "P_ro-3",
+        "P_ro-4",
+        "P_ro-5",
+        "P_ro-6",
+        "P_ro-7",
+        "L_ro-1",
+        "L_ro-2",
+        "L_ro-3",
+        "L_ro-4",
+        "L_ro-5",
+        "L_ro-6",
+        "L_ro-7",
+        "R_ro-1",
+        "R_ro-2",
+        "R_ro-3",
+        "R_ro-4",
+        "R_ro-5",
+        "GAP-RO-GATE-1-2-UNIVERSES"
+      ],
+      "added_edge_ids": [
+        "E-PRO1-F1",
+        "E-PRO1-F4",
+        "E-PRO1-F5",
+        "E-PRO2-F1",
+        "E-PRO2-F3",
+        "E-PRO3-F2",
+        "E-PRO3-F4",
+        "E-PRO3-F6",
+        "E-PRO4-F4",
+        "E-PRO4-F6",
+        "E-PRO5-F1",
+        "E-PRO5-F3",
+        "E-PRO6-F1",
+        "E-PRO6-F3",
+        "E-PRO6-F6",
+        "E-PRO7-F6",
+        "E-LRO1-P4",
+        "E-LRO1-P3",
+        "E-LRO2-P1",
+        "E-LRO2-P2",
+        "E-LRO3-P7",
+        "E-LRO3-P4",
+        "E-LRO4-P3",
+        "E-LRO4-P4",
+        "E-LRO5-P4",
+        "E-LRO5-P1",
+        "E-LRO6-P4",
+        "E-LRO6-P2",
+        "E-LRO6-P5",
+        "E-LRO7-P4",
+        "E-LRO7-P1",
+        "E-RRO1-L3",
+        "E-RRO1-L5",
+        "E-RRO2-L3",
+        "E-RRO2-L4",
+        "E-RRO3-L1",
+        "E-RRO3-L5",
+        "E-RRO4-L1",
+        "E-RRO4-L5",
+        "E-FRO1-X-F1",
+        "E-FRO2-X-F2",
+        "E-FRO3-X-F2",
+        "E-FRO3-X-TRIUNE",
+        "E-FRO4-X-F3",
+        "E-FRO4-X-R4",
+        "E-FRO5-X-CAP",
+        "E-FRO5-X-P2",
+        "E-FRO6-X-F3",
+        "E-FRO6-X-L3",
+        "E-PRO1-X-CAP",
+        "E-PRO1-X-P4",
+        "E-PRO2-X-P1",
+        "E-PRO3-X-P3",
+        "E-PRO4-X-F3",
+        "E-PRO4-X-P4",
+        "E-PRO5-X-F1",
+        "E-PRO6-X-P6",
+        "E-PRO7-X-P4",
+        "E-LRO1-X-R4",
+        "E-LRO2-X-P2",
+        "E-LRO3-X-L3",
+        "E-LRO4-X-F3",
+        "E-LRO5-X-R1",
+        "E-LRO6-X-F2",
+        "E-LRO7-X-P4",
+        "E-LRO7-X-L4",
+        "E-RRO1-X-L5",
+        "E-RRO2-X-L3",
+        "E-RRO3-X-R1",
+        "E-RRO4-X-R4",
+        "E-RRO5-GAP"
+      ],
+      "recorded_at": "2026-12-29T23:45:00Z"
     }
   ],
   "operation_topology": {

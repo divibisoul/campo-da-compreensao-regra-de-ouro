@@ -129,6 +129,40 @@ class GenealogyGraphTests(unittest.TestCase):
 
 
 
+    def test_five_prompt_families_are_preserved_as_summary_candidates(self):
+        prompt_ids = [f"PROMPT-FAMILY-0{i}-202612{d}" for i, d in enumerate(
+            ["24", "25", "26", "27", "28"], start=1
+        )]
+        for node_id in prompt_ids:
+            node = next(item for item in self.graph["nodes"] if item["id"] == node_id)
+            self.assertEqual(node["kind"], "PERSPECTIVE")
+            self.assertEqual(node["status"], "CANDIDATE")
+            self.assertEqual(node["source_detail_state"], "SUMMARY_ONLY")
+
+    def test_perspective_exchange_is_bidirectional_and_produces_third_fruit(self):
+        relations = {
+            (edge["source_id"], edge["target_id"], edge["relation"])
+            for edge in self.graph["edges"]
+        }
+        a = "PERSPECTIVE-NARROWER-20261228"
+        b = "PERSPECTIVE-BROADER-20261228"
+        fruit = "FRUIT-PERSPECTIVE-EXCHANGE-20261228"
+        self.assertIn((a, b, "COMPLEMENTS"), relations)
+        self.assertIn((b, a, "COMPLEMENTS"), relations)
+        self.assertIn((a, fruit, "PRODUCES"), relations)
+        self.assertIn((b, fruit, "PRODUCES"), relations)
+
+    def test_label_only_gap_branches_to_investigation_and_retroactive_descent(self):
+        relations = {
+            (edge["source_id"], edge["target_id"], edge["relation"])
+            for edge in self.graph["edges"]
+        }
+        gap = "GAP-LABEL-ONLY-CC-20261228"
+        investigation = "MECHANISM-GAP-INVESTIGATION-CASCADE-20261228"
+        descent = "MECHANISM-RETROACTIVE-DESCENT-20261228"
+        self.assertIn((gap, investigation, "PRODUCES"), relations)
+        self.assertIn((investigation, descent, "FEEDS_NEXT_CYCLE"), relations)
+
     def test_unresolved_law_slot_can_manifest_only_to_unresolved_rule_slot(self):
         result = validate_genealogy_graph(self.graph)
         self.assertTrue(result["valid"], result["findings"])

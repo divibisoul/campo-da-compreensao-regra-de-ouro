@@ -565,6 +565,71 @@ class DualTriadCycleTests(unittest.TestCase):
             "nested_cycle_refs": children or [], "epistemic_status": "PROJETADO",
         }
 
+    def valid_perspective_exchange(self):
+        return {
+            "proposal_status": "PROPOSED_NOT_CANONIZED",
+            "scope_relation": "NESTED",
+            "perspectives": [
+                {
+                    "id": "PERSPECTIVE-NARROW",
+                    "origin_ref": "CURRENT_USER_MESSAGE",
+                    "context": "The user's more limited example within the current CC-RO discussion.",
+                    "scope": "A narrower interpretation of the relational model.",
+                    "relative_scope": "NARROWER",
+                    "epistemic_status": "USER_SUPPLIED_DEFINITION",
+                    "foundation_refs": ["USER-FOUNDATION-01"],
+                    "claim_refs": ["USER-CLAIM-01"],
+                    "evidence_refs": ["CURRENT_USER_MESSAGE"],
+                    "limitations": ["This is a supplied conceptual perspective, not an empirical proof."],
+                    "unknowns": ["Historical crosswalk to all prior formulations remains open."],
+                },
+                {
+                    "id": "PERSPECTIVE-BROAD",
+                    "origin_ref": "CURRENT_ASSISTANT_MESSAGE",
+                    "context": "The assistant's broader functional interpretation in the current CC-RO discussion.",
+                    "scope": "A broader functional interpretation of the relational model.",
+                    "relative_scope": "BROADER",
+                    "epistemic_status": "MODEL_INTERPRETATION",
+                    "foundation_refs": ["MODEL-FOUNDATION-01"],
+                    "claim_refs": ["MODEL-CLAIM-01"],
+                    "evidence_refs": ["CURRENT_ASSISTANT_MESSAGE"],
+                    "limitations": ["This interpretation must not be treated as the limit of Existence."],
+                    "unknowns": ["Further historical and source reconciliation remains open."],
+                },
+            ],
+            "preserve_both_identities": True,
+            "discard_before_investigation": False,
+            "automatic_equivalence": False,
+            "automatic_merge": False,
+            "feedback_updates_both": True,
+            "comparison": {
+                "A_TO_B": {
+                    "status": "ASSESSED",
+                    "result": "The narrower perspective reveals a reciprocal rule that the broader interpretation had not operationalized.",
+                    "new_observations": ["A narrower perspective can expose a missing variable or foundation."],
+                    "candidate_foundation_refs": [],
+                    "candidate_principle_refs": [],
+                    "candidate_law_refs": [],
+                    "candidate_rule_refs": ["DIRECTIVE-PERSPECTIVE-RECIPROCITY-01"],
+                    "candidate_affected_rung_refs": ["JACOB-0001"],
+                },
+                "B_TO_A": {
+                    "status": "ASSESSED",
+                    "result": "The broader perspective adds context and limits without invalidating the narrower perspective.",
+                    "new_observations": ["A broader perspective can identify context and dependencies."],
+                    "candidate_foundation_refs": [],
+                    "candidate_principle_refs": [],
+                    "candidate_law_refs": [],
+                    "candidate_rule_refs": [],
+                    "candidate_affected_rung_refs": ["JACOB-0001"],
+                },
+            },
+            "fruit_ref": "FRUIT-DIRECTIVE-PERSPECTIVE-RECIPROCITY-01",
+            "fruit_status": "HYPOTHESIS",
+            "fruit_evidence_refs": [],
+            "provenance_refs": ["CURRENT_USER_MESSAGE", "CURRENT_ASSISTANT_MESSAGE"],
+        }
+
     def fabric(self, cycles=None):
         return {
             "center": {"simultaneous":True,"nucleus_refs":["BRAHMA_SARASWATI","VISHNU_LAKSHMI","SHIVA_SHAKTI"],"identity_refs":["BRAHMA","SARASWATI","VISHNU","LAKSHMI","SHIVA","SHAKTI"]},
@@ -676,6 +741,96 @@ class DualTriadCycleTests(unittest.TestCase):
         cycle["relation"]["directions"]=["A_TO_B"]
         cycle["relation"]["interaction_pattern"]="RECIPROCAL"
         self.assertIn("RECIPROCAL_DIRECTIONS_REQUIRED",{x["code"] for x in validate_dual_triad_cycle(cycle)["findings"]})
+
+
+    def test_perspective_pair_preserves_both_directions_without_merge(self):
+        from ccro_cycle.relational_core import validate_dual_triad_cycle
+        cycle = self.valid_cycle()
+        cycle["domain"] = "perspective_comparison"
+        cycle["perspective_exchange"] = self.valid_perspective_exchange()
+        result = validate_dual_triad_cycle(cycle)
+        self.assertTrue(result["valid"], result["findings"])
+        self.assertTrue(result["perspective_exchange_valid"])
+
+    def test_perspective_pair_requires_both_directions(self):
+        from ccro_cycle.relational_core import validate_dual_triad_cycle
+        cycle = self.valid_cycle()
+        cycle["domain"] = "perspective_comparison"
+        exchange = self.valid_perspective_exchange()
+        del exchange["comparison"]["B_TO_A"]
+        cycle["perspective_exchange"] = exchange
+        self.assertIn(
+            "PERSPECTIVE_DIRECTION_ASSESSMENT_REQUIRED",
+            {item["code"] for item in validate_dual_triad_cycle(cycle)["findings"]},
+        )
+
+    def test_nested_perspectives_require_narrower_and_broader_identity(self):
+        from ccro_cycle.relational_core import validate_dual_triad_cycle
+        cycle = self.valid_cycle()
+        cycle["domain"] = "perspective_comparison"
+        exchange = self.valid_perspective_exchange()
+        exchange["perspectives"][1]["relative_scope"] = "NARROWER"
+        cycle["perspective_exchange"] = exchange
+        self.assertIn(
+            "NESTED_PERSPECTIVE_ORDER_UNRESOLVED",
+            {item["code"] for item in validate_dual_triad_cycle(cycle)["findings"]},
+        )
+
+    def test_perspective_pair_rejects_premature_discard_and_equivalence(self):
+        from ccro_cycle.relational_core import validate_dual_triad_cycle
+        cycle = self.valid_cycle()
+        cycle["domain"] = "perspective_comparison"
+        exchange = self.valid_perspective_exchange()
+        exchange["discard_before_investigation"] = True
+        exchange["automatic_equivalence"] = True
+        cycle["perspective_exchange"] = exchange
+        codes = {item["code"] for item in validate_dual_triad_cycle(cycle)["findings"]}
+        self.assertIn("PERSPECTIVE_RECIPROCITY_POLICY_INVALID", codes)
+
+    def test_not_applicable_perspective_direction_requires_reason(self):
+        from ccro_cycle.relational_core import validate_dual_triad_cycle
+        cycle = self.valid_cycle()
+        cycle["domain"] = "perspective_comparison"
+        exchange = self.valid_perspective_exchange()
+        exchange["comparison"]["A_TO_B"]["status"] = "NOT_APPLICABLE_WITH_REASON"
+        cycle["perspective_exchange"] = exchange
+        self.assertIn(
+            "PERSPECTIVE_NOT_APPLICABLE_REASON_REQUIRED",
+            {item["code"] for item in validate_dual_triad_cycle(cycle)["findings"]},
+        )
+
+    def test_validated_perspective_fruit_requires_evidence(self):
+        from ccro_cycle.relational_core import validate_dual_triad_cycle
+        cycle = self.valid_cycle()
+        cycle["domain"] = "perspective_comparison"
+        exchange = self.valid_perspective_exchange()
+        exchange["fruit_status"] = "VALIDATED"
+        cycle["perspective_exchange"] = exchange
+        self.assertIn(
+            "PERSPECTIVE_VALIDATED_FRUIT_WITHOUT_EVIDENCE",
+            {item["code"] for item in validate_dual_triad_cycle(cycle)["findings"]},
+        )
+
+    def test_malformed_perspective_entries_fail_closed_without_exception(self):
+        from ccro_cycle.relational_core import validate_dual_triad_cycle
+        cycle = self.valid_cycle()
+        cycle["domain"] = "perspective_comparison"
+        exchange = self.valid_perspective_exchange()
+        exchange["perspectives"][0] = "malformed"
+        cycle["perspective_exchange"] = exchange
+        self.assertIn(
+            "PERSPECTIVE_RECORD_INVALID",
+            {item["code"] for item in validate_dual_triad_cycle(cycle)["findings"]},
+        )
+
+    def test_perspective_exchange_requires_matching_cycle_domain(self):
+        from ccro_cycle.relational_core import validate_dual_triad_cycle
+        cycle = self.valid_cycle()
+        cycle["perspective_exchange"] = self.valid_perspective_exchange()
+        self.assertIn(
+            "PERSPECTIVE_DOMAIN_MISMATCH",
+            {item["code"] for item in validate_dual_triad_cycle(cycle)["findings"]},
+        )
 
 
 if __name__ == "__main__":

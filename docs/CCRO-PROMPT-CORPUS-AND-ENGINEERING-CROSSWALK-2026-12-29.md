@@ -290,3 +290,12 @@ O grafo CC–RO resultante tem 115 nós e 206 relações; não é o mesmo grafo 
 Os 25 identificadores F_ro/P_ro/L_ro/R_ro da seção 12 da habilidade universal foram adicionados ao grafo como aliases de origem, com 39 arestas genealógicas candidatas, 31 crosswalks potenciais e um GAP explícito para R_ro-5 (Gate 1=2 universos). Vinte e quatro registros permanecem RECEIVED; R_ro-5 permanece BLOCKED_SOURCE. Nenhum alias foi promovido a ID global canônico. O grafo CC–RO passa a 141 nós/277 relações; este grafo não é o MAR v2 de 115 nós/313 relações.
 
 O inventário `CCRO-RULE-FAMILY-INVENTORY-001` contém 18 famílias conceituais, não 18 novos IDs RG. As associações a RG são candidatas e requerem Auditoria de Conflitos, Tocha, formulações originais e proveniência. Não alocar números RG por inferência. O snapshot registra 127 regras indexadas, 168 registros Tocha, 6 formulações canônicas ausentes, 4 IDs referenciados não registrados e 0 ciclos executados naquele inventário; não tratar esses números como estado atual sem reauditoria da fonte.
+
+
+## 14. Integração do inventário de famílias de regras
+
+O grafo CC–RO agora contém 18 nós `RULE_FAMILY` distintos de IDs RG, cinco modos de falha do processo, dez itens de ciclo de vida e quatro relações recursivas CC×RO, RO×CC, CC×CC e RO×RO. As associações família→órgão permanecem `POTENTIAL_CROSSWALK_TO` e `CANDIDATE_ASSOCIATION_REQUIRES_AC`. Os candidate_rg_ids são preservados como metadados; não foram materializados como regras canônicas nem receberam numeração nova.
+
+Os dez itens de ciclo de vida mantêm sua ordem na fonte, mas não formam uma sequência canônica da Regra de Ouro. Os cinco modos de falha do processo não são os cinco riscos da Esfera Autoimune. O crosswalk das famílias para RG/Tocha permanece GAP até Auditoria de Conflitos e recuperação das formulações originais.
+
+O grafo CC–RO está em 247 nós/486 relações. CI #70 aprovou 350 testes completos e todas as verificações focadas, wheel e proveniência. Isso valida os contratos estruturais no escopo do repositório, não as associações candidatas nem runtime federado global.

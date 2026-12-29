@@ -770,6 +770,7 @@ class SemanticCycleTests(unittest.TestCase):
 
         gap = dict(result["cycle_record"])
         gap.update({
+            "attempt_id": "CCRO-150-A004",
             "cycle_number": 4,
             "cycle_id": "CCRO-150-C004",
             "previous_cycle_id": "CCRO-150-C002",

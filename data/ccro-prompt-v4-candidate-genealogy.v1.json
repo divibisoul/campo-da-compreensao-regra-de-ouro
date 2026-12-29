@@ -6958,7 +6958,7 @@
           "laws": 14,
           "rules": 16
         },
-        "primary_source_per_record_recovered": 0,
+        "primary_source_per_record_recovered": 1,
         "crosswalk_state": "CANDIDATE_ONLY"
       },
       "provenance_refs": [
@@ -7134,7 +7134,12 @@
       "provenance_refs": [
         "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
       ],
-      "evidence_refs": []
+      "evidence_refs": [],
+      "source_support_state": "PARTIAL_VALIDATED",
+      "source_support_edge_ids": [
+        "XW-SRC02-DF-P04",
+        "XW-SRC03-DF-P04"
+      ]
     },
     {
       "id": "DF-P05",
@@ -7850,7 +7855,7 @@
       "source_detail_state": "PRIMARY_SOURCES_RETRIEVED_SEMANTIC_REVIEW_PENDING",
       "source_record": {
         "source_count": 28,
-        "primary_source_per_df_fplr_record_mapped": 0,
+        "primary_source_per_df_fplr_record_mapped": 1,
         "semantic_crosswalks_validated": 2,
         "candidate_crosswalk_count": 47,
         "validated_source_to_record_links": 2

@@ -155,10 +155,18 @@ def validate_genealogy_graph(graph: Any) -> dict[str, Any]:
                 for edge in edges if isinstance(edge, Mapping)
             )
             trace = trace_foundations(graph, node_id)
-            if not has_law:
-                findings.append(_finding("GRAPH_RULE_LAW_TRACE_REQUIRED", "nodes." + node_id, "A rule must point to its source law."))
-            if not trace["foundation_ids"]:
-                findings.append(_finding("GRAPH_RULE_FOUNDATION_TRACE_REQUIRED", "nodes." + node_id, "A rule must be traceable to at least one foundation or explicitly remain a GAP node."))
+            if not has_law or not trace["foundation_ids"]:
+                if node.get("status") == "CANDIDATE" and node.get("source_detail_state") == "SUMMARY_ONLY":
+                    findings.append(_finding(
+                        "GRAPH_RULE_TRACE_BLOCKED_SOURCE", "nodes." + node_id,
+                        "A summary-only historical rule has no verified law/foundation path; preserve it as a candidate until its source is recovered.",
+                        "WARNING",
+                    ))
+                else:
+                    if not has_law:
+                        findings.append(_finding("GRAPH_RULE_LAW_TRACE_REQUIRED", "nodes." + node_id, "A rule must point to its source law."))
+                    if not trace["foundation_ids"]:
+                        findings.append(_finding("GRAPH_RULE_FOUNDATION_TRACE_REQUIRED", "nodes." + node_id, "A rule must be traceable to at least one foundation or explicitly remain a GAP node."))
 
     errors = [item for item in findings if item["severity"] == "ERROR"]
     return {

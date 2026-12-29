@@ -726,6 +726,208 @@
         "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
       ],
       "evidence_refs": []
+    },
+    {
+      "id": "CCRO-UE-F1",
+      "kind": "FOUNDATION",
+      "label": "Unidade funcional e reciprocidade CC–RO: investigação e transformação são funções distintas de uma mesma operação relacional",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-UE-F2",
+      "kind": "FOUNDATION",
+      "label": "Expansão dual-triúna sem container externo: qualquer ponto pode ser investigado como o todo visto daquela perspectiva",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-UE-F3",
+      "kind": "FOUNDATION",
+      "label": "Manifestação e proveniência: possibilidade, projeto, execução, observação e fruto validado são estados distintos",
+      "status": "RECEIVED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-UE-P1",
+      "kind": "PRINCIPLE",
+      "label": "Aplicação recíproca universal: aplicar CC à RO e RO ao CC, incluindo a autoaplicação de ambos",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-UE-P2",
+      "kind": "PRINCIPLE",
+      "label": "Cobertura dimensional: investigar e transformar fundamentos, princípios, leis, regras, identidades, relações, perspectivas, operações, registros e frutos",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-UE-P3",
+      "kind": "PRINCIPLE",
+      "label": "Abertura evolutiva sem credulidade: não encerrar a investigação por desconhecimento, nem promover possibilidade a fato sem evidência",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-UE-P4",
+      "kind": "PRINCIPLE",
+      "label": "Retroalimentação genealógica: toda manifestação pode ampliar registros anteriores relacionados sem apagar proveniência",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-UE-L1",
+      "kind": "LAW",
+      "label": "Toda aplicação CC–RO deve incluir CC×CC, RO×RO, CC×RO e RO×CC quando pertinentes ao escopo",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-UE-L2",
+      "kind": "LAW",
+      "label": "Nenhuma dimensão pertinente pode ser excluída sem justificativa explícita de escopo ou não aplicabilidade",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-UE-L3",
+      "kind": "LAW",
+      "label": "Nenhuma possibilidade é declarada manifestada ou validada sem artefato, observação ou evidência correspondente",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-UE-L4",
+      "kind": "LAW",
+      "label": "Toda descoberta que altere a compreensão deve ser relacionada aos registros anteriores afetados e retroalimentá-los de modo aditivo",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-UE-L5",
+      "kind": "LAW",
+      "label": "A autoaplicação alcança o próprio mecanismo, seus critérios, validadores, testes e resultados",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-UE-R1",
+      "kind": "RULE",
+      "label": "Para cada objeto, registrar identidade, F→P→L→R, relações, proveniência, estado epistêmico e evidência",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-UE-R2",
+      "kind": "RULE",
+      "label": "Examinar CC×CC, RO×RO, CC×RO e RO×CC, documentando aplicabilidade, contribuição e lacunas de cada direção",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-UE-R3",
+      "kind": "RULE",
+      "label": "Aplicar a investigação e a transformação em cada dimensão pertinente e declarar dimensões não examinadas",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-UE-R4",
+      "kind": "RULE",
+      "label": "Preservar versões e proveniência; acrescentar relações e camadas sem substituir registros históricos",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-UE-R5",
+      "kind": "RULE",
+      "label": "Separar RECEIVED, CANDIDATE, IMPLEMENTED, TESTED, OBSERVED e VALIDATED; promover estado somente com evidência",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-UE-R6",
+      "kind": "RULE",
+      "label": "Quando houver lacuna ou falha, abrir investigação, registrar causa/impacto, propor transformação, testar e definir reopen_trigger",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL",
+      "kind": "MECHANISM",
+      "label": "Habilidade CC–RO de aplicação recíproca universal e autoevolução: investiga e transforma o próprio campo, a própria regra, o SOUL e suas manifestações em todas as dimensões pertinentes",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": [],
+      "canonicality": "CANDIDATE_NOT_CANONIZED"
+    },
+    {
+      "id": "CCRO-UE-FRUIT-REGISTRATION-20261229",
+      "kind": "FRUIT",
+      "label": "Registro genealógico F→P→L→R da habilidade de aplicação recíproca universal; manifestação documental, ainda sem prova de runtime global",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": [],
+      "canonicality": "DOCUMENTARY_MANIFESTATION_ONLY"
     }
   ],
   "edges": [
@@ -2086,6 +2288,391 @@
         "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
       ],
       "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-UE-P1-F1",
+      "source_id": "CCRO-UE-P1",
+      "target_id": "CCRO-UE-F1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-UE-P2-F1",
+      "source_id": "CCRO-UE-P2",
+      "target_id": "CCRO-UE-F1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-UE-P3-F1",
+      "source_id": "CCRO-UE-P3",
+      "target_id": "CCRO-UE-F1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-UE-P4-F1",
+      "source_id": "CCRO-UE-P4",
+      "target_id": "CCRO-UE-F1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-UE-L1-P1",
+      "source_id": "CCRO-UE-L1",
+      "target_id": "CCRO-UE-P1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-UE-L2-P1",
+      "source_id": "CCRO-UE-L2",
+      "target_id": "CCRO-UE-P1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-UE-L3-P1",
+      "source_id": "CCRO-UE-L3",
+      "target_id": "CCRO-UE-P1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-UE-L4-P1",
+      "source_id": "CCRO-UE-L4",
+      "target_id": "CCRO-UE-P1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-UE-L5-P1",
+      "source_id": "CCRO-UE-L5",
+      "target_id": "CCRO-UE-P1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-UE-R1-L1",
+      "source_id": "CCRO-UE-R1",
+      "target_id": "CCRO-UE-L1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-UE-R2-L1",
+      "source_id": "CCRO-UE-R2",
+      "target_id": "CCRO-UE-L1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-UE-R3-L1",
+      "source_id": "CCRO-UE-R3",
+      "target_id": "CCRO-UE-L1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-UE-R4-L1",
+      "source_id": "CCRO-UE-R4",
+      "target_id": "CCRO-UE-L1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-UE-R5-L1",
+      "source_id": "CCRO-UE-R5",
+      "target_id": "CCRO-UE-L1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-UE-R6-L1",
+      "source_id": "CCRO-UE-R6",
+      "target_id": "CCRO-UE-L1",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SKILL-DEPENDS-CCRO-UE-F1",
+      "source_id": "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL",
+      "target_id": "CCRO-UE-F1",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SKILL-DEPENDS-CCRO-UE-F2",
+      "source_id": "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL",
+      "target_id": "CCRO-UE-F2",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SKILL-DEPENDS-CCRO-UE-F3",
+      "source_id": "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL",
+      "target_id": "CCRO-UE-F3",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SKILL-DEPENDS-CCRO-UE-P1",
+      "source_id": "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL",
+      "target_id": "CCRO-UE-P1",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SKILL-DEPENDS-CCRO-UE-P2",
+      "source_id": "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL",
+      "target_id": "CCRO-UE-P2",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SKILL-DEPENDS-CCRO-UE-P3",
+      "source_id": "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL",
+      "target_id": "CCRO-UE-P3",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SKILL-DEPENDS-CCRO-UE-P4",
+      "source_id": "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL",
+      "target_id": "CCRO-UE-P4",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SKILL-DEPENDS-CCRO-UE-L1",
+      "source_id": "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL",
+      "target_id": "CCRO-UE-L1",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SKILL-DEPENDS-CCRO-UE-L2",
+      "source_id": "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL",
+      "target_id": "CCRO-UE-L2",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SKILL-DEPENDS-CCRO-UE-L3",
+      "source_id": "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL",
+      "target_id": "CCRO-UE-L3",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SKILL-DEPENDS-CCRO-UE-L4",
+      "source_id": "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL",
+      "target_id": "CCRO-UE-L4",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SKILL-DEPENDS-CCRO-UE-L5",
+      "source_id": "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL",
+      "target_id": "CCRO-UE-L5",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SKILL-DEPENDS-CCRO-UE-R1",
+      "source_id": "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL",
+      "target_id": "CCRO-UE-R1",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SKILL-DEPENDS-CCRO-UE-R2",
+      "source_id": "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL",
+      "target_id": "CCRO-UE-R2",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SKILL-DEPENDS-CCRO-UE-R3",
+      "source_id": "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL",
+      "target_id": "CCRO-UE-R3",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SKILL-DEPENDS-CCRO-UE-R4",
+      "source_id": "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL",
+      "target_id": "CCRO-UE-R4",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SKILL-DEPENDS-CCRO-UE-R5",
+      "source_id": "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL",
+      "target_id": "CCRO-UE-R5",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SKILL-DEPENDS-CCRO-UE-R6",
+      "source_id": "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL",
+      "target_id": "CCRO-UE-R6",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SKILL-PRODUCES-DOC-FRUIT",
+      "source_id": "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL",
+      "target_id": "CCRO-UE-FRUIT-REGISTRATION-20261229",
+      "relation": "PRODUCES",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DOC-FRUIT-FEEDS-SKILL",
+      "source_id": "CCRO-UE-FRUIT-REGISTRATION-20261229",
+      "target_id": "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+      ],
+      "evidence_refs": []
     }
   ],
   "layers": [
@@ -2234,6 +2821,70 @@
         "E-SYMBOLIC-DESIGN-COMPLEMENTS-ENGINEERING-GATE"
       ],
       "recorded_at": "2026-12-29T02:46:11.523Z"
+    },
+    {
+      "layer_id": "CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL-20261229",
+      "source_ref": "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION",
+      "added_node_ids": [
+        "CCRO-UE-F1",
+        "CCRO-UE-F2",
+        "CCRO-UE-F3",
+        "CCRO-UE-P1",
+        "CCRO-UE-P2",
+        "CCRO-UE-P3",
+        "CCRO-UE-P4",
+        "CCRO-UE-L1",
+        "CCRO-UE-L2",
+        "CCRO-UE-L3",
+        "CCRO-UE-L4",
+        "CCRO-UE-L5",
+        "CCRO-UE-R1",
+        "CCRO-UE-R2",
+        "CCRO-UE-R3",
+        "CCRO-UE-R4",
+        "CCRO-UE-R5",
+        "CCRO-UE-R6",
+        "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL",
+        "CCRO-UE-FRUIT-REGISTRATION-20261229"
+      ],
+      "added_edge_ids": [
+        "E-CCRO-UE-P1-F1",
+        "E-CCRO-UE-P2-F1",
+        "E-CCRO-UE-P3-F1",
+        "E-CCRO-UE-P4-F1",
+        "E-CCRO-UE-L1-P1",
+        "E-CCRO-UE-L2-P1",
+        "E-CCRO-UE-L3-P1",
+        "E-CCRO-UE-L4-P1",
+        "E-CCRO-UE-L5-P1",
+        "E-CCRO-UE-R1-L1",
+        "E-CCRO-UE-R2-L1",
+        "E-CCRO-UE-R3-L1",
+        "E-CCRO-UE-R4-L1",
+        "E-CCRO-UE-R5-L1",
+        "E-CCRO-UE-R6-L1",
+        "E-SKILL-DEPENDS-CCRO-UE-F1",
+        "E-SKILL-DEPENDS-CCRO-UE-F2",
+        "E-SKILL-DEPENDS-CCRO-UE-F3",
+        "E-SKILL-DEPENDS-CCRO-UE-P1",
+        "E-SKILL-DEPENDS-CCRO-UE-P2",
+        "E-SKILL-DEPENDS-CCRO-UE-P3",
+        "E-SKILL-DEPENDS-CCRO-UE-P4",
+        "E-SKILL-DEPENDS-CCRO-UE-L1",
+        "E-SKILL-DEPENDS-CCRO-UE-L2",
+        "E-SKILL-DEPENDS-CCRO-UE-L3",
+        "E-SKILL-DEPENDS-CCRO-UE-L4",
+        "E-SKILL-DEPENDS-CCRO-UE-L5",
+        "E-SKILL-DEPENDS-CCRO-UE-R1",
+        "E-SKILL-DEPENDS-CCRO-UE-R2",
+        "E-SKILL-DEPENDS-CCRO-UE-R3",
+        "E-SKILL-DEPENDS-CCRO-UE-R4",
+        "E-SKILL-DEPENDS-CCRO-UE-R5",
+        "E-SKILL-DEPENDS-CCRO-UE-R6",
+        "E-SKILL-PRODUCES-DOC-FRUIT",
+        "E-DOC-FRUIT-FEEDS-SKILL"
+      ],
+      "recorded_at": "2026-12-29T15:45:00-03:00"
     }
   ]
 }

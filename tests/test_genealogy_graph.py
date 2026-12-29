@@ -292,5 +292,43 @@ class GenealogyGraphTests(unittest.TestCase):
         self.assertFalse(result["complete"])
         self.assertEqual(result["foundation_ids"], [])
 
+
+    def test_universal_reciprocal_self_evolving_skill_is_registered_additively(self):
+        nodes = {item["id"]: item for item in self.graph["nodes"]}
+        required = [
+            "CCRO-UE-F1", "CCRO-UE-F2", "CCRO-UE-F3",
+            "CCRO-UE-P1", "CCRO-UE-P2", "CCRO-UE-P3", "CCRO-UE-P4",
+            "CCRO-UE-L1", "CCRO-UE-L2", "CCRO-UE-L3", "CCRO-UE-L4", "CCRO-UE-L5",
+            "CCRO-UE-R1", "CCRO-UE-R2", "CCRO-UE-R3", "CCRO-UE-R4", "CCRO-UE-R5", "CCRO-UE-R6",
+            "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL",
+            "CCRO-UE-FRUIT-REGISTRATION-20261229",
+        ]
+        self.assertTrue(set(required).issubset(nodes))
+        self.assertEqual(nodes["CCRO-UNIVERSAL-SELF-EVOLVING-SKILL"]["status"], "CANDIDATE")
+        self.assertEqual(nodes["CCRO-UE-FRUIT-REGISTRATION-20261229"]["canonicality"], "DOCUMENTARY_MANIFESTATION_ONLY")
+
+    def test_universal_skill_preserves_fplr_genealogy_and_reciprocal_application(self):
+        relations = {
+            (edge["source_id"], edge["target_id"], edge["relation"])
+            for edge in self.graph["edges"]
+        }
+        for p in ["CCRO-UE-P1", "CCRO-UE-P2", "CCRO-UE-P3", "CCRO-UE-P4"]:
+            self.assertIn((p, "CCRO-UE-F1", "DERIVES_FROM"), relations)
+        for law in ["CCRO-UE-L1", "CCRO-UE-L2", "CCRO-UE-L3", "CCRO-UE-L4", "CCRO-UE-L5"]:
+            self.assertIn((law, "CCRO-UE-P1", "DERIVES_FROM"), relations)
+        for rule in ["CCRO-UE-R1", "CCRO-UE-R2", "CCRO-UE-R3", "CCRO-UE-R4", "CCRO-UE-R5", "CCRO-UE-R6"]:
+            self.assertIn((rule, "CCRO-UE-L1", "DERIVES_FROM"), relations)
+        skill = "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL"
+        for item in [
+            "CCRO-UE-F1", "CCRO-UE-F2", "CCRO-UE-F3",
+            "CCRO-UE-P1", "CCRO-UE-P2", "CCRO-UE-P3", "CCRO-UE-P4",
+            "CCRO-UE-L1", "CCRO-UE-L2", "CCRO-UE-L3", "CCRO-UE-L4", "CCRO-UE-L5",
+            "CCRO-UE-R1", "CCRO-UE-R2", "CCRO-UE-R3", "CCRO-UE-R4", "CCRO-UE-R5", "CCRO-UE-R6",
+        ]:
+            self.assertIn((skill, item, "DEPENDS_ON"), relations)
+        self.assertIn((skill, "CCRO-UE-FRUIT-REGISTRATION-20261229", "PRODUCES"), relations)
+        self.assertIn(("CCRO-UE-FRUIT-REGISTRATION-20261229", skill, "FEEDS_NEXT_CYCLE"), relations)
+
+
 if __name__ == "__main__":
     unittest.main()

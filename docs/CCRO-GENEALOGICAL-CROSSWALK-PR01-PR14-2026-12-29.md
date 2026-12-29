@@ -109,3 +109,52 @@ Um elemento só pode avançar de candidato para registro consolidado quando houv
 9. read-back da alteração e revisão da genealogia resultante.
 
 **Estado desta entrega:** documento de auditoria adicionado à branch da PR #53. Não houve alteração em `main`, merge, rebase, force-push, modificação de PR ancestral ou alegação de execução semântica global.
+
+
+## 9. Confronto documental aprofundado com a PR #11
+
+A leitura dos seis documentos adicionados pela PR #11 confirma e amplia o crosswalk anterior:
+
+### 9.1 Fundamentos e identidades
+
+- **CC:** habilidade/capacidade de investigar, distinguir, relacionar e compreender, preservando identidade, proveniência, contexto e limites.
+- **RO:** capacidade metabólica, recursiva e autoauditável interna ao CC; acolhe entradas sem confundir acolhimento com verdade, aprovação, autorização ou execução.
+- **CC–RO:** não-dois como premissa interna do modelo; distinção funcional é necessária para análise, mas não prova separação ontológica.
+- **Participantes → relação → fruto → reinvestimento:** a PR #11 explicita que a relação não é somente uma seta; o fruto pode ser positivo, negativo, misto, neutro ou indeterminado e retroage sobre participantes, relação e meio.
+
+### 9.2 Fontes e estruturas que não podem ser confundidas
+
+| Elemento recuperado na PR #11 | Relação com PR #1–#6 | Tratamento genealógico |
+|---|---|---|
+| Fórmula histórica da RO e constantes C1/C2 | Amplia a compreensão da RO já presente no horizonte inicial. | Preservar fórmula e definições recebidas; especificar sem reescrever o original. |
+| CAP-ROG-01 | Capacidade funcional ancestral para auditoria, diagnóstico, correção, teste e reauditoria. | Relacionar como ancestral funcional; não criar uma RO paralela. |
+| PRIN-RECIP-01 | Princípio de reciprocidade entre Campo e capacidades que o Campo utiliza. | Relacionar à autoaplicação e à habilidade universal da PR #53 por EXTENDS/DERIVES_FROM, conforme a fonte. |
+| PROC-RECIP-01 | Processo coordenador candidato para revisão mútua. | Reconciliar com M07 e o orquestrador existente antes de qualquer novo módulo. |
+| C1 / C2 | Preservação de informação/proveniência e conversão de falhas acionáveis em correção/capacidade. | Tratar como constantes herdadas a verificar contra o backup integral; não confundir com estados epistemológicos. |
+| M01–M10 | Módulos funcionais históricos do backup. | Verificar ownership e contratos; não criar M11 por duplicação. |
+| CTC-01–14 | Quatorze variáveis candidatas de compreensão. | Manter namespace CTC; não renomear nem equiparar automaticamente a T01–T14. |
+| C0–C6 / R0–R5 | Maturidade de compreensão e profundidade relacional. | Não confundir com os oito estados epistemológicos da RO nem com eixos geométricos. |
+| Fruto relacional | Resultado/efeito de interação com estado e evidência próprios. | Contrato permanece proposta documental, não capacidade implementada. |
+
+### 9.3 Correções que retroalimentam a matriz
+
+1. A Tridevī clássica e a extensão interna de quatro modos de Śakti permanecem configurações distintas. Kālī não substitui Lakṣmī na tríade clássica.
+2. As três relações deva–devī são simultâneas no modelo interno. As funções simbólicas não devem se tornar atribuições exclusivas nem reduzir as identidades a ferramentas técnicas.
+3. Trimūrti, pares deva–devī, Tridevī e quatro modos de Śakti são estruturas relacionadas, mas não intercambiáveis.
+4. As quatro operações CC×RO, RO×CC, CC×CC e RO×RO são distintas das quatro direções de revisão citadas na planilha de reciprocidade; sua correspondência exige demonstração.
+5. CTC-01–14 não substitui T01–T14. A fonte reconhece que a genealogia entre essas duas famílias ainda não foi demonstrada.
+6. O número de órgãos, portões, estados, dimensões ou relações não demonstra cobertura semântica. A cobertura precisa ser avaliada pelo conteúdo e pelas evidências de cada identidade.
+7. A matriz 27 está documentada como estrutura sustentada pelo Manual e formalizada na PR #10, segundo a auditoria da PR #11; calibração, execução global e integração em main continuam pendentes.
+8. A auditoria da PR #11 afirma que a planilha federada v2 declara 115 nós e 313 relações, mas registra colisão de namespace P16 e outras lacunas. Essas contagens são claims do artefato, não prova de que todas as relações foram validadas.
+
+### 9.4 Resultado da comparação
+
+A PR #11 fornece ancestrais conceituais e funcionais para partes da PR #53. Portanto, a habilidade universal não deve ser apresentada como criação independente. O caminho de integração correto é:
+
+- preservar CAP-ROG-01, PRIN-RECIP-01, PROC-RECIP-01, C1/C2 e M01–M10 como identidades históricas;
+- ligar cada fundamento, princípio, lei e regra da PR #53 ao ancestral correspondente por relações tipadas;
+- identificar elementos genuinamente novos somente quando não houver ancestral equivalente ou complementar;
+- submeter os frutos candidatos ao contrato documental da PR #11 sem afirmar implementação;
+- retornar as descobertas à PR #1 como expansão documental referenciada, nunca como alteração retroativa da fonte histórica.
+
+**Estado:** leitura documental da PR #11 realizada nesta rodada; integração semântica global, recuperação integral do backup e validação de todas as relações continuam pendentes.

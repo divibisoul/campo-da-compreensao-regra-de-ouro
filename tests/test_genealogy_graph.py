@@ -128,5 +128,23 @@ class GenealogyGraphTests(unittest.TestCase):
         )
 
 
-if __name__ == "__main__":
+
+    def test_malformed_node_and_edge_enums_fail_closed_without_exception(self):
+        graph = deepcopy(self.graph)
+        graph["nodes"][0]["kind"] = []
+        graph["nodes"][1]["status"] = {}
+        graph["edges"][0]["relation"] = []
+        graph["edges"][1]["status"] = {}
+        result = validate_genealogy_graph(graph)
+        codes = {item["code"] for item in result["findings"]}
+        self.assertIn("GRAPH_NODE_KIND_INVALID", codes)
+        self.assertIn("GRAPH_NODE_STATUS_INVALID", codes)
+        self.assertIn("GRAPH_EDGE_RELATION_INVALID", codes)
+        self.assertIn("GRAPH_EDGE_STATUS_INVALID", codes)
+
+    def test_trace_foundations_rejects_malformed_node_id(self):
+        result = trace_foundations(self.graph, [])
+        self.assertFalse(result["complete"])
+        self.assertEqual(result["foundation_ids"], [])
+\nif __name__ == "__main__":
     unittest.main()

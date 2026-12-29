@@ -367,5 +367,28 @@ class GenealogyGraphTests(unittest.TestCase):
             {item["code"] for item in result["findings"]},
         )
 
+
+    def test_mar_reciprocity_capability_principle_process_and_modules_are_crosswalked(self):
+        nodes = {item["id"]: item for item in self.graph["nodes"]}
+        self.assertEqual(nodes["SYSTEM-GLOBAL"]["kind"], "ORGANISM")
+        self.assertEqual(nodes["CAP-ROG-01"]["kind"], "CAPABILITY")
+        self.assertEqual(nodes["PRIN-RECIP-01"]["kind"], "PRINCIPLE")
+        self.assertEqual(nodes["PROC-RECIP-01"]["kind"], "PROCESS")
+        self.assertEqual(nodes["PROC-RECIP-01"]["source_detail_state"], "PROPOSED_NOT_IMPLEMENTED")
+        self.assertTrue(all(f"M{i:02d}" in nodes for i in range(1, 11)))
+        self.assertTrue(all(f"DG-{i:02d}" in nodes for i in range(1, 8)))
+        self.assertEqual(sum(item["id"] == "M07" for item in self.graph["nodes"]), 1)
+        self.assertNotIn("M11", nodes)
+        edges = {
+            (item["source_id"], item["target_id"], item["relation"])
+            for item in self.graph["edges"]
+        }
+        self.assertIn(("M07", "CAP-ROG-01", "AUDITS_CAPABILITY"), edges)
+        self.assertIn(("PROC-RECIP-01", "M07", "POTENTIAL_CROSSWALK_TO"), edges)
+        self.assertIn(("PROC-RECIP-01", "M09", "POTENTIAL_CROSSWALK_TO"), edges)
+        self.assertIn(("PRIN-RECIP-01", "CCRO-UE-P1", "POTENTIAL_CROSSWALK_TO"), edges)
+        self.assertIn(("CAP-ROG-01", "CCRO-OP-TRIUNE", "POTENTIAL_CROSSWALK_TO"), edges)
+        self.assertTrue(validate_genealogy_graph(self.graph)["valid"])
+
 if __name__ == "__main__":
     unittest.main()

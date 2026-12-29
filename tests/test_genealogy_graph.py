@@ -408,5 +408,25 @@ class GenealogyGraphTests(unittest.TestCase):
         self.assertEqual(nodes["GAP-RO-GATE-1-2-UNIVERSES"]["kind"], "GAP")
         self.assertTrue(validate_genealogy_graph(self.graph)["valid"])
 
+
+    def test_blocked_received_rule_requires_explicit_gap_and_does_not_fake_foundation(self):
+        result = validate_genealogy_graph(self.graph)
+        self.assertTrue(result["valid"], result["findings"])
+        self.assertIn(
+            "GRAPH_RULE_TRACE_BLOCKED_SOURCE",
+            {item["code"] for item in result["findings"]},
+        )
+        broken = deepcopy(self.graph)
+        broken["edges"] = [
+            edge for edge in broken["edges"]
+            if edge["id"] != "E-RRO5-GAP"
+        ]
+        result_without_gap = validate_genealogy_graph(broken)
+        self.assertFalse(result_without_gap["valid"])
+        self.assertIn(
+            "GRAPH_RULE_LAW_TRACE_REQUIRED",
+            {item["code"] for item in result_without_gap["findings"]},
+        )
+
 if __name__ == "__main__":
     unittest.main()

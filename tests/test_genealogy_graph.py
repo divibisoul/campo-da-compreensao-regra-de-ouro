@@ -570,7 +570,7 @@ class GenealogyGraphTests(unittest.TestCase):
             self.assertEqual(edge["status"], "PROPOSED")
             for field in ("rationale", "non_equivalence", "assumptions", "scope_limit"):
                 self.assertTrue(edge[field])
-        self.assertEqual(nodes["DISCIPLINE-SRC-02"]["crosswalk_state"], "CANDIDATE_CROSSWALK_REVIEW_PENDING")
+        self.assertEqual(nodes["DISCIPLINE-SRC-02"]["crosswalk_state"], "PARTIAL_CROSSWALK_VALIDATION")
         self.assertTrue(validate_genealogy_graph(self.graph)["valid"])
 
 

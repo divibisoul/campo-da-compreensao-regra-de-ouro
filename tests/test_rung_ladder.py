@@ -407,6 +407,12 @@ class RungLadderTests(unittest.TestCase):
             descended["retroactive_cycles"][0]["target_rung_ids"],
             ["JACOB-0001", "JACOB-0002"],
         )
+        cycle = descended["retroactive_cycles"][0]
+        self.assertEqual(cycle["status"], "ASSESSED_ALL_EXISTING_RUNGS")
+        self.assertEqual(cycle["applied_rung_ids"], ["JACOB-0001"])
+        self.assertEqual(cycle["not_applicable_rung_ids"], ["JACOB-0002"])
+        self.assertEqual(cycle["applied_count"], 1)
+        self.assertEqual(cycle["not_applicable_count"], 1)
         for rung in descended["rungs"]:
             self.assertEqual(rung["layers"][:len(original_layers[rung["rung_id"]])], original_layers[rung["rung_id"]])
             self.assertEqual(rung["layers"][-1]["direction"], "DESCENDING")

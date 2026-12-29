@@ -109,7 +109,8 @@ Foi acrescentada a função `retroactively_apply_rule`:
 - permite `APPLIED` ou `NOT_APPLICABLE_WITH_REASON`;
 - rejeita omissão ou degrau extra;
 - acrescenta camada descendente e aplicação da regra sem substituir camadas anteriores;
-- registra ciclo com início, meio, fim, alvo e estado;
+- registra ciclo com início, meio, fim, alvos, estado e contagens separadas de aplicações efetivas e não aplicabilidades justificadas;
+- usa `ASSESSED_ALL_EXISTING_RUNGS` quando todos os degraus foram avaliados, sem declarar aplicação efetiva onde houve `NOT_APPLICABLE_WITH_REASON`;
 - preserva a fronteira evolutiva atual.
 
 Testes acrescentados em `tests/test_rung_ladder.py` cobrem aplicação a todos os degraus anteriores, preservação das camadas, fronteira evolutiva, avaliação explícita de não aplicabilidade e rejeição atômica de escopo incompleto.

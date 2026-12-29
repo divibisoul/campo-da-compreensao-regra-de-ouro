@@ -557,5 +557,21 @@ class GenealogyGraphTests(unittest.TestCase):
         self.assertEqual(nodes[metadata["crosswalk_gap_node_id"]]["status"], "BLOCKED_SOURCE")
         self.assertTrue(validate_genealogy_graph(self.graph)["valid"])
 
+
+    def test_candidate_source_to_fplr_crosswalks_are_typed_and_unvalidated(self):
+        metadata = self.graph["discipline_primary_sources"]
+        nodes = {item["id"]: item for item in self.graph["nodes"]}
+        edges = [e for e in self.graph["edges"] if e.get("crosswalk_state") == "CANDIDATE_UNVALIDATED"]
+        self.assertEqual(len(edges), 49)
+        self.assertEqual(metadata["candidate_crosswalk_count"], 49)
+        self.assertEqual(metadata["semantic_crosswalks_validated"], 0)
+        for edge in edges:
+            self.assertEqual(edge["relation"], "POTENTIAL_CROSSWALK_TO")
+            self.assertEqual(edge["status"], "PROPOSED")
+            for field in ("rationale", "non_equivalence", "assumptions", "scope_limit"):
+                self.assertTrue(edge[field])
+        self.assertEqual(nodes["DISCIPLINE-SRC-02"]["crosswalk_state"], "CANDIDATE_CROSSWALK_REVIEW_PENDING")
+        self.assertTrue(validate_genealogy_graph(self.graph)["valid"])
+
 if __name__ == "__main__":
     unittest.main()

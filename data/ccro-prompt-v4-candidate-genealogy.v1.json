@@ -7834,9 +7834,9 @@
     {
       "id": "GAP-DISCIPLINE-PRIMARY-SOURCES-CROSSWALK",
       "kind": "GAP",
-      "label": "Fontes recuperadas, mas crosswalk primário por registro DF-F/P/L/R ainda não reconciliado.",
+      "label": "Crosswalk interdisciplinar parcialmente revisado; suporte W3C validado em escopo limitado, demais relações pendentes.",
       "status": "BLOCKED_SOURCE",
-      "missing_reason": "Foram propostos 49 crosswalks de mecanismo, todos PROPOSED/CANDIDATE_UNVALIDATED. Nenhum foi validado semanticamente e nenhum DF-F/P/L/R individual tem fonte primária aprovada. A validação exige leitura integral, hipóteses, domínio, limites, contraexemplos e revisão semântica.",
+      "missing_reason": "Foram validados dois vínculos de suporte parcial (PROV-DM/PROV-O → DF-P04), permanecem 47 crosswalks candidatos e apenas um registro DF-F/P/L/R possui suporte de fonte validado. A maior parte dos 51 candidatos continua sem fonte primária individual e sem revisão semântica. Não promover por analogia.",
       "provenance_refs": [
         "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
       ],
@@ -7851,8 +7851,9 @@
       "source_record": {
         "source_count": 28,
         "primary_source_per_df_fplr_record_mapped": 0,
-        "semantic_crosswalks_validated": 0,
-        "candidate_crosswalk_count": 49
+        "semantic_crosswalks_validated": 2,
+        "candidate_crosswalk_count": 47,
+        "validated_source_to_record_links": 2
       },
       "provenance_refs": [
         "data/ccro-discipline-primary-sources.v1.json",
@@ -7903,7 +7904,8 @@
         "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
       ],
       "evidence_refs": [],
-      "candidate_crosswalk_ids": []
+      "candidate_crosswalk_ids": [],
+      "validated_crosswalk_ids": []
     },
     {
       "id": "DISCIPLINE-SRC-02",
@@ -7911,7 +7913,7 @@
       "label": "DISCIPLINE-SRC-02 — PROV-DM: The PROV Data Model",
       "status": "RECEIVED",
       "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
-      "crosswalk_state": "CANDIDATE_CROSSWALK_REVIEW_PENDING",
+      "crosswalk_state": "PARTIAL_CROSSWALK_VALIDATION",
       "source_record": {
         "id": "DISCIPLINE-SRC-02",
         "title": "PROV-DM: The PROV Data Model",
@@ -7939,10 +7941,12 @@
           "Valid instances require the companion PROV constraints.",
           "Not a metaphysical theory of causality."
         ],
-        "crosswalk_state": "CANDIDATE_CROSSWALK_REVIEW_PENDING",
+        "crosswalk_state": "PARTIAL_CROSSWALK_VALIDATION",
         "candidate_crosswalk_ids": [
-          "XW-SRC02-DF-P04",
           "XW-SRC02-DF-R03"
+        ],
+        "validated_crosswalk_ids": [
+          "XW-SRC02-DF-P04"
         ]
       },
       "provenance_refs": [
@@ -7951,8 +7955,10 @@
       ],
       "evidence_refs": [],
       "candidate_crosswalk_ids": [
-        "XW-SRC02-DF-P04",
         "XW-SRC02-DF-R03"
+      ],
+      "validated_crosswalk_ids": [
+        "XW-SRC02-DF-P04"
       ]
     },
     {
@@ -7961,7 +7967,7 @@
       "label": "DISCIPLINE-SRC-03 — PROV-O: The PROV Ontology",
       "status": "RECEIVED",
       "source_detail_state": "PRIMARY_SOURCE_RETRIEVED_NOT_SEMANTICALLY_REVIEWED",
-      "crosswalk_state": "CANDIDATE_CROSSWALK_REVIEW_PENDING",
+      "crosswalk_state": "PARTIAL_CROSSWALK_VALIDATION",
       "source_record": {
         "id": "DISCIPLINE-SRC-03",
         "title": "PROV-O: The PROV Ontology",
@@ -7987,10 +7993,12 @@
           "Ontology conformance does not demonstrate runtime persistence or correct source attribution.",
           "The model must be instantiated and validated by the implementing system."
         ],
-        "crosswalk_state": "CANDIDATE_CROSSWALK_REVIEW_PENDING",
+        "crosswalk_state": "PARTIAL_CROSSWALK_VALIDATION",
         "candidate_crosswalk_ids": [
-          "XW-SRC03-DF-P04",
           "XW-SRC03-DF-R03"
+        ],
+        "validated_crosswalk_ids": [
+          "XW-SRC03-DF-P04"
         ]
       },
       "provenance_refs": [
@@ -7999,8 +8007,10 @@
       ],
       "evidence_refs": [],
       "candidate_crosswalk_ids": [
-        "XW-SRC03-DF-P04",
         "XW-SRC03-DF-R03"
+      ],
+      "validated_crosswalk_ids": [
+        "XW-SRC03-DF-P04"
       ]
     },
     {
@@ -8051,7 +8061,8 @@
         "XW-SRC04-DF-L04",
         "XW-SRC04-DF-P06",
         "XW-SRC04-DF-R06"
-      ]
+      ],
+      "validated_crosswalk_ids": []
     },
     {
       "id": "DISCIPLINE-SRC-05",
@@ -8099,7 +8110,8 @@
       "candidate_crosswalk_ids": [
         "XW-SRC05-DF-L02",
         "XW-SRC05-DF-P12"
-      ]
+      ],
+      "validated_crosswalk_ids": []
     },
     {
       "id": "DISCIPLINE-SRC-06",
@@ -8146,7 +8158,8 @@
       "candidate_crosswalk_ids": [
         "XW-SRC06-DF-L03",
         "XW-SRC06-DF-P12"
-      ]
+      ],
+      "validated_crosswalk_ids": []
     },
     {
       "id": "DISCIPLINE-SRC-07",
@@ -8195,7 +8208,8 @@
         "XW-SRC07-DF-L04",
         "XW-SRC07-DF-P06",
         "XW-SRC07-DF-R06"
-      ]
+      ],
+      "validated_crosswalk_ids": []
     },
     {
       "id": "DISCIPLINE-SRC-08",
@@ -8235,7 +8249,8 @@
         "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
       ],
       "evidence_refs": [],
-      "candidate_crosswalk_ids": []
+      "candidate_crosswalk_ids": [],
+      "validated_crosswalk_ids": []
     },
     {
       "id": "DISCIPLINE-SRC-09",
@@ -8275,7 +8290,8 @@
         "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
       ],
       "evidence_refs": [],
-      "candidate_crosswalk_ids": []
+      "candidate_crosswalk_ids": [],
+      "validated_crosswalk_ids": []
     },
     {
       "id": "DISCIPLINE-SRC-10",
@@ -8327,7 +8343,8 @@
         "XW-SRC10-DF-P15",
         "XW-SRC10-DF-R09",
         "XW-SRC10-DF-R13"
-      ]
+      ],
+      "validated_crosswalk_ids": []
     },
     {
       "id": "DISCIPLINE-SRC-11",
@@ -8375,7 +8392,8 @@
       "candidate_crosswalk_ids": [
         "XW-SRC11-DF-P15",
         "XW-SRC11-DF-R13"
-      ]
+      ],
+      "validated_crosswalk_ids": []
     },
     {
       "id": "DISCIPLINE-SRC-12",
@@ -8427,7 +8445,8 @@
         "XW-SRC12-DF-P11",
         "XW-SRC12-DF-R06",
         "XW-SRC12-DF-R07"
-      ]
+      ],
+      "validated_crosswalk_ids": []
     },
     {
       "id": "DISCIPLINE-SRC-13",
@@ -8477,7 +8496,8 @@
         "XW-SRC13-DF-F05",
         "XW-SRC13-DF-P05",
         "XW-SRC13-DF-R13"
-      ]
+      ],
+      "validated_crosswalk_ids": []
     },
     {
       "id": "DISCIPLINE-SRC-14",
@@ -8526,7 +8546,8 @@
       "evidence_refs": [],
       "candidate_crosswalk_ids": [
         "XW-SRC14-DF-F04"
-      ]
+      ],
+      "validated_crosswalk_ids": []
     },
     {
       "id": "DISCIPLINE-SRC-15",
@@ -8577,7 +8598,8 @@
         "XW-SRC15-DF-F03",
         "XW-SRC15-DF-P02",
         "XW-SRC15-DF-P06"
-      ]
+      ],
+      "validated_crosswalk_ids": []
     },
     {
       "id": "DISCIPLINE-SRC-16",
@@ -8626,7 +8648,8 @@
       "evidence_refs": [],
       "candidate_crosswalk_ids": [
         "XW-SRC16-DF-P06"
-      ]
+      ],
+      "validated_crosswalk_ids": []
     },
     {
       "id": "DISCIPLINE-SRC-17",
@@ -8667,7 +8690,8 @@
         "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
       ],
       "evidence_refs": [],
-      "candidate_crosswalk_ids": []
+      "candidate_crosswalk_ids": [],
+      "validated_crosswalk_ids": []
     },
     {
       "id": "DISCIPLINE-SRC-18",
@@ -8711,7 +8735,8 @@
         "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
       ],
       "evidence_refs": [],
-      "candidate_crosswalk_ids": []
+      "candidate_crosswalk_ids": [],
+      "validated_crosswalk_ids": []
     },
     {
       "id": "DISCIPLINE-SRC-19",
@@ -8761,7 +8786,8 @@
         "XW-SRC19-DF-L14",
         "XW-SRC19-DF-P09",
         "XW-SRC19-DF-R03"
-      ]
+      ],
+      "validated_crosswalk_ids": []
     },
     {
       "id": "DISCIPLINE-SRC-20",
@@ -8809,7 +8835,8 @@
       "candidate_crosswalk_ids": [
         "XW-SRC20-DF-F06",
         "XW-SRC20-DF-P12"
-      ]
+      ],
+      "validated_crosswalk_ids": []
     },
     {
       "id": "DISCIPLINE-SRC-21",
@@ -8853,7 +8880,8 @@
         "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
       ],
       "evidence_refs": [],
-      "candidate_crosswalk_ids": []
+      "candidate_crosswalk_ids": [],
+      "validated_crosswalk_ids": []
     },
     {
       "id": "DISCIPLINE-SRC-22",
@@ -8906,7 +8934,8 @@
         "XW-SRC22-DF-P12",
         "XW-SRC22-DF-P14",
         "XW-SRC22-DF-R10"
-      ]
+      ],
+      "validated_crosswalk_ids": []
     },
     {
       "id": "DISCIPLINE-SRC-23",
@@ -8956,7 +8985,8 @@
         "XW-SRC23-DF-P11",
         "XW-SRC23-DF-P15",
         "XW-SRC23-DF-R09"
-      ]
+      ],
+      "validated_crosswalk_ids": []
     },
     {
       "id": "DISCIPLINE-SRC-24",
@@ -9004,7 +9034,8 @@
       "candidate_crosswalk_ids": [
         "XW-SRC24-DF-F04",
         "XW-SRC24-DF-P01"
-      ]
+      ],
+      "validated_crosswalk_ids": []
     },
     {
       "id": "DISCIPLINE-SRC-25",
@@ -9045,7 +9076,8 @@
         "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
       ],
       "evidence_refs": [],
-      "candidate_crosswalk_ids": []
+      "candidate_crosswalk_ids": [],
+      "validated_crosswalk_ids": []
     },
     {
       "id": "DISCIPLINE-SRC-26",
@@ -9096,7 +9128,8 @@
       "candidate_crosswalk_ids": [
         "XW-SRC26-DF-F06",
         "XW-SRC26-DF-P12"
-      ]
+      ],
+      "validated_crosswalk_ids": []
     },
     {
       "id": "DISCIPLINE-SRC-27",
@@ -9137,7 +9170,8 @@
         "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
       ],
       "evidence_refs": [],
-      "candidate_crosswalk_ids": []
+      "candidate_crosswalk_ids": [],
+      "validated_crosswalk_ids": []
     },
     {
       "id": "DISCIPLINE-SRC-28",
@@ -9189,7 +9223,8 @@
       "candidate_crosswalk_ids": [
         "XW-SRC28-DF-F02",
         "XW-SRC28-DF-P03"
-      ]
+      ],
+      "validated_crosswalk_ids": []
     }
   ],
   "edges": [
@@ -16186,9 +16221,9 @@
       "id": "XW-SRC02-DF-P04",
       "source_id": "DISCIPLINE-SRC-02",
       "target_id": "DF-P04",
-      "relation": "POTENTIAL_CROSSWALK_TO",
-      "status": "PROPOSED",
-      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "relation": "SUPPORTS",
+      "status": "VALIDATED",
+      "crosswalk_state": "VALIDATED_PARTIAL_SUPPORT",
       "rationale": "O PROV-DM define entidades, atividades, agentes e derivações para expressar proveniência; isso oferece um mecanismo concreto para linhagem de registros.",
       "non_equivalence": "Modelo de proveniência não prova a verdade do conteúdo nem é identidade ontológica com a RO.",
       "assumptions": "Requer instâncias PROV válidas e identificação das fontes reais.",
@@ -16197,7 +16232,16 @@
         "data/ccro-discipline-primary-sources.v1.json",
         "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
       ],
-      "evidence_refs": []
+      "evidence_refs": [
+        "https://www.w3.org/TR/prov-dm/"
+      ],
+      "validation": {
+        "reviewed_on": "2026-12-29",
+        "review_method": "Leitura da Recomendação W3C PROV-DM, abstract e seções de componentes 1–6, entidades/atividades/agentes, derivação e relações de proveniência.",
+        "decision": "VALIDATED_PARTIAL_SUPPORT",
+        "scope": "PROV-DM fornece modelo conceitual para representar proveniência e linhagem por entidades, atividades, agentes e derivações; suporta a parte de preservação de origem/linhagem do DF-P04.",
+        "limitations": "PROV-DM não prova a verdade do conteúdo, não define sozinho todos os campos exigidos pelo SOUL e depende das constraints complementares para validação de instâncias. DF-P04 permanece candidato."
+      }
     },
     {
       "id": "XW-SRC02-DF-R03",
@@ -16220,9 +16264,9 @@
       "id": "XW-SRC03-DF-P04",
       "source_id": "DISCIPLINE-SRC-03",
       "target_id": "DF-P04",
-      "relation": "POTENTIAL_CROSSWALK_TO",
-      "status": "PROPOSED",
-      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "relation": "SUPPORTS",
+      "status": "VALIDATED",
+      "crosswalk_state": "VALIDATED_PARTIAL_SUPPORT",
       "rationale": "PROV-O formaliza classes e propriedades interoperáveis para representar proveniência e extensão por domínio.",
       "non_equivalence": "Uma ontologia de proveniência não valida afirmações nem substitui o modelo genealógico CC–RO.",
       "assumptions": "Requer instâncias e validação semântica no domínio de aplicação.",
@@ -16231,7 +16275,16 @@
         "data/ccro-discipline-primary-sources.v1.json",
         "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
       ],
-      "evidence_refs": []
+      "evidence_refs": [
+        "https://www.w3.org/TR/prov-o/"
+      ],
+      "validation": {
+        "reviewed_on": "2026-12-29",
+        "review_method": "Leitura da Recomendação W3C PROV-O, abstract e seções introdutórias sobre mapeamento PROV-DM para classes, propriedades e restrições OWL2.",
+        "decision": "VALIDATED_PARTIAL_SUPPORT",
+        "scope": "PROV-O expressa PROV-DM em classes e propriedades OWL2 para representar e intercambiar proveniência; suporta a parte de representação interoperável da linhagem do DF-P04.",
+        "limitations": "Ontologia não comprova atribuição correta, persistência em runtime ou verdade das afirmações. DF-P04 permanece candidato e exige campos SOUL adicionais."
+      }
     },
     {
       "id": "XW-SRC03-DF-R03",
@@ -18013,6 +18066,23 @@
         "XW-SRC28-DF-P03"
       ],
       "recorded_at": "2026-12-29T23:59:58Z"
+    },
+    {
+      "layer_id": "W3C-PROV-SEMANTIC-CROSSWALK-REVIEW-01",
+      "source_ref": "data/ccro-discipline-primary-sources.v1.json",
+      "updated_node_ids": [
+        "DISCIPLINE-SRC-02",
+        "DISCIPLINE-SRC-03",
+        "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001",
+        "GAP-DISCIPLINE-PRIMARY-SOURCES-CROSSWALK",
+        "DF-P04"
+      ],
+      "updated_edge_ids": [
+        "XW-SRC02-DF-P04",
+        "XW-SRC03-DF-P04"
+      ],
+      "recorded_at": "2026-12-29T23:59:59Z",
+      "semantic_review": "Two partial support links validated against W3C PROV-DM and PROV-O Recommendations; DF-P04 remains CANDIDATE."
     }
   ],
   "operation_topology": {
@@ -18337,7 +18407,7 @@
       }
     ],
     "primary_source_gap_node_id": "GAP-DISCIPLINE-PRIMARY-SOURCES-CROSSWALK",
-    "primary_source_per_record_recovered": 0,
+    "primary_source_per_record_recovered": 1,
     "crosswalk_state": "CANDIDATE_ONLY"
   },
   "discipline_primary_sources": {
@@ -18373,8 +18443,9 @@
       "DISCIPLINE-SRC-28"
     ],
     "crosswalk_gap_node_id": "GAP-DISCIPLINE-PRIMARY-SOURCES-CROSSWALK",
-    "primary_source_per_df_fplr_record_mapped": 0,
-    "semantic_crosswalks_validated": 0,
-    "candidate_crosswalk_count": 49
+    "primary_source_per_df_fplr_record_mapped": 1,
+    "semantic_crosswalks_validated": 2,
+    "candidate_crosswalk_count": 47,
+    "validated_source_to_record_links": 2
   }
 }

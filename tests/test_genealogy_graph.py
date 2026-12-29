@@ -539,5 +539,19 @@ class GenealogyGraphTests(unittest.TestCase):
         self.assertEqual(nodes["GAP-DISCIPLINE-PRIMARY-SOURCES-CROSSWALK"]["status"], "BLOCKED_SOURCE")
         self.assertTrue(validate_genealogy_graph(self.graph)["valid"])
 
+
+    def test_primary_discipline_sources_are_retrieved_but_not_crosswalked_prematurely(self):
+        metadata = self.graph["discipline_primary_sources"]
+        nodes = {item["id"]: item for item in self.graph["nodes"]}
+        self.assertEqual(len(metadata["source_node_ids"]), 13)
+        for source_id in metadata["source_node_ids"]:
+            self.assertEqual(nodes[source_id]["kind"], "DISCIPLINE_SOURCE")
+            self.assertEqual(nodes[source_id]["status"], "RECEIVED")
+            self.assertEqual(nodes[source_id]["crosswalk_state"], "UNMAPPED_SOURCE_REVIEW_PENDING")
+            self.assertTrue(nodes[source_id]["source_record"]["epistemic_type"])
+        self.assertEqual(metadata["primary_source_per_df_fplr_record_mapped"], 0)
+        self.assertEqual(nodes[metadata["crosswalk_gap_node_id"]]["status"], "BLOCKED_SOURCE")
+        self.assertTrue(validate_genealogy_graph(self.graph)["valid"])
+
 if __name__ == "__main__":
     unittest.main()

@@ -49,7 +49,7 @@
     },
     {
       "path": "tests/test_relational_core.py",
-      "git_blob_sha1": "3c89629a652c485b3a8f90030c73700dfc056451",
+      "git_blob_sha1": "b087cf8964c427f9ebb5741bff3edc2429372556",
       "role": "Dual-triune and faith relation validator tests."
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "path": "tests/test_horizon_semantic_cycles.py",
-      "git_blob_sha1": "bfe7f4a8630f5026de8129ab8569eba80ab39ffb",
+      "git_blob_sha1": "a701ddd1c008fedf3e77143a5aed937baa5bc723",
       "role": "Recursive self-application and semantic cycle tests."
     },
     {

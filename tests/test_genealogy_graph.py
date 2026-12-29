@@ -357,5 +357,15 @@ class GenealogyGraphTests(unittest.TestCase):
             {item["code"] for item in result["findings"]},
         )
 
+
+    def test_operation_topology_malformed_metadata_fails_closed_without_exception(self):
+        graph = deepcopy(self.graph)
+        graph["operation_topology"]["execution_node_id"] = []
+        result = validate_genealogy_graph(graph)
+        self.assertIn(
+            "OPERATION_TOPOLOGY_FIELD_REQUIRED",
+            {item["code"] for item in result["findings"]},
+        )
+
 if __name__ == "__main__":
     unittest.main()

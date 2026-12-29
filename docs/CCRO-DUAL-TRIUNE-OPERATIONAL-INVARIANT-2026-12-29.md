@@ -285,3 +285,20 @@ O próprio inventário declara que:
 - promoção exige Auditoria de Conflitos, formulação original, reconciliação com a Tocha, proveniência e revisão das sobreposições.
 
 O snapshot de origem registra 127 regras indexadas, 168 registros na Tocha v20, 6 formulações canônicas ausentes, 4 IDs referenciados não registrados e zero regras com ciclo executado naquele inventário. Esses números são um snapshot datado da fonte, não uma medição atual do HEAD. As famílias e seus crosswalks devem ser reconciliados com a Tocha, 19 órgãos e owners reais antes de integração adicional.
+
+
+## 17. Famílias de regras, falhas, ciclo de vida e relações recursivas
+
+O inventário de regras foi integrado sem converter famílias em regras RG:
+
+- 18 nós `RULE_FAMILY` com `candidate_rg_ids` e `candidate_organ_ids` preservados;
+- 5 nós `FAILURE_MODE` para falhas do processo;
+- 10 nós `LIFECYCLE_STAGE`, mantendo a ordem de origem como metadado, sem criar arestas `PRECEDES` nem sequência canônica da RO;
+- 4 nós `RECURSIVE_RELATION`: CC×RO, RO×CC, CC×CC e RO×RO;
+- GAP específico para o crosswalk das famílias com RG/Tocha, que exige Auditoria de Conflitos e recuperação das formulações originais.
+
+Os cinco modos de falha do processo (linearização, compartimentalização, confusão descoberta/interpretação, confusão especificação/aplicação e falha de continuidade) permanecem distintos dos cinco riscos da Esfera Autoimune (autoagressão, rigidez, instabilidade, circularidade e saturação). A relação com P_ro-6 é apenas crosswalk candidato.
+
+O inventário reporta 127 regras indexadas, 168 registros Tocha, 6 formulações canônicas ausentes, 4 IDs referenciados não registrados e zero ciclos executados naquele snapshot. Nenhum novo ID RG foi criado.
+
+O grafo CC–RO está agora em **247 nós e 486 relações**. CI #70 aprovou 350 testes, as suítes focadas, construção do wheel e verificação de empacotamento/proveniência. Os estados dos novos registros continuam CANDIDATE/RECEIVED; CI estrutural não promove associações candidatas a verdade canônica.

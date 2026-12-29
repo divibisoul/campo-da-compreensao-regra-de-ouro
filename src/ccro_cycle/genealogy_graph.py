@@ -321,7 +321,25 @@ def validate_genealogy_graph(graph: Any) -> dict[str, Any]:
             )
             trace = trace_foundations(graph, node_id)
             if not has_law or not trace["foundation_ids"]:
-                if node.get("status") == "CANDIDATE" and node.get("source_detail_state") == "SUMMARY_ONLY":
+                has_explicit_blocking_gap = (
+                    node.get("status") == "BLOCKED_SOURCE"
+                    and any(
+                        edge.get("source_id") == node_id
+                        and edge.get("relation") == "DEPENDS_ON"
+                        and _text(edge.get("target_id"))
+                        and edge.get("target_id") in node_by_id
+                        and node_by_id[edge.get("target_id")].get("kind") == "GAP"
+                        and node_by_id[edge.get("target_id")].get("status") == "BLOCKED_SOURCE"
+                        for edge in edges if isinstance(edge, Mapping)
+                    )
+                )
+                if has_explicit_blocking_gap:
+                    findings.append(_finding(
+                        "GRAPH_RULE_TRACE_BLOCKED_SOURCE", "nodes." + node_id,
+                        "This received rule is explicitly blocked by a linked source GAP; preserve its source classification without inventing a law/foundation path.",
+                        "WARNING",
+                    ))
+                elif node.get("status") == "CANDIDATE" and node.get("source_detail_state") == "SUMMARY_ONLY":
                     findings.append(_finding(
                         "GRAPH_RULE_TRACE_BLOCKED_SOURCE", "nodes." + node_id,
                         "A summary-only historical rule has no verified law/foundation path; preserve it as a candidate until its source is recovered.",

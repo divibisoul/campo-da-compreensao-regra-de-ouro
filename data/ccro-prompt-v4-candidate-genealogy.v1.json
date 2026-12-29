@@ -928,6 +928,61 @@
       ],
       "evidence_refs": [],
       "canonicality": "DOCUMENTARY_MANIFESTATION_ONLY"
+    },
+    {
+      "id": "CCRO-OP-AUDIT",
+      "kind": "MECHANISM",
+      "label": "Audit function internal to CC–RO: investigate, discriminate, examine and verify the field, restructuring and their effects.",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_AUDIT_RESTRUCTURE_DUAL_EXECUTION_TRIUNE",
+        "backup_prompt_regra_de_ouro_nou_rgo(3).md#L1292-L1427"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-OP-RESTRUCTURE",
+      "kind": "MECHANISM",
+      "label": "Restructuring function internal to CC–RO: assimilate, preserve, correct, reorganize, integrate and expand without erasing provenance.",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_AUDIT_RESTRUCTURE_DUAL_EXECUTION_TRIUNE",
+        "backup_prompt_regra_de_ouro_nou_rgo(3).md#L1292-L1427"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-OP-DUAL",
+      "kind": "MECHANISM",
+      "label": "Dual operation internal to CC–RO: audit ↔ restructuring; functionally distinct, reciprocal and inseparable, not an external observer or a rigid sequence.",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_AUDIT_RESTRUCTURE_DUAL_EXECUTION_TRIUNE",
+        "backup_prompt_regra_de_ouro_nou_rgo(3).md#L1292-L1427"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-OP-EXECUTION",
+      "kind": "MECHANISM",
+      "label": "Execution function: manifest authorized transformations through mechanisms, code, operations, tests, observations and evidence; feed results back to the dual operation.",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_AUDIT_RESTRUCTURE_DUAL_EXECUTION_TRIUNE",
+        "backup_prompt_regra_de_ouro_nou_rgo(3).md#L1292-L1427"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CCRO-OP-TRIUNE",
+      "kind": "MECHANISM",
+      "label": "Triune operation: the internal dual audit ↔ restructuring plus execution as the third functional dimension; no third ontological pole.",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_AUDIT_RESTRUCTURE_DUAL_EXECUTION_TRIUNE",
+        "backup_prompt_regra_de_ouro_nou_rgo(3).md#L1292-L1427"
+      ],
+      "evidence_refs": []
     }
   ],
   "edges": [
@@ -2673,6 +2728,114 @@
         "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
       ],
       "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-OP-AUDIT-RESTRUCTURE",
+      "source_id": "CCRO-OP-AUDIT",
+      "target_id": "CCRO-OP-RESTRUCTURE",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_AUDIT_RESTRUCTURE_DUAL_EXECUTION_TRIUNE",
+        "backup_prompt_regra_de_ouro_nou_rgo(3).md#L1292-L1427"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-OP-RESTRUCTURE-AUDIT",
+      "source_id": "CCRO-OP-RESTRUCTURE",
+      "target_id": "CCRO-OP-AUDIT",
+      "relation": "COMPLEMENTS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_AUDIT_RESTRUCTURE_DUAL_EXECUTION_TRIUNE",
+        "backup_prompt_regra_de_ouro_nou_rgo(3).md#L1292-L1427"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-OP-DUAL-AUDIT",
+      "source_id": "CCRO-OP-DUAL",
+      "target_id": "CCRO-OP-AUDIT",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_AUDIT_RESTRUCTURE_DUAL_EXECUTION_TRIUNE",
+        "backup_prompt_regra_de_ouro_nou_rgo(3).md#L1292-L1427"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-OP-DUAL-RESTRUCTURE",
+      "source_id": "CCRO-OP-DUAL",
+      "target_id": "CCRO-OP-RESTRUCTURE",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_AUDIT_RESTRUCTURE_DUAL_EXECUTION_TRIUNE",
+        "backup_prompt_regra_de_ouro_nou_rgo(3).md#L1292-L1427"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-OP-DUAL-CC",
+      "source_id": "CCRO-OP-DUAL",
+      "target_id": "CCRO-FIELD-COMPREHENSION",
+      "relation": "APPLIES_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_AUDIT_RESTRUCTURE_DUAL_EXECUTION_TRIUNE",
+        "backup_prompt_regra_de_ouro_nou_rgo(3).md#L1292-L1427"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-OP-DUAL-RO",
+      "source_id": "CCRO-OP-DUAL",
+      "target_id": "CCRO-FIELD-GOLDEN-RULE",
+      "relation": "APPLIES_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_AUDIT_RESTRUCTURE_DUAL_EXECUTION_TRIUNE",
+        "backup_prompt_regra_de_ouro_nou_rgo(3).md#L1292-L1427"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-OP-TRIUNE-DUAL",
+      "source_id": "CCRO-OP-TRIUNE",
+      "target_id": "CCRO-OP-DUAL",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_AUDIT_RESTRUCTURE_DUAL_EXECUTION_TRIUNE",
+        "backup_prompt_regra_de_ouro_nou_rgo(3).md#L1292-L1427"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-OP-TRIUNE-EXECUTION",
+      "source_id": "CCRO-OP-TRIUNE",
+      "target_id": "CCRO-OP-EXECUTION",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_AUDIT_RESTRUCTURE_DUAL_EXECUTION_TRIUNE",
+        "backup_prompt_regra_de_ouro_nou_rgo(3).md#L1292-L1427"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CCRO-OP-SKILL-TRIUNE",
+      "source_id": "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL",
+      "target_id": "CCRO-OP-TRIUNE",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MESSAGE_2026-12-29_AUDIT_RESTRUCTURE_DUAL_EXECUTION_TRIUNE",
+        "backup_prompt_regra_de_ouro_nou_rgo(3).md#L1292-L1427"
+      ],
+      "evidence_refs": []
     }
   ],
   "layers": [
@@ -2885,6 +3048,49 @@
         "E-DOC-FRUIT-FEEDS-SKILL"
       ],
       "recorded_at": "2026-12-29T15:45:00-03:00"
+    },
+    {
+      "layer_id": "CCRO-DUAL-TRIUNE-OPERATION-20261229",
+      "source_ref": "USER_MESSAGE_2026-12-29_AUDIT_RESTRUCTURE_DUAL_EXECUTION_TRIUNE",
+      "added_node_ids": [
+        "CCRO-OP-AUDIT",
+        "CCRO-OP-RESTRUCTURE",
+        "CCRO-OP-DUAL",
+        "CCRO-OP-EXECUTION",
+        "CCRO-OP-TRIUNE"
+      ],
+      "added_edge_ids": [
+        "E-CCRO-OP-AUDIT-RESTRUCTURE",
+        "E-CCRO-OP-RESTRUCTURE-AUDIT",
+        "E-CCRO-OP-DUAL-AUDIT",
+        "E-CCRO-OP-DUAL-RESTRUCTURE",
+        "E-CCRO-OP-DUAL-CC",
+        "E-CCRO-OP-DUAL-RO",
+        "E-CCRO-OP-TRIUNE-DUAL",
+        "E-CCRO-OP-TRIUNE-EXECUTION",
+        "E-CCRO-OP-SKILL-TRIUNE"
+      ],
+      "recorded_at": "2026-12-29T23:00:00Z"
     }
-  ]
+  ],
+  "operation_topology": {
+    "operation_scope": "INTERNAL_TO_CCRO",
+    "duality": "AUDIT_AND_RESTRUCTURE",
+    "triune": "DUAL_PLUS_EXECUTION",
+    "audit_node_id": "CCRO-OP-AUDIT",
+    "restructure_node_id": "CCRO-OP-RESTRUCTURE",
+    "dual_node_id": "CCRO-OP-DUAL",
+    "execution_node_id": "CCRO-OP-EXECUTION",
+    "triune_node_id": "CCRO-OP-TRIUNE",
+    "cc_field_node_id": "CCRO-FIELD-COMPREHENSION",
+    "ro_field_node_id": "CCRO-FIELD-GOLDEN-RULE",
+    "relational_field_node_id": "CCRO-FIELD-RELATIONAL",
+    "skill_node_id": "CCRO-UNIVERSAL-SELF-EVOLVING-SKILL",
+    "execution_role": "THIRD_FUNCTIONAL_DIMENSION_NOT_THIRD_ONTOLOGICAL_POLE",
+    "state": "CANDIDATE",
+    "source_refs": [
+      "USER_MESSAGE_2026-12-29_AUDIT_RESTRUCTURE_DUAL_EXECUTION_TRIUNE",
+      "backup_prompt_regra_de_ouro_nou_rgo(3).md#L1292-L1427"
+    ]
+  }
 }

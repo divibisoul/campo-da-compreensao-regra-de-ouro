@@ -14,7 +14,8 @@ NODE_KINDS = {
     "TEST", "EVENT", "FRUIT", "PERSPECTIVE", "GAP", "RUNG",
     "CAPABILITY", "PROCESS", "ORGANISM", "ORGAN", "GATE",
     "CLAIM_STATE", "AUDIT_DIMENSION", "P1_LAYER", "NUTRITION_CLASS",
-    "SELF_CONTROL_ARCHITECTURE",
+    "SELF_CONTROL_ARCHITECTURE", "RULE_FAMILY_INVENTORY", "RULE_FAMILY",
+    "FAILURE_MODE", "LIFECYCLE_STAGE", "RECURSIVE_RELATION",
 }
 NODE_STATUSES = {
     "RECEIVED", "CANDIDATE", "REGISTERED", "IMPLEMENTED", "TESTED",
@@ -35,7 +36,8 @@ EDGE_RELATIONS = {
     "HAS_AUDIT_DIMENSION", "HAS_P1_LAYER", "HAS_NUTRITION_CLASS", "HAS_GAP",
     "PRECEDES", "CONSTRAINS", "FEEDS", "ROUTES", "PROVENANCE_CHAIN",
     "EVIDENCE_GATE", "RECURSIVE_AUDIT", "RETEST", "REPAIR_FEEDBACK",
-    "PRESERVE_THEN_RETIRE",
+    "PRESERVE_THEN_RETIRE", "HAS_RULE_FAMILY", "HAS_LIFECYCLE_ITEM",
+    "MONITORS_FAILURE_MODE", "HAS_RECURSIVE_RELATION", "RELATES_TO",
 }
 EDGE_STATUSES = {
     "PROPOSED", "OBSERVED", "VALIDATED", "BLOCKED_SOURCE",
@@ -343,6 +345,81 @@ def validate_self_control_architecture(graph: Any) -> dict[str, Any]:
     return {"valid": not errors, "findings": findings, "skipped": False}
 
 
+
+def validate_rule_family_inventory(graph: Any) -> dict[str, Any]:
+    """Validate candidate rule-family mappings without promoting them to RG IDs."""
+    metadata = graph.get("rule_family_inventory") if isinstance(graph, Mapping) else None
+    if metadata is None:
+        return {"valid": True, "findings": [], "skipped": True}
+    findings: list[dict[str, str]] = []
+    if not isinstance(metadata, Mapping):
+        return {"valid": False, "findings": [_finding(
+            "RULE_FAMILY_INVENTORY_INVALID", "rule_family_inventory",
+            "rule_family_inventory must be an object."
+        )], "skipped": False}
+    nodes = graph.get("nodes", [])
+    node_by_id = {
+        item.get("id"): item for item in nodes
+        if isinstance(item, Mapping) and _text(item.get("id"))
+    } if isinstance(nodes, list) else {}
+    edges = graph.get("edges", [])
+    edge_set = {
+        (edge.get("source_id"), edge.get("target_id"), edge.get("relation"))
+        for edge in edges if isinstance(edge, Mapping)
+    } if isinstance(edges, list) else set()
+    registry_id = metadata.get("registry_node_id")
+    registry = node_by_id.get(registry_id) if _text(registry_id) else None
+    if not isinstance(registry, Mapping) or registry.get("kind") != "RULE_FAMILY_INVENTORY":
+        findings.append(_finding("RULE_FAMILY_REGISTRY_REQUIRED", "rule_family_inventory.registry_node_id", "The rule-family inventory node must resolve."))
+    family_ids = metadata.get("family_node_ids")
+    if not isinstance(family_ids, list) or len(family_ids) != 18:
+        findings.append(_finding("RULE_FAMILY_COUNT_INVALID", "rule_family_inventory.family_node_ids", "Exactly 18 conceptual rule-family nodes must be represented."))
+    else:
+        for family_id in family_ids:
+            family = node_by_id.get(family_id)
+            if not isinstance(family, Mapping) or family.get("kind") != "RULE_FAMILY":
+                findings.append(_finding("RULE_FAMILY_NODE_INVALID", "nodes." + str(family_id), "Family must remain a RULE_FAMILY, not an RG rule."))
+                continue
+            record = family.get("source_record", {})
+            if record.get("mapping_state") != "CANDIDATE_ASSOCIATION_REQUIRES_AC":
+                findings.append(_finding("RULE_FAMILY_MAPPING_PREMATURE", "nodes." + str(family_id), "Candidate associations require Auditoria de Conflitos before promotion."))
+            for organ_id in record.get("candidate_organ_ids", []):
+                if (family_id, organ_id, "POTENTIAL_CROSSWALK_TO") not in edge_set:
+                    findings.append(_finding("RULE_FAMILY_ORGAN_CROSSWALK_MISSING", "edges", "Missing candidate family-to-organ crosswalk: " + str(family_id) + " -> " + str(organ_id) + "."))
+    failure_ids = metadata.get("failure_mode_node_ids")
+    if not isinstance(failure_ids, list) or len(failure_ids) != 5:
+        findings.append(_finding("RULE_FAMILY_FAILURE_MODE_COUNT_INVALID", "rule_family_inventory.failure_mode_node_ids", "Five process failure modes must remain distinct."))
+    else:
+        for failure_id in failure_ids:
+            failure = node_by_id.get(failure_id)
+            if not isinstance(failure, Mapping) or failure.get("kind") != "FAILURE_MODE" or failure.get("failure_family") != "PROCESS_FAILURE":
+                findings.append(_finding("RULE_FAMILY_FAILURE_MODE_INVALID", "nodes." + str(failure_id), "Process failure modes must remain typed and distinct from the five autoimmunity risks."))
+    lifecycle_ids = metadata.get("lifecycle_stage_node_ids")
+    if not isinstance(lifecycle_ids, list) or len(lifecycle_ids) != 10:
+        findings.append(_finding("RULE_FAMILY_LIFECYCLE_COUNT_INVALID", "rule_family_inventory.lifecycle_stage_node_ids", "Ten required lifecycle items must be preserved."))
+    else:
+        for index, lifecycle_id in enumerate(lifecycle_ids, 1):
+            stage = node_by_id.get(lifecycle_id)
+            if not isinstance(stage, Mapping) or stage.get("kind") != "LIFECYCLE_STAGE" or stage.get("ordering_state") != "SOURCE_LIST_ORDER_ONLY_NOT_CANONICAL_RO_SEQUENCE" or stage.get("source_order") != index:
+                findings.append(_finding("RULE_FAMILY_LIFECYCLE_ORDER_OVERCLAIM", "nodes." + str(lifecycle_id), "Preserve source order without converting it into a canonical RO sequence."))
+        lifecycle_set = set(lifecycle_ids)
+        if any(source in lifecycle_set and target in lifecycle_set and relation == "PRECEDES" for source, target, relation in edge_set):
+            findings.append(_finding("RULE_FAMILY_LIFECYCLE_LINEARIZED", "edges", "No canonical PRECEDES chain may be inferred from the source list order."))
+    recursive_ids = metadata.get("recursive_relation_node_ids")
+    if not isinstance(recursive_ids, list) or len(recursive_ids) != 4:
+        findings.append(_finding("RULE_FAMILY_RECURSIVE_RELATION_COUNT_INVALID", "rule_family_inventory.recursive_relation_node_ids", "Four reciprocal directions must be preserved."))
+    else:
+        for relation_id in recursive_ids:
+            relation_node = node_by_id.get(relation_id)
+            if not isinstance(relation_node, Mapping) or relation_node.get("kind") != "RECURSIVE_RELATION":
+                findings.append(_finding("RULE_FAMILY_RECURSIVE_RELATION_INVALID", "nodes." + str(relation_id), "Recursive relation must have its own identity."))
+    gap_id = metadata.get("rg_crosswalk_gap_node_id")
+    gap = node_by_id.get(gap_id) if _text(gap_id) else None
+    if not isinstance(gap, Mapping) or gap.get("kind") != "GAP" or gap.get("status") != "BLOCKED_SOURCE":
+        findings.append(_finding("RULE_FAMILY_RG_CROSSWALK_GAP_REQUIRED", "rule_family_inventory.rg_crosswalk_gap_node_id", "Unreconciled candidate RG associations must remain a source gap."))
+    return {"valid": not any(item["severity"] == "ERROR" for item in findings), "findings": findings, "skipped": False}
+
+
 def validate_genealogy_graph(graph: Any) -> dict[str, Any]:
     """Validate graph identities, provenance, edges and rule-to-foundation traceability."""
     findings: list[dict[str, str]] = []
@@ -506,6 +583,8 @@ def validate_genealogy_graph(graph: Any) -> dict[str, Any]:
         findings.extend(validate_ccro_operation_topology(graph)["findings"])
     if "self_control_architecture" in graph:
         findings.extend(validate_self_control_architecture(graph)["findings"])
+    if "rule_family_inventory" in graph:
+        findings.extend(validate_rule_family_inventory(graph)["findings"])
 
     errors = [item for item in findings if item["severity"] == "ERROR"]
     return {

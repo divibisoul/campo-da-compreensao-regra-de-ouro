@@ -66,15 +66,15 @@ M05, M06 e M08 participam quando medição, regulação ou adaptação baseada e
 
 ## 4. Relação com a revisão histórica 51
 
-O backup mestre NOU-RGO já registra que:
+O backup mestre NOU-RGO contém estruturas distintas que precisam ser mantidas separadas:
 
-- duas auditorias podem ter objetos distintos, mas seus efeitos são inseparáveis e compartilham um único mapa integrado;
-- as três frentes de investigação são paralelas e sobrepostas;
-- as frentes compartilham objetos, afirmações, fontes, relações e findings;
-- mudanças exigem avaliar impactos e retroalimentar registros relacionados;
-- o próprio executor e o processo de compreensão também são auditáveis.
+1. **Seção 51.3 — duas frentes de auditoria:** auditoria da arquitetura e auditoria do conhecimento. São dois objetos/frentes da função de auditoria, conectados por um mapa de impactos; não são a dualidade auditoria–reestruturação.
+2. **Seção 51.7 — três frentes A/B/C:** frentes de investigação paralelas e sobrepostas. São organização de trabalho, não os três elementos da operação triúna.
+3. **Adendo 49 — assimilação universal:** amplia a aplicação evolutiva a qualquer classe de entrada; não reduz a RO a falhas.
+4. **Adendo 50 — dualidade causa–efeito:** modelo relacional próprio, com causa, efeito, lei e possível executor; não é a mesma dualidade funcional auditoria–reestruturação.
+5. **Correção atual do operador:** estabelece auditoria ↔ reestruturação como a operação dual interna ao CC–RO; a execução acrescenta a terceira dimensão funcional e completa a operação triúna.
 
-A presente correção não apaga nem reinterpreta silenciosamente essas formulações. Ela as torna explícitas no contrato operacional: auditoria + reestruturação constituem a dualidade interna; execução acrescenta a terceira função de manifestação.
+A presente correção não apaga nem reinterpreta silenciosamente nenhuma dessas formulações. Ela registra identidades diferentes, relações de complementaridade e limites, impedindo que os números repetidos das seções sejam tratados como identidade conceitual.
 
 Fonte histórica: `backup_prompt_regra_de_ouro_nou_rgo(3).md`, especialmente seções 46, 49, 50, 51.3 e 51.7–51.11 (arquivo de 1.675 linhas recuperado integralmente na Biblioteca).
 
@@ -149,3 +149,90 @@ Este finding é um exemplo da dualidade em operação: a auditoria identificou a
 - **Estado:** correção gravada; read-back e nova execução CI necessários para promover o resultado.
 
 - **Extensão do finding F-REL-002:** a lista de fontes também inclui `tests/test_generative_genealogy.py`; como esse teste foi ampliado para verificar a cobertura dos frutos, seu Git blob SHA também foi atualizado no modelo canônico. A cópia empacotada foi ressincronizada após ambas as atualizações. O preflight deve verificar os dois hashes, não apenas o módulo.
+
+
+## 11. Desambiguação obrigatória das dualidades e frentes históricas
+
+A reconciliação identificou quatro estruturas que usam linguagem dual/triúna, mas não podem ser fundidas por semelhança lexical:
+
+| Identidade de origem | Conteúdo | Estatuto em relação à operação atual |
+|---|---|---|
+| `NOU-RGO-V2-S51.3-TWO-AUDIT-FRONTS` | Auditoria da arquitetura + auditoria do conhecimento | Duas frentes/objetos dentro da função de auditoria |
+| `NOU-RGO-V2-S51.7-THREE-INVESTIGATION-FRONTS` | Frentes A/B/C simultâneas e sobrepostas | Organização de investigação; não é a operação triúna |
+| `NOU-RGO-LATEST-A49-UNIVERSAL-ASSIMILATION` | Assimilação de qualquer classe de entrada | Expansão aditiva da C2 histórica |
+| `NOU-RGO-LATEST-A50-CAUSE-EFFECT-FUSION` | Causa, efeito, lei e possível executor | Dualidade relacional distinta |
+| `USER-CORRECTION-2026-12-29-AUDIT-RESTRUCTURE-DUAL` | Auditoria ↔ reestruturação | Dualidade funcional interna ao CC–RO |
+| `USER-CORRECTION-2026-12-29-DUAL-PLUS-EXECUTION-TRIUNE` | Dual + execução | Operação triúna funcional |
+
+Não deduzir a dualidade auditoria–reestruturação das duas frentes de auditoria de 51.3. A relação atual decorre da correção explícita do operador e deve ser ligada às fontes históricas sem atribuir a elas palavras que não contêm.
+
+## 12. Estado da reconciliação das fontes históricas e do MAR
+
+A leitura comparativa dos arquivos-fonte do repositório produziu os seguintes registros:
+
+### 12.1 Linhagem dos backups NOU-RGO
+
+| Fonte no repositório | Linhas | Blob SHA | Delta identificado |
+|---|---:|---|---|
+| `backup_prompt_regra_de_ouro_nou_rgo_versao-1.md` | 1.258 | `c2e5745f00d04e8830894194a6ee5ff7592a2091` | Núcleo e revisões até a seção 50 |
+| `backup_prompt_regra_de_ouro_nou_rgo_versao-2.md` | 1.487 | `11404c8c03eff1115ad734df664cebff4d226782` | Acrescenta seção 51 — Material 01 |
+| `backup_prompt_regra_de_ouro_nou_rgo_versao-3.md` | 1.677 | `bf71311d325bc73128e3d4a27e27faf9ae17ab89` | Acrescenta seção 52 — Material 02 |
+| `backup_prompt_regra_de_ouro_nou_rgo.md` | 1.818 | `c2083e8f896307874205344fbbe5ee2f0de514d3` | Preserva o corpo da v3 e acrescenta 134 linhas: seção numerada novamente como 49 (assimilação universal) e seção numerada novamente como 50 (fusão causa–efeito) |
+
+A comparação por conteúdo confirma que v1→v2 acrescenta 229 linhas e v2→v3 acrescenta 190 linhas. O arquivo sem sufixo mantém o corpo da v3 como prefixo e acrescenta os dois adendos. **Há colisão de numeração:** o documento mais recente reutiliza os números 49 e 50 que já identificam seções anteriores. Não renumerar a fonte histórica. Usar os aliases estáveis da tabela 11 e os títulos completos para citação.
+
+As cópias encontradas na Biblioteca possuem contagens de linhas diferentes das cópias do repositório e uma duplicata exata entre o arquivo sem sufixo e a cópia `(3)`. Não declarar equivalência binária entre a Biblioteca e as extrações do repositório apenas pelo nome do arquivo; preservar os SHAs e o método de extração de cada superfície.
+
+### 12.2 Mapa de Dependências v1/v2
+
+A planilha v1 possui 14 abas; a v2 possui 15, acrescentando `Reciprocidade_v1`. A v2 contém:
+- 115 nós e 313 relações (a aba ainda se chama `Arestas_298`, nome histórico não atualizado);
+- 23 casos TST01–TST23 (a aba ainda se chama `18_Testes`);
+- 13 slots CORE-01..CORE-13 sem nomes canônicos;
+- P01–P32 como 32 objetos heterogêneos, não equivalentes às 13 raízes;
+- 12 configurações derivadas candidatas e 5 lentes derivadas candidatas;
+- CTC-01..14 provisórias, sem substituir T01..T14;
+- 7 funções digestivas DG-01..DG-07;
+- módulos M01–M10;
+- 10 capacidades metacognitivas, 12 valores normativos e 15 relações de domínio;
+- matriz histórica e crosswalk Pxx→CORE-yy ainda não resolvidos.
+
+O MAR v1.1 documenta a revisão anterior com 112 nós, 298 relações e 18 casos, e declara 12 testes estruturais locais aprovados. A planilha v2 é uma revisão aditiva com 3 nós, 15 relações e 5 casos adicionais. Não misturar as contagens nem apresentar os 23 casos como executados: TST19–TST23 estão marcados `SPECIFIED_NOT_EXECUTED`.
+
+### 12.3 Registros de reciprocidade já existentes
+
+A aba `Reciprocidade_v1` contém:
+- `CAP-ROG-01`: Regra de Ouro como capacidade interna do Campo, não o Campo inteiro nem autoridade externa; estado `CONCEPTUAL_SPECIFICATION_NOT_RUNTIME`.
+- `PRIN-RECIP-01`: princípio da reciprocidade evolutiva; estado `PROPOSED_FOR_INCORPORATION`.
+- `PROC-RECIP-01`: processo coordenador proposto; estado `PROPOSED_NOT_IMPLEMENTED`.
+
+Ela registra quatro direções: ferramenta→Campo, Campo→ferramenta, ferramenta↔ferramenta e Campo→si mesmo. Registra ainda que M07 permanece o Núcleo Metacognitivo e que `PROC-RECIP-01` não é módulo adicional. Esses IDs devem ser preservados e crosswalkados com CCRO-UE-F1/P1 e com os mecanismos existentes; não duplicar P1 nem criar M11.
+
+### 12.4 C1/C2 e fórmulas históricas
+
+- C1 histórico: nunca perder informação relevante; preservar histórico, proveniência e evidência.
+- C2 histórico inicial: converter falhas acionáveis em correção, aprendizado e capacidade reutilizável.
+- O adendo universal 49 amplia C2: toda entrada pode ser matéria de evolução, incluindo êxito, informação neutra, nova perspectiva e conteúdo não classificado. Assimilar não significa aceitar como verdade nem executar.
+- A ampliação é aditiva; não apaga a conversão específica de falhas.
+- A fórmula histórica `R(n+1)=F(T(I(A(O,C),C),C),C)`, a fórmula `F→D(F)→C(D(F))→I→V→H` e o pipeline Error-to-Gold são registros diferentes. Não os converter artificialmente em uma única cadeia F→P→L→R.
+
+### 12.5 Snapshots de execução e protocolo proposto
+
+- `NOU_RGO_STATUS(1).md`: snapshot histórico que declara runtime executado, 14 testes aprovados, baseline M01–M10 10/10 e `GLOBAL_CLOSURE: FALSE`.
+- `RGO_SELF_AUDIT_MASTER.md`: snapshot histórico com 34 arquivos inspecionados, zero findings acionáveis naquele ciclo, integridade do ledger e master register, e `Global Closure FALSE`.
+- `protocol.md`: explicitamente rotulado `PROPOSTA`, com evidências de execução e validação nulas; RGO-00..RGO-12 é uma máquina de estados proposta, não prova de execução nem sequência canônica autorizada para substituir a formulação do operador.
+- `MAR_Organismo_Integrador_v1_1.md`: grafo documental estruturalmente testado; afirma expressamente que não comprova runtime NOU-RGO nem validação científica integral.
+
+Esses registros históricos são preservados com suas datas, escopos e limites. Não os promover a evidência de execução do HEAD atual.
+
+## 13. Lacunas que permanecem bloqueadas por fonte
+
+1. Nomes/definições/fontes canônicas de CORE-01..13.
+2. T01–T14 canônicas e matriz histórica original.
+3. Vínculos P01–P32→CORE-01..13.
+4. Texto literal do inventário de 77 itens, Questionário de Fundação de 46 perguntas e Prompt-Mestre de 16 seções.
+5. Revisão semântica de cada relação dos 313 vínculos e execução dos TST19–TST23.
+6. Crosswalk de CAP-ROG-01, PRIN-RECIP-01 e PROC-RECIP-01 com os IDs CCRO-UE e owners reais, sem duplicar M07/M09.
+7. Validação runtime de cada módulo M01–M10 no HEAD atual; snapshots históricos não bastam.
+
+Essas lacunas permanecem como `BLOCKED_SOURCE` ou `NOT_DEMONSTRATED`, não como ausência de conceito.

@@ -856,6 +856,18 @@ class DualTriadCycleTests(unittest.TestCase):
             {item["code"] for item in validate_dual_triad_cycle(cycle)["findings"]},
         )
 
+    def test_perspective_relation_requires_both_influence_directions(self):
+        from ccro_cycle.relational_core import validate_dual_triad_cycle
+        cycle = self.valid_cycle()
+        cycle["domain"] = "perspective_comparison"
+        cycle["relation"]["directions"] = ["A_TO_B"]
+        cycle["relation"]["interaction_pattern"] = "A_TO_B"
+        cycle["perspective_exchange"] = self.valid_perspective_exchange()
+        self.assertIn(
+            "PERSPECTIVE_RELATION_NOT_RECIPROCAL",
+            {item["code"] for item in validate_dual_triad_cycle(cycle)["findings"]},
+        )
+
     def test_malformed_perspective_enum_values_fail_closed_without_exception(self):
         from ccro_cycle.relational_core import validate_dual_triad_cycle
         cycle = self.valid_cycle()

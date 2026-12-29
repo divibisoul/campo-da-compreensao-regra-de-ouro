@@ -680,3 +680,29 @@ No snapshot de main 3325cfa8960f4624a5e00d691edb6e0e92f4b3ef:
 8. Atualizar as PRs centrais ancestrais somente após análise de impacto no encadeamento; não mover base branches nem reescrever ancestralidade às cegas.
 
 **Posição no ciclo após esta propagação: MEIO avançado.** A camada documental foi propagada às sete pernas enumeradas; o grafo candidato recebeu a camada dos cinco prompts; vários gates locais passaram. O FIM global ainda não foi atingido porque a reconciliação literal, a aplicação histórica, o ledger persistente e o E2E federado permanecem abertos.
+
+
+### 4E.4 Atualização das linhas ancestrais centrais
+
+| PR | Branch | Atualização aditiva | CI |
+|---|---|---|---|
+| #33 — genealogia geradora | feat/ccro-generative-genealogy-20261227 | Commit 7bf0663103a01d9f846b884908fcd9f4b6f55af9 no documento principal: perspectivas, lacunas e descida retrospectiva. | Nenhum workflow encontrado para esse commit documental. |
+| #40 — genealogia dos fundamentos | integration/ccro-foundation-genealogy-20261227-final-check | Commit 28af71b547befc337cc818345a2009ba349e2314 no documento principal: preservação de perspectivas, lacunas e retorno aos degraus anteriores. | Nenhum workflow encontrado para esse commit documental. |
+| #41 — fusão estrutural | feat/ccro-soul-structural-fusion-20261228 | Commit fbcc757d3b4580e5c9ffc98669314abcd4f86336 no documento de arquitetura. | Run push #56 (52435170634) estava em execução na última consulta; aguardar resultado. |
+| #47 — autoaplicação da RO | feat/ccro-ro-self-application-recovery-20261228 | Registro global ampliado para 10 gatilhos de reabertura; sete mecanismos originais preservados. Commits 2b85a14749a3c7cbb0a5bb161f5f5368c07e15ad, 867496db0bbcefc1927a28d9e770b870a24ad610 e 8cf52904f8004cac5f7e995ec7ea219b089e63db. | Push #28 (52435117982) e pull_request #29 (52435123272): SUCCESS; testes do gate e validação JSON Schema Draft 2020-12 passaram. |
+| #48 — reparação documental | feat/ccro-ro-self-application-repair-20261228 | Commit f5207e570d3f697df7a03f3ad3f37c40efa96867 acrescenta perspectivas, lacunas e descida retrospectiva ao documento. | Nenhum workflow encontrado para esse commit documental. |
+
+**Estado de sincronização das PRs empilhadas:** as branches ancestrais #41 e #47 receberam commits novos, mas os snapshots de base reportados nas PRs filhas #47/#48/#49/#50 permanecem nos SHAs anteriores consultados. Nenhum rebase, merge de sincronização ou retarget foi executado. As linhas filhas têm atualizações próprias, mas a genealogia entre snapshots precisa ser reconciliada antes de qualquer merge. Não declarar que uma PR filha herdou automaticamente os novos commits do pai.
+
+### 4F. Portão de privacidade para histórico e fontes pessoais
+
+Os sete repositórios enumerados no Prompt v4 estão atualmente com visibilidade pública. Portanto:
+- não copiar transcrições, backups de prompts pessoais ou exportações de conversas para esses repositórios;
+- registrar somente sínteses técnicas sanitizadas, IDs de origem não sensíveis e proveniência compatível com a política de privacidade;
+- classificar artefato de origem incerta com marcadores de arquivo pessoal como BLOCKED_PRIVACY até revisar sua natureza;
+- qualquer migração para repositório privado e remoção da cópia pública exige destino privado definido, verificação de integridade, preservação da proveniência e autorização do proprietário;
+- não apagar, mover, alterar visibilidade ou reescrever um artefato existente sem a autorização e o plano de migração apropriados.
+
+**Estado:** a síntese técnica deste plano não contém exportação literal de conversas. Foi identificada uma fonte arquivística existente em branch pública com indicadores de conteúdo pessoal; não foi copiada, editada, removida ou reproduzida aqui. A revisão/migração dessa fonte permanece BLOCKED_PRIVACY até autorização explícita.
+
+**Posição atual do ciclo: MEIO avançado, com portão de privacidade aberto.** A propagação documental e o grafo candidato avançaram; a sincronização da genealogia empilhada, a reconciliação literal, a aplicação histórica e a prova federada continuam pendentes.

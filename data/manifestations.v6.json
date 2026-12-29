@@ -640,15 +640,15 @@
       "shakti_mode": "Saraswati",
       "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
       "five_layers": {
-        "context": null,
-        "form": null,
-        "action": null,
-        "meaning": null,
-        "application": null
+        "context": "Reconhecer e distinguir o tipo de pedido, manifestação, objeto ou alegação sem separar ontologicamente nem apagar variantes.",
+        "form": "Recebe material bruto contextualizado; estrutura de classificação com tipo, domínio, intenção, escopo e ambiguidades.",
+        "action": "Classifica sem concluir prematuramente; conserva identidade, variantes, origem e incerteza.",
+        "meaning": "Distinguir para compreender, não para dividir; classificar antes de concluir.",
+        "application": "Classificação rastreável e provisória, encaminhada a consentimento, limites e portões."
       },
-      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "five_layers_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING",
       "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
-      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "state": "FUNCTION_RECOVERED_ENGINEERING_CONTRACT_PROPOSED",
       "cycle_executed": false,
       "cc_self_control_mode": true,
       "cc_self_control_architecture": "1-30-1",
@@ -658,23 +658,23 @@
       "p1_layers": {
         "context": {
           "name": "Contexto",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "form": {
           "name": "Forma",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "action": {
           "name": "Ação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "meaning": {
           "name": "Significado",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "application": {
           "name": "Aplicação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         }
       },
       "t1_emphasis": "Brahma",
@@ -722,6 +722,64 @@
         "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
         "cycle_executed": false,
         "evidence_refs": []
+      },
+      "prior_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "functional_reconstruction": {
+        "status": "RECOVERED_FROM_METAPHOR_AND_CCRO_CONTEXT",
+        "source_basis": [
+          "docs/MAPA-FUNDADOR-RECEBIDO.md",
+          "docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md",
+          "CCRO_19_ORGAN_FUNCTIONAL_RECONSTRUCTION_2026_12_27",
+          "relevant_RG_rules"
+        ],
+        "epistemic_boundary": "CONCEPTUAL_FUNCTION_RECOVERED; ENGINEERING_CONTRACT_PROPOSED; RUNTIME_NOT_DEMONSTRATED",
+        "engineering_contract": {
+          "inputs": "Material recebido; contexto; alegações; proveniência disponível.",
+          "operation": "Classifica sem concluir prematuramente; conserva identidade, variantes, origem e incerteza.",
+          "outputs": "Reconhecimento de tipo e encaminhamento com ambiguidade preservada.",
+          "invariants": "Distinguir para compreender, não para dividir; classificar antes de concluir.",
+          "proposed_failure_modes": [
+            "missing_or_conflicting_provenance",
+            "insufficient_evidence",
+            "scope_or_permission_mismatch",
+            "unintended_downstream_effect",
+            "stale_or_inconsistent_state"
+          ],
+          "recovery": "pause_affected_organ_only_preserve_history_reinvestigate_and_resume_after_evidence_and_regression_checks"
+        },
+        "affinity_relations": [
+          {
+            "target_organ_id": "RO-ORG-02",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-03",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-07",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-18",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          }
+        ],
+        "sdtan_phase_affinity": [
+          "INGESTAO",
+          "IDENTIFICACAO",
+          "DIGESTAO"
+        ],
+        "transformation_class_affinity": [
+          "ESTRUTURAL",
+          "FUNCIONAL"
+        ],
+        "gate_affinity": [
+          "GATE-1"
+        ],
+        "cycle_executed": false,
+        "runtime_implemented": false,
+        "runtime_validated": false
       }
     },
     {
@@ -735,15 +793,15 @@
       "shakti_mode": "Lakshmi",
       "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
       "five_layers": {
-        "context": null,
-        "form": null,
-        "action": null,
-        "meaning": null,
-        "application": null
+        "context": "Delimitar o escopo autorizado, protegendo autonomia e dignidade; silêncio não equivale a consentimento.",
+        "form": "Recebe identidade do ator, objeto, ação pretendida, contexto e evidência de autorização.",
+        "action": "Verifica autorização explícita, escopo, duração, condições e revogação; não presume permissão.",
+        "meaning": "Acolhimento não é autorização irrestrita; silêncio não consente.",
+        "application": "Permissão delimitada ou ausência de autorização, com trilha de proveniência."
       },
-      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "five_layers_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING",
       "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
-      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "state": "FUNCTION_RECOVERED_ENGINEERING_CONTRACT_PROPOSED",
       "cycle_executed": false,
       "cc_self_control_mode": true,
       "cc_self_control_architecture": "1-30-1",
@@ -753,23 +811,23 @@
       "p1_layers": {
         "context": {
           "name": "Contexto",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "form": {
           "name": "Forma",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "action": {
           "name": "Ação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "meaning": {
           "name": "Significado",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "application": {
           "name": "Aplicação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         }
       },
       "t1_emphasis": "Vishnu",
@@ -817,6 +875,63 @@
         "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
         "cycle_executed": false,
         "evidence_refs": []
+      },
+      "prior_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "functional_reconstruction": {
+        "status": "RECOVERED_FROM_METAPHOR_AND_CCRO_CONTEXT",
+        "source_basis": [
+          "docs/MAPA-FUNDADOR-RECEBIDO.md",
+          "docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md",
+          "CCRO_19_ORGAN_FUNCTIONAL_RECONSTRUCTION_2026_12_27",
+          "relevant_RG_rules"
+        ],
+        "epistemic_boundary": "CONCEPTUAL_FUNCTION_RECOVERED; ENGINEERING_CONTRACT_PROPOSED; RUNTIME_NOT_DEMONSTRATED",
+        "engineering_contract": {
+          "inputs": "Pedido classificado; ator; ação; objeto; autorização.",
+          "operation": "Verifica autorização explícita, escopo, duração, condições e revogação; não presume permissão.",
+          "outputs": "Escopo autorizado e condições para prosseguir ou pausar.",
+          "invariants": "Acolhimento não é autorização irrestrita; silêncio não consente.",
+          "proposed_failure_modes": [
+            "missing_or_conflicting_provenance",
+            "insufficient_evidence",
+            "scope_or_permission_mismatch",
+            "unintended_downstream_effect",
+            "stale_or_inconsistent_state"
+          ],
+          "recovery": "pause_affected_organ_only_preserve_history_reinvestigate_and_resume_after_evidence_and_regression_checks"
+        },
+        "affinity_relations": [
+          {
+            "target_organ_id": "RO-ORG-01",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-03",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-07",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-08",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          }
+        ],
+        "sdtan_phase_affinity": [
+          "IDENTIFICACAO",
+          "TRIAGEM"
+        ],
+        "transformation_class_affinity": [
+          "REGULADOR",
+          "CORRETIVO"
+        ],
+        "gate_affinity": [
+          "GATE-2"
+        ],
+        "cycle_executed": false,
+        "runtime_implemented": false,
+        "runtime_validated": false
       }
     },
     {
@@ -830,15 +945,15 @@
       "shakti_mode": "Lakshmi",
       "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
       "five_layers": {
-        "context": null,
-        "form": null,
-        "action": null,
-        "meaning": null,
-        "application": null
+        "context": "Tornar explícitas as fronteiras legítimas, éticas e operacionais; proteger sem destruir o que deve ser preservado.",
+        "form": "Recebe autorização, riscos, direitos, dependências e espelho ético.",
+        "action": "Define limites, proibições, condições, escopo e critérios de revisão; diferencia contenção de negação.",
+        "meaning": "Preservar não impede conter dano; corrigir não autoriza destruição desproporcional.",
+        "application": "Fronteira inteligível, justificativa e rota de revisão/recuperação."
       },
-      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "five_layers_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING",
       "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
-      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "state": "FUNCTION_RECOVERED_ENGINEERING_CONTRACT_PROPOSED",
       "cycle_executed": false,
       "cc_self_control_mode": true,
       "cc_self_control_architecture": "1-30-1",
@@ -848,23 +963,23 @@
       "p1_layers": {
         "context": {
           "name": "Contexto",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "form": {
           "name": "Forma",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "action": {
           "name": "Ação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "meaning": {
           "name": "Significado",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "application": {
           "name": "Aplicação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         }
       },
       "t1_emphasis": "Vishnu",
@@ -912,6 +1027,63 @@
         "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
         "cycle_executed": false,
         "evidence_refs": []
+      },
+      "prior_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "functional_reconstruction": {
+        "status": "RECOVERED_FROM_METAPHOR_AND_CCRO_CONTEXT",
+        "source_basis": [
+          "docs/MAPA-FUNDADOR-RECEBIDO.md",
+          "docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md",
+          "CCRO_19_ORGAN_FUNCTIONAL_RECONSTRUCTION_2026_12_27",
+          "relevant_RG_rules"
+        ],
+        "epistemic_boundary": "CONCEPTUAL_FUNCTION_RECOVERED; ENGINEERING_CONTRACT_PROPOSED; RUNTIME_NOT_DEMONSTRATED",
+        "engineering_contract": {
+          "inputs": "Autorização; riscos; direitos; dependências; contexto.",
+          "operation": "Define limites, proibições, condições, escopo e critérios de revisão; diferencia contenção de negação.",
+          "outputs": "Limites aplicáveis e fundamento comunicado.",
+          "invariants": "Preservar não impede conter dano; corrigir não autoriza destruição desproporcional.",
+          "proposed_failure_modes": [
+            "missing_or_conflicting_provenance",
+            "insufficient_evidence",
+            "scope_or_permission_mismatch",
+            "unintended_downstream_effect",
+            "stale_or_inconsistent_state"
+          ],
+          "recovery": "pause_affected_organ_only_preserve_history_reinvestigate_and_resume_after_evidence_and_regression_checks"
+        },
+        "affinity_relations": [
+          {
+            "target_organ_id": "RO-ORG-02",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-07",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-08",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-15",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          }
+        ],
+        "sdtan_phase_affinity": [
+          "PRESERVACAO_RELACIONAL",
+          "TRIAGEM"
+        ],
+        "transformation_class_affinity": [
+          "REGULADOR",
+          "CORRETIVO"
+        ],
+        "gate_affinity": [
+          "GATE-2"
+        ],
+        "cycle_executed": false,
+        "runtime_implemented": false,
+        "runtime_validated": false
       }
     },
     {
@@ -925,15 +1097,15 @@
       "shakti_mode": "Kali",
       "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
       "five_layers": {
-        "context": null,
-        "form": null,
-        "action": null,
-        "meaning": null,
-        "application": null
+        "context": "Formular conclusão situada e revisável, mantendo abertura à investigação e a nova evidência.",
+        "form": "Recebe evidências, contradições, lacunas, estado epistêmico e escopo.",
+        "action": "Pondera sustentação e limites; declara validade contextual e condições de reabertura.",
+        "meaning": "Investigação não é conclusão; não fechar prematuramente.",
+        "application": "Decisão provisória versionada, com grau de sustentação e gatilhos de revisão."
       },
-      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "five_layers_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING",
       "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
-      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "state": "FUNCTION_RECOVERED_ENGINEERING_CONTRACT_PROPOSED",
       "cycle_executed": false,
       "cc_self_control_mode": true,
       "cc_self_control_architecture": "1-30-1",
@@ -943,23 +1115,23 @@
       "p1_layers": {
         "context": {
           "name": "Contexto",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "form": {
           "name": "Forma",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "action": {
           "name": "Ação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "meaning": {
           "name": "Significado",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "application": {
           "name": "Aplicação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         }
       },
       "t1_emphasis": "Shiva",
@@ -1007,6 +1179,64 @@
         "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
         "cycle_executed": false,
         "evidence_refs": []
+      },
+      "prior_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "functional_reconstruction": {
+        "status": "RECOVERED_FROM_METAPHOR_AND_CCRO_CONTEXT",
+        "source_basis": [
+          "docs/MAPA-FUNDADOR-RECEBIDO.md",
+          "docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md",
+          "CCRO_19_ORGAN_FUNCTIONAL_RECONSTRUCTION_2026_12_27",
+          "relevant_RG_rules"
+        ],
+        "epistemic_boundary": "CONCEPTUAL_FUNCTION_RECOVERED; ENGINEERING_CONTRACT_PROPOSED; RUNTIME_NOT_DEMONSTRATED",
+        "engineering_contract": {
+          "inputs": "Claims; evidências; incerteza; contexto; versões anteriores.",
+          "operation": "Pondera sustentação e limites; declara validade contextual e condições de reabertura.",
+          "outputs": "Veredito limitado, revisável e comunicável.",
+          "invariants": "Investigação não é conclusão; não fechar prematuramente.",
+          "proposed_failure_modes": [
+            "missing_or_conflicting_provenance",
+            "insufficient_evidence",
+            "scope_or_permission_mismatch",
+            "unintended_downstream_effect",
+            "stale_or_inconsistent_state"
+          ],
+          "recovery": "pause_affected_organ_only_preserve_history_reinvestigate_and_resume_after_evidence_and_regression_checks"
+        },
+        "affinity_relations": [
+          {
+            "target_organ_id": "RO-ORG-09",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-16",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-17",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-18",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          }
+        ],
+        "sdtan_phase_affinity": [
+          "VERIFICACAO",
+          "RECIRCULACAO"
+        ],
+        "transformation_class_affinity": [
+          "FUNCIONAL",
+          "EVOLUTIVO"
+        ],
+        "gate_affinity": [
+          "GATE-1",
+          "GATE-3"
+        ],
+        "cycle_executed": false,
+        "runtime_implemented": false,
+        "runtime_validated": false
       }
     },
     {
@@ -1020,15 +1250,15 @@
       "shakti_mode": "Kali",
       "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
       "five_layers": {
-        "context": null,
-        "form": null,
-        "action": null,
-        "meaning": null,
-        "application": null
+        "context": "Governar o fim de ciclo de vida e retirar de uso ativo aquilo que não deve continuar operando, preservando história e identidade.",
+        "form": "Recebe artefato, versão, motivo, dependências, impactos e sucessor possível.",
+        "action": "Avalia obsolescência, risco, substituição, reversibilidade e autorização; desativa o uso ativo sem apagar proveniência.",
+        "meaning": "Aposentar não é apagar; preservação histórica não obriga uso ativo.",
+        "application": "Estado de aposentadoria, histórico preservado e sucessor/migração quando aplicável."
       },
-      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "five_layers_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING",
       "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
-      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "state": "FUNCTION_RECOVERED_ENGINEERING_CONTRACT_PROPOSED",
       "cycle_executed": false,
       "cc_self_control_mode": true,
       "cc_self_control_architecture": "1-30-1",
@@ -1038,23 +1268,23 @@
       "p1_layers": {
         "context": {
           "name": "Contexto",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "form": {
           "name": "Forma",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "action": {
           "name": "Ação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "meaning": {
           "name": "Significado",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "application": {
           "name": "Aplicação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         }
       },
       "t1_emphasis": "Shiva",
@@ -1102,6 +1332,63 @@
         "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
         "cycle_executed": false,
         "evidence_refs": []
+      },
+      "prior_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "functional_reconstruction": {
+        "status": "RECOVERED_FROM_METAPHOR_AND_CCRO_CONTEXT",
+        "source_basis": [
+          "docs/MAPA-FUNDADOR-RECEBIDO.md",
+          "docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md",
+          "CCRO_19_ORGAN_FUNCTIONAL_RECONSTRUCTION_2026_12_27",
+          "relevant_RG_rules"
+        ],
+        "epistemic_boundary": "CONCEPTUAL_FUNCTION_RECOVERED; ENGINEERING_CONTRACT_PROPOSED; RUNTIME_NOT_DEMONSTRATED",
+        "engineering_contract": {
+          "inputs": "Artefato/versionamento; dependências; risco; autorização.",
+          "operation": "Avalia obsolescência, risco, substituição, reversibilidade e autorização; desativa o uso ativo sem apagar proveniência.",
+          "outputs": "Retirada controlada e rastreável do caminho ativo.",
+          "invariants": "Aposentar não é apagar; preservação histórica não obriga uso ativo.",
+          "proposed_failure_modes": [
+            "missing_or_conflicting_provenance",
+            "insufficient_evidence",
+            "scope_or_permission_mismatch",
+            "unintended_downstream_effect",
+            "stale_or_inconsistent_state"
+          ],
+          "recovery": "pause_affected_organ_only_preserve_history_reinvestigate_and_resume_after_evidence_and_regression_checks"
+        },
+        "affinity_relations": [
+          {
+            "target_organ_id": "RO-ORG-11",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-14",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-19",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-03",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          }
+        ],
+        "sdtan_phase_affinity": [
+          "RECIRCULACAO",
+          "TRIAGEM"
+        ],
+        "transformation_class_affinity": [
+          "REGULADOR",
+          "EVOLUTIVO"
+        ],
+        "gate_affinity": [
+          "GATE-3"
+        ],
+        "cycle_executed": false,
+        "runtime_implemented": false,
+        "runtime_validated": false
       }
     },
     {
@@ -1115,15 +1402,15 @@
       "shakti_mode": "Lakshmi",
       "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
       "five_layers": {
-        "context": null,
-        "form": null,
-        "action": null,
-        "meaning": null,
-        "application": null
+        "context": "Registrar prova de que uma operação ou verificação realmente ocorreu no escopo declarado.",
+        "form": "Recebe evento observado, ator/agente, alvo, versão, tempo, resultado e evidência.",
+        "action": "Registra ocorrência e vínculo com o objeto/versão; separa intenção, tentativa e execução observada.",
+        "meaning": "Representação de uma verificação não prova que ela ocorreu; não fabricar logs.",
+        "application": "Recibo de presença verificável; ausência de evento não gera registro de execução."
       },
-      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "five_layers_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING",
       "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
-      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "state": "FUNCTION_RECOVERED_ENGINEERING_CONTRACT_PROPOSED",
       "cycle_executed": false,
       "cc_self_control_mode": true,
       "cc_self_control_architecture": "1-30-1",
@@ -1133,23 +1420,23 @@
       "p1_layers": {
         "context": {
           "name": "Contexto",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "form": {
           "name": "Forma",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "action": {
           "name": "Ação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "meaning": {
           "name": "Significado",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "application": {
           "name": "Aplicação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         }
       },
       "t1_emphasis": "Vishnu",
@@ -1197,6 +1484,63 @@
         "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
         "cycle_executed": false,
         "evidence_refs": []
+      },
+      "prior_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "functional_reconstruction": {
+        "status": "RECOVERED_FROM_METAPHOR_AND_CCRO_CONTEXT",
+        "source_basis": [
+          "docs/MAPA-FUNDADOR-RECEBIDO.md",
+          "docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md",
+          "CCRO_19_ORGAN_FUNCTIONAL_RECONSTRUCTION_2026_12_27",
+          "relevant_RG_rules"
+        ],
+        "epistemic_boundary": "CONCEPTUAL_FUNCTION_RECOVERED; ENGINEERING_CONTRACT_PROPOSED; RUNTIME_NOT_DEMONSTRATED",
+        "engineering_contract": {
+          "inputs": "Evento observado; identidade; alvo; tempo; evidência.",
+          "operation": "Registra ocorrência e vínculo com o objeto/versão; separa intenção, tentativa e execução observada.",
+          "outputs": "Registro de ocorrência com escopo e proveniência.",
+          "invariants": "Representação de uma verificação não prova que ela ocorreu; não fabricar logs.",
+          "proposed_failure_modes": [
+            "missing_or_conflicting_provenance",
+            "insufficient_evidence",
+            "scope_or_permission_mismatch",
+            "unintended_downstream_effect",
+            "stale_or_inconsistent_state"
+          ],
+          "recovery": "pause_affected_organ_only_preserve_history_reinvestigate_and_resume_after_evidence_and_regression_checks"
+        },
+        "affinity_relations": [
+          {
+            "target_organ_id": "RO-ORG-14",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-18",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-19",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-10",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          }
+        ],
+        "sdtan_phase_affinity": [
+          "VERIFICACAO",
+          "RECIRCULACAO"
+        ],
+        "transformation_class_affinity": [
+          "FUNCIONAL",
+          "REGULADOR"
+        ],
+        "gate_affinity": [
+          "GATE-3"
+        ],
+        "cycle_executed": false,
+        "runtime_implemented": false,
+        "runtime_validated": false
       }
     },
     {
@@ -1210,15 +1554,15 @@
       "shakti_mode": "Saraswati",
       "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
       "five_layers": {
-        "context": null,
-        "form": null,
-        "action": null,
-        "meaning": null,
-        "application": null
+        "context": "Impor a precedência lógica dos três portões e impedir bypass de verificações necessárias.",
+        "form": "Recebe estado dos portões, dependências e pré-condições.",
+        "action": "Orquestra a ordem: evidência/origem; limites/cobertura; maturidade para gravar; detecta ciclo e dependência inválida.",
+        "meaning": "Portão posterior não substitui anterior; dependências não devem virar sequência arbitrária onde há simultaneidade.",
+        "application": "Próximo portão permitido, pausa localizada ou recuperação."
       },
-      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "five_layers_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING",
       "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
-      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "state": "FUNCTION_RECOVERED_ENGINEERING_CONTRACT_PROPOSED",
       "cycle_executed": false,
       "cc_self_control_mode": true,
       "cc_self_control_architecture": "1-30-1",
@@ -1228,23 +1572,23 @@
       "p1_layers": {
         "context": {
           "name": "Contexto",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "form": {
           "name": "Forma",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "action": {
           "name": "Ação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "meaning": {
           "name": "Significado",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "application": {
           "name": "Aplicação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         }
       },
       "t1_emphasis": "Brahma",
@@ -1292,6 +1636,69 @@
         "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
         "cycle_executed": false,
         "evidence_refs": []
+      },
+      "prior_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "functional_reconstruction": {
+        "status": "RECOVERED_FROM_METAPHOR_AND_CCRO_CONTEXT",
+        "source_basis": [
+          "docs/MAPA-FUNDADOR-RECEBIDO.md",
+          "docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md",
+          "CCRO_19_ORGAN_FUNCTIONAL_RECONSTRUCTION_2026_12_27",
+          "relevant_RG_rules"
+        ],
+        "epistemic_boundary": "CONCEPTUAL_FUNCTION_RECOVERED; ENGINEERING_CONTRACT_PROPOSED; RUNTIME_NOT_DEMONSTRATED",
+        "engineering_contract": {
+          "inputs": "Estados e resultados dos três portões; dependências.",
+          "operation": "Orquestra a ordem: evidência/origem; limites/cobertura; maturidade para gravar; detecta ciclo e dependência inválida.",
+          "outputs": "Rota de execução autorizada com bloqueios localizados.",
+          "invariants": "Portão posterior não substitui anterior; dependências não devem virar sequência arbitrária onde há simultaneidade.",
+          "proposed_failure_modes": [
+            "missing_or_conflicting_provenance",
+            "insufficient_evidence",
+            "scope_or_permission_mismatch",
+            "unintended_downstream_effect",
+            "stale_or_inconsistent_state"
+          ],
+          "recovery": "pause_affected_organ_only_preserve_history_reinvestigate_and_resume_after_evidence_and_regression_checks"
+        },
+        "affinity_relations": [
+          {
+            "target_organ_id": "RO-ORG-01",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-02",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-03",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-08",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-10",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          }
+        ],
+        "sdtan_phase_affinity": [
+          "TRIAGEM",
+          "DISTRIBUICAO"
+        ],
+        "transformation_class_affinity": [
+          "ESTRUTURAL",
+          "REGULADOR"
+        ],
+        "gate_affinity": [
+          "GATE-1",
+          "GATE-2",
+          "GATE-3"
+        ],
+        "cycle_executed": false,
+        "runtime_implemented": false,
+        "runtime_validated": false
       }
     },
     {
@@ -1305,15 +1712,15 @@
       "shakti_mode": "Parvati",
       "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
       "five_layers": {
-        "context": null,
-        "form": null,
-        "action": null,
-        "meaning": null,
-        "application": null
+        "context": "Dar forma inteligível e criteriosa à recusa, sem confundir limite operacional com rejeição da identidade/pessoa.",
+        "form": "Recebe decisão de limite/portão, evidências e escopo não autorizado ou não sustentado.",
+        "action": "Explica o que não prossegue, por quê, em qual escopo e o que permanece possível; distingue BLOQUEADO de NEGADO.",
+        "meaning": "Recusa não é descarte; bloqueio não é negação; limite não deve humilhar nem ocultar fundamento.",
+        "application": "Recusa rastreável, proporcional e revisável; alternativas seguras quando existentes."
       },
-      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "five_layers_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING",
       "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
-      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "state": "FUNCTION_RECOVERED_ENGINEERING_CONTRACT_PROPOSED",
       "cycle_executed": false,
       "cc_self_control_mode": true,
       "cc_self_control_architecture": "1-30-1",
@@ -1323,23 +1730,23 @@
       "p1_layers": {
         "context": {
           "name": "Contexto",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "form": {
           "name": "Forma",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "action": {
           "name": "Ação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "meaning": {
           "name": "Significado",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "application": {
           "name": "Aplicação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         }
       },
       "t1_emphasis": "Vishnu",
@@ -1387,6 +1794,67 @@
         "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
         "cycle_executed": false,
         "evidence_refs": []
+      },
+      "prior_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "functional_reconstruction": {
+        "status": "RECOVERED_FROM_METAPHOR_AND_CCRO_CONTEXT",
+        "source_basis": [
+          "docs/MAPA-FUNDADOR-RECEBIDO.md",
+          "docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md",
+          "CCRO_19_ORGAN_FUNCTIONAL_RECONSTRUCTION_2026_12_27",
+          "relevant_RG_rules"
+        ],
+        "epistemic_boundary": "CONCEPTUAL_FUNCTION_RECOVERED; ENGINEERING_CONTRACT_PROPOSED; RUNTIME_NOT_DEMONSTRATED",
+        "engineering_contract": {
+          "inputs": "Decisão de gate; limites; autorização; evidência.",
+          "operation": "Explica o que não prossegue, por quê, em qual escopo e o que permanece possível; distingue BLOQUEADO de NEGADO.",
+          "outputs": "Mensagem/registro de recusa com motivo, escopo e revisão.",
+          "invariants": "Recusa não é descarte; bloqueio não é negação; limite não deve humilhar nem ocultar fundamento.",
+          "proposed_failure_modes": [
+            "missing_or_conflicting_provenance",
+            "insufficient_evidence",
+            "scope_or_permission_mismatch",
+            "unintended_downstream_effect",
+            "stale_or_inconsistent_state"
+          ],
+          "recovery": "pause_affected_organ_only_preserve_history_reinvestigate_and_resume_after_evidence_and_regression_checks"
+        },
+        "affinity_relations": [
+          {
+            "target_organ_id": "RO-ORG-02",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-03",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-07",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-15",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-17",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          }
+        ],
+        "sdtan_phase_affinity": [
+          "TRIAGEM",
+          "DISTRIBUICAO"
+        ],
+        "transformation_class_affinity": [
+          "REGULADOR",
+          "CORRETIVO"
+        ],
+        "gate_affinity": [
+          "GATE-2"
+        ],
+        "cycle_executed": false,
+        "runtime_implemented": false,
+        "runtime_validated": false
       }
     },
     {
@@ -1400,15 +1868,15 @@
       "shakti_mode": "Kali",
       "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
       "five_layers": {
-        "context": null,
-        "form": null,
-        "action": null,
-        "meaning": null,
-        "application": null
+        "context": "Preservar a ausência de achados sustentados como resultado válido, sem converter silêncio em consentimento ou inexistência.",
+        "form": "Recebe resultados da busca e dados sobre cobertura, execução e disponibilidade das fontes.",
+        "action": "Distingue busca executada sem achados, busca não executada, fonte indisponível, cobertura incompleta e inconclusão.",
+        "meaning": "Não fabricar para preencher vazio; ausência de evidência não é evidência automática de ausência.",
+        "application": "Resultado silencioso qualificado pelo estado real da investigação."
       },
-      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "five_layers_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING",
       "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
-      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "state": "FUNCTION_RECOVERED_ENGINEERING_CONTRACT_PROPOSED",
       "cycle_executed": false,
       "cc_self_control_mode": true,
       "cc_self_control_architecture": "1-30-1",
@@ -1418,23 +1886,23 @@
       "p1_layers": {
         "context": {
           "name": "Contexto",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "form": {
           "name": "Forma",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "action": {
           "name": "Ação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "meaning": {
           "name": "Significado",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "application": {
           "name": "Aplicação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         }
       },
       "t1_emphasis": "Shiva",
@@ -1482,6 +1950,63 @@
         "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
         "cycle_executed": false,
         "evidence_refs": []
+      },
+      "prior_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "functional_reconstruction": {
+        "status": "RECOVERED_FROM_METAPHOR_AND_CCRO_CONTEXT",
+        "source_basis": [
+          "docs/MAPA-FUNDADOR-RECEBIDO.md",
+          "docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md",
+          "CCRO_19_ORGAN_FUNCTIONAL_RECONSTRUCTION_2026_12_27",
+          "relevant_RG_rules"
+        ],
+        "epistemic_boundary": "CONCEPTUAL_FUNCTION_RECOVERED; ENGINEERING_CONTRACT_PROPOSED; RUNTIME_NOT_DEMONSTRATED",
+        "engineering_contract": {
+          "inputs": "Trilha de busca; cobertura; fontes; resultados.",
+          "operation": "Distingue busca executada sem achados, busca não executada, fonte indisponível, cobertura incompleta e inconclusão.",
+          "outputs": "Declaração honesta de ausência/insuficiência de achados.",
+          "invariants": "Não fabricar para preencher vazio; ausência de evidência não é evidência automática de ausência.",
+          "proposed_failure_modes": [
+            "missing_or_conflicting_provenance",
+            "insufficient_evidence",
+            "scope_or_permission_mismatch",
+            "unintended_downstream_effect",
+            "stale_or_inconsistent_state"
+          ],
+          "recovery": "pause_affected_organ_only_preserve_history_reinvestigate_and_resume_after_evidence_and_regression_checks"
+        },
+        "affinity_relations": [
+          {
+            "target_organ_id": "RO-ORG-18",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-13",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-17",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-04",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          }
+        ],
+        "sdtan_phase_affinity": [
+          "VERIFICACAO",
+          "RECIRCULACAO"
+        ],
+        "transformation_class_affinity": [
+          "CORRETIVO",
+          "REGULADOR"
+        ],
+        "gate_affinity": [
+          "GATE-1"
+        ],
+        "cycle_executed": false,
+        "runtime_implemented": false,
+        "runtime_validated": false
       }
     },
     {
@@ -1495,15 +2020,15 @@
       "shakti_mode": "Kali",
       "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
       "five_layers": {
-        "context": null,
-        "form": null,
-        "action": null,
-        "meaning": null,
-        "application": null
+        "context": "Auditar os próprios portões, critérios e decisões, impedindo autoisenção e deriva de critérios.",
+        "form": "Recebe critérios, versões, resultados, decisões e métricas dos três portões.",
+        "action": "Testa coerência, cobertura, falsos positivos/negativos, viés, proporcionalidade e possibilidade de bypass.",
+        "meaning": "Nenhum mecanismo ou auditor é imune à auditoria; o controle deve auditar a si mesmo.",
+        "application": "Critérios mantidos, revisados ou pausados com justificativa e proveniência."
       },
-      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "five_layers_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING",
       "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
-      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "state": "FUNCTION_RECOVERED_ENGINEERING_CONTRACT_PROPOSED",
       "cycle_executed": false,
       "cc_self_control_mode": true,
       "cc_self_control_architecture": "1-30-1",
@@ -1513,23 +2038,23 @@
       "p1_layers": {
         "context": {
           "name": "Contexto",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "form": {
           "name": "Forma",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "action": {
           "name": "Ação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "meaning": {
           "name": "Significado",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "application": {
           "name": "Aplicação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         }
       },
       "t1_emphasis": "Shiva",
@@ -1577,6 +2102,70 @@
         "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
         "cycle_executed": false,
         "evidence_refs": []
+      },
+      "prior_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "functional_reconstruction": {
+        "status": "RECOVERED_FROM_METAPHOR_AND_CCRO_CONTEXT",
+        "source_basis": [
+          "docs/MAPA-FUNDADOR-RECEBIDO.md",
+          "docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md",
+          "CCRO_19_ORGAN_FUNCTIONAL_RECONSTRUCTION_2026_12_27",
+          "relevant_RG_rules"
+        ],
+        "epistemic_boundary": "CONCEPTUAL_FUNCTION_RECOVERED; ENGINEERING_CONTRACT_PROPOSED; RUNTIME_NOT_DEMONSTRATED",
+        "engineering_contract": {
+          "inputs": "Contratos dos gates; histórico; resultados; falhas.",
+          "operation": "Testa coerência, cobertura, falsos positivos/negativos, viés, proporcionalidade e possibilidade de bypass.",
+          "outputs": "Relatório de auditoria dos critérios e ações corretivas.",
+          "invariants": "Nenhum mecanismo ou auditor é imune à auditoria; o controle deve auditar a si mesmo.",
+          "proposed_failure_modes": [
+            "missing_or_conflicting_provenance",
+            "insufficient_evidence",
+            "scope_or_permission_mismatch",
+            "unintended_downstream_effect",
+            "stale_or_inconsistent_state"
+          ],
+          "recovery": "pause_affected_organ_only_preserve_history_reinvestigate_and_resume_after_evidence_and_regression_checks"
+        },
+        "affinity_relations": [
+          {
+            "target_organ_id": "RO-ORG-07",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-13",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-12",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-18",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-15",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          }
+        ],
+        "sdtan_phase_affinity": [
+          "VERIFICACAO",
+          "RECIRCULACAO"
+        ],
+        "transformation_class_affinity": [
+          "ESTRUTURAL",
+          "REGULADOR",
+          "EVOLUTIVO"
+        ],
+        "gate_affinity": [
+          "GATE-1",
+          "GATE-2",
+          "GATE-3"
+        ],
+        "cycle_executed": false,
+        "runtime_implemented": false,
+        "runtime_validated": false
       }
     },
     {
@@ -1590,15 +2179,15 @@
       "shakti_mode": "Parvati",
       "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
       "five_layers": {
-        "context": null,
-        "form": null,
-        "action": null,
-        "meaning": null,
-        "application": null
+        "context": "Preservar sem descartar, isolando provisoriamente o que não pode ser usado/assimilado sem investigação ou contenção.",
+        "form": "Recebe item e gatilho de risco, incerteza, conflito ou origem insuficiente.",
+        "action": "Isola uso ativo e propagação, preservando identidade, proveniência e possibilidade de investigação.",
+        "meaning": "Quarentena não é descarte nem estado terminal; conter sem destruir.",
+        "application": "Item preservado em isolamento, com critérios de liberação, retorno, aposentadoria ou recusa."
       },
-      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "five_layers_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING",
       "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
-      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "state": "FUNCTION_RECOVERED_ENGINEERING_CONTRACT_PROPOSED",
       "cycle_executed": false,
       "cc_self_control_mode": true,
       "cc_self_control_architecture": "1-30-1",
@@ -1608,23 +2197,23 @@
       "p1_layers": {
         "context": {
           "name": "Contexto",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "form": {
           "name": "Forma",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "action": {
           "name": "Ação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "meaning": {
           "name": "Significado",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "application": {
           "name": "Aplicação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         }
       },
       "t1_emphasis": "Vishnu",
@@ -1672,6 +2261,63 @@
         "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
         "cycle_executed": false,
         "evidence_refs": []
+      },
+      "prior_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "functional_reconstruction": {
+        "status": "RECOVERED_FROM_METAPHOR_AND_CCRO_CONTEXT",
+        "source_basis": [
+          "docs/MAPA-FUNDADOR-RECEBIDO.md",
+          "docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md",
+          "CCRO_19_ORGAN_FUNCTIONAL_RECONSTRUCTION_2026_12_27",
+          "relevant_RG_rules"
+        ],
+        "epistemic_boundary": "CONCEPTUAL_FUNCTION_RECOVERED; ENGINEERING_CONTRACT_PROPOSED; RUNTIME_NOT_DEMONSTRATED",
+        "engineering_contract": {
+          "inputs": "Item; gatilho; risco; proveniência; dependências.",
+          "operation": "Isola uso ativo e propagação, preservando identidade, proveniência e possibilidade de investigação.",
+          "outputs": "Isolamento reversível com histórico e rota de saída.",
+          "invariants": "Quarentena não é descarte nem estado terminal; conter sem destruir.",
+          "proposed_failure_modes": [
+            "missing_or_conflicting_provenance",
+            "insufficient_evidence",
+            "scope_or_permission_mismatch",
+            "unintended_downstream_effect",
+            "stale_or_inconsistent_state"
+          ],
+          "recovery": "pause_affected_organ_only_preserve_history_reinvestigate_and_resume_after_evidence_and_regression_checks"
+        },
+        "affinity_relations": [
+          {
+            "target_organ_id": "RO-ORG-03",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-05",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-12",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-18",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          }
+        ],
+        "sdtan_phase_affinity": [
+          "PRESERVACAO_RELACIONAL",
+          "TRIAGEM"
+        ],
+        "transformation_class_affinity": [
+          "REGULADOR",
+          "CORRETIVO"
+        ],
+        "gate_affinity": [
+          "GATE-2"
+        ],
+        "cycle_executed": false,
+        "runtime_implemented": false,
+        "runtime_validated": false
       }
     },
     {
@@ -1685,15 +2331,15 @@
       "shakti_mode": "Kali",
       "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
       "five_layers": {
-        "context": null,
-        "form": null,
-        "action": null,
-        "meaning": null,
-        "application": null
+        "context": "Detectar e reparar uma classificação/alerta indevido, incluindo o erro produzido pelo próprio mecanismo de proteção.",
+        "form": "Recebe classificação contestada, contexto e evidência contrária.",
+        "action": "Reavalia critério, fonte e contexto; identifica causa, alcance e efeitos do falso positivo.",
+        "meaning": "Erro deve ser transmutado, não escondido; preservar o registro anterior e responsabilidade factual.",
+        "application": "Correção versionada, reparação proporcional e prevenção de recorrência."
       },
-      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "five_layers_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING",
       "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
-      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "state": "FUNCTION_RECOVERED_ENGINEERING_CONTRACT_PROPOSED",
       "cycle_executed": false,
       "cc_self_control_mode": true,
       "cc_self_control_architecture": "1-30-1",
@@ -1703,23 +2349,23 @@
       "p1_layers": {
         "context": {
           "name": "Contexto",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "form": {
           "name": "Forma",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "action": {
           "name": "Ação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "meaning": {
           "name": "Significado",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "application": {
           "name": "Aplicação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         }
       },
       "t1_emphasis": "Shiva",
@@ -1767,6 +2413,64 @@
         "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
         "cycle_executed": false,
         "evidence_refs": []
+      },
+      "prior_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "functional_reconstruction": {
+        "status": "RECOVERED_FROM_METAPHOR_AND_CCRO_CONTEXT",
+        "source_basis": [
+          "docs/MAPA-FUNDADOR-RECEBIDO.md",
+          "docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md",
+          "CCRO_19_ORGAN_FUNCTIONAL_RECONSTRUCTION_2026_12_27",
+          "relevant_RG_rules"
+        ],
+        "epistemic_boundary": "CONCEPTUAL_FUNCTION_RECOVERED; ENGINEERING_CONTRACT_PROPOSED; RUNTIME_NOT_DEMONSTRATED",
+        "engineering_contract": {
+          "inputs": "Alerta/classificação; evidência contrária; critérios; efeitos.",
+          "operation": "Reavalia critério, fonte e contexto; identifica causa, alcance e efeitos do falso positivo.",
+          "outputs": "Reclassificação fundamentada e aprendizado rastreável.",
+          "invariants": "Erro deve ser transmutado, não escondido; preservar o registro anterior e responsabilidade factual.",
+          "proposed_failure_modes": [
+            "missing_or_conflicting_provenance",
+            "insufficient_evidence",
+            "scope_or_permission_mismatch",
+            "unintended_downstream_effect",
+            "stale_or_inconsistent_state"
+          ],
+          "recovery": "pause_affected_organ_only_preserve_history_reinvestigate_and_resume_after_evidence_and_regression_checks"
+        },
+        "affinity_relations": [
+          {
+            "target_organ_id": "RO-ORG-16",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-15",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-10",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-19",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          }
+        ],
+        "sdtan_phase_affinity": [
+          "VERIFICACAO",
+          "RECIRCULACAO"
+        ],
+        "transformation_class_affinity": [
+          "CORRETIVO",
+          "EVOLUTIVO"
+        ],
+        "gate_affinity": [
+          "GATE-2",
+          "GATE-3"
+        ],
+        "cycle_executed": false,
+        "runtime_implemented": false,
+        "runtime_validated": false
       }
     },
     {
@@ -1780,15 +2484,15 @@
       "shakti_mode": "Kali",
       "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
       "five_layers": {
-        "context": null,
-        "form": null,
-        "action": null,
-        "meaning": null,
-        "application": null
+        "context": "Auditar quem investiga/procura: método, cobertura, seleção de fontes, omissões, vieses e conclusões.",
+        "form": "Recebe trilha de busca, consultas, filtros, fontes e decisões do investigador.",
+        "action": "Verifica cobertura, reprodutibilidade, seleção, confirmação, conflitos de interesse e lacunas da própria busca.",
+        "meaning": "O observador participa do processo; quem procura também deve ser investigado.",
+        "application": "Avaliação do processo de investigação e indicação de nova busca/ajuste."
       },
-      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "five_layers_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING",
       "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
-      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "state": "FUNCTION_RECOVERED_ENGINEERING_CONTRACT_PROPOSED",
       "cycle_executed": false,
       "cc_self_control_mode": true,
       "cc_self_control_architecture": "1-30-1",
@@ -1798,23 +2502,23 @@
       "p1_layers": {
         "context": {
           "name": "Contexto",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "form": {
           "name": "Forma",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "action": {
           "name": "Ação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "meaning": {
           "name": "Significado",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "application": {
           "name": "Aplicação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         }
       },
       "t1_emphasis": "Shiva",
@@ -1862,6 +2566,63 @@
         "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
         "cycle_executed": false,
         "evidence_refs": []
+      },
+      "prior_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "functional_reconstruction": {
+        "status": "RECOVERED_FROM_METAPHOR_AND_CCRO_CONTEXT",
+        "source_basis": [
+          "docs/MAPA-FUNDADOR-RECEBIDO.md",
+          "docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md",
+          "CCRO_19_ORGAN_FUNCTIONAL_RECONSTRUCTION_2026_12_27",
+          "relevant_RG_rules"
+        ],
+        "epistemic_boundary": "CONCEPTUAL_FUNCTION_RECOVERED; ENGINEERING_CONTRACT_PROPOSED; RUNTIME_NOT_DEMONSTRATED",
+        "engineering_contract": {
+          "inputs": "Trilha de investigação; consultas; fontes; filtros; conclusões.",
+          "operation": "Verifica cobertura, reprodutibilidade, seleção, confirmação, conflitos de interesse e lacunas da própria busca.",
+          "outputs": "Auditoria da qualidade do investigador e de sua busca.",
+          "invariants": "O observador participa do processo; quem procura também deve ser investigado.",
+          "proposed_failure_modes": [
+            "missing_or_conflicting_provenance",
+            "insufficient_evidence",
+            "scope_or_permission_mismatch",
+            "unintended_downstream_effect",
+            "stale_or_inconsistent_state"
+          ],
+          "recovery": "pause_affected_organ_only_preserve_history_reinvestigate_and_resume_after_evidence_and_regression_checks"
+        },
+        "affinity_relations": [
+          {
+            "target_organ_id": "RO-ORG-10",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-18",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-09",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-16",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          }
+        ],
+        "sdtan_phase_affinity": [
+          "IDENTIFICACAO",
+          "VERIFICACAO"
+        ],
+        "transformation_class_affinity": [
+          "FUNCIONAL",
+          "REGULADOR"
+        ],
+        "gate_affinity": [
+          "GATE-1"
+        ],
+        "cycle_executed": false,
+        "runtime_implemented": false,
+        "runtime_validated": false
       }
     },
     {
@@ -1875,15 +2636,15 @@
       "shakti_mode": "Lakshmi",
       "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
       "five_layers": {
-        "context": null,
-        "form": null,
-        "action": null,
-        "meaning": null,
-        "application": null
+        "context": "Vincular identidade, origem e responsabilidade a uma manifestação, decisão, regra ou versão ao longo do ciclo de vida.",
+        "form": "Recebe artefato, identidade de origem, versão, autor/agente e proveniência.",
+        "action": "Associa identidade e integridade verificáveis ao artefato e à versão.",
+        "meaning": "Correspondência não é completude; assinatura conceitual não prova criptografia inexistente.",
+        "application": "Atestado de origem/versão que permite rastrear mudanças e aposentadoria."
       },
-      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "five_layers_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING",
       "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
-      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "state": "FUNCTION_RECOVERED_ENGINEERING_CONTRACT_PROPOSED",
       "cycle_executed": false,
       "cc_self_control_mode": true,
       "cc_self_control_architecture": "1-30-1",
@@ -1893,23 +2654,23 @@
       "p1_layers": {
         "context": {
           "name": "Contexto",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "form": {
           "name": "Forma",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "action": {
           "name": "Ação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "meaning": {
           "name": "Significado",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "application": {
           "name": "Aplicação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         }
       },
       "t1_emphasis": "Vishnu",
@@ -1957,6 +2718,65 @@
         "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
         "cycle_executed": false,
         "evidence_refs": []
+      },
+      "prior_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "functional_reconstruction": {
+        "status": "RECOVERED_FROM_METAPHOR_AND_CCRO_CONTEXT",
+        "source_basis": [
+          "docs/MAPA-FUNDADOR-RECEBIDO.md",
+          "docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md",
+          "CCRO_19_ORGAN_FUNCTIONAL_RECONSTRUCTION_2026_12_27",
+          "relevant_RG_rules"
+        ],
+        "epistemic_boundary": "CONCEPTUAL_FUNCTION_RECOVERED; ENGINEERING_CONTRACT_PROPOSED; RUNTIME_NOT_DEMONSTRATED",
+        "engineering_contract": {
+          "inputs": "Artefato; origem; versão; agente; proveniência.",
+          "operation": "Associa identidade e integridade verificáveis ao artefato e à versão.",
+          "outputs": "Assinatura/atestado de identidade e linhagem.",
+          "invariants": "Correspondência não é completude; assinatura conceitual não prova criptografia inexistente.",
+          "proposed_failure_modes": [
+            "missing_or_conflicting_provenance",
+            "insufficient_evidence",
+            "scope_or_permission_mismatch",
+            "unintended_downstream_effect",
+            "stale_or_inconsistent_state"
+          ],
+          "recovery": "pause_affected_organ_only_preserve_history_reinvestigate_and_resume_after_evidence_and_regression_checks"
+        },
+        "affinity_relations": [
+          {
+            "target_organ_id": "RO-ORG-06",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-19",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-05",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-18",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          }
+        ],
+        "sdtan_phase_affinity": [
+          "IDENTIFICACAO",
+          "PRESERVACAO_RELACIONAL",
+          "VERIFICACAO"
+        ],
+        "transformation_class_affinity": [
+          "ESTRUTURAL",
+          "FUNCIONAL"
+        ],
+        "gate_affinity": [
+          "GATE-1",
+          "GATE-3"
+        ],
+        "cycle_executed": false,
+        "runtime_implemented": false,
+        "runtime_validated": false
       }
     },
     {
@@ -1970,15 +2790,15 @@
       "shakti_mode": "Parvati",
       "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
       "five_layers": {
-        "context": null,
-        "form": null,
-        "action": null,
-        "meaning": null,
-        "application": null
+        "context": "Ponderar custo, risco, alcance e consequência para evitar tanto restrição excessiva quanto resposta insuficiente.",
+        "form": "Recebe impacto, probabilidade, reversibilidade, direitos, custos, incerteza e alternativas.",
+        "action": "Calibra intensidade, escopo, prioridade e mitigação; avalia assimetria e nivelamento 360° proporcional.",
+        "meaning": "360° não significa fechar tudo simultaneamente; não elevar um polo unilateralmente.",
+        "application": "Resposta proporcional justificada, com limites, revisão e efeitos monitoráveis."
       },
-      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "five_layers_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING",
       "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
-      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "state": "FUNCTION_RECOVERED_ENGINEERING_CONTRACT_PROPOSED",
       "cycle_executed": false,
       "cc_self_control_mode": true,
       "cc_self_control_architecture": "1-30-1",
@@ -1988,23 +2808,23 @@
       "p1_layers": {
         "context": {
           "name": "Contexto",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "form": {
           "name": "Forma",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "action": {
           "name": "Ação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "meaning": {
           "name": "Significado",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "application": {
           "name": "Aplicação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         }
       },
       "t1_emphasis": "Vishnu",
@@ -2052,6 +2872,69 @@
         "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
         "cycle_executed": false,
         "evidence_refs": []
+      },
+      "prior_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "functional_reconstruction": {
+        "status": "RECOVERED_FROM_METAPHOR_AND_CCRO_CONTEXT",
+        "source_basis": [
+          "docs/MAPA-FUNDADOR-RECEBIDO.md",
+          "docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md",
+          "CCRO_19_ORGAN_FUNCTIONAL_RECONSTRUCTION_2026_12_27",
+          "relevant_RG_rules"
+        ],
+        "epistemic_boundary": "CONCEPTUAL_FUNCTION_RECOVERED; ENGINEERING_CONTRACT_PROPOSED; RUNTIME_NOT_DEMONSTRATED",
+        "engineering_contract": {
+          "inputs": "Riscos; impactos; custos; direitos; reversibilidade; incerteza.",
+          "operation": "Calibra intensidade, escopo, prioridade e mitigação; avalia assimetria e nivelamento 360° proporcional.",
+          "outputs": "Nível de resposta/limite compatível com o caso.",
+          "invariants": "360° não significa fechar tudo simultaneamente; não elevar um polo unilateralmente.",
+          "proposed_failure_modes": [
+            "missing_or_conflicting_provenance",
+            "insufficient_evidence",
+            "scope_or_permission_mismatch",
+            "unintended_downstream_effect",
+            "stale_or_inconsistent_state"
+          ],
+          "recovery": "pause_affected_organ_only_preserve_history_reinvestigate_and_resume_after_evidence_and_regression_checks"
+        },
+        "affinity_relations": [
+          {
+            "target_organ_id": "RO-ORG-03",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-08",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-12",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-16",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-10",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          }
+        ],
+        "sdtan_phase_affinity": [
+          "TRIAGEM",
+          "DISTRIBUICAO",
+          "VERIFICACAO"
+        ],
+        "transformation_class_affinity": [
+          "REGULADOR",
+          "EVOLUTIVO",
+          "ENERGETICO"
+        ],
+        "gate_affinity": [
+          "GATE-2"
+        ],
+        "cycle_executed": false,
+        "runtime_implemented": false,
+        "runtime_validated": false
       }
     },
     {
@@ -2065,15 +2948,15 @@
       "shakti_mode": "Kali",
       "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
       "five_layers": {
-        "context": null,
-        "form": null,
-        "action": null,
-        "meaning": null,
-        "application": null
+        "context": "Reabrir e repetir detecção/ensaio diante de nova evidência ou mudança de condição, comparando resultados sem apagar histórico.",
+        "form": "Recebe ensaio anterior, critério, versão, nova evidência e condição alterada.",
+        "action": "Reproduz ensaio de modo rastreável; compara resultados e identifica deltas.",
+        "meaning": "Nova evidência reabre o ciclo; o resultado anterior permanece no histórico.",
+        "application": "Novo resultado com proveniência, comparação e motivo de reabertura."
       },
-      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "five_layers_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING",
       "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
-      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "state": "FUNCTION_RECOVERED_ENGINEERING_CONTRACT_PROPOSED",
       "cycle_executed": false,
       "cc_self_control_mode": true,
       "cc_self_control_architecture": "1-30-1",
@@ -2083,23 +2966,23 @@
       "p1_layers": {
         "context": {
           "name": "Contexto",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "form": {
           "name": "Forma",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "action": {
           "name": "Ação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "meaning": {
           "name": "Significado",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "application": {
           "name": "Aplicação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         }
       },
       "t1_emphasis": "Shiva",
@@ -2147,6 +3030,64 @@
         "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
         "cycle_executed": false,
         "evidence_refs": []
+      },
+      "prior_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "functional_reconstruction": {
+        "status": "RECOVERED_FROM_METAPHOR_AND_CCRO_CONTEXT",
+        "source_basis": [
+          "docs/MAPA-FUNDADOR-RECEBIDO.md",
+          "docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md",
+          "CCRO_19_ORGAN_FUNCTIONAL_RECONSTRUCTION_2026_12_27",
+          "relevant_RG_rules"
+        ],
+        "epistemic_boundary": "CONCEPTUAL_FUNCTION_RECOVERED; ENGINEERING_CONTRACT_PROPOSED; RUNTIME_NOT_DEMONSTRATED",
+        "engineering_contract": {
+          "inputs": "Ensaio anterior; critério; versão; evidência nova.",
+          "operation": "Reproduz ensaio de modo rastreável; compara resultados e identifica deltas.",
+          "outputs": "Resultado reensaiado e comparação explícita.",
+          "invariants": "Nova evidência reabre o ciclo; o resultado anterior permanece no histórico.",
+          "proposed_failure_modes": [
+            "missing_or_conflicting_provenance",
+            "insufficient_evidence",
+            "scope_or_permission_mismatch",
+            "unintended_downstream_effect",
+            "stale_or_inconsistent_state"
+          ],
+          "recovery": "pause_affected_organ_only_preserve_history_reinvestigate_and_resume_after_evidence_and_regression_checks"
+        },
+        "affinity_relations": [
+          {
+            "target_organ_id": "RO-ORG-04",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-12",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-13",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-19",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          }
+        ],
+        "sdtan_phase_affinity": [
+          "VERIFICACAO",
+          "RECIRCULACAO"
+        ],
+        "transformation_class_affinity": [
+          "FUNCIONAL",
+          "EVOLUTIVO"
+        ],
+        "gate_affinity": [
+          "GATE-1",
+          "GATE-3"
+        ],
+        "cycle_executed": false,
+        "runtime_implemented": false,
+        "runtime_validated": false
       }
     },
     {
@@ -2160,15 +3101,15 @@
       "shakti_mode": "Saraswati",
       "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
       "five_layers": {
-        "context": null,
-        "form": null,
-        "action": null,
-        "meaning": null,
-        "application": null
+        "context": "Calibrar o tom e o alcance de uma afirmação ao seu grau de sustentação, explicitando incerteza sem exagerar certeza nem converter incerteza em negação.",
+        "form": "Recebe claim, estado epistêmico, fontes, contradições e limites.",
+        "action": "Ajusta linguagem, escopo e modalidade da afirmação conforme evidência.",
+        "meaning": "Estados epistemológicos qualificam claims, não entidades; não demonstrado não significa falso.",
+        "application": "Enunciado proporcional ao estado do conhecimento, com incerteza explícita."
       },
-      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "five_layers_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING",
       "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
-      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "state": "FUNCTION_RECOVERED_ENGINEERING_CONTRACT_PROPOSED",
       "cycle_executed": false,
       "cc_self_control_mode": true,
       "cc_self_control_architecture": "1-30-1",
@@ -2178,23 +3119,23 @@
       "p1_layers": {
         "context": {
           "name": "Contexto",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "form": {
           "name": "Forma",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "action": {
           "name": "Ação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "meaning": {
           "name": "Significado",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "application": {
           "name": "Aplicação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         }
       },
       "t1_emphasis": "Vishnu",
@@ -2242,6 +3183,63 @@
         "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
         "cycle_executed": false,
         "evidence_refs": []
+      },
+      "prior_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "functional_reconstruction": {
+        "status": "RECOVERED_FROM_METAPHOR_AND_CCRO_CONTEXT",
+        "source_basis": [
+          "docs/MAPA-FUNDADOR-RECEBIDO.md",
+          "docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md",
+          "CCRO_19_ORGAN_FUNCTIONAL_RECONSTRUCTION_2026_12_27",
+          "relevant_RG_rules"
+        ],
+        "epistemic_boundary": "CONCEPTUAL_FUNCTION_RECOVERED; ENGINEERING_CONTRACT_PROPOSED; RUNTIME_NOT_DEMONSTRATED",
+        "engineering_contract": {
+          "inputs": "Claim; estado; fontes; contexto; incerteza.",
+          "operation": "Ajusta linguagem, escopo e modalidade da afirmação conforme evidência.",
+          "outputs": "Formulação qualificada e não enganosa.",
+          "invariants": "Estados epistemológicos qualificam claims, não entidades; não demonstrado não significa falso.",
+          "proposed_failure_modes": [
+            "missing_or_conflicting_provenance",
+            "insufficient_evidence",
+            "scope_or_permission_mismatch",
+            "unintended_downstream_effect",
+            "stale_or_inconsistent_state"
+          ],
+          "recovery": "pause_affected_organ_only_preserve_history_reinvestigate_and_resume_after_evidence_and_regression_checks"
+        },
+        "affinity_relations": [
+          {
+            "target_organ_id": "RO-ORG-04",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-09",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-18",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-08",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          }
+        ],
+        "sdtan_phase_affinity": [
+          "IDENTIFICACAO",
+          "VERIFICACAO"
+        ],
+        "transformation_class_affinity": [
+          "FUNCIONAL",
+          "REGULADOR"
+        ],
+        "gate_affinity": [
+          "GATE-1"
+        ],
+        "cycle_executed": false,
+        "runtime_implemented": false,
+        "runtime_validated": false
       }
     },
     {
@@ -2255,15 +3253,15 @@
       "shakti_mode": "Saraswati",
       "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
       "five_layers": {
-        "context": null,
-        "form": null,
-        "action": null,
-        "meaning": null,
-        "application": null
+        "context": "Impedir fabricação de fatos, fontes, funções, execuções, integrações ou provas; exigir correspondência entre alegação e evidência.",
+        "form": "Recebe alegação, fonte, registro, artefato ou declaração de execução.",
+        "action": "Rastreia a alegação até evidência; identifica extrapolação, lacuna, conflito e falsa atribuição.",
+        "meaning": "Plausibilidade não é evidência; representação não é operação; origem deve ser verificável.",
+        "application": "Claim sustentado, qualificado, indeterminado ou bloqueado, sem preenchimento inventado."
       },
-      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "five_layers_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING",
       "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
-      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "state": "FUNCTION_RECOVERED_ENGINEERING_CONTRACT_PROPOSED",
       "cycle_executed": false,
       "cc_self_control_mode": true,
       "cc_self_control_architecture": "1-30-1",
@@ -2282,23 +3280,23 @@
       "p1_layers": {
         "context": {
           "name": "Contexto",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "form": {
           "name": "Forma",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "action": {
           "name": "Ação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "meaning": {
           "name": "Significado",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "application": {
           "name": "Aplicação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         }
       },
       "t1_emphasis": "MULTIPLE_SOURCE_VARIANTS",
@@ -2351,6 +3349,67 @@
         "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
         "cycle_executed": false,
         "evidence_refs": []
+      },
+      "prior_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "functional_reconstruction": {
+        "status": "RECOVERED_FROM_METAPHOR_AND_CCRO_CONTEXT",
+        "source_basis": [
+          "docs/MAPA-FUNDADOR-RECEBIDO.md",
+          "docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md",
+          "CCRO_19_ORGAN_FUNCTIONAL_RECONSTRUCTION_2026_12_27",
+          "relevant_RG_rules"
+        ],
+        "epistemic_boundary": "CONCEPTUAL_FUNCTION_RECOVERED; ENGINEERING_CONTRACT_PROPOSED; RUNTIME_NOT_DEMONSTRATED",
+        "engineering_contract": {
+          "inputs": "Claims; referências; artefatos; logs; proveniência.",
+          "operation": "Rastreia a alegação até evidência; identifica extrapolação, lacuna, conflito e falsa atribuição.",
+          "outputs": "Classificação de sustentação e bloqueio de fabricação.",
+          "invariants": "Plausibilidade não é evidência; representação não é operação; origem deve ser verificável.",
+          "proposed_failure_modes": [
+            "missing_or_conflicting_provenance",
+            "insufficient_evidence",
+            "scope_or_permission_mismatch",
+            "unintended_downstream_effect",
+            "stale_or_inconsistent_state"
+          ],
+          "recovery": "pause_affected_organ_only_preserve_history_reinvestigate_and_resume_after_evidence_and_regression_checks"
+        },
+        "affinity_relations": [
+          {
+            "target_organ_id": "RO-ORG-09",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-13",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-14",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-19",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-10",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          }
+        ],
+        "sdtan_phase_affinity": [
+          "IDENTIFICACAO",
+          "VERIFICACAO"
+        ],
+        "transformation_class_affinity": [
+          "REGULADOR",
+          "CORRETIVO"
+        ],
+        "gate_affinity": [
+          "GATE-1"
+        ],
+        "cycle_executed": false,
+        "runtime_implemented": false,
+        "runtime_validated": false
       }
     },
     {
@@ -2364,15 +3423,15 @@
       "shakti_mode": "Kali",
       "shakti_configuration": "CCRO_EXTENDED_FOUR_MODE",
       "five_layers": {
-        "context": null,
-        "form": null,
-        "action": null,
-        "meaning": null,
-        "application": null
+        "context": "Confirmar que a correção foi registrada e permanece recuperável; distinguir intenção, edição, gravação e persistência demonstrada.",
+        "form": "Recebe correção autorizada, versão anterior, destino e critério de integridade.",
+        "action": "Grava, lê novamente, compara identidade/conteúdo e registra proveniência; em falha, não declara persistência.",
+        "meaning": "Não declarar concluído sem prova de gravação e recuperação; correção não apaga genealogia.",
+        "application": "Confirmação de persistência apenas após read-back e evidência; caso contrário, não demonstrado/bloqueado."
       },
-      "five_layers_state": "SCHEMA_RECEIVED_PER_ORGAN_CONTENT_PENDING",
+      "five_layers_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING",
       "source_ref": "SOURCE-USER-AUDITORIA-360-RG159-170",
-      "state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "state": "FUNCTION_RECOVERED_ENGINEERING_CONTRACT_PROPOSED",
       "cycle_executed": false,
       "cc_self_control_mode": true,
       "cc_self_control_architecture": "1-30-1",
@@ -2382,23 +3441,23 @@
       "p1_layers": {
         "context": {
           "name": "Contexto",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "form": {
           "name": "Forma",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "action": {
           "name": "Ação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "meaning": {
           "name": "Significado",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         },
         "application": {
           "name": "Aplicação",
-          "application_state": "PENDING_PER_MODE"
+          "application_state": "CONCEPTUALLY_POPULATED_RUNTIME_APPLICATION_PENDING"
         }
       },
       "t1_emphasis": "Shiva",
@@ -2446,6 +3505,63 @@
         "state": "STRUCTURALLY_BOUND_PENDING_SEMANTIC_APPLICATION",
         "cycle_executed": false,
         "evidence_refs": []
+      },
+      "prior_state": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+      "functional_reconstruction": {
+        "status": "RECOVERED_FROM_METAPHOR_AND_CCRO_CONTEXT",
+        "source_basis": [
+          "docs/MAPA-FUNDADOR-RECEBIDO.md",
+          "docs/MANUAL-VOLUME-I-O-INICIO-BRAHMA-RECEBIDO.md",
+          "CCRO_19_ORGAN_FUNCTIONAL_RECONSTRUCTION_2026_12_27",
+          "relevant_RG_rules"
+        ],
+        "epistemic_boundary": "CONCEPTUAL_FUNCTION_RECOVERED; ENGINEERING_CONTRACT_PROPOSED; RUNTIME_NOT_DEMONSTRATED",
+        "engineering_contract": {
+          "inputs": "Correção; artefato anterior; destino; evidência de escrita/leitura.",
+          "operation": "Grava, lê novamente, compara identidade/conteúdo e registra proveniência; em falha, não declara persistência.",
+          "outputs": "Registro persistido e verificável ou estado honesto de falha.",
+          "invariants": "Não declarar concluído sem prova de gravação e recuperação; correção não apaga genealogia.",
+          "proposed_failure_modes": [
+            "missing_or_conflicting_provenance",
+            "insufficient_evidence",
+            "scope_or_permission_mismatch",
+            "unintended_downstream_effect",
+            "stale_or_inconsistent_state"
+          ],
+          "recovery": "pause_affected_organ_only_preserve_history_reinvestigate_and_resume_after_evidence_and_regression_checks"
+        },
+        "affinity_relations": [
+          {
+            "target_organ_id": "RO-ORG-06",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-14",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-05",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          },
+          {
+            "target_organ_id": "RO-ORG-18",
+            "status": "FUNCTIONAL_AFFINITY_PROPOSED_NOT_RUNTIME_VERIFIED"
+          }
+        ],
+        "sdtan_phase_affinity": [
+          "VERIFICACAO",
+          "RECIRCULACAO"
+        ],
+        "transformation_class_affinity": [
+          "FUNCIONAL",
+          "REGULADOR"
+        ],
+        "gate_affinity": [
+          "GATE-3"
+        ],
+        "cycle_executed": false,
+        "runtime_implemented": false,
+        "runtime_validated": false
       }
     }
   ],
@@ -4400,5 +5516,145 @@
     "correction_alone_is_brightness": false,
     "no_error_case_requires_explicit_not_applicable": true,
     "cycle_executed": false
+  },
+  "organ_functional_reconstruction_contract": {
+    "id": "CCRO-ORGAN-FUNCTIONAL-CONTRACT-001",
+    "status": "CONCEPTUAL_RECOVERY_AND_ENGINEERING_PROPOSAL",
+    "scope": "ALL_19_REGISTERED_ORGANS",
+    "interpretation_rule": "METAPHORICAL_NAMES_CARRY_FUNCTION; EMPTY_PRIOR_P1_FIELDS_DO_NOT_MEAN_FUNCTION_UNKNOWN",
+    "p1_layers": [
+      "context",
+      "form",
+      "action",
+      "meaning",
+      "application"
+    ],
+    "transversal_gates": [
+      {
+        "id": "GATE-1",
+        "question": "É minério de verdade?",
+        "function": "evidence_and_origin"
+      },
+      {
+        "id": "GATE-2",
+        "question": "Pode evoluir sem virar abuso?",
+        "function": "limits_coverage_and_non_abuse"
+      },
+      {
+        "id": "GATE-3",
+        "question": "A mudança está completa?",
+        "function": "maturity_to_record"
+      }
+    ],
+    "sdtan_phases": [
+      "INGESTAO",
+      "IDENTIFICACAO",
+      "DIGESTAO",
+      "PRESERVACAO_RELACIONAL",
+      "TRIAGEM",
+      "DISTRIBUICAO",
+      "ASSIMILACAO",
+      "VERIFICACAO",
+      "RECIRCULACAO"
+    ],
+    "epistemic_claim_states": [
+      "REAL",
+      "PROJETADO",
+      "HIPOTESE",
+      "NAO_MENSURAVEL",
+      "INDETERMINADO",
+      "NAO_DEMONSTRADO",
+      "BLOQUEADO",
+      "NEGADO"
+    ],
+    "transformation_classes": [
+      "CORRETIVO",
+      "ESTRUTURAL",
+      "FUNCIONAL",
+      "REGULADOR",
+      "EVOLUTIVO",
+      "ENERGETICO"
+    ],
+    "state_semantics": "EPISTEMIC_STATES_CLASSIFY_CLAIMS_NOT_ENTITIES_RG131",
+    "class_semantics": "CLASSES_ARE_OVERLAPPING_TRANSFORMATION_LENSES_NOT_EXCLUSIVE_BUCKETS",
+    "trimurti_semantics": "BRAHMA_VISHNU_SHIVA_SIMULTANEOUS_IN_EVERY_SDTAN_PHASE_AND_TRANSFORMATION_CLASS",
+    "cc_ro_semantics": "NON_DUAL_NOT_TWO; 19_ORGANS_3_GATES_8_STATES_ARE_30_ANALYTICAL_MODES_OF_ONE_FIELD",
+    "relation_semantics": "FUNCTIONAL_AFFINITY_EDGES_ARE_PROPOSED; NO_RUNTIME_DEPENDENCY_CLAIM",
+    "non_destructive": true,
+    "provenance_preserved": true,
+    "execution_claims": "NONE",
+    "relational_360_contract_ref": "data/relational-core.v1.json#domain_registry.generation_contract.relational_fruit_model",
+    "relational_360_semantics": {
+      "status": "CONCEPTUAL_CONTRACT_ADDED_RUNTIME_NOT_DEMONSTRATED",
+      "dual_nuclei": [
+        "BRAHMA_SARASWATI",
+        "VISHNU_LAKSHMI",
+        "SHIVA_SHAKTI"
+      ],
+      "identity_count": 6,
+      "internal_relations": 3,
+      "cross_nucleus_relations": 3,
+      "tri_nucleus_relations": 1,
+      "dimensions": [
+        "SPIRIT",
+        "MIND",
+        "BODY"
+      ],
+      "all_three_nuclei_participate_in_each_dimension": true,
+      "relation_is_distinct_from_participants": true,
+      "fruit_is_distinct_from_relation": true,
+      "depth_fruit_ref": "FRUIT-REF-VL-001",
+      "depth_claim_status": "HYPOTHESIS",
+      "depth_manifestation_status": "NOT_OBSERVED",
+      "derived_rule_candidates": 3,
+      "derived_rule_status": "PROPOSED_NOT_CANONIZED",
+      "provenance": "docs/CCRO-360-TRIADIC-RELATIONAL-FRUITS-2026-12-27.md",
+      "no_runtime_or_cycle_claim": true,
+      "nested_cycle": "BEGINNING_MIDDLE_TRANSMUTATION_EACH_CONTAINS_THE_SAME_COMPLETE_CYCLE",
+      "relational_forms": [
+        "SELF_REFLEXIVE",
+        "DUAL",
+        "TRIADIC"
+      ],
+      "relational_forms_are_copresent": true,
+      "symbolic_multiplicity": {
+        "one_integrated_field": 1,
+        "poles_per_nucleus": 2,
+        "dual_nuclei": 3,
+        "identities": 6,
+        "relational_views": 18,
+        "eighteen_view_mapping_status": "PENDING_EXPLICIT_DECOMPOSITION",
+        "arithmetic_equivalence": false
+      }
+    }
+  },
+  "organ_functional_reconstruction_summary": {
+    "organs_total": 19,
+    "conceptual_functions_recovered": 19,
+    "p1_five_layers_populated_conceptually": 19,
+    "proposed_typed_affinity_links": 81,
+    "gate_affinities_assigned": 19,
+    "sdtan_affinities_assigned": 19,
+    "transformation_class_affinities_assigned": 19,
+    "runtime_implemented": 0,
+    "cycles_executed": 0,
+    "runtime_validated": 0,
+    "relational_nuclei": 3,
+    "relational_identities": 6,
+    "internal_nucleus_relations": 3,
+    "cross_nucleus_relations": 3,
+    "tri_nucleus_relations": 1,
+    "dimensional_coverage": 3,
+    "derived_rule_candidates": 15,
+    "nested_cycle_phases": 3,
+    "symbolic_relational_views": 18,
+    "symbolic_18_mapping": "PENDING_EXPLICIT_DECOMPOSITION",
+    "proposed_unique_undirected_affinity_pairs": 47,
+    "affinity_graph_state": "PROPOSED_CONCEPTUAL_AFFINITIES_NOT_RUNTIME_DEPENDENCIES",
+    "identity_self_relations": 6,
+    "total_explicit_relations": 13,
+    "depth_relation_ref": "REL-VL-001",
+    "depth_foundation_ref": "F-VL-001",
+    "relation_continuity_boundary": "CONTINUITY_NOT_REQUIRED_FOR_RELATION_EXISTENCE; REQUIRED_FOR_DEPTH"
   }
 }

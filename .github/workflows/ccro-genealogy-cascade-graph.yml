@@ -75,6 +75,9 @@ jobs:
           assert len(self_control_meta["p1_layer_node_ids"]) == 5
           assert len(self_control_meta["nutrition_class_node_ids"]) == 6
           assert nodes["RO-ORG-18"]["source_record"]["t1_mapping_state"] == "VARIANTS_PRESERVED_NO_EXCLUSIVE_SELECTION"
+          assert all(f"GAP-{i:03d}" in nodes for i in range(1, 11))
+          assert nodes["GAP-004"]["status"] == "BLOCKED_SOURCE"
+          assert nodes["GAP-010"]["status"] == "NOT_DEMONSTRATED"
           assert nodes["R_ro-5"]["kind"] == "RULE"
           assert ("R_ro-5", "GAP-RO-GATE-1-2-UNIVERSES", "DEPENDS_ON") in {
               (edge["source_id"], edge["target_id"], edge["relation"]) for edge in graph["edges"]

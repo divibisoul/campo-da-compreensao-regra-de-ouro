@@ -324,6 +324,6 @@ Nenhuma das 28 fontes está ainda mapeada como suporte validado a DF-F/P/L/R ind
 
 ## 18. Crosswalks candidatos de fontes para F/P/L/R
 
-Foram adicionadas 49 arestas `POTENTIAL_CROSSWALK_TO`, conectando 20 das 28 fontes a registros DF-F/P/L/R. Cada aresta possui justificativa, não-equivalência, pressupostos e limite de escopo; todas são `PROPOSED / CANDIDATE_UNVALIDATED`. Oito fontes continuam sem proposta de crosswalk.
+Foram registradas 49 relações fonte→DF-F/P/L/R, conectando 20 das 28 fontes. Após revisão direta das Recomendações W3C, 47 permanecem `POTENTIAL_CROSSWALK_TO / PROPOSED / CANDIDATE_UNVALIDATED` e duas foram classificadas como `SUPPORTS / VALIDATED_PARTIAL_SUPPORT` para DF-P04. Cada relação conserva justificativa, não-equivalência, pressupostos e limite de escopo.
 
-O registro mantém `semantic_crosswalks_validated = 0`. Nenhuma relação foi promovida a `SUPPORTS` ou `DERIVES_FROM`; não foi criada genealogia F→P→L→R por inferência. O gap de revisão continua BLOCKED_SOURCE. CI #103 aprovou 353 testes e verifica explicitamente que esses vínculos permaneçam candidatos. Grafo: 329 nós/616 relações.
+O registro mantém `semantic_crosswalks_validated = 2` e apenas um registro DF-F/P/L/R com suporte parcial validado. DF-P04 continua CANDIDATE; nenhum vínculo `DERIVES_FROM` foi criado. Oito fontes continuam sem proposta de crosswalk. O gap global permanece BLOCKED_SOURCE. CI #112 aprovou 354 testes e verifica os estados e evidências. Grafo: 329 nós/616 relações.

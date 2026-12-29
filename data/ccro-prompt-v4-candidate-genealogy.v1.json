@@ -10,7 +10,12 @@
     "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-25",
     "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-26",
     "RECOVERED_PROMPT_FAMILY_SUMMARY_2026-12-27",
-    "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+    "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE",
+    "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+    "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+    "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+    "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+    "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
   ],
   "nodes": [
     {
@@ -981,6 +986,263 @@
       "provenance_refs": [
         "USER_MESSAGE_2026-12-29_AUDIT_RESTRUCTURE_DUAL_EXECUTION_TRIUNE",
         "backup_prompt_regra_de_ouro_nou_rgo(3).md#L1292-L1427"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SYSTEM-GLOBAL",
+      "kind": "ORGANISM",
+      "label": "MAR — Organismo Integrador; grafo documental, não runtime SOUL",
+      "status": "CANDIDATE",
+      "source_detail_state": "DOCUMENTARY_GRAPH_NOT_RUNTIME",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "CAP-ROG-01",
+      "kind": "CAPABILITY",
+      "label": "Regra de Ouro como capacidade interna do Campo; não é o Campo inteiro nem autoridade externa",
+      "status": "CANDIDATE",
+      "source_detail_state": "CONCEPTUAL_SPECIFICATION_NOT_RUNTIME",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "PRIN-RECIP-01",
+      "kind": "PRINCIPLE",
+      "label": "Princípio da Reciprocidade Evolutiva: capacidades e Campo examinam-se e aperfeiçoam-se reciprocamente, preservando identidade, proveniência, limites e histórico",
+      "status": "CANDIDATE",
+      "source_detail_state": "PROPOSED_FOR_INCORPORATION",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "PROC-RECIP-01",
+      "kind": "PROCESS",
+      "label": "Motor de Reciprocidade: processo coordenador proposto para revisão mútua; não duplica M07 nem cria módulo adicional",
+      "status": "CANDIDATE",
+      "source_detail_state": "PROPOSED_NOT_IMPLEMENTED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "M01",
+      "kind": "MECHANISM",
+      "label": "M01 — Auditoria Forense Universal: Descobrir, mapear, examinar e produzir findings com evidência e cobertura.",
+      "status": "RECEIVED",
+      "source_detail_state": "MODULE_DEFINITION_RECEIVED_RUNTIME_NOT_REVALIDATED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Módulos_M01_M10",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "M02",
+      "kind": "MECHANISM",
+      "label": "M02 — Inventário Total: Catalogar, tipar, relacionar, indexar e preservar itens e proveniência.",
+      "status": "RECEIVED",
+      "source_detail_state": "MODULE_DEFINITION_RECEIVED_RUNTIME_NOT_REVALIDATED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Módulos_M01_M10",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "M03",
+      "kind": "MECHANISM",
+      "label": "M03 — Transmutação Estrutural: Converter falha/lacuna em correção, método, capacidade ou configuração derivada.",
+      "status": "RECEIVED",
+      "source_detail_state": "MODULE_DEFINITION_RECEIVED_RUNTIME_NOT_REVALIDATED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Módulos_M01_M10",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "M04",
+      "kind": "MECHANISM",
+      "label": "M04 — Filtros e Integridade: Verificar consistência, contradições, circularidade, viés e erro de categoria.",
+      "status": "RECEIVED",
+      "source_detail_state": "MODULE_DEFINITION_RECEIVED_RUNTIME_NOT_REVALIDATED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Módulos_M01_M10",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "M05",
+      "kind": "MECHANISM",
+      "label": "M05 — Medição Operacional: Medir com unidade, método, amostra, denominador e limites declarados.",
+      "status": "RECEIVED",
+      "source_detail_state": "MODULE_DEFINITION_RECEIVED_RUNTIME_NOT_REVALIDATED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Módulos_M01_M10",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "M06",
+      "kind": "MECHANISM",
+      "label": "M06 — Regulador de Relações: Regular relações entre polos quando houver variáveis comparáveis e critério válido.",
+      "status": "RECEIVED",
+      "source_detail_state": "MODULE_DEFINITION_RECEIVED_RUNTIME_NOT_REVALIDATED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Módulos_M01_M10",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "M07",
+      "kind": "MECHANISM",
+      "label": "M07 — Núcleo Metacognitivo: Auditar entendimento, inferências, vieses, limites e estado do executor.",
+      "status": "RECEIVED",
+      "source_detail_state": "MODULE_DEFINITION_RECEIVED_RUNTIME_NOT_REVALIDATED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Módulos_M01_M10",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "M08",
+      "kind": "MECHANISM",
+      "label": "M08 — Adaptador e Aprendizagem: Atualizar modelo com evidência, sem apagar versões anteriores.",
+      "status": "RECEIVED",
+      "source_detail_state": "MODULE_DEFINITION_RECEIVED_RUNTIME_NOT_REVALIDATED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Módulos_M01_M10",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "M09",
+      "kind": "MECHANISM",
+      "label": "M09 — Orquestrador Central: Coordenar estados locais e globais, paralelismo, dependências e reentrada.",
+      "status": "RECEIVED",
+      "source_detail_state": "MODULE_DEFINITION_RECEIVED_RUNTIME_NOT_REVALIDATED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Módulos_M01_M10",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "M10",
+      "kind": "MECHANISM",
+      "label": "M10 — Repositório Evolutivo: Preservar fontes, eventos, versões, evidências, decisões e histórico.",
+      "status": "RECEIVED",
+      "source_detail_state": "MODULE_DEFINITION_RECEIVED_RUNTIME_NOT_REVALIDATED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Módulos_M01_M10",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DG-01",
+      "kind": "MECHANISM",
+      "label": "DG-01 — Entrada universal e preservação: Receber qualquer objeto autorizado e preservar fonte, contexto e estado original.",
+      "status": "RECEIVED",
+      "source_detail_state": "FUNCTIONAL_SPECIFICATION_NOT_RUNTIME",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Digestão_DG"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DG-02",
+      "kind": "MECHANISM",
+      "label": "DG-02 — Trituração e segmentação: Dividir o insumo em partes rastreáveis sem perder o vínculo com o todo.",
+      "status": "RECEIVED",
+      "source_detail_state": "FUNCTIONAL_SPECIFICATION_NOT_RUNTIME",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Digestão_DG"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DG-03",
+      "kind": "MECHANISM",
+      "label": "DG-03 — Digestão semântica e crítica: Separar afirmações, conceitos, definições, evidências, hipóteses, normas e mecanismos; submeter claims a crítica e contraexemplos.",
+      "status": "RECEIVED",
+      "source_detail_state": "FUNCTIONAL_SPECIFICATION_NOT_RUNTIME",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Digestão_DG"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DG-04",
+      "kind": "MECHANISM",
+      "label": "DG-04 — Escaneamento simultâneo multilateral: Avaliar o insumo em paralelo pelas plantas, objetos, lentes, métodos, casos, valores e estado do próprio organismo.",
+      "status": "RECEIVED",
+      "source_detail_state": "FUNCTIONAL_SPECIFICATION_NOT_RUNTIME",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Digestão_DG"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DG-05",
+      "kind": "MECHANISM",
+      "label": "DG-05 — Absorção seletiva: Aceitar integral/parcialmente, colocar em quarentena/reserva ou rejeitar com justificativa rastreável.",
+      "status": "RECEIVED",
+      "source_detail_state": "FUNCTIONAL_SPECIFICATION_NOT_RUNTIME",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Digestão_DG"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DG-06",
+      "kind": "MECHANISM",
+      "label": "DG-06 — Distribuição e recombinação: Encaminhar elementos para memória, relações, aplicações, hipóteses e configurações derivadas.",
+      "status": "RECEIVED",
+      "source_detail_state": "FUNCTIONAL_SPECIFICATION_NOT_RUNTIME",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Digestão_DG"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DG-07",
+      "kind": "MECHANISM",
+      "label": "DG-07 — Excreção, homeostase e retroalimentação: Isolar ruído/resíduos, registrar lacunas, controlar saturação, atualizar estado e rever conexões.",
+      "status": "RECEIVED",
+      "source_detail_state": "FUNCTIONAL_SPECIFICATION_NOT_RUNTIME",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Digestão_DG"
       ],
       "evidence_refs": []
     }
@@ -2836,6 +3098,591 @@
         "backup_prompt_regra_de_ouro_nou_rgo(3).md#L1292-L1427"
       ],
       "evidence_refs": []
+    },
+    {
+      "id": "E-MAR-HAS-CAP-ROG",
+      "source_id": "SYSTEM-GLOBAL",
+      "target_id": "CAP-ROG-01",
+      "relation": "HAS_INTERNAL_CAPABILITY",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CAP-USES-M01",
+      "source_id": "CAP-ROG-01",
+      "target_id": "M01",
+      "relation": "USES_MODULE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CAP-USES-M02",
+      "source_id": "CAP-ROG-01",
+      "target_id": "M02",
+      "relation": "USES_MODULE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CAP-USES-M03",
+      "source_id": "CAP-ROG-01",
+      "target_id": "M03",
+      "relation": "USES_MODULE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CAP-USES-M04",
+      "source_id": "CAP-ROG-01",
+      "target_id": "M04",
+      "relation": "USES_MODULE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CAP-USES-M05",
+      "source_id": "CAP-ROG-01",
+      "target_id": "M05",
+      "relation": "USES_MODULE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CAP-USES-M08",
+      "source_id": "CAP-ROG-01",
+      "target_id": "M08",
+      "relation": "USES_MODULE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CAP-USES-M10",
+      "source_id": "CAP-ROG-01",
+      "target_id": "M10",
+      "relation": "USES_MODULE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-MAR-HAS-M01",
+      "source_id": "SYSTEM-GLOBAL",
+      "target_id": "M01",
+      "relation": "HAS_INTERNAL_MODULE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-MAR-HAS-M02",
+      "source_id": "SYSTEM-GLOBAL",
+      "target_id": "M02",
+      "relation": "HAS_INTERNAL_MODULE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-MAR-HAS-M03",
+      "source_id": "SYSTEM-GLOBAL",
+      "target_id": "M03",
+      "relation": "HAS_INTERNAL_MODULE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-MAR-HAS-M04",
+      "source_id": "SYSTEM-GLOBAL",
+      "target_id": "M04",
+      "relation": "HAS_INTERNAL_MODULE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-MAR-HAS-M05",
+      "source_id": "SYSTEM-GLOBAL",
+      "target_id": "M05",
+      "relation": "HAS_INTERNAL_MODULE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-MAR-HAS-M06",
+      "source_id": "SYSTEM-GLOBAL",
+      "target_id": "M06",
+      "relation": "HAS_INTERNAL_MODULE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-MAR-HAS-M07",
+      "source_id": "SYSTEM-GLOBAL",
+      "target_id": "M07",
+      "relation": "HAS_INTERNAL_MODULE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-MAR-HAS-M08",
+      "source_id": "SYSTEM-GLOBAL",
+      "target_id": "M08",
+      "relation": "HAS_INTERNAL_MODULE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-MAR-HAS-M09",
+      "source_id": "SYSTEM-GLOBAL",
+      "target_id": "M09",
+      "relation": "HAS_INTERNAL_MODULE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-MAR-HAS-M10",
+      "source_id": "SYSTEM-GLOBAL",
+      "target_id": "M10",
+      "relation": "HAS_INTERNAL_MODULE",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-M07-AUDITS-CAP",
+      "source_id": "M07",
+      "target_id": "CAP-ROG-01",
+      "relation": "AUDITS_CAPABILITY",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CAP-AUDITS-SYSTEM",
+      "source_id": "CAP-ROG-01",
+      "target_id": "SYSTEM-GLOBAL",
+      "relation": "AUDITS_INTEGRATING_SYSTEM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-SYSTEM-REFINES-CAP",
+      "source_id": "SYSTEM-GLOBAL",
+      "target_id": "CAP-ROG-01",
+      "relation": "EVALUATES_AND_REFINES_CAPABILITY",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PROC-COORD-CAP",
+      "source_id": "PROC-RECIP-01",
+      "target_id": "CAP-ROG-01",
+      "relation": "COORDINATES_RECIPROCAL_REVIEW",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PROC-COORD-SYSTEM",
+      "source_id": "PROC-RECIP-01",
+      "target_id": "SYSTEM-GLOBAL",
+      "relation": "COORDINATES_RECIPROCAL_REVIEW",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRIN-GOVERNS-CAP",
+      "source_id": "PRIN-RECIP-01",
+      "target_id": "CAP-ROG-01",
+      "relation": "GOVERNS_RELATIONSHIP_NOT_HIERARCHY",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRIN-GOVERNS-SYSTEM",
+      "source_id": "PRIN-RECIP-01",
+      "target_id": "SYSTEM-GLOBAL",
+      "relation": "GOVERNS_RELATIONSHIP_NOT_HIERARCHY",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRIN-CROSSWALK-P1",
+      "source_id": "PRIN-RECIP-01",
+      "target_id": "CCRO-UE-P1",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PRIN-CROSSWALK-P4",
+      "source_id": "PRIN-RECIP-01",
+      "target_id": "CCRO-UE-P4",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CAP-CROSSWALK-RO",
+      "source_id": "CAP-ROG-01",
+      "target_id": "CCRO-FIELD-GOLDEN-RULE",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CAP-CROSSWALK-DUAL",
+      "source_id": "CAP-ROG-01",
+      "target_id": "CCRO-OP-DUAL",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-CAP-CROSSWALK-TRIUNE",
+      "source_id": "CAP-ROG-01",
+      "target_id": "CCRO-OP-TRIUNE",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PROC-CROSSWALK-M07",
+      "source_id": "PROC-RECIP-01",
+      "target_id": "M07",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-PROC-CROSSWALK-M09",
+      "source_id": "PROC-RECIP-01",
+      "target_id": "M09",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-MAR-HAS-DG01",
+      "source_id": "SYSTEM-GLOBAL",
+      "target_id": "DG-01",
+      "relation": "HAS_INTERNAL_FUNCTION",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-MAR-HAS-DG02",
+      "source_id": "SYSTEM-GLOBAL",
+      "target_id": "DG-02",
+      "relation": "HAS_INTERNAL_FUNCTION",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-MAR-HAS-DG03",
+      "source_id": "SYSTEM-GLOBAL",
+      "target_id": "DG-03",
+      "relation": "HAS_INTERNAL_FUNCTION",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-MAR-HAS-DG04",
+      "source_id": "SYSTEM-GLOBAL",
+      "target_id": "DG-04",
+      "relation": "HAS_INTERNAL_FUNCTION",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-MAR-HAS-DG05",
+      "source_id": "SYSTEM-GLOBAL",
+      "target_id": "DG-05",
+      "relation": "HAS_INTERNAL_FUNCTION",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-MAR-HAS-DG06",
+      "source_id": "SYSTEM-GLOBAL",
+      "target_id": "DG-06",
+      "relation": "HAS_INTERNAL_FUNCTION",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-MAR-HAS-DG07",
+      "source_id": "SYSTEM-GLOBAL",
+      "target_id": "DG-07",
+      "relation": "HAS_INTERNAL_FUNCTION",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Nós",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Arestas_298",
+        "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-18",
+        "records/sources/backup_prompt_regra_de_ouro_nou_rgo.md#SECTION-5"
+      ],
+      "evidence_refs": []
     }
   ],
   "layers": [
@@ -3071,6 +3918,75 @@
         "E-CCRO-OP-SKILL-TRIUNE"
       ],
       "recorded_at": "2026-12-29T23:00:00Z"
+    },
+    {
+      "layer_id": "MAR-RECIPROCITY-AND-MODULE-CROSSWALK-20261229",
+      "source_ref": "records/sources/Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt#TAB-Reciprocidade_v1",
+      "added_node_ids": [
+        "SYSTEM-GLOBAL",
+        "CAP-ROG-01",
+        "PRIN-RECIP-01",
+        "PROC-RECIP-01",
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10",
+        "DG-01",
+        "DG-02",
+        "DG-03",
+        "DG-04",
+        "DG-05",
+        "DG-06",
+        "DG-07"
+      ],
+      "added_edge_ids": [
+        "E-MAR-HAS-CAP-ROG",
+        "E-CAP-USES-M01",
+        "E-CAP-USES-M02",
+        "E-CAP-USES-M03",
+        "E-CAP-USES-M04",
+        "E-CAP-USES-M05",
+        "E-CAP-USES-M08",
+        "E-CAP-USES-M10",
+        "E-MAR-HAS-M01",
+        "E-MAR-HAS-M02",
+        "E-MAR-HAS-M03",
+        "E-MAR-HAS-M04",
+        "E-MAR-HAS-M05",
+        "E-MAR-HAS-M06",
+        "E-MAR-HAS-M07",
+        "E-MAR-HAS-M08",
+        "E-MAR-HAS-M09",
+        "E-MAR-HAS-M10",
+        "E-M07-AUDITS-CAP",
+        "E-CAP-AUDITS-SYSTEM",
+        "E-SYSTEM-REFINES-CAP",
+        "E-PROC-COORD-CAP",
+        "E-PROC-COORD-SYSTEM",
+        "E-PRIN-GOVERNS-CAP",
+        "E-PRIN-GOVERNS-SYSTEM",
+        "E-PRIN-CROSSWALK-P1",
+        "E-PRIN-CROSSWALK-P4",
+        "E-CAP-CROSSWALK-RO",
+        "E-CAP-CROSSWALK-DUAL",
+        "E-CAP-CROSSWALK-TRIUNE",
+        "E-PROC-CROSSWALK-M07",
+        "E-PROC-CROSSWALK-M09",
+        "E-MAR-HAS-DG01",
+        "E-MAR-HAS-DG02",
+        "E-MAR-HAS-DG03",
+        "E-MAR-HAS-DG04",
+        "E-MAR-HAS-DG05",
+        "E-MAR-HAS-DG06",
+        "E-MAR-HAS-DG07"
+      ],
+      "recorded_at": "2026-12-29T23:30:00Z"
     }
   ],
   "operation_topology": {

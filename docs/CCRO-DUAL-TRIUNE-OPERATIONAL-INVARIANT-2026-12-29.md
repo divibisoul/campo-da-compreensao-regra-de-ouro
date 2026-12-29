@@ -318,3 +318,14 @@ Todos os 51 registros permanecem `CANDIDATE / SUMMARY_ONLY`. As 14 leis conserva
 Não foram criadas arestas F→P→L→R entre esses candidatos, pois o registro não fornece uma genealogia primária por item. O gap `GAP-DISCIPLINE-PRIMARY-SOURCES-CROSSWALK` exige fontes primárias, domínio de validade, condições de falha, evidências e crosswalk semântico antes da promoção.
 
 O grafo CC–RO está agora em **300 nós e 538 relações**. CI #76 aprovou 351 testes, suítes focadas, wheel 0.7.0, paridade do modelo empacotado e proveniência. Essa aprovação valida a preservação e os contratos do registro candidato, não a verdade científica dos 51 itens.
+
+
+## 19. Fontes normativas, formais e científicas recuperadas
+
+Foi criado `data/ccro-discipline-primary-sources.v1.json` e sua documentação humana. O registro contém 13 fontes: SWEBOK V4.0a; W3C PROV-DM e PROV-O; prova CAP de Gilbert–Lynch; Turing 1936; Cook 1971; FLP 1985; backpropagation 1986; Transformer 2017; NIST AI RMF 1.0; NIST AI 600-1; NIST SSDF 1.1; ISO/IEC 25010:2023.
+
+Cada fonte preserva tipo epistemológico, escopo, o que sustenta e limitações. A tipagem impede confundir corpo de conhecimento, recomendação, padrão, modelo conceitual, algoritmo, resultado empírico e teorema.
+
+**Nenhuma das 13 fontes foi ainda mapeada como suporte validado a um DF-F/P/L/R individual.** O gap de crosswalk permanece BLOCKED_SOURCE; o catálogo de 51 candidatos continua SUMMARY_ONLY. Não há promoção por semelhança lexical.
+
+O grafo CC–RO está em **314 nós e 552 relações**. CI #84 aprovou **352 testes**, incluindo o novo contrato de fontes primárias, todas as suítes focadas, wheel 0.7.0, paridade do modelo empacotado e proveniência.

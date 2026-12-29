@@ -125,3 +125,16 @@ Reabrir quando:
 Este documento e a atualização do grafo representam reconciliação documental/estrutural candidata. A validação automatizada do contrato comprova apenas a topologia representada no arquivo. Não comprova, isoladamente, integração do motor, persistência durável, execução federada ou fruto operacional validado.
 
 **Estado:** `CANDIDATE / ADDITIVE_OPERATIONAL_RECONCILIATION`.
+
+
+## 9. Finding de integração: destino de feedback sem interação correspondente
+
+- **Finding:** `F-REL-001` — o registro `domain_registry.fruit_feedback.feeds_back_to` continha cinco destinos, mas `generation_contract.fruit_relations.feedback_targets` e `interactions` representavam apenas quatro deles.
+- **Causa localizada:** a nova regra `RULE-UNIVERSAL-CCRO-APPLICATION-001` foi adicionada à genealogia e ao contrato de feedback, mas sua interação explícita com o fruto não foi acrescentada. O preflight de `relational_core.py` bloqueava o modelo por essa divergência.
+- **Correção aditiva:** foi incluída a interação `FRUIT-INTERACTION-006`, com estado `NOT_OBSERVED`, preservando a distinção entre fruto, relação e regra. Não foi promovido nenhum fruto a observado ou validado.
+- **Correção de distribuição:** a cópia empacotada `src/ccro_cycle/data/relational-core.v1.json` foi sincronizada byte a byte com o modelo canônico `data/relational-core.v1.json`.
+- **Prevenção:** o validador agora exige cobertura de interação para cada destino explícito de feedback e preservação da identidade do fruto em cada interação.
+- **Testes acrescentados:** cobertura integral dos destinos e rejeição de uma interação removida.
+- **Estado:** implementação documental e de código registrada; aprovação dos testes focados e do conjunto completo depende da execução de CI subsequente. Não declarar resolução global antes do read-back.
+
+Este finding é um exemplo da dualidade em operação: a auditoria identificou a inconsistência entre registros; a reestruturação corrigiu os dois lados e reforçou o validador; a execução de CI deverá verificar a correção e devolver seus resultados ao mesmo mapa.

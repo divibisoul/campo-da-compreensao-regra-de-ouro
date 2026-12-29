@@ -87,6 +87,9 @@ jobs:
           assert len(family_meta["failure_mode_node_ids"]) == 5
           assert len(family_meta["lifecycle_stage_node_ids"]) == 10
           assert len(family_meta["recursive_relation_node_ids"]) == 4
+          malformed_graph = json.loads(json.dumps(graph))
+          malformed_graph["edges"][0]["source_id"] = []
+          assert not validate_genealogy_graph(malformed_graph)["valid"]
           assert "GAP-CCRO-FAM-RG-CROSSWALK" in nodes
           assert all(f"GAP-{i:03d}" in nodes for i in range(1, 11))
           assert nodes["GAP-004"]["status"] == "BLOCKED_SOURCE"

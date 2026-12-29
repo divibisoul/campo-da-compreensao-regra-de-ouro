@@ -23,7 +23,8 @@
     "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION",
     "data/manifestations.v6.json",
     "data/ccro-rule-family-inventory.v1.json",
-    "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
+    "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+    "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
   ],
   "nodes": [
     {
@@ -6864,6 +6865,980 @@
         "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
       ],
       "evidence_refs": []
+    },
+    {
+      "id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "kind": "DISCIPLINE_FPLR_INVENTORY",
+      "label": "Registro candidato F→P→L→R transversal por disciplinas; não canônico, sem fonte primária por registro.",
+      "status": "CANDIDATE",
+      "source_detail_state": "CANDIDATE_READY_FOR_DOMAIN_REVIEW",
+      "source_record": {
+        "domain_catalog": [
+          {
+            "name": "Matemática discreta e lógica",
+            "fundamentals_priority": "Conjuntos, relações, funções, lógica proposicional/predicativa, provas.",
+            "principles_restrictions": "Consistência, validade, inferência, limites formais."
+          },
+          {
+            "name": "Teoria dos grafos e hipergrafos",
+            "fundamentals_priority": "Nós, arestas, hip arestas, multigrafos, ciclos, conectividade.",
+            "principles_restrictions": "Relações tipadas, ciclos válidos, proveniência por aresta."
+          },
+          {
+            "name": "Teoria dos tipos e linguagens",
+            "fundamentals_priority": "Tipos, valores, semântica, composição, recursão, compilação.",
+            "principles_restrictions": "Invariantes, contratos, representação de estados inválidos."
+          },
+          {
+            "name": "Algoritmos e complexidade",
+            "fundamentals_priority": "Busca, ordenação, grafos, otimização, limites assintóticos.",
+            "principles_restrictions": "Custo, terminação, completude, aproximação."
+          },
+          {
+            "name": "Engenharia de software",
+            "fundamentals_priority": "Requisitos, arquitetura, módulos, APIs, testes, evolução.",
+            "principles_restrictions": "Coesão, acoplamento, compatibilidade, reversibilidade."
+          },
+          {
+            "name": "Bancos e engenharia de dados",
+            "fundamentals_priority": "Modelagem, transações, índices, eventos, linhagem.",
+            "principles_restrictions": "Integridade, consistência, idempotência, recuperação."
+          },
+          {
+            "name": "Sistemas distribuídos",
+            "fundamentals_priority": "Mensagens, relógios, consenso, replicação, falhas parciais.",
+            "principles_restrictions": "Consistência, disponibilidade, coordenação, observabilidade."
+          },
+          {
+            "name": "Redes neurais e ML",
+            "fundamentals_priority": "Representação, dados, parâmetros, otimização, generalização.",
+            "principles_restrictions": "Validação, robustez, incerteza, drift, avaliação."
+          },
+          {
+            "name": "IA generativa e agentes",
+            "fundamentals_priority": "Modelos, contexto, memória, ferramentas, planejamento, supervisão.",
+            "principles_restrictions": "Limites de autonomia, avaliação, rastreabilidade, controle."
+          },
+          {
+            "name": "AGI e superinteligência",
+            "fundamentals_priority": "Definições operacionais, avaliação geral, agência, capacidades.",
+            "principles_restrictions": "Não há consenso universal de definição; claims exigem critérios e evidências."
+          },
+          {
+            "name": "Segurança e privacidade",
+            "fundamentals_priority": "Ameaças, identidade, autorização, criptografia, dados pessoais.",
+            "principles_restrictions": "Menor privilégio, defesa em profundidade, minimização e auditoria."
+          },
+          {
+            "name": "Sistemas adaptativos e cibernética",
+            "fundamentals_priority": "Feedback, controle, estabilidade, observação, adaptação.",
+            "principles_restrictions": "Estabilidade, atraso, saturação, limites e efeitos não intencionais."
+          },
+          {
+            "name": "Ciência cognitiva e fatores humanos",
+            "fundamentals_priority": "Atenção, memória, decisão, interação humano-sistema.",
+            "principles_restrictions": "Carga cognitiva, supervisão, explicabilidade e erro humano."
+          },
+          {
+            "name": "Métodos científicos e estatística",
+            "fundamentals_priority": "Hipóteses, experimentos, causalidade, amostragem, incerteza.",
+            "principles_restrictions": "Falsificabilidade, replicação, validade externa, controle de vieses."
+          },
+          {
+            "name": "Sistemas socio-técnicos e governança",
+            "fundamentals_priority": "Pessoas, processos, instituições, incentivos, impactos.",
+            "principles_restrictions": "Responsabilidade, contestabilidade, equidade, prestação de contas."
+          }
+        ],
+        "counts": {
+          "foundations": 6,
+          "principles": 15,
+          "laws": 14,
+          "rules": 16
+        },
+        "primary_source_per_record_recovered": 0,
+        "crosswalk_state": "CANDIDATE_ONLY"
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-F01",
+      "kind": "FOUNDATION",
+      "label": "DF-F01 — Identidade e distinção",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-F01",
+        "name": "Identidade e distinção",
+        "meaning": "Todo elemento registrável precisa de identidade estável sem perder sua possibilidade de participar de relações.",
+        "relations_to_investigate": "Tipos, entidades, nós, eventos, agentes, versões."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-F02",
+      "kind": "FOUNDATION",
+      "label": "DF-F02 — Relação tipada",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-F02",
+        "name": "Relação tipada",
+        "meaning": "Relações têm identidade, direção, tipo, contexto e proveniência próprios.",
+        "relations_to_investigate": "Grafos, hipergrafos, dependências, causalidade, composição."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-F03",
+      "kind": "FOUNDATION",
+      "label": "DF-F03 — Estado e transformação",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-F03",
+        "name": "Estado e transformação",
+        "meaning": "Estado observado, evento, intenção, comando e transformação são categorias diferentes.",
+        "relations_to_investigate": "Máquinas de estado, event sourcing, workflows, runtime."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-F04",
+      "kind": "FOUNDATION",
+      "label": "DF-F04 — Informação e representação",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-F04",
+        "name": "Informação e representação",
+        "meaning": "Dados representam aspectos de um domínio, mas não esgotam o domínio representado.",
+        "relations_to_investigate": "Semântica, modelos, schemas, embeddings, conhecimento."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-F05",
+      "kind": "FOUNDATION",
+      "label": "DF-F05 — Evidência e observabilidade",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-F05",
+        "name": "Evidência e observabilidade",
+        "meaning": "Afirmações sobre execução dependem de evidência adequada ao tipo de alegação.",
+        "relations_to_investigate": "Testes, logs, métricas, traces, provas, experimentos."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-F06",
+      "kind": "FOUNDATION",
+      "label": "DF-F06 — Limites e recursos finitos",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-F06",
+        "name": "Limites e recursos finitos",
+        "meaning": "Execuções computacionais ocorrem sob limites de tempo, memória, orçamento, autoridade e ambiente.",
+        "relations_to_investigate": "Recursão, agentes, busca, otimização, sistemas distribuídos."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-P01",
+      "kind": "PRINCIPLE",
+      "label": "DF-P01 — Separar identidade, tipo, instância e representação.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-P01",
+        "principle": "Separar identidade, tipo, instância e representação.",
+        "discipline_of_origin": "Teoria dos tipos, modelagem de domínio.",
+        "application_to_soul": "Evitar que um rótulo ou uma notação substitua a entidade e sua história."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-P02",
+      "kind": "PRINCIPLE",
+      "label": "DF-P02 — Preservar invariantes durante transformação.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-P02",
+        "principle": "Preservar invariantes durante transformação.",
+        "discipline_of_origin": "Métodos formais, engenharia de software.",
+        "application_to_soul": "Mudanças devem declarar o que pode mudar e o que deve permanecer."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-P03",
+      "kind": "PRINCIPLE",
+      "label": "DF-P03 — Tipar relações e não inferir equivalência por semelhança lexical.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-P03",
+        "principle": "Tipar relações e não inferir equivalência por semelhança lexical.",
+        "discipline_of_origin": "Grafos, ontologias, integração de dados.",
+        "application_to_soul": "Distinguir DERIVES_FROM, DEPENDS_ON, SUPPORTS, EXTENDS, CONFLICTS_WITH e analogias."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-P04",
+      "kind": "PRINCIPLE",
+      "label": "DF-P04 — Preservar proveniência e linhagem dos dados.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-P04",
+        "principle": "Preservar proveniência e linhagem dos dados.",
+        "discipline_of_origin": "Engenharia de dados, ciência aberta.",
+        "application_to_soul": "Cada F/P/L/R deve apontar para fonte, versão, trecho e cadeia de transformação."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-P05",
+      "kind": "PRINCIPLE",
+      "label": "DF-P05 — Separar especificação, implementação, teste, observação e validação.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-P05",
+        "principle": "Separar especificação, implementação, teste, observação e validação.",
+        "discipline_of_origin": "Verificação e validação.",
+        "application_to_soul": "Não promover um projeto documental a capacidade operacional."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-P06",
+      "kind": "PRINCIPLE",
+      "label": "DF-P06 — Projetar para falhas parciais e incerteza.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-P06",
+        "principle": "Projetar para falhas parciais e incerteza.",
+        "discipline_of_origin": "Sistemas distribuídos, confiabilidade.",
+        "application_to_soul": "Bloqueios, timeout, dados ausentes e divergências devem ter estados explícitos."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-P07",
+      "kind": "PRINCIPLE",
+      "label": "DF-P07 — Preferir mudança incremental, reversível e auditável.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-P07",
+        "principle": "Preferir mudança incremental, reversível e auditável.",
+        "discipline_of_origin": "Engenharia de software, SRE.",
+        "application_to_soul": "Branches, PRs, migrações, rollback e read-back; nunca reescrever histórico sem autorização."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-P08",
+      "kind": "PRINCIPLE",
+      "label": "DF-P08 — Evitar autoridade e estado duplicados.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-P08",
+        "principle": "Evitar autoridade e estado duplicados.",
+        "discipline_of_origin": "Arquitetura distribuída, DDD.",
+        "application_to_soul": "Reutilizar ownership, contratos, motores e ledgers existentes; não criar concorrentes."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-P09",
+      "kind": "PRINCIPLE",
+      "label": "DF-P09 — Tratar ciclos relacionais e causalidade temporal separadamente.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-P09",
+        "principle": "Tratar ciclos relacionais e causalidade temporal separadamente.",
+        "discipline_of_origin": "Teoria dos grafos, event sourcing.",
+        "application_to_soul": "Grafo pode conter ciclos; sequência de eventos preserva ordem e causalidade."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-P10",
+      "kind": "PRINCIPLE",
+      "label": "DF-P10 — Validar generalização fora do conjunto de desenvolvimento.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-P10",
+        "principle": "Validar generalização fora do conjunto de desenvolvimento.",
+        "discipline_of_origin": "Aprendizado de máquina, estatística.",
+        "application_to_soul": "Separar treino/validação/teste, avaliar drift, robustez e distribuição."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-P11",
+      "kind": "PRINCIPLE",
+      "label": "DF-P11 — Aplicar menor privilégio e supervisão proporcional ao risco.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-P11",
+        "principle": "Aplicar menor privilégio e supervisão proporcional ao risco.",
+        "discipline_of_origin": "Segurança, governança de agentes.",
+        "application_to_soul": "Agentes e ferramentas só executam ações dentro de escopo autorizado e observável."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-P12",
+      "kind": "PRINCIPLE",
+      "label": "DF-P12 — Explicitar hipóteses, condições e limites de cada afirmação.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-P12",
+        "principle": "Explicitar hipóteses, condições e limites de cada afirmação.",
+        "discipline_of_origin": "Ciência, lógica, métodos formais.",
+        "application_to_soul": "Uma regularidade empírica ou teorema condicionado não vira lei universal por renomeação."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-P13",
+      "kind": "PRINCIPLE",
+      "label": "DF-P13 — Tornar estados inválidos difíceis de representar.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-P13",
+        "principle": "Tornar estados inválidos difíceis de representar.",
+        "discipline_of_origin": "Type-driven design, schemas.",
+        "application_to_soul": "Schemas e validadores devem rejeitar registros incompletos ou contraditórios."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-P14",
+      "kind": "PRINCIPLE",
+      "label": "DF-P14 — Aprender com contraexemplos sem apagar o histórico anterior.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-P14",
+        "principle": "Aprender com contraexemplos sem apagar o histórico anterior.",
+        "discipline_of_origin": "Método científico, testes baseados em propriedades.",
+        "application_to_soul": "Falhas atualizam hipóteses e regras com proveniência e versão."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-P15",
+      "kind": "PRINCIPLE",
+      "label": "DF-P15 — Manter supervisão humana e contestabilidade em decisões de alto impacto.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-P15",
+        "principle": "Manter supervisão humana e contestabilidade em decisões de alto impacto.",
+        "discipline_of_origin": "IA responsável, fatores humanos.",
+        "application_to_soul": "Explicação, autorização, auditoria e reversibilidade."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-L01",
+      "kind": "LAW",
+      "label": "DF-L01 — Propriedades de um algoritmo só valem sob o modelo, pré-condições e hipóteses demonstrados.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "law_kind": "FORMAL",
+      "source_record": {
+        "id": "DF-L01",
+        "law_kind": "FORMAL",
+        "formulation": "Propriedades de um algoritmo só valem sob o modelo, pré-condições e hipóteses demonstrados.",
+        "scope_and_consequence": "Toda alegação formal aponta para modelo, prova ou teste correspondente."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-L02",
+      "kind": "LAW",
+      "label": "DF-L02 — Nem todo problema bem definido possui algoritmo geral que o resolva para todas as entradas.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "law_kind": "COMPUTABILITY",
+      "source_record": {
+        "id": "DF-L02",
+        "law_kind": "COMPUTABILITY",
+        "formulation": "Nem todo problema bem definido possui algoritmo geral que o resolva para todas as entradas.",
+        "scope_and_consequence": "O SOUL não presume computabilidade universal; registra limites e casos indecidíveis quando aplicável."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-L03",
+      "kind": "LAW",
+      "label": "DF-L03 — Custo computacional depende do algoritmo, tamanho da entrada, representação e modelo de custo.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "law_kind": "COMPLEXITY",
+      "source_record": {
+        "id": "DF-L03",
+        "law_kind": "COMPLEXITY",
+        "formulation": "Custo computacional depende do algoritmo, tamanho da entrada, representação e modelo de custo.",
+        "scope_and_consequence": "Expansão recursiva requer orçamento, limites e análise de complexidade."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-L04",
+      "kind": "LAW",
+      "label": "DF-L04 — Em sistemas distribuídos, atrasos, partições e falhas parciais impedem presumir uma visão global instantânea.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "law_kind": "DISTRIBUTED_SYSTEMS",
+      "source_record": {
+        "id": "DF-L04",
+        "law_kind": "DISTRIBUTED_SYSTEMS",
+        "formulation": "Em sistemas distribuídos, atrasos, partições e falhas parciais impedem presumir uma visão global instantânea.",
+        "scope_and_consequence": "Estado global precisa de protocolo, consistência e evidência explícitos."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-L05",
+      "kind": "LAW",
+      "label": "DF-L05 — Garantias ACID, isolamento, durabilidade e consistência dependem do mecanismo e da configuração efetivamente usados.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "law_kind": "DATABASE",
+      "source_record": {
+        "id": "DF-L05",
+        "law_kind": "DATABASE",
+        "formulation": "Garantias ACID, isolamento, durabilidade e consistência dependem do mecanismo e da configuração efetivamente usados.",
+        "scope_and_consequence": "Não declarar persistência forte sem identificar banco, transação e configuração."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-L06",
+      "kind": "LAW",
+      "label": "DF-L06 — Ciclos são válidos em grafos gerais; DAGs são apropriados somente para relações que exigem aciclicidade, como certas dependências.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "law_kind": "GRAPH_THEORY",
+      "source_record": {
+        "id": "DF-L06",
+        "law_kind": "GRAPH_THEORY",
+        "formulation": "Ciclos são válidos em grafos gerais; DAGs são apropriados somente para relações que exigem aciclicidade, como certas dependências.",
+        "scope_and_consequence": "Não impor aciclicidade ao grafo relacional inteiro; separar relações genealógicas e dependências."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-L07",
+      "kind": "LAW",
+      "label": "DF-L07 — Segurança de tipos é relativa ao sistema de tipos, às fronteiras não verificadas e às hipóteses do programa.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "law_kind": "TYPE_SYSTEMS",
+      "source_record": {
+        "id": "DF-L07",
+        "law_kind": "TYPE_SYSTEMS",
+        "formulation": "Segurança de tipos é relativa ao sistema de tipos, às fronteiras não verificadas e às hipóteses do programa.",
+        "scope_and_consequence": "Schema válido não prova correção semântica ou comportamento runtime."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-L08",
+      "kind": "LAW",
+      "label": "DF-L08 — Conformidade com especificação não é demonstrada apenas pela existência do documento ou do código.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "law_kind": "SOFTWARE",
+      "source_record": {
+        "id": "DF-L08",
+        "law_kind": "SOFTWARE",
+        "formulation": "Conformidade com especificação não é demonstrada apenas pela existência do documento ou do código.",
+        "scope_and_consequence": "Exigir testes, execução observada e critérios de aceitação."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-L09",
+      "kind": "LAW",
+      "label": "DF-L09 — Desempenho em dados de avaliação não garante generalização para distribuições diferentes.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "law_kind": "MACHINE_LEARNING",
+      "source_record": {
+        "id": "DF-L09",
+        "law_kind": "MACHINE_LEARNING",
+        "formulation": "Desempenho em dados de avaliação não garante generalização para distribuições diferentes.",
+        "scope_and_consequence": "Exigir avaliação externa, monitoramento de drift e limites de uso."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-L10",
+      "kind": "LAW",
+      "label": "DF-L10 — Inferências empíricas dependem de desenho, amostragem, incerteza, confundidores e modelo estatístico.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "law_kind": "STATISTICAL",
+      "source_record": {
+        "id": "DF-L10",
+        "law_kind": "STATISTICAL",
+        "formulation": "Inferências empíricas dependem de desenho, amostragem, incerteza, confundidores e modelo estatístico.",
+        "scope_and_consequence": "Registrar população, método, intervalo de incerteza e ameaças à validade."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-L11",
+      "kind": "LAW",
+      "label": "DF-L11 — Segurança absoluta não é inferível de um teste isolado; depende de modelo de ameaça, superfície e controles.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "law_kind": "SECURITY",
+      "source_record": {
+        "id": "DF-L11",
+        "law_kind": "SECURITY",
+        "formulation": "Segurança absoluta não é inferível de um teste isolado; depende de modelo de ameaça, superfície e controles.",
+        "scope_and_consequence": "Registrar ameaças, controles, residual risk e evidência."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-L12",
+      "kind": "LAW",
+      "label": "DF-L12 — Autonomia observada é limitada por ferramentas, permissões, contexto, memória, objetivos e ambiente.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "law_kind": "AGENTIC_SYSTEMS",
+      "source_record": {
+        "id": "DF-L12",
+        "law_kind": "AGENTIC_SYSTEMS",
+        "formulation": "Autonomia observada é limitada por ferramentas, permissões, contexto, memória, objetivos e ambiente.",
+        "scope_and_consequence": "Não inferir AGI, superinteligência ou consciência a partir de autonomia localizada."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-L13",
+      "kind": "LAW",
+      "label": "DF-L13 — Recursão conceitual sem limite não implica execução computacional infinita ou segura.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "law_kind": "RECURSION",
+      "source_record": {
+        "id": "DF-L13",
+        "law_kind": "RECURSION",
+        "formulation": "Recursão conceitual sem limite não implica execução computacional infinita ou segura.",
+        "scope_and_consequence": "Materializar expansões sob orçamento, profundidade, cancelamento e detecção de ciclos."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-L14",
+      "kind": "LAW",
+      "label": "DF-L14 — Correlação, precedência temporal e causalidade são afirmações diferentes.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "law_kind": "CAUSAL_INFERENCE",
+      "source_record": {
+        "id": "DF-L14",
+        "law_kind": "CAUSAL_INFERENCE",
+        "formulation": "Correlação, precedência temporal e causalidade são afirmações diferentes.",
+        "scope_and_consequence": "Arestas causais exigem desenho causal e evidência compatíveis."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-R01",
+      "kind": "RULE",
+      "label": "DF-R01 — Cada registro F/P/L/R deve conter ID estável, definição, classe, escopo, fonte, versão, estado e relações.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-R01",
+        "rule": "Cada registro F/P/L/R deve conter ID estável, definição, classe, escopo, fonte, versão, estado e relações.",
+        "criterion_of_compliance": "Schema válido e proveniência recuperável."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-R02",
+      "kind": "RULE",
+      "label": "DF-R02 — Toda lei deve declarar classe: física, matemática/formal, computacional, empírica, sistêmica ou normativa.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-R02",
+        "rule": "Toda lei deve declarar classe: física, matemática/formal, computacional, empírica, sistêmica ou normativa.",
+        "criterion_of_compliance": "Campo `law_kind` obrigatório; hipóteses registradas."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-R03",
+      "kind": "RULE",
+      "label": "DF-R03 — Toda relação deve declarar tipo, direção, contexto, proveniência e estado de evidência.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-R03",
+        "rule": "Toda relação deve declarar tipo, direção, contexto, proveniência e estado de evidência.",
+        "criterion_of_compliance": "Aresta validada; sem equivalência lexical implícita."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-R04",
+      "kind": "RULE",
+      "label": "DF-R04 — Toda afirmação técnica deve indicar se é teorema, garantia documentada, resultado empírico, convenção ou proposta.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-R04",
+        "rule": "Toda afirmação técnica deve indicar se é teorema, garantia documentada, resultado empírico, convenção ou proposta.",
+        "criterion_of_compliance": "Classificação epistêmica explícita."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-R05",
+      "kind": "RULE",
+      "label": "DF-R05 — Toda recursão executável deve possuir limites de recurso e condição de interrupção.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-R05",
+        "rule": "Toda recursão executável deve possuir limites de recurso e condição de interrupção.",
+        "criterion_of_compliance": "Testes para profundidade, ciclos, cancelamento e orçamento."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-R06",
+      "kind": "RULE",
+      "label": "DF-R06 — Toda integração distribuída deve declarar owner, contrato, identidade de correlação, timeout, retry e comportamento de falha quando aplicável.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-R06",
+        "rule": "Toda integração distribuída deve declarar owner, contrato, identidade de correlação, timeout, retry e comportamento de falha quando aplicável.",
+        "criterion_of_compliance": "Contrato de integração e testes de falha."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-R07",
+      "kind": "RULE",
+      "label": "DF-R07 — Toda alteração persistente deve declarar idempotência, concorrência, recuperação, backup e política de migração pertinentes.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-R07",
+        "rule": "Toda alteração persistente deve declarar idempotência, concorrência, recuperação, backup e política de migração pertinentes.",
+        "criterion_of_compliance": "Testes de recuperação e read-back."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-R08",
+      "kind": "RULE",
+      "label": "DF-R08 — Toda mudança de modelo de ML deve versionar dados, código, parâmetros, avaliação e ambiente.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-R08",
+        "rule": "Toda mudança de modelo de ML deve versionar dados, código, parâmetros, avaliação e ambiente.",
+        "criterion_of_compliance": "Linhagem reproduzível e testes contra regressão/drift."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-R09",
+      "kind": "RULE",
+      "label": "DF-R09 — Toda ação de agente deve respeitar permissões mínimas, autorização, limites de execução e registro de ações.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-R09",
+        "rule": "Toda ação de agente deve respeitar permissões mínimas, autorização, limites de execução e registro de ações.",
+        "criterion_of_compliance": "Auditoria de ferramenta e prova de escopo autorizado."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-R10",
+      "kind": "RULE",
+      "label": "DF-R10 — Toda promoção de estado deve apontar para evidência adequada ao estado pretendido.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-R10",
+        "rule": "Toda promoção de estado deve apontar para evidência adequada ao estado pretendido.",
+        "criterion_of_compliance": "RECEIVED ≠ CANDIDATE ≠ IMPLEMENTED ≠ TESTED ≠ OBSERVED ≠ VALIDATED."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-R11",
+      "kind": "RULE",
+      "label": "DF-R11 — Toda falha ou contraexemplo deve atualizar o registro sem apagar a formulação anterior.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-R11",
+        "rule": "Toda falha ou contraexemplo deve atualizar o registro sem apagar a formulação anterior.",
+        "criterion_of_compliance": "Evento aditivo, relação CONFLICTS_WITH/EXTENDS e reopen trigger."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-R12",
+      "kind": "RULE",
+      "label": "DF-R12 — Antes de criar novo módulo, procurar contrato, módulo, owner e capacidade existentes.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-R12",
+        "rule": "Antes de criar novo módulo, procurar contrato, módulo, owner e capacidade existentes.",
+        "criterion_of_compliance": "REUSE→IMPROVE→FUSE→CREATE documentado."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-R13",
+      "kind": "RULE",
+      "label": "DF-R13 — Toda avaliação deve declarar escopo, critérios, dados, limitações e riscos de viés.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-R13",
+        "rule": "Toda avaliação deve declarar escopo, critérios, dados, limitações e riscos de viés.",
+        "criterion_of_compliance": "Relatório reproduzível e revisável."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-R14",
+      "kind": "RULE",
+      "label": "DF-R14 — Toda afirmação de integração global deve ser sustentada por testes E2E e observação nos participantes reais.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-R14",
+        "rule": "Toda afirmação de integração global deve ser sustentada por testes E2E e observação nos participantes reais.",
+        "criterion_of_compliance": "Evidência por participante, versão e execução."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-R15",
+      "kind": "RULE",
+      "label": "DF-R15 — Toda relação simbólica com disciplina científica deve ser marcada como analogia ou correspondência funcional, salvo prova de identidade formal.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-R15",
+        "rule": "Toda relação simbólica com disciplina científica deve ser marcada como analogia ou correspondência funcional, salvo prova de identidade formal.",
+        "criterion_of_compliance": "Tipo da relação explícito."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "DF-R16",
+      "kind": "RULE",
+      "label": "DF-R16 — Toda lacuna de fonte deve permanecer como GAP com responsável, busca realizada e condição de reabertura.",
+      "status": "CANDIDATE",
+      "source_detail_state": "SUMMARY_ONLY",
+      "source_record": {
+        "id": "DF-R16",
+        "rule": "Toda lacuna de fonte deve permanecer como GAP com responsável, busca realizada e condição de reabertura.",
+        "criterion_of_compliance": "Não preencher por reconstrução imaginada."
+      },
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "GAP-DISCIPLINE-PRIMARY-SOURCES-CROSSWALK",
+      "kind": "GAP",
+      "label": "Fontes primárias e crosswalk por disciplina para DF-F/P/L/R não recuperados.",
+      "status": "BLOCKED_SOURCE",
+      "missing_reason": "O registro é explicitamente candidato, baseado em conhecimento disciplinar geral; cada item exige fonte primária, hipóteses, escopo, evidência e crosswalk semântico. Não promover os 51 registros nem criar relações genealógicas sem essa investigação.",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
     }
   ],
   "edges": [
@@ -12964,6 +13939,578 @@
         "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md"
       ],
       "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-F01",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-F01",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-F02",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-F02",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-F03",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-F03",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-F04",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-F04",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-F05",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-F05",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-F06",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-F06",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-P01",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-P01",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-P02",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-P02",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-P03",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-P03",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-P04",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-P04",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-P05",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-P05",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-P06",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-P06",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-P07",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-P07",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-P08",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-P08",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-P09",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-P09",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-P10",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-P10",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-P11",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-P11",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-P12",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-P12",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-P13",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-P13",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-P14",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-P14",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-P15",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-P15",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-L01",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-L01",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-L02",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-L02",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-L03",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-L03",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-L04",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-L04",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-L05",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-L05",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-L06",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-L06",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-L07",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-L07",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-L08",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-L08",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-L09",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-L09",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-L10",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-L10",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-L11",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-L11",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-L12",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-L12",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-L13",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-L13",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-L14",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-L14",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-R01",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-R01",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-R02",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-R02",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-R03",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-R03",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-R04",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-R04",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-R05",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-R05",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-R06",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-R06",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-R07",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-R07",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-R08",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-R08",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-R09",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-R09",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-R10",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-R10",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-R11",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-R11",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-R12",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-R12",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-R13",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-R13",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-R14",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-R14",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-R15",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-R15",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-DF-R16",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "DF-R16",
+      "relation": "HAS_CANDIDATE_FPLR_RECORD",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-REGISTER-GAP",
+      "source_id": "DISCIPLINE-FPLR-INVENTORY-001",
+      "target_id": "GAP-DISCIPLINE-PRIMARY-SOURCES-CROSSWALK",
+      "relation": "HAS_GAP",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+      ],
+      "evidence_refs": []
     }
   ],
   "layers": [
@@ -13716,6 +15263,120 @@
         "E-CCRO-REL-04-TO-PROC-RECIP-01"
       ],
       "recorded_at": "2026-12-29T23:59:00Z"
+    },
+    {
+      "layer_id": "DISCIPLINE-FPLR-CANDIDATE-REGISTER-20261229",
+      "source_ref": "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md",
+      "added_node_ids": [
+        "DISCIPLINE-FPLR-INVENTORY-001",
+        "DF-F01",
+        "DF-F02",
+        "DF-F03",
+        "DF-F04",
+        "DF-F05",
+        "DF-F06",
+        "DF-P01",
+        "DF-P02",
+        "DF-P03",
+        "DF-P04",
+        "DF-P05",
+        "DF-P06",
+        "DF-P07",
+        "DF-P08",
+        "DF-P09",
+        "DF-P10",
+        "DF-P11",
+        "DF-P12",
+        "DF-P13",
+        "DF-P14",
+        "DF-P15",
+        "DF-L01",
+        "DF-L02",
+        "DF-L03",
+        "DF-L04",
+        "DF-L05",
+        "DF-L06",
+        "DF-L07",
+        "DF-L08",
+        "DF-L09",
+        "DF-L10",
+        "DF-L11",
+        "DF-L12",
+        "DF-L13",
+        "DF-L14",
+        "DF-R01",
+        "DF-R02",
+        "DF-R03",
+        "DF-R04",
+        "DF-R05",
+        "DF-R06",
+        "DF-R07",
+        "DF-R08",
+        "DF-R09",
+        "DF-R10",
+        "DF-R11",
+        "DF-R12",
+        "DF-R13",
+        "DF-R14",
+        "DF-R15",
+        "DF-R16",
+        "GAP-DISCIPLINE-PRIMARY-SOURCES-CROSSWALK"
+      ],
+      "added_edge_ids": [
+        "E-DISCIPLINE-REGISTER-DF-F01",
+        "E-DISCIPLINE-REGISTER-DF-F02",
+        "E-DISCIPLINE-REGISTER-DF-F03",
+        "E-DISCIPLINE-REGISTER-DF-F04",
+        "E-DISCIPLINE-REGISTER-DF-F05",
+        "E-DISCIPLINE-REGISTER-DF-F06",
+        "E-DISCIPLINE-REGISTER-DF-P01",
+        "E-DISCIPLINE-REGISTER-DF-P02",
+        "E-DISCIPLINE-REGISTER-DF-P03",
+        "E-DISCIPLINE-REGISTER-DF-P04",
+        "E-DISCIPLINE-REGISTER-DF-P05",
+        "E-DISCIPLINE-REGISTER-DF-P06",
+        "E-DISCIPLINE-REGISTER-DF-P07",
+        "E-DISCIPLINE-REGISTER-DF-P08",
+        "E-DISCIPLINE-REGISTER-DF-P09",
+        "E-DISCIPLINE-REGISTER-DF-P10",
+        "E-DISCIPLINE-REGISTER-DF-P11",
+        "E-DISCIPLINE-REGISTER-DF-P12",
+        "E-DISCIPLINE-REGISTER-DF-P13",
+        "E-DISCIPLINE-REGISTER-DF-P14",
+        "E-DISCIPLINE-REGISTER-DF-P15",
+        "E-DISCIPLINE-REGISTER-DF-L01",
+        "E-DISCIPLINE-REGISTER-DF-L02",
+        "E-DISCIPLINE-REGISTER-DF-L03",
+        "E-DISCIPLINE-REGISTER-DF-L04",
+        "E-DISCIPLINE-REGISTER-DF-L05",
+        "E-DISCIPLINE-REGISTER-DF-L06",
+        "E-DISCIPLINE-REGISTER-DF-L07",
+        "E-DISCIPLINE-REGISTER-DF-L08",
+        "E-DISCIPLINE-REGISTER-DF-L09",
+        "E-DISCIPLINE-REGISTER-DF-L10",
+        "E-DISCIPLINE-REGISTER-DF-L11",
+        "E-DISCIPLINE-REGISTER-DF-L12",
+        "E-DISCIPLINE-REGISTER-DF-L13",
+        "E-DISCIPLINE-REGISTER-DF-L14",
+        "E-DISCIPLINE-REGISTER-DF-R01",
+        "E-DISCIPLINE-REGISTER-DF-R02",
+        "E-DISCIPLINE-REGISTER-DF-R03",
+        "E-DISCIPLINE-REGISTER-DF-R04",
+        "E-DISCIPLINE-REGISTER-DF-R05",
+        "E-DISCIPLINE-REGISTER-DF-R06",
+        "E-DISCIPLINE-REGISTER-DF-R07",
+        "E-DISCIPLINE-REGISTER-DF-R08",
+        "E-DISCIPLINE-REGISTER-DF-R09",
+        "E-DISCIPLINE-REGISTER-DF-R10",
+        "E-DISCIPLINE-REGISTER-DF-R11",
+        "E-DISCIPLINE-REGISTER-DF-R12",
+        "E-DISCIPLINE-REGISTER-DF-R13",
+        "E-DISCIPLINE-REGISTER-DF-R14",
+        "E-DISCIPLINE-REGISTER-DF-R15",
+        "E-DISCIPLINE-REGISTER-DF-R16",
+        "E-DISCIPLINE-REGISTER-GAP"
+      ],
+      "recorded_at": "2026-12-29T23:59:30Z"
     }
   ],
   "operation_topology": {
@@ -13900,5 +15561,147 @@
     ],
     "rg_crosswalk_gap_node_id": "GAP-CCRO-FAM-RG-CROSSWALK",
     "snapshot_metrics": {}
+  },
+  "discipline_fplr_inventory": {
+    "registry_node_id": "DISCIPLINE-FPLR-INVENTORY-001",
+    "foundation_node_ids": [
+      "DF-F01",
+      "DF-F02",
+      "DF-F03",
+      "DF-F04",
+      "DF-F05",
+      "DF-F06"
+    ],
+    "principle_node_ids": [
+      "DF-P01",
+      "DF-P02",
+      "DF-P03",
+      "DF-P04",
+      "DF-P05",
+      "DF-P06",
+      "DF-P07",
+      "DF-P08",
+      "DF-P09",
+      "DF-P10",
+      "DF-P11",
+      "DF-P12",
+      "DF-P13",
+      "DF-P14",
+      "DF-P15"
+    ],
+    "law_node_ids": [
+      "DF-L01",
+      "DF-L02",
+      "DF-L03",
+      "DF-L04",
+      "DF-L05",
+      "DF-L06",
+      "DF-L07",
+      "DF-L08",
+      "DF-L09",
+      "DF-L10",
+      "DF-L11",
+      "DF-L12",
+      "DF-L13",
+      "DF-L14"
+    ],
+    "rule_node_ids": [
+      "DF-R01",
+      "DF-R02",
+      "DF-R03",
+      "DF-R04",
+      "DF-R05",
+      "DF-R06",
+      "DF-R07",
+      "DF-R08",
+      "DF-R09",
+      "DF-R10",
+      "DF-R11",
+      "DF-R12",
+      "DF-R13",
+      "DF-R14",
+      "DF-R15",
+      "DF-R16"
+    ],
+    "domain_catalog": [
+      {
+        "name": "Matemática discreta e lógica",
+        "fundamentals_priority": "Conjuntos, relações, funções, lógica proposicional/predicativa, provas.",
+        "principles_restrictions": "Consistência, validade, inferência, limites formais."
+      },
+      {
+        "name": "Teoria dos grafos e hipergrafos",
+        "fundamentals_priority": "Nós, arestas, hip arestas, multigrafos, ciclos, conectividade.",
+        "principles_restrictions": "Relações tipadas, ciclos válidos, proveniência por aresta."
+      },
+      {
+        "name": "Teoria dos tipos e linguagens",
+        "fundamentals_priority": "Tipos, valores, semântica, composição, recursão, compilação.",
+        "principles_restrictions": "Invariantes, contratos, representação de estados inválidos."
+      },
+      {
+        "name": "Algoritmos e complexidade",
+        "fundamentals_priority": "Busca, ordenação, grafos, otimização, limites assintóticos.",
+        "principles_restrictions": "Custo, terminação, completude, aproximação."
+      },
+      {
+        "name": "Engenharia de software",
+        "fundamentals_priority": "Requisitos, arquitetura, módulos, APIs, testes, evolução.",
+        "principles_restrictions": "Coesão, acoplamento, compatibilidade, reversibilidade."
+      },
+      {
+        "name": "Bancos e engenharia de dados",
+        "fundamentals_priority": "Modelagem, transações, índices, eventos, linhagem.",
+        "principles_restrictions": "Integridade, consistência, idempotência, recuperação."
+      },
+      {
+        "name": "Sistemas distribuídos",
+        "fundamentals_priority": "Mensagens, relógios, consenso, replicação, falhas parciais.",
+        "principles_restrictions": "Consistência, disponibilidade, coordenação, observabilidade."
+      },
+      {
+        "name": "Redes neurais e ML",
+        "fundamentals_priority": "Representação, dados, parâmetros, otimização, generalização.",
+        "principles_restrictions": "Validação, robustez, incerteza, drift, avaliação."
+      },
+      {
+        "name": "IA generativa e agentes",
+        "fundamentals_priority": "Modelos, contexto, memória, ferramentas, planejamento, supervisão.",
+        "principles_restrictions": "Limites de autonomia, avaliação, rastreabilidade, controle."
+      },
+      {
+        "name": "AGI e superinteligência",
+        "fundamentals_priority": "Definições operacionais, avaliação geral, agência, capacidades.",
+        "principles_restrictions": "Não há consenso universal de definição; claims exigem critérios e evidências."
+      },
+      {
+        "name": "Segurança e privacidade",
+        "fundamentals_priority": "Ameaças, identidade, autorização, criptografia, dados pessoais.",
+        "principles_restrictions": "Menor privilégio, defesa em profundidade, minimização e auditoria."
+      },
+      {
+        "name": "Sistemas adaptativos e cibernética",
+        "fundamentals_priority": "Feedback, controle, estabilidade, observação, adaptação.",
+        "principles_restrictions": "Estabilidade, atraso, saturação, limites e efeitos não intencionais."
+      },
+      {
+        "name": "Ciência cognitiva e fatores humanos",
+        "fundamentals_priority": "Atenção, memória, decisão, interação humano-sistema.",
+        "principles_restrictions": "Carga cognitiva, supervisão, explicabilidade e erro humano."
+      },
+      {
+        "name": "Métodos científicos e estatística",
+        "fundamentals_priority": "Hipóteses, experimentos, causalidade, amostragem, incerteza.",
+        "principles_restrictions": "Falsificabilidade, replicação, validade externa, controle de vieses."
+      },
+      {
+        "name": "Sistemas socio-técnicos e governança",
+        "fundamentals_priority": "Pessoas, processos, instituições, incentivos, impactos.",
+        "principles_restrictions": "Responsabilidade, contestabilidade, equidade, prestação de contas."
+      }
+    ],
+    "primary_source_gap_node_id": "GAP-DISCIPLINE-PRIMARY-SOURCES-CROSSWALK",
+    "primary_source_per_record_recovered": 0,
+    "crosswalk_state": "CANDIDATE_ONLY"
   }
 }

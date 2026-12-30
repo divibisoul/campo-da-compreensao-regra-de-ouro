@@ -1,0 +1,20 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"ccro.sandhi.identity-review@2.0.0",
+ "title":"Retrospective review of one pinned Sandhi identity",
+ "description":"The verifier regenerates the full body from the immutable V1 and pinned evidence catalog. The schema is structure, not runtime proof.",
+ "type":"object","additionalProperties":false,
+ "required":["schema","identity_id","owner","version","previous_registration_sha256","original_receipt_sha256","original_fact_prefix_sha256","original_four_fact_hashes","archive_sha256","catalog_sha256","review_snapshot_sha256","operation","operation_correlation_id","operation_fplr","identity_fplr","fruit_fplr","evidence_scale","manifestation","partner","triune_validation","fruit_dual_cases","review","s4","stage_dominant","genealogy","review360","epistemic_state","herdada","canonical_promotion","runtime_activation","deployment","effects_reexecuted","canonical_fact_mutated","review_sha256"],
+ "$defs":{"sha":{"type":"string","pattern":"^[a-f0-9]{64}$"},"gap":{"type":"object","required":["state","reason"],"properties":{"state":{"const":"LACUNA"},"reason":{"type":"string","minLength":1}}},"typed":{"type":"object","required":["kind","id","definition"],"properties":{"kind":{"enum":["FOUNDATION","PRINCIPLE","LAW","RULE"]},"id":{"type":"string","minLength":1},"definition":{"type":"string","minLength":1}}}},
+ "properties":{
+  "schema":{"const":"ccro.sandhi.identity-review@2.0.0"},"identity_id":{"type":"string","pattern":"^SANDHI-FRUIT:[a-f0-9]{64}$"},"owner":{"enum":["N01","N02","N03","N04","N05","N06","N07","SARA","CCRO","JEV"]},"version":{"const":2},
+  "previous_registration_sha256":{"$ref":"#/$defs/sha"},"original_receipt_sha256":{"$ref":"#/$defs/sha"},"original_fact_prefix_sha256":{"$ref":"#/$defs/sha"},"original_four_fact_hashes":{"type":"array","minItems":4,"maxItems":4,"items":{"$ref":"#/$defs/sha"}},
+  "archive_sha256":{"$ref":"#/$defs/sha"},"catalog_sha256":{"$ref":"#/$defs/sha"},"review_snapshot_sha256":{"$ref":"#/$defs/sha"},
+  "operation":{"type":"string","minLength":1},"operation_correlation_id":{"type":"string","minLength":1},
+  "operation_fplr":{"type":"object","required":["state","source","typed_elements","provenance","canonical_promotion"],"properties":{"state":{"enum":["EXISTING_TYPED_SOURCE","CANDIDATE_SOURCE_DERIVED"]},"source":{"type":"object"},"typed_elements":{"type":"array","minItems":4,"maxItems":4,"items":{"$ref":"#/$defs/typed"}},"provenance":{"type":"object"},"canonical_promotion":{"const":false}}},
+  "identity_fplr":{"type":"object"},"fruit_fplr":{"type":"object"},"evidence_scale":{"type":"object","required":["E0","E1","E2","E3","E4","E5"],"properties":{"E0":{"type":"object"},"E1":{"type":"object"},"E2":{"type":"object"},"E3":{"$ref":"#/$defs/gap"},"E4":{"$ref":"#/$defs/gap"},"E5":{"$ref":"#/$defs/gap"}}},
+  "manifestation":{"type":"object"},"partner":{"type":"object"},"triune_validation":{"type":"object"},"fruit_dual_cases":{"type":"object"},"review":{"type":"object"},"s4":{"type":"object"},"stage_dominant":{"type":"object"},
+  "genealogy":{"type":"object"},"review360":{"type":"object","required":["scope","visited","frontier","trace_sha256","global_complete"],"properties":{"scope":{"const":"FINITE_PINNED_ARCHIVE"},"visited":{"type":"array"},"frontier":{"type":"array"},"trace_sha256":{"$ref":"#/$defs/sha"},"global_complete":{"const":false}}},
+  "epistemic_state":{"const":"REAL_LOCAL_RECORD_REVIEW_WITH_GAPS"},"herdada":{"const":false},"canonical_promotion":{"const":false},"runtime_activation":{"const":false},"deployment":{"const":"NOT_EXECUTED"},"effects_reexecuted":{"const":false},"canonical_fact_mutated":{"const":false},"review_sha256":{"$ref":"#/$defs/sha"}
+ }
+}

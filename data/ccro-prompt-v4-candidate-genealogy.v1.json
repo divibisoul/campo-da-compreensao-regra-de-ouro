@@ -28,7 +28,8 @@
     "data/ccro-discipline-primary-sources.v1.json",
     "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md",
     "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
-    "LOCAL_SOURCE_REVIEW_2026-12-29"
+    "LOCAL_SOURCE_REVIEW_2026-12-29",
+    "USER_MANDATE_2026-12-29_FPLR_OPERATIONAL_NO_PLACEHOLDERS"
   ],
   "nodes": [
     {
@@ -11545,6 +11546,44 @@
         "limitations": "Não declarar que hash-chain efêmero é event sourcing durável; exige domínio, ordem, persistência e semântica explícitos. Revisão de adequação pendente.",
         "state": "HIPÓTESE",
         "reopen_trigger": "Revisão integral da fonte, alteração de premissa, resultado do piloto ou evidência contrária."
+      }
+    },
+    {
+      "id": "MECH-MATRIX-FPLR-PREFLIGHT-20261229",
+      "kind": "MECHANISM",
+      "label": "Dependência operacional da aceitação estrutural da matriz em relação à cadeia FPLR preservada",
+      "status": "IMPLEMENTED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_FPLR_OPERATIONAL_NO_PLACEHOLDERS",
+        "docs/CCRO-MATRIX-FPLR-EXECUTION-BINDING-2026-12-29.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/matrix_27.py#validate_matrix_fplr_binding"
+      ],
+      "source_record": {
+        "purpose": "Impedir aceitação estrutural de uma matriz quando as duas cadeias genealógicas requeridas não existem ou estão bloqueadas.",
+        "mechanism": "Resolver nós por identidade, conferir tipos, estados, proveniência e cada aresta dirigida, bloquear a aceitação estrutural se qualquer requisito faltar.",
+        "chains": [
+          [
+            "R_ro-3",
+            "L_ro-5",
+            "P_ro-4",
+            "F_ro-4"
+          ],
+          [
+            "CCRO-UE-R6",
+            "CCRO-UE-L1",
+            "CCRO-UE-P1",
+            "CCRO-UE-F1"
+          ]
+        ],
+        "reopen_trigger": "Alteração em identidade, estado, proveniência, relação, regra, comportamento ou teste de qualquer elo; nova fonte ou mudança de escopo.",
+        "limitations": "Vínculo operacional restrito à validação estrutural da matriz; não canoniza FPLR, não executa posições semânticas, não substitui portões e não prova integração federada.",
+        "source_identity": "ada987537dde534d0584559ab9548fca320af04c",
+        "acceptance_tests": "tests/test_matrix_fplr_binding.py",
+        "history": [
+          "Expansão após reconciliação cumulativa PR54; identidade técnica nova, não novo fundamento canônico."
+        ]
       }
     }
   ],
@@ -25563,6 +25602,34 @@
         "LOCAL_SOURCE_REVIEW_2026-12-29"
       ],
       "evidence_refs": []
+    },
+    {
+      "id": "E-MATRIX-FPLR-PREFLIGHT-1",
+      "source_id": "MECH-MATRIX-FPLR-PREFLIGHT-20261229",
+      "target_id": "R_ro-3",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_FPLR_OPERATIONAL_NO_PLACEHOLDERS",
+        "docs/CCRO-MATRIX-FPLR-EXECUTION-BINDING-2026-12-29.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/matrix_27.py#validate_matrix_fplr_binding"
+      ]
+    },
+    {
+      "id": "E-MATRIX-FPLR-PREFLIGHT-2",
+      "source_id": "MECH-MATRIX-FPLR-PREFLIGHT-20261229",
+      "target_id": "CCRO-UE-R6",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_FPLR_OPERATIONAL_NO_PLACEHOLDERS",
+        "docs/CCRO-MATRIX-FPLR-EXECUTION-BINDING-2026-12-29.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/matrix_27.py#validate_matrix_fplr_binding"
+      ]
     }
   ],
   "layers": [
@@ -27158,6 +27225,18 @@
         "E-DISCIPLINE-LOCAL-REVIEW-20261229-EVENT-REPLAY-R_ro-3"
       ],
       "recorded_at": "2026-12-30T00:32:31.621759+00:00"
+    },
+    {
+      "layer_id": "MATRIX-FPLR-PREFLIGHT-20261229",
+      "source_ref": "USER_MANDATE_2026-12-29_FPLR_OPERATIONAL_NO_PLACEHOLDERS",
+      "added_node_ids": [
+        "MECH-MATRIX-FPLR-PREFLIGHT-20261229"
+      ],
+      "added_edge_ids": [
+        "E-MATRIX-FPLR-PREFLIGHT-1",
+        "E-MATRIX-FPLR-PREFLIGHT-2"
+      ],
+      "recorded_at": "2026-12-30T02:16:06.846126+00:00"
     }
   ],
   "operation_topology": {

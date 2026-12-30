@@ -44,7 +44,75 @@ def load_27_position_matrix() -> dict[str, Any]:
     return json.loads(resource.read_text(encoding="utf-8"))
 
 
-def validate_27_position_matrix(model: Any) -> dict[str, Any]:
+MATRIX_FPLR_MECHANISM = "MECH-MATRIX-FPLR-PREFLIGHT-20261229"
+MATRIX_FPLR_CHAINS = (
+    ("R_ro-3", "L_ro-5", "P_ro-4", "F_ro-4"),
+    ("CCRO-UE-R6", "CCRO-UE-L1", "CCRO-UE-P1", "CCRO-UE-F1"),
+)
+
+
+def validate_matrix_fplr_binding(genealogy: Any) -> dict[str, Any]:
+    """Require the actual typed, ordered genealogy of this matrix control.
+
+    Existing candidate relationships may constrain structural acceptance; this
+    neither canonizes the ancestors nor grants permission to execute changes.
+    """
+    findings = []
+    def fail(code, path, message):
+        findings.append({"code": code, "path": path, "message": message})
+
+    if not isinstance(genealogy, dict) or not all(
+        isinstance(genealogy.get(k), list) for k in ("nodes", "edges")
+    ):
+        fail("MATRIX_FPLR_GRAPH_INVALID", "genealogy", "A node/edge registry is required.")
+        return {"valid": False, "verified_chain_count": 0, "findings": findings}
+    nodes = {}
+    for node in genealogy["nodes"]:
+        if not isinstance(node, dict) or not isinstance(node.get("id"), str) or node["id"] in nodes:
+            fail("MATRIX_FPLR_GRAPH_INVALID", "genealogy.nodes", "Invalid or duplicate node identity.")
+        else:
+            nodes[node["id"]] = node
+    edges = [edge for edge in genealogy["edges"] if isinstance(edge, dict)]
+    if len(edges) != len(genealogy["edges"]):
+        fail("MATRIX_FPLR_GRAPH_INVALID", "genealogy.edges", "Every relation must be an object.")
+    def provenance_valid(item):
+        refs = item.get("provenance_refs")
+        return isinstance(refs, list) and bool(refs) and all(
+            isinstance(ref, str) and bool(ref.strip()) for ref in refs)
+    mechanism = nodes.get(MATRIX_FPLR_MECHANISM)
+    if not mechanism or mechanism.get("kind") != "MECHANISM":
+        fail("MATRIX_FPLR_MECHANISM_MISSING", MATRIX_FPLR_MECHANISM, "Operational mechanism identity is missing.")
+        return {"valid": False, "verified_chain_count": 0, "findings": findings}
+    if mechanism.get("status") not in ("IMPLEMENTED", "TESTED", "OBSERVED") or not provenance_valid(mechanism):
+        fail("MATRIX_FPLR_RECORD_INVALID", MATRIX_FPLR_MECHANISM, "Mechanism requires implementation state and explicit provenance.")
+    record = mechanism.get("source_record")
+    if not isinstance(record, dict) or record.get("chains") != [list(c) for c in MATRIX_FPLR_CHAINS] or not all(
+        isinstance(record.get(field), str) and record[field].strip()
+        for field in ("mechanism", "reopen_trigger", "limitations", "purpose")
+    ):
+        fail("MATRIX_FPLR_RECORD_INVALID", MATRIX_FPLR_MECHANISM, "Explicit chains, purpose, mechanism, limits and reopening are required.")
+    permitted_states = ("RECEIVED", "CANDIDATE", "REGISTERED", "IMPLEMENTED", "TESTED", "OBSERVED")
+    def edge_exists(source, target, relation):
+        matches = [edge for edge in edges if (edge.get("source_id"), edge.get("target_id"), edge.get("relation")) == (source, target, relation)]
+        return len(matches) == 1 and matches[0].get("status") in ("PROPOSED", "OBSERVED", "VALIDATED") and provenance_valid(matches[0])
+    verified = 0
+    for chain in MATRIX_FPLR_CHAINS:
+        typed = all(nodes.get(node_id, {}).get("kind") == kind
+                    and nodes[node_id].get("status") in permitted_states
+                    and provenance_valid(nodes[node_id])
+                    for node_id, kind in zip(chain, ("RULE", "LAW", "PRINCIPLE", "FOUNDATION")))
+        linked = edge_exists(MATRIX_FPLR_MECHANISM, chain[0], "DEPENDS_ON") and all(
+            edge_exists(current, ancestor, "DERIVES_FROM") for current, ancestor in zip(chain, chain[1:]))
+        if not (typed and linked):
+            fail("MATRIX_FPLR_CHAIN_INVALID", " → ".join(chain),
+                 "Every ordered dependency must resolve with the correct kind, provenance and non-blocked relation.")
+        else:
+            verified += 1
+    return {"valid": not findings, "verified_chain_count": verified, "findings": findings,
+            "mechanism_id": MATRIX_FPLR_MECHANISM, "canonical_promotion": False}
+
+
+def validate_27_position_matrix(model: Any, *, genealogy: Any = None) -> dict[str, Any]:
     """Validate matrix identity, topology, dual fruits, audit laws and return edges.
 
     This is structural validation only. It never claims semantic execution,
@@ -336,8 +404,18 @@ def validate_27_position_matrix(model: Any) -> dict[str, Any]:
         fail("MATRIX_SOURCE_PROVENANCE_INVALID", "source",
              "Source origin and canonicality state must be explicit.")
 
+    if genealogy is None:
+        try:
+            from .genealogy_graph import load_genealogy_graph
+            genealogy = load_genealogy_graph()
+        except (OSError, ValueError, TypeError):
+            genealogy = {}
+    binding = validate_matrix_fplr_binding(genealogy)
+    findings.extend(binding["findings"])
+
     return {
         "valid": not findings,
+        "fplr_binding": binding,
         "status": "STRUCTURALLY_VALIDATED" if not findings else "BLOCKED",
         "position_count": len(positions),
         "matrix_count": len(matrices),

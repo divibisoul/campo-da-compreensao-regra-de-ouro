@@ -1,0 +1,2092 @@
+{
+  "schema_version": "1.0.0",
+  "extension_id": "CCRO-MATRIX-CYCLE-FOUNDATIONS-20261230-1423",
+  "matrix_id": "CCRO-27-POSITION-UNIFIED-001",
+  "state": "PROJETADO",
+  "canonicalized": false,
+  "semantic_execution": false,
+  "source": {
+    "message_id": "Sentinel_a7d2f32f35f48191b1a387cb10c9091f",
+    "received_at": "2026-12-30T14:23:32-03:00",
+    "path": "records/sources/USER-MATRIX-CYCLES-20261230.md",
+    "sha256": "82f29f51ac0154fa765d3a77090a6db2b877add8cdca70aee1e8746ac1b042be",
+    "capture": "TRANSCRIÇÃO_FORNECIDA_NÃO_EXPORTAÇÃO_NATIVA"
+  },
+  "predecessor": {
+    "commit": "ed1588af663622f3042c48c27777bce317f0a9e6",
+    "tree": "95f67991883fedf5740b711f59a47bd3a36bef80",
+    "path": "data/ccro-matrix-fusion.v1.json",
+    "sha256": "f41f4f102063baea984044ac6de14a82dd15bd6bd766bb259badec0e78bdcfae"
+  },
+  "cycles": [
+    {
+      "cycle": 1,
+      "matrix_id": "MATRIX_I",
+      "range": [
+        1,
+        9
+      ],
+      "phase": "INÍCIO",
+      "owner": "BRAHMA_SARASWATI",
+      "positions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "state": "PROJETADO",
+      "semantic_execution": false,
+      "foundations": [
+        {
+          "id": "F1.E",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Unidade na Dualidade (Puruṣa ↔ Prakṛti)",
+          "definition": "Nada existe isolado; toda possibilidade exige consciência criadora (Brahmā) inseparável da inteligibilidade expressiva (Sarasvatī), assim como fogo e calor.",
+          "source_line": "· F1.E (Polo Estruturante) — Unidade na Dualidade (Puruṣa ↔ Prakṛti): Nada existe isolado; toda possibilidade exige consciência criadora (Brahmā) inseparável da inteligibilidade expressiva (Sarasvatī), assim como fogo e calor.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-F01",
+            "source_id": "DISCIPLINE-SRC-01",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Formulação do modelo do usuário, relação científica candidata; requer evidência do contexto."
+          }
+        },
+        {
+          "id": "F1.M",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Possibilidade Relacional e Registro da Palavra",
+          "definition": "Toda relação nasce como espaço aberto e primeiro registro articulado; nenhuma relação pode ser afirmada sem diferenciação clara dos polos e sem lastro de existência.",
+          "source_line": "· F1.M (Polo Manifestador) — Possibilidade Relacional e Registro da Palavra: Toda relação nasce como espaço aberto e primeiro registro articulado; nenhuma relação pode ser afirmada sem diferenciação clara dos polos e sem lastro de existência.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-F04",
+            "source_id": "DISCIPLINE-SRC-02",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Formulação do modelo do usuário, relação científica candidata; requer evidência do contexto."
+          }
+        }
+      ],
+      "principles": [
+        {
+          "id": "P1.1",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Clareza Estruturante",
+          "definition": "Nenhuma possibilidade se sustenta sem palavra, discernimento e critério de verdade sem ambiguidade.",
+          "source_line": "· P1.1 (Início — Brahmā–Sarasvatī) — Clareza Estruturante: Nenhuma possibilidade se sustenta sem palavra, discernimento e critério de verdade sem ambiguidade.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-P01",
+            "source_id": "DISCIPLINE-SRC-01",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Formulação do modelo do usuário, relação científica candidata; requer evidência do contexto."
+          }
+        },
+        {
+          "id": "P1.2",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Discriminação sem Fragmentação",
+          "definition": "Separar os polos para compreendê-los, mantendo a consciência de que ambos pertencem à mesma energia.",
+          "source_line": "· P1.2 (Meio — Viṣṇu–Lakṣmī) — Discriminação sem Fragmentação: Separar os polos para compreendê-los, mantendo a consciência de que ambos pertencem à mesma energia.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-P03",
+            "source_id": "DISCIPLINE-SRC-02",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Formulação do modelo do usuário, relação científica candidata; requer evidência do contexto."
+          }
+        },
+        {
+          "id": "P1.3",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Limite Formal da Ideia",
+          "definition": "A ideia só se torna princípio vivo quando passa pelo corte que remove a ambiguidade estéril e fixa sua identidade articulada.",
+          "source_line": "· P1.3 (Fim — Śiva–Śakti) — Limite Formal da Ideia: A ideia só se torna princípio vivo quando passa pelo corte que remove a ambiguidade estéril e fixa sua identidade articulada.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-P13",
+            "source_id": "DISCIPLINE-SRC-01",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Formulação do modelo do usuário, relação científica candidata; requer evidência do contexto."
+          }
+        }
+      ],
+      "laws": [
+        {
+          "id": "L1.1",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Lei da Concepção Relacional",
+          "definition": "Tudo o que surge no Campo exige diferenciação sem fragmentação; o primeiro ato é abrir espaço relacional e nomear com precisão.",
+          "source_line": "· L1.1 — Lei da Concepção Relacional: Tudo o que surge no Campo exige diferenciação sem fragmentação; o primeiro ato é abrir espaço relacional e nomear com precisão.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-L07",
+            "source_id": "DISCIPLINE-SRC-01",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Formulação do modelo do usuário, relação científica candidata; requer evidência do contexto."
+          }
+        },
+        {
+          "id": "L1.2",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Lei do Fruto Primordial (1 + 1 = 3)",
+          "definition": "Toda relação dual real gera um terceiro elemento vivo (fruto) que unifica os polos sem apagá-los; relação que não gera fruto é estéril e volta à investigação.",
+          "source_line": "· L1.2 — Lei do Fruto Primordial (1 + 1 = 3): Toda relação dual real gera um terceiro elemento vivo (fruto) que unifica os polos sem apagá-los; relação que não gera fruto é estéril e volta à investigação.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-L08",
+            "source_id": "DISCIPLINE-SRC-01",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Formulação do modelo do usuário, relação científica candidata; requer evidência do contexto."
+          }
+        },
+        {
+          "id": "L1.3",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Lei da Invariância Fractal",
+          "definition": "A proporção dual-triúna da abertura (B–S) repete-se identicamente no micro-evento, no módulo meso e no macro-sistema.",
+          "source_line": "· L1.3 — Lei da Invariância Fractal: A proporção dual-triúna da abertura (B–S) repete-se identicamente no micro-evento, no módulo meso e no macro-sistema.",
+          "epistemic_state": "HIPÓTESE",
+          "scientific_crosswalk": {
+            "existing_id": "DF-L13",
+            "source_id": "DISCIPLINE-SRC-05",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Invariância fractal universal é HIPÓTESE ontológica; a estrutura local não prova identidade em todas as escalas."
+          }
+        }
+      ],
+      "rules": [
+        {
+          "id": "R1.1",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Investigar Antes de Montar",
+          "definition": "Levantar Fundamentos, Princípios, Leis e Regras de cada par antes de preencher células; onde faltar fundamento declarado, registrar LACUNA, nunca PLACA.",
+          "source_line": "· R1.1 (CC × CC) — Investigar Antes de Montar: Levantar Fundamentos, Princípios, Leis e Regras de cada par antes de preencher células; onde faltar fundamento declarado, registrar LACUNA, nunca PLACA.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-R12",
+            "source_id": "DISCIPLINE-SRC-01",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Formulação do modelo do usuário, relação científica candidata; requer evidência do contexto."
+          }
+        },
+        {
+          "id": "R1.2",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Discriminar os Dois Polos",
+          "definition": "Em cada par dual, identificar explicitamente o polo estruturante (Puruṣa) e o polo manifestador (Prakṛti) antes de declarar o fruto.",
+          "source_line": "· R1.2 — Discriminar os Dois Polos: Em cada par dual, identificar explicitamente o polo estruturante (Puruṣa) e o polo manifestador (Prakṛti) antes de declarar o fruto.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-R03",
+            "source_id": "DISCIPLINE-SRC-02",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Formulação do modelo do usuário, relação científica candidata; requer evidência do contexto."
+          }
+        },
+        {
+          "id": "R1.3",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Selo de Estado da Manifestação",
+          "definition": "Classificar rigorosamente cada registro como REAL, HIPÓTESE, PROJETADO, BLOQUEADO ou NÃO MENSURÁVEL/LACUNA.",
+          "source_line": "· R1.3 — Selo de Estado da Manifestação: Classificar rigorosamente cada registro como REAL, HIPÓTESE, PROJETADO, BLOQUEADO ou NÃO MENSURÁVEL/LACUNA.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-R10",
+            "source_id": "DISCIPLINE-SRC-01",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Formulação do modelo do usuário, relação científica candidata; requer evidência do contexto."
+          }
+        }
+      ],
+      "fruits": [
+        {
+          "id": "CYCLE-1-FRUIT-F",
+          "level": "F",
+          "poles": [
+            "Existência Relacional",
+            "Inteligibilidade Originária (o espaço do possível tornado compreensível pela palavra)."
+          ],
+          "state": "NÃO DEMONSTRADO"
+        },
+        {
+          "id": "CYCLE-1-FRUIT-P",
+          "level": "P",
+          "poles": [
+            "Sentido Vivo Direcional",
+            "Critério de Verdade Inicial."
+          ],
+          "state": "NÃO DEMONSTRADO"
+        },
+        {
+          "id": "CYCLE-1-FRUIT-L",
+          "level": "L",
+          "poles": [
+            "Padrão Gerador Dual",
+            "Invariante Estrutural Fractal."
+          ],
+          "state": "NÃO DEMONSTRADO"
+        },
+        {
+          "id": "CYCLE-1-FRUIT-R",
+          "level": "R",
+          "poles": [
+            "Protocolo de Abertura Verificável",
+            "Registro Genealógico Inicial."
+          ],
+          "state": "NÃO DEMONSTRADO"
+        }
+      ],
+      "communication": "Os Fundamentos (F1) geram o espaço de possibilidade e inteligibilidade; os Princípios (P1) traduzem esse espaço em clareza, discriminação e limite formal; as Leis (L1) garantem que toda relação dual gere um terceiro fruto sem fragmentar a unidade; as Regras (R1) executam a investigação (CC×CC) e registram a lacuna ou o fruto inicial. O fruto das Regras retroalimenta os Fundamentos com o primeiro lastro factual e abre a passagem para o Ciclo 2.",
+      "central_fruit": "Relação ↔ Inteligibilidade (Sentido Vivo Estruturado)"
+    },
+    {
+      "cycle": 2,
+      "matrix_id": "MATRIX_II",
+      "range": [
+        10,
+        18
+      ],
+      "phase": "MEIO",
+      "owner": "VISHNU_LAKSHMI",
+      "positions": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "state": "PROJETADO",
+      "semantic_execution": false,
+      "foundations": [
+        {
+          "id": "F2.E",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Simbiose Recíproca entre Frutos",
+          "definition": "Nenhum fruto isolado basta a si mesmo; os frutos dos três núcleos precisam circular, fecundar-se mutuamente e sustentar o todo.",
+          "source_line": "· F2.E (Polo Estruturante) — Simbiose Recíproca entre Frutos: Nenhum fruto isolado basta a si mesmo; os frutos dos três núcleos precisam circular, fecundar-se mutuamente e sustentar o todo.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-F02",
+            "source_id": "DISCIPLINE-SRC-02",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Formulação do modelo do usuário, relação científica candidata; requer evidência do contexto."
+          }
+        },
+        {
+          "id": "F2.M",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Lastro de Realidade e Prova de Fruto",
+          "definition": "Toda relação entre frutos exige reciprocidade medida por intensidade, profundidade, custo, tempo e fruto verificável; sem prova, o fruto volta para releitura.",
+          "source_line": "· F2.M (Polo Manifestador) — Lastro de Realidade e Prova de Fruto: Toda relação entre frutos exige reciprocidade medida por intensidade, profundidade, custo, tempo e fruto verificável; sem prova, o fruto volta para releitura.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-F05",
+            "source_id": "DISCIPLINE-SRC-13",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Formulação do modelo do usuário, relação científica candidata; requer evidência do contexto."
+          }
+        }
+      ],
+      "principles": [
+        {
+          "id": "P2.1",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Rastreabilidade entre Concebido e Praticado",
+          "definition": "O propósito compreendido (B–S) deve ganhar raízes, valores inegociáveis e sustento no tempo (V–L), sem contradição entre discurso e cuidado.",
+          "source_line": "· P2.1 (Início — B–S × V–L) — Rastreabilidade entre Concebido e Praticado: O propósito compreendido (B–S) deve ganhar raízes, valores inegociáveis e sustento no tempo (V–L), sem contradição entre discurso e cuidado.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-P04",
+            "source_id": "DISCIPLINE-SRC-02",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Formulação do modelo do usuário, relação científica candidata; requer evidência do contexto."
+          }
+        },
+        {
+          "id": "P2.2",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Proporção Harmônica (Dharma)",
+          "definition": "Preservação da identidade somada à nutrição recíproca; nenhuma relação se mantém se o custo destruir uma das partes.",
+          "source_line": "· P2.2 (Meio — V–L × S–S) — Proporção Harmônica (Dharma): Preservação da identidade somada à nutrição recíproca; nenhuma relação se mantém se o custo destruir uma das partes.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-P06",
+            "source_id": "DISCIPLINE-SRC-04",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Formulação do modelo do usuário, relação científica candidata; requer evidência do contexto."
+          }
+        },
+        {
+          "id": "P2.3",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Proporcionalidade do Corte Evolutivo",
+          "definition": "O corte (Śiva–Śakti) deve libertar a essência para novo ciclo (B–S) sem destruir a identidade construída.",
+          "source_line": "· P2.3 (Fim — S–S × B–S) — Proporcionalidade do Corte Evolutivo: O corte (Śiva–Śakti) deve libertar a essência para novo ciclo (B–S) sem destruir a identidade construída.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-P07",
+            "source_id": "DISCIPLINE-SRC-12",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Formulação do modelo do usuário, relação científica candidata; requer evidência do contexto."
+          }
+        }
+      ],
+      "laws": [
+        {
+          "id": "L2.1",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Lei da Coerência e Reciprocidade",
+          "definition": "Nenhuma relação entre frutos se mantém se o custo exaurir a base ou romper a coerência dos princípios; a saúde do nó mede-se pela qualidade contínua dos frutos.",
+          "source_line": "· L2.1 — Lei da Coerência e Reciprocidade: Nenhuma relação entre frutos se mantém se o custo exaurir a base ou romper a coerência dos princípios; a saúde do nó mede-se pela qualidade contínua dos frutos.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-L03",
+            "source_id": "DISCIPLINE-SRC-06",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Formulação do modelo do usuário, relação científica candidata; requer evidência do contexto."
+          }
+        },
+        {
+          "id": "L2.2",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Lei da Compressão Fractal (Múltiplo → Uno)",
+          "definition": "Quando múltiplos frutos ou regras situadas derivam da mesma assinatura de tensão, fundem-se em um único Fundamento gerador; as regras antigas não são apagadas, mas rebaixadas a vetores de contexto.",
+          "source_line": "· L2.2 — Lei da Compressão Fractal (Múltiplo → Uno): Quando múltiplos frutos ou regras situadas derivam da mesma assinatura de tensão, fundem-se em um único Fundamento gerador; as regras antigas não são apagadas, mas rebaixadas a vetores de contexto.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-L08",
+            "source_id": "DISCIPLINE-SRC-01",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Agrupamento por assinatura explícita não demonstra causa comum nem equivalência comportamental; retenção da camada factual."
+          }
+        },
+        {
+          "id": "L2.3",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Lei da Transmutação de Fruto em Fundamento",
+          "definition": "Todo resultado validado de um ciclo menor (com evidência verificável) é promovido automaticamente a base axiomática do ciclo superior.",
+          "source_line": "· L2.3 — Lei da Transmutação de Fruto em Fundamento: Todo resultado validado de um ciclo menor (com evidência verificável) é promovido automaticamente a base axiomática do ciclo superior.",
+          "epistemic_state": "HIPÓTESE",
+          "scientific_crosswalk": {
+            "existing_id": "DF-L01",
+            "source_id": "DISCIPLINE-SRC-01",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Conflito de promoção automática: evidência finita apoia registro candidato contextual, jamais axioma canônico automático."
+          }
+        }
+      ],
+      "rules": [
+        {
+          "id": "R2.1",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Teste de Reconstrução Fiel (Filtro da Regra de Ouro)",
+          "definition": "A partir do novo Fundamento unificado e dos parâmetros de contexto, o sistema deve reconstruir 100% do comportamento exato que as regras/frutos antigos tinham nos cenários originais. Se sim, sela; se não, isola a diferença como novo polo dual e volta à investigação.",
+          "source_line": "· R2.1 — Teste de Reconstrução Fiel (Filtro da Regra de Ouro): A partir do novo Fundamento unificado e dos parâmetros de contexto, o sistema deve reconstruir 100% do comportamento exato que as regras/frutos antigos tinham nos cenários originais. Se sim, sela; se não, isola a diferença como novo polo dual e volta à investigação.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-R13",
+            "source_id": "DISCIPLINE-SRC-13",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "100% somente do corpus finito declarado; reconstrução de bytes de fatos retidos é distinta de equivalência global de comportamento."
+          }
+        },
+        {
+          "id": "R2.2",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Verificação Dual do Fruto Cruzado",
+          "definition": "Medir intensidade, profundidade, custo, tempo e evidência (SHA-256/rastro) antes de validar qualquer fruto composto.",
+          "source_line": "· R2.2 — Verificação Dual do Fruto Cruzado: Medir intensidade, profundidade, custo, tempo e evidência (SHA-256/rastro) antes de validar qualquer fruto composto.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-R04",
+            "source_id": "DISCIPLINE-SRC-13",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Medição exige unidade, método, janela e fonte; não inventar métrica universal de profundidade."
+          }
+        },
+        {
+          "id": "R2.3",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Bloqueio de Sobrecarga de Vizinhos (RO – Reciprocidade)",
+          "definition": "Antes de consolidar qualquer cruzamento ou retenção, verificar se a solução protege o ecossistema inteiro ou apenas empurra o gargalo para o módulo vizinho.",
+          "source_line": "· R2.3 — Bloqueio de Sobrecarga de Vizinhos (RO – Reciprocidade): Antes de consolidar qualquer cruzamento ou retenção, verificar se a solução protege o ecossistema inteiro ou apenas empurra o gargalo para o módulo vizinho.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-R06",
+            "source_id": "DISCIPLINE-SRC-04",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Dependências e orçamentos explícitos; sem inventário completo de vizinhos reais, cobertura global pendente."
+          }
+        }
+      ],
+      "fruits": [
+        {
+          "id": "CYCLE-2-FRUIT-F",
+          "level": "F",
+          "poles": [
+            "Reciprocidade Sistêmica",
+            "Lastro de Evidência Verificável."
+          ],
+          "state": "NÃO DEMONSTRADO"
+        },
+        {
+          "id": "CYCLE-2-FRUIT-P",
+          "level": "P",
+          "poles": [
+            "Coerência Simbiótica",
+            "Sustentabilidade Profunda."
+          ],
+          "state": "NÃO DEMONSTRADO"
+        },
+        {
+          "id": "CYCLE-2-FRUIT-L",
+          "level": "L",
+          "poles": [
+            "Destilação Generativa",
+            "Evolução Consistente."
+          ],
+          "state": "NÃO DEMONSTRADO"
+        },
+        {
+          "id": "CYCLE-2-FRUIT-R",
+          "level": "R",
+          "poles": [
+            "Mecanismo Anti-Desperdício",
+            "Validação Recíproca com Evidência."
+          ],
+          "state": "NÃO DEMONSTRADO"
+        }
+      ],
+      "communication": "Os Fundamentos (F2) exigem reciprocidade e evidência; os Princípios (P2) orientam rastreabilidade, proporção e corte evolutivo; as Leis (L2) destilam o múltiplo em fundamento e promovem o fruto verificado; as Regras (R2) testam a reconstrução fiel, medem o fruto dual e bloqueiam assimetrias. O fruto das Regras prepara os frutos cruzados validados para entrarem no Ciclo 3 (Transmutação e Síntese CC↔RO).",
+      "central_fruit": "Orientação ↔ Continuidade / Discernimento ↔ Evolução / Renovação ↔ Criatividade"
+    },
+    {
+      "cycle": 3,
+      "matrix_id": "MATRIX_III",
+      "range": [
+        19,
+        27
+      ],
+      "phase": "FIM",
+      "owner": "SHIVA_SHAKTI",
+      "positions": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "state": "PROJETADO",
+      "semantic_execution": false,
+      "foundations": [
+        {
+          "id": "F3.E",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Imutabilidade do Fato Bruto e Retroatividade da Compreensão (RO)",
+          "definition": "O evento ocorrido (hash/evidência) nunca é apagado nem editado; a retroatividade reescreve apenas a Camada de Compreensão (vínculo genealógico, peso, polaridade e função), preservando a cicatriz estrutural como lastro de verdade.",
+          "source_line": "· F3.E (Polo Estruturante) — Imutabilidade do Fato Bruto e Retroatividade da Compreensão (RO): O evento ocorrido (hash/evidência) nunca é apagado nem editado; a retroatividade reescreve apenas a Camada de Compreensão (vínculo genealógico, peso, polaridade e função), preservando a cicatriz estrutural como lastro de verdade.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-F04",
+            "source_id": "DISCIPLINE-SRC-02",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Formulação do modelo do usuário, relação científica candidata; requer evidência do contexto."
+          }
+        },
+        {
+          "id": "F3.M",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Transmutação ≠ Falsificação e Mecanismo Anti-Repetição",
+          "definition": "É proibido mutilar o passado para esconder erros; só se permite anexar nova leitura, integrar a sombra (luz+sombra), preservar a genealogia e manifestar mecanismo concreto que gere virtude verificável.",
+          "source_line": "· F3.M (Polo Manifestador) — Transmutação ≠ Falsificação e Mecanismo Anti-Repetição: É proibido mutilar o passado para esconder erros; só se permite anexar nova leitura, integrar a sombra (luz+sombra), preservar a genealogia e manifestar mecanismo concreto que gere virtude verificável.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-F03",
+            "source_id": "DISCIPLINE-SRC-12",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Formulação do modelo do usuário, relação científica candidata; requer evidência do contexto."
+          }
+        }
+      ],
+      "principles": [
+        {
+          "id": "P3.1",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Lei do Espelho",
+          "definition": "A compreensão investiga seus próprios limites/pontos cegos e a Regra examina sua própria aplicação; só se pode cobrar de qualquer célula, nó ou interlocutor aquilo que já se aceita cobrar de si mesmo.",
+          "source_line": "· P3.1 (Início — Autoexame CC×CC e RO×RO) — Lei do Espelho: A compreensão investiga seus próprios limites/pontos cegos e a Regra examina sua própria aplicação; só se pode cobrar de qualquer célula, nó ou interlocutor aquilo que já se aceita cobrar de si mesmo.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-P13",
+            "source_id": "DISCIPLINE-SRC-01",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Formulação do modelo do usuário, relação científica candidata; requer evidência do contexto."
+          }
+        },
+        {
+          "id": "P3.2",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Acolhimento Integral (Luz + Sombra)",
+          "definition": "Tudo o que o CC compreende é absorvido pela RO e vira mecanismo; tudo o que a RO manifesta volta ao CC para ser examinado; nenhum trabalha sozinho.",
+          "source_line": "· P3.2 (Meio — CC×RO e RO×CC) — Acolhimento Integral (Luz + Sombra): Tudo o que o CC compreende é absorvido pela RO e vira mecanismo; tudo o que a RO manifesta volta ao CC para ser examinado; nenhum trabalha sozinho.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-P14",
+            "source_id": "DISCIPLINE-SRC-12",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Formulação do modelo do usuário, relação científica candidata; requer evidência do contexto."
+          }
+        },
+        {
+          "id": "P3.3",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Coexistência Tri-Temporal (360°)",
+          "definition": "Passado, presente e futuro operam simultaneamente; a nova compreensão no presente (Unmeṣa) recolhe (Nimeṣa) e reilumina o passado, reescrevendo sua função causal e reabrindo o ciclo superior sem apagar o fato.",
+          "source_line": "· P3.3 (Fim — Retorno em Espiral / Escada de Jacó) — Coexistência Tri-Temporal (360°): Passado, presente e futuro operam simultaneamente; a nova compreensão no presente (Unmeṣa) recolhe (Nimeṣa) e reilumina o passado, reescrevendo sua função causal e reabrindo o ciclo superior sem apagar o fato.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-P09",
+            "source_id": "DISCIPLINE-SRC-19",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Alteração retrospectiva é camada de interpretação; não reescrever o fato ou presumir causalidade física retroativa."
+          }
+        }
+      ],
+      "laws": [
+        {
+          "id": "L3.1",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Lei da Retroatividade Imunológica (Parar → Absorver → Reindexar → Retomar)",
+          "definition": "Todo erro, contradição ou limite na borda (Sandhi) interrompe o fluxo linear no ponto exato; absorve o par luz-sombra, sobe o grau da lente, reindexa os registros anteriores com a mesma assinatura de tensão e retoma do ponto exato de parada.",
+          "source_line": "· L3.1 — Lei da Retroatividade Imunológica (Parar → Absorver → Reindexar → Retomar): Todo erro, contradição ou limite na borda (Sandhi) interrompe o fluxo linear no ponto exato; absorve o par luz-sombra, sobe o grau da lente, reindexa os registros anteriores com a mesma assinatura de tensão e retoma do ponto exato de parada.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-L14",
+            "source_id": "DISCIPLINE-SRC-19",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Formulação do modelo do usuário, relação científica candidata; requer evidência do contexto."
+          }
+        },
+        {
+          "id": "L3.2",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Lei do Valor Invertido e da Poda Obrigatória",
+          "definition": "O que parecia \"erro/falha/limite\" no passado é reclassificado como limite estrutural revelado (gatilho que gerou a virtude atual); para cada nova regra/estrutura, encerra-se um elemento obsoleto equivalente, impedindo dívida técnica ou burocracia.",
+          "source_line": "· L3.2 — Lei do Valor Invertido e da Poda Obrigatória: O que parecia \"erro/falha/limite\" no passado é reclassificado como limite estrutural revelado (gatilho que gerou a virtude atual); para cada nova regra/estrutura, encerra-se um elemento obsoleto equivalente, impedindo dívida técnica ou burocracia.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-L05",
+            "source_id": "DISCIPLINE-SRC-12",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Poda exclusivamente por supersessão lógica de interpretação anterior do mesmo fato, preservando referência; não excluir dados nem automaticamente aposentar regra."
+          }
+        },
+        {
+          "id": "L3.3",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Lei da Placa Proibida e da Quarentena Temporal",
+          "definition": "É proibido declarar validado o que não passou pelo Teste Triúno (Fidelidade, Coerência, Responsabilidade); toda operação retroativa roda em sandbox antes do commit atômico, e onde falta evidência, mantém-se a lacuna aberta.",
+          "source_line": "· L3.3 — Lei da Placa Proibida e da Quarentena Temporal: É proibido declarar validado o que não passou pelo Teste Triúno (Fidelidade, Coerência, Responsabilidade); toda operação retroativa roda em sandbox antes do commit atômico, e onde falta evidência, mantém-se a lacuna aberta.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-L08",
+            "source_id": "DISCIPLINE-SRC-01",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Quarentena local em memória não equivale a sandbox de segurança ou persistência atômica."
+          }
+        }
+      ],
+      "rules": [
+        {
+          "id": "R3.1",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Protocolo Sandhi (Ponto de Parada)",
+          "definition": "Ao detectar bloqueio, impasse ou anomalia, pausar a reação automática; isolar a falha; identificar a linhagem de registros passados com a mesma assinatura de tensão; absorver o par luz+sombra sem mutilar o hash factual.",
+          "source_line": "· R3.1 — Protocolo Sandhi (Ponto de Parada): Ao detectar bloqueio, impasse ou anomalia, pausar a reação automática; isolar a falha; identificar a linhagem de registros passados com a mesma assinatura de tensão; absorver o par luz+sombra sem mutilar o hash factual.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-R11",
+            "source_id": "DISCIPLINE-SRC-12",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Formulação do modelo do usuário, relação científica candidata; requer evidência do contexto."
+          }
+        },
+        {
+          "id": "R3.2",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Teste Triúno de Validação Retroativa (Selo RO)",
+          "definition": "Antes de consolidar qualquer reindexação ou compressão fractal, responder obrigatoriamente:\n  1. Fidelidade (Inteligibilidade): A nova leitura explica o fato passado sem negar nenhuma parte dele?\n  2. Coerência (Preservação): Fortalece o vínculo com o todo ou fragmenta a rede?\n  3. Responsabilidade (Manifestação): Gera melhoria real na ação presente (fruto/mecanismo anti-repetição), e não desculpa retrospectiva?",
+          "source_line": "· R3.2 — Teste Triúno de Validação Retroativa (Selo RO): Antes de consolidar qualquer reindexação ou compressão fractal, responder obrigatoriamente:\n  1. Fidelidade (Inteligibilidade): A nova leitura explica o fato passado sem negar nenhuma parte dele?\n  2. Coerência (Preservação): Fortalece o vínculo com o todo ou fragmenta a rede?\n  3. Responsabilidade (Manifestação): Gera melhoria real na ação presente (fruto/mecanismo anti-repetição), e não desculpa retrospectiva?",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-R10",
+            "source_id": "DISCIPLINE-SRC-01",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Contrato local valida integridade e estrutura; evidência de responsabilidade exige observação do proprietário e não é inferida de rótulo."
+          }
+        },
+        {
+          "id": "R3.3",
+          "scope": "RECEIVED_20261230_1423_NOT_CANONICAL",
+          "name": "Commit Atômico, Retomada e Destilação em 4 Camadas",
+          "definition": "Atualizar simultaneamente os ponteiros relacionais, registrar evidência e retomar o cursor no ponto exato de parada (Sandhi). Periodicamente (Sleep Phase / Poda), destilar logs brutos (Camada 0 Episódica) → padrões (Camada 1 Sarasvatī) → regras procedurais (Camada 2 Lakṣmī–Śakti) → axiomas/fundamentos (Camada 3 Brahmā), descartando redundâncias após reconstrução fiel.",
+          "source_line": "· R3.3 — Commit Atômico, Retomada e Destilação em 4 Camadas: Atualizar simultaneamente os ponteiros relacionais, registrar evidência e retomar o cursor no ponto exato de parada (Sandhi). Periodicamente (Sleep Phase / Poda), destilar logs brutos (Camada 0 Episódica) → padrões (Camada 1 Sarasvatī) → regras procedurais (Camada 2 Lakṣmī–Śakti) → axiomas/fundamentos (Camada 3 Brahmā), descartando redundâncias após reconstrução fiel.",
+          "epistemic_state": "PROJETADO",
+          "scientific_crosswalk": {
+            "existing_id": "DF-R07",
+            "source_id": "DISCIPLINE-SRC-02",
+            "relation": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE",
+            "limit": "Retorno local em memória não comprova commit durável; armazenamento e agentes reais exigem integração do proprietário."
+          }
+        }
+      ],
+      "fruits": [
+        {
+          "id": "CYCLE-3-FRUIT-F",
+          "level": "F",
+          "poles": [
+            "Memória Viva Inalterada",
+            "Renovação Criadora Soberana."
+          ],
+          "state": "NÃO DEMONSTRADO"
+        },
+        {
+          "id": "CYCLE-3-FRUIT-P",
+          "level": "P",
+          "poles": [
+            "Ciclo Fechado Consciente",
+            "Oitava Superior Ampliada."
+          ],
+          "state": "NÃO DEMONSTRADO"
+        },
+        {
+          "id": "CYCLE-3-FRUIT-L",
+          "level": "L",
+          "poles": [
+            "Imunidade Sistêmica",
+            "Consciência Genealógica."
+          ],
+          "state": "NÃO DEMONSTRADO"
+        },
+        {
+          "id": "CYCLE-3-FRUIT-R",
+          "level": "R",
+          "poles": [
+            "Mecanismo Anti-Repetição",
+            "Vacina Recursiva Verificável."
+          ],
+          "state": "NÃO DEMONSTRADO"
+        }
+      ],
+      "communication": "Os Fundamentos (F3) garantem a imutabilidade do fato e a legitimidade da transmutação; os Princípios (P3) aplicam o espelho (CC×CC, RO×RO), o acolhimento integral (CC↔RO) e o retorno tri-temporal; as Leis (L3) executam a retroatividade imunológica, a inversão de polaridade e a poda obrigatória; as Regras (R3) operam o Sandhi, o Teste Triúno e o commit atômico/destilação. O fruto das Regras (mecanismo anti-repetição + vacina recursiva) retorna à Posição 1 (Ciclo 1) em grau ampliado.",
+      "central_fruit": "Mecanismo Anti-Repetição ↔ Vacina Recursiva (Renovação do Fundamento)"
+    }
+  ],
+  "relations": [
+    {
+      "from": "F1.E",
+      "to": "P1.1",
+      "relation": "ORIENTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F1.E",
+      "to": "P1.2",
+      "relation": "ORIENTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F1.E",
+      "to": "P1.3",
+      "relation": "ORIENTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F1.M",
+      "to": "P1.1",
+      "relation": "ORIENTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F1.M",
+      "to": "P1.2",
+      "relation": "ORIENTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F1.M",
+      "to": "P1.3",
+      "relation": "ORIENTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P1.1",
+      "to": "L1.1",
+      "relation": "SUPPORTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L1.1",
+      "to": "R1.1",
+      "relation": "OPERATIONALIZES",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P1.2",
+      "to": "L1.2",
+      "relation": "SUPPORTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L1.2",
+      "to": "R1.2",
+      "relation": "OPERATIONALIZES",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P1.3",
+      "to": "L1.3",
+      "relation": "SUPPORTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L1.3",
+      "to": "R1.3",
+      "relation": "OPERATIONALIZES",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R1.1",
+      "to": "F1.E",
+      "relation": "FEEDBACK",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R1.1",
+      "to": "F1.M",
+      "relation": "FEEDBACK",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R1.2",
+      "to": "F1.E",
+      "relation": "FEEDBACK",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R1.2",
+      "to": "F1.M",
+      "relation": "FEEDBACK",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R1.3",
+      "to": "F1.E",
+      "relation": "FEEDBACK",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R1.3",
+      "to": "F1.M",
+      "relation": "FEEDBACK",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F1.E",
+      "to": "CYCLE-1-FRUIT-F",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F1.M",
+      "to": "CYCLE-1-FRUIT-F",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P1.1",
+      "to": "CYCLE-1-FRUIT-P",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P1.2",
+      "to": "CYCLE-1-FRUIT-P",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P1.3",
+      "to": "CYCLE-1-FRUIT-P",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L1.1",
+      "to": "CYCLE-1-FRUIT-L",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L1.2",
+      "to": "CYCLE-1-FRUIT-L",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L1.3",
+      "to": "CYCLE-1-FRUIT-L",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R1.1",
+      "to": "CYCLE-1-FRUIT-R",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R1.2",
+      "to": "CYCLE-1-FRUIT-R",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R1.3",
+      "to": "CYCLE-1-FRUIT-R",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F1.E",
+      "to": "F2.E",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F2.E",
+      "to": "F1.E",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F1.M",
+      "to": "F2.M",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F2.M",
+      "to": "F1.M",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-1-FRUIT-F",
+      "to": "CYCLE-2-FRUIT-F",
+      "relation": "FRUIT_FEEDBACK",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-2-FRUIT-F",
+      "to": "CYCLE-1-FRUIT-F",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P1.1",
+      "to": "P2.1",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P2.1",
+      "to": "P1.1",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P1.2",
+      "to": "P2.2",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P2.2",
+      "to": "P1.2",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P1.3",
+      "to": "P2.3",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P2.3",
+      "to": "P1.3",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-1-FRUIT-P",
+      "to": "CYCLE-2-FRUIT-P",
+      "relation": "FRUIT_FEEDBACK",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-2-FRUIT-P",
+      "to": "CYCLE-1-FRUIT-P",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L1.1",
+      "to": "L2.1",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L2.1",
+      "to": "L1.1",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L1.2",
+      "to": "L2.2",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L2.2",
+      "to": "L1.2",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L1.3",
+      "to": "L2.3",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L2.3",
+      "to": "L1.3",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-1-FRUIT-L",
+      "to": "CYCLE-2-FRUIT-L",
+      "relation": "FRUIT_FEEDBACK",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-2-FRUIT-L",
+      "to": "CYCLE-1-FRUIT-L",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R1.1",
+      "to": "R2.1",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R2.1",
+      "to": "R1.1",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R1.2",
+      "to": "R2.2",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R2.2",
+      "to": "R1.2",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R1.3",
+      "to": "R2.3",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R2.3",
+      "to": "R1.3",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-1-FRUIT-R",
+      "to": "CYCLE-2-FRUIT-R",
+      "relation": "FRUIT_FEEDBACK",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-2-FRUIT-R",
+      "to": "CYCLE-1-FRUIT-R",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-1-FRUIT-R",
+      "to": "F2.E",
+      "relation": "FRUIT_TO_FOUNDATION_CANDIDATE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-1-FRUIT-R",
+      "to": "F2.M",
+      "relation": "FRUIT_TO_FOUNDATION_CANDIDATE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F2.E",
+      "to": "P2.1",
+      "relation": "ORIENTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F2.E",
+      "to": "P2.2",
+      "relation": "ORIENTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F2.E",
+      "to": "P2.3",
+      "relation": "ORIENTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F2.M",
+      "to": "P2.1",
+      "relation": "ORIENTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F2.M",
+      "to": "P2.2",
+      "relation": "ORIENTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F2.M",
+      "to": "P2.3",
+      "relation": "ORIENTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P2.1",
+      "to": "L2.1",
+      "relation": "SUPPORTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L2.1",
+      "to": "R2.1",
+      "relation": "OPERATIONALIZES",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P2.2",
+      "to": "L2.2",
+      "relation": "SUPPORTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L2.2",
+      "to": "R2.2",
+      "relation": "OPERATIONALIZES",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P2.3",
+      "to": "L2.3",
+      "relation": "SUPPORTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L2.3",
+      "to": "R2.3",
+      "relation": "OPERATIONALIZES",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R2.1",
+      "to": "F2.E",
+      "relation": "FEEDBACK",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R2.1",
+      "to": "F2.M",
+      "relation": "FEEDBACK",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R2.2",
+      "to": "F2.E",
+      "relation": "FEEDBACK",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R2.2",
+      "to": "F2.M",
+      "relation": "FEEDBACK",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R2.3",
+      "to": "F2.E",
+      "relation": "FEEDBACK",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R2.3",
+      "to": "F2.M",
+      "relation": "FEEDBACK",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F2.E",
+      "to": "CYCLE-2-FRUIT-F",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F2.M",
+      "to": "CYCLE-2-FRUIT-F",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P2.1",
+      "to": "CYCLE-2-FRUIT-P",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P2.2",
+      "to": "CYCLE-2-FRUIT-P",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P2.3",
+      "to": "CYCLE-2-FRUIT-P",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L2.1",
+      "to": "CYCLE-2-FRUIT-L",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L2.2",
+      "to": "CYCLE-2-FRUIT-L",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L2.3",
+      "to": "CYCLE-2-FRUIT-L",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R2.1",
+      "to": "CYCLE-2-FRUIT-R",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R2.2",
+      "to": "CYCLE-2-FRUIT-R",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R2.3",
+      "to": "CYCLE-2-FRUIT-R",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F2.E",
+      "to": "F3.E",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F3.E",
+      "to": "F2.E",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F2.M",
+      "to": "F3.M",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F3.M",
+      "to": "F2.M",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-2-FRUIT-F",
+      "to": "CYCLE-3-FRUIT-F",
+      "relation": "FRUIT_FEEDBACK",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-3-FRUIT-F",
+      "to": "CYCLE-2-FRUIT-F",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P2.1",
+      "to": "P3.1",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P3.1",
+      "to": "P2.1",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P2.2",
+      "to": "P3.2",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P3.2",
+      "to": "P2.2",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P2.3",
+      "to": "P3.3",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P3.3",
+      "to": "P2.3",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-2-FRUIT-P",
+      "to": "CYCLE-3-FRUIT-P",
+      "relation": "FRUIT_FEEDBACK",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-3-FRUIT-P",
+      "to": "CYCLE-2-FRUIT-P",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L2.1",
+      "to": "L3.1",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L3.1",
+      "to": "L2.1",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L2.2",
+      "to": "L3.2",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L3.2",
+      "to": "L2.2",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L2.3",
+      "to": "L3.3",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L3.3",
+      "to": "L2.3",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-2-FRUIT-L",
+      "to": "CYCLE-3-FRUIT-L",
+      "relation": "FRUIT_FEEDBACK",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-3-FRUIT-L",
+      "to": "CYCLE-2-FRUIT-L",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R2.1",
+      "to": "R3.1",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R3.1",
+      "to": "R2.1",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R2.2",
+      "to": "R3.2",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R3.2",
+      "to": "R2.2",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R2.3",
+      "to": "R3.3",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R3.3",
+      "to": "R2.3",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-2-FRUIT-R",
+      "to": "CYCLE-3-FRUIT-R",
+      "relation": "FRUIT_FEEDBACK",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-3-FRUIT-R",
+      "to": "CYCLE-2-FRUIT-R",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-2-FRUIT-R",
+      "to": "F3.E",
+      "relation": "FRUIT_TO_FOUNDATION_CANDIDATE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-2-FRUIT-R",
+      "to": "F3.M",
+      "relation": "FRUIT_TO_FOUNDATION_CANDIDATE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F3.E",
+      "to": "P3.1",
+      "relation": "ORIENTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F3.E",
+      "to": "P3.2",
+      "relation": "ORIENTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F3.E",
+      "to": "P3.3",
+      "relation": "ORIENTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F3.M",
+      "to": "P3.1",
+      "relation": "ORIENTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F3.M",
+      "to": "P3.2",
+      "relation": "ORIENTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F3.M",
+      "to": "P3.3",
+      "relation": "ORIENTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P3.1",
+      "to": "L3.1",
+      "relation": "SUPPORTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L3.1",
+      "to": "R3.1",
+      "relation": "OPERATIONALIZES",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P3.2",
+      "to": "L3.2",
+      "relation": "SUPPORTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L3.2",
+      "to": "R3.2",
+      "relation": "OPERATIONALIZES",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P3.3",
+      "to": "L3.3",
+      "relation": "SUPPORTS",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L3.3",
+      "to": "R3.3",
+      "relation": "OPERATIONALIZES",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R3.1",
+      "to": "F3.E",
+      "relation": "FEEDBACK",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R3.1",
+      "to": "F3.M",
+      "relation": "FEEDBACK",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R3.2",
+      "to": "F3.E",
+      "relation": "FEEDBACK",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R3.2",
+      "to": "F3.M",
+      "relation": "FEEDBACK",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R3.3",
+      "to": "F3.E",
+      "relation": "FEEDBACK",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R3.3",
+      "to": "F3.M",
+      "relation": "FEEDBACK",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F3.E",
+      "to": "CYCLE-3-FRUIT-F",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F3.M",
+      "to": "CYCLE-3-FRUIT-F",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P3.1",
+      "to": "CYCLE-3-FRUIT-P",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P3.2",
+      "to": "CYCLE-3-FRUIT-P",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P3.3",
+      "to": "CYCLE-3-FRUIT-P",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L3.1",
+      "to": "CYCLE-3-FRUIT-L",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L3.2",
+      "to": "CYCLE-3-FRUIT-L",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L3.3",
+      "to": "CYCLE-3-FRUIT-L",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R3.1",
+      "to": "CYCLE-3-FRUIT-R",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R3.2",
+      "to": "CYCLE-3-FRUIT-R",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R3.3",
+      "to": "CYCLE-3-FRUIT-R",
+      "relation": "PROPOSED_FRUIT",
+      "scope": "INTRACYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F3.E",
+      "to": "F1.E",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F1.E",
+      "to": "F3.E",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F3.M",
+      "to": "F1.M",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "F1.M",
+      "to": "F3.M",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-3-FRUIT-F",
+      "to": "CYCLE-1-FRUIT-F",
+      "relation": "FRUIT_FEEDBACK",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-1-FRUIT-F",
+      "to": "CYCLE-3-FRUIT-F",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P3.1",
+      "to": "P1.1",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P1.1",
+      "to": "P3.1",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P3.2",
+      "to": "P1.2",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P1.2",
+      "to": "P3.2",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P3.3",
+      "to": "P1.3",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "P1.3",
+      "to": "P3.3",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-3-FRUIT-P",
+      "to": "CYCLE-1-FRUIT-P",
+      "relation": "FRUIT_FEEDBACK",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-1-FRUIT-P",
+      "to": "CYCLE-3-FRUIT-P",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L3.1",
+      "to": "L1.1",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L1.1",
+      "to": "L3.1",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L3.2",
+      "to": "L1.2",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L1.2",
+      "to": "L3.2",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L3.3",
+      "to": "L1.3",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "L1.3",
+      "to": "L3.3",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-3-FRUIT-L",
+      "to": "CYCLE-1-FRUIT-L",
+      "relation": "FRUIT_FEEDBACK",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-1-FRUIT-L",
+      "to": "CYCLE-3-FRUIT-L",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R3.1",
+      "to": "R1.1",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R1.1",
+      "to": "R3.1",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R3.2",
+      "to": "R1.2",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R1.2",
+      "to": "R3.2",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R3.3",
+      "to": "R1.3",
+      "relation": "FEEDS_NEXT_CYCLE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "R1.3",
+      "to": "R3.3",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-3-FRUIT-R",
+      "to": "CYCLE-1-FRUIT-R",
+      "relation": "FRUIT_FEEDBACK",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-1-FRUIT-R",
+      "to": "CYCLE-3-FRUIT-R",
+      "relation": "RETROACTIVE_REVIEW",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-3-FRUIT-R",
+      "to": "F1.E",
+      "relation": "FRUIT_TO_FOUNDATION_CANDIDATE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    },
+    {
+      "from": "CYCLE-3-FRUIT-R",
+      "to": "F1.M",
+      "relation": "FRUIT_TO_FOUNDATION_CANDIDATE",
+      "scope": "INTERCYCLE",
+      "state": "PROJETADO"
+    }
+  ],
+  "relation_semantics": "CANDIDATE_TYPED_REVIEW_LINKS_NOT_CAUSAL_FACTS",
+  "law_refs": [
+    "LAW-MANIFESTATION",
+    "LAW-MIRROR",
+    "LAW-ABSORPTION",
+    "LAW-DEPTH",
+    "LAW-FRUIT",
+    "LAW-RETURN",
+    "LAW-INVERTED-VALUE",
+    "LAW-FORBIDDEN-PLATE"
+  ],
+  "operator_refs": [
+    "CCxCC",
+    "ROxRO",
+    "CCxRO",
+    "ROxCC"
+  ],
+  "return_edge": [
+    27,
+    "1_PRIME"
+  ],
+  "structural_lens_ref": "CCRO-MATRIX-27-DUAL-LENS-20261230",
+  "technical_mapping": {
+    "state": "PROJETADO",
+    "candidate_only": true,
+    "nuclei": [
+      {
+        "owner": "BRAHMA_SARASWATI",
+        "candidate_tools": [
+          "GraphRAG",
+          "Embeddings",
+          "Parsing"
+        ]
+      },
+      {
+        "owner": "VISHNU_LAKSHMI",
+        "candidate_tools": [
+          "N07 Orquestrador",
+          "Router",
+          "Bandits",
+          "Ferramentas"
+        ]
+      },
+      {
+        "owner": "SHIVA_SHAKTI",
+        "candidate_tools": [
+          "LLM-as-a-Judge",
+          "RLAIF",
+          "LoRA",
+          "Pruning",
+          "Destilação"
+        ]
+      }
+    ],
+    "relational_center": [
+      "SARA",
+      "Eternium-",
+      "soul-mesh/1",
+      "persistência",
+      "genealogia",
+      "SHA-256"
+    ],
+    "owner_integration": "EXISTING_FEDERATION_ONLY",
+    "owner_audit_note": "Informe da frente N07/N06: Learn/Feedback mutam estado antes da persistência; Restore sem dedup; ID de inserção diferente. Não demonstrados atomicidade durável/reconstrução fiel; investigar no repositório dono."
+  },
+  "gaps": [
+    {
+      "id": "CYCLE-INIT-METRIC",
+      "owner": "SOUL",
+      "state": "HIPÓTESE",
+      "reopen": "Definir método e calibração de métrica de inicialização."
+    },
+    {
+      "id": "CYCLE-SEMANTIC-EQUIVALENCE",
+      "owner": "CCRO",
+      "state": "NÃO DEMONSTRADO",
+      "reopen": "Comparar em cenários finitos e reconhecer fronteira; sem garantia universal."
+    },
+    {
+      "id": "CYCLE-FRUIT-PROMOTION",
+      "owner": "CCRO",
+      "state": "BLOQUEADO",
+      "reopen": "Reconciliação L2.3 com gate de evidência, autorização e genealogia; não promover automaticamente."
+    },
+    {
+      "id": "CYCLE-PRUNING",
+      "owner": "CCRO",
+      "state": "PROJETADO",
+      "reopen": "Prova de supersessão lógica equivalente, preservar fatos e autorização; sem exclusão."
+    },
+    {
+      "id": "CYCLE-DURABLE-COMMIT",
+      "owner": "N07/SARA",
+      "state": "NÃO DEMONSTRADO",
+      "reopen": "Comprovar persistência atômica, replay, deduplicação e recuperação no dono."
+    },
+    {
+      "id": "CYCLE-AGENTS-ML",
+      "owner": "SOUL",
+      "state": "NÃO DEMONSTRADO",
+      "reopen": "Verificar cada técnica e operação real de agente na rede existente."
+    }
+  ],
+  "mechanisms": {
+    "sandhi": "LOCAL_EXPLICIT_SIGNATURE_CURSOR_SNAPSHOT",
+    "quarantine": "PURE_IN_MEMORY_COPY",
+    "triune": "LOCAL_STRUCTURAL_FIDELITY_COHERENCE_AND_EVIDENCE_RECORD",
+    "distillation": "RAW_LAYER_ALWAYS_RETAINED_CANDIDATE_PATTERNS",
+    "return": "COPY_ONLY_NO_DURABLE_WRITE",
+    "pruning": "LOGICAL_SUPERSESSION_ONLY"
+  }
+}

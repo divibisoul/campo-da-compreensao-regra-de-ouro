@@ -1,0 +1,791 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "extension_id": {
+      "const": "CCRO-MATRIX-CYCLE-FOUNDATIONS-20261230-1423"
+    },
+    "matrix_id": {
+      "const": "CCRO-27-POSITION-UNIFIED-001"
+    },
+    "state": {
+      "const": "PROJETADO"
+    },
+    "canonicalized": {
+      "const": false
+    },
+    "semantic_execution": {
+      "const": false
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "message_id": {
+          "const": "Sentinel_a7d2f32f35f48191b1a387cb10c9091f"
+        },
+        "received_at": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "capture": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        }
+      },
+      "required": [
+        "message_id",
+        "received_at",
+        "path",
+        "sha256",
+        "capture"
+      ],
+      "additionalProperties": false
+    },
+    "predecessor": {
+      "type": "object",
+      "properties": {
+        "commit": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "tree": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "commit",
+        "tree",
+        "path",
+        "sha256"
+      ],
+      "additionalProperties": false
+    },
+    "cycles": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "properties": {
+          "cycle": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 3
+          },
+          "matrix_id": {
+            "enum": [
+              "MATRIX_I",
+              "MATRIX_II",
+              "MATRIX_III"
+            ]
+          },
+          "range": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "integer"
+            }
+          },
+          "phase": {
+            "enum": [
+              "INÍCIO",
+              "MEIO",
+              "FIM"
+            ]
+          },
+          "owner": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "positions": {
+            "type": "array",
+            "minItems": 9,
+            "maxItems": 9,
+            "items": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 27
+            }
+          },
+          "state": {
+            "const": "PROJETADO"
+          },
+          "semantic_execution": {
+            "const": false
+          },
+          "foundations": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[FPLR][1-3]\\.[EM123]$"
+                },
+                "scope": {
+                  "const": "RECEIVED_20261230_1423_NOT_CANONICAL"
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 8192
+                },
+                "definition": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 8192
+                },
+                "source_line": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 8192
+                },
+                "epistemic_state": {
+                  "enum": [
+                    "PROJETADO",
+                    "HIPÓTESE"
+                  ]
+                },
+                "scientific_crosswalk": {
+                  "type": "object",
+                  "properties": {
+                    "existing_id": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 8192
+                    },
+                    "source_id": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 8192
+                    },
+                    "relation": {
+                      "const": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE"
+                    },
+                    "limit": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 8192
+                    }
+                  },
+                  "required": [
+                    "existing_id",
+                    "source_id",
+                    "relation",
+                    "limit"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "required": [
+                "id",
+                "scope",
+                "name",
+                "definition",
+                "source_line",
+                "epistemic_state",
+                "scientific_crosswalk"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "principles": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[FPLR][1-3]\\.[EM123]$"
+                },
+                "scope": {
+                  "const": "RECEIVED_20261230_1423_NOT_CANONICAL"
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 8192
+                },
+                "definition": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 8192
+                },
+                "source_line": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 8192
+                },
+                "epistemic_state": {
+                  "enum": [
+                    "PROJETADO",
+                    "HIPÓTESE"
+                  ]
+                },
+                "scientific_crosswalk": {
+                  "type": "object",
+                  "properties": {
+                    "existing_id": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 8192
+                    },
+                    "source_id": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 8192
+                    },
+                    "relation": {
+                      "const": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE"
+                    },
+                    "limit": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 8192
+                    }
+                  },
+                  "required": [
+                    "existing_id",
+                    "source_id",
+                    "relation",
+                    "limit"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "required": [
+                "id",
+                "scope",
+                "name",
+                "definition",
+                "source_line",
+                "epistemic_state",
+                "scientific_crosswalk"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "laws": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[FPLR][1-3]\\.[EM123]$"
+                },
+                "scope": {
+                  "const": "RECEIVED_20261230_1423_NOT_CANONICAL"
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 8192
+                },
+                "definition": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 8192
+                },
+                "source_line": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 8192
+                },
+                "epistemic_state": {
+                  "enum": [
+                    "PROJETADO",
+                    "HIPÓTESE"
+                  ]
+                },
+                "scientific_crosswalk": {
+                  "type": "object",
+                  "properties": {
+                    "existing_id": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 8192
+                    },
+                    "source_id": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 8192
+                    },
+                    "relation": {
+                      "const": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE"
+                    },
+                    "limit": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 8192
+                    }
+                  },
+                  "required": [
+                    "existing_id",
+                    "source_id",
+                    "relation",
+                    "limit"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "required": [
+                "id",
+                "scope",
+                "name",
+                "definition",
+                "source_line",
+                "epistemic_state",
+                "scientific_crosswalk"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "rules": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[FPLR][1-3]\\.[EM123]$"
+                },
+                "scope": {
+                  "const": "RECEIVED_20261230_1423_NOT_CANONICAL"
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 8192
+                },
+                "definition": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 8192
+                },
+                "source_line": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 8192
+                },
+                "epistemic_state": {
+                  "enum": [
+                    "PROJETADO",
+                    "HIPÓTESE"
+                  ]
+                },
+                "scientific_crosswalk": {
+                  "type": "object",
+                  "properties": {
+                    "existing_id": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 8192
+                    },
+                    "source_id": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 8192
+                    },
+                    "relation": {
+                      "const": "CANDIDATE_FUNCTIONAL_SUPPORT_NOT_EQUIVALENCE"
+                    },
+                    "limit": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 8192
+                    }
+                  },
+                  "required": [
+                    "existing_id",
+                    "source_id",
+                    "relation",
+                    "limit"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "required": [
+                "id",
+                "scope",
+                "name",
+                "definition",
+                "source_line",
+                "epistemic_state",
+                "scientific_crosswalk"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "fruits": {
+            "type": "array",
+            "minItems": 4,
+            "maxItems": 4,
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 8192
+                },
+                "level": {
+                  "enum": [
+                    "F",
+                    "P",
+                    "L",
+                    "R"
+                  ]
+                },
+                "poles": {
+                  "type": "array",
+                  "minItems": 2,
+                  "maxItems": 2,
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 8192
+                  }
+                },
+                "state": {
+                  "const": "NÃO DEMONSTRADO"
+                }
+              },
+              "required": [
+                "id",
+                "level",
+                "poles",
+                "state"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "communication": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "central_fruit": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          }
+        },
+        "required": [
+          "cycle",
+          "matrix_id",
+          "range",
+          "phase",
+          "owner",
+          "positions",
+          "state",
+          "semantic_execution",
+          "foundations",
+          "principles",
+          "laws",
+          "rules",
+          "fruits",
+          "communication",
+          "central_fruit"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "relations": {
+      "type": "array",
+      "minItems": 183,
+      "maxItems": 183,
+      "items": {
+        "type": "object",
+        "properties": {
+          "from": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "to": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "relation": {
+            "enum": [
+              "ORIENTS",
+              "SUPPORTS",
+              "OPERATIONALIZES",
+              "FEEDBACK",
+              "PROPOSED_FRUIT",
+              "FEEDS_NEXT_CYCLE",
+              "RETROACTIVE_REVIEW",
+              "FRUIT_FEEDBACK",
+              "FRUIT_TO_FOUNDATION_CANDIDATE"
+            ]
+          },
+          "scope": {
+            "enum": [
+              "INTRACYCLE",
+              "INTERCYCLE"
+            ]
+          },
+          "state": {
+            "const": "PROJETADO"
+          }
+        },
+        "required": [
+          "from",
+          "to",
+          "relation",
+          "scope",
+          "state"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "relation_semantics": {
+      "const": "CANDIDATE_TYPED_REVIEW_LINKS_NOT_CAUSAL_FACTS"
+    },
+    "law_refs": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 8192
+      }
+    },
+    "operator_refs": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 8192
+      }
+    },
+    "return_edge": {
+      "const": [
+        27,
+        "1_PRIME"
+      ]
+    },
+    "structural_lens_ref": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 8192
+    },
+    "technical_mapping": {
+      "type": "object",
+      "properties": {
+        "state": {
+          "const": "PROJETADO"
+        },
+        "candidate_only": {
+          "const": true
+        },
+        "nuclei": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "properties": {
+              "owner": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 8192
+              },
+              "candidate_tools": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 8192
+                }
+              }
+            },
+            "required": [
+              "owner",
+              "candidate_tools"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "relational_center": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          }
+        },
+        "owner_integration": {
+          "const": "EXISTING_FEDERATION_ONLY"
+        },
+        "owner_audit_note": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        }
+      },
+      "required": [
+        "state",
+        "candidate_only",
+        "nuclei",
+        "relational_center",
+        "owner_integration",
+        "owner_audit_note"
+      ],
+      "additionalProperties": false
+    },
+    "gaps": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "owner": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "state": {
+            "enum": [
+              "NÃO DEMONSTRADO",
+              "BLOQUEADO",
+              "PROJETADO",
+              "HIPÓTESE",
+              "INDETERMINADO",
+              "NÃO MENSURÁVEL"
+            ]
+          },
+          "reopen": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          }
+        },
+        "required": [
+          "id",
+          "owner",
+          "state",
+          "reopen"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "mechanisms": {
+      "type": "object",
+      "properties": {
+        "sandhi": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "quarantine": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "triune": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "distillation": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "return": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "pruning": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        }
+      },
+      "required": [
+        "sandhi",
+        "quarantine",
+        "triune",
+        "distillation",
+        "return",
+        "pruning"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "extension_id",
+    "matrix_id",
+    "state",
+    "canonicalized",
+    "semantic_execution",
+    "source",
+    "predecessor",
+    "cycles",
+    "relations",
+    "relation_semantics",
+    "law_refs",
+    "operator_refs",
+    "return_edge",
+    "structural_lens_ref",
+    "technical_mapping",
+    "gaps",
+    "mechanisms"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://divibisoul.github.io/ccro-matrix-cycles.v1.schema.json",
+  "title": "CCRO three-cycle FPLR candidate"
+}

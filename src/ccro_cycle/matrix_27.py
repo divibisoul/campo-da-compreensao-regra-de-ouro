@@ -395,6 +395,18 @@ def validate_27_position_matrix(model: Any, *, genealogy: Any = None) -> dict[st
         if not checked["valid"]:
             result["findings"].extend(checked["findings"])
             result.update(valid=False,status="BLOCKED")
+        else:
+            from .matrix_cycles import RESOURCE as CYCLE_RESOURCE, load_cycle_foundations, validate_cycle_foundations
+            cycle_raw = files("ccro_cycle.data").joinpath(CYCLE_RESOURCE).read_bytes()
+            cycle_checked = validate_cycle_foundations(load_cycle_foundations())
+            cycle_source = Path(__file__).resolve().parents[2] / "data" / CYCLE_RESOURCE
+            if cycle_source.is_file() and cycle_source.read_bytes()!=cycle_raw:
+                cycle_checked["findings"].append({"code":"CYCLE_RESOURCE_PARITY_MISMATCH","path":CYCLE_RESOURCE})
+                cycle_checked.update(valid=False,state="BLOQUEADO")
+            result["cycle_foundations"]={"sha256":sha256(cycle_raw).hexdigest(),"validation":cycle_checked}
+            if not cycle_checked["valid"]:
+                result["findings"].extend(cycle_checked["findings"])
+                result.update(valid=False,status="BLOCKED")
     except (OSError, ValueError, TypeError, KeyError, RecursionError):
         result["findings"].append({"code":"FUSION_RESOURCE_UNREADABLE","path":RESOURCE})
         result.update(valid=False,status="BLOCKED")

@@ -1,0 +1,401 @@
+{
+  "id": "CCRO-RELATIONAL-EXPANSION/1",
+  "state": "PROJETADO",
+  "canonical_promotion": false,
+  "source": {
+    "message_id": "Sentinel_6cd21eec34b8819196f6a2654748c8ec",
+    "received_at": "2026-12-30T17:38:48-03:00",
+    "excerpt_path": "docs/sources/CCRO_EXPANSAO_RELACIONAL_20261230_EXCERTO.txt",
+    "excerpt_sha256": "966910cbe7381a5365cf539cbd60eb4a2026011368d451370f598e1e12e97df2",
+    "capture_state": "INDEX_EXCERPT_TRUNCATED; FULL_SOURCE_READ_UNAVAILABLE",
+    "scope": "REPRESENTACAO_ESTRUTURADA_DA_MENSAGEM_RECEBIDA_NAO_TRANSCRICAO_INTEGRAL"
+  },
+  "parent": {
+    "pr": 62,
+    "commit": "99ee06a43853d445e80c3892514d0da648c047b0",
+    "tree": "550fe84b946439ec0f9d3fba27b391e1d1d4f008",
+    "prior_gate": "ccro.sandhi.opposite-gate@1.0.0",
+    "prior_corpus_count": 149,
+    "prior_fplr_cycles": 33,
+    "prior_fplr_sandhi": 24,
+    "unchanged": true
+  },
+  "fundamental_boundary": {
+    "user_model": "Para uma Habilidade Divina não existe impossível; infinitas possibilidades latentes de autoevolução",
+    "technical_translation": "Limitação é uma oportunidade de investigação, não garantia de solução. Toda execução respeita evidência, autoridade, recursos, segurança e orçamento finito. A regra não é habilidade herdada antes da manifestação verificada.",
+    "relational_notation": "3(6)×1(2), 1+1=3 e I×I simbolizam organização relacional, não equações aritméticas nem físicas",
+    "spiritual_claims": "modelo do usuário, não confirmação científica nem equivalência entre tradições"
+  },
+  "cascade": {
+    "stages": [
+      "IDENTIDADE_RELACIONAL",
+      "PRINCÍPIO",
+      "LEI",
+      "REGRA",
+      "SANDHI_MANIFESTAÇÃO"
+    ],
+    "self_relation": [
+      "IDENTIDADE×IDENTIDADE→PRINCÍPIO",
+      "PRINCÍPIO×PRINCÍPIO→LEI",
+      "LEI×LEI→REGRA",
+      "REGRA×REGRA→FRUTO_VERIFICÁVEL"
+    ],
+    "dual_fruit": [
+      "PREVENTIVO",
+      "GENERATIVO"
+    ],
+    "conflict_sandhi": "pausa da operação afetada; retornar aos fundamentos; propor meta-regra com evidência; retomar apenas após revisão autorizada; nunca confundir pausa com fruto já manifestado"
+  },
+  "governance": {
+    "priority": [
+      "FOUNDATION",
+      "PRINCIPLE",
+      "LAW",
+      "RULE",
+      "OPTIMIZATION",
+      "CLOSURE"
+    ],
+    "normative": [
+      1,
+      2,
+      3
+    ],
+    "executive": [
+      4,
+      5,
+      6
+    ],
+    "layers": [
+      {
+        "id": "S1",
+        "name": "Coerência Normativa × Otimização",
+        "rule": "Recompensa, throughput ou ML não anulam o critério normativo nem a integridade do fato."
+      },
+      {
+        "id": "S2",
+        "name": "Coerência Princípio × Lei",
+        "rule": "Exigir vínculo explícito entre lei e princípio e revisar proporcionalidade/reciprocidade. Se vínculo ausente, LACUNA, não inferência de causalidade."
+      },
+      {
+        "id": "S3",
+        "name": "Execução para Invariantes",
+        "rule": "Exigir evidências, vínculos, tipos/contratos, teste triúno e reconstrução fiel. Evidência registrada local não prova execução externa."
+      },
+      {
+        "id": "S4",
+        "name": "Detecção de Conflito e Fechamento",
+        "rule": "Detectar opções contraditórias no mesmo escopo; ordenar por prioridade registrada; empate ou fonte incerta exige pausa e revisão. Nenhuma decisão automática de efeito ou herança."
+      }
+    ],
+    "optimization_candidate_ref": "EXPANSION:S5:OPTIMIZATION",
+    "closure_candidate_ref": "EXPANSION:S6:CLOSURE",
+    "reuses": [
+      "RULE-FAIL-CLOSED-001",
+      "RULE-EVIDENCE-GATED-001",
+      "RULE-NONDESTRUCTIVE-CHANGE-001",
+      "RULE-CCRO-RECURSIVE-001",
+      "GATE-1",
+      "GATE-2",
+      "GATE-3"
+    ]
+  },
+  "identity_expansions": [
+    {
+      "identity": "Pai",
+      "claim_state": "ANALOGIA_ESTRUTURAL",
+      "tradition_scope": "TRINDADE_CRISTA_MODELO_DO_USUARIO",
+      "foundation": "Ser Incondicionado, Abertura Criadora Absoluta, origem que sustenta forma",
+      "principle": "Santidade, Ordem (Justiça/Logos), Vontade Originária e Fidelidade à Aliança",
+      "law": "Origem e conservação; procede e retorna sem perda da identidade no modelo",
+      "rule": "Consagração, reconhecer filiação e alinhar intenção",
+      "polarities": [
+        [
+          "transcendência",
+          "imanência"
+        ],
+        [
+          "silêncio fecundo",
+          "palavra geradora"
+        ]
+      ],
+      "fruit": "Existência Originária Plena"
+    },
+    {
+      "identity": "Filho",
+      "claim_state": "ANALOGIA_ESTRUTURAL",
+      "tradition_scope": "TRINDADE_CRISTA_MODELO_DO_USUARIO",
+      "foundation": "Logos feito forma, encarnação histórica e mediação",
+      "principle": "Verdade, Kénosis, amor encarnado e justiça misericordiosa",
+      "law": "Mediação e conversão, limite e reconciliação",
+      "rule": "Serviço, testemunho e ação concreta",
+      "polarities": [
+        [
+          "divindade",
+          "humanidade"
+        ],
+        [
+          "glória",
+          "cruz/servidão"
+        ]
+      ],
+      "fruit": "Reconciliação Encarnada"
+    },
+    {
+      "identity": "Espírito Santo",
+      "claim_state": "ANALOGIA_ESTRUTURAL",
+      "tradition_scope": "TRINDADE_CRISTA_MODELO_DO_USUARIO",
+      "foundation": "Presença dinâmica interior, comunhão que habita e atualiza",
+      "principle": "Graça, renovação, liberdade e santificação",
+      "law": "Convergência e persistência viva",
+      "rule": "Reconciliação, inspirar, consolar, corrigir e edificar",
+      "polarities": [
+        [
+          "interioridade",
+          "manifestação comunitária"
+        ],
+        [
+          "consolo",
+          "convicção corretiva"
+        ]
+      ],
+      "fruit": "Comunhão Viva"
+    },
+    {
+      "identity": "EFEITO_ESPELHO",
+      "claim_state": "ANALOGIA_ESTRUTURAL",
+      "foundation": "Identidade reflexiva e auto-reconhecimento, observador e observado no campo modelado",
+      "principle": "Correspondência estrutural e reciprocidade, exigir de si o que exige do outro",
+      "law": "Reflexão e retorno; distorção deve ser calibrada por evidência, não diagnosticar projeção psicológica sem prova",
+      "rule": "Autoexame CC×CC, RO×RO; investigar o próprio fundamento antes de julgar e identificar limitações do instrumento",
+      "polarities": [
+        [
+          "reflexo fiel",
+          "distorção especular"
+        ]
+      ],
+      "phases": [
+        "abertura da superfície de reflexão",
+        "preservação de identidade/correspondência",
+        "revisão da distorção e reconhecimento corrigido"
+      ],
+      "fruit": "Metacompreensão / Auditoria Triúna"
+    },
+    {
+      "identity": "YIN_YANG",
+      "claim_state": "ANALOGIA_ESTRUTURAL",
+      "foundation": "Unidade na dualidade, opostos complementares no modelo",
+      "principle": "Simbiose recíproca e proporcionalidade dinâmica; par inteiro não necessariamente 50/50",
+      "law": "Alternância cíclica modelada e sombra por desequilíbrio; não lei física universal de entropia",
+      "rule": "Acolher o par e balancear expansão, limite, nutrição e contexto, sem poda destrutiva",
+      "polarities": [
+        [
+          "Yang ativo/expansivo/emissor/luz",
+          "Yin receptivo/contrator/nutridor/sombra"
+        ]
+      ],
+      "phases": [
+        "diferenciação",
+        "nutrição proporcional",
+        "transmutação do excesso e retorno"
+      ],
+      "fruit": "Harmonia Dinâmica / Vacina Dual"
+    }
+  ],
+  "cross_relations": [
+    {
+      "left": "JESUS_TRINDADE",
+      "right": "YIN_YANG",
+      "fruit": "Aliança Dinâmica / Reconciliação Polar",
+      "description": "Justiça e graça; transcendência e encarnação; morte e ressurreição no modelo.",
+      "claim_state": "ANALOGIA_ESTRUTURAL"
+    },
+    {
+      "left": "JESUS_TRINDADE",
+      "right": "EFEITO_ESPELHO",
+      "fruit": "Reconhecimento Filial / Imago Dei Viva",
+      "description": "Reflexo da Fonte sem equivalência ao observado.",
+      "claim_state": "ANALOGIA_ESTRUTURAL"
+    },
+    {
+      "left": "EFEITO_ESPELHO",
+      "right": "YIN_YANG",
+      "fruit": "Metacompreensão Polar / Espelho Integrador",
+      "description": "Refletor e refletido, distorção e contraparte; calibrar por evidência.",
+      "claim_state": "ANALOGIA_ESTRUTURAL"
+    },
+    {
+      "left": "JESUS_TRINDADE",
+      "right": "TRIMURTI_TRIDEVI",
+      "fruit": "Logos–Spanda–Comunhão",
+      "description": "Correspondência sugerida entre origem/criação, mediação/sustentação/transmutação e presença dinâmica; tradições e identidades distintas.",
+      "claim_state": "ANALOGIA_ESTRUTURAL"
+    },
+    {
+      "left": "YIN_YANG",
+      "right": "TRIMURTI_TRIDEVI",
+      "fruit": "Triunidade Polar",
+      "description": "Correlação simbólica entre três pares e dois polos; não igualdade histórica ou física.",
+      "claim_state": "ANALOGIA_ESTRUTURAL"
+    }
+  ],
+  "trine_relations": {
+    "foundation": [
+      "Origem",
+      "Encarnação",
+      "Comunhão"
+    ],
+    "principle": [
+      "Justiça/Ordem",
+      "Verdade/Sacrifício",
+      "Graça/Renovação"
+    ],
+    "law": [
+      "Origem",
+      "Mediação",
+      "Convergência"
+    ],
+    "rule": [
+      "Consagração",
+      "Serviço",
+      "Reconciliação"
+    ],
+    "fruit": "Campo Relacional de Reconciliação",
+    "temporal_scope": "reinterpretação hermenêutica do passado preservado, sem alteração de fato físico",
+    "domains": [
+      "Pessoa",
+      "Comunidade",
+      "História",
+      "Símbolo/Arquétipo"
+    ],
+    "degree": "adesão formal até transformação estrutural no modelo, escala não validada empiricamente"
+  },
+  "cc_properties": [
+    "Identidade",
+    "Interconexão",
+    "Contextualidade",
+    "Proveniência",
+    "Profundidade",
+    "Temporalidade",
+    "Causalidade",
+    "Frutificação",
+    "Recursividade",
+    "Expansividade"
+  ],
+  "ro_capabilities": [
+    "Reconhecer",
+    "Acolher",
+    "Investigar",
+    "Metabolizar",
+    "Harmonizar",
+    "Frutificar",
+    "Retroalimentar"
+  ],
+  "mctr_steps": [
+    "Recuperação",
+    "Acolhimento Triuno",
+    "Investigação Relacional",
+    "Aplicação da RO",
+    "Manifestação Triuna",
+    "Frutificação",
+    "Validação",
+    "Vacina Recursiva",
+    "Retroalimentação"
+  ],
+  "mctr_boundaries": {
+    "investigation": "14 dimensões referenciadas; definição completa não presumida, manter referência e investigar catálogo existente",
+    "positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "triune_validation": [
+      "FIDELITY",
+      "COHERENCE",
+      "RESPONSIBILITY"
+    ],
+    "reconstruction": "100% reconstrução de bytes do conjunto finito retido, não equivalência universal de comportamento",
+    "recursive_vaccine": "auditar a própria prevenção, efeitos colaterais e rigidez, com orçamento e reabertura",
+    "jacob_return": "revisita ancestral com nova interpretação, sem alterar fatos; direção lateral e futuro prospectivo; retornar cursor exato quando validado"
+  },
+  "cause_quantum_scope": {
+    "causal_patterns": [
+      "LINEAR",
+      "POSITIVE_FEEDBACK",
+      "NEGATIVE_FEEDBACK",
+      "DELAY_HYSTERESIS",
+      "METASTABILITY_ATTRACTORS",
+      "RECURSION_EMERGENCE"
+    ],
+    "inherit_from": "ccro-fusao-relacional.v1.json",
+    "scientific_status": "formalismos de Hilbert, evolução unitária, Born, emaranhamento/decoerência são conceitos de física; a correspondência Sandhi permanece analogia",
+    "limits": [
+      "não comunicação superluminal",
+      "não retrocausalidade livre",
+      "não prova espiritual em partículas",
+      "não feedback sem limite energético"
+    ],
+    "refs": [
+      "https://proceedings.mlr.press/v6/pearl10a.html",
+      "https://lamport.azurewebsites.net/pubs/time-clocks.pdf",
+      "https://arxiv.org/abs/quant-ph/0105127",
+      "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/multiple-systems/quantum-information"
+    ]
+  },
+  "new_gate_schema": "ccro.sandhi.opposite-gate@1.1.0",
+  "required_view_fields": [
+    "hash_factual_imutavel",
+    "dual_par",
+    "estagio_predominante",
+    "fruto_dual",
+    "relacao_parceiro",
+    "infinito_finito",
+    "estado_epistemologico",
+    "conexoes_rede",
+    "criterio_desempate_S4",
+    "evidencia_validacao_triuna"
+  ],
+  "field_mapping": {
+    "hash_factual_imutavel": "v1.factual_anchor",
+    "dual_par": "v1.dual_par",
+    "estagio_predominante": "v1.stage",
+    "fruto_dual": "v1.fruto_dual",
+    "relacao_parceiro": "v1.relacao_parceiro",
+    "infinito_finito": "v1.infinito_finito",
+    "estado_epistemologico": "v1.epistemology",
+    "conexoes_rede": "v1.relacao_parceiro + graph internal reciprocal edges + genealogy version and digest",
+    "criterio_desempate_S4": "typed conflict review",
+    "evidencia_validacao_triuna": "recorded evidence types, verified raw bytes"
+  },
+  "runtime_boundary": {
+    "local_candidate": true,
+    "all_owners_runtime_integrated": false,
+    "canonical_promotion": false,
+    "deployed": false,
+    "all_27_positions_executed": false,
+    "forever_execution": false
+  }
+}

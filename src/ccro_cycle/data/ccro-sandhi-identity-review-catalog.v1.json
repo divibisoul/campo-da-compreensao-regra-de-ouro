@@ -1,0 +1,685 @@
+{
+  "archive": {
+    "audit_path": "sandhi-identity-ten/run-stage10-20261230-194059-2e964336/independent-reopen-telemetry-aware.json",
+    "audit_sha256": "2ddd2041326a4ed63175edcfd0ebf158547f482def3ff1a591f5bca1b0ed0e70",
+    "identity_audit_sha256": "2a51d29100a3932b92a5c4a605c0cea815f224f10afc244e7f0bf71969fd0d47",
+    "identity_count": 10,
+    "memory_path": "sandhi-identity-ten/run-stage10-20261230-194059-2e964336/memory.json",
+    "memory_sha256": "1fc7afaf230dc0e5e837508217b5297dcf41677d98873fd4a2c708bb66f05d8d",
+    "raw_fact_count": 41,
+    "raw_snapshot_sha256": "d2a7ca58b013002ec9bf973c3aca5b43c70d25c94151380f29060f55d59069a6",
+    "sha256": "582aaac689a27d02f278a155958540764f1e6b54e79ddcbd20c0ab9cdbe14ddc",
+    "summary_path": "sandhi-identity-ten/run-stage10-20261230-194059-2e964336/summary.json",
+    "summary_sha256": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6"
+  },
+  "records": [
+    {
+      "ack_scope": "LEGACY_LOGGED_CYCLE_ID_AND_COMMIT",
+      "e2_eligible": true,
+      "fplr": [
+        {
+          "definition": "Existing local owner",
+          "id": "CAPABILITY-GENEALOGY:n01-native:F",
+          "kind": "FOUNDATION"
+        },
+        {
+          "definition": "Authenticated bilateral effect observation",
+          "id": "CAPABILITY-GENEALOGY:n01-native:P",
+          "kind": "PRINCIPLE"
+        },
+        {
+          "definition": "No effect produces no new fruit",
+          "id": "CAPABILITY-GENEALOGY:n01-native:L",
+          "kind": "LAW"
+        },
+        {
+          "definition": "Observe actual native Vagus/EventBus via existing N01/SARA route",
+          "id": "CAPABILITY-GENEALOGY:n01-native:R",
+          "kind": "RULE"
+        }
+      ],
+      "fplr_provenance": {
+        "registry_blob": "4f77a92b64a192d254635600098c48ad60e531f0",
+        "registry_id": "n01-native",
+        "registry_ref": "N01-124",
+        "state": "EXISTING_TYPED_SOURCE"
+      },
+      "fruit_id": "SANDHI-FRUIT:75f2e0ec7d67f99752dd18d436f3ccdcb8ebf311f9b58b21774cd7f898e95d11",
+      "manifestation_record": {
+        "path": "evidence/N01-manifestation-record.json",
+        "sha256": "99dc579ad83d5b377ac947b87512a564ef460340625bee398a88abccb2e698de",
+        "source_scope": "EXACT_HEAD_AND_SINGLE_LOCAL_NATIVE_CASE",
+        "test_count": 1,
+        "test_log_sha256": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6",
+        "test_run_id": "run-stage10-20261230-194059-2e964336:N01"
+      },
+      "native_state": "APPLIED",
+      "operation": "soul.vagus.regulate@1.0.0",
+      "operation_correlation_id": "3df30fea-ace6-43c4-886e-f56a2ab87c1f",
+      "owner": "N01",
+      "phase_fact_hashes": [
+        "3c18bddab08caef746b3d9c08b493d8e47ccd11ca76addda378f34e679f70fe6",
+        "db2c1ef6a557aa94f6a464ef00341fe8766eb94999bdc31589909dceb9ebb0ed",
+        "f37c10fc65bac0efb4d9effc843e4a1b54e1e66262b414bb826f44f8873f36b8",
+        "a35be02ff511c34333b5974c735553f8758cfe76308d16ce45d1652bca3c17ab"
+      ],
+      "phase_scopes": [
+        "N01 authenticated ingress payload record",
+        "N01 authenticated validated admission and owner dispatch",
+        "N01 process-local native subscriber or Vagus admission effect"
+      ],
+      "receipt_sha256": "b30964c7ceb6fac549a702fb38091560f77291f57320f249b3d99b49b051f28f",
+      "registration_sha256": "f1aa7b1ab8562d58cdd21f93a2eb6228b8837501d8cdbb652347eb7af28b5073",
+      "source": {
+        "blob": "fab338e5c611055e41277ddeaa98840671b3c638",
+        "head": "488701be257dfa827540d7c55c964d208cd79061",
+        "path": "src/core/mesh/N01SandhiObservation.ts",
+        "repo": "divibisoul/aeternum-core-29",
+        "sha256": "158afc5bb52c248fda019f5bb5d3226b77c3b3cf327de9e6f69b7be60305f456",
+        "source_scope": "TESTED_OWNER_HEAD_FILE",
+        "tree": "7f841c546c5be5920ab1f9675bfd6333f14f4298"
+      },
+      "source_artifact_path": "sources/N01.source"
+    },
+    {
+      "ack_scope": "LEGACY_LOGGED_CYCLE_ID_AND_COMMIT",
+      "e2_eligible": true,
+      "fplr": [
+        {
+          "definition": "Gateway distinct from model",
+          "id": "CAPABILITY-GENEALOGY:jev-native:F",
+          "kind": "FOUNDATION"
+        },
+        {
+          "definition": "Authenticated native route",
+          "id": "CAPABILITY-GENEALOGY:jev-native:P",
+          "kind": "PRINCIPLE"
+        },
+        {
+          "definition": "Same origin scope and idempotence",
+          "id": "CAPABILITY-GENEALOGY:jev-native:L",
+          "kind": "LAW"
+        },
+        {
+          "definition": "Observe approved local admission only",
+          "id": "CAPABILITY-GENEALOGY:jev-native:R",
+          "kind": "RULE"
+        }
+      ],
+      "fplr_provenance": {
+        "registry_blob": "4f77a92b64a192d254635600098c48ad60e531f0",
+        "registry_id": "jev-native",
+        "registry_ref": "JEV-11",
+        "state": "EXISTING_TYPED_SOURCE"
+      },
+      "fruit_id": "SANDHI-FRUIT:c1c305e86021c02a8d9809c53a6852af65e2d315421e98a9b8fd576510f3bc85",
+      "manifestation_record": {
+        "path": "evidence/JEV-manifestation-record.json",
+        "sha256": "b3d0c0b6ad8e9b6c132fc304283b49ac11dc2c0fc709f6672a24457f40190420",
+        "source_scope": "EXACT_HEAD_AND_SINGLE_LOCAL_NATIVE_CASE",
+        "test_count": 1,
+        "test_log_sha256": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6",
+        "test_run_id": "run-stage10-20261230-194059-2e964336:JEV"
+      },
+      "native_state": "APPLIED",
+      "operation": "soul.vagus.regulate@1.0.0",
+      "operation_correlation_id": "ae92e258-382b-4c1b-9908-5494d65b40b0",
+      "owner": "JEV",
+      "phase_fact_hashes": [
+        "16c0818f703f38c989ccc0a1783b0ae8e334ffb396aae29db5609cdca321679a",
+        "432b538f0ee0d5a0ef259a931d333c2b709380e2a8a17c2c907b358ed31a1e74",
+        "9bffcca1f6eb60706ed2c5d71050cb2597a622409470a2038c78bf5032b851a6",
+        "0f55a1fd3db2b37787ce12f2f9f5ed7aea26b601b8e2f92f8c0385b285faec5a"
+      ],
+      "phase_scopes": [
+        "JEV authenticated ingress payload record",
+        "JEV validated admission and owner dispatch",
+        "JEV process-local native observation or Vagus admission effect"
+      ],
+      "receipt_sha256": "366c15c18a87bc6a9d86fa1b531459c61086381a6d916d72b77eaaf59a0abefe",
+      "registration_sha256": "0c03e29e312dc4194aa3bc0a44e6d75990f8725f6c5f55a56846adb599e764e8",
+      "source": {
+        "blob": "9b458f80ecb519d2bff2fbd6e920eae43fb67642",
+        "head": "b85912fbf2e1f741741b454d7fbd80fe271140f0",
+        "path": "scripts/jev_sandhi_observation.py",
+        "repo": "divibisoul/jev-api",
+        "sha256": "088014aa5f182a2a5d007f49154686779545770ef91f23874bd4ed8573ab3796",
+        "source_scope": "TESTED_OWNER_HEAD_FILE",
+        "tree": "3990035bca657b3fd64c44e9b83d476e8a43ec9f"
+      },
+      "source_artifact_path": "sources/JEV.source"
+    },
+    {
+      "ack_scope": "SOURCE_VERIFIED_ACK_LOGGED_CYCLE_FRUIT_RECORD_AND_SNAPSHOT_SHA256",
+      "e2_eligible": true,
+      "fplr": [
+        {
+          "definition": "Existing N02 owner reception and admission are distinct from constitutional evaluation.",
+          "id": "SANDHI-NATIVE-CANDIDATE:N02:F",
+          "kind": "FOUNDATION"
+        },
+        {
+          "definition": "Authenticated owner admission and concrete observed result precede observation.",
+          "id": "SANDHI-NATIVE-CANDIDATE:N02:P",
+          "kind": "PRINCIPLE"
+        },
+        {
+          "definition": "Only an applied changed admission limit is a generative native effect; reject invalid or duplicate control.",
+          "id": "SANDHI-NATIVE-CANDIDATE:N02:L",
+          "kind": "LAW"
+        },
+        {
+          "definition": "Observe the actual bounded Vagus change from N02 receiver, without retransmuting the operation.",
+          "id": "SANDHI-NATIVE-CANDIDATE:N02:R",
+          "kind": "RULE"
+        }
+      ],
+      "fplr_provenance": {
+        "not_canonical_rg": true,
+        "registry_id": null,
+        "state": "CANDIDATE_SOURCE_DERIVED"
+      },
+      "fruit_id": "SANDHI-FRUIT:b3528029d45a9d45d228ec2c05c135f5f91d81926c9fa78731023b49f4cc20ee",
+      "manifestation_record": {
+        "path": "evidence/N02-manifestation-record.json",
+        "sha256": "98022cee7c81ebf18f9180df23247a09fbe45b0bd899780c77cbd6d29a5c37ef",
+        "source_scope": "EXACT_HEAD_AND_SINGLE_LOCAL_NATIVE_CASE",
+        "test_count": 1,
+        "test_log_sha256": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6",
+        "test_run_id": "run-stage10-20261230-194059-2e964336:N02"
+      },
+      "native_state": "APPLIED",
+      "operation": "soul.vagus.regulate@1.0.0",
+      "operation_correlation_id": "772baddb-e14e-49da-898d-ce48c627e630",
+      "owner": "N02",
+      "phase_fact_hashes": [
+        "f6c537127316c2f741b30f798d70886b7c5b1d75ee572240b5af8c6ab21628d6",
+        "261641560355cfba095c42beb7809245f24f57fce2077020381d6b86e93bfbdf",
+        "6805305ddb8e71e8ab349ec2b848a64f943d95d955f818e9eaa20b7261c7ad86",
+        "20fcf4c0b3c1fbd182347fd034e4b99f236a07081d782f198fc1c1bb052945dc"
+      ],
+      "phase_scopes": [
+        "PROCESS_LOCAL_FEDERATED_OBSERVATION_ADMISSION_ONLY",
+        "PROCESS_LOCAL_FEDERATED_OBSERVATION_ADMISSION_ONLY",
+        "PROCESS_LOCAL_FEDERATED_OBSERVATION_ADMISSION_ONLY"
+      ],
+      "receipt_sha256": "0e031adb26c7669639b0d268aad228de0797541f3ecae34053f60a2106086c59",
+      "registration_sha256": "f0b50b9228473c89af1d12524a48af4fbb802b00002edf3d56246e95a3711019",
+      "source": {
+        "blob": "538287fb8267288ba87ce2b669dddb9ec23620ea",
+        "head": "42cc94b8afdabde3d856a04d0002ffe949aa75dd",
+        "path": "src/soul-mesh/N01CirculationReceiver.ts",
+        "repo": "divibisoul/Eternium-",
+        "sha256": "3abb2936c240d01fd287d426fef1ca5f5d87c3b9726f093ee7eb864e595cd17e",
+        "source_scope": "TESTED_OWNER_HEAD_FILE",
+        "tree": "893d0e758b95e55d341edc6302379e3d1858ba49"
+      },
+      "source_artifact_path": "sources/N02.source"
+    },
+    {
+      "ack_scope": "SOURCE_VERIFIED_ACK_LOGGED_CYCLE_FRUIT_RECORD_AND_SNAPSHOT_SHA256",
+      "e2_eligible": true,
+      "fplr": [
+        {
+          "definition": "N03 owns the local PCM16 data transformation, not an externally delegated result.",
+          "id": "SANDHI-NATIVE-CANDIDATE:N03:F",
+          "kind": "FOUNDATION"
+        },
+        {
+          "definition": "Differentiate the original and transformed byte identities under the native route.",
+          "id": "SANDHI-NATIVE-CANDIDATE:N03:P",
+          "kind": "PRINCIPLE"
+        },
+        {
+          "definition": "An unchanged, failed or delegated result is not the local transformation effect.",
+          "id": "SANDHI-NATIVE-CANDIDATE:N03:L",
+          "kind": "LAW"
+        },
+        {
+          "definition": "Produce the local observation from actual changed PCM16 WAV bytes and evidence hashes.",
+          "id": "SANDHI-NATIVE-CANDIDATE:N03:R",
+          "kind": "RULE"
+        }
+      ],
+      "fplr_provenance": {
+        "not_canonical_rg": true,
+        "registry_id": null,
+        "state": "CANDIDATE_SOURCE_DERIVED"
+      },
+      "fruit_id": "SANDHI-FRUIT:4d953b05922e1d1ba502874da28493b7fd050ae58f3f90f128c7cf2304739063",
+      "manifestation_record": {
+        "path": "evidence/N03-manifestation-record.json",
+        "sha256": "254bd378cabad8f49de7a2f535c7be9eadf1b601e29daf9d84e1a92c31c88792",
+        "source_scope": "EXACT_HEAD_AND_SINGLE_LOCAL_NATIVE_CASE",
+        "test_count": 1,
+        "test_log_sha256": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6",
+        "test_run_id": "run-stage10-20261230-194059-2e964336:N03"
+      },
+      "native_state": "TRANSFORMED",
+      "operation": "audio.transform",
+      "operation_correlation_id": "93e68704-5c82-47c6-bb32-d908092ed0eb",
+      "owner": "N03",
+      "phase_fact_hashes": [
+        "3274b13e8e8b7e210576c3d7b3c2e1120f0a254e57ac6e30cf960349805a6fc2",
+        "6115bf46b9fcc03f3362cf6fabb1b30aed25a0560283fd2b7e8e4728ddb2f212",
+        "744fa111de4317c013bac1ce3153c02984243257fb300d3944d1924298cdd86f",
+        "3880525b9cd82f3fb46c4395f8cf10712906e1b0467f1df4dc97c4e716fefc8a"
+      ],
+      "phase_scopes": [
+        "PROCESS_LOCAL_PCM16_WAV_TRANSFORM",
+        "PROCESS_LOCAL_PCM16_WAV_TRANSFORM",
+        "PROCESS_LOCAL_PCM16_WAV_TRANSFORM"
+      ],
+      "receipt_sha256": "f7774008e69eab56b1b98cb7ad497677dc8e4b7d798399628f5d4267c842faba",
+      "registration_sha256": "83ef8021e0462d3d83e9a22858d08284834d3d07f8d2c116a510b62a8388a16b",
+      "source": {
+        "blob": "68bc07e13860c5054e6bb8447e5e736d47677c7e",
+        "head": "782e8978fb2437d992e295c1d89eb89a336d5bb4",
+        "path": "src/mesh/N03MeshRuntime.ts",
+        "repo": "divibisoul/nexus-aeternum-fusion",
+        "sha256": "02dc6e81d4761319be75fe7161d7826d7aafb825be7830dea59c3e494c863b5b",
+        "source_scope": "TESTED_OWNER_HEAD_FILE",
+        "tree": "d05729cef9856e4da793064e81c17b769f692887"
+      },
+      "source_artifact_path": "sources/N03.source"
+    },
+    {
+      "ack_scope": "SOURCE_VERIFIED_ACK_LOGGED_CYCLE_FRUIT_RECORD_AND_SNAPSHOT_SHA256",
+      "e2_eligible": true,
+      "fplr": [
+        {
+          "definition": "Existing local owner",
+          "id": "CAPABILITY-GENEALOGY:n04-native:F",
+          "kind": "FOUNDATION"
+        },
+        {
+          "definition": "Authenticated bilateral effect observation",
+          "id": "CAPABILITY-GENEALOGY:n04-native:P",
+          "kind": "PRINCIPLE"
+        },
+        {
+          "definition": "No effect produces no new fruit",
+          "id": "CAPABILITY-GENEALOGY:n04-native:L",
+          "kind": "LAW"
+        },
+        {
+          "definition": "Observe actual native Vagus/EventBus via existing N01/SARA route",
+          "id": "CAPABILITY-GENEALOGY:n04-native:R",
+          "kind": "RULE"
+        }
+      ],
+      "fplr_provenance": {
+        "registry_blob": "4f77a92b64a192d254635600098c48ad60e531f0",
+        "registry_id": "n04-native",
+        "registry_ref": "N04-59",
+        "state": "EXISTING_TYPED_SOURCE"
+      },
+      "fruit_id": "SANDHI-FRUIT:75b3016a37db8eab805a19f82e4d563e9158013c4c566ff9262868a05b2e33f7",
+      "manifestation_record": {
+        "path": "evidence/N04-manifestation-record.json",
+        "sha256": "911239c38e14a0fbf428191149e1dcc99e674c728996652a30ea49a6ce059f41",
+        "source_scope": "EXACT_HEAD_AND_SINGLE_LOCAL_NATIVE_CASE",
+        "test_count": 1,
+        "test_log_sha256": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6",
+        "test_run_id": "run-stage10-20261230-194059-2e964336:N04"
+      },
+      "native_state": "APPLIED",
+      "operation": "soul.vagus.regulate@1.0.0",
+      "operation_correlation_id": "1597a054-cbfc-4a0f-9f6d-7351e5b78114",
+      "owner": "N04",
+      "phase_fact_hashes": [
+        "847c0d2aed4064db35b6266cd1cfffacf0991639477fcda5536bed7cfcd8bdba",
+        "73a557545cd264079e59aecdcdabcbcb0d2d8895ca8c8822255f562f631c49f7",
+        "91ffe0e6ca0d541e9938530a787de3c7c37e6c22a11e537e0e08bd3aed9b3ecd",
+        "8434a6261005a2532721a3cdb829e2cc28b1a7d77746c705d79966c2bfd3872e"
+      ],
+      "phase_scopes": [
+        "PROCESS_LOCAL_FEDERATED_OBSERVATION_ADMISSION_ONLY",
+        "PROCESS_LOCAL_FEDERATED_OBSERVATION_ADMISSION_ONLY",
+        "PROCESS_LOCAL_FEDERATED_OBSERVATION_ADMISSION_ONLY"
+      ],
+      "receipt_sha256": "bc50ebf46a523dfa01ac9ff48ae4441f98a4962d6b70ff837a6014b3a4017049",
+      "registration_sha256": "b0310855b34b6cb5f8e777921b6ee1fe1c55aa38123802987ada7dd4560721da",
+      "source": {
+        "blob": "dba0a76a83e0e4fc89032e5caadb2f055cd2d321",
+        "head": "341e71cce79c8301b160afa62fc59f2fe3567c7a",
+        "path": "lib/soul-mesh/N01CirculationReceiver.ts",
+        "repo": "divibisoul/nextjs-ai-chatbots",
+        "sha256": "caed78b9746d96ceac10a9750f9cfd700478d9ebe93e80f64b8cdcfebc0acb07",
+        "source_scope": "TESTED_OWNER_HEAD_FILE",
+        "tree": "3b2198b1398611de8ad2e2d3b3ce9ec26ed6d3b9"
+      },
+      "source_artifact_path": "sources/N04.source"
+    },
+    {
+      "ack_scope": "SOURCE_VERIFIED_ACK_LOGGED_CYCLE_FRUIT_RECORD_AND_SNAPSHOT_SHA256",
+      "e2_eligible": true,
+      "fplr": [
+        {
+          "definition": "Existing local owner",
+          "id": "CAPABILITY-GENEALOGY:n05-native:F",
+          "kind": "FOUNDATION"
+        },
+        {
+          "definition": "Authenticated bilateral effect observation",
+          "id": "CAPABILITY-GENEALOGY:n05-native:P",
+          "kind": "PRINCIPLE"
+        },
+        {
+          "definition": "No effect produces no new fruit",
+          "id": "CAPABILITY-GENEALOGY:n05-native:L",
+          "kind": "LAW"
+        },
+        {
+          "definition": "Observe actual native Vagus/EventBus via existing N01/SARA route",
+          "id": "CAPABILITY-GENEALOGY:n05-native:R",
+          "kind": "RULE"
+        }
+      ],
+      "fplr_provenance": {
+        "registry_blob": "4f77a92b64a192d254635600098c48ad60e531f0",
+        "registry_id": "n05-native",
+        "registry_ref": "N05-61",
+        "state": "EXISTING_TYPED_SOURCE"
+      },
+      "fruit_id": "SANDHI-FRUIT:dc55550fc4aef8a1c2471c29740dde042704f67c9989fa59b1de0be934e8fd87",
+      "manifestation_record": {
+        "path": "evidence/N05-manifestation-record.json",
+        "sha256": "89420835473fd56b043de6264ee7b8a4bff97bffa47f9b28f635980dd5f52fea",
+        "source_scope": "EXACT_HEAD_AND_SINGLE_LOCAL_NATIVE_CASE",
+        "test_count": 1,
+        "test_log_sha256": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6",
+        "test_run_id": "run-stage10-20261230-194059-2e964336:N05"
+      },
+      "native_state": "APPLIED",
+      "operation": "soul.vagus.regulate@1.0.0",
+      "operation_correlation_id": "6d54f04c-e2bc-45bb-bc37-a485c441ebfb",
+      "owner": "N05",
+      "phase_fact_hashes": [
+        "8ad71cbfa2c1ec5bc21ff2a365ba91d0d1785d7c411f6c1465d56309e72ca8d5",
+        "b546387354cd9e54e11c91f4cb41988b933e709dc0b5a6596b6054d8f1eb5755",
+        "d9bea3b681acdac086b5bdb0572dc2ee9734cf3a4fb3cad029ce8423f790f9fb",
+        "d3602d0eb101ba133501bd83f77a01f0f77a82bcecb6b4c20c0dcf5d0901c72d"
+      ],
+      "phase_scopes": [
+        "PROCESS_LOCAL_FEDERATED_OBSERVATION_ADMISSION_ONLY",
+        "PROCESS_LOCAL_FEDERATED_OBSERVATION_ADMISSION_ONLY",
+        "PROCESS_LOCAL_FEDERATED_OBSERVATION_ADMISSION_ONLY"
+      ],
+      "receipt_sha256": "03ad9dc1aff1b94502538184fde6619c9fed799987f598c0bf95c1414c808811",
+      "registration_sha256": "377d901056b63cac8257e54b1719dca8f6921a996e6f598b79217bb33abaa3c6",
+      "source": {
+        "blob": "dce99f9b170e16e4c19facf0d858efd4a78a8309",
+        "head": "e71d6d1773504a072a3184e96dc82973de4cbe8a",
+        "path": "lib/soul-mesh/N01CirculationReceiver.ts",
+        "repo": "divibisoul/nextjs-ai-chatbot",
+        "sha256": "bb874e2f48b31232e032eed0fddbbeb522670e63658a827919d7461f4f01704c",
+        "source_scope": "TESTED_OWNER_HEAD_FILE",
+        "tree": "fa39f1dab301cae2049130dc70a7648e7e0fce92"
+      },
+      "source_artifact_path": "sources/N05.source"
+    },
+    {
+      "ack_scope": "SOURCE_VERIFIED_ACK_LOGGED_CYCLE_FRUIT_RECORD_AND_SNAPSHOT_SHA256",
+      "e2_eligible": true,
+      "fplr": [
+        {
+          "definition": "Native learning owner and measured observation precede constitutional classification.",
+          "id": "SANDHI-NATIVE-CANDIDATE:N07:F",
+          "kind": "FOUNDATION"
+        },
+        {
+          "definition": "Observation follows a successful native effect and uses the existing learner, not a second one.",
+          "id": "SANDHI-NATIVE-CANDIDATE:N07:P",
+          "kind": "PRINCIPLE"
+        },
+        {
+          "definition": "No duplicated native learning effect or promotion is established by observation.",
+          "id": "SANDHI-NATIVE-CANDIDATE:N07:L",
+          "kind": "LAW"
+        },
+        {
+          "definition": "Bind the local native learning observation to its input, validation and effect digests without inferring a later typed case.",
+          "id": "SANDHI-NATIVE-CANDIDATE:N07:R",
+          "kind": "RULE"
+        }
+      ],
+      "fplr_provenance": {
+        "not_canonical_rg": true,
+        "registry_id": null,
+        "state": "CANDIDATE_SOURCE_DERIVED"
+      },
+      "fruit_id": "SANDHI-FRUIT:c89c38e530f4369f656444b504c807305ea52f7a08836c0f67291432ba3b6634",
+      "manifestation_record": {
+        "path": "evidence/N07-manifestation-record.json",
+        "sha256": "395d18e6f7e36d3f55001afc542a7367394e879b66260933d1f3fe699492e82a",
+        "source_scope": "EXACT_HEAD_AND_SINGLE_LOCAL_NATIVE_CASE",
+        "test_count": 1,
+        "test_log_sha256": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6",
+        "test_run_id": "run-stage10-20261230-194059-2e964336:N07"
+      },
+      "native_state": "APPLIED",
+      "operation": "neural.learn@1.0.0",
+      "operation_correlation_id": "f12ccde4-c2d0-48bf-88d0-73207322dd88",
+      "owner": "N07",
+      "phase_fact_hashes": [
+        "b2f56a6f9ee59f35bc745ba71977451b922f0a2617f4add7a7d3a0b312c132dd",
+        "76c82580add2c2155390977c983f6c2dd1ace6e7b19f280174eeba96957c4afe",
+        "f969ff7b0cb6e5c81a4af5cc8e7b96718334d819e5f3c866dd982889d00ddf31",
+        "fa12829ad1a39bf4cdf2c75c91dd914f4e416a10b9b079608543112ce2ca8d80"
+      ],
+      "phase_scopes": [
+        "N07_NATIVE_LEARNING_OWNER_LOCAL",
+        "N07_NATIVE_LEARNING_OWNER_LOCAL",
+        "N07_NATIVE_LEARNING_OWNER_LOCAL"
+      ],
+      "receipt_sha256": "3e5af88ef328431762838e9537471b4b099165107ff344ee5429c017ba8f212d",
+      "registration_sha256": "576e269de920fc0af8f921408961e9f8c0e44d8a074d9a5e2210821c8f79068d",
+      "source": {
+        "blob": "afa27b9d43e049759615a7494763e8f429cc7adb",
+        "head": "448c30493ff153492591090a37d98a0ac61e02c2",
+        "path": "learning/sandhi_observation.go",
+        "repo": "divibisoul/Orquestrador-",
+        "sha256": "0f8422299412bd7b756a5cdbe269e0763a7744f39936e06d6d5ae88d8af84d7f",
+        "source_scope": "TESTED_OWNER_HEAD_FILE",
+        "tree": "9276cbd9c884809e8172b39b20bff69206021339"
+      },
+      "source_artifact_path": "sources/N07.source"
+    },
+    {
+      "ack_scope": "SOURCE_VERIFIED_ACK_LOGGED_CYCLE_FRUIT_RECORD_AND_SNAPSHOT_SHA256",
+      "e2_eligible": true,
+      "fplr": [
+        {
+          "definition": "Existing local owner",
+          "id": "CAPABILITY-GENEALOGY:n06-native:F",
+          "kind": "FOUNDATION"
+        },
+        {
+          "definition": "Authenticated bilateral effect observation",
+          "id": "CAPABILITY-GENEALOGY:n06-native:P",
+          "kind": "PRINCIPLE"
+        },
+        {
+          "definition": "No effect produces no new fruit",
+          "id": "CAPABILITY-GENEALOGY:n06-native:L",
+          "kind": "LAW"
+        },
+        {
+          "definition": "Observe actual native Vagus/EventBus via existing N01/SARA route",
+          "id": "CAPABILITY-GENEALOGY:n06-native:R",
+          "kind": "RULE"
+        }
+      ],
+      "fplr_provenance": {
+        "native_blob_ancestry": {
+          "head": "3163c485f95fbacc831a5295be2ecd38b3621d55",
+          "same_observer_blob": "0713664c462f4c8c2579cc1e26949b1118b38af8",
+          "same_receiver_blob": "77b09c7890d98c84a350689e08acf796d726c21e"
+        },
+        "registry_blob": "4f77a92b64a192d254635600098c48ad60e531f0",
+        "registry_id": "n06-native",
+        "registry_ref": "N06-55",
+        "state": "EXISTING_TYPED_SOURCE"
+      },
+      "fruit_id": "SANDHI-FRUIT:18a4e38929fb94d7d270c04dedb9f0520827567e258e8c7435e475d292d6db71",
+      "manifestation_record": {
+        "path": "evidence/N06-manifestation-record.json",
+        "sha256": "00e110f81b10e1038c65c594891ce9e16f382fc0f932b52649ebc990ee8545b2",
+        "source_scope": "EXACT_HEAD_AND_SINGLE_LOCAL_NATIVE_CASE",
+        "test_count": 1,
+        "test_log_sha256": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6",
+        "test_run_id": "run-stage10-20261230-194059-2e964336:N06"
+      },
+      "native_state": "APPLIED",
+      "operation": "soul.vagus.regulate@1.0.0",
+      "operation_correlation_id": "ae3c6e71-e9ae-4f0d-a83a-9348360265b8",
+      "owner": "N06",
+      "phase_fact_hashes": [
+        "c95f2ef20b6087ccc56188e942bd17d5102b346c75da5683991097c3be25c93c",
+        "5409a9336dd87bbe7cdd72d92d22f1e24a9075280ecf900c475d94960fd37ede",
+        "3259ad112cdab48817cbb87992b4e8b4b9235c246a6fdd3aa302249444aa8939",
+        "dba8efa0e0602f8f0a2a02ec8d4dafec0d8e415b0b050ea42b5b3ed8796f8c57"
+      ],
+      "phase_scopes": [
+        "PROCESS_LOCAL_FEDERATED_OBSERVATION_ADMISSION_ONLY",
+        "PROCESS_LOCAL_FEDERATED_OBSERVATION_ADMISSION_ONLY",
+        "PROCESS_LOCAL_FEDERATED_OBSERVATION_ADMISSION_ONLY"
+      ],
+      "receipt_sha256": "053f55f8d7208f85396691b5f85a29aee4fad4e68300ed4a5652672dbe969107",
+      "registration_sha256": "5240511158c85e4ddbb934d758604e140511248d8f02f839bcae758b3a698f68",
+      "source": {
+        "blob": "77b09c7890d98c84a350689e08acf796d726c21e",
+        "head": "2b7213cb4348d2a4f165311b869c3efe522eed64",
+        "path": "lib/soul-mesh/N01CirculationReceiver.ts",
+        "repo": "divibisoul/nextjs-ai-chatbot-2000",
+        "sha256": "169ea7161e0ac7bb551dda06085e0cf2adec137e66e56452befb09af14f00a3e",
+        "source_scope": "TESTED_OWNER_HEAD_FILE",
+        "tree": "d61bbbf05852f2e94a402810453afa514c5cac26"
+      },
+      "source_artifact_path": "sources/N06.source"
+    },
+    {
+      "ack_scope": "SOURCE_VERIFIED_ACK_LOGGED_CYCLE_FRUIT_RECORD_AND_SNAPSHOT_SHA256",
+      "e2_eligible": false,
+      "fplr": [
+        {
+          "definition": "SARA is an existing logical owner with native Vagus admission in its own namespace.",
+          "id": "SANDHI-NATIVE-CANDIDATE:SARA:F",
+          "kind": "FOUNDATION"
+        },
+        {
+          "definition": "Observe an applied change in the same owner scope, keep CCRO distinction.",
+          "id": "SANDHI-NATIVE-CANDIDATE:SARA:P",
+          "kind": "PRINCIPLE"
+        },
+        {
+          "definition": "Unchanged admission and recursive event consumption do not produce another observation.",
+          "id": "SANDHI-NATIVE-CANDIDATE:SARA:L",
+          "kind": "LAW"
+        },
+        {
+          "definition": "Use the bounded logical owner source once, with actual admission before/after and no retry.",
+          "id": "SANDHI-NATIVE-CANDIDATE:SARA:R",
+          "kind": "RULE"
+        }
+      ],
+      "fplr_provenance": {
+        "not_canonical_rg": true,
+        "registry_id": null,
+        "state": "CANDIDATE_SOURCE_DERIVED"
+      },
+      "fruit_id": "SANDHI-FRUIT:0031fae8e6a9d8311cfe28594b4378df622922a13836fa5b1f353e870c68e4ff",
+      "manifestation_record": null,
+      "native_state": "APPLIED",
+      "operation": "soul.vagus.regulate@1.0.0",
+      "operation_correlation_id": "1b3c2414d1a34685b15e344c95ee08b0",
+      "owner": "SARA",
+      "phase_fact_hashes": [
+        "fcf654aba02ee52366b8b9c7d1445e09c3ab3191b0cd40911f3318e10c516136",
+        "3c64f4502a774fc51d140d139357d6b9830a0fe7b830515265a5fae2b3ee5650",
+        "d26b3ee4ee995faf0c61062117857e72116424c72023cad7b1c30b9a13d64308",
+        "2aaed40062bd7d91c1d6b0ee7708651a568dfcc8e0dd70d12e09ce0720c29f39"
+      ],
+      "phase_scopes": [
+        "PROCESS_LOCAL_NATIVE_VAGUS_ADMISSION_ONLY",
+        "PROCESS_LOCAL_NATIVE_VAGUS_ADMISSION_ONLY",
+        "PROCESS_LOCAL_NATIVE_VAGUS_ADMISSION_ONLY"
+      ],
+      "receipt_sha256": "816298770b924f70ab3ab76344f024c94ac8e14062df01b0577082229c8011c5",
+      "registration_sha256": "0ca216de358dbfcf326001ad226b1ce5e055ef308d326ff4c004036420c66d34",
+      "source": {
+        "blob": "d29b8e3e82a70ac6504d55b8ffe4ff5c5cea1b06",
+        "head": "4105abf5054aefba3558027d66a851dfec03f7a6",
+        "path": "src/sara/ccro/logical_owner_observation.py",
+        "repo": "divibisoul/SARA",
+        "sha256": "1bc0187ba8944f94db3bba76ba1f1fa4bd53777ae5044b0c3b3c2c3c8c288a54",
+        "source_scope": "PUBLISHED_FILE_OF_EQUIVALENT_STAGED_TREE_NOT_TESTED_COMMIT",
+        "tree": "9655b0c556c365f60df4ceea6deda3acc2d3a480"
+      },
+      "source_artifact_path": "sources/SARA.source"
+    },
+    {
+      "ack_scope": "SOURCE_VERIFIED_ACK_LOGGED_CYCLE_FRUIT_RECORD_AND_SNAPSHOT_SHA256",
+      "e2_eligible": false,
+      "fplr": [
+        {
+          "definition": "CCRO logical owner identity remains distinct inside the SARA-hosted runtime.",
+          "id": "SANDHI-NATIVE-CANDIDATE:CCRO:F",
+          "kind": "FOUNDATION"
+        },
+        {
+          "definition": "Observe the CCRO native logical admission scope, not a claim of entire engine operation.",
+          "id": "SANDHI-NATIVE-CANDIDATE:CCRO:P",
+          "kind": "PRINCIPLE"
+        },
+        {
+          "definition": "Unchanged admission and recursive event consumption do not produce another observation.",
+          "id": "SANDHI-NATIVE-CANDIDATE:CCRO:L",
+          "kind": "LAW"
+        },
+        {
+          "definition": "Use the bounded CCRO logical owner source through existing SARA host, without conflating owner or repeating effect.",
+          "id": "SANDHI-NATIVE-CANDIDATE:CCRO:R",
+          "kind": "RULE"
+        }
+      ],
+      "fplr_provenance": {
+        "not_canonical_rg": true,
+        "registry_id": null,
+        "state": "CANDIDATE_SOURCE_DERIVED"
+      },
+      "fruit_id": "SANDHI-FRUIT:3d6e2bff540cb8cf0f7aeced5e9238fdfdfffd444c88fcf71690603c51c54ba8",
+      "manifestation_record": null,
+      "native_state": "APPLIED",
+      "operation": "soul.vagus.regulate@1.0.0",
+      "operation_correlation_id": "161f7719d19c4e3c83d65b760b8238e9",
+      "owner": "CCRO",
+      "phase_fact_hashes": [
+        "099a3fb3452765d413d4d8633d94cf404dd8f60ff6618c8d3e99fcfeadffc943",
+        "7e172e3af21b8fe92e845a9f69b3c5186778a9a47e4037bbbd8b3da085f77f1b",
+        "17196e9432a5745e6ea9e38ab5278dec71ac29093f43ac7d178d57ca59b96645",
+        "2583009f11e7ce879016629f76db0cbeb613075f34114c7a49bde5afe60f7b6c"
+      ],
+      "phase_scopes": [
+        "PROCESS_LOCAL_NATIVE_VAGUS_ADMISSION_ONLY",
+        "PROCESS_LOCAL_NATIVE_VAGUS_ADMISSION_ONLY",
+        "PROCESS_LOCAL_NATIVE_VAGUS_ADMISSION_ONLY"
+      ],
+      "receipt_sha256": "9e2c53fa2caba6c6f124271317604dbb5b845bc424bd07be877b797ef2813401",
+      "registration_sha256": "8bc3ba43136a1a9c24828647194b943b04c643e8e30597988179f3a84a37a86e",
+      "source": {
+        "blob": "d29b8e3e82a70ac6504d55b8ffe4ff5c5cea1b06",
+        "head": "4105abf5054aefba3558027d66a851dfec03f7a6",
+        "path": "src/sara/ccro/logical_owner_observation.py",
+        "repo": "divibisoul/SARA",
+        "sha256": "1bc0187ba8944f94db3bba76ba1f1fa4bd53777ae5044b0c3b3c2c3c8c288a54",
+        "source_scope": "PUBLISHED_FILE_OF_EQUIVALENT_STAGED_TREE_NOT_TESTED_COMMIT",
+        "tree": "9655b0c556c365f60df4ceea6deda3acc2d3a480"
+      },
+      "source_artifact_path": "sources/CCRO.source"
+    }
+  ],
+  "schema": "ccro.sandhi.identity-review-catalog@1.0.0",
+  "scope": "EXACT_ARCHIVED_TEN_OWNER_RUN_ONLY"
+}

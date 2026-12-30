@@ -612,6 +612,65 @@ def validate_discipline_primary_sources(graph: Any) -> dict[str, Any]:
     return {"valid": not any(item["severity"] == "ERROR" for item in findings), "findings": findings, "skipped": False}
 
 
+def _valid_reopen_trigger(trigger: Any) -> bool:
+    """An actionable re-review condition and a finite periodic review interval."""
+    return (
+        isinstance(trigger, Mapping)
+        and isinstance(trigger.get("events"), list)
+        and bool(trigger["events"])
+        and all(_text(event) for event in trigger["events"])
+        and type(trigger.get("review_period_days")) is int
+        and 0 < trigger["review_period_days"] <= 366
+    )
+
+
+def validate_validation_reopenings(nodes, edges) -> list[dict[str, str]]:
+    """L3: a validated edge is provisional, including historical validations.
+
+    Historical edges can be covered by an additive perspective bound to the
+    exact immutable edge digest. A stale or malformed supplement cannot
+    satisfy the gate. This checks recorded obligations, not execution of a
+    scheduler, truth of evidence, or actual external source availability.
+    """
+    findings = []
+    validated = {e["id"]: e for e in edges if isinstance(e, Mapping)
+                 and _text(e.get("id")) and e.get("status") == "VALIDATED"}
+    covered = set()
+    audits = {(e.get("source_id"), e.get("target_id")) for e in edges
+              if isinstance(e, Mapping) and e.get("relation") == "AUDITS_BACK_TO"
+              and _text(e.get("source_id")) and _text(e.get("target_id"))}
+    for node in nodes:
+        if not isinstance(node, Mapping) or "validation_reopen" not in node:
+            continue
+        entry = node["validation_reopen"]
+        path = "nodes." + str(node.get("id")) + ".validation_reopen"
+        if not isinstance(entry, Mapping):
+            findings.append(_finding("GRAPH_REOPEN_RECORD_INVALID", path, "Expected a reopening record."))
+            continue
+        edge_id = entry.get("edge_id")
+        edge = validated.get(edge_id) if _text(edge_id) else None
+        if (node.get("kind") != "PERSPECTIVE" or edge is None
+                or entry.get("edge_sha256") != _impact_digest(edge)
+                or not _valid_reopen_trigger(node.get("reopen_trigger"))
+                or not _text(node.get("id"))
+                or not _text(edge.get("source_id")) or not _text(edge.get("target_id"))
+                or (node["id"], edge["source_id"]) not in audits
+                or (node["id"], edge["target_id"]) not in audits):
+            findings.append(_finding("GRAPH_REOPEN_RECORD_INVALID", path,
+                                     "A reopening perspective must bind a validated edge's exact digest and a valid trigger."))
+            continue
+        if edge_id in covered:
+            findings.append(_finding("GRAPH_REOPEN_RECORD_DUPLICATE", path,
+                                     "One additive reopening record per immutable validation."))
+            continue
+        covered.add(edge_id)
+    for edge_id, edge in validated.items():
+        if not _valid_reopen_trigger(edge.get("reopen_trigger")) and edge_id not in covered:
+            findings.append(_finding("GRAPH_VALIDATED_EDGE_REOPEN_REQUIRED", "edges." + edge_id,
+                                     "A validated relation requires an explicit event and review period, direct or digest-bound."))
+    return findings
+
+
 def validate_genealogy_graph(graph: Any) -> dict[str, Any]:
     """Validate graph identities, provenance, edges and rule-to-foundation traceability."""
     findings: list[dict[str, str]] = []
@@ -781,6 +840,7 @@ def validate_genealogy_graph(graph: Any) -> dict[str, Any]:
         findings.extend(validate_discipline_fplr_inventory(graph)["findings"])
     if "discipline_primary_sources" in graph:
         findings.extend(validate_discipline_primary_sources(graph)["findings"])
+    findings.extend(validate_validation_reopenings(nodes, edges))
 
     errors = [item for item in findings if item["severity"] == "ERROR"]
     return {

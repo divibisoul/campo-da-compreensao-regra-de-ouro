@@ -511,7 +511,7 @@ def validate_cycle_artifacts(cycle_input: dict[str, Any], config: dict[str, Any]
                 break
     return findings
 
-def inspect_cumulative_governance() -> dict[str, Any]:
+def inspect_cumulative_governance(*, relational_preflight: dict[str, Any] | None = None) -> dict[str, Any]:
     """Read-only, opt-in structural preflight of existing candidate registries.
 
     This does NOT execute matrix positions, apply a genealogy rule to a rung,
@@ -544,7 +544,26 @@ def inspect_cumulative_governance() -> dict[str, Any]:
             }
             if name == "genealogy" and checked.get("valid") is True:
                 result["artifacts"][name]["unresolved_frontier"] = expansion_frontier(artifact)
-                active = json.loads(files("ccro_cycle.data").joinpath("relational-core.v1.json").read_bytes())
+                packaged_core = files("ccro_cycle.data").joinpath("relational-core.v1.json").read_bytes()
+                root_core = root / "data" / "relational-core.v1.json"
+                active_raw = root_core.read_bytes() if root_core.is_file() else packaged_core
+                if active_raw != packaged_core:
+                    result["findings"].append({"code": "CUMULATIVE_RESOURCE_PARITY_MISMATCH",
+                                               "artifact": "relational-core"})
+                if relational_preflight is not None:
+                    # Re-read the actual model selected and provenance-checked by
+                    # the existing cycle preflight, not an unrelated package copy.
+                    if relational_preflight.get("status") != "PASS":
+                        raise ValueError("Active relational preflight has not passed.")
+                    ref = relational_preflight["source_ref"]
+                    active_path = (root / ref["path"]).resolve()
+                    if (root / "data").resolve() not in active_path.parents:
+                        raise ValueError("Active relational model is outside data/.")
+                    active_raw = active_path.read_bytes()
+                    if hashlib.sha256(active_raw).hexdigest() != ref["sha256"]:
+                        result["findings"].append({"code": "LINEAGE_ACTIVE_SOURCE_CHANGED",
+                                                   "artifact": "relational-core"})
+                active = json.loads(active_raw)
                 line_findings = validate_relational_lineage(artifact, active_model=active)
                 if line_findings:
                     result["findings"].extend({**finding, "artifact": "relational-core"} for finding in line_findings)
@@ -585,7 +604,7 @@ def cycle(item_id: str, tocha_path: Path, rules_path: Path, config_path: Path,
             "started_at": now(),
             "finished_at": now(),
         }
-    cumulative_preflight = inspect_cumulative_governance() if require_cumulative_governance else None
+    cumulative_preflight = inspect_cumulative_governance(relational_preflight=relational_preflight) if require_cumulative_governance else None
     if cumulative_preflight is not None and cumulative_preflight["status"] != "PASS":
         return {"cycle_id": "CYC-" + uuid.uuid4().hex, "engine_version": ENGINE_VERSION,
                 "item_id": item_id, "status": "BLOCKED_CUMULATIVE_GOVERNANCE_PREFLIGHT",

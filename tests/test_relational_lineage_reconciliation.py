@@ -91,3 +91,25 @@ class RelationalLineageReconciliationTests(unittest.TestCase):
             append_genealogy_layer(load_genealogy_graph(), layer_id="TEST-OVERWRITE",
                                    source_ref="test", nodes=[], edges=[],
                                    metadata_additions={"relational_lineage_reconciliation": {}})
+
+    def test_cumulative_cycle_rejects_drift_in_actual_custom_active_model(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        import json
+        from ccro_cycle.engine_v2 import cycle
+        root = Path(__file__).resolve().parents[1]
+        data = root / "data"
+        model = json.loads((data / "relational-core.v1.json").read_bytes())
+        model["domain_registry"]["laws"][0]["definition"] += " Alternative interpretation."
+        with TemporaryDirectory(dir=data) as source_dir, TemporaryDirectory() as runtime_dir:
+            source = Path(source_dir) / "alternative.json"
+            source.write_text(json.dumps(model, ensure_ascii=False), encoding="utf-8")
+            runtime = Path(runtime_dir) / "runtime"
+            result = cycle("RG-109", data/"tocha.v1.json", data/"rules.index.v1.json",
+                           data/"engine-config.v1.json", data/"manifestations.v1.json",
+                           runtime, data/"rg109-demo.received.json", Path(runtime_dir),
+                           relational_core_model_path=source, require_cumulative_governance=True)
+            self.assertEqual(result["status"],"BLOCKED_CUMULATIVE_GOVERNANCE_PREFLIGHT")
+            self.assertIn("LINEAGE_ACTIVE_REGISTRY_DRIFT",
+                          {f["code"] for f in result["cumulative_governance_preflight"]["findings"]})
+            self.assertFalse(runtime.exists())

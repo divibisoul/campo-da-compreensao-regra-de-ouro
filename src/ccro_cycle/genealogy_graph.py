@@ -912,3 +912,74 @@ def append_genealogy_layer(
             item["code"] for item in validation["findings"] if item["severity"] == "ERROR"
         ))
     return result
+
+
+def validate_fplr_binding(genealogy: Any, *, mechanism_id: str,
+                          chains: tuple[tuple[str, ...], ...], code_prefix: str,
+                          expected_kind: str = "MECHANISM", predecessor_id: str | None = None) -> dict[str, Any]:
+    """Require the actual typed, ordered genealogy of an operational control.
+
+    Existing candidate relationships may constrain structural acceptance; this
+    neither canonizes the ancestors nor grants permission to execute changes.
+    """
+    findings = []
+    def fail(code, path, message):
+        findings.append({"code": code, "path": path, "message": message})
+
+    if not isinstance(genealogy, dict) or not all(
+        isinstance(genealogy.get(k), list) for k in ("nodes", "edges")
+    ):
+        fail(f"{code_prefix}_GRAPH_INVALID", "genealogy", "A node/edge registry is required.")
+        return {"valid": False, "verified_chain_count": 0, "findings": findings}
+    nodes = {}
+    for node in genealogy["nodes"]:
+        if not isinstance(node, dict) or not isinstance(node.get("id"), str) or node["id"] in nodes:
+            fail(f"{code_prefix}_GRAPH_INVALID", "genealogy.nodes", "Invalid or duplicate node identity.")
+        else:
+            nodes[node["id"]] = node
+    edges = [edge for edge in genealogy["edges"] if isinstance(edge, dict)]
+    if len(edges) != len(genealogy["edges"]):
+        fail(f"{code_prefix}_GRAPH_INVALID", "genealogy.edges", "Every relation must be an object.")
+    def provenance_valid(item):
+        refs = item.get("provenance_refs")
+        return isinstance(refs, list) and bool(refs) and all(
+            isinstance(ref, str) and bool(ref.strip()) for ref in refs)
+    mechanism = nodes.get(mechanism_id)
+    if not mechanism or mechanism.get("kind") != expected_kind:
+        fail(f"{code_prefix}_MECHANISM_MISSING", mechanism_id, "Operational mechanism identity is missing.")
+        return {"valid": False, "verified_chain_count": 0, "findings": findings}
+    if mechanism.get("status") not in ("IMPLEMENTED", "TESTED", "OBSERVED") or not provenance_valid(mechanism):
+        fail(f"{code_prefix}_RECORD_INVALID", mechanism_id, "Mechanism requires implementation state and explicit provenance.")
+    record = mechanism.get("source_record")
+    if not isinstance(record, dict) or record.get("chains") != [list(c) for c in chains] or not all(
+        isinstance(record.get(field), str) and record[field].strip()
+        for field in ("mechanism", "reopen_trigger", "limitations", "purpose")
+    ):
+        fail(f"{code_prefix}_RECORD_INVALID", mechanism_id, "Explicit chains, purpose, mechanism, limits and reopening are required.")
+    permitted_states = ("RECEIVED", "CANDIDATE", "REGISTERED", "IMPLEMENTED", "TESTED", "OBSERVED")
+    def edge_exists(source, target, relation):
+        matches = [edge for edge in edges if (edge.get("source_id"), edge.get("target_id"), edge.get("relation")) == (source, target, relation)]
+        return len(matches) == 1 and matches[0].get("status") in ("PROPOSED", "OBSERVED", "VALIDATED") and provenance_valid(matches[0])
+    if predecessor_id is not None and (
+            nodes.get(predecessor_id, {}).get("kind") != "MECHANISM"
+            or not edge_exists(mechanism_id, predecessor_id, "EXTENDS")):
+        fail(f"{code_prefix}_PREDECESSOR_INVALID", predecessor_id,
+             "Operational expansion must preserve its existing mechanism identity.")
+    verified = 0
+    for chain in chains:
+        if len(chain) != 4 or any(not isinstance(x, str) or not x for x in chain):
+            fail(f"{code_prefix}_CHAIN_INVALID", mechanism_id, "Each dependency path must contain four typed identities.")
+            continue
+        typed = all(nodes.get(node_id, {}).get("kind") == kind
+                    and nodes[node_id].get("status") in permitted_states
+                    and provenance_valid(nodes[node_id])
+                    for node_id, kind in zip(chain, ("RULE", "LAW", "PRINCIPLE", "FOUNDATION")))
+        linked = edge_exists(mechanism_id, chain[0], "DEPENDS_ON") and all(
+            edge_exists(current, ancestor, "DERIVES_FROM") for current, ancestor in zip(chain, chain[1:]))
+        if not (typed and linked):
+            fail(f"{code_prefix}_CHAIN_INVALID", " → ".join(chain),
+                 "Every ordered dependency must resolve with the correct kind, provenance and non-blocked relation.")
+        else:
+            verified += 1
+    return {"valid": not findings, "verified_chain_count": verified, "findings": findings,
+            "mechanism_id": mechanism_id, "canonical_promotion": False}

@@ -29,7 +29,8 @@
     "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md",
     "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
     "LOCAL_SOURCE_REVIEW_2026-12-29",
-    "USER_MANDATE_2026-12-29_FPLR_OPERATIONAL_NO_PLACEHOLDERS"
+    "USER_MANDATE_2026-12-29_FPLR_OPERATIONAL_NO_PLACEHOLDERS",
+    "USER_SUPPLIED_JACO_RETRO_01_AND_JACO_01_10_FORMULATION_20261229"
   ],
   "nodes": [
     {
@@ -11583,6 +11584,46 @@
         "acceptance_tests": "tests/test_matrix_fplr_binding.py",
         "history": [
           "Expansão após reconciliação cumulativa PR54; identidade técnica nova, não novo fundamento canônico."
+        ]
+      }
+    },
+    {
+      "id": "PERSPECTIVE-RETROACTIVE-DESCENT-LINEAGE-20261229",
+      "kind": "PERSPECTIVE",
+      "label": "Expansão operacional da descida retrospectiva existente: trajetória, vínculo genealógico, controle de integridade e retorno à origem",
+      "status": "IMPLEMENTED",
+      "provenance_refs": [
+        "USER_SUPPLIED_JACO_RETRO_01_AND_JACO_01_10_FORMULATION_20261229",
+        "docs/CCRO-JACO-RETROACTIVE-LINEAGE-REOPEN-2026-12-29.md",
+        "docs/SOUL-PROMPT-MESTRE-V4-RECONCILIATION-2026-12-28.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/rung_ladder.py#retroactively_apply_rule",
+        "tests/test_retroactive_descent_lineage.py"
+      ],
+      "source_record": {
+        "original_record_id": "MECHANISM-RETROACTIVE-DESCENT-20261228",
+        "purpose": "Impedir uma descida declarada que não percorra os degraus do mais elevado ao primeiro, e impedir adulteração das camadas registradas.",
+        "mechanism": "Reutilizar retroactively_apply_rule; resolver o vínculo FPLR, percorrer em ordem reversa, anexar as aplicações, suas assinaturas e IDs, verificar a cadeia no validador usado também pelo ledger.",
+        "chains": [
+          [
+            "R_ro-3",
+            "L_ro-5",
+            "P_ro-4",
+            "F_ro-4"
+          ],
+          [
+            "CCRO-UE-R6",
+            "CCRO-UE-L1",
+            "CCRO-UE-P1",
+            "CCRO-UE-F1"
+          ]
+        ],
+        "reopen_trigger": "Nova evidência, regra, relação ou degrau; falha de ordem, assinatura, origem, estado ou efeito.",
+        "limitations": "A verificação limita-se às avaliações registradas e integridade; não demonstra transformação semântica ou propagação federada. Não canoniza JACÓ-RETRO-01 ou dez IDs propostos.",
+        "observed_fruit": "LOCAL_TESTED_TRAVERSAL_AND_LINEAGE_REJECTION; SEMANTIC_EFFECT_NOT_DEMONSTRATED",
+        "history": [
+          "Expansão vinculada ao mecanismo existente da PR49; dado histórico original imutável."
         ]
       }
     }
@@ -25630,6 +25671,48 @@
       "evidence_refs": [
         "src/ccro_cycle/matrix_27.py#validate_matrix_fplr_binding"
       ]
+    },
+    {
+      "id": "E-RETRO-LINEAGE-EXTENDS",
+      "source_id": "PERSPECTIVE-RETROACTIVE-DESCENT-LINEAGE-20261229",
+      "target_id": "MECHANISM-RETROACTIVE-DESCENT-20261228",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_SUPPLIED_JACO_RETRO_01_AND_JACO_01_10_FORMULATION_20261229",
+        "docs/CCRO-JACO-RETROACTIVE-LINEAGE-REOPEN-2026-12-29.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/rung_ladder.py"
+      ]
+    },
+    {
+      "id": "E-RETRO-LINEAGE-DEPENDS-1",
+      "source_id": "PERSPECTIVE-RETROACTIVE-DESCENT-LINEAGE-20261229",
+      "target_id": "R_ro-3",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_SUPPLIED_JACO_RETRO_01_AND_JACO_01_10_FORMULATION_20261229",
+        "docs/CCRO-JACO-RETROACTIVE-LINEAGE-REOPEN-2026-12-29.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/rung_ladder.py"
+      ]
+    },
+    {
+      "id": "E-RETRO-LINEAGE-DEPENDS-2",
+      "source_id": "PERSPECTIVE-RETROACTIVE-DESCENT-LINEAGE-20261229",
+      "target_id": "CCRO-UE-R6",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_SUPPLIED_JACO_RETRO_01_AND_JACO_01_10_FORMULATION_20261229",
+        "docs/CCRO-JACO-RETROACTIVE-LINEAGE-REOPEN-2026-12-29.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/rung_ladder.py"
+      ]
     }
   ],
   "layers": [
@@ -27237,6 +27320,19 @@
         "E-MATRIX-FPLR-PREFLIGHT-2"
       ],
       "recorded_at": "2026-12-30T02:16:06.846126+00:00"
+    },
+    {
+      "layer_id": "RETROACTIVE-DESCENT-LINEAGE-20261229",
+      "source_ref": "USER_SUPPLIED_JACO_RETRO_01_AND_JACO_01_10_FORMULATION_20261229",
+      "added_node_ids": [
+        "PERSPECTIVE-RETROACTIVE-DESCENT-LINEAGE-20261229"
+      ],
+      "added_edge_ids": [
+        "E-RETRO-LINEAGE-EXTENDS",
+        "E-RETRO-LINEAGE-DEPENDS-1",
+        "E-RETRO-LINEAGE-DEPENDS-2"
+      ],
+      "recorded_at": "2026-12-30T02:32:49.411025+00:00"
     }
   ],
   "operation_topology": {

@@ -58,7 +58,7 @@ def validate_matrix_fplr_binding(genealogy: Any) -> dict[str, Any]:
                                  chains=MATRIX_FPLR_CHAINS, code_prefix="MATRIX_FPLR")
 
 
-def validate_27_position_matrix(model: Any, *, genealogy: Any = None) -> dict[str, Any]:
+def _validate_legacy_matrix(model: Any, *, genealogy: Any = None) -> dict[str, Any]:
     """Validate matrix identity, topology, dual fruits, audit laws and return edges.
 
     This is structural validation only. It never claims semantic execution,
@@ -369,3 +369,33 @@ def validate_27_position_matrix(model: Any, *, genealogy: Any = None) -> dict[st
         "findings": findings,
         "execution_claim": "STRUCTURAL_VALIDATION_ONLY; NO_RUNTIME_FRUIT_OR_PRODUCTION_EXECUTION_INFERRED",
     }
+
+
+def validate_27_position_matrix(model: Any, *, genealogy: Any = None) -> dict[str, Any]:
+    """Preserve the public matrix entrypoint and apply the additive two-lens preflight.
+
+    The legacy validation remains intact. The companion is validated only after
+    the existing preconditions pass; the existing engine source pin stays intact.
+    """
+    result = _validate_legacy_matrix(model, genealogy=genealogy)
+    if not result["valid"]:
+        return result
+    from hashlib import sha256
+    from pathlib import Path
+    from .matrix_fusion import RESOURCE, load_matrix_fusion, validate_matrix_fusion
+    try:
+        raw = files("ccro_cycle.data").joinpath(RESOURCE).read_bytes()
+        checked = validate_matrix_fusion(load_matrix_fusion(), legacy_model=model, genealogy=genealogy)
+        source = Path(__file__).resolve().parents[2] / "data" / RESOURCE
+        if source.is_file() and source.read_bytes() != raw:
+            checked["findings"].append({"code":"FUSION_RESOURCE_PARITY_MISMATCH","path":RESOURCE})
+            checked["valid"] = False
+            checked["state"] = "BLOQUEADO"
+        result["fusion"] = {"sha256":sha256(raw).hexdigest(), "validation":checked}
+        if not checked["valid"]:
+            result["findings"].extend(checked["findings"])
+            result.update(valid=False,status="BLOCKED")
+    except (OSError, ValueError, TypeError, KeyError, RecursionError):
+        result["findings"].append({"code":"FUSION_RESOURCE_UNREADABLE","path":RESOURCE})
+        result.update(valid=False,status="BLOCKED")
+    return result

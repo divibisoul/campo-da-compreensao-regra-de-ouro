@@ -1,0 +1,875 @@
+{
+  "type": "object",
+  "required": [
+    "schema_version",
+    "matrix_id",
+    "extension_id",
+    "state",
+    "semantic_execution",
+    "source",
+    "predecessor",
+    "lenses",
+    "symbolic_structure",
+    "nuclei",
+    "structural_cells",
+    "operational_positions",
+    "cross_fruits",
+    "audit_laws",
+    "recursive_operators",
+    "ladder",
+    "learning",
+    "gaps",
+    "review"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "matrix_id": {
+      "const": "CCRO-27-POSITION-UNIFIED-001"
+    },
+    "extension_id": {
+      "const": "CCRO-MATRIX-27-DUAL-LENS-20261230"
+    },
+    "state": {
+      "const": "PROJETADO"
+    },
+    "semantic_execution": {
+      "const": false
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "message_id",
+        "received_at",
+        "author",
+        "path",
+        "sha256",
+        "transcription"
+      ],
+      "properties": {
+        "message_id": {
+          "const": "Sentinel_6625812ea46081918e1e1c78a95988e5"
+        },
+        "received_at": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "author": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "transcription": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        }
+      },
+      "additionalProperties": false
+    },
+    "predecessor": {
+      "type": "object",
+      "required": [
+        "ref",
+        "path",
+        "sha256",
+        "graph_path",
+        "ladder_contract"
+      ],
+      "properties": {
+        "ref": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "graph_path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "ladder_contract": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        }
+      },
+      "additionalProperties": false
+    },
+    "lenses": {
+      "type": "object",
+      "required": [
+        "structural",
+        "operational",
+        "identity",
+        "position_crosswalk",
+        "scope"
+      ],
+      "properties": {
+        "structural": {
+          "const": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "operational": {
+          "const": [
+            "MATRIX_I",
+            "MATRIX_II",
+            "MATRIX_III"
+          ]
+        },
+        "identity": {
+          "const": "ONE_MATRIX_TWO_LENSES"
+        },
+        "position_crosswalk": {
+          "const": "INDETERMINADO_NO_POINTWISE_EQUIVALENCE"
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        }
+      },
+      "additionalProperties": false
+    },
+    "symbolic_structure": {
+      "type": "object",
+      "required": [
+        "triune",
+        "dual_fruit",
+        "boundary",
+        "triangle",
+        "recursion"
+      ],
+      "properties": {
+        "triune": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "dual_fruit": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "boundary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "triangle": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          }
+        },
+        "recursion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        }
+      },
+      "additionalProperties": false
+    },
+    "nuclei": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "members",
+          "legacy",
+          "foundation",
+          "principle",
+          "law",
+          "rule",
+          "gap",
+          "fruit",
+          "state",
+          "gap_state"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "members": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 8192
+            }
+          },
+          "legacy": {
+            "type": "object"
+          },
+          "foundation": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "principle": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "law": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "rule": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "gap": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "fruit": {
+            "type": "object",
+            "required": [
+              "id",
+              "poles",
+              "name",
+              "state"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 8192
+              },
+              "poles": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 2,
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 8192
+                }
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 8192
+              },
+              "state": {
+                "const": "NÃO DEMONSTRADO"
+              }
+            },
+            "additionalProperties": false
+          },
+          "state": {
+            "const": "PROJETADO"
+          },
+          "gap_state": {
+            "enum": [
+              "PROJETADO",
+              "HIPÓTESE",
+              "BLOQUEADO"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "structural_cells": {
+      "type": "array",
+      "minItems": 27,
+      "maxItems": 27,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "lens",
+          "row",
+          "column",
+          "left",
+          "right",
+          "state",
+          "fruit_state",
+          "reciprocal",
+          "source_section",
+          "inverse_pair",
+          "governance_refs",
+          "fruit_gap"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "lens": {
+            "enum": [
+              "A",
+              "B",
+              "C"
+            ]
+          },
+          "row": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 3
+          },
+          "column": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 3
+          },
+          "left": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "right": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "state": {
+            "const": "PROJETADO"
+          },
+          "fruit_state": {
+            "const": "NÃO DEMONSTRADO"
+          },
+          "reciprocal": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "source_section": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "inverse_pair": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 8192
+            }
+          },
+          "governance_refs": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 8192
+            }
+          },
+          "fruit_gap": {
+            "type": "object",
+            "required": [
+              "pole_count_required",
+              "reason",
+              "reopen"
+            ],
+            "properties": {
+              "pole_count_required": {
+                "const": 2
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 8192
+              },
+              "reopen": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 8192
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "operational_positions": {
+      "type": "array",
+      "minItems": 27,
+      "maxItems": 27,
+      "items": {
+        "type": "object",
+        "required": [
+          "position",
+          "matrix_id",
+          "cycle_mode",
+          "received_operation",
+          "legacy",
+          "state",
+          "fruit_state"
+        ],
+        "properties": {
+          "position": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 27
+          },
+          "matrix_id": {
+            "enum": [
+              "MATRIX_I",
+              "MATRIX_II",
+              "MATRIX_III"
+            ]
+          },
+          "cycle_mode": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "received_operation": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "legacy": {
+            "type": "object"
+          },
+          "state": {
+            "const": "PROJETADO"
+          },
+          "fruit_state": {
+            "const": "NÃO DEMONSTRADO"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "cross_fruits": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "legacy",
+          "received_poles",
+          "received_proof",
+          "reconciliation",
+          "state"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "legacy": {
+            "type": "object"
+          },
+          "received_poles": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 8192
+            }
+          },
+          "received_proof": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "reconciliation": {
+            "const": "VARIANTS_PRESERVED_NOT_CANONICAL_EQUIVALENCE"
+          },
+          "state": {
+            "const": "PROJETADO"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "audit_laws": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "legacy",
+          "received_name",
+          "received_rule",
+          "discipline_binding",
+          "state"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "legacy": {
+            "type": "object"
+          },
+          "received_name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "received_rule": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "discipline_binding": {
+            "type": "object",
+            "required": [
+              "foundation",
+              "principle",
+              "law",
+              "rule",
+              "source",
+              "mechanism",
+              "relations",
+              "state",
+              "scope"
+            ],
+            "properties": {
+              "foundation": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 8192
+              },
+              "principle": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 8192
+              },
+              "law": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 8192
+              },
+              "rule": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 8192
+              },
+              "source": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 8192
+              },
+              "mechanism": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 8192
+              },
+              "relations": {
+                "type": "array",
+                "minItems": 4,
+                "maxItems": 4,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "source",
+                    "target",
+                    "relation",
+                    "state"
+                  ],
+                  "properties": {
+                    "source": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 8192
+                    },
+                    "target": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 8192
+                    },
+                    "relation": {
+                      "enum": [
+                        "DEPENDS_ON",
+                        "POTENTIAL_PARTIAL_SUPPORT"
+                      ]
+                    },
+                    "state": {
+                      "enum": [
+                        "PROJETADO",
+                        "HIPÓTESE"
+                      ]
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "state": {
+                "const": "PROJETADO"
+              },
+              "scope": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 8192
+              }
+            },
+            "additionalProperties": false
+          },
+          "state": {
+            "const": "PROJETADO"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "recursive_operators": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "operation"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "operation": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "ladder": {
+      "type": "object",
+      "required": [
+        "owner",
+        "orientation",
+        "return_edge",
+        "local_return_edges",
+        "descent",
+        "frontier",
+        "evidence_scope",
+        "source_section"
+      ],
+      "properties": {
+        "owner": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "orientation": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "return_edge": {
+          "const": [
+            27,
+            "1_PRIME"
+          ]
+        },
+        "local_return_edges": {
+          "const": [
+            [
+              9,
+              1
+            ],
+            [
+              18,
+              10
+            ]
+          ]
+        },
+        "descent": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "frontier": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "evidence_scope": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "source_section": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        }
+      },
+      "additionalProperties": false
+    },
+    "learning": {
+      "type": "object",
+      "required": [
+        "matrix_pole",
+        "learning_pole",
+        "agent_identity",
+        "state",
+        "boundary"
+      ],
+      "properties": {
+        "matrix_pole": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "learning_pole": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "agent_identity": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "state": {
+          "const": "NÃO DEMONSTRADO"
+        },
+        "boundary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        }
+      },
+      "additionalProperties": false
+    },
+    "gaps": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "owner",
+          "state",
+          "reopen"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "owner": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "state": {
+            "enum": [
+              "PROJETADO",
+              "HIPÓTESE",
+              "BLOQUEADO",
+              "NÃO MENSURÁVEL",
+              "INDETERMINADO",
+              "NÃO DEMONSTRADO",
+              "NEGADO"
+            ]
+          },
+          "reopen": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "review": {
+      "type": "object",
+      "required": [
+        "laws_per_position",
+        "operators_per_position",
+        "tasks_per_lens",
+        "max_tasks",
+        "state",
+        "return_policy",
+        "persistence_owner"
+      ],
+      "properties": {
+        "laws_per_position": {
+          "const": 8
+        },
+        "operators_per_position": {
+          "const": 4
+        },
+        "tasks_per_lens": {
+          "const": 324
+        },
+        "max_tasks": {
+          "const": 648
+        },
+        "state": {
+          "const": "NÃO DEMONSTRADO"
+        },
+        "return_policy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "persistence_owner": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://divibisoul.github.io/ccro-matrix-fusion.v1.schema.json",
+  "title": "CCRO one matrix, two lenses; candidate binding only"
+}

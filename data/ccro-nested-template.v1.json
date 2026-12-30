@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0.0",
+  "template_id": "CCRO-TRIUNE-FOUNDATION-NESTING-20261230-1433",
+  "state": "PROJETADO",
+  "matrix_id": "CCRO-27-POSITION-UNIFIED-001",
+  "source": {
+    "message_id": "Sentinel_7387a615a4788191901d43099940b6fa",
+    "path": "records/sources/USER-MATRIX-NESTED-FOUNDATIONS-20261230.md",
+    "sha256": "35b8884aa2975706cc7255b61a62477f315a3bded19e828fb7367da661b33a09",
+    "capture": "TRANSCRIÇÃO_RETRANSMITIDA"
+  },
+  "predecessor": {
+    "commit": "544a6c17214418a6ccd0c87e3116b83736abc0df",
+    "tree": "d0e7eb21a161839cb1ffdd4cf8b1b4dcfd0df9c4",
+    "cycle_resource_sha256": "020fef2e419c9c5a53332f7a06601178e31fc5e5dcc862c3bc33010388a21a58",
+    "fusion_resource_sha256": "f41f4f102063baea984044ac6de14a82dd15bd6bd766bb259badec0e78bdcfae"
+  },
+  "pairs": [
+    {
+      "nucleus_ref": "BRAHMA_SARASWATI",
+      "identity_refs": [
+        "BRAHMA",
+        "SARASWATI"
+      ],
+      "phase_anchor": "BEGINNING",
+      "foundation_refs": [
+        "F1.E",
+        "F1.M"
+      ],
+      "canonical_foundation_candidate_refs": [
+        "DF-F01",
+        "DF-F04"
+      ],
+      "phase_order": [
+        "BEGINNING",
+        "MIDDLE",
+        "END"
+      ],
+      "simultaneous_modes": [
+        "CREATE",
+        "PRESERVE",
+        "TRANSFORM"
+      ],
+      "cycle_matrix_ref": "MATRIX_I"
+    },
+    {
+      "nucleus_ref": "VISHNU_LAKSHMI",
+      "identity_refs": [
+        "VISHNU",
+        "LAKSHMI"
+      ],
+      "phase_anchor": "MIDDLE",
+      "foundation_refs": [
+        "F2.E",
+        "F2.M"
+      ],
+      "canonical_foundation_candidate_refs": [
+        "DF-F02",
+        "DF-F05"
+      ],
+      "phase_order": [
+        "BEGINNING",
+        "MIDDLE",
+        "END"
+      ],
+      "simultaneous_modes": [
+        "CREATE",
+        "PRESERVE",
+        "TRANSFORM"
+      ],
+      "cycle_matrix_ref": "MATRIX_II"
+    },
+    {
+      "nucleus_ref": "SHIVA_SHAKTI",
+      "identity_refs": [
+        "SHIVA",
+        "SHAKTI"
+      ],
+      "phase_anchor": "END",
+      "foundation_refs": [
+        "F3.E",
+        "F3.M"
+      ],
+      "canonical_foundation_candidate_refs": [
+        "DF-F04",
+        "DF-F03"
+      ],
+      "phase_order": [
+        "BEGINNING",
+        "MIDDLE",
+        "END"
+      ],
+      "simultaneous_modes": [
+        "CREATE",
+        "PRESERVE",
+        "TRANSFORM"
+      ],
+      "cycle_matrix_ref": "MATRIX_III"
+    }
+  ],
+  "edge_policy": "FOUNDATION_TYPED_RECIPROCAL_SEND_RECEIVE",
+  "self_policy": "REFLEXIVE_COORDINATE_IS_INTERNAL_REVIEW_NOT_PHYSICAL_SEND",
+  "containment_policy": "EXPLICIT_PARENT_HOST_IDENTITY_ACYCLIC_APPEND_ONLY",
+  "inter_scale_policy": "HOST_DUAL_PAIR_LINKS_INHERIT_SHARED_TEMPLATE_FOUNDATIONS",
+  "review_policy": "BOUNDED_VISITED_TRAVERSAL_RETROACTIVE_REVIEW_NOT_SEMANTIC_EXECUTION",
+  "bounds": {
+    "max_depth": 8,
+    "max_instances": 64,
+    "max_visits": 384,
+    "max_edges": 4096
+  },
+  "infinite_execution": false,
+  "scientific_basis": [
+    {
+      "source": "DISCIPLINE-SRC-05",
+      "refs": [
+        "DF-F06",
+        "DF-P12",
+        "DF-L13",
+        "DF-R05"
+      ],
+      "invariant": "Budgets and finite execution; open conceptual recursion is not executable infinity."
+    },
+    {
+      "source": "DISCIPLINE-SRC-02",
+      "refs": [
+        "DF-F04",
+        "DF-P04",
+        "DF-L06",
+        "DF-R03"
+      ],
+      "invariant": "Containment lineage acyclic; relation cycles allowed; raw provenance and review versions retained."
+    },
+    {
+      "source": "DISCIPLINE-SRC-01",
+      "refs": [
+        "DF-F01",
+        "DF-P01",
+        "DF-L07",
+        "DF-R01"
+      ],
+      "invariant": "Scoped stable identities, distinct poles, type validation at every explicit scale."
+    }
+  ],
+  "gaps": [
+    {
+      "owner": "SOUL",
+      "state": "NÃO DEMONSTRADO",
+      "reopen": "Register actual owner/scale inventory, contracts and observe delegated runtime in existing mesh."
+    },
+    {
+      "owner": "CCRO",
+      "state": "HIPÓTESE",
+      "reopen": "Test further scales without extrapolating finite graph traversal to universal fractal invariance."
+    }
+  ]
+}

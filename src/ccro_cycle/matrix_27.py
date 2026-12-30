@@ -407,6 +407,18 @@ def validate_27_position_matrix(model: Any, *, genealogy: Any = None) -> dict[st
             if not cycle_checked["valid"]:
                 result["findings"].extend(cycle_checked["findings"])
                 result.update(valid=False,status="BLOCKED")
+            else:
+                from .nested_foundations import RESOURCE as NESTED_RESOURCE, load_nested_template, validate_nested_template
+                nested_raw=files("ccro_cycle.data").joinpath(NESTED_RESOURCE).read_bytes()
+                nested_checked=validate_nested_template(load_nested_template())
+                nested_source=Path(__file__).resolve().parents[2]/"data"/NESTED_RESOURCE
+                if nested_source.is_file() and nested_source.read_bytes()!=nested_raw:
+                    nested_checked["findings"].append({"code":"NESTED_RESOURCE_PARITY_MISMATCH","path":NESTED_RESOURCE})
+                    nested_checked.update(valid=False,state="BLOQUEADO")
+                result["nested_foundations"]={"sha256":sha256(nested_raw).hexdigest(),"validation":nested_checked}
+                if not nested_checked["valid"]:
+                    result["findings"].extend(nested_checked["findings"])
+                    result.update(valid=False,status="BLOCKED")
     except (OSError, ValueError, TypeError, KeyError, RecursionError):
         result["findings"].append({"code":"FUSION_RESOURCE_UNREADABLE","path":RESOURCE})
         result.update(valid=False,status="BLOCKED")

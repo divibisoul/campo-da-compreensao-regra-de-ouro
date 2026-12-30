@@ -518,7 +518,7 @@ def inspect_cumulative_governance() -> dict[str, Any]:
     validate a semantic claim, or create a new persistence authority.
     """
     from importlib.resources import files
-    from .genealogy_graph import validate_genealogy_graph, expansion_frontier
+    from .genealogy_graph import validate_genealogy_graph, expansion_frontier, validate_relational_lineage
     from .matrix_27 import validate_27_position_matrix
 
     resources = {
@@ -544,6 +544,10 @@ def inspect_cumulative_governance() -> dict[str, Any]:
             }
             if name == "genealogy" and checked.get("valid") is True:
                 result["artifacts"][name]["unresolved_frontier"] = expansion_frontier(artifact)
+                active = json.loads(files("ccro_cycle.data").joinpath("relational-core.v1.json").read_bytes())
+                line_findings = validate_relational_lineage(artifact, active_model=active)
+                if line_findings:
+                    result["findings"].extend({**finding, "artifact": "relational-core"} for finding in line_findings)
             if checked.get("valid") is not True:
                 result["findings"].append({"code": "CUMULATIVE_REGISTRY_INVALID", "artifact": name})
         except (OSError, ValueError, TypeError, KeyError, RecursionError) as exc:

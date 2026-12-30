@@ -671,6 +671,242 @@ def validate_validation_reopenings(nodes, edges) -> list[dict[str, str]]:
     return findings
 
 
+# One frozen comparison, not a canonical registry. New comparisons append a
+# different series; changing these pins is a review of the evidence itself.
+RELATIONAL_LINEAGE_PINS = {
+    "33": ("7bf0663103a01d9f846b884908fcd9f4b6f55af9", "0606ff3474dff764cc22e864be4d1d8874990f44"),
+    "40": ("28af71b547befc337cc818345a2009ba349e2314", "0792a427ba39d5123b92c9e778bf989640a05f38"),
+    "41": ("299bbcb2d245a3bb86ffafa93095d5e551356da4", "716a6c297de2733196f262bcde6a9080506b9955"),
+    "54": ("5b6df82f3fde4f1658972bf0fed42d60a44296a9", "8da764836fce9fa5eac290f86ea21a8e803258f1"),
+}
+_LINEAGE_PREFIX = "LIN-20261230-"
+_LINEAGE_KEY = "relational_lineage_reconciliation"
+_LINEAGE_TABLES = ("foundations", "principles", "laws", "situated_rules", "mechanisms", "layer_relations")
+_LINEAGE_ORIGIN = "docs/CCRO-RECONCILIACAO-RELACIONAL-VERSIONADA-2026-12-30.md"
+_LINEAGE_PATH = "data/relational-core.v1.json"
+_LINEAGE_ACTIVE_UNSET = object()
+
+
+def build_relational_lineage_reconciliation(sources: Any) -> dict[str, Any]:
+    """Compare exact frozen documents, without activating, choosing or merging versions.
+
+    Full source bytes are retained as UTF-8 in the existing genealogy graph.
+    Source pins are Git blob identities, not signatures or proof of runtime.
+    Dependency closure is conservative (union of typed references), scoped to
+    the six domain registries; other fields are preserved, not adjudicated.
+    """
+    import hashlib
+
+    def need(condition: bool, detail: str) -> None:
+        if not condition:
+            raise ValueError(detail)
+
+    need(isinstance(sources, Mapping) and set(sources) == set(RELATIONAL_LINEAGE_PINS),
+         "Exact four frozen source identities are required.")
+    registries = {}
+    models = {}
+    for pr, (commit, blob) in RELATIONAL_LINEAGE_PINS.items():
+        s = sources[pr]
+        need(isinstance(s, Mapping) and set(s) == {"commit", "blob_sha1", "path", "source_text"},
+             "Malformed source snapshot.")
+        need(s["commit"] == commit and s["blob_sha1"] == blob and s["path"] == _LINEAGE_PATH,
+             "Source pin mismatch.")
+        need(isinstance(s["source_text"], str), "Source content must be exact UTF-8 text.")
+        raw = s["source_text"].encode("utf-8")
+        header = b"blob " + str(len(raw)).encode() + b"\0"
+        need(hashlib.sha1(header + raw).hexdigest() == blob, "Source bytes do not match Git blob.")
+        model = json.loads(s["source_text"])
+        registry = model["domain_registry"]
+        models[pr] = model
+        index = {}
+        for collection in _LINEAGE_TABLES:
+            for record in registry[collection]:
+                rid = record["id"]
+                need(_text(rid) and rid not in index, "Duplicate or malformed source record ID.")
+                index[rid] = (collection, record)
+        registries[pr] = index
+
+    rows = {}
+    all_ids = sorted(set().union(*(set(r) for r in registries.values())))
+    for rid in all_ids:
+        versions = {p: records[rid] for p, records in registries.items() if rid in records}
+        collections = {collection for collection, _ in versions.values()}
+        need(len(collections) == 1, "Cross-kind source collision.")
+        members = {p: _impact_digest(record) for p, (_, record) in versions.items()}
+        digests = set(members.values())
+        fields = set().union(*(set(rec) for _, rec in versions.values()))
+        changed_fields = sorted(
+            key for key in fields
+            if len({_impact_digest([key in rec, rec.get(key)]) for _, rec in versions.values()}) > 1
+        )
+        if len(digests) > 1:
+            state = "CONFLICT"
+        elif len(versions) == len(registries):
+            state = "IDENTICAL_ALL"
+        elif set(versions) == {"33"}:
+            state = "PR33_ONLY"
+        elif set(versions) == {"54"}:
+            state = "PR54_ONLY"
+        else:
+            state = "IDENTICAL_SUBSET"
+        dependencies = set()
+        for _, record in versions.values():
+            for key in ("foundation_ref", "principle_ref", "from_ref", "to_ref"):
+                if _text(record.get(key)):
+                    dependencies.add(record[key])
+            for key in ("law_refs", "mechanism_refs"):
+                refs = record.get(key, [])
+                if isinstance(refs, list):
+                    dependencies.update(ref for ref in refs if _text(ref))
+        rows[rid] = {
+            "identity": rid, "collection": next(iter(collections)),
+            "classification": state, "source_record_sha256": members,
+            "absent_in": sorted(set(registries) - set(versions)),
+            "changed_fields": changed_fields, "dependency_ids": sorted(dependencies),
+            "external_dependency_ids": sorted(dependencies - set(all_ids)),
+            "activation": "UNCHANGED_CURRENT_RECORD" if "54" in versions and state != "CONFLICT"
+                          else "REVIEW_REQUIRED_NO_ACTIVATION",
+        }
+    conflicts = {rid for rid, row in rows.items() if row["classification"] == "CONFLICT"}
+    # Transitive reachability across typed dependencies. Do not collapse conflicts
+    # into identities or assume a source-only record has a canonical parent.
+    for rid, row in rows.items():
+        seen = {rid}
+        pending = list(row["dependency_ids"])
+        while pending:
+            target = pending.pop()
+            if target in seen:
+                continue
+            seen.add(target)
+            if target in rows:
+                pending.extend(rows[target]["dependency_ids"])
+        row["conflict_dependencies"] = sorted(seen & conflicts)
+        if row["conflict_dependencies"]:
+            row["activation"] = "REVIEW_REQUIRED_NO_ACTIVATION"
+
+    # The 13 unresolved CORE root slots belong to the separate existing registry.
+    # Absence of that registry in #33 is recorded, not interpreted as resolution.
+    core = {}
+    for pr, model in models.items():
+        registry = model["domain_registry"].get("recursive_foundation_registry")
+        core[pr] = None if registry is None else list(registry["unresolved_root_slots"])
+    expected = [f"CORE-{i:02}" for i in range(1, 14)]
+    need(core["33"] is None and all(core[p] == expected for p in ("40", "41", "54")),
+         "Unresolved CORE root slots diverge; review source.")
+    return {
+        "series_id": "RELATIONAL-LINEAGE-33-40-41-54-20261230",
+        "scope": "SIX_DOMAIN_REGISTRY_COLLECTIONS_PLUS_UNRESOLVED_CORE_SLOTS",
+        "decision": "CONFLICT_PRESERVED_NOT_CANONIZED",
+        "sources": deepcopy(dict(sources)),
+        "rows": rows,
+        "core_slots_by_source": core,
+        "active_baseline_pr": "54",
+        "active_domain_registry_sha256": _impact_digest(models["54"]["domain_registry"]),
+        "reopen_trigger": {
+            "events": ["source commit/blob changes", "source semantics or dependency new evidence",
+                       "active domain registry diverges", "classification or validation changes"],
+            "review_period_days": 30
+        },
+    }
+
+
+def lineage_graph_records(reconciliation: Mapping[str, Any]) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """Project the comparison into the existing graph; no new source of authority."""
+    nodes, edges = [], []
+    provenance = [_LINEAGE_ORIGIN]
+    root = _LINEAGE_PREFIX + "RECONCILIATION"
+
+    def node(nid, label, **fields):
+        nodes.append({"id": nid, "kind": "PERSPECTIVE", "label": label,
+                      "status": "REGISTERED", "provenance_refs": provenance,
+                      "evidence_refs": [], **fields})
+
+    def edge(source, target, relation="POTENTIAL_CROSSWALK_TO"):
+        edges.append({"id": _LINEAGE_PREFIX + "E-" + str(len(edges) + 1).zfill(4),
+                      "source_id": source, "target_id": target, "relation": relation,
+                      "status": "PROPOSED", "provenance_refs": provenance,
+                      "evidence_refs": []})
+
+    node(root, "Reconciliação documental versionada; nenhuma promoção", decision=reconciliation["decision"])
+    for rid in ("U1-20261230-F4", "U1-20261230-F6", "U1-20261230-P2",
+                "U1-20261230-L5", "U1-20261230-R6", "U1-20261230-R7"):
+        edge(root, rid, "AUDITS_BACK_TO")
+    for pr, (commit, blob) in RELATIONAL_LINEAGE_PINS.items():
+        sid = _LINEAGE_PREFIX + "SRC-" + pr
+        node(sid, f"PR #{pr} — fonte congelada", source_pr=pr, source_commit=commit,
+             blob_sha1=blob, source_path=_LINEAGE_PATH)
+        edge(root, sid)
+    for rid, row in reconciliation["rows"].items():
+        nid = _LINEAGE_PREFIX + "REC-" + rid
+        node(nid, f"{rid} — {row['classification']}", lineage_row=row,
+             status="CANDIDATE" if row["activation"] == "REVIEW_REQUIRED_NO_ACTIVATION" else "REGISTERED")
+        edge(root, nid)
+        for pr in row["source_record_sha256"]:
+            edge(nid, _LINEAGE_PREFIX + "SRC-" + pr)
+        for dep in row["dependency_ids"]:
+            if dep in reconciliation["rows"] and dep != rid:
+                edge(nid, _LINEAGE_PREFIX + "REC-" + dep, "DEPENDS_ON")
+        if row["classification"] == "CONFLICT":
+            variants = {}
+            for pr, digest in row["source_record_sha256"].items():
+                variants.setdefault(digest, []).append(pr)
+            variant_ids = []
+            for digest, prs in sorted(variants.items()):
+                vid = nid + "-VAR-" + digest[:16]
+                node(vid, f"{rid} — variante PR {'/'.join(prs)}", status="CANDIDATE",
+                     source_record_sha256=digest, source_prs=prs, activation="REVIEW_REQUIRED_NO_ACTIVATION")
+                variant_ids.append(vid)
+                edge(nid, vid, "DEPENDS_ON")
+                for pr in prs:
+                    edge(vid, _LINEAGE_PREFIX + "SRC-" + pr)
+            for i, left in enumerate(variant_ids):
+                for right in variant_ids[i+1:]:
+                    edge(left, right, "CONFLICTS_WITH")
+                    edge(right, left, "CONFLICTS_WITH")
+    core = _LINEAGE_PREFIX + "BLOCKED-CORE"
+    node(core, "CORE-01..13: ausência em #33 não significa resolução",
+         status="BLOCKED_SOURCE", missing_reason="Fontes canônicas individuais ainda não recuperadas.",
+         core_slots_by_source=reconciliation["core_slots_by_source"])
+    edge(root, core, "DEPENDS_ON")
+    for pr in RELATIONAL_LINEAGE_PINS:
+        edge(core, _LINEAGE_PREFIX + "SRC-" + pr)
+    return nodes, edges
+
+
+def validate_relational_lineage(graph: Mapping[str, Any], *, active_model: Any = _LINEAGE_ACTIVE_UNSET) -> list[dict[str, str]]:
+    """Reject drift, missing variants, source corruption or false promotion."""
+    if not isinstance(graph, Mapping):
+        return [_finding("LINEAGE_RECONCILIATION_INVALID", _LINEAGE_KEY, "Graph must be an object.")]
+    data = graph.get(_LINEAGE_KEY)
+    nodes, edges = graph.get("nodes", []), graph.get("edges", [])
+    if not isinstance(nodes, list) or not isinstance(edges, list):
+        return [_finding("LINEAGE_RECONCILIATION_INVALID", _LINEAGE_KEY, "Invalid graph collections.")]
+    def selected(items):
+        return [item for item in items if isinstance(item, Mapping)
+                and _text(item.get("id")) and item["id"].startswith(_LINEAGE_PREFIX)]
+    actual_nodes, actual_edges = selected(nodes), selected(edges)
+    if _LINEAGE_KEY not in graph and not actual_nodes and not actual_edges and active_model is _LINEAGE_ACTIVE_UNSET:
+        return []  # historical graph versions predate this snapshot
+    try:
+        if not isinstance(data, Mapping):
+            raise ValueError("Missing lineage snapshot.")
+        expected = build_relational_lineage_reconciliation(data.get("sources"))
+        if expected != data:
+            raise ValueError("Comparison, conflict, re-open or CORE evidence differs from pinned sources.")
+        want_nodes, want_edges = lineage_graph_records(expected)
+        # ID maps ignore ordering but cannot accept duplication or altered records.
+        if (len(actual_nodes) != len(want_nodes) or len(actual_edges) != len(want_edges)
+                or {x["id"]:x for x in actual_nodes} != {x["id"]:x for x in want_nodes}
+                or {x["id"]:x for x in actual_edges} != {x["id"]:x for x in want_edges}):
+            raise ValueError("Source comparison projection is absent or modified.")
+        if active_model is not _LINEAGE_ACTIVE_UNSET and (not isinstance(active_model, Mapping) or _impact_digest(active_model.get("domain_registry")) != expected["active_domain_registry_sha256"]):
+            return [_finding("LINEAGE_ACTIVE_REGISTRY_DRIFT", _LINEAGE_KEY,
+                             "Active domain registry differs from the reviewed #54 baseline; re-open before use.")]
+    except (KeyError, TypeError, ValueError, AttributeError, RecursionError, UnicodeError) as exc:
+        return [_finding("LINEAGE_RECONCILIATION_INVALID", _LINEAGE_KEY, str(exc))]
+    return []
+
+
 def validate_genealogy_graph(graph: Any) -> dict[str, Any]:
     """Validate graph identities, provenance, edges and rule-to-foundation traceability."""
     findings: list[dict[str, str]] = []
@@ -841,6 +1077,7 @@ def validate_genealogy_graph(graph: Any) -> dict[str, Any]:
     if "discipline_primary_sources" in graph:
         findings.extend(validate_discipline_primary_sources(graph)["findings"])
     findings.extend(validate_validation_reopenings(nodes, edges))
+    findings.extend(validate_relational_lineage(graph))
 
     errors = [item for item in findings if item["severity"] == "ERROR"]
     return {
@@ -929,6 +1166,7 @@ def append_genealogy_layer(
     source_ref: str,
     nodes: list[dict[str, Any]],
     edges: list[dict[str, Any]],
+    metadata_additions: Mapping[str, Any] | None = None,
 ) -> dict[str, Any]:
     """Append new nodes and edges without mutating, replacing or renaming history."""
     current_validation = validate_genealogy_graph(graph)
@@ -940,6 +1178,10 @@ def append_genealogy_layer(
         raise ValueError("nodes and edges must be lists")
 
     result = deepcopy(dict(graph))
+    if metadata_additions is not None:
+        if not isinstance(metadata_additions, Mapping) or set(metadata_additions).intersection(result):
+            raise ValueError("append cannot replace existing metadata")
+        result.update(deepcopy(dict(metadata_additions)))
     existing_node_ids = {item["id"] for item in result["nodes"]}
     existing_edge_ids = {item["id"] for item in result["edges"]}
     new_node_ids = [item.get("id") for item in nodes if isinstance(item, Mapping)]

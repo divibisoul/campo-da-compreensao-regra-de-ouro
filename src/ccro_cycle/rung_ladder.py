@@ -373,8 +373,24 @@ def enrich_rung(
         })
     if relations:
         for relation in relations:
-            if not isinstance(relation, dict) or not relation.get("relation") or not relation.get("target"):
-                raise ValueError("Each relation requires non-empty relation and target")
+            # Preserve both historical relation representations without rewriting records.
+            if not isinstance(relation, dict):
+                raise ValueError("Each relation must be a mapping")
+            _require_text(relation.get("relation"), "relation.relation")
+            target = relation.get("target")
+            rung_target = relation.get("target_rung_id")
+            if target is not None:
+                _require_text(target, "relation.target")
+            if rung_target is not None:
+                _require_text(rung_target, "relation.target_rung_id")
+            if target is None and rung_target is None:
+                raise ValueError("Each relation requires target or target_rung_id")
+            if target is not None and rung_target is not None and target != rung_target:
+                raise ValueError("Conflicting relation target identities")
+            if rung_target is not None and not any(
+                entry["rung_id"] == rung_target for entry in result["rungs"]
+            ):
+                raise ValueError("Unknown relation target_rung_id")
             rung["relations"].append(deepcopy(relation))
     # Revisit adds knowledge but never moves the developmental frontier backward.
     return result

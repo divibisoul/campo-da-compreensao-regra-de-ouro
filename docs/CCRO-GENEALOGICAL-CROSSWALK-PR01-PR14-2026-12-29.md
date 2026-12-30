@@ -158,3 +158,20 @@ A PR #11 fornece ancestrais conceituais e funcionais para partes da PR #53. Port
 - retornar as descobertas à PR #1 como expansão documental referenciada, nunca como alteração retroativa da fonte histórica.
 
 **Estado:** leitura documental da PR #11 realizada nesta rodada; integração semântica global, recuperação integral do backup e validação de todas as relações continuam pendentes.
+
+
+## 10. Retorno à PR #1 — matriz como alicerce, escalas e vínculos reversíveis (29/12/2026)
+
+Registro de evidência aditivo: [`records/PR01-MATRIX-TRANSVERSAL-REVIEW-20261229.json`](../records/PR01-MATRIX-TRANSVERSAL-REVIEW-20261229.json). Este registro está vinculado ao grafo existente da PR #54; não constitui novo ledger, autoridade, motor, ou promoção de cânone.
+
+**Início — CC sobre RO.** Fontes fixadas pelo HEAD histórico da PR #1 `bd2b72ff9e07f1e6646bb7b75e551848e5183463` e pela árvore de genealogia da PR #54 `c89a1a0690945c8ce8c633fb08784ab0926a5bd0`. O inventário recupera os 149 registros RG da PR #1, com seis formulações ausentes e quatro referências não registradas, 54 resumos de prompts (zero textos literais nesse índice), 17 temas do histórico visível, quatro backups e o protocolo histórico. Foram indexadas 224 seções de nível 2 dos cinco documentos, comparando texto de seções homônimas; isso não equivale à extração atômica completa. Monitoramento de metadados: 53 PRs, preservando estados e SHAs. PR #7 é issue, não PR.
+
+**Meio — RO sobre CC.** A matriz é alicerce de F/P/L/R; os núcleos e sistemas referenciam o mesmo registro e devolvem frutos. Vista recursiva, não árvore com raiz ontológica. Na primeira escala, seis autorrelações e doze relações ordenadas dentro dos polos masculino e feminino (18). Na segunda, nove cruzamentos ordenados entre os três pares duais (3 autorrelações e 6 cruzamentos). Na terceira, hipótese de 27 coordenadas, obtidas vendo cada cruzamento sob três perspectivas cíclicas — não substituir a matriz de 27 posições da PR #52, que organiza gerar/provar/renovar. Nove perspectivas {CC, RO, Ω} são outra projeção, não outro conjunto de divindades. A projeção para sistemas federados referencia os oito owners e propostas do registro estrutural já existente. Atividades auditoria ↔ reestruturação + execução permanecem internas à CC–RO.
+
+**Fim — evidência e retorno.** Os 40 F/P/L/R da versão de estudo (10 F, 8 P, 12 L, 10 R) têm relações candidatas com IDs históricos e do grafo; as 143 regras com formulação ou resumo possuem associação candidata a F/P/L/R ou família existente. As seis lacunas permanecem sem conteúdo inferido. O vínculo de Gate 1 (2 universos) continua BLOQUEADO. O teste estrutural rejeitou inicialmente uma omissão (prompt 24); a associação foi registrada e as verificações foram repetidas sem erros. A suíte de regressão associada é `tests/test_pr01_matrix_transversal_review.py`. Não há prova de semântica integral, runtime da matriz, execução global ou federação E2E. Os resultados voltam à PR #1 por referência imutável, não por edição do passado.
+
+**Decisões para a próxima revisão:** manter Tridevī clássica e extensões de Śakti separadas; não fixar núcleos em F/P/L/R exclusivos; não confundir posição com escala ou fase com identidade; toda falha tem disposição e análise causal, mas não exige nova regra se um mecanismo existente for suficiente. Relações entre perspectivas devem preservar identidade e direção. Propostas de fusão são condicionadas a fonte literal, dependências, contratos, testes e aprovação adequada.
+
+**Escopo aberto:** recuperar prompts literais e CORE/T ausentes; comparar claims atômicos dos backups; conferir PR #2 individualmente e depois #3; mapear as nove relações e os 27 contextos a mecanismos e frutos verificáveis, sem integrar automaticamente a hipótese à matriz #52. O registro de evidência é local e a validação é reabrível.
+
+**Verificação local observada:** quatro testes de regressão estrutural passaram em ambiente isolado com o grafo exacto recuperado e o registro candidato (`Ran 4 tests`, `OK`). Não confundir com execução da suíte geral ou do SOUL federado. O CI desta mudança ainda será verificado.

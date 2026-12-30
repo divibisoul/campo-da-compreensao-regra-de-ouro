@@ -13,6 +13,12 @@ The existing CCRO/SOUL structural-fusion coordinate frame (past/present/future �
 - N01 exposes the existing SARA-owned operations through the existing Mesh/federation adapter; it does not own the model or create a second CC–RO engine.
 - N07 remains the control-plane owner. N02–N06 retain their native capability ownership.
 
+## Federation inheritance contract
+
+The structural-fusion registry references this matrix as the shared semantic authority. N01–N07 and SARA each carry an explicit `matrix_governance` binding by stable matrix ID. The binding declares inheritance of foundations, principles, laws, situated rules, cross-fruits, all 27 positions and the eight audit laws. CCRO owns the canonical interpretation; each nucleus must translate the shared contract through its own owner-approved adapter without replacing local capability ownership.
+
+The binding is reference-level only while `runtime_binding_state=PENDING_OWNER_ADAPTER`. It does not claim that all runtimes already enforce the matrix. Conflicts pause only the affected operation and return to CCRO with provenance and evidence. N07 remains control-plane owner; SARA remains continuity owner; N01 remains gateway owner; N02–N06 retain native capability ownership.
+
 ## Runtime boundary
 
 The validator proves only structural conditions: exact 27-position coverage, 3×3 coordinates per matrix, distinct six-identity pairs, three cross-fruits, eight audit laws, sequential feed edges and 27→1′ reopening. It does not execute the 27 operations or certify their fruits. Position status remains `PROPOSED_NOT_EXECUTED` until an owning runtime records evidence.

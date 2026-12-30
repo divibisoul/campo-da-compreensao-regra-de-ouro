@@ -130,5 +130,16 @@ class Unified27PositionMatrixTests(unittest.TestCase):
         self.assertIn("MATRIX_RECURSIVE_RELATIONS_INCOMPLETE", {item["code"] for item in result["findings"]})
 
 
+    def test_runtime_evidence_rejects_malformed_or_duplicate_refs(self):
+        for refs in ("not-a-list", [""], [True], [{"fake": "ref"}], ["ref", "ref"]):
+            with self.subTest(refs=refs):
+                model = load_27_position_matrix()
+                model["positions"][0]["status"] = "RUNTIME_OBSERVED"
+                model["positions"][0]["evidence_refs"] = refs
+                result = validate_27_position_matrix(model)
+                self.assertIn("POSITION_RUNTIME_EVIDENCE_REQUIRED",
+                              {item["code"] for item in result["findings"]})
+
+
 if __name__ == "__main__":
     unittest.main()

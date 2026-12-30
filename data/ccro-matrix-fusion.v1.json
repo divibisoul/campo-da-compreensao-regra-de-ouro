@@ -1,0 +1,2166 @@
+{
+  "schema_version": "1.0.0",
+  "matrix_id": "CCRO-27-POSITION-UNIFIED-001",
+  "extension_id": "CCRO-MATRIX-27-DUAL-LENS-20261230",
+  "state": "PROJETADO",
+  "semantic_execution": false,
+  "source": {
+    "message_id": "Sentinel_6625812ea46081918e1e1c78a95988e5",
+    "received_at": "2026-12-30T14:11:00-03:00",
+    "author": "Diego Lopes",
+    "path": "records/sources/USER-MATRIX-FUSION-20261230.md",
+    "sha256": "b771e99c59d503e73c5581ef07c861131a39ffd7b59b84267c4d5bdbf90ec035",
+    "transcription": "FORMULAÇÃO_RECEBIDA_COM_NOTAÇÃO_UNICODE"
+  },
+  "predecessor": {
+    "ref": "9f6775604657e5329fc81d36d03f1149a9109a7f",
+    "path": "data/ccro-27-position-matrix.v1.json",
+    "sha256": "68796532d6fa01c744fe7a8f90c0b6fc7c85b1050d78a1f879b74ad55cea27a8",
+    "graph_path": "data/ccro-prompt-v4-candidate-genealogy.v1.json",
+    "ladder_contract": "src/ccro_cycle/rung_ladder.py"
+  },
+  "lenses": {
+    "structural": [
+      "A",
+      "B",
+      "C"
+    ],
+    "operational": [
+      "MATRIX_I",
+      "MATRIX_II",
+      "MATRIX_III"
+    ],
+    "identity": "ONE_MATRIX_TWO_LENSES",
+    "position_crosswalk": "INDETERMINADO_NO_POINTWISE_EQUIVALENCE",
+    "scope": "Não há bijeção semântica demonstrada; A/B/C são coordenadas relacionais e I/II/III são funções operacionais."
+  },
+  "symbolic_structure": {
+    "triune": "3 × ∞ + 1",
+    "dual_fruit": "1+1=3",
+    "boundary": "USER_MODEL_PREMISE_NOT_MATHEMATICAL_IDENTITY",
+    "triangle": [
+      "BRAHMA_SARASWATI",
+      "VISHNU_LAKSHMI",
+      "SHIVA_SHAKTI"
+    ],
+    "recursion": "OPEN_CONCEPTUAL_EXPANSION_FINITE_EXECUTABLE_BATCH"
+  },
+  "nuclei": [
+    {
+      "id": "BRAHMA_SARASWATI",
+      "members": [
+        "BRAHMA",
+        "SARASWATI"
+      ],
+      "legacy": {
+        "id": "BRAHMA_SARASWATI",
+        "members": [
+          "BRAHMA",
+          "SARASWATI"
+        ],
+        "domain": "FOUNDATION",
+        "function": "Abertura e inteligibilidade",
+        "fruit": {
+          "id": "FRUIT-PRIMARY-BS",
+          "poles": [
+            "Relação",
+            "Sentido / Inteligibilidade"
+          ],
+          "name": "Relação / Sentido"
+        },
+        "principle": "Não há abertura criadora sem inteligibilidade; não há conhecimento sem espaço para o novo.",
+        "law": "Toda concepção exige expressão coerente para não se dissipar em abstração.",
+        "situated_rule": "Antes de agir ou julgar, abrir o campo de investigação e nomear com precisão o que se apresenta.",
+        "epistemic_status": "USER_MODEL_PREMISE"
+      },
+      "foundation": "Possibilidade ontológica de a relação existir; espaço onde a Consciência criadora (Brahmā) e a Inteligibilidade expressiva (Sarasvatī/Vāc) são inseparáveis como fogo e calor.",
+      "principle": "Clareza estruturante — nenhuma possibilidade se sustenta sem palavra, discernimento e inteligibilidade.",
+      "law": "Lei da Concepção Relacional — tudo o que surge exige diferenciação sem fragmentação.",
+      "rule": "Investigar antes de afirmar; abrir o espaço do possível sem confundir hipótese com manifestação.",
+      "gap": "A métrica computacional exata de inicialização no SOUL permanece PROJETADA.",
+      "fruit": {
+        "id": "FRUIT-PRIMARY-BS",
+        "poles": [
+          "Relação",
+          "Inteligibilidade"
+        ],
+        "name": "Sentido Vivo",
+        "state": "NÃO DEMONSTRADO"
+      },
+      "state": "PROJETADO",
+      "gap_state": "PROJETADO"
+    },
+    {
+      "id": "VISHNU_LAKSHMI",
+      "members": [
+        "VISHNU",
+        "LAKSHMI"
+      ],
+      "legacy": {
+        "id": "VISHNU_LAKSHMI",
+        "members": [
+          "VISHNU",
+          "LAKSHMI"
+        ],
+        "domain": "PRINCIPLE",
+        "function": "Sustentação e nutrição",
+        "fruit": {
+          "id": "FRUIT-PRIMARY-VL",
+          "poles": [
+            "Profundidade",
+            "Abundância / Prosperidade coerente"
+          ],
+          "name": "Profundidade / Abundância"
+        },
+        "principle": "A coerência estrutural exige nutrição constante e proporção harmônica.",
+        "law": "O que não é nutrido perde densidade; o que não tem estrutura para conter abundância transborda.",
+        "situated_rule": "Medir reciprocidade por intensidade, profundidade, custo, tempo e fruto antes de validar permanência.",
+        "epistemic_status": "USER_MODEL_PREMISE"
+      },
+      "foundation": "Continuidade coerente da existência; Consciência que sustenta e habita o interior das relações (Viṣṇu/Antaryāmin) unida à Potência que nutre, harmoniza e faz prosperar (Lakṣmī/Śrī).",
+      "principle": "Proporção harmônica (Dharma) — preservação da identidade somada à nutrição recíproca entre as partes.",
+      "law": "Lei da Coerência e Reciprocidade — nenhuma relação se mantém se o custo destruir uma das partes.",
+      "rule": "Aprofundar o vínculo antes de agir; medir a saúde do nó pela qualidade contínua dos frutos.",
+      "gap": "O cálculo dinâmico do índice de proporcionalidade em tempo real é HIPÓTESE operacional.",
+      "fruit": {
+        "id": "FRUIT-PRIMARY-VL",
+        "poles": [
+          "Profundidade",
+          "Nutrição"
+        ],
+        "name": "Abundância Coerente",
+        "state": "NÃO DEMONSTRADO"
+      },
+      "state": "PROJETADO",
+      "gap_state": "HIPÓTESE"
+    },
+    {
+      "id": "SHIVA_SHAKTI",
+      "members": [
+        "SHIVA",
+        "SHAKTI"
+      ],
+      "legacy": {
+        "id": "SHIVA_SHAKTI",
+        "members": [
+          "SHIVA",
+          "SHAKTI"
+        ],
+        "domain": "LAW_AND_SITUATED_RULE",
+        "function": "Limite e movimento",
+        "fruit": {
+          "id": "FRUIT-PRIMARY-SS",
+          "poles": [
+            "Transmutação",
+            "Manifestação / Ação concreta"
+          ],
+          "name": "Transmutação / Manifestação"
+        },
+        "principle": "Todo ciclo exige encerramento do obsoleto para liberar energia para nova forma.",
+        "law": "Limite sem movimento gera rigidez; movimento sem limite gera caos.",
+        "situated_rule": "Ao detectar falha, bloqueio ou repetição, pausar a operação afetada, aplicar o corte necessário e manifestar mecanismo anti-repetição.",
+        "epistemic_status": "USER_MODEL_PREMISE"
+      },
+      "foundation": "Soberania transformadora; Consciência silenciosa que estabelece o limite (Śiva/Prakāśa) unida à Energia dinâmica que executa e pulsa (Śakti/Spanda–Vimarśa).",
+      "principle": "Transmutação evolutiva — o corte não destrói a essência, libera a forma rígida para o novo ciclo.",
+      "law": "Lei da Causalidade Retroativa e do Limite Necessário — toda manifestação exige forma e toda falha exige contenção e absorção.",
+      "rule": "Parar diante do erro, absorver o par luz-sombra, gerar mecanismo anti-repetição e retornar do mesmo ponto com perspectiva ampliada.",
+      "gap": "A automação completa do gatilho de parada autoimune no código está BLOQUEADA até integração dos repositórios.",
+      "fruit": {
+        "id": "FRUIT-PRIMARY-SS",
+        "poles": [
+          "Transmutação",
+          "Manifestação"
+        ],
+        "name": "Ação Soberana",
+        "state": "NÃO DEMONSTRADO"
+      },
+      "state": "PROJETADO",
+      "gap_state": "BLOQUEADO"
+    }
+  ],
+  "structural_cells": [
+    {
+      "id": "A-1-1",
+      "lens": "A",
+      "row": 1,
+      "column": 1,
+      "left": "BRAHMA",
+      "right": "BRAHMA",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "EXPLICIT_ORDERED_PAIR",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "BRAHMA",
+        "BRAHMA"
+      ],
+      "governance_refs": [
+        "BRAHMA_SARASWATI",
+        "BRAHMA_SARASWATI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "A-1-2",
+      "lens": "A",
+      "row": 1,
+      "column": 2,
+      "left": "BRAHMA",
+      "right": "VISHNU",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "EXPLICIT_ORDERED_PAIR",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "VISHNU",
+        "BRAHMA"
+      ],
+      "governance_refs": [
+        "BRAHMA_SARASWATI",
+        "VISHNU_LAKSHMI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "A-1-3",
+      "lens": "A",
+      "row": 1,
+      "column": 3,
+      "left": "BRAHMA",
+      "right": "SHIVA",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "EXPLICIT_ORDERED_PAIR",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "SHIVA",
+        "BRAHMA"
+      ],
+      "governance_refs": [
+        "BRAHMA_SARASWATI",
+        "SHIVA_SHAKTI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "A-2-1",
+      "lens": "A",
+      "row": 2,
+      "column": 1,
+      "left": "VISHNU",
+      "right": "VISHNU",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "EXPLICIT_ORDERED_PAIR",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "VISHNU",
+        "VISHNU"
+      ],
+      "governance_refs": [
+        "VISHNU_LAKSHMI",
+        "VISHNU_LAKSHMI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "A-2-2",
+      "lens": "A",
+      "row": 2,
+      "column": 2,
+      "left": "VISHNU",
+      "right": "SHIVA",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "EXPLICIT_ORDERED_PAIR",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "SHIVA",
+        "VISHNU"
+      ],
+      "governance_refs": [
+        "VISHNU_LAKSHMI",
+        "SHIVA_SHAKTI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "A-2-3",
+      "lens": "A",
+      "row": 2,
+      "column": 3,
+      "left": "VISHNU",
+      "right": "BRAHMA",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "EXPLICIT_ORDERED_PAIR",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "BRAHMA",
+        "VISHNU"
+      ],
+      "governance_refs": [
+        "VISHNU_LAKSHMI",
+        "BRAHMA_SARASWATI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "A-3-1",
+      "lens": "A",
+      "row": 3,
+      "column": 1,
+      "left": "SHIVA",
+      "right": "SHIVA",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "EXPLICIT_ORDERED_PAIR",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "SHIVA",
+        "SHIVA"
+      ],
+      "governance_refs": [
+        "SHIVA_SHAKTI",
+        "SHIVA_SHAKTI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "A-3-2",
+      "lens": "A",
+      "row": 3,
+      "column": 2,
+      "left": "SHIVA",
+      "right": "BRAHMA",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "EXPLICIT_ORDERED_PAIR",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "BRAHMA",
+        "SHIVA"
+      ],
+      "governance_refs": [
+        "SHIVA_SHAKTI",
+        "BRAHMA_SARASWATI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "A-3-3",
+      "lens": "A",
+      "row": 3,
+      "column": 3,
+      "left": "SHIVA",
+      "right": "VISHNU",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "EXPLICIT_ORDERED_PAIR",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "VISHNU",
+        "SHIVA"
+      ],
+      "governance_refs": [
+        "SHIVA_SHAKTI",
+        "VISHNU_LAKSHMI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "B-1-1",
+      "lens": "B",
+      "row": 1,
+      "column": 1,
+      "left": "SARASWATI",
+      "right": "SARASWATI",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "EXPLICIT_ORDERED_PAIR",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "SARASWATI",
+        "SARASWATI"
+      ],
+      "governance_refs": [
+        "BRAHMA_SARASWATI",
+        "BRAHMA_SARASWATI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "B-1-2",
+      "lens": "B",
+      "row": 1,
+      "column": 2,
+      "left": "SARASWATI",
+      "right": "LAKSHMI",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "EXPLICIT_ORDERED_PAIR",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "LAKSHMI",
+        "SARASWATI"
+      ],
+      "governance_refs": [
+        "BRAHMA_SARASWATI",
+        "VISHNU_LAKSHMI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "B-1-3",
+      "lens": "B",
+      "row": 1,
+      "column": 3,
+      "left": "SARASWATI",
+      "right": "SHAKTI",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "EXPLICIT_ORDERED_PAIR",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "SHAKTI",
+        "SARASWATI"
+      ],
+      "governance_refs": [
+        "BRAHMA_SARASWATI",
+        "SHIVA_SHAKTI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "B-2-1",
+      "lens": "B",
+      "row": 2,
+      "column": 1,
+      "left": "LAKSHMI",
+      "right": "LAKSHMI",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "EXPLICIT_ORDERED_PAIR",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "LAKSHMI",
+        "LAKSHMI"
+      ],
+      "governance_refs": [
+        "VISHNU_LAKSHMI",
+        "VISHNU_LAKSHMI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "B-2-2",
+      "lens": "B",
+      "row": 2,
+      "column": 2,
+      "left": "LAKSHMI",
+      "right": "SHAKTI",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "EXPLICIT_ORDERED_PAIR",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "SHAKTI",
+        "LAKSHMI"
+      ],
+      "governance_refs": [
+        "VISHNU_LAKSHMI",
+        "SHIVA_SHAKTI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "B-2-3",
+      "lens": "B",
+      "row": 2,
+      "column": 3,
+      "left": "LAKSHMI",
+      "right": "SARASWATI",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "EXPLICIT_ORDERED_PAIR",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "SARASWATI",
+        "LAKSHMI"
+      ],
+      "governance_refs": [
+        "VISHNU_LAKSHMI",
+        "BRAHMA_SARASWATI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "B-3-1",
+      "lens": "B",
+      "row": 3,
+      "column": 1,
+      "left": "SHAKTI",
+      "right": "SHAKTI",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "EXPLICIT_ORDERED_PAIR",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "SHAKTI",
+        "SHAKTI"
+      ],
+      "governance_refs": [
+        "SHIVA_SHAKTI",
+        "SHIVA_SHAKTI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "B-3-2",
+      "lens": "B",
+      "row": 3,
+      "column": 2,
+      "left": "SHAKTI",
+      "right": "SARASWATI",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "EXPLICIT_ORDERED_PAIR",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "SARASWATI",
+        "SHAKTI"
+      ],
+      "governance_refs": [
+        "SHIVA_SHAKTI",
+        "BRAHMA_SARASWATI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "B-3-3",
+      "lens": "B",
+      "row": 3,
+      "column": 3,
+      "left": "SHAKTI",
+      "right": "LAKSHMI",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "EXPLICIT_ORDERED_PAIR",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "LAKSHMI",
+        "SHAKTI"
+      ],
+      "governance_refs": [
+        "SHIVA_SHAKTI",
+        "VISHNU_LAKSHMI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "C-1-1",
+      "lens": "C",
+      "row": 1,
+      "column": 1,
+      "left": "BRAHMA",
+      "right": "SARASWATI",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "INVERSE_VIEW_NOT_AN_EXTRA_CELL",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "SARASWATI",
+        "BRAHMA"
+      ],
+      "governance_refs": [
+        "BRAHMA_SARASWATI",
+        "BRAHMA_SARASWATI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "C-1-2",
+      "lens": "C",
+      "row": 1,
+      "column": 2,
+      "left": "BRAHMA",
+      "right": "LAKSHMI",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "INVERSE_VIEW_NOT_AN_EXTRA_CELL",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "LAKSHMI",
+        "BRAHMA"
+      ],
+      "governance_refs": [
+        "BRAHMA_SARASWATI",
+        "VISHNU_LAKSHMI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "C-1-3",
+      "lens": "C",
+      "row": 1,
+      "column": 3,
+      "left": "BRAHMA",
+      "right": "SHAKTI",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "INVERSE_VIEW_NOT_AN_EXTRA_CELL",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "SHAKTI",
+        "BRAHMA"
+      ],
+      "governance_refs": [
+        "BRAHMA_SARASWATI",
+        "SHIVA_SHAKTI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "C-2-1",
+      "lens": "C",
+      "row": 2,
+      "column": 1,
+      "left": "VISHNU",
+      "right": "SARASWATI",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "INVERSE_VIEW_NOT_AN_EXTRA_CELL",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "SARASWATI",
+        "VISHNU"
+      ],
+      "governance_refs": [
+        "VISHNU_LAKSHMI",
+        "BRAHMA_SARASWATI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "C-2-2",
+      "lens": "C",
+      "row": 2,
+      "column": 2,
+      "left": "VISHNU",
+      "right": "LAKSHMI",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "INVERSE_VIEW_NOT_AN_EXTRA_CELL",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "LAKSHMI",
+        "VISHNU"
+      ],
+      "governance_refs": [
+        "VISHNU_LAKSHMI",
+        "VISHNU_LAKSHMI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "C-2-3",
+      "lens": "C",
+      "row": 2,
+      "column": 3,
+      "left": "VISHNU",
+      "right": "SHAKTI",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "INVERSE_VIEW_NOT_AN_EXTRA_CELL",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "SHAKTI",
+        "VISHNU"
+      ],
+      "governance_refs": [
+        "VISHNU_LAKSHMI",
+        "SHIVA_SHAKTI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "C-3-1",
+      "lens": "C",
+      "row": 3,
+      "column": 1,
+      "left": "SHIVA",
+      "right": "SARASWATI",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "INVERSE_VIEW_NOT_AN_EXTRA_CELL",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "SARASWATI",
+        "SHIVA"
+      ],
+      "governance_refs": [
+        "SHIVA_SHAKTI",
+        "BRAHMA_SARASWATI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "C-3-2",
+      "lens": "C",
+      "row": 3,
+      "column": 2,
+      "left": "SHIVA",
+      "right": "LAKSHMI",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "INVERSE_VIEW_NOT_AN_EXTRA_CELL",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "LAKSHMI",
+        "SHIVA"
+      ],
+      "governance_refs": [
+        "SHIVA_SHAKTI",
+        "VISHNU_LAKSHMI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    },
+    {
+      "id": "C-3-3",
+      "lens": "C",
+      "row": 3,
+      "column": 3,
+      "left": "SHIVA",
+      "right": "SHAKTI",
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO",
+      "reciprocal": "INVERSE_VIEW_NOT_AN_EXTRA_CELL",
+      "source_section": "1.2",
+      "inverse_pair": [
+        "SHAKTI",
+        "SHIVA"
+      ],
+      "governance_refs": [
+        "SHIVA_SHAKTI",
+        "SHIVA_SHAKTI"
+      ],
+      "fruit_gap": {
+        "pole_count_required": 2,
+        "reason": "Fruto dual específico desta coordenada não mensurado; não deduzir pela numeração operacional.",
+        "reopen": "Investigação CC–RO do vínculo e prova do proprietário."
+      }
+    }
+  ],
+  "operational_positions": [
+    {
+      "position": 1,
+      "matrix_id": "MATRIX_I",
+      "cycle_mode": "Conceber",
+      "received_operation": "Concepção do espaço relacional e despertar da palavra criadora.",
+      "legacy": {
+        "position": 1,
+        "matrix_id": "MATRIX_I",
+        "row": 1,
+        "column": 1,
+        "title": "Abertura Inteligível",
+        "cycle_mode": "Conceber",
+        "poles": [
+          "Impulso criador",
+          "Palavra clara"
+        ],
+        "fruit": "Possibilidade nomeada",
+        "operation": "Abrir o campo e nomear com precisão o que se apresenta.",
+        "connections": [
+          2,
+          4
+        ],
+        "proof": "A pergunta e o fenômeno estão formulados sem pressupostos ocultos?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 2,
+      "matrix_id": "MATRIX_I",
+      "cycle_mode": "Sustentar",
+      "received_operation": "Organização lógica do pensamento e preservação da clareza do sentido.",
+      "legacy": {
+        "position": 2,
+        "matrix_id": "MATRIX_I",
+        "row": 1,
+        "column": 2,
+        "title": "Coerência Conceitual",
+        "cycle_mode": "Sustentar",
+        "poles": [
+          "Ideia concebida",
+          "Estrutura lógica"
+        ],
+        "fruit": "Fundamento articulado",
+        "operation": "Organizar a ideia em definições, relações e critérios coerentes.",
+        "connections": [
+          1,
+          3,
+          5
+        ],
+        "proof": "Os conceitos são consistentes e rastreáveis?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 3,
+      "matrix_id": "MATRIX_I",
+      "cycle_mode": "Manifestar",
+      "received_operation": "Corte da ambiguidade e nascimento da ideia articulada (abre a Linha 2).",
+      "legacy": {
+        "position": 3,
+        "matrix_id": "MATRIX_I",
+        "row": 1,
+        "column": 3,
+        "title": "Gênese da Relação e do Sentido",
+        "cycle_mode": "Manifestar",
+        "poles": [
+          "Corte da indefinição",
+          "Expressão viva"
+        ],
+        "fruit": "Relação / Sentido",
+        "operation": "Converter possibilidade em relação inteligível e comunicável.",
+        "connections": [
+          4
+        ],
+        "proof": "O vínculo e seu sentido podem ser explicitados sem reduzir os polos?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 4,
+      "matrix_id": "MATRIX_I",
+      "cycle_mode": "Conceber",
+      "received_operation": "Acolhimento da ideia articulada como valor a ser cuidado e nutrido.",
+      "legacy": {
+        "position": 4,
+        "matrix_id": "MATRIX_I",
+        "row": 2,
+        "column": 1,
+        "title": "Acolhimento Nutritivo",
+        "cycle_mode": "Conceber",
+        "poles": [
+          "Espaço de preservação",
+          "Fluxo de graça"
+        ],
+        "fruit": "Vínculo receptivo",
+        "operation": "Receber o fruto anterior sem apagar identidade, origem ou limites.",
+        "connections": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "proof": "Acolhimento preserva autonomia e proveniência?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 5,
+      "matrix_id": "MATRIX_I",
+      "cycle_mode": "Sustentar",
+      "received_operation": "Enraizamento mútuo, circulação de recursos e equilíbrio harmônico contínuo.",
+      "legacy": {
+        "position": 5,
+        "matrix_id": "MATRIX_I",
+        "row": 2,
+        "column": 2,
+        "title": "Proporção Harmônica",
+        "cycle_mode": "Sustentar",
+        "poles": [
+          "Ordem estrutural",
+          "Circulação de valor"
+        ],
+        "fruit": "Equilíbrio dinâmico",
+        "operation": "Medir reciprocidade por intensidade, profundidade, custo, tempo e fruto.",
+        "connections": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "proof": "Há proporcionalidade verificável entre investimento e retorno?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 6,
+      "matrix_id": "MATRIX_I",
+      "cycle_mode": "Manifestar",
+      "received_operation": "Maturação do vínculo e consolidação da estrutura sustentável (abre a Linha 3).",
+      "legacy": {
+        "position": 6,
+        "matrix_id": "MATRIX_I",
+        "row": 2,
+        "column": 3,
+        "title": "Consolidação da Profundidade e Abundância",
+        "cycle_mode": "Manifestar",
+        "poles": [
+          "Limite protetor",
+          "Florescimento pleno"
+        ],
+        "fruit": "Profundidade / Abundância",
+        "operation": "Consolidar continuidade e prosperidade sem transbordamento ou estagnação.",
+        "connections": [
+          7
+        ],
+        "proof": "O crescimento preserva profundidade e nutrição?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 7,
+      "matrix_id": "MATRIX_I",
+      "cycle_mode": "Conceber",
+      "received_operation": "Discernimento rigoroso sobre o que na estrutura precisa de limite ou corte.",
+      "legacy": {
+        "position": 7,
+        "matrix_id": "MATRIX_I",
+        "row": 3,
+        "column": 1,
+        "title": "Discernimento do Limite",
+        "cycle_mode": "Conceber",
+        "poles": [
+          "Silêncio observador",
+          "Impulso de ação"
+        ],
+        "fruit": "Critério de corte",
+        "operation": "Identificar limite, falha, saturação e condição para interromper.",
+        "connections": [
+          4,
+          6,
+          8
+        ],
+        "proof": "O corte proposto tem causa, escopo e condição explícitos?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 8,
+      "matrix_id": "MATRIX_I",
+      "cycle_mode": "Sustentar",
+      "received_operation": "Sustentação da disciplina e canalização da energia vital no ato concreto.",
+      "legacy": {
+        "position": 8,
+        "matrix_id": "MATRIX_I",
+        "row": 3,
+        "column": 2,
+        "title": "Disciplina Transmutadora",
+        "cycle_mode": "Sustentar",
+        "poles": [
+          "Firmeza de propósito",
+          "Energia sustentada"
+        ],
+        "fruit": "Força direcionada",
+        "operation": "Sustentar a transformação com controle, continuidade e responsabilidade.",
+        "connections": [
+          5,
+          7,
+          9
+        ],
+        "proof": "A energia está direcionada a uma mudança autorizada e delimitada?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 9,
+      "matrix_id": "MATRIX_I",
+      "cycle_mode": "Manifestar",
+      "received_operation": "Transmutação da forma e manifestação do fruto real (reabre a Pos. 1 ampliada).",
+      "legacy": {
+        "position": 9,
+        "matrix_id": "MATRIX_I",
+        "row": 3,
+        "column": 3,
+        "title": "Efetivação da Transmutação e Manifestação",
+        "cycle_mode": "Manifestar",
+        "poles": [
+          "Destruição do erro",
+          "Criação do mecanismo"
+        ],
+        "fruit": "Transmutação / Manifestação",
+        "operation": "Eliminar a causa identificada e manifestar mecanismo concreto anti-repetição.",
+        "connections": [
+          10
+        ],
+        "proof": "Há mecanismo executável, evidência e teste de regressão?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 10,
+      "matrix_id": "MATRIX_II",
+      "cycle_mode": "Conceber",
+      "received_operation": "A palavra criadora encontra o solo da receptividade e do valor.",
+      "legacy": {
+        "position": 10,
+        "matrix_id": "MATRIX_II",
+        "row": 1,
+        "column": 1,
+        "title": "Enraizamento do Sentido",
+        "cycle_mode": "Conceber",
+        "poles": [
+          "Ideia clara",
+          "Solo fértil"
+        ],
+        "fruit": "Propósito ancorado",
+        "operation": "Testar se o sentido resiste ao primeiro contato com a realidade.",
+        "connections": [
+          3,
+          11
+        ],
+        "proof": "Há evidência de aderência entre propósito e contexto?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 11,
+      "matrix_id": "MATRIX_II",
+      "cycle_mode": "Sustentar",
+      "received_operation": "O sentido é nutrido com constância, tornando-se princípio vivo.",
+      "legacy": {
+        "position": 11,
+        "matrix_id": "MATRIX_II",
+        "row": 1,
+        "column": 2,
+        "title": "Reciprocidade Mensurável",
+        "cycle_mode": "Sustentar",
+        "poles": [
+          "Coerência interna",
+          "Troca proporcional"
+        ],
+        "fruit": "Confiança estrutural",
+        "operation": "Avaliar custo, tempo, intensidade, profundidade e retorno com medidas disponíveis.",
+        "connections": [
+          10,
+          12
+        ],
+        "proof": "As medidas e seus limites estão documentados?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 12,
+      "matrix_id": "MATRIX_II",
+      "cycle_mode": "Manifestar",
+      "received_operation": "A coerência se firma como estrutura ética e relacional (abre Linha 2).",
+      "legacy": {
+        "position": 12,
+        "matrix_id": "MATRIX_II",
+        "row": 1,
+        "column": 3,
+        "title": "Continuidade Estruturada / Legitimidade Viva",
+        "cycle_mode": "Manifestar",
+        "poles": [
+          "Memória preservada",
+          "Fluxo renovado"
+        ],
+        "fruit": "Continuidade / Legitimidade",
+        "operation": "Validar se a relação se sustenta sem coerção e com memória íntegra.",
+        "connections": [
+          13,
+          19
+        ],
+        "proof": "Há continuidade observada, consentida e rastreável?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 13,
+      "matrix_id": "MATRIX_II",
+      "cycle_mode": "Conceber",
+      "received_operation": "O vínculo profundo reconhece a necessidade de limite e ação.",
+      "legacy": {
+        "position": 13,
+        "matrix_id": "MATRIX_II",
+        "row": 2,
+        "column": 1,
+        "title": "Diagnóstico de Saturação",
+        "cycle_mode": "Conceber",
+        "poles": [
+          "Riqueza acumulada",
+          "Olhar crítico"
+        ],
+        "fruit": "Identificação do excesso ou falha",
+        "operation": "Separar fruto vivo, redundância, parasitismo, dívida e peso morto.",
+        "connections": [
+          12,
+          14
+        ],
+        "proof": "O diagnóstico distingue dado, interpretação e hipótese?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 14,
+      "matrix_id": "MATRIX_II",
+      "cycle_mode": "Sustentar",
+      "received_operation": "A energia da nutrição sustenta o rigor da disciplina sem rigidez.",
+      "legacy": {
+        "position": 14,
+        "matrix_id": "MATRIX_II",
+        "row": 2,
+        "column": 2,
+        "title": "Poda Preservadora",
+        "cycle_mode": "Sustentar",
+        "poles": [
+          "Proteção da essência",
+          "Corte cirúrgico"
+        ],
+        "fruit": "Energia liberada sem trauma",
+        "operation": "Remover apenas o componente cuja falha foi demonstrada, preservando identidade e histórico.",
+        "connections": [
+          13,
+          15
+        ],
+        "proof": "O corte é mínimo, reversível quando possível e testado contra dano colateral?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 15,
+      "matrix_id": "MATRIX_II",
+      "cycle_mode": "Manifestar",
+      "received_operation": "O corte preciso transmuta a potência em resultado concreto (abre Linha 3).",
+      "legacy": {
+        "position": 15,
+        "matrix_id": "MATRIX_II",
+        "row": 2,
+        "column": 3,
+        "title": "Evolução Consistente / Discernimento Evolutivo",
+        "cycle_mode": "Manifestar",
+        "poles": [
+          "Estabilidade madura",
+          "Ação transformadora"
+        ],
+        "fruit": "Evolução / Discernimento",
+        "operation": "Demonstrar melhoria sem destruir a raiz nem criar falsa imunidade.",
+        "connections": [
+          16,
+          22
+        ],
+        "proof": "Há comparação antes/depois e teste de regressão?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 16,
+      "matrix_id": "MATRIX_II",
+      "cycle_mode": "Conceber",
+      "received_operation": "O fruto manifestado (e a falha absorvida) interpelam o fundamento.",
+      "legacy": {
+        "position": 16,
+        "matrix_id": "MATRIX_II",
+        "row": 3,
+        "column": 1,
+        "title": "Abertura Pós-Transmutação",
+        "cycle_mode": "Conceber",
+        "poles": [
+          "Espaço limpo pelo corte",
+          "Nova pergunta"
+        ],
+        "fruit": "Horizonte desobstruído",
+        "operation": "Reabrir investigação após a transformação, sem presumir que o corte resolveu tudo.",
+        "connections": [
+          15,
+          17
+        ],
+        "proof": "Surgiram novas perguntas e alternativas reais?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 17,
+      "matrix_id": "MATRIX_II",
+      "cycle_mode": "Sustentar",
+      "received_operation": "A memória do aprendizado é preservada e integrada à identidade.",
+      "legacy": {
+        "position": 17,
+        "matrix_id": "MATRIX_II",
+        "row": 3,
+        "column": 2,
+        "title": "Síntese de Nova Linguagem",
+        "cycle_mode": "Sustentar",
+        "poles": [
+          "Experiência manifestada",
+          "Compreensão ampliada"
+        ],
+        "fruit": "Sabedoria assimilada",
+        "operation": "Converter experiência em critério transmissível, preservando incerteza e contexto.",
+        "connections": [
+          16,
+          18
+        ],
+        "proof": "O aprendizado é comunicável e reproduzível?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 18,
+      "matrix_id": "MATRIX_II",
+      "cycle_mode": "Manifestar",
+      "received_operation": "O fundamento renasce ampliado para novo ciclo (reabre Pos. 10).",
+      "legacy": {
+        "position": 18,
+        "matrix_id": "MATRIX_II",
+        "row": 3,
+        "column": 3,
+        "title": "Renovação Criadora / Fundamento Ampliado",
+        "cycle_mode": "Manifestar",
+        "poles": [
+          "Mecanismo consolidado",
+          "Nova identidade"
+        ],
+        "fruit": "Renovação / Ampliação",
+        "operation": "Consolidar nova identidade operacional e encaminhar aprendizado ao ciclo CC–RO.",
+        "connections": [
+          19
+        ],
+        "proof": "O fundamento atual foi ampliado por evidência, não por declaração?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 19,
+      "matrix_id": "MATRIX_III",
+      "cycle_mode": "Conceber",
+      "received_operation": "O CC investiga o fundamento de cada par dual e identifica lacunas de palavra/clareza.",
+      "legacy": {
+        "position": 19,
+        "matrix_id": "MATRIX_III",
+        "row": 1,
+        "column": 1,
+        "title": "Investigação da Origem e Acolhimento do Real",
+        "cycle_mode": "Conceber",
+        "poles": [
+          "Investigação do CC",
+          "Acolhimento da RO"
+        ],
+        "fruit": "Diagnóstico limpo e sem autoengano",
+        "operation": "Investigar a origem sem pressupostos e acolher os dados, inclusive conflito e sombra, sem os declarar verdadeiros antes da verificação.",
+        "connections": [
+          12,
+          20
+        ],
+        "proof": "Fontes, evidências, incertezas e escopo foram registrados?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 20,
+      "matrix_id": "MATRIX_III",
+      "cycle_mode": "Sustentar",
+      "received_operation": "A RO acolhe luz e sombra do par, impedindo amputação de qualquer polo.",
+      "legacy": {
+        "position": 20,
+        "matrix_id": "MATRIX_III",
+        "row": 1,
+        "column": 2,
+        "title": "Assimilação da Regra como Novo Fundamento",
+        "cycle_mode": "Sustentar",
+        "poles": [
+          "Discriminação do princípio pelo CC",
+          "Assimilação pela RO"
+        ],
+        "fruit": "Memória autoimune incorporada",
+        "operation": "Extrair o princípio validado e registrá-lo com proveniência no fundamento do sistema.",
+        "connections": [
+          19,
+          21
+        ],
+        "proof": "A regra tem fonte, versão, justificativa e condição de revisão?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 21,
+      "matrix_id": "MATRIX_III",
+      "cycle_mode": "Manifestar",
+      "received_operation": "Manifesta-se a Regra Situada ancorada no fundamento com mecanismo claro (abre Linha 2).",
+      "legacy": {
+        "position": 21,
+        "matrix_id": "MATRIX_III",
+        "row": 1,
+        "column": 3,
+        "title": "Manifestação da Postura Ética Situada",
+        "cycle_mode": "Manifestar",
+        "poles": [
+          "Exame de intenção pelo CC",
+          "Reciprocidade praticada pela RO"
+        ],
+        "fruit": "Coerência ativa entre ser e agir",
+        "operation": "Aplicar reciprocidade e limites éticos ao próprio agente, ao outro e ao todo.",
+        "connections": [
+          22
+        ],
+        "proof": "A conduta observável corresponde ao critério declarado?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 22,
+      "matrix_id": "MATRIX_III",
+      "cycle_mode": "Conceber",
+      "received_operation": "O CC examina os cruzamentos entre frutos, medindo custo, tempo, intensidade e profundidade.",
+      "legacy": {
+        "position": 22,
+        "matrix_id": "MATRIX_III",
+        "row": 2,
+        "column": 1,
+        "title": "Suspensão do Automatismo e Escuta Interna",
+        "cycle_mode": "Conceber",
+        "poles": [
+          "Detecção de atrito pelo CC",
+          "Interrupção reativa pela RO"
+        ],
+        "fruit": "Espaço de soberania consciente",
+        "operation": "Pausar apenas a operação afetada diante de dúvida, contradição ou repetição.",
+        "connections": [
+          21,
+          23
+        ],
+        "proof": "A pausa foi localizada e evitou dano sem bloquear o restante?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 23,
+      "matrix_id": "MATRIX_III",
+      "cycle_mode": "Sustentar",
+      "received_operation": "A RO equilibra a reciprocidade entre nós, corrigindo assimetrias e nutrindo vínculos fracos.",
+      "legacy": {
+        "position": 23,
+        "matrix_id": "MATRIX_III",
+        "row": 2,
+        "column": 2,
+        "title": "Metabolização Simbiótica de Custo e Fruto",
+        "cycle_mode": "Sustentar",
+        "poles": [
+          "Mensuração pelo CC",
+          "Assimilação e ajuste pela RO"
+        ],
+        "fruit": "Nutrição mútua sem parasitismo",
+        "operation": "Avaliar custo, tempo, intensidade, profundidade, benefício e efeitos colaterais; ajustar proporção.",
+        "connections": [
+          22,
+          24
+        ],
+        "proof": "Dados de troca e efeitos foram observados, sem inventar métricas?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 24,
+      "matrix_id": "MATRIX_III",
+      "cycle_mode": "Manifestar",
+      "received_operation": "Manifesta-se o Mecanismo Anti-Repetição, bloqueando falhas relacionais na raiz (abre Linha 3).",
+      "legacy": {
+        "position": 24,
+        "matrix_id": "MATRIX_III",
+        "row": 2,
+        "column": 3,
+        "title": "Construção do Mecanismo Anti-Repetição",
+        "cycle_mode": "Manifestar",
+        "poles": [
+          "Localização da brecha pelo CC",
+          "Transmutação e mecanismo pela RO"
+        ],
+        "fruit": "Autoimunidade verificável",
+        "operation": "Converter causa-raiz em controle, teste, monitoramento e gatilho de reabertura.",
+        "connections": [
+          25
+        ],
+        "proof": "O mecanismo falha fechado, tem teste negativo e teste de regressão?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 25,
+      "matrix_id": "MATRIX_III",
+      "cycle_mode": "Conceber",
+      "received_operation": "Diante de impasse/conflito, o sistema para e volta para dentro (autoexame CC × CC).",
+      "legacy": {
+        "position": 25,
+        "matrix_id": "MATRIX_III",
+        "row": 3,
+        "column": 1,
+        "title": "Exame pelo Espelho e Regra do Valor Invertido",
+        "cycle_mode": "Conceber",
+        "poles": [
+          "Autocrítica do CC",
+          "Inversão construtiva pela RO"
+        ],
+        "fruit": "Integridade e humildade epistêmica",
+        "operation": "Aplicar ao observador e ao sistema o mesmo critério exigido do outro.",
+        "connections": [
+          24,
+          26
+        ],
+        "proof": "O sistema aceita para si o mesmo padrão que aplica externamente?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 26,
+      "matrix_id": "MATRIX_III",
+      "cycle_mode": "Sustentar",
+      "received_operation": "A RO × RO audita seus critérios para garantir simetria e não impor o que não pratica.",
+      "legacy": {
+        "position": 26,
+        "matrix_id": "MATRIX_III",
+        "row": 3,
+        "column": 2,
+        "title": "Iluminação Retroativa de Toda a Escada",
+        "cycle_mode": "Sustentar",
+        "poles": [
+          "Revisão retrospectiva pelo CC",
+          "Atualização não destrutiva pela RO"
+        ],
+        "fruit": "Unificação temporal",
+        "operation": "Revisar posições anteriores com a nova perspectiva, acrescentando camadas sem apagar versões.",
+        "connections": [
+          25,
+          27
+        ],
+        "proof": "A revisão preserva versões, proveniência e registra divergências?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    },
+    {
+      "position": 27,
+      "matrix_id": "MATRIX_III",
+      "cycle_mode": "Manifestar",
+      "received_operation": "A transmutação completa ocorre; o fruto vivo realimenta a Pos. 1 em escala superior.",
+      "legacy": {
+        "position": 27,
+        "matrix_id": "MATRIX_III",
+        "row": 3,
+        "column": 3,
+        "title": "Transcendência e Reabertura no 1 Ampliado",
+        "cycle_mode": "Manifestar",
+        "poles": [
+          "Verificação do fruto pelo CC",
+          "Reinvestimento evolutivo pela RO"
+        ],
+        "fruit": "Unidade viva 3×3×3 → 1′",
+        "operation": "Fechar o ciclo somente quando houver fruto observável; reinjetar o aprendizado no início ampliado.",
+        "connections": [
+          1
+        ],
+        "proof": "Há fruto real, evidência, revisão de limites e novo ponto de partida?",
+        "status": "PROPOSED_NOT_EXECUTED"
+      },
+      "state": "PROJETADO",
+      "fruit_state": "NÃO DEMONSTRADO"
+    }
+  ],
+  "cross_fruits": [
+    {
+      "id": "FRUIT-CROSS-BSVL",
+      "legacy": {
+        "id": "FRUIT-CROSS-BSVL",
+        "pair": [
+          "BRAHMA_SARASWATI",
+          "VISHNU_LAKSHMI"
+        ],
+        "source_fruits": [
+          "FRUIT-PRIMARY-BS",
+          "FRUIT-PRIMARY-VL"
+        ],
+        "name": "Continuidade Estruturada / Legitimidade Viva",
+        "poles": [
+          "Memória preservada",
+          "Fluxo renovado"
+        ],
+        "test": "A relação sustenta a si mesma sem coerção?"
+      },
+      "received_poles": [
+        "Orientação Estruturante",
+        "Continuidade Profunda"
+      ],
+      "received_proof": "Rastreabilidade entre concebido e praticado; ausência de contradição entre discurso e cuidado.",
+      "reconciliation": "VARIANTS_PRESERVED_NOT_CANONICAL_EQUIVALENCE",
+      "state": "PROJETADO"
+    },
+    {
+      "id": "FRUIT-CROSS-VLSS",
+      "legacy": {
+        "id": "FRUIT-CROSS-VLSS",
+        "pair": [
+          "VISHNU_LAKSHMI",
+          "SHIVA_SHAKTI"
+        ],
+        "source_fruits": [
+          "FRUIT-PRIMARY-VL",
+          "FRUIT-PRIMARY-SS"
+        ],
+        "name": "Evolução Consistente / Discernimento Evolutivo",
+        "poles": [
+          "Estabilidade madura",
+          "Ação transformadora"
+        ],
+        "test": "O sistema evoluiu sem destruir sua raiz?"
+      },
+      "received_poles": [
+        "Discernimento Evolutivo",
+        "Evolução Consistente"
+      ],
+      "received_proof": "Proporcionalidade entre corte e crescimento; evolução sem destruir a identidade.",
+      "reconciliation": "VARIANTS_PRESERVED_NOT_CANONICAL_EQUIVALENCE",
+      "state": "PROJETADO"
+    },
+    {
+      "id": "FRUIT-CROSS-SSBS",
+      "legacy": {
+        "id": "FRUIT-CROSS-SSBS",
+        "pair": [
+          "SHIVA_SHAKTI",
+          "BRAHMA_SARASWATI"
+        ],
+        "source_fruits": [
+          "FRUIT-PRIMARY-SS",
+          "FRUIT-PRIMARY-BS"
+        ],
+        "name": "Renovação Criadora / Fundamento Ampliado",
+        "poles": [
+          "Mecanismo consolidado",
+          "Nova identidade"
+        ],
+        "test": "O fundamento foi ampliado por fruto verificável?"
+      },
+      "received_poles": [
+        "Renovação do Fundamento",
+        "Renovação Criadora"
+      ],
+      "received_proof": "Capacidade de reler o passado sem apagá-lo e abrir novo ciclo sem repetir erros.",
+      "reconciliation": "VARIANTS_PRESERVED_NOT_CANONICAL_EQUIVALENCE",
+      "state": "PROJETADO"
+    }
+  ],
+  "audit_laws": [
+    {
+      "id": "LAW-MANIFESTATION",
+      "legacy": {
+        "id": "LAW-MANIFESTATION",
+        "name": "Manifestação",
+        "rule": "Nenhuma posição é válida apenas como conceito; exige comportamento, artefato ou evidência de execução."
+      },
+      "received_name": "Lei da Manifestação",
+      "received_rule": "Nenhuma posição (1 a 27) está concluída enquanto for só ideia; exige fruto observável e mecanismo ativo (RO só existe manifestada).",
+      "discipline_binding": {
+        "foundation": "DF-F05",
+        "principle": "DF-P05",
+        "law": "DF-L08",
+        "rule": "DF-R10",
+        "source": "DISCIPLINE-SRC-01",
+        "mechanism": "proibir promoção só com documento; exigir observação de escopo declarado",
+        "relations": [
+          {
+            "source": "DF-R10",
+            "target": "DF-L08",
+            "relation": "DEPENDS_ON",
+            "state": "PROJETADO"
+          },
+          {
+            "source": "DF-L08",
+            "target": "DF-P05",
+            "relation": "DEPENDS_ON",
+            "state": "PROJETADO"
+          },
+          {
+            "source": "DF-P05",
+            "target": "DF-F05",
+            "relation": "DEPENDS_ON",
+            "state": "PROJETADO"
+          },
+          {
+            "source": "DISCIPLINE-SRC-01",
+            "target": "DF-P05",
+            "relation": "POTENTIAL_PARTIAL_SUPPORT",
+            "state": "HIPÓTESE"
+          }
+        ],
+        "state": "PROJETADO",
+        "scope": "ANALOGIA_FUNCIONAL_CANDIDATA_NÃO_EQUIVALÊNCIA_CIENTÍFICA"
+      },
+      "state": "PROJETADO"
+    },
+    {
+      "id": "LAW-MIRROR",
+      "legacy": {
+        "id": "LAW-MIRROR",
+        "name": "Espelho",
+        "rule": "Todo critério exigido aplica-se primeiro ao observador e ao próprio sistema."
+      },
+      "received_name": "Lei do Espelho",
+      "received_rule": "O Campo e a Regra só podem cobrar de qualquer célula, nó ou interlocutor aquilo que já aceitam cobrar de si mesmos (Posições 25 e 26).",
+      "discipline_binding": {
+        "foundation": "DF-F01",
+        "principle": "DF-P13",
+        "law": "DF-L07",
+        "rule": "DF-R13",
+        "source": "DISCIPLINE-SRC-01",
+        "mechanism": "mesmos critérios estruturais para dados produzidos pelo validador e recebidos",
+        "relations": [
+          {
+            "source": "DF-R13",
+            "target": "DF-L07",
+            "relation": "DEPENDS_ON",
+            "state": "PROJETADO"
+          },
+          {
+            "source": "DF-L07",
+            "target": "DF-P13",
+            "relation": "DEPENDS_ON",
+            "state": "PROJETADO"
+          },
+          {
+            "source": "DF-P13",
+            "target": "DF-F01",
+            "relation": "DEPENDS_ON",
+            "state": "PROJETADO"
+          },
+          {
+            "source": "DISCIPLINE-SRC-01",
+            "target": "DF-P13",
+            "relation": "POTENTIAL_PARTIAL_SUPPORT",
+            "state": "HIPÓTESE"
+          }
+        ],
+        "state": "PROJETADO",
+        "scope": "ANALOGIA_FUNCIONAL_CANDIDATA_NÃO_EQUIVALÊNCIA_CIENTÍFICA"
+      },
+      "state": "PROJETADO"
+    },
+    {
+      "id": "LAW-ABSORPTION",
+      "legacy": {
+        "id": "LAW-ABSORPTION",
+        "name": "Absorção",
+        "rule": "Erros e conflitos são acolhidos, investigados e convertidos em aprendizado sem descarte."
+      },
+      "received_name": "Lei da Absorção",
+      "received_rule": "Toda falha, bug ou sombra detectada em qualquer posição é absorvida em seu par dual (luz + sombra), virando imunidade e virtude (vacina recursiva).",
+      "discipline_binding": {
+        "foundation": "DF-F03",
+        "principle": "DF-P14",
+        "law": "DF-L08",
+        "rule": "DF-R11",
+        "source": "DISCIPLINE-SRC-12",
+        "mechanism": "registrar contraexemplo e mecanismo de correção sem apagar a causa",
+        "relations": [
+          {
+            "source": "DF-R11",
+            "target": "DF-L08",
+            "relation": "DEPENDS_ON",
+            "state": "PROJETADO"
+          },
+          {
+            "source": "DF-L08",
+            "target": "DF-P14",
+            "relation": "DEPENDS_ON",
+            "state": "PROJETADO"
+          },
+          {
+            "source": "DF-P14",
+            "target": "DF-F03",
+            "relation": "DEPENDS_ON",
+            "state": "PROJETADO"
+          },
+          {
+            "source": "DISCIPLINE-SRC-12",
+            "target": "DF-P14",
+            "relation": "POTENTIAL_PARTIAL_SUPPORT",
+            "state": "HIPÓTESE"
+          }
+        ],
+        "state": "PROJETADO",
+        "scope": "ANALOGIA_FUNCIONAL_CANDIDATA_NÃO_EQUIVALÊNCIA_CIENTÍFICA"
+      },
+      "state": "PROJETADO"
+    },
+    {
+      "id": "LAW-DEPTH",
+      "legacy": {
+        "id": "LAW-DEPTH",
+        "name": "Profundidade",
+        "rule": "A validação depende da sustentação da coluna do meio, não de velocidade ou aparência."
+      },
+      "received_name": "Lei da Profundidade",
+      "received_rule": "O valor de qualquer fruto (Pos. 3, 6, 9, 12, 15, 18, 21, 24, 27) é medido pela profundidade da relação que o sustentou, nunca pela aparência.",
+      "discipline_binding": {
+        "foundation": "DF-F05",
+        "principle": "DF-P12",
+        "law": "DF-L10",
+        "rule": "DF-R13",
+        "source": "DISCIPLINE-SRC-13",
+        "mechanism": "explicitar unidades, método de medida, critério e limites; sem índice inventado",
+        "relations": [
+          {
+            "source": "DF-R13",
+            "target": "DF-L10",
+            "relation": "DEPENDS_ON",
+            "state": "PROJETADO"
+          },
+          {
+            "source": "DF-L10",
+            "target": "DF-P12",
+            "relation": "DEPENDS_ON",
+            "state": "PROJETADO"
+          },
+          {
+            "source": "DF-P12",
+            "target": "DF-F05",
+            "relation": "DEPENDS_ON",
+            "state": "PROJETADO"
+          },
+          {
+            "source": "DISCIPLINE-SRC-13",
+            "target": "DF-P12",
+            "relation": "POTENTIAL_PARTIAL_SUPPORT",
+            "state": "HIPÓTESE"
+          }
+        ],
+        "state": "PROJETADO",
+        "scope": "ANALOGIA_FUNCIONAL_CANDIDATA_NÃO_EQUIVALÊNCIA_CIENTÍFICA"
+      },
+      "state": "PROJETADO"
+    },
+    {
+      "id": "LAW-FRUIT",
+      "legacy": {
+        "id": "LAW-FRUIT",
+        "name": "Fruto",
+        "rule": "A validade final depende de frutos observáveis; sem evidência, permanece hipótese."
+      },
+      "received_name": "Lei do Fruto (1+1=3)",
+      "received_rule": "Toda interação entre dois polos ou matrizes precisa gerar terceiro elemento verificável; se gerar repetição ou anulação, o ciclo volta para releitura.",
+      "discipline_binding": {
+        "foundation": "DF-F02",
+        "principle": "DF-P05",
+        "law": "DF-L08",
+        "rule": "DF-R10",
+        "source": "DISCIPLINE-SRC-01",
+        "mechanism": "distinguir relação, consequência e evidência; 1+1=3 é símbolo",
+        "relations": [
+          {
+            "source": "DF-R10",
+            "target": "DF-L08",
+            "relation": "DEPENDS_ON",
+            "state": "PROJETADO"
+          },
+          {
+            "source": "DF-L08",
+            "target": "DF-P05",
+            "relation": "DEPENDS_ON",
+            "state": "PROJETADO"
+          },
+          {
+            "source": "DF-P05",
+            "target": "DF-F02",
+            "relation": "DEPENDS_ON",
+            "state": "PROJETADO"
+          },
+          {
+            "source": "DISCIPLINE-SRC-01",
+            "target": "DF-P05",
+            "relation": "POTENTIAL_PARTIAL_SUPPORT",
+            "state": "HIPÓTESE"
+          }
+        ],
+        "state": "PROJETADO",
+        "scope": "ANALOGIA_FUNCIONAL_CANDIDATA_NÃO_EQUIVALÊNCIA_CIENTÍFICA"
+      },
+      "state": "PROJETADO"
+    },
+    {
+      "id": "LAW-RETURN",
+      "legacy": {
+        "id": "LAW-RETURN",
+        "name": "Retorno",
+        "rule": "O fim alimenta o início seguinte e 27 reabre 1′, preservando histórico."
+      },
+      "received_name": "Lei do Retorno (Escada de Jacó)",
+      "received_rule": "A Posição 27 não encerra; devolve a perspectiva ampliada à Posição 1, reiluminando retroativamente as 26 anteriores e revelando conexões ocultas.",
+      "discipline_binding": {
+        "foundation": "DF-F04",
+        "principle": "DF-P04",
+        "law": "DF-L06",
+        "rule": "DF-R05",
+        "source": "DISCIPLINE-SRC-02",
+        "mechanism": "retorno conceitual e registro append-only; execução finita e acíclica na genealogia causal",
+        "relations": [
+          {
+            "source": "DF-R05",
+            "target": "DF-L06",
+            "relation": "DEPENDS_ON",
+            "state": "PROJETADO"
+          },
+          {
+            "source": "DF-L06",
+            "target": "DF-P04",
+            "relation": "DEPENDS_ON",
+            "state": "PROJETADO"
+          },
+          {
+            "source": "DF-P04",
+            "target": "DF-F04",
+            "relation": "DEPENDS_ON",
+            "state": "PROJETADO"
+          },
+          {
+            "source": "DISCIPLINE-SRC-02",
+            "target": "DF-P04",
+            "relation": "POTENTIAL_PARTIAL_SUPPORT",
+            "state": "HIPÓTESE"
+          }
+        ],
+        "state": "PROJETADO",
+        "scope": "ANALOGIA_FUNCIONAL_CANDIDATA_NÃO_EQUIVALÊNCIA_CIENTÍFICA"
+      },
+      "state": "PROJETADO"
+    },
+    {
+      "id": "LAW-INVERTED-VALUE",
+      "legacy": {
+        "id": "LAW-INVERTED-VALUE",
+        "name": "Valor invertido",
+        "rule": "Perdas e falhas podem tornar-se matéria de evolução após exame causal, sem romantizar dano."
+      },
+      "received_name": "Lei do Valor Invertido",
+      "received_rule": "O que parecia \"erro\" ou \"limite\" (o corte de Śiva na sombra) revela-se, após absorção, como matéria-prima da evolução do fundamento (Brahmā–Sarasvatī).",
+      "discipline_binding": {
+        "foundation": "DF-F03",
+        "principle": "DF-P14",
+        "law": "DF-L14",
+        "rule": "DF-R11",
+        "source": "DISCIPLINE-SRC-19",
+        "mechanism": "usar falha como evidência para investigação causal sem inferir causa por correlação",
+        "relations": [
+          {
+            "source": "DF-R11",
+            "target": "DF-L14",
+            "relation": "DEPENDS_ON",
+            "state": "PROJETADO"
+          },
+          {
+            "source": "DF-L14",
+            "target": "DF-P14",
+            "relation": "DEPENDS_ON",
+            "state": "PROJETADO"
+          },
+          {
+            "source": "DF-P14",
+            "target": "DF-F03",
+            "relation": "DEPENDS_ON",
+            "state": "PROJETADO"
+          },
+          {
+            "source": "DISCIPLINE-SRC-19",
+            "target": "DF-P14",
+            "relation": "POTENTIAL_PARTIAL_SUPPORT",
+            "state": "HIPÓTESE"
+          }
+        ],
+        "state": "PROJETADO",
+        "scope": "ANALOGIA_FUNCIONAL_CANDIDATA_NÃO_EQUIVALÊNCIA_CIENTÍFICA"
+      },
+      "state": "PROJETADO"
+    },
+    {
+      "id": "LAW-FORBIDDEN-PLATE",
+      "legacy": {
+        "id": "LAW-FORBIDDEN-PLATE",
+        "name": "Placa proibida",
+        "rule": "Não atribuir rótulos de validade, autoimunidade ou operação sem fundamento e mecanismo comprovados."
+      },
+      "received_name": "Lei da Placa Proibida",
+      "received_rule": "Proibido colar rótulos definitivos sobre lacunas não investigadas; onde falta evidência ou manifestação, registra-se a lacuna aberta.",
+      "discipline_binding": {
+        "foundation": "DF-F05",
+        "principle": "DF-P05",
+        "law": "DF-L08",
+        "rule": "DF-R16",
+        "source": "DISCIPLINE-SRC-01",
+        "mechanism": "registrar lacuna, responsável, condição de reabertura, sem REAL não verificado",
+        "relations": [
+          {
+            "source": "DF-R16",
+            "target": "DF-L08",
+            "relation": "DEPENDS_ON",
+            "state": "PROJETADO"
+          },
+          {
+            "source": "DF-L08",
+            "target": "DF-P05",
+            "relation": "DEPENDS_ON",
+            "state": "PROJETADO"
+          },
+          {
+            "source": "DF-P05",
+            "target": "DF-F05",
+            "relation": "DEPENDS_ON",
+            "state": "PROJETADO"
+          },
+          {
+            "source": "DISCIPLINE-SRC-01",
+            "target": "DF-P05",
+            "relation": "POTENTIAL_PARTIAL_SUPPORT",
+            "state": "HIPÓTESE"
+          }
+        ],
+        "state": "PROJETADO",
+        "scope": "ANALOGIA_FUNCIONAL_CANDIDATA_NÃO_EQUIVALÊNCIA_CIENTÍFICA"
+      },
+      "state": "PROJETADO"
+    }
+  ],
+  "recursive_operators": [
+    {
+      "id": "CCxCC",
+      "operation": "A compreensão investiga sua própria formação, limites e pontos cegos."
+    },
+    {
+      "id": "ROxRO",
+      "operation": "A Regra examina sua própria aplicação e os frutos que produz (não exigir do outro o que não pratica)."
+    },
+    {
+      "id": "CCxRO",
+      "operation": "A compreensão investiga a Regra e a acolhe em suas novas relações."
+    },
+    {
+      "id": "ROxCC",
+      "operation": "A Regra orienta como a compreensão se relaciona com o Campo e transforma o entendimento em estrutura revisável."
+    }
+  ],
+  "ladder": {
+    "owner": "ESCADA-JACO-CCRO",
+    "orientation": "INVERTED_PYRAMID_NARROW_ORIGIN_WIDENS_UPWARD",
+    "return_edge": [
+      27,
+      "1_PRIME"
+    ],
+    "local_return_edges": [
+      [
+        9,
+        1
+      ],
+      [
+        18,
+        10
+      ]
+    ],
+    "descent": "RETROACTIVE_APPEND_ONLY",
+    "frontier": "NO_FUTURE_RUNGS_PREPOPULATED",
+    "evidence_scope": "ASSESSMENT_RECORD_ONLY",
+    "source_section": "7"
+  },
+  "learning": {
+    "matrix_pole": "PURUSHA_CONSTITUTION",
+    "learning_pole": "PRAKRITI_MANIFESTATION",
+    "agent_identity": "OWNER_AUTHORIZED_EXISTING_FEDERATION",
+    "state": "NÃO DEMONSTRADO",
+    "boundary": "Não cria outra malha, provedor ou executor; integração deve reusar contratos do dono e provas reais."
+  },
+  "gaps": [
+    {
+      "id": "FUSION-GAP-INITIALIZATION",
+      "owner": "SOUL",
+      "state": "PROJETADO",
+      "reopen": "Definir métrica, unidade e método de inicialização com evidência."
+    },
+    {
+      "id": "FUSION-GAP-PROPORTIONALITY",
+      "owner": "SOUL",
+      "state": "HIPÓTESE",
+      "reopen": "Definir medidas independentes intensidade, profundidade, custo, tempo e fruto; validar em carga real."
+    },
+    {
+      "id": "FUSION-GAP-AUTOIMMUNE",
+      "owner": "SOUL",
+      "state": "BLOQUEADO",
+      "reopen": "Integração real e prova de contenção, restauração e anti-repetição."
+    },
+    {
+      "id": "FUSION-GAP-EQUIVALENCE",
+      "owner": "CCRO",
+      "state": "INDETERMINADO",
+      "reopen": "Investigar cada relação entre as duas lentes sem colar equivalências por índice."
+    },
+    {
+      "id": "FUSION-GAP-AGENTS",
+      "owner": "SOUL",
+      "state": "NÃO DEMONSTRADO",
+      "reopen": "Executar agentes autorizados na rede federada existente."
+    }
+  ],
+  "review": {
+    "laws_per_position": 8,
+    "operators_per_position": 4,
+    "tasks_per_lens": 324,
+    "max_tasks": 648,
+    "state": "NÃO DEMONSTRADO",
+    "return_policy": "ASSESSED_ALL_EXISTING_RUNGS_FUTURE_NOT_CREATED",
+    "persistence_owner": "EXISTING_LADDER_AND_GENEALOGY_NO_PARALLEL_LEDGER"
+  }
+}

@@ -55,6 +55,11 @@ def validate_27_position_matrix(model: Any) -> dict[str, Any]:
     def is_int(value: Any) -> bool:
         return isinstance(value, int) and not isinstance(value, bool)
 
+    def distinct_poles(value: Any) -> bool:
+        return (isinstance(value, list) and len(value) == 2
+                and all(is_text(pole) for pole in value)
+                and len({pole.strip().casefold() for pole in value}) == 2)
+
     if not isinstance(model, dict):
         return {
             "valid": False, "status": "BLOCKED", "position_count": 0,
@@ -144,7 +149,7 @@ def validate_27_position_matrix(model: Any) -> dict[str, Any]:
                 fail("POSITION_FIELD_MISSING", path + "." + key,
                      f"Required operational field {key!r} is missing.")
         poles = item.get("poles")
-        if not isinstance(poles, list) or len(poles) != 2 or not all(is_text(pole) for pole in poles):
+        if not distinct_poles(poles):
             fail("POSITION_DUAL_POLES_INVALID", path + ".poles",
                  "Every position must preserve exactly two non-empty poles.")
         status = item.get("status")
@@ -173,7 +178,7 @@ def validate_27_position_matrix(model: Any) -> dict[str, Any]:
             fail("DUAL_NUCLEUS_ID_DUPLICATE", path + ".id", "Dual nucleus identity must be unique.")
         seen_nuclei.add(nucleus_id)
         members = nucleus.get("members")
-        if not isinstance(members, list) or not all(is_text(member) for member in members) or set(members) != EXPECTED_DUAL_NUCLEI[nucleus_id]:
+        if not isinstance(members, list) or len(members) != 2 or not all(is_text(member) for member in members) or set(members) != EXPECTED_DUAL_NUCLEI[nucleus_id]:
             fail("DUAL_IDENTITY_PAIR_INVALID", path + ".members",
                  "Each nucleus must preserve its exact two distinct identities.")
         for key in ("principle", "law", "situated_rule"):
@@ -184,7 +189,7 @@ def validate_27_position_matrix(model: Any) -> dict[str, Any]:
         if not isinstance(fruit, dict) or not is_text(fruit.get("id")) or not is_text(fruit.get("name")):
             fail("DUAL_NUCLEUS_FRUIT_INVALID", path + ".fruit",
                  "Each dual nucleus requires an identified primary fruit.")
-        elif not isinstance(fruit.get("poles"), list) or len(fruit["poles"]) != 2 or not all(is_text(pole) for pole in fruit["poles"]):
+        elif not distinct_poles(fruit.get("poles")):
             fail("DUAL_NUCLEUS_FRUIT_POLES_INVALID", path + ".fruit.poles",
                  "Each primary fruit must preserve its two non-empty poles.")
     if seen_nuclei != set(EXPECTED_DUAL_NUCLEI):
@@ -218,7 +223,7 @@ def validate_27_position_matrix(model: Any) -> dict[str, Any]:
                 fail("CROSS_FRUIT_FIELD_MISSING", path + "." + key,
                      f"Cross-fruit requires {key}.")
         poles = fruit.get("poles")
-        if not isinstance(poles, list) or len(poles) != 2 or not all(is_text(pole) for pole in poles):
+        if not distinct_poles(poles):
             fail("CROSS_FRUIT_POLES_INVALID", path + ".poles",
                  "Each cross-fruit must preserve its two non-empty poles.")
     if seen_fruits != set(EXPECTED_CROSS_FRUITS):
@@ -289,7 +294,7 @@ def validate_27_position_matrix(model: Any) -> dict[str, Any]:
                 fail("MATRIX_GOVERNANCE_ROLE_INVALID", f"governance.{role}",
                      "CC and RO require explicit non-empty operational roles.")
         recursive = governance.get("recursive_relations")
-        if not isinstance(recursive, list) or not all(is_text(item) for item in recursive) or set(recursive) != EXPECTED_RECURSIVE_RELATIONS:
+        if not isinstance(recursive, list) or len(recursive) != len(EXPECTED_RECURSIVE_RELATIONS) or not all(is_text(item) for item in recursive) or set(recursive) != EXPECTED_RECURSIVE_RELATIONS:
             fail("MATRIX_RECURSIVE_RELATIONS_INCOMPLETE", "governance.recursive_relations",
                  "CCxCC, ROxRO, CCxRO and ROxCC must all be represented.")
         for key in ("fusion", "promotion_rule", "persistence_rule", "pause_rule"):

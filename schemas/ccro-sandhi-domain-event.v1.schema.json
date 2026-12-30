@@ -1,0 +1,228 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:soul:ccro:sandhi:domain-event:1",
+  "title": "Bounded Sandhi domain event, not a transport envelope",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": "ccro.sandhi.domain-event@1.0.0"
+    },
+    "event_type": {
+      "enum": [
+        "SPANDA_PULSE",
+        "DHARMA_CHECK",
+        "SANDHI_COMMIT"
+      ]
+    },
+    "cycle_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.:-]{1,160}$"
+    },
+    "instance_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.:-]{1,160}$"
+    },
+    "origin": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.:-]{1,160}$"
+    },
+    "target": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.:-]{1,160}$"
+    },
+    "evidence_fact_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.:-]{1,160}$"
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 2
+    },
+    "direction": {
+      "enum": [
+        "ANCESTRAL",
+        "CONTEMPORARY",
+        "DESCENDANT",
+        "INTERNAL"
+      ]
+    },
+    "scale": {
+      "enum": [
+        "MICRO",
+        "MESO",
+        "MACRO",
+        "EXTERNAL"
+      ]
+    },
+    "evidence_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "event_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "checks": {
+      "anyOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "fidelity",
+            "coherence",
+            "responsibility",
+            "finite_cases_passed",
+            "finite_cases_total"
+          ],
+          "properties": {
+            "fidelity": {
+              "type": "boolean"
+            },
+            "coherence": {
+              "type": "boolean"
+            },
+            "responsibility": {
+              "type": "boolean"
+            },
+            "finite_cases_passed": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000
+            },
+            "finite_cases_total": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100000
+            }
+          }
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "fruit_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^SANDHI-FRUIT:[0-9a-f]{64}$"
+    }
+  },
+  "required": [
+    "schema",
+    "event_type",
+    "cycle_id",
+    "instance_id",
+    "origin",
+    "target",
+    "evidence_fact_id",
+    "sequence",
+    "direction",
+    "scale",
+    "evidence_sha256",
+    "event_sha256",
+    "checks",
+    "fruit_id"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "SPANDA_PULSE"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "sequence": {
+            "const": 0
+          },
+          "checks": {
+            "type": "null"
+          },
+          "fruit_id": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "DHARMA_CHECK"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "sequence": {
+            "const": 1
+          },
+          "checks": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "fidelity",
+              "coherence",
+              "responsibility",
+              "finite_cases_passed",
+              "finite_cases_total"
+            ],
+            "properties": {
+              "fidelity": {
+                "type": "boolean"
+              },
+              "coherence": {
+                "type": "boolean"
+              },
+              "responsibility": {
+                "type": "boolean"
+              },
+              "finite_cases_passed": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 100000
+              },
+              "finite_cases_total": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 100000
+              }
+            }
+          },
+          "fruit_id": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "SANDHI_COMMIT"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "sequence": {
+            "const": 2
+          },
+          "checks": {
+            "type": "null"
+          },
+          "fruit_id": {
+            "type": "string",
+            "pattern": "^SANDHI-FRUIT:[0-9a-f]{64}$"
+          }
+        }
+      }
+    }
+  ]
+}

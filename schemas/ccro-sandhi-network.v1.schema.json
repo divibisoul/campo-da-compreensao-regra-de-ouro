@@ -1,0 +1,332 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:soul:ccro:sandhi:network:1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "constitution_id",
+    "prior_constitution",
+    "state",
+    "canonical_promotion",
+    "source",
+    "potential_positions",
+    "domain_events",
+    "transport",
+    "limits",
+    "directions",
+    "scales",
+    "foundations",
+    "principles",
+    "laws",
+    "rules"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "constitution_id": {
+      "const": "CCRO-SANDHI-NETWORK/1"
+    },
+    "prior_constitution": {
+      "const": "ccro-matrix-cycles.v1.json"
+    },
+    "state": {
+      "const": "PROJETADO"
+    },
+    "canonical_promotion": {
+      "const": false
+    },
+    "source": {
+      "type": "object"
+    },
+    "potential_positions": {
+      "const": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    "domain_events": {
+      "const": [
+        "SPANDA_PULSE",
+        "DHARMA_CHECK",
+        "SANDHI_COMMIT"
+      ]
+    },
+    "transport": {
+      "type": "string"
+    },
+    "limits": {
+      "type": "object"
+    },
+    "directions": {
+      "type": "object",
+      "required": [
+        "ANCESTRAL",
+        "CONTEMPORARY",
+        "DESCENDANT",
+        "INTERNAL"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "ANCESTRAL": {
+          "type": "string",
+          "minLength": 1
+        },
+        "CONTEMPORARY": {
+          "type": "string",
+          "minLength": 1
+        },
+        "DESCENDANT": {
+          "type": "string",
+          "minLength": 1
+        },
+        "INTERNAL": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "scales": {
+      "type": "object",
+      "required": [
+        "MICRO",
+        "MESO",
+        "MACRO",
+        "EXTERNAL"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "MICRO": {
+          "type": "string",
+          "minLength": 1
+        },
+        "MESO": {
+          "type": "string",
+          "minLength": 1
+        },
+        "MACRO": {
+          "type": "string",
+          "minLength": 1
+        },
+        "EXTERNAL": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "foundations": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "definition",
+          "state",
+          "inherits"
+        ],
+        "properties": {
+          "id": {
+            "enum": [
+              "SANDHI-NETWORK:F1",
+              "SANDHI-NETWORK:F2",
+              "SANDHI-NETWORK:F3",
+              "SANDHI-NETWORK:F4",
+              "SANDHI-NETWORK:F5"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "definition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "state": {
+            "const": "PROJETADO"
+          },
+          "inherits": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "principles": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "definition",
+          "state",
+          "inherits"
+        ],
+        "properties": {
+          "id": {
+            "enum": [
+              "SANDHI-NETWORK:P1",
+              "SANDHI-NETWORK:P2",
+              "SANDHI-NETWORK:P3",
+              "SANDHI-NETWORK:P4",
+              "SANDHI-NETWORK:P5",
+              "SANDHI-NETWORK:P6"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "definition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "state": {
+            "const": "PROJETADO"
+          },
+          "inherits": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "laws": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "definition",
+          "state",
+          "inherits"
+        ],
+        "properties": {
+          "id": {
+            "enum": [
+              "SANDHI-NETWORK:L1",
+              "SANDHI-NETWORK:L2",
+              "SANDHI-NETWORK:L3",
+              "SANDHI-NETWORK:L4",
+              "SANDHI-NETWORK:L5",
+              "SANDHI-NETWORK:L6"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "definition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "state": {
+            "const": "PROJETADO"
+          },
+          "inherits": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "rules": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "definition",
+          "state",
+          "inherits"
+        ],
+        "properties": {
+          "id": {
+            "enum": [
+              "SANDHI-NETWORK:R1",
+              "SANDHI-NETWORK:R2",
+              "SANDHI-NETWORK:R3",
+              "SANDHI-NETWORK:R4",
+              "SANDHI-NETWORK:R5",
+              "SANDHI-NETWORK:R6",
+              "SANDHI-NETWORK:R7"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "definition": {
+            "type": "string",
+            "minLength": 1
+          },
+          "state": {
+            "const": "PROJETADO"
+          },
+          "inherits": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

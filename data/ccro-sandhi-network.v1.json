@@ -1,0 +1,316 @@
+{
+  "schema_version": "1.0.0",
+  "constitution_id": "CCRO-SANDHI-NETWORK/1",
+  "source": {
+    "message_id": "Sentinel_8f38e6b44c30819188bd6db3b2c2b53b",
+    "kind": "USER_REQUIREMENTS",
+    "source_capture": "MANUAL_TRANSCRIPTION_OF_USER_MESSAGE",
+    "path": "records/sources/SOUL-rede-viva-Sandhis-20261230-1509.md",
+    "sha256": "412e3e76266f4bed369903ed7a1fb1c1bfe2d646a7f22db7c897a261cee43094"
+  },
+  "prior_constitution": "ccro-matrix-cycles.v1.json",
+  "state": "PROJETADO",
+  "canonical_promotion": false,
+  "potential_positions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "directions": {
+    "ANCESTRAL": "Descendente envia nova leitura e recebe evidência ancestral; fato não muda.",
+    "CONTEMPORARY": "Troca lateral com coorte explícita; não implica causalidade.",
+    "DESCENDANT": "Herança em direção a futuro; retroalimentação observada quando descendente existir.",
+    "INTERNAL": "Macro oferece contexto, limites e propósito; micro oferece evidência."
+  },
+  "scales": {
+    "MICRO": "Dado, evento, regra ou agente potencial.",
+    "MESO": "Módulo, núcleo, repositório ou agente composto.",
+    "MACRO": "Rede SOUL e suas fronteiras verificáveis.",
+    "EXTERNAL": "Relacionamento autorizado, escopo e orçamento explícitos."
+  },
+  "domain_events": [
+    "SPANDA_PULSE",
+    "DHARMA_CHECK",
+    "SANDHI_COMMIT"
+  ],
+  "transport": "Domain records, not transport or new event bus; existing Mesh contract unchanged.",
+  "limits": {
+    "max_trace_events": 3,
+    "source_fact_immutable": true,
+    "no_destructive_pruning": true,
+    "no_automatic_fusion": true,
+    "no_global_truth": true,
+    "no_unbounded_execution": true
+  },
+  "foundations": [
+    {
+      "id": "SANDHI-NETWORK:F1",
+      "title": "Unidade Dual Simbiótica",
+      "definition": "Estrutura e potência; emissão e recepção recíprocas.",
+      "inherits": [
+        "F1.E",
+        "F1.M"
+      ],
+      "state": "PROJETADO"
+    },
+    {
+      "id": "SANDHI-NETWORK:F2",
+      "title": "Triunidade Cíclica do Sandhi",
+      "definition": "Início, meio, fim e reabertura como ciclo interno.",
+      "inherits": [
+        "F1.E",
+        "F2.E",
+        "F3.M"
+      ],
+      "state": "PROJETADO"
+    },
+    {
+      "id": "SANDHI-NETWORK:F3",
+      "title": "Invariância Fractal e Universal",
+      "definition": "Mesma constituição como padrão de projeto parametrizado por escala; não prova universal empírica.",
+      "inherits": [
+        "F1.E",
+        "L1.3"
+      ],
+      "state": "PROJETADO"
+    },
+    {
+      "id": "SANDHI-NETWORK:F4",
+      "title": "Lastro Factual Imutável e Retroatividade da Compreensão",
+      "definition": "Preservar bytes e hash; anexar interpretação versionada.",
+      "inherits": [
+        "F3.E",
+        "F3.M"
+      ],
+      "state": "PROJETADO"
+    },
+    {
+      "id": "SANDHI-NETWORK:F5",
+      "title": "Autopoiese Relacional",
+      "definition": "O fruto verificado pode ser fundamento contextual e causa de busca de novas relações.",
+      "inherits": [
+        "F2.E",
+        "L2.3"
+      ],
+      "state": "PROJETADO"
+    }
+  ],
+  "principles": [
+    {
+      "id": "SANDHI-NETWORK:P1",
+      "title": "Simbiose Recíproca",
+      "definition": "Fundamento orienta fruto e fruto retroalimenta fundamento.",
+      "inherits": [
+        "P2.1",
+        "P2.2"
+      ],
+      "state": "PROJETADO"
+    },
+    {
+      "id": "SANDHI-NETWORK:P2",
+      "title": "Coexistência Tri-Temporal",
+      "definition": "Ancestrais, contemporâneos e descendentes; futuro projetado não é observado.",
+      "inherits": [
+        "P3.3"
+      ],
+      "state": "PROJETADO"
+    },
+    {
+      "id": "SANDHI-NETWORK:P3",
+      "title": "Equilíbrio de Gênero, Grau e Escala",
+      "definition": "Abrir, sustentar, transformar e relacionar micro a macro, sem impor identidade.",
+      "inherits": [
+        "P1.2",
+        "P2.2",
+        "L1.3"
+      ],
+      "state": "PROJETADO"
+    },
+    {
+      "id": "SANDHI-NETWORK:P4",
+      "title": "Economia da Essência",
+      "definition": "Compressão candidata com contexto, comportamento e genealogia preservados.",
+      "inherits": [
+        "L2.2",
+        "R2.1"
+      ],
+      "state": "PROJETADO"
+    },
+    {
+      "id": "SANDHI-NETWORK:P5",
+      "title": "Regra de Ouro",
+      "definition": "Transmutação não é falsificação; anexar leitura mantendo cicatriz factual.",
+      "inherits": [
+        "F3.E",
+        "P3.2"
+      ],
+      "state": "PROJETADO"
+    },
+    {
+      "id": "SANDHI-NETWORK:P6",
+      "title": "Centralidade Relacional",
+      "definition": "Compromisso com evidência e propósito; SARA, Eternium e ledger são papéis a verificar no runtime.",
+      "inherits": [
+        "F2.M",
+        "R2.2"
+      ],
+      "state": "PROJETADO"
+    }
+  ],
+  "laws": [
+    {
+      "id": "SANDHI-NETWORK:L1",
+      "title": "Ciclo Fechado em Espiral",
+      "definition": "Fim abre novo início com identidade e evidência.",
+      "inherits": [
+        "L1.2",
+        "P3.3"
+      ],
+      "state": "PROJETADO"
+    },
+    {
+      "id": "SANDHI-NETWORK:L2",
+      "title": "Retroatividade Imunológica",
+      "definition": "Parar operação afetada, absorver, reindexar, retomar; pausa não é sinônimo de fruto.",
+      "inherits": [
+        "L3.1",
+        "R3.1"
+      ],
+      "state": "PROJETADO"
+    },
+    {
+      "id": "SANDHI-NETWORK:L3",
+      "title": "Transmutação de Fruto em Fundamento",
+      "definition": "Fruto validado permite reutilização contextual; não promoção canônica automática.",
+      "inherits": [
+        "L2.3",
+        "R3.2"
+      ],
+      "state": "PROJETADO"
+    },
+    {
+      "id": "SANDHI-NETWORK:L4",
+      "title": "Sombra por Desequilíbrio",
+      "definition": "Identificar lacunas de envio e recepção, preservar identidade e limites de recursos.",
+      "inherits": [
+        "L2.1",
+        "R2.3"
+      ],
+      "state": "PROJETADO"
+    },
+    {
+      "id": "SANDHI-NETWORK:L5",
+      "title": "Compressão Genealógica",
+      "definition": "N propostas podem compartilhar fundamento sem apagar origem e contexto.",
+      "inherits": [
+        "L2.2",
+        "R2.1"
+      ],
+      "state": "PROJETADO"
+    },
+    {
+      "id": "SANDHI-NETWORK:L6",
+      "title": "Bloqueio Não-Terminal e Busca Ativa",
+      "definition": "Investigar possibilidade latente com orçamento e condição de parada; preservar bloqueio real.",
+      "inherits": [
+        "R1.1",
+        "R3.1"
+      ],
+      "state": "PROJETADO"
+    }
+  ],
+  "rules": [
+    {
+      "id": "SANDHI-NETWORK:R1",
+      "title": "Investigar Antes de Montar",
+      "definition": "Lacuna declarada; discernir evidência e hipótese, CC×CC.",
+      "inherits": [
+        "R1.1"
+      ],
+      "state": "PROJETADO"
+    },
+    {
+      "id": "SANDHI-NETWORK:R2",
+      "title": "Discriminar Polos e Selar o Estado",
+      "definition": "Dois polos distintos, estado contextual; potencial não é fruto observado.",
+      "inherits": [
+        "R1.2",
+        "R1.3"
+      ],
+      "state": "PROJETADO"
+    },
+    {
+      "id": "SANDHI-NETWORK:R3",
+      "title": "Comunicação Dual Obrigatória",
+      "definition": "Registrar envio e recepção, ancestral, lateral, descendente e interno, com medidas de intensidade, profundidade, custo e tempo.",
+      "inherits": [
+        "R2.2",
+        "L2.1"
+      ],
+      "state": "PROJETADO"
+    },
+    {
+      "id": "SANDHI-NETWORK:R4",
+      "title": "Reconstrução Fiel e Teste Triúno",
+      "definition": "Fidelidade, coerência, responsabilidade e 100% somente dos casos finitos explicitamente declarados.",
+      "inherits": [
+        "R2.1",
+        "R3.2"
+      ],
+      "state": "PROJETADO"
+    },
+    {
+      "id": "SANDHI-NETWORK:R5",
+      "title": "Quarentena Temporal e Commit Atômico",
+      "definition": "Validar em isolamento; persistência atômica e retomada são requisitos, não inferidos da prova local.",
+      "inherits": [
+        "L3.3",
+        "R3.3"
+      ],
+      "state": "PROJETADO"
+    },
+    {
+      "id": "SANDHI-NETWORK:R6",
+      "title": "Poda Obrigatória",
+      "definition": "Supersessão lógica proposta, apenas se equivalência verificada e sem destruição de fatos ou genealogia.",
+      "inherits": [
+        "L3.2",
+        "R2.1"
+      ],
+      "state": "PROJETADO"
+    },
+    {
+      "id": "SANDHI-NETWORK:R7",
+      "title": "Destilação Fractal em 4 Camadas",
+      "definition": "Episódios → padrões → procedimentos → fundamentos com vínculos e originais preservados.",
+      "inherits": [
+        "R3.3"
+      ],
+      "state": "PROJETADO"
+    }
+  ]
+}

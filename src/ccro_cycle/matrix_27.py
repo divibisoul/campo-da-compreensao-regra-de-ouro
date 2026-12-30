@@ -156,7 +156,12 @@ def validate_27_position_matrix(model: Any) -> dict[str, Any]:
         if not is_text(status) or status not in ALLOWED_POSITION_STATES:
             fail("POSITION_EVIDENCE_STATE_INVALID", path + ".status",
                  "Position status must use an explicit evidence-bounded state.")
-        elif status == "RUNTIME_OBSERVED" and not item.get("evidence_refs"):
+        elif status == "RUNTIME_OBSERVED" and not (
+            isinstance(item.get("evidence_refs"), list)
+            and item["evidence_refs"]
+            and all(is_text(ref) for ref in item["evidence_refs"])
+            and len(set(item["evidence_refs"])) == len(item["evidence_refs"])
+        ):
             fail("POSITION_RUNTIME_EVIDENCE_REQUIRED", path + ".evidence_refs",
                  "Runtime-observed positions require evidence references.")
 

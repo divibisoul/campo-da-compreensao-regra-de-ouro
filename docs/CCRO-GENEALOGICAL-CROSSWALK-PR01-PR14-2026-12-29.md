@@ -175,3 +175,17 @@ Registro de evidência aditivo: [`records/PR01-MATRIX-TRANSVERSAL-REVIEW-2026122
 **Escopo aberto:** recuperar prompts literais e CORE/T ausentes; comparar claims atômicos dos backups; conferir PR #2 individualmente e depois #3; mapear as nove relações e os 27 contextos a mecanismos e frutos verificáveis, sem integrar automaticamente a hipótese à matriz #52. O registro de evidência é local e a validação é reabrível.
 
 **Verificação local observada:** quatro testes de regressão estrutural passaram em ambiente isolado com o grafo exacto recuperado e o registro candidato (`Ran 4 tests`, `OK`). Não confundir com execução da suíte geral ou do SOUL federado. O CI desta mudança ainda será verificado.
+
+
+## Retorno forense PR #2 → PR #1 — camada de 2026-12-29
+
+O ledger histórico da PR #2 (head `f3c14c2db5c4f3324a066349bc92133a34fe8a11`, blob `44c697d65f0ccc70a6647ff7f57b5c13c1a0b8ee`) não estava presente no HEAD cumulativo anterior `3571961d4ff8748216c81cf1e8cb30b58e26fdfa`. Seis blobs originais (ledger, relatório e quatro adendos) foram recuperados sob `records/evidence/pr02-f3c14c2/`, mantendo os bytes e a proveniência. A PR #2 histórica permanece intacta.
+
+- **CC × RO:** distinguiu a revisão semântica registrada de 12 alvos, a decomposição documental P/F/Pu dos adendos e a execução operacional não demonstrada por este lote.
+- **RO × CC:** reconciliou 46 alvos documentais únicos (39 RG e sete não-RG), 27 presentes no horizonte-base e 19 posteriores ao horizonte de 364. As 352 pendências do ledger histórico **não** são reduzidas pela cobertura documental.
+- **Retorno:** cada alvo tem fonte, seção, relação candidata F/P/L/R, índice reverso e ligações recíprocas à genealogia já existente. O grafo anterior permanece integralmente preservado; 47 nós registrados e 434 arestas propostas adicionais.
+- **Execução:** `src/ccro_cycle/reapplication_reconciliation.py` verifica bytes por Git blob SHA, identidade de fontes, alvos por cabeçalho, escopo, cardinalidade, não promoção de estado e reciprocidade. A validação local executou 6 testes novos, 4 da PR #1 e 43 do grafo; 0 falhas. O grafo valida com 0 erros e 20 avisos (lacunas/avisos não silenciados). Não é uma demonstração E2E do motor.
+- **Limites:** lote 004 citado, mas não recuperado como arquivo da PR #2; os recibos de CI e artefatos citados do lote 005 ainda exigem recuperação e verificação independente. Fonte e variantes teológicas precisam de investigação própria; o mapa do projeto não substitui tradição histórica. O conflito RG-147/RG-152 e a divergência de escopos permanecem sujeitos a reabertura.
+- **Próximo retorno:** PR #3 (manifesto federado e identidade dos alvos), PR #4 (índice candidato e origem dos 19 RG posteriores), com retorno aos registros das PRs #1–#2.
+
+Registro: `records/PR02-FORENSIC-REAPPLICATION-RECONCILIATION-20261229.json`. Não é um novo ledger operacional nem promoção canônica.

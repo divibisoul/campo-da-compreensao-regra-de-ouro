@@ -907,6 +907,209 @@ def validate_relational_lineage(graph: Mapping[str, Any], *, active_model: Any =
     return []
 
 
+# One versioned received formulation. A different text is a new lineage,
+# not permission to overwrite this snapshot or canonize its analogies.
+_SANDHI_KEY = "sandhi_relational_extension"
+_SANDHI_PREFIX = "SANDHI-20261230-"
+SANDHI_SOURCE = "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+SANDHI_SOURCE_SHA256 = "04182f54b096304802f1f5bf0596baa1de1cfaf067045b9c4e3724b5269056a5"
+S4_ORDER = ("FOUNDATION", "PRINCIPLE", "LAW", "RULE", "OPTIMIZATION", "CLOSURE")
+_SANDHI_TOPICS = {
+    "CASCATA": ("Identidade → princípio → lei → regra → Sandhi → fundamento", "PROJETADO", "U1-20261230-F13"),
+    "S1": ("Coerência normativa × otimização", "PROJETADO", "U1-20261230-P6"),
+    "S2": ("Princípio × lei", "PROJETADO", "U1-20261230-L5"),
+    "S3": ("Execução para invariantes", "PROJETADO", "U1-20261230-L4"),
+    "S4": ("Parada, prioridade e fechamento sem promoção automática", "PROJETADO", "U1-20261230-R6"),
+    "PAI": ("Pai: origem/consagração", "HIP/CA", "U1-20261230-F1"),
+    "FILHO": ("Filho: mediação/serviço", "HIP/CA", "U1-20261230-F1"),
+    "ESPIRITO": ("Espírito Santo: comunhão/reconciliação", "HIP/CA", "U1-20261230-F1"),
+    "BRAHMA": ("Brahmā–Sarasvatī: criação/inteligibilidade", "HIP/CA", "CYCLE-BRAHMA-SARASWATI"),
+    "VISHNU": ("Viṣṇu–Lakṣmī: sustentação/nutrição", "HIP/CA", "CYCLE-VISHNU-LAKSHMI"),
+    "SHIVA": ("Śiva–Śakti: transmutação/manifestação", "HIP/CA", "CYCLE-SHIVA-SHAKTI"),
+    "ESPELHO": ("Reflexão e autoexame; não inferir projeção sem evidência", "HIP/CA", "U1-20261230-F10"),
+    "YINYANG": ("Polaridade dinâmica; não equivalência física ou moral", "HIP/CA", "U1-20261230-F3"),
+    "CAUSA1": ("Cadeia aberta", "HIP/CA", "DF-P09"),
+    "CAUSA2": ("Feedback positivo; limitar ganho", "HIP/CA", "DF-P09"),
+    "CAUSA3": ("Feedback negativo; avaliar parâmetros", "HIP/CA", "DF-P09"),
+    "CAUSA4": ("Atraso e histerese: distinguir", "HIP/CA", "DF-P09"),
+    "CAUSA5": ("Metaestabilidade e atratores: distinguir", "HIP/CA", "DF-P09"),
+    "CAUSA6": ("Autorreferência, recursão e emergência: distinguir", "HIP/CA", "DF-P09"),
+    "QUANTICO": ("Analogia quântica; sem sinal superluminal ou passado alterado", "HIP/CA", "DF-L14"),
+    "MCTR": ("Nove passos recebidos; não substituir ciclos anteriores", "PROJETADO", "U1-20261230-F8"),
+    "RETRO": ("JACÓ-RETRO-01: retorno preserva fato, amplia compreensão", "PROJETADO", "U1-20261230-R16"),
+    "CC-PROPRIEDADES": ("Novas dez propriedades, distintas das dez capacidades", "PROJETADO", "U1-20261230-F1"),
+    "RO-CAPACIDADES": ("Sete novas capacidades, não substituem as oito anteriores", "PROJETADO", "U1-20261230-F1"),
+    "MALHA27": ("9+9+9 recebido; não substituir posições existentes", "PROJETADO", "U1-20261230-F9"),
+    "ESPELHO8": ("Oito leis recebidas, sem atribuir identificadores RG", "PROJETADO", "U1-20261230-F8"),
+    "AGENTES": ("Agentes 3×2 e dez núcleos: proposta, não autorização", "PROJETADO", "U1-20261230-L4"),
+    "RG03": ("RG-03 resumo observado; fonte integral ainda necessária", "LACUNA", "U1-20261230-F6"),
+    "RG146": ("RG-146 formulação condicionada existente; não declarar ausência", "PROJETADO", "PR02-EVIDENCE-RG-146"),
+    "CADEIA7": ("Cadeia de sete passos referida sem lista separada", "LACUNA", "U1-20261230-F5"),
+}
+_SANDHI_CROSSES = (
+    ("PAI", "YINYANG"), ("FILHO", "YINYANG"), ("ESPIRITO", "YINYANG"),
+    ("PAI", "ESPELHO"), ("FILHO", "ESPELHO"), ("ESPIRITO", "ESPELHO"),
+    ("ESPELHO", "YINYANG"), ("PAI", "BRAHMA"), ("FILHO", "VISHNU"),
+    ("FILHO", "SHIVA"), ("ESPIRITO", "SHIVA"), ("YINYANG", "BRAHMA"),
+    ("YINYANG", "VISHNU"), ("YINYANG", "SHIVA"),
+)
+
+
+def s4_review_priority(levels: Any) -> dict[str, Any]:
+    """Rank declared categories without granting permission to execute.
+    No substitution of optimization for norm, tie-breaking by ID, or
+    inference of an unknown mechanism's normative authority.
+    """
+    if (not isinstance(levels, list) or len(levels) < 2
+            or any(not isinstance(x, str) for x in levels)):
+        raise ValueError("S4 needs at least two explicitly declared levels.")
+    if any(x not in S4_ORDER for x in levels):
+        return {"decision": "STOP_UNMAPPED_LEVEL", "preferred_index": None, "authorized": False}
+    ranks = [S4_ORDER.index(x) for x in levels]
+    best = min(ranks)
+    if ranks.count(best) != 1:
+        return {"decision": "STOP_EQUAL_PRIORITY", "preferred_index": None, "authorized": False}
+    return {"decision": "STOP_REVIEW_PREFERRED_LEVEL", "preferred_index": ranks.index(best), "authorized": False}
+
+
+def build_sandhi_extension(graph: Mapping[str, Any], source_text: str) -> dict[str, Any]:
+    """Derive review-only Sandhi receipts from the previous exact lineage.
+    The raw fact is a frozen comparison row, not an assertion of its truth.
+    A receipt pauses only the disputed promotion and generates a review
+    frontier. It is not a general operational veto or a new SARA ledger.
+    """
+    import hashlib
+    if not isinstance(source_text, str) or hashlib.sha256(source_text.encode("utf-8")).hexdigest() != SANDHI_SOURCE_SHA256:
+        raise ValueError("Sandhi received-source digest mismatch.")
+    lineage = graph[_LINEAGE_KEY]
+    rows = lineage["rows"]
+    conflicts = sorted(k for k, v in rows.items() if v["classification"] == "CONFLICT")
+    if not conflicts:
+        raise ValueError("No preserved conflict to reconstruct.")
+    stops = {}
+    for identity in conflicts:
+        row = rows[identity]
+        variants = sorted(set(row["source_record_sha256"].values()))
+        if len(variants) < 2:
+            raise ValueError("Conflict has no distinct variants.")
+        category = {"laws": "LAW", "principles": "PRINCIPLE", "foundations": "FOUNDATION",
+                    "situated_rules": "RULE"}.get(row["collection"], "UNMAPPED_MECHANISM")
+        affected = sorted(k for k, v in rows.items() if identity in v["conflict_dependencies"])
+        variant_ids = [_LINEAGE_PREFIX + "REC-" + identity + "-VAR-" + v[:16] for v in variants]
+        receipt = {
+            "id": _SANDHI_PREFIX + "STOP-" + identity,
+            "hash_factual_imutavel": _impact_digest(row),
+            "fato_bruto": deepcopy(row),
+            "dual_par": {"polo_a": variant_ids[0], "polo_b": variant_ids[1], "variantes": variant_ids},
+            "estagio_predominante": "S–S",
+            "estagios_simultaneos": ["B–S", "V–L", "S–S"],
+            "fruto_dual": {"preventivo": "Bloqueio de promoção automática desta divergência.",
+                           "generativo": "Fronteira de revisão genealógica por dependências explícitas."},
+            "relacao_parceiro": _LINEAGE_PREFIX + "REC-" + identity,
+            "infinito_finito": {"caso_concreto": identity, "possibilidades": "HIP/CA; não mensuradas"},
+            "estado_epistemologico": "REAL",
+            "escopo": "RECONSTRUCAO_E_PARADA_DE_PROMOCAO_LOCAL; NAO_EXECUCAO_FEDERADA",
+            "conexoes_rede": {"ancestrais": variant_ids,
+                               "contemporaneos": [_LINEAGE_PREFIX + "REC-" + k for k in conflicts if k != identity],
+                               "descendentes": [_LINEAGE_PREFIX + "REC-" + k for k in affected if k != identity],
+                               "internos": [_LINEAGE_PREFIX + "REC-" + identity],
+                               "genealogia_versao": lineage["series_id"]},
+            "criterio_desempate_S4": {"hierarquia": list(S4_ORDER), "niveis": [category] * len(variants),
+                                      **s4_review_priority([category] * len(variants))},
+            "evidencia_validacao_triuna": {
+                "fidelidade": "DIGEST_DA_LINHA_ORIGINAL",
+                "coerencia": "VARIANTES_E_DEPENDENCIAS_PRESERVADAS",
+                "responsabilidade": "SEM_AUTORIZACAO_OU_RETOMADA_AUTOMATICA",
+                "reconstrucao_fiel": "RECOMPUTAVEL_EM_BYTES_CANONICOS; NAO_EQUIVALENCIA_SEMANTICA",
+            },
+            "reopen_trigger": {"events": ["nova fonte canônica", "nova versão ou alteração de dependência",
+                                           "decisão autorizada", "falha da guarda"], "review_period_days": 30},
+            "promocao": "BLOCKED_REVIEW_REQUIRED",
+            "retomada": "EXIGE_FONTE_E_AUTORIZACAO; SEM_EFEITO_NO_REGISTRO_ATIVO",
+        }
+        stops[identity] = receipt
+    return {"series_id": _SANDHI_PREFIX + "RECEIVED-01", "source": {"path": SANDHI_SOURCE,
+            "sha256": SANDHI_SOURCE_SHA256, "source_text": source_text, "coverage": "NORMALIZACAO_SELECIONADA"},
+            "topics": {k: {"label": v[0], "state": v[1], "predecessor": v[2]} for k, v in _SANDHI_TOPICS.items()},
+            "crosses": [list(x) for x in _SANDHI_CROSSES], "stops": stops,
+            "decision": "RECEIVED_REVIEW_ONLY; NO_CANONIZATION_OR_RUNTIME_AUTHORITY"}
+
+
+def sandhi_graph_records(extension: Mapping[str, Any]) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    nodes, edges = [], []
+    def add_edge(source, target, relation):
+        edges.append({"id": f"{_SANDHI_PREFIX}E-{len(edges)+1:04}", "source_id": source,
+                      "target_id": target, "relation": relation, "status": "PROPOSED",
+                      "provenance_refs": [SANDHI_SOURCE], "evidence_refs": []})
+    for k, topic in extension["topics"].items():
+        nid = _SANDHI_PREFIX + k
+        nodes.append({"id": nid, "kind": "PERSPECTIVE", "label": topic["label"], "status": "RECEIVED",
+                      "epistemic_state_received": topic["state"], "provenance_refs": [SANDHI_SOURCE],
+                      "evidence_refs": []})
+        add_edge(nid, topic["predecessor"], "POTENTIAL_CROSSWALK_TO")
+    for a, b in extension["crosses"]:
+        add_edge(_SANDHI_PREFIX + a, _SANDHI_PREFIX + b, "POTENTIAL_CROSSWALK_TO")
+    for identity, receipt in extension["stops"].items():
+        nid = receipt["id"]
+        nodes.append({"id": nid, "kind": "PERSPECTIVE", "label": "S4 — parada de promoção: " + identity,
+                      "status": "IMPLEMENTED", "provenance_refs": [SANDHI_SOURCE], "evidence_refs": [],
+                      "sandhi_receipt_sha256": _impact_digest(receipt)})
+        add_edge(nid, _SANDHI_PREFIX + "S4", "DERIVES_FROM")
+        add_edge(nid, receipt["relacao_parceiro"], "AUDITS_BACK_TO")
+        for related in receipt["conexoes_rede"]["ancestrais"] + receipt["conexoes_rede"]["descendentes"]:
+            add_edge(nid, related, "AUDITS_BACK_TO")
+    return nodes, edges
+
+
+def validate_sandhi_extension(graph: Mapping[str, Any], *, required: bool = False) -> list[dict[str, str]]:
+    """Verify frozen bytes, exact derived receipts and projection. Historical
+    snapshots may omit the extension; current cumulative preflight may not.
+    """
+    if not isinstance(graph, Mapping):
+        return [_finding("SANDHI_EXTENSION_INVALID", _SANDHI_KEY, "Graph must be an object.")]
+    def selected(items):
+        return [x for x in items if isinstance(x, Mapping) and _text(x.get("id"))
+                and x["id"].startswith(_SANDHI_PREFIX)]
+    try:
+        nodes, edges = selected(graph.get("nodes", [])), selected(graph.get("edges", []))
+        data = graph.get(_SANDHI_KEY)
+        if _SANDHI_KEY not in graph and not nodes and not edges and not required:
+            return []
+        if not isinstance(data, Mapping):
+            raise ValueError("Missing received Sandhi extension.")
+        expected = build_sandhi_extension(graph, data["source"]["source_text"])
+        if data != expected:
+            raise ValueError("Receipt, source, conflict frontier or received topic differs from reconstruction.")
+        want_nodes, want_edges = sandhi_graph_records(expected)
+        for actual, want in ((nodes, want_nodes), (edges, want_edges)):
+            if len(actual) != len(want) or {x["id"]:x for x in actual} != {x["id"]:x for x in want}:
+                raise ValueError("Sandhi genealogy projection is missing or changed.")
+    except (KeyError, TypeError, ValueError, AttributeError, RecursionError, UnicodeError) as exc:
+        return [_finding("SANDHI_EXTENSION_INVALID", _SANDHI_KEY, str(exc))]
+    return []
+
+
+def inspect_sandhi_promotion(graph: Mapping[str, Any], identities: list[str]) -> dict[str, Any]:
+    """Check explicit IDs at the existing manifestation boundary. Absence
+    from this scoped comparison is NOT proof of authorization or validity.
+    """
+    findings = validate_relational_lineage(graph) + validate_sandhi_extension(graph, required=True)
+    if findings:
+        return {"decision": "STOP_INVALID_GENEALOGY", "conflicts": [], "matched": [],
+                "findings": findings, "authorized": False}
+    rows = graph[_LINEAGE_KEY]["rows"]
+    requested = set(identities)
+    matches = {}
+    for identity, row in rows.items():
+        base = _LINEAGE_PREFIX + "REC-" + identity
+        variants = {base + "-VAR-" + value[:16] for value in row["source_record_sha256"].values()}
+        if requested.intersection({identity, base, *variants}) and row["conflict_dependencies"]:
+            matches[identity] = row["conflict_dependencies"]
+    return {"decision": "STOP_CONFLICT_REVIEW" if matches else "NO_KNOWN_SANDHI_CONFLICT",
+            "conflicts": sorted({c for refs in matches.values() for c in refs}),
+            "matched": sorted(matches), "authorized": False, "findings": []}
+
+
 def validate_genealogy_graph(graph: Any) -> dict[str, Any]:
     """Validate graph identities, provenance, edges and rule-to-foundation traceability."""
     findings: list[dict[str, str]] = []
@@ -1078,6 +1281,7 @@ def validate_genealogy_graph(graph: Any) -> dict[str, Any]:
         findings.extend(validate_discipline_primary_sources(graph)["findings"])
     findings.extend(validate_validation_reopenings(nodes, edges))
     findings.extend(validate_relational_lineage(graph))
+    findings.extend(validate_sandhi_extension(graph))
 
     errors = [item for item in findings if item["severity"] == "ERROR"]
     return {

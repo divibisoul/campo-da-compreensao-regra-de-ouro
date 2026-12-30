@@ -680,7 +680,7 @@ def assess_manifestation(
         }
     governed = record.get("governed_elements")
     try:
-        _normalize_element_refs(governed)
+        governed = _normalize_element_refs(governed)
     except (TypeError, ValueError) as exc:
         findings.append(f"GOVERNED_ELEMENTS_INVALID:{exc}")
         return {
@@ -694,6 +694,26 @@ def assess_manifestation(
             "history_integrity": "PASS",
             "history_event_count": len(record["history"]),
         }
+
+    # S4 is an additional negative gate, never a new promotion authority.
+    # Explicit governed IDs and historical rule_id both participate; unrelated
+    # claims continue through the existing mechanism/evidence/runtime checks.
+    from .genealogy_graph import load_genealogy_graph, inspect_sandhi_promotion
+    identities = [item["id"] for item in governed]
+    if isinstance(record.get("rule_id"), str):
+        identities.append(record["rule_id"].strip())
+    try:
+        sandhi_review = inspect_sandhi_promotion(load_genealogy_graph(), identities)
+    except (OSError, TypeError, ValueError, KeyError, RecursionError) as exc:
+        sandhi_review = {"decision": "STOP_INVALID_GENEALOGY", "conflicts": [],
+                         "matched": [], "authorized": False, "findings": [type(exc).__name__]}
+    if sandhi_review["decision"] != "NO_KNOWN_SANDHI_CONFLICT":
+        return {"capability_id": record.get("capability_id"), "rule_id": record.get("rule_id"),
+                "state": "BLOQUEADA", "epistemic_state": "BLOQUEADO",
+                "engineering_state": "NOT_RUN", "findings": ["SANDHI_PROMOTION_STOP"],
+                "capability_claim_allowed": False, "runtime_operating_claim_allowed": False,
+                "history_integrity": "PASS", "history_event_count": len(record["history"]),
+                "sandhi_review": sandhi_review}
 
     comprehension = record.get("comprehension")
     understood = isinstance(comprehension, dict) and all(

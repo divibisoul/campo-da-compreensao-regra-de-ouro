@@ -518,7 +518,7 @@ def inspect_cumulative_governance(*, relational_preflight: dict[str, Any] | None
     validate a semantic claim, or create a new persistence authority.
     """
     from importlib.resources import files
-    from .genealogy_graph import validate_genealogy_graph, expansion_frontier, validate_relational_lineage
+    from .genealogy_graph import validate_genealogy_graph, expansion_frontier, validate_relational_lineage, validate_sandhi_extension, SANDHI_SOURCE, SANDHI_SOURCE_SHA256
     from .matrix_27 import validate_27_position_matrix
 
     resources = {
@@ -544,6 +544,11 @@ def inspect_cumulative_governance(*, relational_preflight: dict[str, Any] | None
             }
             if name == "genealogy" and checked.get("valid") is True:
                 result["artifacts"][name]["unresolved_frontier"] = expansion_frontier(artifact)
+                result["findings"].extend({**f, "artifact": "genealogy"}
+                                          for f in validate_sandhi_extension(artifact, required=True))
+                sandhi_source = root / SANDHI_SOURCE
+                if sandhi_source.is_file() and hashlib.sha256(sandhi_source.read_bytes()).hexdigest() != SANDHI_SOURCE_SHA256:
+                    result["findings"].append({"code": "SANDHI_SOURCE_PARITY_MISMATCH", "artifact": "genealogy"})
                 packaged_core = files("ccro_cycle.data").joinpath("relational-core.v1.json").read_bytes()
                 root_core = root / "data" / "relational-core.v1.json"
                 active_raw = root_core.read_bytes() if root_core.is_file() else packaged_core

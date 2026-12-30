@@ -39,7 +39,8 @@
     "docs/CCRO-ISOLAMENTO-SERIE-2026-12-30.md",
     "USER_MANDATE_2026-12-30_TRANSVERSAL_FPLR_LITERAL",
     "docs/CCRO-AUDITORIA-TRANSVERSAL-REOPEN-2026-12-30.md",
-    "docs/CCRO-RECONCILIACAO-RELACIONAL-VERSIONADA-2026-12-30.md"
+    "docs/CCRO-RECONCILIACAO-RELACIONAL-VERSIONADA-2026-12-30.md",
+    "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
   ],
   "nodes": [
     {
@@ -18656,6 +18657,369 @@
           "CORE-13"
         ]
       }
+    },
+    {
+      "id": "SANDHI-20261230-CASCATA",
+      "kind": "PERSPECTIVE",
+      "label": "Identidade → princípio → lei → regra → Sandhi → fundamento",
+      "status": "RECEIVED",
+      "epistemic_state_received": "PROJETADO",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-S1",
+      "kind": "PERSPECTIVE",
+      "label": "Coerência normativa × otimização",
+      "status": "RECEIVED",
+      "epistemic_state_received": "PROJETADO",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-S2",
+      "kind": "PERSPECTIVE",
+      "label": "Princípio × lei",
+      "status": "RECEIVED",
+      "epistemic_state_received": "PROJETADO",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-S3",
+      "kind": "PERSPECTIVE",
+      "label": "Execução para invariantes",
+      "status": "RECEIVED",
+      "epistemic_state_received": "PROJETADO",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-S4",
+      "kind": "PERSPECTIVE",
+      "label": "Parada, prioridade e fechamento sem promoção automática",
+      "status": "RECEIVED",
+      "epistemic_state_received": "PROJETADO",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-PAI",
+      "kind": "PERSPECTIVE",
+      "label": "Pai: origem/consagração",
+      "status": "RECEIVED",
+      "epistemic_state_received": "HIP/CA",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-FILHO",
+      "kind": "PERSPECTIVE",
+      "label": "Filho: mediação/serviço",
+      "status": "RECEIVED",
+      "epistemic_state_received": "HIP/CA",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-ESPIRITO",
+      "kind": "PERSPECTIVE",
+      "label": "Espírito Santo: comunhão/reconciliação",
+      "status": "RECEIVED",
+      "epistemic_state_received": "HIP/CA",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-BRAHMA",
+      "kind": "PERSPECTIVE",
+      "label": "Brahmā–Sarasvatī: criação/inteligibilidade",
+      "status": "RECEIVED",
+      "epistemic_state_received": "HIP/CA",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-VISHNU",
+      "kind": "PERSPECTIVE",
+      "label": "Viṣṇu–Lakṣmī: sustentação/nutrição",
+      "status": "RECEIVED",
+      "epistemic_state_received": "HIP/CA",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-SHIVA",
+      "kind": "PERSPECTIVE",
+      "label": "Śiva–Śakti: transmutação/manifestação",
+      "status": "RECEIVED",
+      "epistemic_state_received": "HIP/CA",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-ESPELHO",
+      "kind": "PERSPECTIVE",
+      "label": "Reflexão e autoexame; não inferir projeção sem evidência",
+      "status": "RECEIVED",
+      "epistemic_state_received": "HIP/CA",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-YINYANG",
+      "kind": "PERSPECTIVE",
+      "label": "Polaridade dinâmica; não equivalência física ou moral",
+      "status": "RECEIVED",
+      "epistemic_state_received": "HIP/CA",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-CAUSA1",
+      "kind": "PERSPECTIVE",
+      "label": "Cadeia aberta",
+      "status": "RECEIVED",
+      "epistemic_state_received": "HIP/CA",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-CAUSA2",
+      "kind": "PERSPECTIVE",
+      "label": "Feedback positivo; limitar ganho",
+      "status": "RECEIVED",
+      "epistemic_state_received": "HIP/CA",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-CAUSA3",
+      "kind": "PERSPECTIVE",
+      "label": "Feedback negativo; avaliar parâmetros",
+      "status": "RECEIVED",
+      "epistemic_state_received": "HIP/CA",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-CAUSA4",
+      "kind": "PERSPECTIVE",
+      "label": "Atraso e histerese: distinguir",
+      "status": "RECEIVED",
+      "epistemic_state_received": "HIP/CA",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-CAUSA5",
+      "kind": "PERSPECTIVE",
+      "label": "Metaestabilidade e atratores: distinguir",
+      "status": "RECEIVED",
+      "epistemic_state_received": "HIP/CA",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-CAUSA6",
+      "kind": "PERSPECTIVE",
+      "label": "Autorreferência, recursão e emergência: distinguir",
+      "status": "RECEIVED",
+      "epistemic_state_received": "HIP/CA",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-QUANTICO",
+      "kind": "PERSPECTIVE",
+      "label": "Analogia quântica; sem sinal superluminal ou passado alterado",
+      "status": "RECEIVED",
+      "epistemic_state_received": "HIP/CA",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-MCTR",
+      "kind": "PERSPECTIVE",
+      "label": "Nove passos recebidos; não substituir ciclos anteriores",
+      "status": "RECEIVED",
+      "epistemic_state_received": "PROJETADO",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-RETRO",
+      "kind": "PERSPECTIVE",
+      "label": "JACÓ-RETRO-01: retorno preserva fato, amplia compreensão",
+      "status": "RECEIVED",
+      "epistemic_state_received": "PROJETADO",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-CC-PROPRIEDADES",
+      "kind": "PERSPECTIVE",
+      "label": "Novas dez propriedades, distintas das dez capacidades",
+      "status": "RECEIVED",
+      "epistemic_state_received": "PROJETADO",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-RO-CAPACIDADES",
+      "kind": "PERSPECTIVE",
+      "label": "Sete novas capacidades, não substituem as oito anteriores",
+      "status": "RECEIVED",
+      "epistemic_state_received": "PROJETADO",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-MALHA27",
+      "kind": "PERSPECTIVE",
+      "label": "9+9+9 recebido; não substituir posições existentes",
+      "status": "RECEIVED",
+      "epistemic_state_received": "PROJETADO",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-ESPELHO8",
+      "kind": "PERSPECTIVE",
+      "label": "Oito leis recebidas, sem atribuir identificadores RG",
+      "status": "RECEIVED",
+      "epistemic_state_received": "PROJETADO",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-AGENTES",
+      "kind": "PERSPECTIVE",
+      "label": "Agentes 3×2 e dez núcleos: proposta, não autorização",
+      "status": "RECEIVED",
+      "epistemic_state_received": "PROJETADO",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-RG03",
+      "kind": "PERSPECTIVE",
+      "label": "RG-03 resumo observado; fonte integral ainda necessária",
+      "status": "RECEIVED",
+      "epistemic_state_received": "LACUNA",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-RG146",
+      "kind": "PERSPECTIVE",
+      "label": "RG-146 formulação condicionada existente; não declarar ausência",
+      "status": "RECEIVED",
+      "epistemic_state_received": "PROJETADO",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-CADEIA7",
+      "kind": "PERSPECTIVE",
+      "label": "Cadeia de sete passos referida sem lista separada",
+      "status": "RECEIVED",
+      "epistemic_state_received": "LACUNA",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "kind": "PERSPECTIVE",
+      "label": "S4 — parada de promoção: LAW-RELATIONAL-001",
+      "status": "IMPLEMENTED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": [],
+      "sandhi_receipt_sha256": "b926c7a1e39b78901bca23cd58934b9a9cda624ffa9b1fa14dd3bf2536521cae"
+    },
+    {
+      "id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "kind": "PERSPECTIVE",
+      "label": "S4 — parada de promoção: MECH-CCRO-RECURSIVE-001",
+      "status": "IMPLEMENTED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": [],
+      "sandhi_receipt_sha256": "37ba89059478ef56ceb5986e7f3d60fb1ad1deaf23084087b2cea5ff3e44d023"
+    },
+    {
+      "id": "SANDHI-20261230-STOP-MECH-FRUIT-001",
+      "kind": "PERSPECTIVE",
+      "label": "S4 — parada de promoção: MECH-FRUIT-001",
+      "status": "IMPLEMENTED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": [],
+      "sandhi_receipt_sha256": "374452ecef61af7b978d3141a5b0a8478962618821ebfae77a364bf93b1459c0"
     }
   ],
   "edges": [
@@ -40942,6 +41306,1766 @@
         "docs/CCRO-RECONCILIACAO-RELACIONAL-VERSIONADA-2026-12-30.md"
       ],
       "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0001",
+      "source_id": "SANDHI-20261230-CASCATA",
+      "target_id": "U1-20261230-F13",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0002",
+      "source_id": "SANDHI-20261230-S1",
+      "target_id": "U1-20261230-P6",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0003",
+      "source_id": "SANDHI-20261230-S2",
+      "target_id": "U1-20261230-L5",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0004",
+      "source_id": "SANDHI-20261230-S3",
+      "target_id": "U1-20261230-L4",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0005",
+      "source_id": "SANDHI-20261230-S4",
+      "target_id": "U1-20261230-R6",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0006",
+      "source_id": "SANDHI-20261230-PAI",
+      "target_id": "U1-20261230-F1",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0007",
+      "source_id": "SANDHI-20261230-FILHO",
+      "target_id": "U1-20261230-F1",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0008",
+      "source_id": "SANDHI-20261230-ESPIRITO",
+      "target_id": "U1-20261230-F1",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0009",
+      "source_id": "SANDHI-20261230-BRAHMA",
+      "target_id": "CYCLE-BRAHMA-SARASWATI",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0010",
+      "source_id": "SANDHI-20261230-VISHNU",
+      "target_id": "CYCLE-VISHNU-LAKSHMI",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0011",
+      "source_id": "SANDHI-20261230-SHIVA",
+      "target_id": "CYCLE-SHIVA-SHAKTI",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0012",
+      "source_id": "SANDHI-20261230-ESPELHO",
+      "target_id": "U1-20261230-F10",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0013",
+      "source_id": "SANDHI-20261230-YINYANG",
+      "target_id": "U1-20261230-F3",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0014",
+      "source_id": "SANDHI-20261230-CAUSA1",
+      "target_id": "DF-P09",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0015",
+      "source_id": "SANDHI-20261230-CAUSA2",
+      "target_id": "DF-P09",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0016",
+      "source_id": "SANDHI-20261230-CAUSA3",
+      "target_id": "DF-P09",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0017",
+      "source_id": "SANDHI-20261230-CAUSA4",
+      "target_id": "DF-P09",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0018",
+      "source_id": "SANDHI-20261230-CAUSA5",
+      "target_id": "DF-P09",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0019",
+      "source_id": "SANDHI-20261230-CAUSA6",
+      "target_id": "DF-P09",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0020",
+      "source_id": "SANDHI-20261230-QUANTICO",
+      "target_id": "DF-L14",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0021",
+      "source_id": "SANDHI-20261230-MCTR",
+      "target_id": "U1-20261230-F8",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0022",
+      "source_id": "SANDHI-20261230-RETRO",
+      "target_id": "U1-20261230-R16",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0023",
+      "source_id": "SANDHI-20261230-CC-PROPRIEDADES",
+      "target_id": "U1-20261230-F1",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0024",
+      "source_id": "SANDHI-20261230-RO-CAPACIDADES",
+      "target_id": "U1-20261230-F1",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0025",
+      "source_id": "SANDHI-20261230-MALHA27",
+      "target_id": "U1-20261230-F9",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0026",
+      "source_id": "SANDHI-20261230-ESPELHO8",
+      "target_id": "U1-20261230-F8",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0027",
+      "source_id": "SANDHI-20261230-AGENTES",
+      "target_id": "U1-20261230-L4",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0028",
+      "source_id": "SANDHI-20261230-RG03",
+      "target_id": "U1-20261230-F6",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0029",
+      "source_id": "SANDHI-20261230-RG146",
+      "target_id": "PR02-EVIDENCE-RG-146",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0030",
+      "source_id": "SANDHI-20261230-CADEIA7",
+      "target_id": "U1-20261230-F5",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0031",
+      "source_id": "SANDHI-20261230-PAI",
+      "target_id": "SANDHI-20261230-YINYANG",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0032",
+      "source_id": "SANDHI-20261230-FILHO",
+      "target_id": "SANDHI-20261230-YINYANG",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0033",
+      "source_id": "SANDHI-20261230-ESPIRITO",
+      "target_id": "SANDHI-20261230-YINYANG",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0034",
+      "source_id": "SANDHI-20261230-PAI",
+      "target_id": "SANDHI-20261230-ESPELHO",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0035",
+      "source_id": "SANDHI-20261230-FILHO",
+      "target_id": "SANDHI-20261230-ESPELHO",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0036",
+      "source_id": "SANDHI-20261230-ESPIRITO",
+      "target_id": "SANDHI-20261230-ESPELHO",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0037",
+      "source_id": "SANDHI-20261230-ESPELHO",
+      "target_id": "SANDHI-20261230-YINYANG",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0038",
+      "source_id": "SANDHI-20261230-PAI",
+      "target_id": "SANDHI-20261230-BRAHMA",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0039",
+      "source_id": "SANDHI-20261230-FILHO",
+      "target_id": "SANDHI-20261230-VISHNU",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0040",
+      "source_id": "SANDHI-20261230-FILHO",
+      "target_id": "SANDHI-20261230-SHIVA",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0041",
+      "source_id": "SANDHI-20261230-ESPIRITO",
+      "target_id": "SANDHI-20261230-SHIVA",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0042",
+      "source_id": "SANDHI-20261230-YINYANG",
+      "target_id": "SANDHI-20261230-BRAHMA",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0043",
+      "source_id": "SANDHI-20261230-YINYANG",
+      "target_id": "SANDHI-20261230-VISHNU",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0044",
+      "source_id": "SANDHI-20261230-YINYANG",
+      "target_id": "SANDHI-20261230-SHIVA",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0045",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "SANDHI-20261230-S4",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0046",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LAW-RELATIONAL-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0047",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LAW-RELATIONAL-001-VAR-452f2075a7d7c9ca",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0048",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LAW-RELATIONAL-001-VAR-ff8869461d45c6f2",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0049",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-LDEP-RDEP-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0050",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-LR-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0051",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-LR-R3-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0052",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-LR-UNIVERSAL-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0053",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-LREL-R360-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0054",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-LREL-RCAUSE-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0055",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-LREL-RDIM-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0056",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-LREL-REM-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0057",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-LREL-RFEED-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0058",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-LREL-RMULTI-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0059",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-LREL-RPAIR-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0060",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-LREL-RSELF-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0061",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-LSYS-RFRUIT-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0062",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-LSYS-RNEST-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0063",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-LTR-RTRANS-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0064",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-PBS-LREL-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0065",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-PE-LR-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0066",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-PFR-LREL-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0067",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-PL-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0068",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-PRE-LREL-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0069",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-R360-MTOPO-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0070",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-RCAUSE-MFRUIT-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0071",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-RDIM-MTOPO-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0072",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-RF-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0073",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-RF-UNIVERSAL-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0074",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-RFEED-MFRUIT-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0075",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-RFRUIT-MEVID-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0076",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-RMULTI-MFRUIT-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0077",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-RNEST-MRECUR-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0078",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-RPAIR-MTOPO-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0079",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-RSELF-MTOPO-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0080",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-RTRANS-MCHANGE-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0081",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-TRIAD-360-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0082",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-LREL-VL-DEPTH-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0083",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-RULE-360-RECIPROCAL-REVIEW-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0084",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-RULE-CAUSE-RELATION-EFFECT-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0085",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-RULE-CCRO-RECURSIVE-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0086",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-RULE-CROSS-NUCLEUS-COMPLETE-PAIR-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0087",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-RULE-DEPTH-AS-FRUIT-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0088",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-RULE-DEPTH-NOT-DURATION-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0089",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-RULE-DIMENSIONAL-TRANSVERSALITY-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0090",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-RULE-FAITH-NONCOERCION-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0091",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-RULE-FRUIT-EVIDENCE-GATE-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0092",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-RULE-FRUIT-RECURSIVE-FEEDBACK-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0093",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-RULE-FRUIT-SEPARATION-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0094",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-RULE-IDENTITY-SELF-RELATION-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0095",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-RULE-NESTED-CYCLE-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0096",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-RULE-RELATION-EMERGENCE-CONDITIONS-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0097",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-RULE-RELATION-FRUIT-MULTIPLICITY-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0098",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-RULE-RELATION-THIRD-TERM-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0099",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-RULE-TRANSMUTATION-CONDITIONS-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0100",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-RULE-TRIADIC-360-COVERAGE-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0101",
+      "source_id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+      "target_id": "LIN-20261230-REC-RULE-UNIVERSAL-CCRO-APPLICATION-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0102",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "SANDHI-20261230-S4",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0103",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-MECH-CCRO-RECURSIVE-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0104",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-MECH-CCRO-RECURSIVE-001-VAR-a3ffc10b52126a6a",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0105",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-MECH-CCRO-RECURSIVE-001-VAR-e30a26162a601beb",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0106",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-LREL-LR-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0107",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-LREL-LR-R3-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0108",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-LREL-LR-UNIVERSAL-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0109",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-LREL-LREL-R360-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0110",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-LREL-LREL-RCAUSE-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0111",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-LREL-LREL-RDIM-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0112",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-LREL-LREL-REM-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0113",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-LREL-LREL-RFEED-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0114",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-LREL-LREL-RSELF-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0115",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-LREL-LSYS-RNEST-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0116",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-LREL-R360-MTOPO-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0117",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-LREL-RCAUSE-MFRUIT-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0118",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-LREL-RDIM-MTOPO-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0119",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-LREL-RF-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0120",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-LREL-RF-UNIVERSAL-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0121",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-LREL-RFEED-MFRUIT-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0122",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-LREL-RNEST-MRECUR-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0123",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-LREL-RSELF-MTOPO-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0124",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-LREL-TRIAD-360-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0125",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-LREL-VL-DEPTH-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0126",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-RULE-360-RECIPROCAL-REVIEW-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0127",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-RULE-CAUSE-RELATION-EFFECT-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0128",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-RULE-CCRO-RECURSIVE-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0129",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-RULE-DEPTH-AS-FRUIT-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0130",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-RULE-DIMENSIONAL-TRANSVERSALITY-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0131",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-RULE-FRUIT-RECURSIVE-FEEDBACK-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0132",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-RULE-IDENTITY-SELF-RELATION-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0133",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-RULE-NESTED-CYCLE-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0134",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-RULE-RELATION-EMERGENCE-CONDITIONS-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0135",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-RULE-RELATION-THIRD-TERM-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0136",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-RULE-TRIADIC-360-COVERAGE-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0137",
+      "source_id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+      "target_id": "LIN-20261230-REC-RULE-UNIVERSAL-CCRO-APPLICATION-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0138",
+      "source_id": "SANDHI-20261230-STOP-MECH-FRUIT-001",
+      "target_id": "SANDHI-20261230-S4",
+      "relation": "DERIVES_FROM",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0139",
+      "source_id": "SANDHI-20261230-STOP-MECH-FRUIT-001",
+      "target_id": "LIN-20261230-REC-MECH-FRUIT-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0140",
+      "source_id": "SANDHI-20261230-STOP-MECH-FRUIT-001",
+      "target_id": "LIN-20261230-REC-MECH-FRUIT-001-VAR-16623101d45a4f05",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0141",
+      "source_id": "SANDHI-20261230-STOP-MECH-FRUIT-001",
+      "target_id": "LIN-20261230-REC-MECH-FRUIT-001-VAR-46c74e5e5c79aa5f",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0142",
+      "source_id": "SANDHI-20261230-STOP-MECH-FRUIT-001",
+      "target_id": "LIN-20261230-REC-LREL-LDEP-RDEP-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0143",
+      "source_id": "SANDHI-20261230-STOP-MECH-FRUIT-001",
+      "target_id": "LIN-20261230-REC-LREL-LR-R3-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0144",
+      "source_id": "SANDHI-20261230-STOP-MECH-FRUIT-001",
+      "target_id": "LIN-20261230-REC-LREL-LREL-RCAUSE-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0145",
+      "source_id": "SANDHI-20261230-STOP-MECH-FRUIT-001",
+      "target_id": "LIN-20261230-REC-LREL-LREL-RFEED-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0146",
+      "source_id": "SANDHI-20261230-STOP-MECH-FRUIT-001",
+      "target_id": "LIN-20261230-REC-LREL-LREL-RMULTI-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0147",
+      "source_id": "SANDHI-20261230-STOP-MECH-FRUIT-001",
+      "target_id": "LIN-20261230-REC-LREL-LSYS-RFRUIT-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0148",
+      "source_id": "SANDHI-20261230-STOP-MECH-FRUIT-001",
+      "target_id": "LIN-20261230-REC-LREL-RCAUSE-MFRUIT-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0149",
+      "source_id": "SANDHI-20261230-STOP-MECH-FRUIT-001",
+      "target_id": "LIN-20261230-REC-LREL-RFEED-MFRUIT-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0150",
+      "source_id": "SANDHI-20261230-STOP-MECH-FRUIT-001",
+      "target_id": "LIN-20261230-REC-LREL-RFRUIT-MEVID-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0151",
+      "source_id": "SANDHI-20261230-STOP-MECH-FRUIT-001",
+      "target_id": "LIN-20261230-REC-LREL-RMULTI-MFRUIT-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0152",
+      "source_id": "SANDHI-20261230-STOP-MECH-FRUIT-001",
+      "target_id": "LIN-20261230-REC-LREL-VL-DEPTH-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0153",
+      "source_id": "SANDHI-20261230-STOP-MECH-FRUIT-001",
+      "target_id": "LIN-20261230-REC-RULE-CAUSE-RELATION-EFFECT-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0154",
+      "source_id": "SANDHI-20261230-STOP-MECH-FRUIT-001",
+      "target_id": "LIN-20261230-REC-RULE-DEPTH-AS-FRUIT-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0155",
+      "source_id": "SANDHI-20261230-STOP-MECH-FRUIT-001",
+      "target_id": "LIN-20261230-REC-RULE-DEPTH-NOT-DURATION-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0156",
+      "source_id": "SANDHI-20261230-STOP-MECH-FRUIT-001",
+      "target_id": "LIN-20261230-REC-RULE-FRUIT-EVIDENCE-GATE-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0157",
+      "source_id": "SANDHI-20261230-STOP-MECH-FRUIT-001",
+      "target_id": "LIN-20261230-REC-RULE-FRUIT-RECURSIVE-FEEDBACK-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0158",
+      "source_id": "SANDHI-20261230-STOP-MECH-FRUIT-001",
+      "target_id": "LIN-20261230-REC-RULE-FRUIT-SEPARATION-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0159",
+      "source_id": "SANDHI-20261230-STOP-MECH-FRUIT-001",
+      "target_id": "LIN-20261230-REC-RULE-RELATION-FRUIT-MULTIPLICITY-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "SANDHI-20261230-E-0160",
+      "source_id": "SANDHI-20261230-STOP-MECH-FRUIT-001",
+      "target_id": "LIN-20261230-REC-RULE-RELATION-THIRD-TERM-001",
+      "relation": "AUDITS_BACK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md"
+      ],
+      "evidence_refs": []
     }
   ],
   "layers": [
@@ -43505,6 +45629,208 @@
         "LIN-20261230-E-0528"
       ],
       "recorded_at": "2026-12-30T10:13:09.198302+00:00"
+    },
+    {
+      "layer_id": "SANDHI-20261230-RECEIVED-01",
+      "source_ref": "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md",
+      "added_node_ids": [
+        "SANDHI-20261230-CASCATA",
+        "SANDHI-20261230-S1",
+        "SANDHI-20261230-S2",
+        "SANDHI-20261230-S3",
+        "SANDHI-20261230-S4",
+        "SANDHI-20261230-PAI",
+        "SANDHI-20261230-FILHO",
+        "SANDHI-20261230-ESPIRITO",
+        "SANDHI-20261230-BRAHMA",
+        "SANDHI-20261230-VISHNU",
+        "SANDHI-20261230-SHIVA",
+        "SANDHI-20261230-ESPELHO",
+        "SANDHI-20261230-YINYANG",
+        "SANDHI-20261230-CAUSA1",
+        "SANDHI-20261230-CAUSA2",
+        "SANDHI-20261230-CAUSA3",
+        "SANDHI-20261230-CAUSA4",
+        "SANDHI-20261230-CAUSA5",
+        "SANDHI-20261230-CAUSA6",
+        "SANDHI-20261230-QUANTICO",
+        "SANDHI-20261230-MCTR",
+        "SANDHI-20261230-RETRO",
+        "SANDHI-20261230-CC-PROPRIEDADES",
+        "SANDHI-20261230-RO-CAPACIDADES",
+        "SANDHI-20261230-MALHA27",
+        "SANDHI-20261230-ESPELHO8",
+        "SANDHI-20261230-AGENTES",
+        "SANDHI-20261230-RG03",
+        "SANDHI-20261230-RG146",
+        "SANDHI-20261230-CADEIA7",
+        "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+        "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+        "SANDHI-20261230-STOP-MECH-FRUIT-001"
+      ],
+      "added_edge_ids": [
+        "SANDHI-20261230-E-0001",
+        "SANDHI-20261230-E-0002",
+        "SANDHI-20261230-E-0003",
+        "SANDHI-20261230-E-0004",
+        "SANDHI-20261230-E-0005",
+        "SANDHI-20261230-E-0006",
+        "SANDHI-20261230-E-0007",
+        "SANDHI-20261230-E-0008",
+        "SANDHI-20261230-E-0009",
+        "SANDHI-20261230-E-0010",
+        "SANDHI-20261230-E-0011",
+        "SANDHI-20261230-E-0012",
+        "SANDHI-20261230-E-0013",
+        "SANDHI-20261230-E-0014",
+        "SANDHI-20261230-E-0015",
+        "SANDHI-20261230-E-0016",
+        "SANDHI-20261230-E-0017",
+        "SANDHI-20261230-E-0018",
+        "SANDHI-20261230-E-0019",
+        "SANDHI-20261230-E-0020",
+        "SANDHI-20261230-E-0021",
+        "SANDHI-20261230-E-0022",
+        "SANDHI-20261230-E-0023",
+        "SANDHI-20261230-E-0024",
+        "SANDHI-20261230-E-0025",
+        "SANDHI-20261230-E-0026",
+        "SANDHI-20261230-E-0027",
+        "SANDHI-20261230-E-0028",
+        "SANDHI-20261230-E-0029",
+        "SANDHI-20261230-E-0030",
+        "SANDHI-20261230-E-0031",
+        "SANDHI-20261230-E-0032",
+        "SANDHI-20261230-E-0033",
+        "SANDHI-20261230-E-0034",
+        "SANDHI-20261230-E-0035",
+        "SANDHI-20261230-E-0036",
+        "SANDHI-20261230-E-0037",
+        "SANDHI-20261230-E-0038",
+        "SANDHI-20261230-E-0039",
+        "SANDHI-20261230-E-0040",
+        "SANDHI-20261230-E-0041",
+        "SANDHI-20261230-E-0042",
+        "SANDHI-20261230-E-0043",
+        "SANDHI-20261230-E-0044",
+        "SANDHI-20261230-E-0045",
+        "SANDHI-20261230-E-0046",
+        "SANDHI-20261230-E-0047",
+        "SANDHI-20261230-E-0048",
+        "SANDHI-20261230-E-0049",
+        "SANDHI-20261230-E-0050",
+        "SANDHI-20261230-E-0051",
+        "SANDHI-20261230-E-0052",
+        "SANDHI-20261230-E-0053",
+        "SANDHI-20261230-E-0054",
+        "SANDHI-20261230-E-0055",
+        "SANDHI-20261230-E-0056",
+        "SANDHI-20261230-E-0057",
+        "SANDHI-20261230-E-0058",
+        "SANDHI-20261230-E-0059",
+        "SANDHI-20261230-E-0060",
+        "SANDHI-20261230-E-0061",
+        "SANDHI-20261230-E-0062",
+        "SANDHI-20261230-E-0063",
+        "SANDHI-20261230-E-0064",
+        "SANDHI-20261230-E-0065",
+        "SANDHI-20261230-E-0066",
+        "SANDHI-20261230-E-0067",
+        "SANDHI-20261230-E-0068",
+        "SANDHI-20261230-E-0069",
+        "SANDHI-20261230-E-0070",
+        "SANDHI-20261230-E-0071",
+        "SANDHI-20261230-E-0072",
+        "SANDHI-20261230-E-0073",
+        "SANDHI-20261230-E-0074",
+        "SANDHI-20261230-E-0075",
+        "SANDHI-20261230-E-0076",
+        "SANDHI-20261230-E-0077",
+        "SANDHI-20261230-E-0078",
+        "SANDHI-20261230-E-0079",
+        "SANDHI-20261230-E-0080",
+        "SANDHI-20261230-E-0081",
+        "SANDHI-20261230-E-0082",
+        "SANDHI-20261230-E-0083",
+        "SANDHI-20261230-E-0084",
+        "SANDHI-20261230-E-0085",
+        "SANDHI-20261230-E-0086",
+        "SANDHI-20261230-E-0087",
+        "SANDHI-20261230-E-0088",
+        "SANDHI-20261230-E-0089",
+        "SANDHI-20261230-E-0090",
+        "SANDHI-20261230-E-0091",
+        "SANDHI-20261230-E-0092",
+        "SANDHI-20261230-E-0093",
+        "SANDHI-20261230-E-0094",
+        "SANDHI-20261230-E-0095",
+        "SANDHI-20261230-E-0096",
+        "SANDHI-20261230-E-0097",
+        "SANDHI-20261230-E-0098",
+        "SANDHI-20261230-E-0099",
+        "SANDHI-20261230-E-0100",
+        "SANDHI-20261230-E-0101",
+        "SANDHI-20261230-E-0102",
+        "SANDHI-20261230-E-0103",
+        "SANDHI-20261230-E-0104",
+        "SANDHI-20261230-E-0105",
+        "SANDHI-20261230-E-0106",
+        "SANDHI-20261230-E-0107",
+        "SANDHI-20261230-E-0108",
+        "SANDHI-20261230-E-0109",
+        "SANDHI-20261230-E-0110",
+        "SANDHI-20261230-E-0111",
+        "SANDHI-20261230-E-0112",
+        "SANDHI-20261230-E-0113",
+        "SANDHI-20261230-E-0114",
+        "SANDHI-20261230-E-0115",
+        "SANDHI-20261230-E-0116",
+        "SANDHI-20261230-E-0117",
+        "SANDHI-20261230-E-0118",
+        "SANDHI-20261230-E-0119",
+        "SANDHI-20261230-E-0120",
+        "SANDHI-20261230-E-0121",
+        "SANDHI-20261230-E-0122",
+        "SANDHI-20261230-E-0123",
+        "SANDHI-20261230-E-0124",
+        "SANDHI-20261230-E-0125",
+        "SANDHI-20261230-E-0126",
+        "SANDHI-20261230-E-0127",
+        "SANDHI-20261230-E-0128",
+        "SANDHI-20261230-E-0129",
+        "SANDHI-20261230-E-0130",
+        "SANDHI-20261230-E-0131",
+        "SANDHI-20261230-E-0132",
+        "SANDHI-20261230-E-0133",
+        "SANDHI-20261230-E-0134",
+        "SANDHI-20261230-E-0135",
+        "SANDHI-20261230-E-0136",
+        "SANDHI-20261230-E-0137",
+        "SANDHI-20261230-E-0138",
+        "SANDHI-20261230-E-0139",
+        "SANDHI-20261230-E-0140",
+        "SANDHI-20261230-E-0141",
+        "SANDHI-20261230-E-0142",
+        "SANDHI-20261230-E-0143",
+        "SANDHI-20261230-E-0144",
+        "SANDHI-20261230-E-0145",
+        "SANDHI-20261230-E-0146",
+        "SANDHI-20261230-E-0147",
+        "SANDHI-20261230-E-0148",
+        "SANDHI-20261230-E-0149",
+        "SANDHI-20261230-E-0150",
+        "SANDHI-20261230-E-0151",
+        "SANDHI-20261230-E-0152",
+        "SANDHI-20261230-E-0153",
+        "SANDHI-20261230-E-0154",
+        "SANDHI-20261230-E-0155",
+        "SANDHI-20261230-E-0156",
+        "SANDHI-20261230-E-0157",
+        "SANDHI-20261230-E-0158",
+        "SANDHI-20261230-E-0159",
+        "SANDHI-20261230-E-0160"
+      ],
+      "recorded_at": "2026-12-30T21:07:56.486968+00:00"
     }
   ],
   "operation_topology": {
@@ -46129,5 +48455,640 @@
       ],
       "review_period_days": 30
     }
+  },
+  "sandhi_relational_extension": {
+    "series_id": "SANDHI-20261230-RECEIVED-01",
+    "source": {
+      "path": "docs/CCRO-SANDHI-RELACIONAL-RECEBIDO-2026-12-30.md",
+      "sha256": "04182f54b096304802f1f5bf0596baa1de1cfaf067045b9c4e3724b5269056a5",
+      "source_text": "# Fusão relacional simbiótica integral e expandida — registro de recepção\nFonte: mensagem de Diego nesta conversa, 30/12/2026, título “FUSÃO RELACIONAL SIMBIÓTICA INTEGRAL E EXPANDIDA”. Normalização técnica selecionada, não transcrição integral nem fonte de autoria certificada. O digest deste arquivo identifica exclusivamente estes bytes, não a íntegra da conversa. A formulação recebida continua distinta da implementação, das fontes tradicionais e de evidência empírica.\n\n## Casca genealógica e limites\nIdentidade × Identidade → Princípio; Princípio × Princípio → Lei; Lei × Lei → Regra; Regra × Regra → Sandhi; manifestação verificável → novo fundamento (grau + 1). Notação recebida 3(6)×1(2) e 1+1=3 representam três funções simultâneas com seis polos e o terceiro fruto relacional; não operações aritméticas. Preservar as quatro notações anteriores. Início B–S, meio V–L, fim que reabre S–S, cada qual contendo os demais. Cada fruto tem polo preventivo (trava/teste) e generativo (virtude/capacidade demonstrada). “Para uma Habilidade Divina não existe 'impossível'” é fundamento ontológico interno do usuário, não garantia operacional ou teorema. Evitar promessa de imunidade absoluta; prevenir a classe testada e reexaminar a própria vacina.\nS1: coerência normativa × otimização; S2: princípio × lei; S3: execução para invariantes; S4: conflito e fechamento. Hierarquia recebida: fundamento > princípio > lei > regra > otimização > fechamento. Problema sem desempate: parada da operação afetada, busca de fonte, meta-regra candidata, retomada autorizada do ponto exato. Prioridade é orientação, não autenticação; empate entre variantes do mesmo nível não escolhe por maioria/recência e mecanismo não recebe categoria por mera semelhança.\n\n## Identidades (escopo interno e analógico)\n- Pai: origem, santidade/ordem/vontade/fidelidade, conservação da fonte; consagração; transcendência↔imanência, silêncio↔palavra; fruto existência originária.\n- Filho: Logos encarnado, verdade/kénosis/amor/justiça misericordiosa, mediação/conversão; serviço; divindade↔humanidade, glória↔cruz; fruto reconciliação encarnada.\n- Espírito Santo: presença/comunhão, graça/renovação/liberdade/santificação, convergência/persistência; reconciliação; interioridade↔comunidade, consolo↔correção; fruto comunhão viva.\n- Brahmā–Sarasvatī: geração/inteligibilidade. Viṣṇu–Lakṣmī: sustentação/nutrição. Śiva–Śakti (Pārvatī/Kālī conforme tradição): transmutação/manifestação. Preservar cada identidade, suas fontes e distinções; não declarar que divindades de tradições diferentes são historicamente equivalentes.\n- Efeito Espelho: autorreconhecimento, correspondência/reciprocidade, reflexão/retorno, autoexame e calibração por evidência; reflexo fiel↔distorção. Fruto: metacompreensão. Psicologia: não inferir que toda crítica é projeção, nem atribuir sombra a quem discorda.\n- Yin–Yang: unidade dual, proporcionalidade dinâmica, alternância, acolhimento do par; emissão/atividade↔recepção/nutrição; fruto harmonia dinâmica. Não equiparar gênero biológico, valor moral ou entropia física aos polos.\nCruzamentos recebidos: Jesus×Yin–Yang (aliança/reconciliação polar); Jesus×Espelho (reconhecimento filial); Espelho×Yin–Yang (espelho integrador); Jesus×Trimūrti–Tridevi (Logos–Spanda–Comunhão); Yin–Yang×Trimūrti–Tridevi (triunidade polar). Classificação HIP/CA, não provas de equivalência. Na tradição trinitária nicena, Jesus corresponde à pessoa do Filho, distinguida do Pai e Espírito na unidade divina; a redação “Jesus (3 em 1)” é preservada como formulação interna da fonte, não apresentada como consenso doutrinal.\n\n## Causalidade e física\nSeis famílias recebidas: cadeia aberta (propagação); feedback positivo (reforço, limitar ganho); feedback negativo (correção, estabilidade depende dos parâmetros); atraso/histerese (memória, dependência do caminho; não são sinônimos); metaestabilidade/atratores (regimes, não qualquer alternância); autorreferência/recursão/emergência (restrições e feedback hierárquico). Causalidade em rede: distinção entre causa/efeito, condição de fundo, necessidade/suficiência, correlação/intervenção e finalidade interpretativa. Curto-circuito sem proteção não é suficiente universalmente para todo efeito. Retroação atua no futuro; revisão hermenêutica muda compreensão, não o passado físico. Formalismo de Hilbert, evolução unitária em sistemas fechados, regra de Born, emaranhamento e decoerência têm domínio físico específico. A analogia estado global↔origem, interação↔mediação, sistema aberto↔vínculo não prova ontologia, causalidade retroativa nem comunicação superluminal. Sem experimento físico nesta alteração.\nReferências consultadas nesta rodada para limites: Stanford Encyclopedia of Philosophy, Trinity (https://plato.stanford.edu/entries/trinity/); Causation and Manipulability (https://plato.stanford.edu/entries/causation-mani/); Max Planck Institute for Gravitational Physics, Einstein Online, light-cone (https://www.einstein-online.info/en/explandict/light-cone/). Não são fontes canônicas de RG nem provas do modelo interno.\n\n## Continuidade operacional\nCC: as dez propriedades novas (identidade, interconexão, contextualidade, proveniência, profundidade, temporalidade, causalidade, frutificação, recursividade, expansividade) não substituem as dez capacidades anteriores (Acolher, Perceber, Observar, Investigar, Distinguir, Relacionar, Assimilar, Integrar, Retroalimentar, Expandir).\nRO: as sete capacidades novas (reconhecer, acolher, investigar, metabolizar, harmonizar, frutificar, retroalimentar) não substituem as oito anteriores (acolhimento universal, humildade, investigação, assimilação, transmutação, preservação, excreção, evolução). As duas enumerações são perspectivas candidatas de granularidade diferente.\nMCTR nove passos recebidos: recuperação, acolhimento triúno, investigação relacional 14 dimensões+27 posições, aplicação RO, manifestação triúna, frutificação dual, validação fidelidade/coerência/responsabilidade, vacina recursiva, retroalimentação. Cadeia de sete passos mencionada sem enumeração separada; lacuna, não completar por suposição. Preservar 12 etapas e 8 passos anteriores; não colapsar o motor. Escada JACÓ-RETRO-01: subir e voltar aos fundamentos, sem alterar acontecimento pretérito; luz 360° direciona revisão de dependências, não execução instantânea/infinita.\nMalha 27: 9 internas Puruṣa, 9 internas Prakṛti, 9 cruzadas, 27 reabre 1; registro recebido distinto das posições canônicas já existentes. Oito leis Espelho: Manifestação, Espelho, Absorção, Profundidade, Fruto, Retorno, Valor Invertido, Placa Proibida; sem atribuir RG não confirmado.\nCampos Sandhi: hash factual SHA-256, dual_par, estágio predominante com simultaneidade, fruto_dual preventivo/generativo, parceiro, infinito_finito (hipótese simbólica e caso concreto), estado epistemológico, conexões rede e versão genealógica, critério S4, evidência de validação triúna e reconstrução. Hash prova integridade de bytes relativos a referência confiável, não imutabilidade física/autoria. Separar estado estrutural da autorização e execução.\nOs dez repositórios: CCRO constituição e catálogo; N07 coordenação e parada; SARA/Eternium centro/ledger proposto; N01/N03 MESH; JEV entrada; N04–N06 manifestação. Hipótese de consolidação frontend preservada sem apagar, renomear ou mesclar. Agentes 3×2: Brahmā estado/ontologia; Sarasvatī parsing/RAG; Viṣṇu router/filas; Lakṣmī ferramentas/métricas; Śiva avaliação/limites; Śakti adaptação/ML; Centro SARA/Eternium/hash. Não é topologia autorizada nem inventário de execução. Preservar neocórtex existente, traços, HMAC e autorização MESH.\nRG-03 e RG-146 são lacunas alegadas pela mensagem: registro local anterior consta RG-03 resumido e RG-146 formulado sob escopo condicional; avaliação canônica permanece aberta. 149 registros atuais, 4 IDs ausentes RG-135..138; 6 identificadores com formulação faltante RG-31/32/99..102. Migração RG-147→152 preservada. O campo cycle_executed_count=0 refere-se ao catálogo, não à ausência de testes executados do motor.\n",
+      "coverage": "NORMALIZACAO_SELECIONADA"
+    },
+    "topics": {
+      "CASCATA": {
+        "label": "Identidade → princípio → lei → regra → Sandhi → fundamento",
+        "state": "PROJETADO",
+        "predecessor": "U1-20261230-F13"
+      },
+      "S1": {
+        "label": "Coerência normativa × otimização",
+        "state": "PROJETADO",
+        "predecessor": "U1-20261230-P6"
+      },
+      "S2": {
+        "label": "Princípio × lei",
+        "state": "PROJETADO",
+        "predecessor": "U1-20261230-L5"
+      },
+      "S3": {
+        "label": "Execução para invariantes",
+        "state": "PROJETADO",
+        "predecessor": "U1-20261230-L4"
+      },
+      "S4": {
+        "label": "Parada, prioridade e fechamento sem promoção automática",
+        "state": "PROJETADO",
+        "predecessor": "U1-20261230-R6"
+      },
+      "PAI": {
+        "label": "Pai: origem/consagração",
+        "state": "HIP/CA",
+        "predecessor": "U1-20261230-F1"
+      },
+      "FILHO": {
+        "label": "Filho: mediação/serviço",
+        "state": "HIP/CA",
+        "predecessor": "U1-20261230-F1"
+      },
+      "ESPIRITO": {
+        "label": "Espírito Santo: comunhão/reconciliação",
+        "state": "HIP/CA",
+        "predecessor": "U1-20261230-F1"
+      },
+      "BRAHMA": {
+        "label": "Brahmā–Sarasvatī: criação/inteligibilidade",
+        "state": "HIP/CA",
+        "predecessor": "CYCLE-BRAHMA-SARASWATI"
+      },
+      "VISHNU": {
+        "label": "Viṣṇu–Lakṣmī: sustentação/nutrição",
+        "state": "HIP/CA",
+        "predecessor": "CYCLE-VISHNU-LAKSHMI"
+      },
+      "SHIVA": {
+        "label": "Śiva–Śakti: transmutação/manifestação",
+        "state": "HIP/CA",
+        "predecessor": "CYCLE-SHIVA-SHAKTI"
+      },
+      "ESPELHO": {
+        "label": "Reflexão e autoexame; não inferir projeção sem evidência",
+        "state": "HIP/CA",
+        "predecessor": "U1-20261230-F10"
+      },
+      "YINYANG": {
+        "label": "Polaridade dinâmica; não equivalência física ou moral",
+        "state": "HIP/CA",
+        "predecessor": "U1-20261230-F3"
+      },
+      "CAUSA1": {
+        "label": "Cadeia aberta",
+        "state": "HIP/CA",
+        "predecessor": "DF-P09"
+      },
+      "CAUSA2": {
+        "label": "Feedback positivo; limitar ganho",
+        "state": "HIP/CA",
+        "predecessor": "DF-P09"
+      },
+      "CAUSA3": {
+        "label": "Feedback negativo; avaliar parâmetros",
+        "state": "HIP/CA",
+        "predecessor": "DF-P09"
+      },
+      "CAUSA4": {
+        "label": "Atraso e histerese: distinguir",
+        "state": "HIP/CA",
+        "predecessor": "DF-P09"
+      },
+      "CAUSA5": {
+        "label": "Metaestabilidade e atratores: distinguir",
+        "state": "HIP/CA",
+        "predecessor": "DF-P09"
+      },
+      "CAUSA6": {
+        "label": "Autorreferência, recursão e emergência: distinguir",
+        "state": "HIP/CA",
+        "predecessor": "DF-P09"
+      },
+      "QUANTICO": {
+        "label": "Analogia quântica; sem sinal superluminal ou passado alterado",
+        "state": "HIP/CA",
+        "predecessor": "DF-L14"
+      },
+      "MCTR": {
+        "label": "Nove passos recebidos; não substituir ciclos anteriores",
+        "state": "PROJETADO",
+        "predecessor": "U1-20261230-F8"
+      },
+      "RETRO": {
+        "label": "JACÓ-RETRO-01: retorno preserva fato, amplia compreensão",
+        "state": "PROJETADO",
+        "predecessor": "U1-20261230-R16"
+      },
+      "CC-PROPRIEDADES": {
+        "label": "Novas dez propriedades, distintas das dez capacidades",
+        "state": "PROJETADO",
+        "predecessor": "U1-20261230-F1"
+      },
+      "RO-CAPACIDADES": {
+        "label": "Sete novas capacidades, não substituem as oito anteriores",
+        "state": "PROJETADO",
+        "predecessor": "U1-20261230-F1"
+      },
+      "MALHA27": {
+        "label": "9+9+9 recebido; não substituir posições existentes",
+        "state": "PROJETADO",
+        "predecessor": "U1-20261230-F9"
+      },
+      "ESPELHO8": {
+        "label": "Oito leis recebidas, sem atribuir identificadores RG",
+        "state": "PROJETADO",
+        "predecessor": "U1-20261230-F8"
+      },
+      "AGENTES": {
+        "label": "Agentes 3×2 e dez núcleos: proposta, não autorização",
+        "state": "PROJETADO",
+        "predecessor": "U1-20261230-L4"
+      },
+      "RG03": {
+        "label": "RG-03 resumo observado; fonte integral ainda necessária",
+        "state": "LACUNA",
+        "predecessor": "U1-20261230-F6"
+      },
+      "RG146": {
+        "label": "RG-146 formulação condicionada existente; não declarar ausência",
+        "state": "PROJETADO",
+        "predecessor": "PR02-EVIDENCE-RG-146"
+      },
+      "CADEIA7": {
+        "label": "Cadeia de sete passos referida sem lista separada",
+        "state": "LACUNA",
+        "predecessor": "U1-20261230-F5"
+      }
+    },
+    "crosses": [
+      [
+        "PAI",
+        "YINYANG"
+      ],
+      [
+        "FILHO",
+        "YINYANG"
+      ],
+      [
+        "ESPIRITO",
+        "YINYANG"
+      ],
+      [
+        "PAI",
+        "ESPELHO"
+      ],
+      [
+        "FILHO",
+        "ESPELHO"
+      ],
+      [
+        "ESPIRITO",
+        "ESPELHO"
+      ],
+      [
+        "ESPELHO",
+        "YINYANG"
+      ],
+      [
+        "PAI",
+        "BRAHMA"
+      ],
+      [
+        "FILHO",
+        "VISHNU"
+      ],
+      [
+        "FILHO",
+        "SHIVA"
+      ],
+      [
+        "ESPIRITO",
+        "SHIVA"
+      ],
+      [
+        "YINYANG",
+        "BRAHMA"
+      ],
+      [
+        "YINYANG",
+        "VISHNU"
+      ],
+      [
+        "YINYANG",
+        "SHIVA"
+      ]
+    ],
+    "stops": {
+      "LAW-RELATIONAL-001": {
+        "id": "SANDHI-20261230-STOP-LAW-RELATIONAL-001",
+        "hash_factual_imutavel": "e83ce0e5c042819c37cdc1277ae4b642f03735a449e43eed8a18731e129c6d1b",
+        "fato_bruto": {
+          "identity": "LAW-RELATIONAL-001",
+          "collection": "laws",
+          "classification": "CONFLICT",
+          "source_record_sha256": {
+            "33": "452f2075a7d7c9ca10b6b1957feb40da63d616b7d1781fb5f301d311881e41a4",
+            "40": "ff8869461d45c6f2d3b47d9243bad60b59ab25882c6cc6ee4e91f82edc496d07",
+            "41": "ff8869461d45c6f2d3b47d9243bad60b59ab25882c6cc6ee4e91f82edc496d07",
+            "54": "ff8869461d45c6f2d3b47d9243bad60b59ab25882c6cc6ee4e91f82edc496d07"
+          },
+          "absent_in": [],
+          "changed_fields": [
+            "definition",
+            "nucleus_refs"
+          ],
+          "dependency_ids": [],
+          "external_dependency_ids": [],
+          "activation": "REVIEW_REQUIRED_NO_ACTIVATION",
+          "conflict_dependencies": [
+            "LAW-RELATIONAL-001"
+          ]
+        },
+        "dual_par": {
+          "polo_a": "LIN-20261230-REC-LAW-RELATIONAL-001-VAR-452f2075a7d7c9ca",
+          "polo_b": "LIN-20261230-REC-LAW-RELATIONAL-001-VAR-ff8869461d45c6f2",
+          "variantes": [
+            "LIN-20261230-REC-LAW-RELATIONAL-001-VAR-452f2075a7d7c9ca",
+            "LIN-20261230-REC-LAW-RELATIONAL-001-VAR-ff8869461d45c6f2"
+          ]
+        },
+        "estagio_predominante": "S–S",
+        "estagios_simultaneos": [
+          "B–S",
+          "V–L",
+          "S–S"
+        ],
+        "fruto_dual": {
+          "preventivo": "Bloqueio de promoção automática desta divergência.",
+          "generativo": "Fronteira de revisão genealógica por dependências explícitas."
+        },
+        "relacao_parceiro": "LIN-20261230-REC-LAW-RELATIONAL-001",
+        "infinito_finito": {
+          "caso_concreto": "LAW-RELATIONAL-001",
+          "possibilidades": "HIP/CA; não mensuradas"
+        },
+        "estado_epistemologico": "REAL",
+        "escopo": "RECONSTRUCAO_E_PARADA_DE_PROMOCAO_LOCAL; NAO_EXECUCAO_FEDERADA",
+        "conexoes_rede": {
+          "ancestrais": [
+            "LIN-20261230-REC-LAW-RELATIONAL-001-VAR-452f2075a7d7c9ca",
+            "LIN-20261230-REC-LAW-RELATIONAL-001-VAR-ff8869461d45c6f2"
+          ],
+          "contemporaneos": [
+            "LIN-20261230-REC-MECH-CCRO-RECURSIVE-001",
+            "LIN-20261230-REC-MECH-FRUIT-001"
+          ],
+          "descendentes": [
+            "LIN-20261230-REC-LREL-LDEP-RDEP-001",
+            "LIN-20261230-REC-LREL-LR-001",
+            "LIN-20261230-REC-LREL-LR-R3-001",
+            "LIN-20261230-REC-LREL-LR-UNIVERSAL-001",
+            "LIN-20261230-REC-LREL-LREL-R360-001",
+            "LIN-20261230-REC-LREL-LREL-RCAUSE-001",
+            "LIN-20261230-REC-LREL-LREL-RDIM-001",
+            "LIN-20261230-REC-LREL-LREL-REM-001",
+            "LIN-20261230-REC-LREL-LREL-RFEED-001",
+            "LIN-20261230-REC-LREL-LREL-RMULTI-001",
+            "LIN-20261230-REC-LREL-LREL-RPAIR-001",
+            "LIN-20261230-REC-LREL-LREL-RSELF-001",
+            "LIN-20261230-REC-LREL-LSYS-RFRUIT-001",
+            "LIN-20261230-REC-LREL-LSYS-RNEST-001",
+            "LIN-20261230-REC-LREL-LTR-RTRANS-001",
+            "LIN-20261230-REC-LREL-PBS-LREL-001",
+            "LIN-20261230-REC-LREL-PE-LR-001",
+            "LIN-20261230-REC-LREL-PFR-LREL-001",
+            "LIN-20261230-REC-LREL-PL-001",
+            "LIN-20261230-REC-LREL-PRE-LREL-001",
+            "LIN-20261230-REC-LREL-R360-MTOPO-001",
+            "LIN-20261230-REC-LREL-RCAUSE-MFRUIT-001",
+            "LIN-20261230-REC-LREL-RDIM-MTOPO-001",
+            "LIN-20261230-REC-LREL-RF-001",
+            "LIN-20261230-REC-LREL-RF-UNIVERSAL-001",
+            "LIN-20261230-REC-LREL-RFEED-MFRUIT-001",
+            "LIN-20261230-REC-LREL-RFRUIT-MEVID-001",
+            "LIN-20261230-REC-LREL-RMULTI-MFRUIT-001",
+            "LIN-20261230-REC-LREL-RNEST-MRECUR-001",
+            "LIN-20261230-REC-LREL-RPAIR-MTOPO-001",
+            "LIN-20261230-REC-LREL-RSELF-MTOPO-001",
+            "LIN-20261230-REC-LREL-RTRANS-MCHANGE-001",
+            "LIN-20261230-REC-LREL-TRIAD-360-001",
+            "LIN-20261230-REC-LREL-VL-DEPTH-001",
+            "LIN-20261230-REC-RULE-360-RECIPROCAL-REVIEW-001",
+            "LIN-20261230-REC-RULE-CAUSE-RELATION-EFFECT-001",
+            "LIN-20261230-REC-RULE-CCRO-RECURSIVE-001",
+            "LIN-20261230-REC-RULE-CROSS-NUCLEUS-COMPLETE-PAIR-001",
+            "LIN-20261230-REC-RULE-DEPTH-AS-FRUIT-001",
+            "LIN-20261230-REC-RULE-DEPTH-NOT-DURATION-001",
+            "LIN-20261230-REC-RULE-DIMENSIONAL-TRANSVERSALITY-001",
+            "LIN-20261230-REC-RULE-FAITH-NONCOERCION-001",
+            "LIN-20261230-REC-RULE-FRUIT-EVIDENCE-GATE-001",
+            "LIN-20261230-REC-RULE-FRUIT-RECURSIVE-FEEDBACK-001",
+            "LIN-20261230-REC-RULE-FRUIT-SEPARATION-001",
+            "LIN-20261230-REC-RULE-IDENTITY-SELF-RELATION-001",
+            "LIN-20261230-REC-RULE-NESTED-CYCLE-001",
+            "LIN-20261230-REC-RULE-RELATION-EMERGENCE-CONDITIONS-001",
+            "LIN-20261230-REC-RULE-RELATION-FRUIT-MULTIPLICITY-001",
+            "LIN-20261230-REC-RULE-RELATION-THIRD-TERM-001",
+            "LIN-20261230-REC-RULE-TRANSMUTATION-CONDITIONS-001",
+            "LIN-20261230-REC-RULE-TRIADIC-360-COVERAGE-001",
+            "LIN-20261230-REC-RULE-UNIVERSAL-CCRO-APPLICATION-001"
+          ],
+          "internos": [
+            "LIN-20261230-REC-LAW-RELATIONAL-001"
+          ],
+          "genealogia_versao": "RELATIONAL-LINEAGE-33-40-41-54-20261230"
+        },
+        "criterio_desempate_S4": {
+          "hierarquia": [
+            "FOUNDATION",
+            "PRINCIPLE",
+            "LAW",
+            "RULE",
+            "OPTIMIZATION",
+            "CLOSURE"
+          ],
+          "niveis": [
+            "LAW",
+            "LAW"
+          ],
+          "decision": "STOP_EQUAL_PRIORITY",
+          "preferred_index": null,
+          "authorized": false
+        },
+        "evidencia_validacao_triuna": {
+          "fidelidade": "DIGEST_DA_LINHA_ORIGINAL",
+          "coerencia": "VARIANTES_E_DEPENDENCIAS_PRESERVADAS",
+          "responsabilidade": "SEM_AUTORIZACAO_OU_RETOMADA_AUTOMATICA",
+          "reconstrucao_fiel": "RECOMPUTAVEL_EM_BYTES_CANONICOS; NAO_EQUIVALENCIA_SEMANTICA"
+        },
+        "reopen_trigger": {
+          "events": [
+            "nova fonte canônica",
+            "nova versão ou alteração de dependência",
+            "decisão autorizada",
+            "falha da guarda"
+          ],
+          "review_period_days": 30
+        },
+        "promocao": "BLOCKED_REVIEW_REQUIRED",
+        "retomada": "EXIGE_FONTE_E_AUTORIZACAO; SEM_EFEITO_NO_REGISTRO_ATIVO"
+      },
+      "MECH-CCRO-RECURSIVE-001": {
+        "id": "SANDHI-20261230-STOP-MECH-CCRO-RECURSIVE-001",
+        "hash_factual_imutavel": "796bcd24b8052a39621bc1812db4f38b1a34f8940ba55060b995d54ffc4abdb3",
+        "fato_bruto": {
+          "identity": "MECH-CCRO-RECURSIVE-001",
+          "collection": "mechanisms",
+          "classification": "CONFLICT",
+          "source_record_sha256": {
+            "33": "e30a26162a601beb1a73fc97867cf5992b6547fd4b664e88a63349428cf1d9e2",
+            "40": "a3ffc10b52126a6ad5e2d5f3b4d09216b777426da1154121eb4391fbf92692af",
+            "41": "a3ffc10b52126a6ad5e2d5f3b4d09216b777426da1154121eb4391fbf92692af",
+            "54": "a3ffc10b52126a6ad5e2d5f3b4d09216b777426da1154121eb4391fbf92692af"
+          },
+          "absent_in": [],
+          "changed_fields": [
+            "failure_modes",
+            "inputs",
+            "operation",
+            "outputs",
+            "tests"
+          ],
+          "dependency_ids": [],
+          "external_dependency_ids": [],
+          "activation": "REVIEW_REQUIRED_NO_ACTIVATION",
+          "conflict_dependencies": [
+            "MECH-CCRO-RECURSIVE-001"
+          ]
+        },
+        "dual_par": {
+          "polo_a": "LIN-20261230-REC-MECH-CCRO-RECURSIVE-001-VAR-a3ffc10b52126a6a",
+          "polo_b": "LIN-20261230-REC-MECH-CCRO-RECURSIVE-001-VAR-e30a26162a601beb",
+          "variantes": [
+            "LIN-20261230-REC-MECH-CCRO-RECURSIVE-001-VAR-a3ffc10b52126a6a",
+            "LIN-20261230-REC-MECH-CCRO-RECURSIVE-001-VAR-e30a26162a601beb"
+          ]
+        },
+        "estagio_predominante": "S–S",
+        "estagios_simultaneos": [
+          "B–S",
+          "V–L",
+          "S–S"
+        ],
+        "fruto_dual": {
+          "preventivo": "Bloqueio de promoção automática desta divergência.",
+          "generativo": "Fronteira de revisão genealógica por dependências explícitas."
+        },
+        "relacao_parceiro": "LIN-20261230-REC-MECH-CCRO-RECURSIVE-001",
+        "infinito_finito": {
+          "caso_concreto": "MECH-CCRO-RECURSIVE-001",
+          "possibilidades": "HIP/CA; não mensuradas"
+        },
+        "estado_epistemologico": "REAL",
+        "escopo": "RECONSTRUCAO_E_PARADA_DE_PROMOCAO_LOCAL; NAO_EXECUCAO_FEDERADA",
+        "conexoes_rede": {
+          "ancestrais": [
+            "LIN-20261230-REC-MECH-CCRO-RECURSIVE-001-VAR-a3ffc10b52126a6a",
+            "LIN-20261230-REC-MECH-CCRO-RECURSIVE-001-VAR-e30a26162a601beb"
+          ],
+          "contemporaneos": [
+            "LIN-20261230-REC-LAW-RELATIONAL-001",
+            "LIN-20261230-REC-MECH-FRUIT-001"
+          ],
+          "descendentes": [
+            "LIN-20261230-REC-LREL-LR-001",
+            "LIN-20261230-REC-LREL-LR-R3-001",
+            "LIN-20261230-REC-LREL-LR-UNIVERSAL-001",
+            "LIN-20261230-REC-LREL-LREL-R360-001",
+            "LIN-20261230-REC-LREL-LREL-RCAUSE-001",
+            "LIN-20261230-REC-LREL-LREL-RDIM-001",
+            "LIN-20261230-REC-LREL-LREL-REM-001",
+            "LIN-20261230-REC-LREL-LREL-RFEED-001",
+            "LIN-20261230-REC-LREL-LREL-RSELF-001",
+            "LIN-20261230-REC-LREL-LSYS-RNEST-001",
+            "LIN-20261230-REC-LREL-R360-MTOPO-001",
+            "LIN-20261230-REC-LREL-RCAUSE-MFRUIT-001",
+            "LIN-20261230-REC-LREL-RDIM-MTOPO-001",
+            "LIN-20261230-REC-LREL-RF-001",
+            "LIN-20261230-REC-LREL-RF-UNIVERSAL-001",
+            "LIN-20261230-REC-LREL-RFEED-MFRUIT-001",
+            "LIN-20261230-REC-LREL-RNEST-MRECUR-001",
+            "LIN-20261230-REC-LREL-RSELF-MTOPO-001",
+            "LIN-20261230-REC-LREL-TRIAD-360-001",
+            "LIN-20261230-REC-LREL-VL-DEPTH-001",
+            "LIN-20261230-REC-RULE-360-RECIPROCAL-REVIEW-001",
+            "LIN-20261230-REC-RULE-CAUSE-RELATION-EFFECT-001",
+            "LIN-20261230-REC-RULE-CCRO-RECURSIVE-001",
+            "LIN-20261230-REC-RULE-DEPTH-AS-FRUIT-001",
+            "LIN-20261230-REC-RULE-DIMENSIONAL-TRANSVERSALITY-001",
+            "LIN-20261230-REC-RULE-FRUIT-RECURSIVE-FEEDBACK-001",
+            "LIN-20261230-REC-RULE-IDENTITY-SELF-RELATION-001",
+            "LIN-20261230-REC-RULE-NESTED-CYCLE-001",
+            "LIN-20261230-REC-RULE-RELATION-EMERGENCE-CONDITIONS-001",
+            "LIN-20261230-REC-RULE-RELATION-THIRD-TERM-001",
+            "LIN-20261230-REC-RULE-TRIADIC-360-COVERAGE-001",
+            "LIN-20261230-REC-RULE-UNIVERSAL-CCRO-APPLICATION-001"
+          ],
+          "internos": [
+            "LIN-20261230-REC-MECH-CCRO-RECURSIVE-001"
+          ],
+          "genealogia_versao": "RELATIONAL-LINEAGE-33-40-41-54-20261230"
+        },
+        "criterio_desempate_S4": {
+          "hierarquia": [
+            "FOUNDATION",
+            "PRINCIPLE",
+            "LAW",
+            "RULE",
+            "OPTIMIZATION",
+            "CLOSURE"
+          ],
+          "niveis": [
+            "UNMAPPED_MECHANISM",
+            "UNMAPPED_MECHANISM"
+          ],
+          "decision": "STOP_UNMAPPED_LEVEL",
+          "preferred_index": null,
+          "authorized": false
+        },
+        "evidencia_validacao_triuna": {
+          "fidelidade": "DIGEST_DA_LINHA_ORIGINAL",
+          "coerencia": "VARIANTES_E_DEPENDENCIAS_PRESERVADAS",
+          "responsabilidade": "SEM_AUTORIZACAO_OU_RETOMADA_AUTOMATICA",
+          "reconstrucao_fiel": "RECOMPUTAVEL_EM_BYTES_CANONICOS; NAO_EQUIVALENCIA_SEMANTICA"
+        },
+        "reopen_trigger": {
+          "events": [
+            "nova fonte canônica",
+            "nova versão ou alteração de dependência",
+            "decisão autorizada",
+            "falha da guarda"
+          ],
+          "review_period_days": 30
+        },
+        "promocao": "BLOCKED_REVIEW_REQUIRED",
+        "retomada": "EXIGE_FONTE_E_AUTORIZACAO; SEM_EFEITO_NO_REGISTRO_ATIVO"
+      },
+      "MECH-FRUIT-001": {
+        "id": "SANDHI-20261230-STOP-MECH-FRUIT-001",
+        "hash_factual_imutavel": "19730e151c123c15799e4ed3a4e5cbd077372b9b59101704f725568915fbeaa1",
+        "fato_bruto": {
+          "identity": "MECH-FRUIT-001",
+          "collection": "mechanisms",
+          "classification": "CONFLICT",
+          "source_record_sha256": {
+            "33": "46c74e5e5c79aa5f9e025bd4ee83966c65c1422884f1e38b9842bb3db1c9a1d8",
+            "40": "16623101d45a4f05011fa28733cb9a299f54328f41dbc25d26584b960289314f",
+            "41": "16623101d45a4f05011fa28733cb9a299f54328f41dbc25d26584b960289314f",
+            "54": "16623101d45a4f05011fa28733cb9a299f54328f41dbc25d26584b960289314f"
+          },
+          "absent_in": [],
+          "changed_fields": [
+            "failure_modes",
+            "inputs",
+            "operation",
+            "outputs",
+            "tests"
+          ],
+          "dependency_ids": [],
+          "external_dependency_ids": [],
+          "activation": "REVIEW_REQUIRED_NO_ACTIVATION",
+          "conflict_dependencies": [
+            "MECH-FRUIT-001"
+          ]
+        },
+        "dual_par": {
+          "polo_a": "LIN-20261230-REC-MECH-FRUIT-001-VAR-16623101d45a4f05",
+          "polo_b": "LIN-20261230-REC-MECH-FRUIT-001-VAR-46c74e5e5c79aa5f",
+          "variantes": [
+            "LIN-20261230-REC-MECH-FRUIT-001-VAR-16623101d45a4f05",
+            "LIN-20261230-REC-MECH-FRUIT-001-VAR-46c74e5e5c79aa5f"
+          ]
+        },
+        "estagio_predominante": "S–S",
+        "estagios_simultaneos": [
+          "B–S",
+          "V–L",
+          "S–S"
+        ],
+        "fruto_dual": {
+          "preventivo": "Bloqueio de promoção automática desta divergência.",
+          "generativo": "Fronteira de revisão genealógica por dependências explícitas."
+        },
+        "relacao_parceiro": "LIN-20261230-REC-MECH-FRUIT-001",
+        "infinito_finito": {
+          "caso_concreto": "MECH-FRUIT-001",
+          "possibilidades": "HIP/CA; não mensuradas"
+        },
+        "estado_epistemologico": "REAL",
+        "escopo": "RECONSTRUCAO_E_PARADA_DE_PROMOCAO_LOCAL; NAO_EXECUCAO_FEDERADA",
+        "conexoes_rede": {
+          "ancestrais": [
+            "LIN-20261230-REC-MECH-FRUIT-001-VAR-16623101d45a4f05",
+            "LIN-20261230-REC-MECH-FRUIT-001-VAR-46c74e5e5c79aa5f"
+          ],
+          "contemporaneos": [
+            "LIN-20261230-REC-LAW-RELATIONAL-001",
+            "LIN-20261230-REC-MECH-CCRO-RECURSIVE-001"
+          ],
+          "descendentes": [
+            "LIN-20261230-REC-LREL-LDEP-RDEP-001",
+            "LIN-20261230-REC-LREL-LR-R3-001",
+            "LIN-20261230-REC-LREL-LREL-RCAUSE-001",
+            "LIN-20261230-REC-LREL-LREL-RFEED-001",
+            "LIN-20261230-REC-LREL-LREL-RMULTI-001",
+            "LIN-20261230-REC-LREL-LSYS-RFRUIT-001",
+            "LIN-20261230-REC-LREL-RCAUSE-MFRUIT-001",
+            "LIN-20261230-REC-LREL-RFEED-MFRUIT-001",
+            "LIN-20261230-REC-LREL-RFRUIT-MEVID-001",
+            "LIN-20261230-REC-LREL-RMULTI-MFRUIT-001",
+            "LIN-20261230-REC-LREL-VL-DEPTH-001",
+            "LIN-20261230-REC-RULE-CAUSE-RELATION-EFFECT-001",
+            "LIN-20261230-REC-RULE-DEPTH-AS-FRUIT-001",
+            "LIN-20261230-REC-RULE-DEPTH-NOT-DURATION-001",
+            "LIN-20261230-REC-RULE-FRUIT-EVIDENCE-GATE-001",
+            "LIN-20261230-REC-RULE-FRUIT-RECURSIVE-FEEDBACK-001",
+            "LIN-20261230-REC-RULE-FRUIT-SEPARATION-001",
+            "LIN-20261230-REC-RULE-RELATION-FRUIT-MULTIPLICITY-001",
+            "LIN-20261230-REC-RULE-RELATION-THIRD-TERM-001"
+          ],
+          "internos": [
+            "LIN-20261230-REC-MECH-FRUIT-001"
+          ],
+          "genealogia_versao": "RELATIONAL-LINEAGE-33-40-41-54-20261230"
+        },
+        "criterio_desempate_S4": {
+          "hierarquia": [
+            "FOUNDATION",
+            "PRINCIPLE",
+            "LAW",
+            "RULE",
+            "OPTIMIZATION",
+            "CLOSURE"
+          ],
+          "niveis": [
+            "UNMAPPED_MECHANISM",
+            "UNMAPPED_MECHANISM"
+          ],
+          "decision": "STOP_UNMAPPED_LEVEL",
+          "preferred_index": null,
+          "authorized": false
+        },
+        "evidencia_validacao_triuna": {
+          "fidelidade": "DIGEST_DA_LINHA_ORIGINAL",
+          "coerencia": "VARIANTES_E_DEPENDENCIAS_PRESERVADAS",
+          "responsabilidade": "SEM_AUTORIZACAO_OU_RETOMADA_AUTOMATICA",
+          "reconstrucao_fiel": "RECOMPUTAVEL_EM_BYTES_CANONICOS; NAO_EQUIVALENCIA_SEMANTICA"
+        },
+        "reopen_trigger": {
+          "events": [
+            "nova fonte canônica",
+            "nova versão ou alteração de dependência",
+            "decisão autorizada",
+            "falha da guarda"
+          ],
+          "review_period_days": 30
+        },
+        "promocao": "BLOCKED_REVIEW_REQUIRED",
+        "retomada": "EXIGE_FONTE_E_AUTORIZACAO; SEM_EFEITO_NO_REGISTRO_ATIVO"
+      }
+    },
+    "decision": "RECEIVED_REVIEW_ONLY; NO_CANONIZATION_OR_RUNTIME_AUTHORITY"
   }
 }

@@ -24,7 +24,7 @@
     },
     {
       "path": "src/ccro_cycle/engine_v2.py",
-      "git_blob_sha1": "143e74d5021c67e8791ec682be1fbc560275a1b9",
+      "git_blob_sha1": "9aa77f3ef7695fda3e70fa7dce1a91fb041f5c0a",
       "role": "Existing global cycle owner and CLI; self-audit source."
     },
     {
@@ -39,7 +39,7 @@
     },
     {
       "path": "src/ccro_cycle/manifestation.py",
-      "git_blob_sha1": "7969ab88029ef23c38d6c6c01f22cb0b1e931cf1",
+      "git_blob_sha1": "88f9180226d60c5843a5aa824816e34aacfc6827",
       "role": "Evidence-bound manifestation and hash-chain validator; self-audit source."
     },
     {

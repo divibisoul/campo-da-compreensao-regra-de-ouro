@@ -1153,3 +1153,171 @@ def route_genealogical_review(queue: Mapping[str, Any], graph: Mapping[str, Any]
     result["items"]=[by_id[x] for x in new_order]
     result["genealogical_review_history"]=[*deepcopy(history),record]
     return result
+
+
+RETURN_BINDING = "PERSPECTIVE-GENEALOGICAL-REVIEW-RETURN-20261230"
+
+
+def _verified_review_plan(queue, graph, change_id, plan_evidence_dir, repository_root):
+    """Replay scheduling from the preserved pending inventory; never trust a label."""
+    binding = validate_fplr_binding(graph, mechanism_id=RETURN_BINDING,
+                                  chains=IMPACT_CHAINS, code_prefix="RETURN_FPLR",
+                                  expected_kind="PERSPECTIVE", predecessor_id=IMPACT_PREDECESSOR)
+    if not binding["valid"]:
+        raise ValueError("Return genealogy invalid: " + str(binding["findings"]))
+    history = queue.get("genealogical_review_history", [])
+    if (not isinstance(history, list) or not history
+            or history[-1].get("change_id") != change_id
+            or sum(x.get("change_id") == change_id for x in history) != 1):
+        raise ValueError("Only the latest unique routed review plan can be executed")
+    plan = history[-1]
+    if plan.get("genealogy_sha256") != _impact_digest(graph):
+        raise ValueError("Stale genealogy snapshot; reopen and route against current graph")
+    if plan.get("traversal_complete") is not True:
+        raise ValueError("Incomplete propagation; keep the frontier pending")
+    pending = deepcopy(dict(queue))
+    by_id = {x["target_id"]: x for x in pending["items"]}
+    prior = plan.get("prior_order", [])
+    if len(prior) != len(by_id) or set(prior) != set(by_id):
+        raise ValueError("Cannot reproduce the original review inventory")
+    pending["items"] = [by_id[x] for x in prior]
+    pending["genealogical_review_history"] = history[:-1]
+    replayed = route_genealogical_review(
+        pending, graph, change_id=change_id, changed_node_ids=plan["seed_node_ids"],
+        evidence_refs=plan["evidence_refs"], evidence_dir=plan_evidence_dir,
+        repository_root=repository_root, max_nodes=plan["max_nodes"])
+    if replayed != queue:
+        raise ValueError("Cannot reproduce routed review plan and inventory")
+    return plan
+
+
+def _review_binding(queue, plan, selected):
+    if (not isinstance(selected, list) or not selected
+            or any(not _text(x) for x in selected)
+            or len(set(selected)) != len(selected)
+            or not set(selected).issubset(plan["prioritized_target_ids"])):
+        raise ValueError("Selected targets must be unique and explicitly routed")
+    return {
+        "mechanism_id": RETURN_BINDING,
+        "impact_mechanism_id": IMPACT_BINDING,
+        "change_id": plan["change_id"],
+        "genealogy_sha256": plan["genealogy_sha256"],
+        "plan_sha256": _impact_digest(plan),
+        "pending_queue_sha256": _impact_digest(queue),
+        "horizon_id": queue["horizon_id"],
+        "source_cycle_id": queue.get("source_cycle_id"),
+        "reapplication_id": queue.get("reapplication_id"),
+        "selected_target_ids": selected,
+        "mapped_reviews": [row for row in plan["mapped_reviews"]
+                           if row["target_id"] in selected],
+        "scope": "LOCAL_LADDER_STEP_ONLY",
+        "reopen_trigger": "New evidence, genealogy or queue change, interrupted return, failed integrity check or corrected target mapping.",
+    }
+
+
+def assimilate_genealogical_review_return(queue, graph, *, change_id, plan_evidence_dir,
+                                         repository_root, ledger_path, event_sha256):
+    """Replay the return from the existing ledger, without executing a second cycle.
+
+    Pass the original inputs or None, None to restore the ledger preimage.
+    This returns an additive graph projection, not canonical promotion.
+    """
+    from pathlib import Path
+    from .horizon import _verify_event_chain
+    events, _ = _verify_event_chain(Path(ledger_path))
+    matched = [e for e in events if e["event_sha256"] == event_sha256]
+    if len(matched) != 1:
+        raise ValueError("Unique ledger event not found")
+    event = matched[0]
+    record = event["cycle_record"]
+    recovery = record.get("genealogical_review_recovery")
+    if not isinstance(recovery, dict):
+        raise ValueError("Ledger recovery context missing")
+    # Use the exact persisted preimage even when the caller has lost memory.
+    if queue is None and graph is None:
+        queue, graph = recovery["pending_queue"], recovery["genealogy"]
+    if recovery != {"pending_queue": queue, "genealogy": graph}:
+        raise ValueError("Ledger recovery context does not match the original input")
+    plan = _verified_review_plan(queue, graph, change_id, plan_evidence_dir, repository_root)
+    if (record.get("cycle_executed") is not True
+            or record.get("status") != "LADDER_STEP_CC_RO_COMPLETED"
+            or record.get("scope_type") != "LADDER_STEP"):
+        raise ValueError("Incomplete or non-local cycle cannot generate a return")
+    selected = record["rung_pass"]["target_ids"]
+    binding = _review_binding(queue, plan, selected)
+    if (record.get("genealogical_review_binding") != binding
+            or record.get("horizon_id") != binding["horizon_id"]):
+        raise ValueError("Ledger review binding mismatch")
+    detailed = record.get("target_application_records", [])
+    if (len(detailed) != len(selected)
+            or {r["target_id"] for r in detailed if r.get("cycle_executed") is True} != set(selected)):
+        raise ValueError("Ledger does not demonstrate all selected local target results")
+    event_id = "GENEALOGICAL-RETURN-" + event_sha256
+    ref = "LEDGER_EVENT_SHA256:" + event_sha256
+    refs = [ref, f"{event['series_id']}/events.jsonl#{event_sha256}"]
+    recorded_at = record.get("genealogical_review_recorded_at")
+    if not _text(recorded_at) or datetime.fromisoformat(recorded_at).tzinfo is None:
+        raise ValueError("Ledger return requires an explicit recorded time")
+    reopen = binding["reopen_trigger"]
+    node = {
+        "id": event_id, "kind": "EVENT", "label": "Retorno genealógico de revisão local persistida",
+        "status": "REGISTERED", "provenance_refs": refs, "evidence_refs": refs,
+        "ledger_event_sha256": event_sha256, "cycle_sha256": event["cycle_sha256"],
+        "review_binding": binding, "target_record_sha256": {
+            r["target_id"]: _impact_digest(r) for r in detailed},
+        "scope_limit": "Local ledger receipt; neither canonical promotion nor federated runtime evidence.",
+        "reopen_trigger": reopen,
+    }
+    def edge(number, source, target, relation):
+        return {"id": f"E-{event_id}-{number}", "source_id": source, "target_id": target,
+                "relation": relation, "status": "OBSERVED", "provenance_refs": refs,
+                "evidence_refs": refs, "reopen_trigger": reopen}
+    edges = [edge(0, event_id, RETURN_BINDING, "DEPENDS_ON")]
+    affected = list(dict.fromkeys(row["node_id"] for row in binding["mapped_reviews"]))
+    for ident in affected:
+        edges.append(edge(len(edges), event_id, ident, "AUDITS_BACK_TO"))
+        edges.append(edge(len(edges), ident, event_id, "FEEDS_NEXT_CYCLE"))
+    projected = append_genealogy_layer(
+        graph, layer_id=event_id, source_ref=ref, nodes=[node], edges=edges)
+    # Set only the newly appended layer to the persisted event time, not the
+    # retry time. A recovered projection has exactly the same genealogy digest.
+    projected["layers"][-1]["recorded_at"] = recorded_at
+    return projected
+
+
+def execute_genealogical_review_step(queue, graph, ladder, cycle_input, *, change_id,
+                                     plan_evidence_dir, repository_root, evidence_dir,
+                                     output_dir, prior_cycles=None, relational_core_model_path=None):
+    """Extend the existing scheduler with an evidence-bound reciprocal return.
+
+    First assess the routed scope, then execute and persist using the existing
+    ladder/horizon, then re-read the actual ledger before projecting a return.
+    The ledger is the durable source even if the additive graph projection fails.
+    """
+    from pathlib import Path
+    from .horizon import apply_ladder_step_cycle, persist_horizon_cycle
+    plan = _verified_review_plan(queue, graph, change_id, plan_evidence_dir, repository_root)
+    binding = _review_binding(queue, plan, cycle_input.get("rung_pass", {}).get("target_ids"))
+    result = apply_ladder_step_cycle(
+        queue, ladder, cycle_input, Path(evidence_dir), prior_cycles=prior_cycles,
+        relational_core_model_path=relational_core_model_path)
+    record = result["cycle_record"]
+    record["genealogical_review_binding"] = binding
+    record["genealogical_review_recorded_at"] = datetime.now(timezone.utc).isoformat()
+    record["genealogical_review_recovery"] = {
+        "pending_queue": deepcopy(queue), "genealogy": deepcopy(graph)}
+    receipt = persist_horizon_cycle(record, Path(output_dir))
+    result.update({"receipt": receipt, "updated_graph": deepcopy(graph),
+                   "return_state": "INCOMPLETE_REVIEW_RECORDED"})
+    if record["cycle_executed"] is True:
+        try:
+            result["updated_graph"] = assimilate_genealogical_review_return(
+                queue, graph, change_id=change_id, plan_evidence_dir=plan_evidence_dir,
+                repository_root=repository_root, ledger_path=receipt["ledger_path"],
+                event_sha256=receipt["event_sha256"])
+            result["return_state"] = "RETURN_ASSIMILATED"
+        except (ValueError, OSError, KeyError, TypeError) as exc:
+            # Do not falsely claim success or re-execute an already persisted cycle.
+            result["return_state"] = "LEDGER_PERSISTED_RETURN_PENDING"
+            result["return_error"] = str(exc)
+    return result

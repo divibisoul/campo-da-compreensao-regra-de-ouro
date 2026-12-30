@@ -31,7 +31,9 @@
     "LOCAL_SOURCE_REVIEW_2026-12-29",
     "USER_MANDATE_2026-12-29_FPLR_OPERATIONAL_NO_PLACEHOLDERS",
     "USER_SUPPLIED_JACO_RETRO_01_AND_JACO_01_10_FORMULATION_20261229",
-    "USER_MANDATE_2026-12-29_CONTINUE_RIGOR_CCRO_PROPAGATION"
+    "USER_MANDATE_2026-12-29_CONTINUE_RIGOR_CCRO_PROPAGATION",
+    "USER_MANDATE_2026-12-30_CCRO_DUAL_TRIUNE_RETROACTIVE_RESTRUCTURE",
+    "docs/CCRO-GENEALOGICAL-REVIEW-RETURN-2026-12-30.md"
   ],
   "nodes": [
     {
@@ -11663,6 +11665,40 @@
         "reopen_trigger": "Mudança de nó, aresta, fonte, estado, evidência, saturação ou resultado de revisão.",
         "limitations": "Descoberta e roteamento de revisão; não prova dependência operacional, não executa, não funde identidades, não altera a cobertura global; mapeamentos não resolvidos permanecem abertos.",
         "observed_fruit": "LOCAL_TESTED_DIRECTIONAL_TRAVERSAL_AND_EXISTING_QUEUE_PRIORITIZATION; SEMANTIC_EXECUTION_NOT_DEMONSTRATED"
+      }
+    },
+    {
+      "id": "PERSPECTIVE-GENEALOGICAL-REVIEW-RETURN-20261230",
+      "kind": "PERSPECTIVE",
+      "label": "Retorno genealógico verificável do degrau ao ledger e à origem",
+      "status": "IMPLEMENTED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-30_CCRO_DUAL_TRIUNE_RETROACTIVE_RESTRUCTURE",
+        "docs/CCRO-GENEALOGICAL-REVIEW-RETURN-2026-12-30.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/genealogy_graph.py",
+        "tests/test_genealogical_review_return.py"
+      ],
+      "source_record": {
+        "purpose": "Converter a lacuna entre revisão local persistida e retroalimentação genealógica em capacidade verificável, conservando o degrau e o histórico.",
+        "mechanism": "Reproduzir a rota e confrontar FPLR; aplicar o ciclo existente; vincular plano e preimagem, persistir no ledger e reabrir seu recibo; registrar retorno aditivo por identidade e relações recíprocas. Recuperar sem reexecutar.",
+        "chains": [
+          [
+            "R_ro-3",
+            "L_ro-5",
+            "P_ro-4",
+            "F_ro-4"
+          ],
+          [
+            "CCRO-UE-R6",
+            "CCRO-UE-L1",
+            "CCRO-UE-P1",
+            "CCRO-UE-F1"
+          ]
+        ],
+        "limitations": "Somente alvo roteado explícito e degrau local. Não prova aprendizagem de pesos, integração federada, promoção canônica ou execução universal. Preimagem integral no ledger aumenta armazenamento; fonte PR02 continua exigida.",
+        "reopen_trigger": "Mudança de fonte, relação, fila, escopo, versão ou evidência; falha de projeção, saturação, adulteração, fonte indisponível ou alteração do mecanismo de retorno."
       }
     }
   ],
@@ -25793,6 +25829,81 @@
       "evidence_refs": [
         "src/ccro_cycle/genealogy_graph.py"
       ]
+    },
+    {
+      "id": "E-RETURN-EXPANSION-1",
+      "source_id": "PERSPECTIVE-GENEALOGICAL-REVIEW-RETURN-20261230",
+      "target_id": "MECHANISM-GAP-INVESTIGATION-CASCADE-20261228",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-30_CCRO_DUAL_TRIUNE_RETROACTIVE_RESTRUCTURE",
+        "docs/CCRO-GENEALOGICAL-REVIEW-RETURN-2026-12-30.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/genealogy_graph.py",
+        "tests/test_genealogical_review_return.py"
+      ]
+    },
+    {
+      "id": "E-RETURN-EXPANSION-2",
+      "source_id": "PERSPECTIVE-GENEALOGICAL-REVIEW-RETURN-20261230",
+      "target_id": "PERSPECTIVE-GENEALOGICAL-IMPACT-REVIEW-20261229",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-30_CCRO_DUAL_TRIUNE_RETROACTIVE_RESTRUCTURE",
+        "docs/CCRO-GENEALOGICAL-REVIEW-RETURN-2026-12-30.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/genealogy_graph.py",
+        "tests/test_genealogical_review_return.py"
+      ]
+    },
+    {
+      "id": "E-RETURN-EXPANSION-3",
+      "source_id": "PERSPECTIVE-GENEALOGICAL-REVIEW-RETURN-20261230",
+      "target_id": "R_ro-3",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-30_CCRO_DUAL_TRIUNE_RETROACTIVE_RESTRUCTURE",
+        "docs/CCRO-GENEALOGICAL-REVIEW-RETURN-2026-12-30.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/genealogy_graph.py",
+        "tests/test_genealogical_review_return.py"
+      ]
+    },
+    {
+      "id": "E-RETURN-EXPANSION-4",
+      "source_id": "PERSPECTIVE-GENEALOGICAL-REVIEW-RETURN-20261230",
+      "target_id": "CCRO-UE-R6",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-30_CCRO_DUAL_TRIUNE_RETROACTIVE_RESTRUCTURE",
+        "docs/CCRO-GENEALOGICAL-REVIEW-RETURN-2026-12-30.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/genealogy_graph.py",
+        "tests/test_genealogical_review_return.py"
+      ]
+    },
+    {
+      "id": "E-RETURN-EXPANSION-5",
+      "source_id": "PERSPECTIVE-GENEALOGICAL-REVIEW-RETURN-20261230",
+      "target_id": "MECHANISM-RETROACTIVE-DESCENT-20261228",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-30_CCRO_DUAL_TRIUNE_RETROACTIVE_RESTRUCTURE",
+        "docs/CCRO-GENEALOGICAL-REVIEW-RETURN-2026-12-30.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/genealogy_graph.py",
+        "tests/test_genealogical_review_return.py"
+      ]
     }
   ],
   "layers": [
@@ -27426,6 +27537,21 @@
         "E-IMPACT-EXPANSION-DEPENDS-2"
       ],
       "recorded_at": "2026-12-30T02:49:58.717538+00:00"
+    },
+    {
+      "layer_id": "LAYER-GENEALOGICAL-REVIEW-RETURN-20261230",
+      "source_ref": "USER_MANDATE_2026-12-30_CCRO_DUAL_TRIUNE_RETROACTIVE_RESTRUCTURE",
+      "added_node_ids": [
+        "PERSPECTIVE-GENEALOGICAL-REVIEW-RETURN-20261230"
+      ],
+      "added_edge_ids": [
+        "E-RETURN-EXPANSION-1",
+        "E-RETURN-EXPANSION-2",
+        "E-RETURN-EXPANSION-3",
+        "E-RETURN-EXPANSION-4",
+        "E-RETURN-EXPANSION-5"
+      ],
+      "recorded_at": "2026-12-30T03:10:43.766572+00:00"
     }
   ],
   "operation_topology": {

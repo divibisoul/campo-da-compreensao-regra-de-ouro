@@ -1,0 +1,42 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"ccro.sandhi.identity-registration@1.0.0",
+  "title":"Sandhi identity registration in the existing ledger",
+  "description":"Version 1 registration is generated only from an existing fruit. The pure verifier regenerates and compares all fields, including hashes. This schema alone is not evidence or a persistence guarantee.",
+  "type":"object",
+  "additionalProperties":false,
+  "required":["schema","policy","source","identity_id","identity_kind","version","previous_registration_sha256","owner","partner","identity_fplr","fruit_fplr","operation_fplr","fruit_poles","phases","fruit_fact_sha256","receipt_sha256","fact_prefix_sha256","genealogy","stage_dominant","triune_validation","fruit_dual_cases","review","s4","manifestation","evidence_scale","review360","epistemic_state","herdada","canonical_promotion","deployment","registration_state","registered","registration_sha256"],
+  "$defs":{
+    "sha":{"type":"string","pattern":"^[0-9a-f]{64}$"},
+    "fruit":{"type":"string","pattern":"^SANDHI-FRUIT:[0-9a-f]{64}$"},
+    "gap":{"type":"object","additionalProperties":false,"required":["state","reason"],"properties":{"state":{"const":"LACUNA"},"reason":{"type":"string","minLength":1}}},
+    "refs":{"type":"array","minItems":1,"uniqueItems":true,"items":{"type":"string","minLength":1}},
+    "phase":{"type":"object","additionalProperties":false,"required":["phase","fact_id","sha256","outcome"],"properties":{"phase":{"enum":["BEGINNING","MIDDLE","END"]},"fact_id":{"type":"string","minLength":1},"sha256":{"$ref":"#/$defs/sha"},"outcome":{"const":"OBSERVED"}}},
+    "observed":{"type":"object","required":["state","scope"],"properties":{"state":{"const":"REAL_LOCAL_RECORD"},"scope":{"type":"string","minLength":1}}}
+  },
+  "properties":{
+    "schema":{"const":"ccro.sandhi.identity-registration@1.0.0"},
+    "policy":{"const":"SANDHI-IDENTITY-REGISTRATION/1"},
+    "source":{"type":"object","additionalProperties":false,"required":["message_id","sha256","path"],"properties":{"message_id":{"const":"Sentinel_41105ec456088191953e3b9ca28ada9a"},"sha256":{"$ref":"#/$defs/sha"},"path":{"type":"string","minLength":1}}},
+    "identity_id":{"$ref":"#/$defs/fruit"},"identity_kind":{"const":"MANIFESTED_RELATION_IDENTITY"},
+    "version":{"const":1},"previous_registration_sha256":{"type":"null"},
+    "owner":{"enum":["N01","N02","N03","N04","N05","N06","N07","SARA","CCRO","JEV"]},
+    "partner":{"oneOf":[{"$ref":"#/$defs/gap"},{"$ref":"#/$defs/observed"}]},
+    "identity_fplr":{"type":"object","required":["scope","foundations","principles","laws","rules"],"properties":{"scope":{"const":"REGISTRATION_POLICY"},"foundations":{"type":"array","minItems":1},"principles":{"type":"array","minItems":1},"laws":{"type":"array","minItems":1},"rules":{"type":"array","minItems":1}}},
+    "fruit_fplr":{"type":"object","additionalProperties":false,"required":["scope","foundations","principles","laws","rules"],"properties":{"scope":{"const":"INHERITED_TYPED_CONSTITUTION_NOT_OPERATION_SPECIFIC"},"foundations":{"$ref":"#/$defs/refs"},"principles":{"$ref":"#/$defs/refs"},"laws":{"$ref":"#/$defs/refs"},"rules":{"$ref":"#/$defs/refs"}}},
+    "operation_fplr":{"$ref":"#/$defs/gap"},
+    "fruit_poles":{"type":"object","additionalProperties":false,"required":["structuring","manifesting"],"properties":{"structuring":{"type":"string","minLength":1},"manifesting":{"type":"string","minLength":1}}},
+    "phases":{"type":"array","minItems":3,"maxItems":3,"items":{"$ref":"#/$defs/phase"}},
+    "fruit_fact_sha256":{"$ref":"#/$defs/sha"},"receipt_sha256":{"$ref":"#/$defs/sha"},"fact_prefix_sha256":{"$ref":"#/$defs/sha"},
+    "genealogy":{"type":"object","required":["prior_fruit_id","next_cycle_id","instance_id","cycle_id","observed_edges","scope"],"properties":{"prior_fruit_id":{"anyOf":[{"$ref":"#/$defs/fruit"},{"type":"null"}]},"next_cycle_id":{"type":"string"},"observed_edges":{"type":"array"},"scope":{"const":"LOGICAL_RECORDED_NOT_PHYSICAL_TRANSPORT"}}},
+    "stage_dominant":{"$ref":"#/$defs/gap"},"triune_validation":{"oneOf":[{"$ref":"#/$defs/gap"},{"$ref":"#/$defs/observed"}]},
+    "fruit_dual_cases":{"type":"object","additionalProperties":false,"required":["preventive","generative"],"properties":{"preventive":{"$ref":"#/$defs/gap"},"generative":{"$ref":"#/$defs/gap"}}},
+    "review":{"$ref":"#/$defs/gap"},"s4":{"$ref":"#/$defs/gap"},"manifestation":{"$ref":"#/$defs/gap"},
+    "evidence_scale":{"type":"object","additionalProperties":false,"required":["E0","E1","E2","E3","E4","E5"],"properties":{"E0":{"$ref":"#/$defs/observed"},"E1":{"$ref":"#/$defs/observed"},"E2":{"$ref":"#/$defs/gap"},"E3":{"$ref":"#/$defs/gap"},"E4":{"$ref":"#/$defs/gap"},"E5":{"$ref":"#/$defs/gap"}}},
+    "review360":{"type":"object","required":["scope","visited","frontier","trace_sha256","global_complete"],"properties":{"scope":{"const":"FINITE_LOCAL_FACT_PREFIX_NOT_GLOBAL"},"visited":{"type":"array"},"frontier":{"type":"array"},"trace_sha256":{"$ref":"#/$defs/sha"},"global_complete":{"const":false}}},
+    "epistemic_state":{"const":"REAL_LOCAL_RECORD_ONLY"},"herdada":{"const":false},"canonical_promotion":{"const":false},"deployment":{"const":"NOT_EXECUTED"},
+    "registration_state":{"enum":["PREPARED_FOR_EXISTING_LEDGER","LEGACY_REGISTRATION_LACUNA"]},"registered":{"type":"boolean"},
+    "registration_sha256":{"anyOf":[{"type":"null"},{"$ref":"#/$defs/sha"}]}
+  },
+  "allOf":[{"if":{"properties":{"registration_state":{"const":"PREPARED_FOR_EXISTING_LEDGER"}}},"then":{"properties":{"registered":{"const":true},"registration_sha256":{"$ref":"#/$defs/sha"}}},"else":{"properties":{"registered":{"const":false},"registration_sha256":{"type":"null"}}}}]
+}

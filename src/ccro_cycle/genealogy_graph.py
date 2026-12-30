@@ -7,6 +7,8 @@ from __future__ import annotations
 
 from copy import deepcopy
 from datetime import datetime, timezone
+from importlib.resources import files
+import json
 from typing import Any, Mapping
 
 NODE_KINDS = {
@@ -47,6 +49,12 @@ EDGE_STATUSES = {
     "NOT_APPLICABLE_WITH_REASON",
 }
 TRACE_RELATIONS = {"DERIVES_FROM", "DEPENDS_ON", "AUDITS_BACK_TO"}
+
+
+def load_genealogy_graph() -> dict[str, Any]:
+    """Read the packaged candidate graph; not a separate authority or live ledger."""
+    return json.loads(files("ccro_cycle.data").joinpath(
+        "ccro-prompt-v4-candidate-genealogy.v1.json").read_text(encoding="utf-8"))
 
 
 def _text(value: Any) -> bool:

@@ -330,6 +330,23 @@ def validate_registry(registry: Mapping[str, Any]) -> dict[str, Any]:
             "findings": [_finding("REGISTRY_INVALID", "ERROR", "$", "Registry must be an object.")],
         }
 
+    matrix_ref = registry.get("operational_matrix_ref")
+    matrix_ref_present = matrix_ref is not None
+    if matrix_ref_present:
+        if not isinstance(matrix_ref, Mapping):
+            findings.append(_finding("MATRIX_REFERENCE_INVALID", "ERROR", "operational_matrix_ref", "Operational matrix reference must be an object."))
+        else:
+            expected_matrix_ref = {
+                "record_id": "CCRO-27-POSITION-UNIFIED-001",
+                "schema_path": "schemas/ccro-27-position-matrix.v1.schema.json",
+                "data_path": "data/ccro-27-position-matrix.v1.json",
+            }
+            for key, expected in expected_matrix_ref.items():
+                if matrix_ref.get(key) != expected:
+                    findings.append(_finding("MATRIX_REFERENCE_UNRESOLVED", "ERROR", "operational_matrix_ref." + key, "Operational matrix reference must resolve to the canonical candidate artifact."))
+            if matrix_ref.get("status") not in {"CANDIDATE_NOT_CANONIZED", "STRUCTURALLY_VALIDATED", "PARTIALLY_VALIDATED", "VALIDATED"}:
+                findings.append(_finding("MATRIX_REFERENCE_STATUS_INVALID", "ERROR", "operational_matrix_ref.status", "Matrix promotion state must use a recognized evidence-bounded status."))
+
     nodes = registry.get("nodes", [])
     if not isinstance(nodes, list):
         nodes = []
@@ -461,8 +478,38 @@ def validate_registry(registry: Mapping[str, Any]) -> dict[str, Any]:
                     findings.append(_finding("NUCLEUS_GOVERNANCE_INCOMPLETE", "WARNING", path + ".governance_refs." + key, "Nucleus governance chain reference is not supplied."))
                 elif ref not in allowed:
                     findings.append(_finding("NUCLEUS_GOVERNANCE_REFERENCE_UNRESOLVED", "ERROR", path + ".governance_refs." + key, "Nucleus governance reference does not resolve to its canonical layer."))
+        if matrix_ref_present:
+            binding = nucleus.get("matrix_governance")
+            binding_path = path + ".matrix_governance"
+            if not isinstance(binding, Mapping):
+                findings.append(_finding("NUCLEUS_MATRIX_INHERITANCE_MISSING", "ERROR", binding_path, "Every federated nucleus must inherit the central 27-position matrix by reference."))
+            else:
+                expected_binding = {
+                    "matrix_id": "CCRO-27-POSITION-UNIFIED-001",
+                    "inheritance_mode": "REFERENCE_INHERITANCE",
+                    "dual_nucleus_refs": ["BRAHMA_SARASWATI", "VISHNU_LAKSHMI", "SHIVA_SHAKTI"],
+                    "inherited_layers": ["FOUNDATIONS", "PRINCIPLES", "LAWS", "SITUATED_RULES", "CROSS_FRUITS", "POSITIONS", "AUDIT_LAWS"],
+                    "local_translation_required": True,
+                    "feedback_route": "RETURN_TO_CCRO_WITH_PROVENANCE_AND_EVIDENCE",
+                    "conflict_policy": "PAUSE_AFFECTED_OPERATION_AND_ESCALATE_TO_CCRO",
+                }
+                for key, expected in expected_binding.items():
+                    if binding.get(key) != expected:
+                        findings.append(_finding("NUCLEUS_MATRIX_INHERITANCE_INVALID", "ERROR", binding_path + "." + key, "Nucleus inheritance must preserve the complete central matrix contract."))
+                if binding.get("runtime_binding_state") not in {"PENDING_OWNER_ADAPTER", "CONTRACT_BOUND", "RUNTIME_OBSERVED"}:
+                    findings.append(_finding("NUCLEUS_MATRIX_RUNTIME_STATE_INVALID", "ERROR", binding_path + ".runtime_binding_state", "Runtime binding state must remain explicit and evidence-bounded."))
         if not nucleus.get("fruit_refs"):
             findings.append(_finding("NUCLEUS_FRUIT_NOT_PROVEN", "WARNING", path + ".fruit_refs", "A declared function is not a verified fruit."))
+
+    if matrix_ref_present:
+        expected_federated_owners = {*(f"N0{i}" for i in range(1, 8)), "SARA"}
+        actual_federated_owners = {
+            nucleus.get("id") for nucleus in nuclei
+            if isinstance(nucleus, Mapping) and isinstance(nucleus.get("id"), str)
+        }
+        missing_owners = sorted(expected_federated_owners - actual_federated_owners)
+        if missing_owners:
+            findings.append(_finding("MATRIX_FEDERATION_OWNER_COVERAGE_INCOMPLETE", "ERROR", "nuclei", "Matrix inheritance is missing for federated owners: " + ", ".join(missing_owners)))
 
     fruits = registry.get("fruits", [])
     if not isinstance(fruits, list):

@@ -170,6 +170,20 @@
       "path": ".github/workflows/dual-triad-fabric-validation.yml",
       "blob_sha": "92ad0a3dee2a1ded28b0510a111c5227b0cb3c4e",
       "status": "BLOB_SHA_VERIFIED"
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "commit_sha": "076dd9559196f043c9f129de38e88542d7a28ccd",
+      "path": "data/ccro-27-position-matrix.v1.json",
+      "status": "CANDIDATE_BLOB_SHA_VERIFIED",
+      "blob_sha": "748b6a2076e6262d2f55fb675333a3849bd21c4a"
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "commit_sha": "076dd9559196f043c9f129de38e88542d7a28ccd",
+      "path": "schemas/ccro-27-position-matrix.v1.schema.json",
+      "status": "CANDIDATE_BLOB_SHA_VERIFIED",
+      "blob_sha": "01283722d2645830d7b544f03449897b460a030b"
     }
   ],
   "nodes": [
@@ -1476,6 +1490,28 @@
         "principle": "P-ACCUMULATIVE-001",
         "law": "LAW-SYSTEMIC-001",
         "rule": "RULE-NONDESTRUCTIVE-CHANGE-001"
+      },
+      "matrix_governance": {
+        "matrix_id": "CCRO-27-POSITION-UNIFIED-001",
+        "inheritance_mode": "REFERENCE_INHERITANCE",
+        "dual_nucleus_refs": [
+          "BRAHMA_SARASWATI",
+          "VISHNU_LAKSHMI",
+          "SHIVA_SHAKTI"
+        ],
+        "inherited_layers": [
+          "FOUNDATIONS",
+          "PRINCIPLES",
+          "LAWS",
+          "SITUATED_RULES",
+          "CROSS_FRUITS",
+          "POSITIONS",
+          "AUDIT_LAWS"
+        ],
+        "local_translation_required": true,
+        "runtime_binding_state": "PENDING_OWNER_ADAPTER",
+        "feedback_route": "RETURN_TO_CCRO_WITH_PROVENANCE_AND_EVIDENCE",
+        "conflict_policy": "PAUSE_AFFECTED_OPERATION_AND_ESCALATE_TO_CCRO"
       }
     },
     {
@@ -1509,6 +1545,28 @@
         "principle": "P-ACCUMULATIVE-001",
         "law": "LAW-SYSTEMIC-001",
         "rule": "RULE-NONDESTRUCTIVE-CHANGE-001"
+      },
+      "matrix_governance": {
+        "matrix_id": "CCRO-27-POSITION-UNIFIED-001",
+        "inheritance_mode": "REFERENCE_INHERITANCE",
+        "dual_nucleus_refs": [
+          "BRAHMA_SARASWATI",
+          "VISHNU_LAKSHMI",
+          "SHIVA_SHAKTI"
+        ],
+        "inherited_layers": [
+          "FOUNDATIONS",
+          "PRINCIPLES",
+          "LAWS",
+          "SITUATED_RULES",
+          "CROSS_FRUITS",
+          "POSITIONS",
+          "AUDIT_LAWS"
+        ],
+        "local_translation_required": true,
+        "runtime_binding_state": "PENDING_OWNER_ADAPTER",
+        "feedback_route": "RETURN_TO_CCRO_WITH_PROVENANCE_AND_EVIDENCE",
+        "conflict_policy": "PAUSE_AFFECTED_OPERATION_AND_ESCALATE_TO_CCRO"
       }
     },
     {
@@ -1542,6 +1600,28 @@
         "principle": "P-ACCUMULATIVE-001",
         "law": "LAW-SYSTEMIC-001",
         "rule": "RULE-NONDESTRUCTIVE-CHANGE-001"
+      },
+      "matrix_governance": {
+        "matrix_id": "CCRO-27-POSITION-UNIFIED-001",
+        "inheritance_mode": "REFERENCE_INHERITANCE",
+        "dual_nucleus_refs": [
+          "BRAHMA_SARASWATI",
+          "VISHNU_LAKSHMI",
+          "SHIVA_SHAKTI"
+        ],
+        "inherited_layers": [
+          "FOUNDATIONS",
+          "PRINCIPLES",
+          "LAWS",
+          "SITUATED_RULES",
+          "CROSS_FRUITS",
+          "POSITIONS",
+          "AUDIT_LAWS"
+        ],
+        "local_translation_required": true,
+        "runtime_binding_state": "PENDING_OWNER_ADAPTER",
+        "feedback_route": "RETURN_TO_CCRO_WITH_PROVENANCE_AND_EVIDENCE",
+        "conflict_policy": "PAUSE_AFFECTED_OPERATION_AND_ESCALATE_TO_CCRO"
       }
     },
     {
@@ -1575,6 +1655,28 @@
         "principle": "P-ACCUMULATIVE-001",
         "law": "LAW-SYSTEMIC-001",
         "rule": "RULE-NONDESTRUCTIVE-CHANGE-001"
+      },
+      "matrix_governance": {
+        "matrix_id": "CCRO-27-POSITION-UNIFIED-001",
+        "inheritance_mode": "REFERENCE_INHERITANCE",
+        "dual_nucleus_refs": [
+          "BRAHMA_SARASWATI",
+          "VISHNU_LAKSHMI",
+          "SHIVA_SHAKTI"
+        ],
+        "inherited_layers": [
+          "FOUNDATIONS",
+          "PRINCIPLES",
+          "LAWS",
+          "SITUATED_RULES",
+          "CROSS_FRUITS",
+          "POSITIONS",
+          "AUDIT_LAWS"
+        ],
+        "local_translation_required": true,
+        "runtime_binding_state": "PENDING_OWNER_ADAPTER",
+        "feedback_route": "RETURN_TO_CCRO_WITH_PROVENANCE_AND_EVIDENCE",
+        "conflict_policy": "PAUSE_AFFECTED_OPERATION_AND_ESCALATE_TO_CCRO"
       }
     },
     {
@@ -1608,6 +1710,28 @@
         "principle": "P-ACCUMULATIVE-001",
         "law": "LAW-SYSTEMIC-001",
         "rule": "RULE-NONDESTRUCTIVE-CHANGE-001"
+      },
+      "matrix_governance": {
+        "matrix_id": "CCRO-27-POSITION-UNIFIED-001",
+        "inheritance_mode": "REFERENCE_INHERITANCE",
+        "dual_nucleus_refs": [
+          "BRAHMA_SARASWATI",
+          "VISHNU_LAKSHMI",
+          "SHIVA_SHAKTI"
+        ],
+        "inherited_layers": [
+          "FOUNDATIONS",
+          "PRINCIPLES",
+          "LAWS",
+          "SITUATED_RULES",
+          "CROSS_FRUITS",
+          "POSITIONS",
+          "AUDIT_LAWS"
+        ],
+        "local_translation_required": true,
+        "runtime_binding_state": "PENDING_OWNER_ADAPTER",
+        "feedback_route": "RETURN_TO_CCRO_WITH_PROVENANCE_AND_EVIDENCE",
+        "conflict_policy": "PAUSE_AFFECTED_OPERATION_AND_ESCALATE_TO_CCRO"
       }
     },
     {
@@ -1641,6 +1765,28 @@
         "principle": "P-ACCUMULATIVE-001",
         "law": "LAW-SYSTEMIC-001",
         "rule": "RULE-NONDESTRUCTIVE-CHANGE-001"
+      },
+      "matrix_governance": {
+        "matrix_id": "CCRO-27-POSITION-UNIFIED-001",
+        "inheritance_mode": "REFERENCE_INHERITANCE",
+        "dual_nucleus_refs": [
+          "BRAHMA_SARASWATI",
+          "VISHNU_LAKSHMI",
+          "SHIVA_SHAKTI"
+        ],
+        "inherited_layers": [
+          "FOUNDATIONS",
+          "PRINCIPLES",
+          "LAWS",
+          "SITUATED_RULES",
+          "CROSS_FRUITS",
+          "POSITIONS",
+          "AUDIT_LAWS"
+        ],
+        "local_translation_required": true,
+        "runtime_binding_state": "PENDING_OWNER_ADAPTER",
+        "feedback_route": "RETURN_TO_CCRO_WITH_PROVENANCE_AND_EVIDENCE",
+        "conflict_policy": "PAUSE_AFFECTED_OPERATION_AND_ESCALATE_TO_CCRO"
       }
     },
     {
@@ -1678,6 +1824,28 @@
         "principle": "P-ACCUMULATIVE-001",
         "law": "LAW-SYSTEMIC-001",
         "rule": "RULE-NONDESTRUCTIVE-CHANGE-001"
+      },
+      "matrix_governance": {
+        "matrix_id": "CCRO-27-POSITION-UNIFIED-001",
+        "inheritance_mode": "REFERENCE_INHERITANCE",
+        "dual_nucleus_refs": [
+          "BRAHMA_SARASWATI",
+          "VISHNU_LAKSHMI",
+          "SHIVA_SHAKTI"
+        ],
+        "inherited_layers": [
+          "FOUNDATIONS",
+          "PRINCIPLES",
+          "LAWS",
+          "SITUATED_RULES",
+          "CROSS_FRUITS",
+          "POSITIONS",
+          "AUDIT_LAWS"
+        ],
+        "local_translation_required": true,
+        "runtime_binding_state": "PENDING_OWNER_ADAPTER",
+        "feedback_route": "RETURN_TO_CCRO_WITH_PROVENANCE_AND_EVIDENCE",
+        "conflict_policy": "PAUSE_AFFECTED_OPERATION_AND_ESCALATE_TO_CCRO"
       }
     },
     {
@@ -1713,6 +1881,28 @@
         "principle": "P-ACCUMULATIVE-001",
         "law": "LAW-SYSTEMIC-001",
         "rule": "RULE-NONDESTRUCTIVE-CHANGE-001"
+      },
+      "matrix_governance": {
+        "matrix_id": "CCRO-27-POSITION-UNIFIED-001",
+        "inheritance_mode": "REFERENCE_INHERITANCE",
+        "dual_nucleus_refs": [
+          "BRAHMA_SARASWATI",
+          "VISHNU_LAKSHMI",
+          "SHIVA_SHAKTI"
+        ],
+        "inherited_layers": [
+          "FOUNDATIONS",
+          "PRINCIPLES",
+          "LAWS",
+          "SITUATED_RULES",
+          "CROSS_FRUITS",
+          "POSITIONS",
+          "AUDIT_LAWS"
+        ],
+        "local_translation_required": true,
+        "runtime_binding_state": "PENDING_OWNER_ADAPTER",
+        "feedback_route": "RETURN_TO_CCRO_WITH_PROVENANCE_AND_EVIDENCE",
+        "conflict_policy": "PAUSE_AFFECTED_OPERATION_AND_ESCALATE_TO_CCRO"
       }
     }
   ],
@@ -1915,5 +2105,11 @@
     "schema_path": "schemas/soul-dual-triad-fabric.v1.schema.json",
     "data_path": "data/soul-dual-triad-fabric.v1.json",
     "status": "PROJETADO"
+  },
+  "operational_matrix_ref": {
+    "record_id": "CCRO-27-POSITION-UNIFIED-001",
+    "schema_path": "schemas/ccro-27-position-matrix.v1.schema.json",
+    "data_path": "data/ccro-27-position-matrix.v1.json",
+    "status": "CANDIDATE_NOT_CANONIZED"
   }
 }

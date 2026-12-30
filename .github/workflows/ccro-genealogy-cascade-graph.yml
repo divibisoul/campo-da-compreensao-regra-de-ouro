@@ -44,6 +44,8 @@ jobs:
           wheel = next(Path("dist").glob("ccro_cycle_engine-*.whl"))
           with ZipFile(wheel) as archive:
               module = archive.read("ccro_cycle/genealogy_graph.py").decode("utf-8")
+              for name in ("ccro-27-position-matrix.v1.json", "ccro-prompt-v4-candidate-genealogy.v1.json", "relational-core.v1.json"):
+                  assert archive.read("ccro_cycle/data/" + name) == Path("data", name).read_bytes(), name
           assert "def validate_genealogy_graph(" in module
           assert "def append_genealogy_layer(" in module
           assert "def validate_ccro_operation_topology(" in module

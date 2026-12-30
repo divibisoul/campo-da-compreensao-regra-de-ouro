@@ -1,0 +1,41 @@
+name: CCRO P4 Semantic Pilot
+
+on:
+  push:
+    branches:
+      - feat/ccro-p4-semantic-pilot-20261228
+  pull_request:
+    branches:
+      - feat/ccro-gate-order-contract-stack-20261228
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  p4-pilot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install project
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e .
+      - name: Run complete test suite
+        run: python -m unittest discover -s tests -v
+      - name: Execute bounded four-target semantic pilot
+        env:
+          P4_TEST_SUITE_PASSED: "true"
+        run: python -m scripts.run_p4_semantic_pilot --output-dir runtime/p4-pilot
+      - name: Build wheel
+        run: python -m pip wheel . --no-deps --wheel-dir dist
+      - name: Upload append-only pilot evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: ccro-p4-semantic-pilot-${{ github.run_id }}
+          path: runtime/p4-pilot/
+          if-no-files-found: error
+          retention-days: 30

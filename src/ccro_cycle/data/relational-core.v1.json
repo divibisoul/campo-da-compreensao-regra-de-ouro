@@ -24,7 +24,7 @@
     },
     {
       "path": "src/ccro_cycle/engine_v2.py",
-      "git_blob_sha1": "3ae22c19499a1dd731b46175156dca635e47b0e6",
+      "git_blob_sha1": "43219bf1b33d8ab046efc2888189ef90bf20b5de",
       "role": "Existing global cycle owner and CLI; self-audit source."
     },
     {
@@ -44,7 +44,7 @@
     },
     {
       "path": "tests/test_engine_v2.py",
-      "git_blob_sha1": "e0b4c6185ee11e8f327643575883ae0df90c8ef4",
+      "git_blob_sha1": "a1768cdbae8184e42d95a32e4435eb27c90b7aba",
       "role": "Engine preflight and no-side-effect tests."
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "path": "tests/test_horizon_semantic_cycles.py",
-      "git_blob_sha1": "a701ddd1c008fedf3e77143a5aed937baa5bc723",
+      "git_blob_sha1": "a14f12ee1b25184a50bd25a1d1fe995875f81d71",
       "role": "Recursive self-application and semantic cycle tests."
     },
     {
@@ -74,7 +74,7 @@
     },
     {
       "path": "tests/test_global_horizon_inventory.py",
-      "git_blob_sha1": "3483440d21a39d09b9fee4ea93aaede66c9542c1",
+      "git_blob_sha1": "83356af0751c0ee5b987d62be0e35d502c452b05",
       "role": "Self-audit test suite."
     },
     {
@@ -109,7 +109,7 @@
     },
     {
       "path": "docs/CCRO-FOUNDATION-GENEALOGY-2026-12-27.md",
-      "git_blob_sha1": "07c223f9ff722ea187e10e8834c700348b1bdeec",
+      "git_blob_sha1": "3414d8a465f4f5cb50dd1b7fb603a4d67aef5442",
       "role": "recursive foundation genealogy and explicit blockers"
     },
     {
@@ -141,6 +141,21 @@
       "path": "docs/SOUL-DUAL-TRIAD-FEDERATED-RELATIONAL-FABRIC-v1.md",
       "git_blob_sha1": "f1e46bfe433c00a24d08a9675b157da44e9d5ef1",
       "role": "Architecture rationale, topology, recursion and evidence boundaries."
+    },
+    {
+      "path": "data/engine-config.v1.json",
+      "git_blob_sha1": "13ea3551c1ae870f937d76ab5cd113feef4d570c",
+      "role": "Recovered U1 gate order and explicitly provisional operational checks."
+    },
+    {
+      "path": "data/manifestations.v6.json",
+      "git_blob_sha1": "0675e2190b39096b55ff97fc115ccaaca299bad1",
+      "role": "User-defined gate nonterminal semantics and claim-state names/axis contract."
+    },
+    {
+      "path": "docs/CCRO-P3-GATES-AND-30-MODES-2026-12-28.md",
+      "git_blob_sha1": "291f6c3c1d65fd919e734a278dad449f39741d40",
+      "role": "P3 source recovery, gate-order contract, and 1-30-1 implementation rationale."
     }
   ],
   "nuclei": [

@@ -10,7 +10,7 @@ requires-python = ">=3.11"
 dependencies = []
 
 [tool.setuptools.package-data]
-"ccro_cycle.data" = ["relational-core.v1.json"]
+"ccro_cycle.data" = ["relational-core.v1.json", "ccro-27-position-matrix.v1.json", "ccro-prompt-v4-candidate-genealogy.v1.json"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

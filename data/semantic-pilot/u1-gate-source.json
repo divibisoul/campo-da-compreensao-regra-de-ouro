@@ -1,0 +1,72 @@
+{
+  "source_universe": "U1",
+  "source_type": "prior_conversation_context_retrieval",
+  "source_precision": "RECOVERED_SUMMARY_NOT_VERBATIM_TRANSCRIPT",
+  "recovered_at": "2026-12-28",
+  "source_records": [
+    {
+      "timestamp": "2026-12-28T18:10:16Z",
+      "recovered_points": [
+        "O usuário aceitou o plano P0-P6 de 2026-12-28.",
+        "P4: executar piloto semântico com poucos alvos; observar entrada, assimilação, relações, resultado, proveniência e reabertura; somente depois ampliar.",
+        "Critério P4: logs append-only, estados de maturação atualizados e reabertura demonstrada.",
+        "P5: integração federada com SOUL Mesh.",
+        "P6: documentação pública."
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T18:29:53Z",
+      "recovered_points": [
+        "U1 corresponde ao histórico/conversas; U2 ao repositório/artefatos; U3 à execução/runtime.",
+        "Gate 1 exige evidência em pelo menos dois dos três universos para promover uma afirmação a REAL.",
+        "O usuário não escolheu um alvo P4 específico; a seleção deve ser feita pelo crosswalk U2/U3.",
+        "A seleção deve conter evidência por linha, identidade/função, entradas/saídas, interfaces, autorização, dependências, efeitos, falhas/recuperação, proveniência e evidência de execução.",
+        "Atribuições federadas DG↔N01-N07/SARA/CCRO permanecem PENDING."
+      ]
+    }
+  ],
+  "gate_contract": [
+    {
+      "id": "GATE-1",
+      "name": "Minério de verdade",
+      "question": "É minério de verdade?",
+      "user_defined_criteria": [
+        "origem",
+        "evidência"
+      ]
+    },
+    {
+      "id": "GATE-2",
+      "name": "Evolução sem abuso",
+      "question": "Pode evoluir sem virar abuso?",
+      "user_defined_criteria": [
+        "limites",
+        "cobertura",
+        "riscos",
+        "duplicações",
+        "conflitos"
+      ]
+    },
+    {
+      "id": "GATE-3",
+      "name": "Completude",
+      "question": "A mudança está completa?",
+      "user_defined_criteria": [
+        "identidade",
+        "finalidade",
+        "testes",
+        "aposentadoria"
+      ]
+    }
+  ],
+  "universes": {
+    "U1": "histórico/conversas",
+    "U2": "repositório e artefatos",
+    "U3": "execução/runtime"
+  },
+  "gate_1_promotion_threshold": "AT_LEAST_2_OF_3_UNIVERSES",
+  "notes": [
+    "Este arquivo registra a recuperação estruturada do histórico; não é uma transcrição bruta.",
+    "U2 e U3 confirmam a implementação; não substituem a fonte U1 para atribuir intenção ao usuário."
+  ]
+}

@@ -26,7 +26,9 @@
     "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
     "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md",
     "data/ccro-discipline-primary-sources.v1.json",
-    "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md"
+    "docs/CCRO-DISCIPLINE-PRIMARY-SOURCE-REGISTER-2026-12-29.md",
+    "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+    "LOCAL_SOURCE_REVIEW_2026-12-29"
   ],
   "nodes": [
     {
@@ -10032,6 +10034,1518 @@
       "source_blob": "024985ba5d752516bd559ed582e426a9c73de748",
       "scope_limit": "Adendo P/F/Pu; relação candidata, não capacidade validada.",
       "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte."
+    },
+    {
+      "id": "RO-EXPANSION-20261229-F-RO-1",
+      "kind": "PERSPECTIVE",
+      "label": "Operational expansion of F_ro-1",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.1",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "original_record_id": "F_ro-1",
+        "original_definition": "Unidade relacional: CC ≡ RO; metabolização e compreensão como funções do mesmo organismo relacional.",
+        "expanded_definition": "Unidade de identidade do Campo e da RO, com funções analiticamente distintas: investigar e compreender não substitui orientar, metabolizar e verificar. A relação é parte constitutiva do funcionamento, não um serviço externo.",
+        "purpose": "Produzir compreensão orientada e orientação compreendida, reciprocamente.",
+        "domain": "CC–RO/SOUL; proposed engineering interpretation, not a universal empirical law",
+        "inputs": "Objeto identificado, contexto, estado do CC, estado da RO, critério e evidência.",
+        "mechanism": "Examinar CC×CC, RO×RO, CC×RO e RO×CC; registrar o fruto relacional e a revisão que ele exige de ambos.",
+        "outputs_or_expected_fruit": "Interpretação, decisão justificada, vínculos de reciprocidade e revisão dos dois polos.",
+        "limitations_failure_modes": "A identidade é premissa ontológica do projeto, não teorema físico ou prova de consciência; falha quando apenas um polo recebe feedback.",
+        "acceptance_tests_proposed": "Teste com decisão que altera o critério de investigação e vice-versa, preservando identidade e fontes.",
+        "reopen_trigger": "Divergência entre funções, consequência imprevista ou nova definição de relação.",
+        "epistemic_state": "PROJETADO",
+        "source_record_status": "RECEIVED",
+        "observed_fruit": "NOT_OBSERVED",
+        "test_execution": "NOT_RUN_FOR_THIS_SEMANTIC_EXPANSION",
+        "related_ids_by_kind": {
+          "PRINCIPLE": [
+            "P_ro-1",
+            "P_ro-2",
+            "P_ro-5",
+            "P_ro-6"
+          ],
+          "FOUNDATION": [
+            "CCRO-UE-F1"
+          ]
+        },
+        "inherited_relation_refs": [
+          "E-PRO1-F1",
+          "E-PRO2-F1",
+          "E-PRO5-F1",
+          "E-PRO6-F1",
+          "E-FRO1-X-F1"
+        ],
+        "provenance": {
+          "origin_refs": [
+            "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.1",
+            "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+          ],
+          "ancestral_commit": "3571961d4ff8748216c81cf1e8cb30b58e26fdfa",
+          "expansion_source": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL"
+        },
+        "history": [
+          "Original record unchanged; candidate interpretation is an append-only perspective, not replacement or canonical promotion."
+        ]
+      }
+    },
+    {
+      "id": "RO-EXPANSION-20261229-F-RO-2",
+      "kind": "PERSPECTIVE",
+      "label": "Operational expansion of F_ro-2",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.1",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "original_record_id": "F_ro-2",
+        "original_definition": "Tudo está no Todo: absorção é reconhecimento de relação interna; erro, acerto e desconhecido pertencem ao campo investigado.",
+        "expanded_definition": "Tudo está no Todo é premissa de inclusão investigativa: erro, êxito, neutralidade, silêncio, conflito e desconhecido são objetos admissíveis de compreensão, sem obrigação de executar ou aceitar como verdade.",
+        "purpose": "Evitar exclusão prematura de matéria de investigação sem violar segurança.",
+        "domain": "CC–RO/SOUL; proposed engineering interpretation, not a universal empirical law",
+        "inputs": "Entrada, identidade de origem, contexto, autoridade, efeitos e risco.",
+        "mechanism": "Classificar, acolher em escopo, separar falha de ausência, avaliar proveniência e adequação, encaminhar para assimilação, quarentena ou recusa fundamentada.",
+        "outputs_or_expected_fruit": "Entrada rastreável com rota ou motivo de não aplicação.",
+        "limitations_failure_modes": "Não autoriza acesso, divulgação, execução, equivalência ou assimilação de informação insegura; a hipótese pode permanecer sem prova.",
+        "acceptance_tests_proposed": "Casos de erro, informação neutra, sucesso, recusa e fonte faltante preservam identidade e estado.",
+        "reopen_trigger": "Nova fonte, alteração de finalidade, consentimento ou risco.",
+        "epistemic_state": "PROJETADO",
+        "source_record_status": "RECEIVED",
+        "observed_fruit": "NOT_OBSERVED",
+        "test_execution": "NOT_RUN_FOR_THIS_SEMANTIC_EXPANSION",
+        "related_ids_by_kind": {
+          "PRINCIPLE": [
+            "P_ro-3"
+          ],
+          "FOUNDATION": [
+            "CCRO-UE-F2"
+          ]
+        },
+        "inherited_relation_refs": [
+          "E-PRO3-F2",
+          "E-FRO2-X-F2"
+        ],
+        "provenance": {
+          "origin_refs": [
+            "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.1",
+            "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+          ],
+          "ancestral_commit": "3571961d4ff8748216c81cf1e8cb30b58e26fdfa",
+          "expansion_source": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL"
+        },
+        "history": [
+          "Original record unchanged; candidate interpretation is an append-only perspective, not replacement or canonical promotion."
+        ]
+      }
+    },
+    {
+      "id": "RO-EXPANSION-20261229-F-RO-3",
+      "kind": "PERSPECTIVE",
+      "label": "Operational expansion of F_ro-3",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.1",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "original_record_id": "F_ro-3",
+        "original_definition": "Ciclo dual-triúno: operação dual e triúna em escalas diversas.",
+        "expanded_definition": "Uma relação dual mantém polos distinguíveis e a dimensão triúna inclui a relação/fruto; operacionalmente a auditoria e reestruturação são a dualidade interna e execução é a terceira função, sem equiparar as duas gramáticas.",
+        "purpose": "Coordenar articulação, preservação e transformação, reconhecendo a recursividade em escalas.",
+        "domain": "CC–RO/SOUL; proposed engineering interpretation, not a universal empirical law",
+        "inputs": "Dois polos, relação identificada, objeto, contexto, operação e evidência.",
+        "mechanism": "Examinar seis identidades e três núcleos quando pertinentes; auditar e reestruturar reciprocamente; executar apenas mediante autorização e retroalimentar com o fruto.",
+        "outputs_or_expected_fruit": "Contrato de relação e fruto tipado com trilha de retorno.",
+        "limitations_failure_modes": "Modelos simbólico, relacional e operacional são distintos; 27 é configuração e não limite; falha por colapso de polos ou associação forçada.",
+        "acceptance_tests_proposed": "Testar distinção de identidades, ciclos válidos e proibição de contenção circular; não confundir resultado planejado e executado.",
+        "reopen_trigger": "Novo núcleo, relação ou conflito de escala ou topologia.",
+        "epistemic_state": "PROJETADO",
+        "source_record_status": "RECEIVED",
+        "observed_fruit": "NOT_OBSERVED",
+        "test_execution": "NOT_RUN_FOR_THIS_SEMANTIC_EXPANSION",
+        "related_ids_by_kind": {
+          "PRINCIPLE": [
+            "P_ro-2",
+            "P_ro-5",
+            "P_ro-6"
+          ],
+          "FOUNDATION": [
+            "CCRO-UE-F2"
+          ],
+          "MECHANISM": [
+            "CCRO-OP-TRIUNE"
+          ]
+        },
+        "inherited_relation_refs": [
+          "E-PRO2-F3",
+          "E-PRO5-F3",
+          "E-PRO6-F3",
+          "E-FRO3-X-F2",
+          "E-FRO3-X-TRIUNE"
+        ],
+        "provenance": {
+          "origin_refs": [
+            "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.1",
+            "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+          ],
+          "ancestral_commit": "3571961d4ff8748216c81cf1e8cb30b58e26fdfa",
+          "expansion_source": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL"
+        },
+        "history": [
+          "Original record unchanged; candidate interpretation is an append-only perspective, not replacement or canonical promotion."
+        ]
+      }
+    },
+    {
+      "id": "RO-EXPANSION-20261229-F-RO-4",
+      "kind": "PERSPECTIVE",
+      "label": "Operational expansion of F_ro-4",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.1",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "original_record_id": "F_ro-4",
+        "original_definition": "Preservação integral (C1): não remover sem registro de aposentadoria e proveniência.",
+        "expanded_definition": "Preservação integral C1 é continuidade de identidade, proveniência, registro histórico e capacidade previamente demonstrada; transformação pode alterar estado atual, nunca reescrever silenciosamente o fato anterior.",
+        "purpose": "Permitir evolução cumulativa e reversível sem congelar erros.",
+        "domain": "CC–RO/SOUL; proposed engineering interpretation, not a universal empirical law",
+        "inputs": "Artefato anterior, identificador, versão, origem, estado, dependências e proposta.",
+        "mechanism": "Capturar versão e hashes, comparar identidades, registrar adição ou aposentadoria motivada, manter predecessor e impacto, verificar regressão.",
+        "outputs_or_expected_fruit": "Nova camada com referência verificável ao histórico e estratégia de recuperação.",
+        "limitations_failure_modes": "Preservação não é retenção indiscriminada de dados pessoais; respeitar direitos, consentimento e políticas de retenção; não exigir que conteúdo falso permaneça verdadeiro.",
+        "acceptance_tests_proposed": "Teste de prefixo histórico e de remoção sem aposentadoria; detecção de alteração de hash e perda de referência.",
+        "reopen_trigger": "Retirada, correção, nova evidência, conflito ou mudança de política de retenção.",
+        "epistemic_state": "PROJETADO",
+        "source_record_status": "RECEIVED",
+        "observed_fruit": "NOT_OBSERVED",
+        "test_execution": "NOT_RUN_FOR_THIS_SEMANTIC_EXPANSION",
+        "related_ids_by_kind": {
+          "PRINCIPLE": [
+            "P_ro-1",
+            "P_ro-3",
+            "P_ro-4"
+          ],
+          "FOUNDATION": [
+            "CCRO-UE-F3"
+          ],
+          "RULE": [
+            "CCRO-UE-R4"
+          ]
+        },
+        "inherited_relation_refs": [
+          "E-PRO1-F4",
+          "E-PRO3-F4",
+          "E-PRO4-F4",
+          "E-FRO4-X-F3",
+          "E-FRO4-X-R4"
+        ],
+        "provenance": {
+          "origin_refs": [
+            "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.1",
+            "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+          ],
+          "ancestral_commit": "3571961d4ff8748216c81cf1e8cb30b58e26fdfa",
+          "expansion_source": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL"
+        },
+        "history": [
+          "Original record unchanged; candidate interpretation is an append-only perspective, not replacement or canonical promotion."
+        ]
+      }
+    },
+    {
+      "id": "RO-EXPANSION-20261229-F-RO-5",
+      "kind": "PERSPECTIVE",
+      "label": "Operational expansion of F_ro-5",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.1",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "original_record_id": "F_ro-5",
+        "original_definition": "Assimilação universal (C2): entrada deve ter caminho de diagnóstico, assimilação e capacidade reutilizável.",
+        "expanded_definition": "Assimilação C2 é encaminhamento fundamentado de toda entrada relevante para uma transformação proporcional: reconhecimento, interpretação, uso, recusa, correção ou investigação pendente.",
+        "purpose": "Transformar experiência em capacidade reutilizável sem forçar um resultado positivo.",
+        "domain": "CC–RO/SOUL; proposed engineering interpretation, not a universal empirical law",
+        "inputs": "Entrada, objetivo, relevância, classe, risco e evidência.",
+        "mechanism": "Identificar o tipo, decompor, localizar relações e causas, avaliar alternativa, delimitar permissão e registrar fruto ou lacuna e reabertura.",
+        "outputs_or_expected_fruit": "Rota de assimilação, registro de evidência, capacidade candidata ou motivo de não manifestação.",
+        "limitations_failure_modes": "Acolhimento não é aprovação; dados insuficientes podem exigir quarentena; não prometer capacidade nem efeito externo.",
+        "acceptance_tests_proposed": "Casos positivos e negativos mostram rota explícita, sem promoção indevida e com prevenção em falhas acionáveis.",
+        "reopen_trigger": "Nova evidência, falha recorrente ou classe de entrada não coberta.",
+        "epistemic_state": "PROJETADO",
+        "source_record_status": "RECEIVED",
+        "observed_fruit": "NOT_OBSERVED",
+        "test_execution": "NOT_RUN_FOR_THIS_SEMANTIC_EXPANSION",
+        "related_ids_by_kind": {
+          "PRINCIPLE": [
+            "P_ro-1",
+            "CCRO-UE-P2"
+          ],
+          "CAPABILITY": [
+            "CAP-ROG-01"
+          ]
+        },
+        "inherited_relation_refs": [
+          "E-PRO1-F5",
+          "E-FRO5-X-CAP",
+          "E-FRO5-X-P2"
+        ],
+        "provenance": {
+          "origin_refs": [
+            "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.1",
+            "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+          ],
+          "ancestral_commit": "3571961d4ff8748216c81cf1e8cb30b58e26fdfa",
+          "expansion_source": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL"
+        },
+        "history": [
+          "Original record unchanged; candidate interpretation is an append-only perspective, not replacement or canonical promotion."
+        ]
+      }
+    },
+    {
+      "id": "RO-EXPANSION-20261229-F-RO-6",
+      "kind": "PERSPECTIVE",
+      "label": "Operational expansion of F_ro-6",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.1",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "original_record_id": "F_ro-6",
+        "original_definition": "Validação provisória: validação é reabrível e deve ter reopen_trigger.",
+        "expanded_definition": "Validação provisória é um veredito contextual com versão, evidência, escopo, confiança, limites e gatilho explícito para revisão.",
+        "purpose": "Impedir canonização automática e permitir revisão racional sem apagar validações passadas.",
+        "domain": "CC–RO/SOUL; proposed engineering interpretation, not a universal empirical law",
+        "inputs": "Afirmação, versão, método, hipótese, evidência, condições de teste.",
+        "mechanism": "Verificar método e independência das fontes, classificar, registrar condições de vigência e mudança, reabrir por evento ou revisão programada.",
+        "outputs_or_expected_fruit": "Registro versionado com estado atual e histórico de veredictos.",
+        "limitations_failure_modes": "A validade externa não decorre de teste unitário; pode haver resultados contraditórios ou não mensuráveis.",
+        "acceptance_tests_proposed": "Teste de promoção sem evidência negada, reabertura reproduzível e histórico conservado.",
+        "reopen_trigger": "Alteração de versão, dependência, evidência contrária, expiração ou incidente.",
+        "epistemic_state": "PROJETADO",
+        "source_record_status": "RECEIVED",
+        "observed_fruit": "NOT_OBSERVED",
+        "test_execution": "NOT_RUN_FOR_THIS_SEMANTIC_EXPANSION",
+        "related_ids_by_kind": {
+          "PRINCIPLE": [
+            "P_ro-3",
+            "P_ro-4",
+            "P_ro-6",
+            "P_ro-7"
+          ],
+          "FOUNDATION": [
+            "CCRO-UE-F3"
+          ],
+          "LAW": [
+            "CCRO-UE-L3"
+          ]
+        },
+        "inherited_relation_refs": [
+          "E-PRO3-F6",
+          "E-PRO4-F6",
+          "E-PRO6-F6",
+          "E-PRO7-F6",
+          "E-FRO6-X-F3",
+          "E-FRO6-X-L3"
+        ],
+        "provenance": {
+          "origin_refs": [
+            "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.1",
+            "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+          ],
+          "ancestral_commit": "3571961d4ff8748216c81cf1e8cb30b58e26fdfa",
+          "expansion_source": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL"
+        },
+        "history": [
+          "Original record unchanged; candidate interpretation is an append-only perspective, not replacement or canonical promotion."
+        ]
+      }
+    },
+    {
+      "id": "RO-EXPANSION-20261229-P-RO-1",
+      "kind": "PERSPECTIVE",
+      "label": "Operational expansion of P_ro-1",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "original_record_id": "P_ro-1",
+        "original_definition": "REUSE → IMPROVE → FUSE → CREATE.",
+        "expanded_definition": "A preferência REUSE→IMPROVE→FUSE→CREATE é ordem de avaliação de alternativas, não processo rígido nem obrigação de fundir.",
+        "purpose": "Evitar motor, ledger, adapter e autoridade duplicados e ampliar capacidades existentes.",
+        "domain": "CC–RO/SOUL; proposed engineering interpretation, not a universal empirical law",
+        "inputs": "Inventário canônico, necessidade, contratos, owners e evidências de uso.",
+        "mechanism": "Pesquisar reutilização; analisar melhoria; avaliar fusão com crosswalk; criar somente quando nenhuma opção adequada satisfaz o escopo.",
+        "outputs_or_expected_fruit": "Decisão de arquitetura com alternativas, justificativa e linhagem.",
+        "limitations_failure_modes": "Reuso inseguro ou inadequado deve ser rejeitado; ordem não elimina recursividade nem segurança.",
+        "acceptance_tests_proposed": "Comparação de quatro alternativas e teste de compatibilidade/rollback; nova criação exige lacuna demonstrada.",
+        "reopen_trigger": "Descoberta de componente existente, mudança de owner ou regressão.",
+        "epistemic_state": "PROJETADO",
+        "source_record_status": "RECEIVED",
+        "observed_fruit": "NOT_OBSERVED",
+        "test_execution": "NOT_RUN_FOR_THIS_SEMANTIC_EXPANSION",
+        "related_ids_by_kind": {
+          "FOUNDATION": [
+            "F_ro-1",
+            "F_ro-4",
+            "F_ro-5"
+          ],
+          "LAW": [
+            "L_ro-2",
+            "L_ro-5",
+            "L_ro-7"
+          ],
+          "CAPABILITY": [
+            "CAP-ROG-01"
+          ],
+          "PRINCIPLE": [
+            "CCRO-UE-P4"
+          ]
+        },
+        "inherited_relation_refs": [
+          "E-PRO1-F1",
+          "E-PRO1-F4",
+          "E-PRO1-F5",
+          "E-LRO2-P1",
+          "E-LRO5-P1",
+          "E-LRO7-P1",
+          "E-PRO1-X-CAP",
+          "E-PRO1-X-P4"
+        ],
+        "provenance": {
+          "origin_refs": [
+            "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+            "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+          ],
+          "ancestral_commit": "3571961d4ff8748216c81cf1e8cb30b58e26fdfa",
+          "expansion_source": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL"
+        },
+        "history": [
+          "Original record unchanged; candidate interpretation is an append-only perspective, not replacement or canonical promotion."
+        ]
+      }
+    },
+    {
+      "id": "RO-EXPANSION-20261229-P-RO-2",
+      "kind": "PERSPECTIVE",
+      "label": "Operational expansion of P_ro-2",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "original_record_id": "P_ro-2",
+        "original_definition": "Fusão por relacionamento funcional, não por nomes.",
+        "expanded_definition": "Fusão decorre de relações funcionais, causais e contratuais entre identidades; semelhança nominal ou temática apenas sugere investigação.",
+        "purpose": "Aumentar composição e eliminar redundância sem perder responsabilidade ou identidade.",
+        "domain": "CC–RO/SOUL; proposed engineering interpretation, not a universal empirical law",
+        "inputs": "Dois ou mais componentes, contratos versionados, owner, entradas, saídas, dependências e evidências.",
+        "mechanism": "Classificar compatibilidade, dependência, complementaridade, tensão e duplicidade; cruzar fluxos e considerar ambos os sentidos; manter aprovação explícita.",
+        "outputs_or_expected_fruit": "Proposta de composição com crosswalk, conflitos, fruto esperado e reversão.",
+        "limitations_failure_modes": "Score de afinidade não autoriza merge, transferência de owner nem exclusão; correlação não prova causa.",
+        "acceptance_tests_proposed": "Testes de mesmo nome com contrato diferente e owners distintos; integração só após teste causal de fluxo.",
+        "reopen_trigger": "Novo contrato, dependência, falha ou descoberta de conflito.",
+        "epistemic_state": "PROJETADO",
+        "source_record_status": "RECEIVED",
+        "observed_fruit": "NOT_OBSERVED",
+        "test_execution": "NOT_RUN_FOR_THIS_SEMANTIC_EXPANSION",
+        "related_ids_by_kind": {
+          "FOUNDATION": [
+            "F_ro-1",
+            "F_ro-3"
+          ],
+          "LAW": [
+            "L_ro-2",
+            "L_ro-6"
+          ],
+          "PRINCIPLE": [
+            "CCRO-UE-P1"
+          ]
+        },
+        "inherited_relation_refs": [
+          "E-PRO2-F1",
+          "E-PRO2-F3",
+          "E-LRO2-P2",
+          "E-LRO6-P2",
+          "E-PRO2-X-P1"
+        ],
+        "provenance": {
+          "origin_refs": [
+            "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+            "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+          ],
+          "ancestral_commit": "3571961d4ff8748216c81cf1e8cb30b58e26fdfa",
+          "expansion_source": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL"
+        },
+        "history": [
+          "Original record unchanged; candidate interpretation is an append-only perspective, not replacement or canonical promotion."
+        ]
+      }
+    },
+    {
+      "id": "RO-EXPANSION-20261229-P-RO-3",
+      "kind": "PERSPECTIVE",
+      "label": "Operational expansion of P_ro-3",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "original_record_id": "P_ro-3",
+        "original_definition": "Não inventar: sem fonte canônica, reservar identificador e declarar lacuna.",
+        "expanded_definition": "Não inventar implica reservar o lugar de uma informação não recuperada, indicar lacuna e método de recuperação, distinguindo fonte literal, síntese e hipótese.",
+        "purpose": "Impedir falsa proveniência e preenchimento ornamental de CORE, RG, estágios ou estruturas.",
+        "domain": "CC–RO/SOUL; proposed engineering interpretation, not a universal empirical law",
+        "inputs": "Afirmação, fonte disponível, metadados e contraevidência.",
+        "mechanism": "Verificar fonte original; buscar referências cruzadas; se insuficiente, manter lacuna tipada e definir investigação limitada.",
+        "outputs_or_expected_fruit": "Registro RECEIVED/CANDIDATE ou gap explicitamente bloqueado com motivo.",
+        "limitations_failure_modes": "Não transforma ausência de evidência em inexistência; nenhuma reconstrução deve ser atribuída à fonte original.",
+        "acceptance_tests_proposed": "Teste que rejeita definição canônica de CORE reservado e preserva fragmento truncado como lacuna.",
+        "reopen_trigger": "Fonte íntegra, versão nova, divergência de contexto.",
+        "epistemic_state": "PROJETADO",
+        "source_record_status": "RECEIVED",
+        "observed_fruit": "NOT_OBSERVED",
+        "test_execution": "NOT_RUN_FOR_THIS_SEMANTIC_EXPANSION",
+        "related_ids_by_kind": {
+          "FOUNDATION": [
+            "F_ro-2",
+            "F_ro-4",
+            "F_ro-6"
+          ],
+          "LAW": [
+            "L_ro-1",
+            "L_ro-4"
+          ],
+          "PRINCIPLE": [
+            "CCRO-UE-P3"
+          ]
+        },
+        "inherited_relation_refs": [
+          "E-PRO3-F2",
+          "E-PRO3-F4",
+          "E-PRO3-F6",
+          "E-LRO1-P3",
+          "E-LRO4-P3",
+          "E-PRO3-X-P3"
+        ],
+        "provenance": {
+          "origin_refs": [
+            "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+            "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+          ],
+          "ancestral_commit": "3571961d4ff8748216c81cf1e8cb30b58e26fdfa",
+          "expansion_source": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL"
+        },
+        "history": [
+          "Original record unchanged; candidate interpretation is an append-only perspective, not replacement or canonical promotion."
+        ]
+      }
+    },
+    {
+      "id": "RO-EXPANSION-20261229-P-RO-4",
+      "kind": "PERSPECTIVE",
+      "label": "Operational expansion of P_ro-4",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "original_record_id": "P_ro-4",
+        "original_definition": "Proveniência: afirmação conserva origem e estado epistemológico.",
+        "expanded_definition": "Proveniência conecta a identidade de uma afirmação ao artefato, agente, atividade, versão, contexto, transformação e evidência que a originam.",
+        "purpose": "Permitir reprodutibilidade, auditoria e responsabilização separando dados, interpretação e efeito.",
+        "domain": "CC–RO/SOUL; proposed engineering interpretation, not a universal empirical law",
+        "inputs": "IDs, commit/blob, trecho, versão, data, responsável e condição de acesso.",
+        "mechanism": "Registrar relação tipada de origem e derivação; verificar hashes e escopo; manter versões e fontes antigas como referências de histórico.",
+        "outputs_or_expected_fruit": "Cadeia verificável de origem e transformação.",
+        "limitations_failure_modes": "Hash prova correspondência de bytes, não veracidade, autoria ou independência; não expor fontes privadas.",
+        "acceptance_tests_proposed": "Alteração de um byte detectada; fonte inacessível fica bloqueada; teste de duplicidade de identificadores.",
+        "reopen_trigger": "Mudança de fonte, licença, acesso, versão ou inconsistência.",
+        "epistemic_state": "PROJETADO",
+        "source_record_status": "RECEIVED",
+        "observed_fruit": "NOT_OBSERVED",
+        "test_execution": "NOT_RUN_FOR_THIS_SEMANTIC_EXPANSION",
+        "related_ids_by_kind": {
+          "FOUNDATION": [
+            "F_ro-4",
+            "F_ro-6",
+            "CCRO-UE-F3"
+          ],
+          "LAW": [
+            "L_ro-1",
+            "L_ro-3",
+            "L_ro-4",
+            "L_ro-5",
+            "L_ro-6",
+            "L_ro-7"
+          ],
+          "PRINCIPLE": [
+            "CCRO-UE-P4"
+          ]
+        },
+        "inherited_relation_refs": [
+          "E-PRO4-F4",
+          "E-PRO4-F6",
+          "E-LRO1-P4",
+          "E-LRO3-P4",
+          "E-LRO4-P4",
+          "E-LRO5-P4",
+          "E-LRO6-P4",
+          "E-LRO7-P4",
+          "E-PRO4-X-F3",
+          "E-PRO4-X-P4"
+        ],
+        "provenance": {
+          "origin_refs": [
+            "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+            "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+          ],
+          "ancestral_commit": "3571961d4ff8748216c81cf1e8cb30b58e26fdfa",
+          "expansion_source": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL"
+        },
+        "history": [
+          "Original record unchanged; candidate interpretation is an append-only perspective, not replacement or canonical promotion."
+        ]
+      }
+    },
+    {
+      "id": "RO-EXPANSION-20261229-P-RO-5",
+      "kind": "PERSPECTIVE",
+      "label": "Operational expansion of P_ro-5",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "original_record_id": "P_ro-5",
+        "original_definition": "Separação funcional sem separação ontológica.",
+        "expanded_definition": "Separação funcional sem separação ontológica distingue responsabilidades e interfaces dentro da mesma arquitetura relacional, sem declarar organismos independentes.",
+        "purpose": "Assegurar coesão e limites sem isolar o CC da RO nem duplicar autoridades.",
+        "domain": "CC–RO/SOUL; proposed engineering interpretation, not a universal empirical law",
+        "inputs": "Funções, owners, contrato, direção de fluxo e estado do organismo.",
+        "mechanism": "Mapear fronteiras e dependências, preservar relação recíproca via referência e feedback, definir responsabilidades e permissões.",
+        "outputs_or_expected_fruit": "Crosswalk de arquitetura com identidade e fronteiras definidas.",
+        "limitations_failure_modes": "Não confundir camada lógica com serviço físico obrigatório; não transferir owner por analogia teológica.",
+        "acceptance_tests_proposed": "Teste de delegação autorizada, retorno correlacionado e ausência de fonte de verdade duplicada.",
+        "reopen_trigger": "Mudança de topologia, ownership ou interface.",
+        "epistemic_state": "PROJETADO",
+        "source_record_status": "RECEIVED",
+        "observed_fruit": "NOT_OBSERVED",
+        "test_execution": "NOT_RUN_FOR_THIS_SEMANTIC_EXPANSION",
+        "related_ids_by_kind": {
+          "FOUNDATION": [
+            "F_ro-1",
+            "F_ro-3",
+            "CCRO-UE-F1"
+          ],
+          "LAW": [
+            "L_ro-6"
+          ]
+        },
+        "inherited_relation_refs": [
+          "E-PRO5-F1",
+          "E-PRO5-F3",
+          "E-LRO6-P5",
+          "E-PRO5-X-F1"
+        ],
+        "provenance": {
+          "origin_refs": [
+            "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+            "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+          ],
+          "ancestral_commit": "3571961d4ff8748216c81cf1e8cb30b58e26fdfa",
+          "expansion_source": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL"
+        },
+        "history": [
+          "Original record unchanged; candidate interpretation is an append-only perspective, not replacement or canonical promotion."
+        ]
+      }
+    },
+    {
+      "id": "RO-EXPANSION-20261229-P-RO-6",
+      "kind": "PERSPECTIVE",
+      "label": "Operational expansion of P_ro-6",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "original_record_id": "P_ro-6",
+        "original_definition": "Esfera Autoimune: membrana seletiva para Autoagressão, Rigidez, Instabilidade, Circularidade e Saturação.",
+        "expanded_definition": "Esfera Autoimune é controle de integridade e adaptação que observa autoagressão, rigidez, instabilidade, circularidade e saturação sem reduzir toda diferença a ameaça.",
+        "purpose": "Identificar falhas reais e corrigir causas preservando a capacidade de evoluir.",
+        "domain": "CC–RO/SOUL; proposed engineering interpretation, not a universal empirical law",
+        "inputs": "Sinais, histórico, regras, limites, métricas, evidências e efeitos.",
+        "mechanism": "Detectar, acolher, diagnosticar causas e falso positivo, corrigir proporcionalmente, testar, registrar e reabrir; auditar o próprio detector.",
+        "outputs_or_expected_fruit": "Finding com causa, risco, ação limitada, resultado e prevenção candidata.",
+        "limitations_failure_modes": "Heurísticas podem gerar falso positivo; quarentena não é destruição; não aplicar intervenção fora de autorização.",
+        "acceptance_tests_proposed": "Injeção controlada de cada classe de falha, verificação de recuperação e teste de não agressão do detector.",
+        "reopen_trigger": "Incidente, recorrência, falso positivo ou drift de métricas.",
+        "epistemic_state": "PROJETADO",
+        "source_record_status": "RECEIVED",
+        "observed_fruit": "NOT_OBSERVED",
+        "test_execution": "NOT_RUN_FOR_THIS_SEMANTIC_EXPANSION",
+        "related_ids_by_kind": {
+          "FOUNDATION": [
+            "F_ro-1",
+            "F_ro-3",
+            "F_ro-6"
+          ],
+          "PRINCIPLE": [
+            "V2-SUMMARY-P6"
+          ],
+          "FAILURE_MODE": [
+            "CCRO-FAIL-01",
+            "CCRO-FAIL-02",
+            "CCRO-FAIL-03",
+            "CCRO-FAIL-04",
+            "CCRO-FAIL-05"
+          ]
+        },
+        "inherited_relation_refs": [
+          "E-PRO6-F1",
+          "E-PRO6-F3",
+          "E-PRO6-F6",
+          "E-PRO6-X-P6",
+          "E-PRO6-MONITORS-CCRO-FAIL-01",
+          "E-PRO6-MONITORS-CCRO-FAIL-02",
+          "E-PRO6-MONITORS-CCRO-FAIL-03",
+          "E-PRO6-MONITORS-CCRO-FAIL-04",
+          "E-PRO6-MONITORS-CCRO-FAIL-05"
+        ],
+        "provenance": {
+          "origin_refs": [
+            "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+            "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+          ],
+          "ancestral_commit": "3571961d4ff8748216c81cf1e8cb30b58e26fdfa",
+          "expansion_source": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL"
+        },
+        "history": [
+          "Original record unchanged; candidate interpretation is an append-only perspective, not replacement or canonical promotion."
+        ]
+      }
+    },
+    {
+      "id": "RO-EXPANSION-20261229-P-RO-7",
+      "kind": "PERSPECTIVE",
+      "label": "Operational expansion of P_ro-7",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "original_record_id": "P_ro-7",
+        "original_definition": "Reabertura programada: revisão planejada, não somente reativa.",
+        "expanded_definition": "Reabertura programada combina gatilhos reativos com revisão deliberada por tempo, versão ou mudança de contexto, sem loop de investigação infinito.",
+        "purpose": "Manter validações atuais e transformar evidência nova em revisão cumulativa.",
+        "domain": "CC–RO/SOUL; proposed engineering interpretation, not a universal empirical law",
+        "inputs": "Registro validado, critério de vigência, dependências e agenda.",
+        "mechanism": "Definir gatilhos, registrar revisão, rebaixar estado se necessário e enfileirar reavaliação limitada pelo risco.",
+        "outputs_or_expected_fruit": "Evento de reabertura com causa e escopo exatos.",
+        "limitations_failure_modes": "Revisão não altera automaticamente o resultado anterior; plano não prova scheduler ativo.",
+        "acceptance_tests_proposed": "Teste de reabertura por mudança e ausência de reabertura sem motivo; verificar guarda de idempotência.",
+        "reopen_trigger": "Prazo, alteração de fonte, falha ou evidência nova.",
+        "epistemic_state": "PROJETADO",
+        "source_record_status": "RECEIVED",
+        "observed_fruit": "NOT_OBSERVED",
+        "test_execution": "NOT_RUN_FOR_THIS_SEMANTIC_EXPANSION",
+        "related_ids_by_kind": {
+          "FOUNDATION": [
+            "F_ro-6"
+          ],
+          "LAW": [
+            "L_ro-3"
+          ],
+          "PRINCIPLE": [
+            "CCRO-UE-P4"
+          ]
+        },
+        "inherited_relation_refs": [
+          "E-PRO7-F6",
+          "E-LRO3-P7",
+          "E-PRO7-X-P4"
+        ],
+        "provenance": {
+          "origin_refs": [
+            "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+            "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+          ],
+          "ancestral_commit": "3571961d4ff8748216c81cf1e8cb30b58e26fdfa",
+          "expansion_source": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL"
+        },
+        "history": [
+          "Original record unchanged; candidate interpretation is an append-only perspective, not replacement or canonical promotion."
+        ]
+      }
+    },
+    {
+      "id": "RO-EXPANSION-20261229-L-RO-1",
+      "kind": "PERSPECTIVE",
+      "label": "Operational expansion of L_ro-1",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "original_record_id": "L_ro-1",
+        "original_definition": "C1: nenhum componente removido sem aposentadoria registrada.",
+        "expanded_definition": "Invariante C1: qualquer remoção, substituição ou aposentadoria de componente exige trilha explícita e identidade anterior recuperável segundo política aplicável.",
+        "purpose": "Proibir perda silenciosa de linhagem.",
+        "domain": "CC–RO/SOUL; proposed engineering interpretation, not a universal empirical law",
+        "inputs": "Snapshot anterior e posterior, IDs, decisão, autorização e dependências.",
+        "mechanism": "Comparar, detectar remoção/alteração, exigir registro de aposentadoria, motivo e recuperação; bloquear inconsistências.",
+        "outputs_or_expected_fruit": "Resultado de preservação com diferenças atribuídas.",
+        "limitations_failure_modes": "Política legítima de privacidade pode exigir retenção apenas de tombstone não sensível; não afirmar preservação literal em todos os casos.",
+        "acceptance_tests_proposed": "Teste negativo para remoção não rastreada e teste de aposentadoria autorizada.",
+        "reopen_trigger": "Mudança estrutural, retenção ou rollback.",
+        "epistemic_state": "PROJETADO",
+        "source_record_status": "RECEIVED",
+        "observed_fruit": "NOT_OBSERVED",
+        "test_execution": "NOT_RUN_FOR_THIS_SEMANTIC_EXPANSION",
+        "related_ids_by_kind": {
+          "PRINCIPLE": [
+            "P_ro-4",
+            "P_ro-3"
+          ],
+          "RULE": [
+            "R_ro-3",
+            "R_ro-4",
+            "CCRO-UE-R4"
+          ]
+        },
+        "inherited_relation_refs": [
+          "E-LRO1-P4",
+          "E-LRO1-P3",
+          "E-RRO3-L1",
+          "E-RRO4-L1",
+          "E-LRO1-X-R4"
+        ],
+        "provenance": {
+          "origin_refs": [
+            "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+            "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+          ],
+          "ancestral_commit": "3571961d4ff8748216c81cf1e8cb30b58e26fdfa",
+          "expansion_source": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL"
+        },
+        "history": [
+          "Original record unchanged; candidate interpretation is an append-only perspective, not replacement or canonical promotion."
+        ]
+      }
+    },
+    {
+      "id": "RO-EXPANSION-20261229-L-RO-2",
+      "kind": "PERSPECTIVE",
+      "label": "Operational expansion of L_ro-2",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "original_record_id": "L_ro-2",
+        "original_definition": "C2: toda entrada tem caminho de assimilação.",
+        "expanded_definition": "Invariante C2: cada entrada incorporada no escopo possui uma rota rastreável de assimilação, incluindo pendência, recusa, correção ou fruto, com estado epistêmico.",
+        "purpose": "Evitar entradas que desaparecem sem decisão ou são tratadas como capacidade automaticamente.",
+        "domain": "CC–RO/SOUL; proposed engineering interpretation, not a universal empirical law",
+        "inputs": "Identidade de entrada, classificação, contexto, evidência, autorização.",
+        "mechanism": "Analisar relevância e risco; atribuir rota, responsável, condição de parada e retorno; registrar estado e resultado.",
+        "outputs_or_expected_fruit": "Mapa de entrada→rota→resultado/reabertura.",
+        "limitations_failure_modes": "Não exigir execução física de toda entrada; impedir falsa aceitação e saturação.",
+        "acceptance_tests_proposed": "Teste de cobertura de todas as classes e entrada sem rota rejeitada.",
+        "reopen_trigger": "Nova classe, atraso, perda de contexto ou falha de rota.",
+        "epistemic_state": "PROJETADO",
+        "source_record_status": "RECEIVED",
+        "observed_fruit": "NOT_OBSERVED",
+        "test_execution": "NOT_RUN_FOR_THIS_SEMANTIC_EXPANSION",
+        "related_ids_by_kind": {
+          "PRINCIPLE": [
+            "P_ro-1",
+            "P_ro-2",
+            "CCRO-UE-P2"
+          ]
+        },
+        "inherited_relation_refs": [
+          "E-LRO2-P1",
+          "E-LRO2-P2",
+          "E-LRO2-X-P2"
+        ],
+        "provenance": {
+          "origin_refs": [
+            "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+            "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+          ],
+          "ancestral_commit": "3571961d4ff8748216c81cf1e8cb30b58e26fdfa",
+          "expansion_source": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL"
+        },
+        "history": [
+          "Original record unchanged; candidate interpretation is an append-only perspective, not replacement or canonical promotion."
+        ]
+      }
+    },
+    {
+      "id": "RO-EXPANSION-20261229-L-RO-3",
+      "kind": "PERSPECTIVE",
+      "label": "Operational expansion of L_ro-3",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "original_record_id": "L_ro-3",
+        "original_definition": "Reabertura: todo VALIDATED possui reopen_trigger.",
+        "expanded_definition": "Invariante de reabertura: veredito validado é inadmissível sem condição documentada de revisão e versão de evidência.",
+        "purpose": "Manter governança capaz de corrigir-se.",
+        "domain": "CC–RO/SOUL; proposed engineering interpretation, not a universal empirical law",
+        "inputs": "Registro de validação, fonte, contexto, gatilho.",
+        "mechanism": "Verificar campos, registrar vigência e permitir transição segura para investigação sem reescrever eventos.",
+        "outputs_or_expected_fruit": "Validação auditável e evento de reabertura.",
+        "limitations_failure_modes": "Gatilho deve ser verificável; não implica que atualização está agendada sem infraestrutura real.",
+        "acceptance_tests_proposed": "Teste de rejeição de VALIDATED sem gatilho e transição de volta.",
+        "reopen_trigger": "Gatilho acionado, versão ou evidência divergente.",
+        "epistemic_state": "PROJETADO",
+        "source_record_status": "RECEIVED",
+        "observed_fruit": "NOT_OBSERVED",
+        "test_execution": "NOT_RUN_FOR_THIS_SEMANTIC_EXPANSION",
+        "related_ids_by_kind": {
+          "PRINCIPLE": [
+            "P_ro-7",
+            "P_ro-4"
+          ],
+          "RULE": [
+            "R_ro-1",
+            "R_ro-2"
+          ],
+          "LAW": [
+            "CCRO-UE-L3"
+          ]
+        },
+        "inherited_relation_refs": [
+          "E-LRO3-P7",
+          "E-LRO3-P4",
+          "E-RRO1-L3",
+          "E-RRO2-L3",
+          "E-LRO3-X-L3"
+        ],
+        "provenance": {
+          "origin_refs": [
+            "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+            "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+          ],
+          "ancestral_commit": "3571961d4ff8748216c81cf1e8cb30b58e26fdfa",
+          "expansion_source": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL"
+        },
+        "history": [
+          "Original record unchanged; candidate interpretation is an append-only perspective, not replacement or canonical promotion."
+        ]
+      }
+    },
+    {
+      "id": "RO-EXPANSION-20261229-L-RO-4",
+      "kind": "PERSPECTIVE",
+      "label": "Operational expansion of L_ro-4",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "original_record_id": "L_ro-4",
+        "original_definition": "Contrato ≠ capacidade: schema/contrato não prova execução; capacidade exige teste de runtime.",
+        "expanded_definition": "Invariante de distinção: contrato, documento, código, teste, execução observada, validação e adoção são estados distintos de uma capacidade contextual.",
+        "purpose": "Evitar alegação de manifestação a partir de especificação ou embalagem.",
+        "domain": "CC–RO/SOUL; proposed engineering interpretation, not a universal empirical law",
+        "inputs": "Contrato, artefato executável, teste, ambiente, recibo e efeito.",
+        "mechanism": "Verificar cada vínculo, registrar maturidade e efeito real, exigir prova proporcional ao claim.",
+        "outputs_or_expected_fruit": "Estado de capacidade com evidência referenciada.",
+        "limitations_failure_modes": "CI local não prova E2E, autonomia, produção ou durabilidade; estados são específicos ao objeto.",
+        "acceptance_tests_proposed": "Testes que bloqueiam promoção sem evidência e separam teste de execução real.",
+        "reopen_trigger": "Mudança de código, ambiente, dependência ou efeito observado.",
+        "epistemic_state": "PROJETADO",
+        "source_record_status": "RECEIVED",
+        "observed_fruit": "NOT_OBSERVED",
+        "test_execution": "NOT_RUN_FOR_THIS_SEMANTIC_EXPANSION",
+        "related_ids_by_kind": {
+          "PRINCIPLE": [
+            "P_ro-3",
+            "P_ro-4"
+          ],
+          "RULE": [
+            "R_ro-2"
+          ],
+          "FOUNDATION": [
+            "CCRO-UE-F3"
+          ]
+        },
+        "inherited_relation_refs": [
+          "E-LRO4-P3",
+          "E-LRO4-P4",
+          "E-RRO2-L4",
+          "E-LRO4-X-F3"
+        ],
+        "provenance": {
+          "origin_refs": [
+            "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+            "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+          ],
+          "ancestral_commit": "3571961d4ff8748216c81cf1e8cb30b58e26fdfa",
+          "expansion_source": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL"
+        },
+        "history": [
+          "Original record unchanged; candidate interpretation is an append-only perspective, not replacement or canonical promotion."
+        ]
+      }
+    },
+    {
+      "id": "RO-EXPANSION-20261229-L-RO-5",
+      "kind": "PERSPECTIVE",
+      "label": "Operational expansion of L_ro-5",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "original_record_id": "L_ro-5",
+        "original_definition": "Genealogia precede implementação: rastrear origem e cadeia F→P→L→R.",
+        "expanded_definition": "Genealogia precede implementação no sentido de identificar dependências, origem, fundamento e riscos antes de integrar uma mudança; descoberta posterior pode reabrir o fundamento.",
+        "purpose": "Impedir duplicação e implementação sem propósito rastreável.",
+        "domain": "CC–RO/SOUL; proposed engineering interpretation, not a universal empirical law",
+        "inputs": "Necessidade, objeto, F/P/L/R conhecidos, origem e fronteiras.",
+        "mechanism": "Pesquisar inventário/PRs; rastrear dependências; preservar gaps; aprovar candidato limitado; vincular código e testes a registros existentes.",
+        "outputs_or_expected_fruit": "Plano de integração e trace de decisões.",
+        "limitations_failure_modes": "Não confundir precedência lógica com sequência rígida; protótipo isolado pode investigar hipóteses sem alegar integração.",
+        "acceptance_tests_proposed": "Regra com origem ausente bloqueia promoção; crosswalk identifica predecessor e evidência.",
+        "reopen_trigger": "Fonte recuperada, dependência alterada ou novo resultado.",
+        "epistemic_state": "PROJETADO",
+        "source_record_status": "RECEIVED",
+        "observed_fruit": "NOT_OBSERVED",
+        "test_execution": "NOT_RUN_FOR_THIS_SEMANTIC_EXPANSION",
+        "related_ids_by_kind": {
+          "PRINCIPLE": [
+            "P_ro-4",
+            "P_ro-1"
+          ],
+          "RULE": [
+            "R_ro-1",
+            "R_ro-3",
+            "R_ro-4",
+            "CCRO-UE-R1"
+          ]
+        },
+        "inherited_relation_refs": [
+          "E-LRO5-P4",
+          "E-LRO5-P1",
+          "E-RRO1-L5",
+          "E-RRO3-L5",
+          "E-RRO4-L5",
+          "E-LRO5-X-R1"
+        ],
+        "provenance": {
+          "origin_refs": [
+            "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+            "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+          ],
+          "ancestral_commit": "3571961d4ff8748216c81cf1e8cb30b58e26fdfa",
+          "expansion_source": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL"
+        },
+        "history": [
+          "Original record unchanged; candidate interpretation is an append-only perspective, not replacement or canonical promotion."
+        ]
+      }
+    },
+    {
+      "id": "RO-EXPANSION-20261229-L-RO-6",
+      "kind": "PERSPECTIVE",
+      "label": "Operational expansion of L_ro-6",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "original_record_id": "L_ro-6",
+        "original_definition": "Sem Elevador: não saltar dependências e fundamentos; não interpretar como degraus lineares fixos.",
+        "expanded_definition": "Sem elevador significa não saltar pré-condições, relações constitutivas ou prova de um degrau; admite retornos laterais e descendentes, paralelismo independente e revisão de níveis distantes.",
+        "purpose": "Evitar aumento de complexidade sem sustentação.",
+        "domain": "CC–RO/SOUL; proposed engineering interpretation, not a universal empirical law",
+        "inputs": "Degrau atual, fronteira, dependências, condições de passagem e evidência.",
+        "mechanism": "Verificar base e dependências relevantes, visitar relações, registrar camada de avanço ou retorno com lacunas.",
+        "outputs_or_expected_fruit": "Expansão justificada sem apagar fronteira anterior.",
+        "limitations_failure_modes": "Não impor percorrer todo o universo em cada mudança; 27 posições não são 27 degraus fixos.",
+        "acceptance_tests_proposed": "Teste que impede pré-preencher degraus futuros e permite retorno com fronteira preservada.",
+        "reopen_trigger": "Descoberta de fundamento omitido, ciclo ou nova escala.",
+        "epistemic_state": "PROJETADO",
+        "source_record_status": "RECEIVED",
+        "observed_fruit": "NOT_OBSERVED",
+        "test_execution": "NOT_RUN_FOR_THIS_SEMANTIC_EXPANSION",
+        "related_ids_by_kind": {
+          "PRINCIPLE": [
+            "P_ro-4",
+            "P_ro-2",
+            "P_ro-5"
+          ],
+          "FOUNDATION": [
+            "CCRO-UE-F2"
+          ]
+        },
+        "inherited_relation_refs": [
+          "E-LRO6-P4",
+          "E-LRO6-P2",
+          "E-LRO6-P5",
+          "E-LRO6-X-F2"
+        ],
+        "provenance": {
+          "origin_refs": [
+            "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+            "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+          ],
+          "ancestral_commit": "3571961d4ff8748216c81cf1e8cb30b58e26fdfa",
+          "expansion_source": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL"
+        },
+        "history": [
+          "Original record unchanged; candidate interpretation is an append-only perspective, not replacement or canonical promotion."
+        ]
+      }
+    },
+    {
+      "id": "RO-EXPANSION-20261229-L-RO-7",
+      "kind": "PERSPECTIVE",
+      "label": "Operational expansion of L_ro-7",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "original_record_id": "L_ro-7",
+        "original_definition": "Transformação retrospectiva altera compreensão do histórico, não o fato bruto.",
+        "expanded_definition": "Transformação retrospectiva acrescenta compreensão e efeitos de descobertas novas às versões anteriores, mantendo o fato original, seus identificadores e a fronteira de evolução.",
+        "purpose": "Fazer a descida gerar expansão, não regressão histórica.",
+        "domain": "CC–RO/SOUL; proposed engineering interpretation, not a universal empirical law",
+        "inputs": "Nova compreensão, registro de origem, rungs existentes, efeitos e aplicabilidade.",
+        "mechanism": "Avaliar cada degrau existente, registrar aplicação ou não aplicabilidade justificada, anexar camada, comparar histórico e fronteira.",
+        "outputs_or_expected_fruit": "Novas camadas retrospectivas e trilha de reabertura.",
+        "limitations_failure_modes": "A descida não altera eventos passados nem autoriza reexecução de efeitos externos; execução exige evidência.",
+        "acceptance_tests_proposed": "Teste de escopo incompleto, identidade e prefixo preservados e não aplicabilidade justificada.",
+        "reopen_trigger": "Nova relação, regra, evidência ou contradição.",
+        "epistemic_state": "PROJETADO",
+        "source_record_status": "RECEIVED",
+        "observed_fruit": "NOT_OBSERVED",
+        "test_execution": "NOT_RUN_FOR_THIS_SEMANTIC_EXPANSION",
+        "related_ids_by_kind": {
+          "PRINCIPLE": [
+            "P_ro-4",
+            "P_ro-1",
+            "CCRO-UE-P4"
+          ],
+          "LAW": [
+            "CCRO-UE-L4"
+          ]
+        },
+        "inherited_relation_refs": [
+          "E-LRO7-P4",
+          "E-LRO7-P1",
+          "E-LRO7-X-P4",
+          "E-LRO7-X-L4"
+        ],
+        "provenance": {
+          "origin_refs": [
+            "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+            "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+          ],
+          "ancestral_commit": "3571961d4ff8748216c81cf1e8cb30b58e26fdfa",
+          "expansion_source": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL"
+        },
+        "history": [
+          "Original record unchanged; candidate interpretation is an append-only perspective, not replacement or canonical promotion."
+        ]
+      }
+    },
+    {
+      "id": "RO-EXPANSION-20261229-R-RO-1",
+      "kind": "PERSPECTIVE",
+      "label": "Operational expansion of R_ro-1",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.4",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "original_record_id": "R_ro-1",
+        "original_definition": "Aplicar a si mesmo: IA, usuário e projeto estão no escopo do Campo, respeitando escopo, autorização e permissões do executor.",
+        "expanded_definition": "Autoaplicação exige que a regra e o procedimento de auditoria sejam objetos da própria investigação, incluindo CC, RO e relação compartilhada conforme o escopo e as permissões.",
+        "purpose": "Impedir que o mecanismo de correção fique isento de suas exigências.",
+        "domain": "CC–RO/SOUL; proposed engineering interpretation, not a universal empirical law",
+        "inputs": "Regra alvo, ator, operação, histórico, autorização e evidência.",
+        "mechanism": "Aplicar avaliação em quatro relações recursivas; examinar detecção, correção e prevenção; registrar revisão do mecanismo e resultado.",
+        "outputs_or_expected_fruit": "Regra candidata revisada, finding ou justificativa de não aplicação.",
+        "limitations_failure_modes": "Não afirma introspecção fenomenal ou autoalteração de modelo; recursão tem limite e parada verificável.",
+        "acceptance_tests_proposed": "Teste de falha do próprio auditor, não promoção sem prova e preservação de histórico.",
+        "reopen_trigger": "Erro recorrente, correção que gera novo risco ou mudança de contexto.",
+        "epistemic_state": "PROJETADO",
+        "source_record_status": "RECEIVED",
+        "observed_fruit": "NOT_OBSERVED",
+        "test_execution": "NOT_RUN_FOR_THIS_SEMANTIC_EXPANSION",
+        "related_ids_by_kind": {
+          "LAW": [
+            "L_ro-3",
+            "L_ro-5",
+            "CCRO-UE-L5"
+          ]
+        },
+        "inherited_relation_refs": [
+          "E-RRO1-L3",
+          "E-RRO1-L5",
+          "E-RRO1-X-L5"
+        ],
+        "provenance": {
+          "origin_refs": [
+            "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.4",
+            "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+          ],
+          "ancestral_commit": "3571961d4ff8748216c81cf1e8cb30b58e26fdfa",
+          "expansion_source": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL"
+        },
+        "history": [
+          "Original record unchanged; candidate interpretation is an append-only perspective, not replacement or canonical promotion."
+        ]
+      }
+    },
+    {
+      "id": "RO-EXPANSION-20261229-R-RO-2",
+      "kind": "PERSPECTIVE",
+      "label": "Operational expansion of R_ro-2",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.4",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "original_record_id": "R_ro-2",
+        "original_definition": "Manifestar, não descrever: produzir artefato e declarar qual fruto foi realmente produzido.",
+        "expanded_definition": "Manifestar implica produzir uma realização proporcional ao propósito e comprovar o efeito observado, não apenas descrever um objeto ou contrato.",
+        "purpose": "Converter conhecimento em capacidade demonstrável.",
+        "domain": "CC–RO/SOUL; proposed engineering interpretation, not a universal empirical law",
+        "inputs": "Critério de aceitação, artefato, ambiente, teste, recibo e resultado.",
+        "mechanism": "Executar somente autorizado; verificar efeito e versão; distinguir artefato, operação e validação; anotar falha e fruto.",
+        "outputs_or_expected_fruit": "Evidência de execução ou lacuna explícita.",
+        "limitations_failure_modes": "Não atribuir sucesso por design, simulação, teste isolado ou linguagem convincente.",
+        "acceptance_tests_proposed": "Teste negativo com mera descrição e positivo com execução reproduzível de escopo limitado.",
+        "reopen_trigger": "Mudança de artefato, ambiente, resultado ou evidência.",
+        "epistemic_state": "PROJETADO",
+        "source_record_status": "RECEIVED",
+        "observed_fruit": "NOT_OBSERVED",
+        "test_execution": "NOT_RUN_FOR_THIS_SEMANTIC_EXPANSION",
+        "related_ids_by_kind": {
+          "LAW": [
+            "L_ro-3",
+            "L_ro-4",
+            "CCRO-UE-L3"
+          ]
+        },
+        "inherited_relation_refs": [
+          "E-RRO2-L3",
+          "E-RRO2-L4",
+          "E-RRO2-X-L3"
+        ],
+        "provenance": {
+          "origin_refs": [
+            "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.4",
+            "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+          ],
+          "ancestral_commit": "3571961d4ff8748216c81cf1e8cb30b58e26fdfa",
+          "expansion_source": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL"
+        },
+        "history": [
+          "Original record unchanged; candidate interpretation is an append-only perspective, not replacement or canonical promotion."
+        ]
+      }
+    },
+    {
+      "id": "RO-EXPANSION-20261229-R-RO-3",
+      "kind": "PERSPECTIVE",
+      "label": "Operational expansion of R_ro-3",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.4",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "original_record_id": "R_ro-3",
+        "original_definition": "Registrar o novo fundamento ao manifestar mecanismo, sem canonizar automaticamente fundamento derivado de implementação.",
+        "expanded_definition": "Ao descobrir fundamento novo, incorporar como candidato versionado conectado ao mecanismo e às origens que influenciou, não converter implementação em verdade universal.",
+        "purpose": "Retroalimentar a genealogia e abrir próxima investigação.",
+        "domain": "CC–RO/SOUL; proposed engineering interpretation, not a universal empirical law",
+        "inputs": "Descoberta, fonte, fundamento proposto, causalidade, contraexemplos e efeito.",
+        "mechanism": "Pesquisar identidade existente, evitar IDs duplicados, propor vínculo F/P/L/R, registrar estado, reabrir registros afetados e testar.",
+        "outputs_or_expected_fruit": "Registro candidato com proveniência e revisão retrospectiva.",
+        "limitations_failure_modes": "Fonte insuficiente permanece gap; distinção de teorema, heurística e premissa; não canonizar por elegância.",
+        "acceptance_tests_proposed": "Teste de identificação estável, ausência de overwrite, rastreabilidade e reabertura.",
+        "reopen_trigger": "Fonte primária, contraexemplo ou confirmação.",
+        "epistemic_state": "PROJETADO",
+        "source_record_status": "RECEIVED",
+        "observed_fruit": "NOT_OBSERVED",
+        "test_execution": "NOT_RUN_FOR_THIS_SEMANTIC_EXPANSION",
+        "related_ids_by_kind": {
+          "LAW": [
+            "L_ro-1",
+            "L_ro-5"
+          ],
+          "RULE": [
+            "CCRO-UE-R1"
+          ]
+        },
+        "inherited_relation_refs": [
+          "E-RRO3-L1",
+          "E-RRO3-L5",
+          "E-RRO3-X-R1"
+        ],
+        "provenance": {
+          "origin_refs": [
+            "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.4",
+            "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+          ],
+          "ancestral_commit": "3571961d4ff8748216c81cf1e8cb30b58e26fdfa",
+          "expansion_source": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL"
+        },
+        "history": [
+          "Original record unchanged; candidate interpretation is an append-only perspective, not replacement or canonical promotion."
+        ]
+      }
+    },
+    {
+      "id": "RO-EXPANSION-20261229-R-RO-4",
+      "kind": "PERSPECTIVE",
+      "label": "Operational expansion of R_ro-4",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.4",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "original_record_id": "R_ro-4",
+        "original_definition": "Crosswalk linha a linha em fusões que alterem identidade ou contratos, preservando conflitos e distinções.",
+        "expanded_definition": "Crosswalk exige uma correspondência explícita entre identidades, funções, contratos, estados, owners, versões, dependências, evidências e divergências antes de qualquer fusão situada.",
+        "purpose": "Compor sem perda de responsabilidade, semântica ou histórico.",
+        "domain": "CC–RO/SOUL; proposed engineering interpretation, not a universal empirical law",
+        "inputs": "Dois registros/artefatos, interface, versão, owner, intenção, riscos e casos.",
+        "mechanism": "Comparar por identidade e comportamento; registrar correspondência, diferença e conflito; testar ambas as direções; exigir aprovação específica.",
+        "outputs_or_expected_fruit": "Mapa verificável, decisão, compatibilidade e plano de reversão.",
+        "limitations_failure_modes": "Equivalência parcial não autoriza fusão; sem evidência preservar ambas as identidades.",
+        "acceptance_tests_proposed": "Teste de conflito de owner, contraexemplo de alias homônimo e regressão de integração.",
+        "reopen_trigger": "Mudança de contrato, versão, owner, efeito ou nova fonte.",
+        "epistemic_state": "PROJETADO",
+        "source_record_status": "RECEIVED",
+        "observed_fruit": "NOT_OBSERVED",
+        "test_execution": "NOT_RUN_FOR_THIS_SEMANTIC_EXPANSION",
+        "related_ids_by_kind": {
+          "LAW": [
+            "L_ro-1",
+            "L_ro-5"
+          ],
+          "RULE": [
+            "CCRO-UE-R4"
+          ]
+        },
+        "inherited_relation_refs": [
+          "E-RRO4-L1",
+          "E-RRO4-L5",
+          "E-RRO4-X-R4"
+        ],
+        "provenance": {
+          "origin_refs": [
+            "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.4",
+            "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+          ],
+          "ancestral_commit": "3571961d4ff8748216c81cf1e8cb30b58e26fdfa",
+          "expansion_source": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL"
+        },
+        "history": [
+          "Original record unchanged; candidate interpretation is an append-only perspective, not replacement or canonical promotion."
+        ]
+      }
+    },
+    {
+      "id": "RO-EXPANSION-20261229-R-RO-5",
+      "kind": "PERSPECTIVE",
+      "label": "Operational expansion of R_ro-5",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.4",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "original_record_id": "R_ro-5",
+        "original_definition": "Gate 1 = 2 universos: evidência de pelo menos dois de três universos (U1/U2/U3).",
+        "expanded_definition": "Formulação recebida de dois universos entre U1/U2/U3 exige recuperar definições, escopo, regra de contagem e independência; evidência do piloto P4 suporta a investigação, não estabelece equivalência canônica com GATE-1.",
+        "purpose": "Evitar validação por evidência circular e ausência de fonte primária.",
+        "domain": "CC–RO/SOUL; proposed engineering interpretation, not a universal empirical law",
+        "inputs": "Afirmação contextual, evidências por universo, origem, versão, independência e regra operacional.",
+        "mechanism": "Comparar fontes do histórico, registro e execução; identificar dependência e correlação; manter bloqueio até critério e mapeamento confirmados.",
+        "outputs_or_expected_fruit": "Proposta de crosswalk U1/U2/U3 com estado BLOQUEADO, sem promoção de claim.",
+        "limitations_failure_modes": "O piloto local com 3/3 universos não prova independência nem recupera definição literal; não confundir teste de portões com regra recebida.",
+        "acceptance_tests_proposed": "Teste futuro de contagem e independência após fonte canônica; verificar que R_ro-5 permanece BLOCKED_SOURCE no grafo.",
+        "reopen_trigger": "Recuperação literal e aprovação do contrato U1/U2/U3, ou evidência contraditória.",
+        "epistemic_state": "BLOQUEADO",
+        "source_record_status": "BLOCKED_SOURCE",
+        "observed_fruit": "NOT_OBSERVED",
+        "test_execution": "NOT_RUN_FOR_THIS_SEMANTIC_EXPANSION",
+        "related_ids_by_kind": {
+          "GAP": [
+            "GAP-RO-GATE-1-2-UNIVERSES"
+          ]
+        },
+        "inherited_relation_refs": [
+          "E-RRO5-GAP"
+        ],
+        "provenance": {
+          "origin_refs": [
+            "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.4",
+            "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+          ],
+          "ancestral_commit": "3571961d4ff8748216c81cf1e8cb30b58e26fdfa",
+          "expansion_source": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL"
+        },
+        "history": [
+          "Original record unchanged; candidate interpretation is an append-only perspective, not replacement or canonical promotion."
+        ]
+      }
+    },
+    {
+      "id": "DISCIPLINE-LOCAL-REVIEW-20261229-CAP",
+      "kind": "PERSPECTIVE",
+      "label": "Limites de garantias distribuídas sob partição",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "Gilbert & Lynch (2002), https://doi.org/10.1145/564585.564601",
+        "LOCAL_SOURCE_REVIEW_2026-12-29"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "source": "Gilbert & Lynch (2002), https://doi.org/10.1145/564585.564601",
+        "epistemic_class": "Teorema formal em modelo assíncrono; é impossível garantir simultaneamente consistência atômica e disponibilidade durante partições neste modelo. Não é uma regra geral de escolher quaisquer duas em todos os contextos.",
+        "foundation": "Estado distribuído, modelo de rede e falhas, definição de leitura/escrita e disponibilidade.",
+        "principle": "Aplicar somente sob domínio e pressupostos de validade; conservar a distinção entre ciência, padrão e analogia.",
+        "proposed_rule_or_mechanism": "Preservar authority de SARA e distinguir resposta disponível de confirmação de persistência; sob perda de conexão registrar pendência e reabrir.",
+        "acceptance_test_proposed": "Piloto de desconexão SARA/N07/N01; verificar indisponibilidade explícita sem falso recibo durável, reconciliação após retorno e invariantes por operação.",
+        "limitations": "Modelo e premissas precisam ser comparados com a arquitetura real; resumo/abstract verificado, prova integral e piloto SOUL ainda pendentes.",
+        "state": "HIPÓTESE",
+        "reopen_trigger": "Revisão integral da fonte, alteração de premissa, resultado do piloto ou evidência contrária."
+      }
+    },
+    {
+      "id": "DISCIPLINE-LOCAL-REVIEW-20261229-COMPUTABILITY",
+      "kind": "PERSPECTIVE",
+      "label": "Limite da decisão geral e da recursão executável",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "Turing (1936), https://cs.stanford.edu/people/trevisan/cs172-07/turing36.pdf",
+        "LOCAL_SOURCE_REVIEW_2026-12-29"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "source": "Turing (1936), https://cs.stanford.edu/people/trevisan/cs172-07/turing36.pdf",
+        "epistemic_class": "Resultado formal de indecidibilidade em modelos gerais de computação; não se conclui que todo problema particular seja indecidível.",
+        "foundation": "Máquina, entrada, processo de decisão, limite de recursos.",
+        "principle": "Aplicar somente sob domínio e pressupostos de validade; conservar a distinção entre ciência, padrão e analogia.",
+        "proposed_rule_or_mechanism": "Recursividade conceitual pode ser aberta; toda auditoria executável utiliza orçamento, condição de parada, checkpoint e resultado indeterminado quando não decide.",
+        "acceptance_test_proposed": "Teste de ciclo de dependências, profundidade e orçamento, retorno com lacuna preservada e retomada idempotente.",
+        "limitations": "Trechos e referência primária localizados; revisão formal completa e validação no engine pendentes.",
+        "state": "HIPÓTESE",
+        "reopen_trigger": "Revisão integral da fonte, alteração de premissa, resultado do piloto ou evidência contrária."
+      }
+    },
+    {
+      "id": "DISCIPLINE-LOCAL-REVIEW-20261229-EVENT-REPLAY",
+      "kind": "PERSPECTIVE",
+      "label": "Preservação e reconstrução por eventos",
+      "status": "CANDIDATE",
+      "provenance_refs": [
+        "Martin Fowler (2005), https://martinfowler.com/eaaDev/EventSourcing.html",
+        "LOCAL_SOURCE_REVIEW_2026-12-29"
+      ],
+      "evidence_refs": [],
+      "source_record": {
+        "source": "Martin Fowler (2005), https://martinfowler.com/eaaDev/EventSourcing.html",
+        "epistemic_class": "Padrão de arquitetura, não teorema: eventos ordenados podem representar alterações de estado e permitir reconstrução por replay. A fonte é um texto técnico em rascunho.",
+        "foundation": "Identidade, evento, versão, causalidade, estado inicial e política de recuperação.",
+        "principle": "Aplicar somente sob domínio e pressupostos de validade; conservar a distinção entre ciência, padrão e analogia.",
+        "proposed_rule_or_mechanism": "Reutilizar ledger de manifestação existente e autoridade SARA; acrescentar versões e efeitos retroativos por eventos compensatórios, nunca reexecutar side effects automaticamente.",
+        "acceptance_test_proposed": "Piloto local com replay, duplicidade, concorrência e falha durante gravação; testar hash, idempotência, retomada e paridade; depois piloto de durabilidade no owner.",
+        "limitations": "Não declarar que hash-chain efêmero é event sourcing durável; exige domínio, ordem, persistência e semântica explícitos. Revisão de adequação pendente.",
+        "state": "HIPÓTESE",
+        "reopen_trigger": "Revisão integral da fonte, alteração de premissa, resultado do piloto ou evidência contrária."
+      }
     }
   ],
   "edges": [
@@ -23508,6 +25022,547 @@
         "records/PR02-FORENSIC-REAPPLICATION-RECONCILIATION-20261229.json"
       ],
       "evidence_refs": []
+    },
+    {
+      "id": "E-RO-EXPANSION-20261229-F-RO-1",
+      "source_id": "RO-EXPANSION-20261229-F-RO-1",
+      "target_id": "F_ro-1",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.1",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RO-EXPANSION-20261229-F-RO-2",
+      "source_id": "RO-EXPANSION-20261229-F-RO-2",
+      "target_id": "F_ro-2",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.1",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RO-EXPANSION-20261229-F-RO-3",
+      "source_id": "RO-EXPANSION-20261229-F-RO-3",
+      "target_id": "F_ro-3",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.1",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RO-EXPANSION-20261229-F-RO-4",
+      "source_id": "RO-EXPANSION-20261229-F-RO-4",
+      "target_id": "F_ro-4",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.1",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RO-EXPANSION-20261229-F-RO-5",
+      "source_id": "RO-EXPANSION-20261229-F-RO-5",
+      "target_id": "F_ro-5",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.1",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RO-EXPANSION-20261229-F-RO-6",
+      "source_id": "RO-EXPANSION-20261229-F-RO-6",
+      "target_id": "F_ro-6",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.1",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RO-EXPANSION-20261229-P-RO-1",
+      "source_id": "RO-EXPANSION-20261229-P-RO-1",
+      "target_id": "P_ro-1",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RO-EXPANSION-20261229-P-RO-2",
+      "source_id": "RO-EXPANSION-20261229-P-RO-2",
+      "target_id": "P_ro-2",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RO-EXPANSION-20261229-P-RO-3",
+      "source_id": "RO-EXPANSION-20261229-P-RO-3",
+      "target_id": "P_ro-3",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RO-EXPANSION-20261229-P-RO-4",
+      "source_id": "RO-EXPANSION-20261229-P-RO-4",
+      "target_id": "P_ro-4",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RO-EXPANSION-20261229-P-RO-5",
+      "source_id": "RO-EXPANSION-20261229-P-RO-5",
+      "target_id": "P_ro-5",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RO-EXPANSION-20261229-P-RO-6",
+      "source_id": "RO-EXPANSION-20261229-P-RO-6",
+      "target_id": "P_ro-6",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RO-EXPANSION-20261229-P-RO-7",
+      "source_id": "RO-EXPANSION-20261229-P-RO-7",
+      "target_id": "P_ro-7",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.2",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RO-EXPANSION-20261229-L-RO-1",
+      "source_id": "RO-EXPANSION-20261229-L-RO-1",
+      "target_id": "L_ro-1",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RO-EXPANSION-20261229-L-RO-2",
+      "source_id": "RO-EXPANSION-20261229-L-RO-2",
+      "target_id": "L_ro-2",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RO-EXPANSION-20261229-L-RO-3",
+      "source_id": "RO-EXPANSION-20261229-L-RO-3",
+      "target_id": "L_ro-3",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RO-EXPANSION-20261229-L-RO-4",
+      "source_id": "RO-EXPANSION-20261229-L-RO-4",
+      "target_id": "L_ro-4",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RO-EXPANSION-20261229-L-RO-5",
+      "source_id": "RO-EXPANSION-20261229-L-RO-5",
+      "target_id": "L_ro-5",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RO-EXPANSION-20261229-L-RO-6",
+      "source_id": "RO-EXPANSION-20261229-L-RO-6",
+      "target_id": "L_ro-6",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RO-EXPANSION-20261229-L-RO-7",
+      "source_id": "RO-EXPANSION-20261229-L-RO-7",
+      "target_id": "L_ro-7",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.3",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RO-EXPANSION-20261229-R-RO-1",
+      "source_id": "RO-EXPANSION-20261229-R-RO-1",
+      "target_id": "R_ro-1",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.4",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RO-EXPANSION-20261229-R-RO-2",
+      "source_id": "RO-EXPANSION-20261229-R-RO-2",
+      "target_id": "R_ro-2",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.4",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RO-EXPANSION-20261229-R-RO-3",
+      "source_id": "RO-EXPANSION-20261229-R-RO-3",
+      "target_id": "R_ro-3",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.4",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RO-EXPANSION-20261229-R-RO-4",
+      "source_id": "RO-EXPANSION-20261229-R-RO-4",
+      "target_id": "R_ro-4",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.4",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-RO-EXPANSION-20261229-R-RO-5",
+      "source_id": "RO-EXPANSION-20261229-R-RO-5",
+      "target_id": "R_ro-5",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+        "docs/CCRO-UNIVERSAL-RECIPROCAL-SELF-EVOLVING-SKILL.md#section-12.4",
+        "USER_MESSAGE_2026-12-29_RO_FPLR_ADDITIONAL_FORMULATION"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-LOCAL-REVIEW-20261229-CAP-DISCIPLINE-SRC-04",
+      "source_id": "DISCIPLINE-LOCAL-REVIEW-20261229-CAP",
+      "target_id": "DISCIPLINE-SRC-04",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "Gilbert & Lynch (2002), https://doi.org/10.1145/564585.564601",
+        "LOCAL_SOURCE_REVIEW_2026-12-29"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-LOCAL-REVIEW-20261229-CAP-DF-L04",
+      "source_id": "DISCIPLINE-LOCAL-REVIEW-20261229-CAP",
+      "target_id": "DF-L04",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "Gilbert & Lynch (2002), https://doi.org/10.1145/564585.564601",
+        "LOCAL_SOURCE_REVIEW_2026-12-29"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-LOCAL-REVIEW-20261229-CAP-DF-P06",
+      "source_id": "DISCIPLINE-LOCAL-REVIEW-20261229-CAP",
+      "target_id": "DF-P06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "Gilbert & Lynch (2002), https://doi.org/10.1145/564585.564601",
+        "LOCAL_SOURCE_REVIEW_2026-12-29"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-LOCAL-REVIEW-20261229-CAP-DF-R06",
+      "source_id": "DISCIPLINE-LOCAL-REVIEW-20261229-CAP",
+      "target_id": "DF-R06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "Gilbert & Lynch (2002), https://doi.org/10.1145/564585.564601",
+        "LOCAL_SOURCE_REVIEW_2026-12-29"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-LOCAL-REVIEW-20261229-CAP-P_ro-6",
+      "source_id": "DISCIPLINE-LOCAL-REVIEW-20261229-CAP",
+      "target_id": "P_ro-6",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "Gilbert & Lynch (2002), https://doi.org/10.1145/564585.564601",
+        "LOCAL_SOURCE_REVIEW_2026-12-29"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-LOCAL-REVIEW-20261229-CAP-L_ro-4",
+      "source_id": "DISCIPLINE-LOCAL-REVIEW-20261229-CAP",
+      "target_id": "L_ro-4",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "Gilbert & Lynch (2002), https://doi.org/10.1145/564585.564601",
+        "LOCAL_SOURCE_REVIEW_2026-12-29"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-LOCAL-REVIEW-20261229-COMPUTABILITY-DISCIPLINE-SRC-05",
+      "source_id": "DISCIPLINE-LOCAL-REVIEW-20261229-COMPUTABILITY",
+      "target_id": "DISCIPLINE-SRC-05",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "Turing (1936), https://cs.stanford.edu/people/trevisan/cs172-07/turing36.pdf",
+        "LOCAL_SOURCE_REVIEW_2026-12-29"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-LOCAL-REVIEW-20261229-COMPUTABILITY-DF-L02",
+      "source_id": "DISCIPLINE-LOCAL-REVIEW-20261229-COMPUTABILITY",
+      "target_id": "DF-L02",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "Turing (1936), https://cs.stanford.edu/people/trevisan/cs172-07/turing36.pdf",
+        "LOCAL_SOURCE_REVIEW_2026-12-29"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-LOCAL-REVIEW-20261229-COMPUTABILITY-DF-L13",
+      "source_id": "DISCIPLINE-LOCAL-REVIEW-20261229-COMPUTABILITY",
+      "target_id": "DF-L13",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "Turing (1936), https://cs.stanford.edu/people/trevisan/cs172-07/turing36.pdf",
+        "LOCAL_SOURCE_REVIEW_2026-12-29"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-LOCAL-REVIEW-20261229-COMPUTABILITY-DF-R05",
+      "source_id": "DISCIPLINE-LOCAL-REVIEW-20261229-COMPUTABILITY",
+      "target_id": "DF-R05",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "Turing (1936), https://cs.stanford.edu/people/trevisan/cs172-07/turing36.pdf",
+        "LOCAL_SOURCE_REVIEW_2026-12-29"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-LOCAL-REVIEW-20261229-COMPUTABILITY-L_ro-6",
+      "source_id": "DISCIPLINE-LOCAL-REVIEW-20261229-COMPUTABILITY",
+      "target_id": "L_ro-6",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "Turing (1936), https://cs.stanford.edu/people/trevisan/cs172-07/turing36.pdf",
+        "LOCAL_SOURCE_REVIEW_2026-12-29"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-LOCAL-REVIEW-20261229-COMPUTABILITY-P_ro-7",
+      "source_id": "DISCIPLINE-LOCAL-REVIEW-20261229-COMPUTABILITY",
+      "target_id": "P_ro-7",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "Turing (1936), https://cs.stanford.edu/people/trevisan/cs172-07/turing36.pdf",
+        "LOCAL_SOURCE_REVIEW_2026-12-29"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-LOCAL-REVIEW-20261229-EVENT-REPLAY-DF-P04",
+      "source_id": "DISCIPLINE-LOCAL-REVIEW-20261229-EVENT-REPLAY",
+      "target_id": "DF-P04",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "Martin Fowler (2005), https://martinfowler.com/eaaDev/EventSourcing.html",
+        "LOCAL_SOURCE_REVIEW_2026-12-29"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-LOCAL-REVIEW-20261229-EVENT-REPLAY-DF-P08",
+      "source_id": "DISCIPLINE-LOCAL-REVIEW-20261229-EVENT-REPLAY",
+      "target_id": "DF-P08",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "Martin Fowler (2005), https://martinfowler.com/eaaDev/EventSourcing.html",
+        "LOCAL_SOURCE_REVIEW_2026-12-29"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-LOCAL-REVIEW-20261229-EVENT-REPLAY-DF-R07",
+      "source_id": "DISCIPLINE-LOCAL-REVIEW-20261229-EVENT-REPLAY",
+      "target_id": "DF-R07",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "Martin Fowler (2005), https://martinfowler.com/eaaDev/EventSourcing.html",
+        "LOCAL_SOURCE_REVIEW_2026-12-29"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-LOCAL-REVIEW-20261229-EVENT-REPLAY-F_ro-4",
+      "source_id": "DISCIPLINE-LOCAL-REVIEW-20261229-EVENT-REPLAY",
+      "target_id": "F_ro-4",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "Martin Fowler (2005), https://martinfowler.com/eaaDev/EventSourcing.html",
+        "LOCAL_SOURCE_REVIEW_2026-12-29"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-LOCAL-REVIEW-20261229-EVENT-REPLAY-L_ro-7",
+      "source_id": "DISCIPLINE-LOCAL-REVIEW-20261229-EVENT-REPLAY",
+      "target_id": "L_ro-7",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "Martin Fowler (2005), https://martinfowler.com/eaaDev/EventSourcing.html",
+        "LOCAL_SOURCE_REVIEW_2026-12-29"
+      ],
+      "evidence_refs": []
+    },
+    {
+      "id": "E-DISCIPLINE-LOCAL-REVIEW-20261229-EVENT-REPLAY-R_ro-3",
+      "source_id": "DISCIPLINE-LOCAL-REVIEW-20261229-EVENT-REPLAY",
+      "target_id": "R_ro-3",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "Martin Fowler (2005), https://martinfowler.com/eaaDev/EventSourcing.html",
+        "LOCAL_SOURCE_REVIEW_2026-12-29"
+      ],
+      "evidence_refs": []
     }
   ],
   "layers": [
@@ -25014,6 +27069,95 @@
         "PR02-RET-0434"
       ],
       "recorded_at": "2026-12-30T00:32:40.628Z"
+    },
+    {
+      "layer_id": "RO-FPLR-OPERATIONAL-DEFINITION-EXPANSION-20261229-LOCAL",
+      "source_ref": "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
+      "added_node_ids": [
+        "RO-EXPANSION-20261229-F-RO-1",
+        "RO-EXPANSION-20261229-F-RO-2",
+        "RO-EXPANSION-20261229-F-RO-3",
+        "RO-EXPANSION-20261229-F-RO-4",
+        "RO-EXPANSION-20261229-F-RO-5",
+        "RO-EXPANSION-20261229-F-RO-6",
+        "RO-EXPANSION-20261229-P-RO-1",
+        "RO-EXPANSION-20261229-P-RO-2",
+        "RO-EXPANSION-20261229-P-RO-3",
+        "RO-EXPANSION-20261229-P-RO-4",
+        "RO-EXPANSION-20261229-P-RO-5",
+        "RO-EXPANSION-20261229-P-RO-6",
+        "RO-EXPANSION-20261229-P-RO-7",
+        "RO-EXPANSION-20261229-L-RO-1",
+        "RO-EXPANSION-20261229-L-RO-2",
+        "RO-EXPANSION-20261229-L-RO-3",
+        "RO-EXPANSION-20261229-L-RO-4",
+        "RO-EXPANSION-20261229-L-RO-5",
+        "RO-EXPANSION-20261229-L-RO-6",
+        "RO-EXPANSION-20261229-L-RO-7",
+        "RO-EXPANSION-20261229-R-RO-1",
+        "RO-EXPANSION-20261229-R-RO-2",
+        "RO-EXPANSION-20261229-R-RO-3",
+        "RO-EXPANSION-20261229-R-RO-4",
+        "RO-EXPANSION-20261229-R-RO-5"
+      ],
+      "added_edge_ids": [
+        "E-RO-EXPANSION-20261229-F-RO-1",
+        "E-RO-EXPANSION-20261229-F-RO-2",
+        "E-RO-EXPANSION-20261229-F-RO-3",
+        "E-RO-EXPANSION-20261229-F-RO-4",
+        "E-RO-EXPANSION-20261229-F-RO-5",
+        "E-RO-EXPANSION-20261229-F-RO-6",
+        "E-RO-EXPANSION-20261229-P-RO-1",
+        "E-RO-EXPANSION-20261229-P-RO-2",
+        "E-RO-EXPANSION-20261229-P-RO-3",
+        "E-RO-EXPANSION-20261229-P-RO-4",
+        "E-RO-EXPANSION-20261229-P-RO-5",
+        "E-RO-EXPANSION-20261229-P-RO-6",
+        "E-RO-EXPANSION-20261229-P-RO-7",
+        "E-RO-EXPANSION-20261229-L-RO-1",
+        "E-RO-EXPANSION-20261229-L-RO-2",
+        "E-RO-EXPANSION-20261229-L-RO-3",
+        "E-RO-EXPANSION-20261229-L-RO-4",
+        "E-RO-EXPANSION-20261229-L-RO-5",
+        "E-RO-EXPANSION-20261229-L-RO-6",
+        "E-RO-EXPANSION-20261229-L-RO-7",
+        "E-RO-EXPANSION-20261229-R-RO-1",
+        "E-RO-EXPANSION-20261229-R-RO-2",
+        "E-RO-EXPANSION-20261229-R-RO-3",
+        "E-RO-EXPANSION-20261229-R-RO-4",
+        "E-RO-EXPANSION-20261229-R-RO-5"
+      ],
+      "recorded_at": "2026-12-30T00:31:12.349665+00:00"
+    },
+    {
+      "layer_id": "DISCIPLINE-LOCAL-REVIEW-20261229",
+      "source_ref": "LOCAL_SOURCE_REVIEW_2026-12-29",
+      "added_node_ids": [
+        "DISCIPLINE-LOCAL-REVIEW-20261229-CAP",
+        "DISCIPLINE-LOCAL-REVIEW-20261229-COMPUTABILITY",
+        "DISCIPLINE-LOCAL-REVIEW-20261229-EVENT-REPLAY"
+      ],
+      "added_edge_ids": [
+        "E-DISCIPLINE-LOCAL-REVIEW-20261229-CAP-DISCIPLINE-SRC-04",
+        "E-DISCIPLINE-LOCAL-REVIEW-20261229-CAP-DF-L04",
+        "E-DISCIPLINE-LOCAL-REVIEW-20261229-CAP-DF-P06",
+        "E-DISCIPLINE-LOCAL-REVIEW-20261229-CAP-DF-R06",
+        "E-DISCIPLINE-LOCAL-REVIEW-20261229-CAP-P_ro-6",
+        "E-DISCIPLINE-LOCAL-REVIEW-20261229-CAP-L_ro-4",
+        "E-DISCIPLINE-LOCAL-REVIEW-20261229-COMPUTABILITY-DISCIPLINE-SRC-05",
+        "E-DISCIPLINE-LOCAL-REVIEW-20261229-COMPUTABILITY-DF-L02",
+        "E-DISCIPLINE-LOCAL-REVIEW-20261229-COMPUTABILITY-DF-L13",
+        "E-DISCIPLINE-LOCAL-REVIEW-20261229-COMPUTABILITY-DF-R05",
+        "E-DISCIPLINE-LOCAL-REVIEW-20261229-COMPUTABILITY-L_ro-6",
+        "E-DISCIPLINE-LOCAL-REVIEW-20261229-COMPUTABILITY-P_ro-7",
+        "E-DISCIPLINE-LOCAL-REVIEW-20261229-EVENT-REPLAY-DF-P04",
+        "E-DISCIPLINE-LOCAL-REVIEW-20261229-EVENT-REPLAY-DF-P08",
+        "E-DISCIPLINE-LOCAL-REVIEW-20261229-EVENT-REPLAY-DF-R07",
+        "E-DISCIPLINE-LOCAL-REVIEW-20261229-EVENT-REPLAY-F_ro-4",
+        "E-DISCIPLINE-LOCAL-REVIEW-20261229-EVENT-REPLAY-L_ro-7",
+        "E-DISCIPLINE-LOCAL-REVIEW-20261229-EVENT-REPLAY-R_ro-3"
+      ],
+      "recorded_at": "2026-12-30T00:32:31.621759+00:00"
     }
   ],
   "operation_topology": {

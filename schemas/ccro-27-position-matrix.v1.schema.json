@@ -1,0 +1,227 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://divibisoul.github.io/ccro-27-position-matrix.v1.schema.json",
+  "title": "CCRO Unified 27 Position Operational Matrix",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "matrix_id",
+    "status",
+    "epistemic_boundary",
+    "arithmetic_notation",
+    "arithmetic_interpretation",
+    "architecture",
+    "dual_nuclei",
+    "cross_fruits",
+    "matrices",
+    "positions",
+    "edges",
+    "audit_laws",
+    "governance",
+    "source"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "matrix_id": {
+      "const": "CCRO-27-POSITION-UNIFIED-001"
+    },
+    "status": {
+      "enum": [
+        "CANDIDATE_NOT_CANONIZED",
+        "STRUCTURALLY_VALIDATED",
+        "PARTIALLY_VALIDATED",
+        "VALIDATED"
+      ]
+    },
+    "architecture": {
+      "type": "object",
+      "required": [
+        "matrix_count",
+        "rows_per_matrix",
+        "columns_per_matrix",
+        "positions_per_matrix",
+        "total_positions",
+        "cycle_order",
+        "matrix_order",
+        "return_edge"
+      ],
+      "properties": {
+        "matrix_count": {
+          "const": 3
+        },
+        "rows_per_matrix": {
+          "const": 3
+        },
+        "columns_per_matrix": {
+          "const": 3
+        },
+        "positions_per_matrix": {
+          "const": 9
+        },
+        "total_positions": {
+          "const": 27
+        },
+        "cycle_order": {
+          "const": [
+            "BEGINNING",
+            "MIDDLE",
+            "END"
+          ]
+        },
+        "matrix_order": {
+          "const": [
+            "MATRIX_I",
+            "MATRIX_II",
+            "MATRIX_III"
+          ]
+        },
+        "return_edge": {
+          "const": "27_TO_1_PRIME"
+        }
+      },
+      "additionalProperties": true
+    },
+    "dual_nuclei": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "members",
+          "fruit"
+        ],
+        "properties": {
+          "fruit": {
+            "type": "object",
+            "required": [
+              "id",
+              "name",
+              "poles"
+            ],
+            "properties": {
+              "id": {
+                "enum": [
+                  "FRUIT-PRIMARY-BS",
+                  "FRUIT-PRIMARY-VL",
+                  "FRUIT-PRIMARY-SS"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "cross_fruits": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "pair",
+          "source_fruits",
+          "poles",
+          "name",
+          "test"
+        ],
+        "properties": {
+          "source_fruits": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "uniqueItems": true,
+            "items": {
+              "enum": [
+                "FRUIT-PRIMARY-BS",
+                "FRUIT-PRIMARY-VL",
+                "FRUIT-PRIMARY-SS"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "matrices": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "positions": {
+      "type": "array",
+      "minItems": 27,
+      "maxItems": 27,
+      "items": {
+        "type": "object",
+        "required": [
+          "position",
+          "matrix_id",
+          "row",
+          "column",
+          "cycle_mode",
+          "connections",
+          "poles",
+          "fruit",
+          "operation",
+          "proof",
+          "status",
+          "title"
+        ],
+        "properties": {
+          "position": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 27
+          },
+          "connections": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 27
+            }
+          },
+          "cycle_mode": {
+            "enum": [
+              "Conceber",
+              "Sustentar",
+              "Manifestar"
+            ]
+          }
+        }
+      }
+    },
+    "edges": {
+      "type": "array",
+      "minItems": 27
+    },
+    "audit_laws": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8
+    },
+    "governance": {
+      "type": "object"
+    },
+    "source": {
+      "type": "object"
+    },
+    "epistemic_boundary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "arithmetic_notation": {
+      "const": "1+1=3"
+    },
+    "arithmetic_interpretation": {
+      "const": "SYMBOLIC_RELATIONAL_FRUIT_NOT_ARITHMETIC_IDENTITY"
+    }
+  },
+  "additionalProperties": false
+}

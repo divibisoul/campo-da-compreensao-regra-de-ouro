@@ -1,0 +1,937 @@
+{
+  "schema_version": "1.0.0",
+  "matrix_id": "CCRO-27-POSITION-UNIFIED-001",
+  "status": "CANDIDATE_NOT_CANONIZED",
+  "epistemic_boundary": "This artifact encodes the user-supplied symbolic and operational model. It does not establish empirical, theological-universal, scientific or production-runtime truth.",
+  "arithmetic_notation": "1+1=3",
+  "arithmetic_interpretation": "SYMBOLIC_RELATIONAL_FRUIT_NOT_ARITHMETIC_IDENTITY",
+  "architecture": {
+    "matrix_count": 3,
+    "rows_per_matrix": 3,
+    "columns_per_matrix": 3,
+    "positions_per_matrix": 9,
+    "total_positions": 27,
+    "cycle_order": [
+      "BEGINNING",
+      "MIDDLE",
+      "END"
+    ],
+    "matrix_order": [
+      "MATRIX_I",
+      "MATRIX_II",
+      "MATRIX_III"
+    ],
+    "return_edge": "27_TO_1_PRIME",
+    "relationship": "ONE_FEDERATED_OPERATIONAL_ORGANISM"
+  },
+  "dual_nuclei": [
+    {
+      "id": "BRAHMA_SARASWATI",
+      "members": [
+        "BRAHMA",
+        "SARASWATI"
+      ],
+      "domain": "FOUNDATION",
+      "function": "Abertura e inteligibilidade",
+      "fruit": {
+        "id": "FRUIT-PRIMARY-BS",
+        "poles": [
+          "Relação",
+          "Sentido / Inteligibilidade"
+        ],
+        "name": "Relação / Sentido"
+      },
+      "principle": "Não há abertura criadora sem inteligibilidade; não há conhecimento sem espaço para o novo.",
+      "law": "Toda concepção exige expressão coerente para não se dissipar em abstração.",
+      "situated_rule": "Antes de agir ou julgar, abrir o campo de investigação e nomear com precisão o que se apresenta.",
+      "epistemic_status": "USER_MODEL_PREMISE"
+    },
+    {
+      "id": "VISHNU_LAKSHMI",
+      "members": [
+        "VISHNU",
+        "LAKSHMI"
+      ],
+      "domain": "PRINCIPLE",
+      "function": "Sustentação e nutrição",
+      "fruit": {
+        "id": "FRUIT-PRIMARY-VL",
+        "poles": [
+          "Profundidade",
+          "Abundância / Prosperidade coerente"
+        ],
+        "name": "Profundidade / Abundância"
+      },
+      "principle": "A coerência estrutural exige nutrição constante e proporção harmônica.",
+      "law": "O que não é nutrido perde densidade; o que não tem estrutura para conter abundância transborda.",
+      "situated_rule": "Medir reciprocidade por intensidade, profundidade, custo, tempo e fruto antes de validar permanência.",
+      "epistemic_status": "USER_MODEL_PREMISE"
+    },
+    {
+      "id": "SHIVA_SHAKTI",
+      "members": [
+        "SHIVA",
+        "SHAKTI"
+      ],
+      "domain": "LAW_AND_SITUATED_RULE",
+      "function": "Limite e movimento",
+      "fruit": {
+        "id": "FRUIT-PRIMARY-SS",
+        "poles": [
+          "Transmutação",
+          "Manifestação / Ação concreta"
+        ],
+        "name": "Transmutação / Manifestação"
+      },
+      "principle": "Todo ciclo exige encerramento do obsoleto para liberar energia para nova forma.",
+      "law": "Limite sem movimento gera rigidez; movimento sem limite gera caos.",
+      "situated_rule": "Ao detectar falha, bloqueio ou repetição, pausar a operação afetada, aplicar o corte necessário e manifestar mecanismo anti-repetição.",
+      "epistemic_status": "USER_MODEL_PREMISE"
+    }
+  ],
+  "cross_fruits": [
+    {
+      "id": "FRUIT-CROSS-BSVL",
+      "pair": [
+        "BRAHMA_SARASWATI",
+        "VISHNU_LAKSHMI"
+      ],
+      "source_fruits": [
+        "FRUIT-PRIMARY-BS",
+        "FRUIT-PRIMARY-VL"
+      ],
+      "name": "Continuidade Estruturada / Legitimidade Viva",
+      "poles": [
+        "Memória preservada",
+        "Fluxo renovado"
+      ],
+      "test": "A relação sustenta a si mesma sem coerção?"
+    },
+    {
+      "id": "FRUIT-CROSS-VLSS",
+      "pair": [
+        "VISHNU_LAKSHMI",
+        "SHIVA_SHAKTI"
+      ],
+      "source_fruits": [
+        "FRUIT-PRIMARY-VL",
+        "FRUIT-PRIMARY-SS"
+      ],
+      "name": "Evolução Consistente / Discernimento Evolutivo",
+      "poles": [
+        "Estabilidade madura",
+        "Ação transformadora"
+      ],
+      "test": "O sistema evoluiu sem destruir sua raiz?"
+    },
+    {
+      "id": "FRUIT-CROSS-SSBS",
+      "pair": [
+        "SHIVA_SHAKTI",
+        "BRAHMA_SARASWATI"
+      ],
+      "source_fruits": [
+        "FRUIT-PRIMARY-SS",
+        "FRUIT-PRIMARY-BS"
+      ],
+      "name": "Renovação Criadora / Fundamento Ampliado",
+      "poles": [
+        "Mecanismo consolidado",
+        "Nova identidade"
+      ],
+      "test": "O fundamento foi ampliado por fruto verificável?"
+    }
+  ],
+  "matrices": [
+    {
+      "id": "MATRIX_I",
+      "name": "Identidades e geração primária",
+      "range": [
+        1,
+        9
+      ],
+      "function": "GERAR"
+    },
+    {
+      "id": "MATRIX_II",
+      "name": "Cruzamento de frutos e prova relacional",
+      "range": [
+        10,
+        18
+      ],
+      "function": "RELACIONAR_E_VERIFICAR"
+    },
+    {
+      "id": "MATRIX_III",
+      "name": "Aplicação operativa CC–RO e retorno cíclico",
+      "range": [
+        19,
+        27
+      ],
+      "function": "RENOVAR_E_UNIFICAR"
+    }
+  ],
+  "positions": [
+    {
+      "position": 1,
+      "matrix_id": "MATRIX_I",
+      "row": 1,
+      "column": 1,
+      "title": "Abertura Inteligível",
+      "cycle_mode": "Conceber",
+      "poles": [
+        "Impulso criador",
+        "Palavra clara"
+      ],
+      "fruit": "Possibilidade nomeada",
+      "operation": "Abrir o campo e nomear com precisão o que se apresenta.",
+      "connections": [
+        2,
+        4
+      ],
+      "proof": "A pergunta e o fenômeno estão formulados sem pressupostos ocultos?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 2,
+      "matrix_id": "MATRIX_I",
+      "row": 1,
+      "column": 2,
+      "title": "Coerência Conceitual",
+      "cycle_mode": "Sustentar",
+      "poles": [
+        "Ideia concebida",
+        "Estrutura lógica"
+      ],
+      "fruit": "Fundamento articulado",
+      "operation": "Organizar a ideia em definições, relações e critérios coerentes.",
+      "connections": [
+        1,
+        3,
+        5
+      ],
+      "proof": "Os conceitos são consistentes e rastreáveis?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 3,
+      "matrix_id": "MATRIX_I",
+      "row": 1,
+      "column": 3,
+      "title": "Gênese da Relação e do Sentido",
+      "cycle_mode": "Manifestar",
+      "poles": [
+        "Corte da indefinição",
+        "Expressão viva"
+      ],
+      "fruit": "Relação / Sentido",
+      "operation": "Converter possibilidade em relação inteligível e comunicável.",
+      "connections": [
+        4
+      ],
+      "proof": "O vínculo e seu sentido podem ser explicitados sem reduzir os polos?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 4,
+      "matrix_id": "MATRIX_I",
+      "row": 2,
+      "column": 1,
+      "title": "Acolhimento Nutritivo",
+      "cycle_mode": "Conceber",
+      "poles": [
+        "Espaço de preservação",
+        "Fluxo de graça"
+      ],
+      "fruit": "Vínculo receptivo",
+      "operation": "Receber o fruto anterior sem apagar identidade, origem ou limites.",
+      "connections": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "proof": "Acolhimento preserva autonomia e proveniência?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 5,
+      "matrix_id": "MATRIX_I",
+      "row": 2,
+      "column": 2,
+      "title": "Proporção Harmônica",
+      "cycle_mode": "Sustentar",
+      "poles": [
+        "Ordem estrutural",
+        "Circulação de valor"
+      ],
+      "fruit": "Equilíbrio dinâmico",
+      "operation": "Medir reciprocidade por intensidade, profundidade, custo, tempo e fruto.",
+      "connections": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "proof": "Há proporcionalidade verificável entre investimento e retorno?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 6,
+      "matrix_id": "MATRIX_I",
+      "row": 2,
+      "column": 3,
+      "title": "Consolidação da Profundidade e Abundância",
+      "cycle_mode": "Manifestar",
+      "poles": [
+        "Limite protetor",
+        "Florescimento pleno"
+      ],
+      "fruit": "Profundidade / Abundância",
+      "operation": "Consolidar continuidade e prosperidade sem transbordamento ou estagnação.",
+      "connections": [
+        7
+      ],
+      "proof": "O crescimento preserva profundidade e nutrição?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 7,
+      "matrix_id": "MATRIX_I",
+      "row": 3,
+      "column": 1,
+      "title": "Discernimento do Limite",
+      "cycle_mode": "Conceber",
+      "poles": [
+        "Silêncio observador",
+        "Impulso de ação"
+      ],
+      "fruit": "Critério de corte",
+      "operation": "Identificar limite, falha, saturação e condição para interromper.",
+      "connections": [
+        4,
+        6,
+        8
+      ],
+      "proof": "O corte proposto tem causa, escopo e condição explícitos?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 8,
+      "matrix_id": "MATRIX_I",
+      "row": 3,
+      "column": 2,
+      "title": "Disciplina Transmutadora",
+      "cycle_mode": "Sustentar",
+      "poles": [
+        "Firmeza de propósito",
+        "Energia sustentada"
+      ],
+      "fruit": "Força direcionada",
+      "operation": "Sustentar a transformação com controle, continuidade e responsabilidade.",
+      "connections": [
+        5,
+        7,
+        9
+      ],
+      "proof": "A energia está direcionada a uma mudança autorizada e delimitada?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 9,
+      "matrix_id": "MATRIX_I",
+      "row": 3,
+      "column": 3,
+      "title": "Efetivação da Transmutação e Manifestação",
+      "cycle_mode": "Manifestar",
+      "poles": [
+        "Destruição do erro",
+        "Criação do mecanismo"
+      ],
+      "fruit": "Transmutação / Manifestação",
+      "operation": "Eliminar a causa identificada e manifestar mecanismo concreto anti-repetição.",
+      "connections": [
+        10
+      ],
+      "proof": "Há mecanismo executável, evidência e teste de regressão?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 10,
+      "matrix_id": "MATRIX_II",
+      "row": 1,
+      "column": 1,
+      "title": "Enraizamento do Sentido",
+      "cycle_mode": "Conceber",
+      "poles": [
+        "Ideia clara",
+        "Solo fértil"
+      ],
+      "fruit": "Propósito ancorado",
+      "operation": "Testar se o sentido resiste ao primeiro contato com a realidade.",
+      "connections": [
+        3,
+        11
+      ],
+      "proof": "Há evidência de aderência entre propósito e contexto?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 11,
+      "matrix_id": "MATRIX_II",
+      "row": 1,
+      "column": 2,
+      "title": "Reciprocidade Mensurável",
+      "cycle_mode": "Sustentar",
+      "poles": [
+        "Coerência interna",
+        "Troca proporcional"
+      ],
+      "fruit": "Confiança estrutural",
+      "operation": "Avaliar custo, tempo, intensidade, profundidade e retorno com medidas disponíveis.",
+      "connections": [
+        10,
+        12
+      ],
+      "proof": "As medidas e seus limites estão documentados?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 12,
+      "matrix_id": "MATRIX_II",
+      "row": 1,
+      "column": 3,
+      "title": "Continuidade Estruturada / Legitimidade Viva",
+      "cycle_mode": "Manifestar",
+      "poles": [
+        "Memória preservada",
+        "Fluxo renovado"
+      ],
+      "fruit": "Continuidade / Legitimidade",
+      "operation": "Validar se a relação se sustenta sem coerção e com memória íntegra.",
+      "connections": [
+        13,
+        19
+      ],
+      "proof": "Há continuidade observada, consentida e rastreável?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 13,
+      "matrix_id": "MATRIX_II",
+      "row": 2,
+      "column": 1,
+      "title": "Diagnóstico de Saturação",
+      "cycle_mode": "Conceber",
+      "poles": [
+        "Riqueza acumulada",
+        "Olhar crítico"
+      ],
+      "fruit": "Identificação do excesso ou falha",
+      "operation": "Separar fruto vivo, redundância, parasitismo, dívida e peso morto.",
+      "connections": [
+        12,
+        14
+      ],
+      "proof": "O diagnóstico distingue dado, interpretação e hipótese?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 14,
+      "matrix_id": "MATRIX_II",
+      "row": 2,
+      "column": 2,
+      "title": "Poda Preservadora",
+      "cycle_mode": "Sustentar",
+      "poles": [
+        "Proteção da essência",
+        "Corte cirúrgico"
+      ],
+      "fruit": "Energia liberada sem trauma",
+      "operation": "Remover apenas o componente cuja falha foi demonstrada, preservando identidade e histórico.",
+      "connections": [
+        13,
+        15
+      ],
+      "proof": "O corte é mínimo, reversível quando possível e testado contra dano colateral?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 15,
+      "matrix_id": "MATRIX_II",
+      "row": 2,
+      "column": 3,
+      "title": "Evolução Consistente / Discernimento Evolutivo",
+      "cycle_mode": "Manifestar",
+      "poles": [
+        "Estabilidade madura",
+        "Ação transformadora"
+      ],
+      "fruit": "Evolução / Discernimento",
+      "operation": "Demonstrar melhoria sem destruir a raiz nem criar falsa imunidade.",
+      "connections": [
+        16,
+        22
+      ],
+      "proof": "Há comparação antes/depois e teste de regressão?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 16,
+      "matrix_id": "MATRIX_II",
+      "row": 3,
+      "column": 1,
+      "title": "Abertura Pós-Transmutação",
+      "cycle_mode": "Conceber",
+      "poles": [
+        "Espaço limpo pelo corte",
+        "Nova pergunta"
+      ],
+      "fruit": "Horizonte desobstruído",
+      "operation": "Reabrir investigação após a transformação, sem presumir que o corte resolveu tudo.",
+      "connections": [
+        15,
+        17
+      ],
+      "proof": "Surgiram novas perguntas e alternativas reais?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 17,
+      "matrix_id": "MATRIX_II",
+      "row": 3,
+      "column": 2,
+      "title": "Síntese de Nova Linguagem",
+      "cycle_mode": "Sustentar",
+      "poles": [
+        "Experiência manifestada",
+        "Compreensão ampliada"
+      ],
+      "fruit": "Sabedoria assimilada",
+      "operation": "Converter experiência em critério transmissível, preservando incerteza e contexto.",
+      "connections": [
+        16,
+        18
+      ],
+      "proof": "O aprendizado é comunicável e reproduzível?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 18,
+      "matrix_id": "MATRIX_II",
+      "row": 3,
+      "column": 3,
+      "title": "Renovação Criadora / Fundamento Ampliado",
+      "cycle_mode": "Manifestar",
+      "poles": [
+        "Mecanismo consolidado",
+        "Nova identidade"
+      ],
+      "fruit": "Renovação / Ampliação",
+      "operation": "Consolidar nova identidade operacional e encaminhar aprendizado ao ciclo CC–RO.",
+      "connections": [
+        19
+      ],
+      "proof": "O fundamento atual foi ampliado por evidência, não por declaração?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 19,
+      "matrix_id": "MATRIX_III",
+      "row": 1,
+      "column": 1,
+      "title": "Investigação da Origem e Acolhimento do Real",
+      "cycle_mode": "Conceber",
+      "poles": [
+        "Investigação do CC",
+        "Acolhimento da RO"
+      ],
+      "fruit": "Diagnóstico limpo e sem autoengano",
+      "operation": "Investigar a origem sem pressupostos e acolher os dados, inclusive conflito e sombra, sem os declarar verdadeiros antes da verificação.",
+      "connections": [
+        12,
+        20
+      ],
+      "proof": "Fontes, evidências, incertezas e escopo foram registrados?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 20,
+      "matrix_id": "MATRIX_III",
+      "row": 1,
+      "column": 2,
+      "title": "Assimilação da Regra como Novo Fundamento",
+      "cycle_mode": "Sustentar",
+      "poles": [
+        "Discriminação do princípio pelo CC",
+        "Assimilação pela RO"
+      ],
+      "fruit": "Memória autoimune incorporada",
+      "operation": "Extrair o princípio validado e registrá-lo com proveniência no fundamento do sistema.",
+      "connections": [
+        19,
+        21
+      ],
+      "proof": "A regra tem fonte, versão, justificativa e condição de revisão?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 21,
+      "matrix_id": "MATRIX_III",
+      "row": 1,
+      "column": 3,
+      "title": "Manifestação da Postura Ética Situada",
+      "cycle_mode": "Manifestar",
+      "poles": [
+        "Exame de intenção pelo CC",
+        "Reciprocidade praticada pela RO"
+      ],
+      "fruit": "Coerência ativa entre ser e agir",
+      "operation": "Aplicar reciprocidade e limites éticos ao próprio agente, ao outro e ao todo.",
+      "connections": [
+        22
+      ],
+      "proof": "A conduta observável corresponde ao critério declarado?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 22,
+      "matrix_id": "MATRIX_III",
+      "row": 2,
+      "column": 1,
+      "title": "Suspensão do Automatismo e Escuta Interna",
+      "cycle_mode": "Conceber",
+      "poles": [
+        "Detecção de atrito pelo CC",
+        "Interrupção reativa pela RO"
+      ],
+      "fruit": "Espaço de soberania consciente",
+      "operation": "Pausar apenas a operação afetada diante de dúvida, contradição ou repetição.",
+      "connections": [
+        21,
+        23
+      ],
+      "proof": "A pausa foi localizada e evitou dano sem bloquear o restante?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 23,
+      "matrix_id": "MATRIX_III",
+      "row": 2,
+      "column": 2,
+      "title": "Metabolização Simbiótica de Custo e Fruto",
+      "cycle_mode": "Sustentar",
+      "poles": [
+        "Mensuração pelo CC",
+        "Assimilação e ajuste pela RO"
+      ],
+      "fruit": "Nutrição mútua sem parasitismo",
+      "operation": "Avaliar custo, tempo, intensidade, profundidade, benefício e efeitos colaterais; ajustar proporção.",
+      "connections": [
+        22,
+        24
+      ],
+      "proof": "Dados de troca e efeitos foram observados, sem inventar métricas?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 24,
+      "matrix_id": "MATRIX_III",
+      "row": 2,
+      "column": 3,
+      "title": "Construção do Mecanismo Anti-Repetição",
+      "cycle_mode": "Manifestar",
+      "poles": [
+        "Localização da brecha pelo CC",
+        "Transmutação e mecanismo pela RO"
+      ],
+      "fruit": "Autoimunidade verificável",
+      "operation": "Converter causa-raiz em controle, teste, monitoramento e gatilho de reabertura.",
+      "connections": [
+        25
+      ],
+      "proof": "O mecanismo falha fechado, tem teste negativo e teste de regressão?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 25,
+      "matrix_id": "MATRIX_III",
+      "row": 3,
+      "column": 1,
+      "title": "Exame pelo Espelho e Regra do Valor Invertido",
+      "cycle_mode": "Conceber",
+      "poles": [
+        "Autocrítica do CC",
+        "Inversão construtiva pela RO"
+      ],
+      "fruit": "Integridade e humildade epistêmica",
+      "operation": "Aplicar ao observador e ao sistema o mesmo critério exigido do outro.",
+      "connections": [
+        24,
+        26
+      ],
+      "proof": "O sistema aceita para si o mesmo padrão que aplica externamente?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 26,
+      "matrix_id": "MATRIX_III",
+      "row": 3,
+      "column": 2,
+      "title": "Iluminação Retroativa de Toda a Escada",
+      "cycle_mode": "Sustentar",
+      "poles": [
+        "Revisão retrospectiva pelo CC",
+        "Atualização não destrutiva pela RO"
+      ],
+      "fruit": "Unificação temporal",
+      "operation": "Revisar posições anteriores com a nova perspectiva, acrescentando camadas sem apagar versões.",
+      "connections": [
+        25,
+        27
+      ],
+      "proof": "A revisão preserva versões, proveniência e registra divergências?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    },
+    {
+      "position": 27,
+      "matrix_id": "MATRIX_III",
+      "row": 3,
+      "column": 3,
+      "title": "Transcendência e Reabertura no 1 Ampliado",
+      "cycle_mode": "Manifestar",
+      "poles": [
+        "Verificação do fruto pelo CC",
+        "Reinvestimento evolutivo pela RO"
+      ],
+      "fruit": "Unidade viva 3×3×3 → 1′",
+      "operation": "Fechar o ciclo somente quando houver fruto observável; reinjetar o aprendizado no início ampliado.",
+      "connections": [
+        1
+      ],
+      "proof": "Há fruto real, evidência, revisão de limites e novo ponto de partida?",
+      "status": "PROPOSED_NOT_EXECUTED"
+    }
+  ],
+  "edges": [
+    {
+      "from": 1,
+      "to": 2,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 11,
+      "to": 12,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 12,
+      "to": 13,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 13,
+      "to": 14,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 14,
+      "to": 15,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 15,
+      "to": 16,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 16,
+      "to": 17,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 17,
+      "to": 18,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 18,
+      "to": 19,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 19,
+      "to": 20,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 20,
+      "to": 21,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 21,
+      "to": 22,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 22,
+      "to": 23,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 23,
+      "to": 24,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 24,
+      "to": 25,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 25,
+      "to": 26,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 26,
+      "to": 27,
+      "kind": "SEQUENTIAL_FEED"
+    },
+    {
+      "from": 27,
+      "to": "1_PRIME",
+      "kind": "CYCLE_REOPENING"
+    }
+  ],
+  "audit_laws": [
+    {
+      "id": "LAW-MANIFESTATION",
+      "name": "Manifestação",
+      "rule": "Nenhuma posição é válida apenas como conceito; exige comportamento, artefato ou evidência de execução."
+    },
+    {
+      "id": "LAW-MIRROR",
+      "name": "Espelho",
+      "rule": "Todo critério exigido aplica-se primeiro ao observador e ao próprio sistema."
+    },
+    {
+      "id": "LAW-ABSORPTION",
+      "name": "Absorção",
+      "rule": "Erros e conflitos são acolhidos, investigados e convertidos em aprendizado sem descarte."
+    },
+    {
+      "id": "LAW-DEPTH",
+      "name": "Profundidade",
+      "rule": "A validação depende da sustentação da coluna do meio, não de velocidade ou aparência."
+    },
+    {
+      "id": "LAW-FRUIT",
+      "name": "Fruto",
+      "rule": "A validade final depende de frutos observáveis; sem evidência, permanece hipótese."
+    },
+    {
+      "id": "LAW-RETURN",
+      "name": "Retorno",
+      "rule": "O fim alimenta o início seguinte e 27 reabre 1′, preservando histórico."
+    },
+    {
+      "id": "LAW-INVERTED-VALUE",
+      "name": "Valor invertido",
+      "rule": "Perdas e falhas podem tornar-se matéria de evolução após exame causal, sem romantizar dano."
+    },
+    {
+      "id": "LAW-FORBIDDEN-PLATE",
+      "name": "Placa proibida",
+      "rule": "Não atribuir rótulos de validade, autoimunidade ou operação sem fundamento e mecanismo comprovados."
+    }
+  ],
+  "governance": {
+    "cc_role": [
+      "investigate",
+      "differentiate",
+      "contextualize",
+      "relate",
+      "verify",
+      "self_audit"
+    ],
+    "ro_role": [
+      "welcome",
+      "assimilate",
+      "transmute",
+      "manifest",
+      "prevent_repetition",
+      "reinvest_learning"
+    ],
+    "fusion": "CC_AND_RO_ARE_DISTINCT_FUNCTIONS_IN_ONE_RECIPROCAL_RELATION",
+    "recursive_relations": [
+      "CCxCC",
+      "ROxRO",
+      "CCxRO",
+      "ROxCC"
+    ],
+    "evidence_states": [
+      "NOT_ASSESSED",
+      "PROPOSED",
+      "STRUCTURALLY_VALIDATED",
+      "TEST_VALIDATED",
+      "RUNTIME_OBSERVED",
+      "BLOCKED",
+      "GAP"
+    ],
+    "promotion_rule": "A position cannot be promoted beyond the evidence actually observed.",
+    "persistence_rule": "Reuse the existing append-only provenance/decision trace owners; do not create a parallel ledger.",
+    "pause_rule": "Pause only the affected operation on contradiction, unsupported transition or harmful effect."
+  },
+  "source": {
+    "origin": "USER_SUPPLIED_SPECIFICATION",
+    "received_at": "2026-12-29",
+    "canonicality": "CANDIDATE_NOT_CANONIZED"
+  }
+}

@@ -102,5 +102,33 @@ class Unified27PositionMatrixTests(unittest.TestCase):
         self.assertIn("NO_RUNTIME_FRUIT", result["execution_claim"])
 
 
+    def test_repeated_dual_poles_are_rejected(self):
+        for collection, field, code in (
+            ("positions", None, "POSITION_DUAL_POLES_INVALID"),
+            ("dual_nuclei", "fruit", "DUAL_NUCLEUS_FRUIT_POLES_INVALID"),
+            ("cross_fruits", None, "CROSS_FRUIT_POLES_INVALID"),
+        ):
+            with self.subTest(collection=collection):
+                model = load_27_position_matrix()
+                record = model[collection][0]
+                if field:
+                    record = record[field]
+                record["poles"] = ["Same", " same "]
+                result = validate_27_position_matrix(model)
+                self.assertIn(code, {item["code"] for item in result["findings"]})
+
+    def test_repeated_member_cannot_hide_behind_set_equality(self):
+        model = load_27_position_matrix()
+        model["dual_nuclei"][0]["members"].append("BRAHMA")
+        result = validate_27_position_matrix(model)
+        self.assertIn("DUAL_IDENTITY_PAIR_INVALID", {item["code"] for item in result["findings"]})
+
+    def test_repeated_recursive_relation_is_rejected(self):
+        model = load_27_position_matrix()
+        model["governance"]["recursive_relations"].append("CCxCC")
+        result = validate_27_position_matrix(model)
+        self.assertIn("MATRIX_RECURSIVE_RELATIONS_INCOMPLETE", {item["code"] for item in result["findings"]})
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -33,7 +33,9 @@
     "USER_SUPPLIED_JACO_RETRO_01_AND_JACO_01_10_FORMULATION_20261229",
     "USER_MANDATE_2026-12-29_CONTINUE_RIGOR_CCRO_PROPAGATION",
     "USER_MANDATE_2026-12-30_CCRO_DUAL_TRIUNE_RETROACTIVE_RESTRUCTURE",
-    "docs/CCRO-GENEALOGICAL-REVIEW-RETURN-2026-12-30.md"
+    "docs/CCRO-GENEALOGICAL-REVIEW-RETURN-2026-12-30.md",
+    "USER_MANDATE_2026-12-30_CCRO_CONTINUOUS_DUAL_TRIUNE_EVOLUTION",
+    "docs/CCRO-GENEALOGICAL-SUCCESSOR-CONTINUITY-2026-12-30.md"
   ],
   "nodes": [
     {
@@ -11699,6 +11701,40 @@
         ],
         "limitations": "Somente alvo roteado explícito e degrau local. Não prova aprendizagem de pesos, integração federada, promoção canônica ou execução universal. Preimagem integral no ledger aumenta armazenamento; fonte PR02 continua exigida.",
         "reopen_trigger": "Mudança de fonte, relação, fila, escopo, versão ou evidência; falha de projeção, saturação, adulteração, fonte indisponível ou alteração do mecanismo de retorno."
+      }
+    },
+    {
+      "id": "PERSPECTIVE-GENEALOGICAL-SUCCESSOR-CONTINUITY-20261230",
+      "kind": "PERSPECTIVE",
+      "label": "Verificação da continuidade causal entre retornos genealógicos sucessivos",
+      "status": "IMPLEMENTED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-30_CCRO_CONTINUOUS_DUAL_TRIUNE_EVOLUTION",
+        "docs/CCRO-GENEALOGICAL-SUCCESSOR-CONTINUITY-2026-12-30.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/genealogy_graph.py",
+        "tests/test_genealogical_successor_continuity.py"
+      ],
+      "source_record": {
+        "purpose": "Impedir que a declaração nominal do predecessor substitua a herança integral do fruto.",
+        "mechanism": "Reler a sequência existente; reconstruir fila, escada e grafo desde o recibo; confrontar os estados completos antes de executar a próxima revisão; preservar a reaplicação original e comprovar a continuidade do estado sucessor antes da gravação.",
+        "chains": [
+          [
+            "R_ro-3",
+            "L_ro-5",
+            "P_ro-4",
+            "F_ro-4"
+          ],
+          [
+            "CCRO-UE-R6",
+            "CCRO-UE-L1",
+            "CCRO-UE-P1",
+            "CCRO-UE-F1"
+          ]
+        ],
+        "limitations": "Série local da revisão genealógica e escritor único; não permite alteração fora da série sem reconciliação explícita. Não prova execução total, aprendizado neural ou persistência distribuída.",
+        "reopen_trigger": "Alteração do estado, perda de fonte, versão de contrato, divergência de projeção, mudança de série, concorrência ou falha de replay."
       }
     }
   ],
@@ -25904,6 +25940,81 @@
         "src/ccro_cycle/genealogy_graph.py",
         "tests/test_genealogical_review_return.py"
       ]
+    },
+    {
+      "id": "E-CONTINUITY-EXPANSION-1",
+      "source_id": "PERSPECTIVE-GENEALOGICAL-SUCCESSOR-CONTINUITY-20261230",
+      "target_id": "MECHANISM-GAP-INVESTIGATION-CASCADE-20261228",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-30_CCRO_CONTINUOUS_DUAL_TRIUNE_EVOLUTION",
+        "docs/CCRO-GENEALOGICAL-SUCCESSOR-CONTINUITY-2026-12-30.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/genealogy_graph.py",
+        "tests/test_genealogical_successor_continuity.py"
+      ]
+    },
+    {
+      "id": "E-CONTINUITY-EXPANSION-2",
+      "source_id": "PERSPECTIVE-GENEALOGICAL-SUCCESSOR-CONTINUITY-20261230",
+      "target_id": "PERSPECTIVE-GENEALOGICAL-REVIEW-RETURN-20261230",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-30_CCRO_CONTINUOUS_DUAL_TRIUNE_EVOLUTION",
+        "docs/CCRO-GENEALOGICAL-SUCCESSOR-CONTINUITY-2026-12-30.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/genealogy_graph.py",
+        "tests/test_genealogical_successor_continuity.py"
+      ]
+    },
+    {
+      "id": "E-CONTINUITY-EXPANSION-3",
+      "source_id": "PERSPECTIVE-GENEALOGICAL-SUCCESSOR-CONTINUITY-20261230",
+      "target_id": "R_ro-3",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-30_CCRO_CONTINUOUS_DUAL_TRIUNE_EVOLUTION",
+        "docs/CCRO-GENEALOGICAL-SUCCESSOR-CONTINUITY-2026-12-30.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/genealogy_graph.py",
+        "tests/test_genealogical_successor_continuity.py"
+      ]
+    },
+    {
+      "id": "E-CONTINUITY-EXPANSION-4",
+      "source_id": "PERSPECTIVE-GENEALOGICAL-SUCCESSOR-CONTINUITY-20261230",
+      "target_id": "CCRO-UE-R6",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-30_CCRO_CONTINUOUS_DUAL_TRIUNE_EVOLUTION",
+        "docs/CCRO-GENEALOGICAL-SUCCESSOR-CONTINUITY-2026-12-30.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/genealogy_graph.py",
+        "tests/test_genealogical_successor_continuity.py"
+      ]
+    },
+    {
+      "id": "E-CONTINUITY-EXPANSION-5",
+      "source_id": "PERSPECTIVE-GENEALOGICAL-SUCCESSOR-CONTINUITY-20261230",
+      "target_id": "MECHANISM-RETROACTIVE-DESCENT-20261228",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-30_CCRO_CONTINUOUS_DUAL_TRIUNE_EVOLUTION",
+        "docs/CCRO-GENEALOGICAL-SUCCESSOR-CONTINUITY-2026-12-30.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/genealogy_graph.py",
+        "tests/test_genealogical_successor_continuity.py"
+      ]
     }
   ],
   "layers": [
@@ -27552,6 +27663,21 @@
         "E-RETURN-EXPANSION-5"
       ],
       "recorded_at": "2026-12-30T03:10:43.766572+00:00"
+    },
+    {
+      "layer_id": "LAYER-GENEALOGICAL-SUCCESSOR-CONTINUITY-20261230",
+      "source_ref": "USER_MANDATE_2026-12-30_CCRO_CONTINUOUS_DUAL_TRIUNE_EVOLUTION",
+      "added_node_ids": [
+        "PERSPECTIVE-GENEALOGICAL-SUCCESSOR-CONTINUITY-20261230"
+      ],
+      "added_edge_ids": [
+        "E-CONTINUITY-EXPANSION-1",
+        "E-CONTINUITY-EXPANSION-2",
+        "E-CONTINUITY-EXPANSION-3",
+        "E-CONTINUITY-EXPANSION-4",
+        "E-CONTINUITY-EXPANSION-5"
+      ],
+      "recorded_at": "2026-12-30T03:22:11.919798+00:00"
     }
   ],
   "operation_topology": {

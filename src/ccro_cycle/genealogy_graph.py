@@ -1285,6 +1285,165 @@ def assimilate_genealogical_review_return(queue, graph, *, change_id, plan_evide
     return projected
 
 
+CONTINUITY_BINDING = "PERSPECTIVE-GENEALOGICAL-SUCCESSOR-CONTINUITY-20261230"
+
+
+def _restore_review_queue(record):
+    """Reconstruct the exact successor from the durable preimage and local fruit.
+
+    Mirrors the existing horizon's local-step projection, not its semantic engine.
+    The predecessor's successor digest and (for new records) complete queue digest
+    independently constrain this reconstruction.
+    """
+    recovery = record.get("genealogical_review_recovery")
+    if not isinstance(recovery, dict) or record.get("scope_type") != "LADDER_STEP":
+        raise ValueError("Predecessor lacks recoverable genealogical review context")
+    queue = deepcopy(recovery["pending_queue"])
+    if record.get("cycle_executed") is True:
+        rung = record["rung_pass"]
+        selected = rung["target_ids"]
+        detailed = {r["target_id"]: r for r in record["target_application_records"]
+                    if r.get("cycle_executed") is True}
+        if set(detailed) != set(selected):
+            raise ValueError("Predecessor local evidence does not match selected targets")
+        for item in queue["items"]:
+            if item["target_id"] in detailed:
+                entry = {"cycle_id": record["cycle_id"], "cycle_number": record["cycle_number"],
+                         "rung_id": rung["rung_id"], "rung_ordinal": rung["rung_ordinal"],
+                         "traversal_direction": rung["traversal_direction"],
+                         "status": "LADDER_STEP_CC_RO_COMPLETED",
+                         "formula_trace_sha256": _impact_digest(detailed[item["target_id"]]["formula_trace"])}
+                item["ladder_step_history"] = [*item.get("ladder_step_history", []), entry]
+                item["last_ladder_step"] = entry
+    progress = record["horizon_progress"]
+    queue["completed_target_count"] = progress["completed_target_count"]
+    queue["cycle_executed"] = record["global_horizon_cycle_executed"]
+    queue["cycle_status"] = progress["status"]
+    ladder = record["rung_state_snapshot"]
+    projection = {"ladder_state_sha256": _impact_digest(ladder), "global_target_states": [
+        {"target_id": item["target_id"], "cycle_executed": item.get("cycle_executed") is True,
+         "status": item.get("status"), "last_ladder_step": item.get("last_ladder_step")}
+        for item in queue["items"]]}
+    if _impact_digest(projection) != record["successor_state_sha256"]:
+        raise ValueError("Predecessor successor projection does not reproduce its digest")
+    successor = record.get("genealogical_review_successor")
+    if successor is not None and (
+            successor.get("queue_sha256") != _impact_digest(queue)
+            or successor.get("ladder_sha256") != _impact_digest(ladder)):
+        raise ValueError("Predecessor complete successor state digest mismatch")
+    return queue
+
+
+def recover_genealogical_review_state(ledger_path, *, expected_head_sha256,
+                                      plan_evidence_dir, repository_root):
+    """Read the complete latest review state through its verified ledger head.
+
+    Read-only; no cycle is re-executed and no persisted history is replaced.
+    An explicit expected head protects callers from accidental stale replay.
+    """
+    from pathlib import Path
+    from .horizon import _verify_event_chain
+    events, head = _verify_event_chain(Path(ledger_path))
+    if not events or head != expected_head_sha256:
+        raise ValueError("Requested review predecessor is not the verified ledger head")
+    event = events[-1]
+    record = event["cycle_record"]
+    successor = record.get("genealogical_review_successor")
+    is_attempt = event.get("event_type") == "CCRO_SEMANTIC_CYCLE_ATTEMPT_RECORDED"
+    if is_attempt:
+        # The existing engine intentionally maintains a distinct attempt chain.
+        # A failed attempt does not advance the confirmed predecessor.
+        path = Path(ledger_path)
+        if path.parent.name != "attempts" or path.name != "events.jsonl" or record["cycle_executed"] is not False:
+            raise ValueError("Attempt receipt is not in the existing attempt ledger")
+        confirmed, _ = _verify_event_chain(path.parent.parent / "events.jsonl")
+        number = record["cycle_number"]
+        preceding = [e for e in confirmed if e["cycle_number"] == number - 1]
+        if number == 1:
+            expected_predecessor = "GENESIS"
+        elif len(preceding) == 1 and preceding[0]["cycle_id"] == record["previous_cycle_id"]:
+            expected_predecessor = preceding[0]["event_sha256"]
+        else:
+            raise ValueError("Attempt lacks its confirmed predecessor")
+    else:
+        expected_predecessor = event["previous_event_sha256"]
+    if successor is not None and (
+            successor.get("mechanism_id") != CONTINUITY_BINDING
+            or successor.get("predecessor_event_sha256") != expected_predecessor):
+        raise ValueError("Predecessor event binding does not match the ledger chain")
+    queue = _restore_review_queue(record)
+    recovery = record["genealogical_review_recovery"]
+    pending, original_graph = recovery["pending_queue"], recovery["genealogy"]
+    change_id = record["genealogical_review_binding"]["change_id"]
+    plan = _verified_review_plan(pending, original_graph, change_id, plan_evidence_dir, repository_root)
+    if record["genealogical_review_binding"] != _review_binding(pending, plan, record["rung_pass"]["target_ids"]):
+        raise ValueError("Predecessor review binding mismatch")
+    if record["cycle_executed"] is True:
+        graph = assimilate_genealogical_review_return(
+            None, None, change_id=change_id, plan_evidence_dir=plan_evidence_dir,
+            repository_root=repository_root, ledger_path=ledger_path, event_sha256=head)
+        state = "RETURN_ASSIMILATED"
+    else:
+        graph = deepcopy(original_graph)
+        state = "INCOMPLETE_REVIEW_RECORDED"
+    ladder = record["rung_state_snapshot"]
+    return {"queue": queue, "ladder": ladder, "genealogy": graph,
+            "series_id": record["series_id"], "cycle_id": record["cycle_id"],
+            "cycle_number": record["cycle_number"], "event_sha256": head,
+            "successor_state_sha256": record["successor_state_sha256"],
+            "return_state": state, "scope": "ATTEMPT_ONLY_NOT_COUNTED" if is_attempt else "LOCAL_LEDGER_RECOVERY_ONLY",
+            "reopen_trigger": "New ledger head, source/evidence change, digest mismatch or recovery failure."}
+
+
+def _verify_review_continuity(queue, graph, ladder, cycle_input, plan, *,
+                              output_dir, prior_cycles, plan_evidence_dir, repository_root):
+    """Bind the next review to actual content inherited from the existing ledger."""
+    import re
+    from pathlib import Path
+    from .horizon import _verify_event_chain
+    binding = validate_fplr_binding(graph, mechanism_id=CONTINUITY_BINDING,
+                                  chains=IMPACT_CHAINS, code_prefix="CONTINUITY_FPLR",
+                                  expected_kind="PERSPECTIVE", predecessor_id=IMPACT_PREDECESSOR)
+    if not binding["valid"]:
+        raise ValueError("Continuity genealogy invalid: " + str(binding["findings"]))
+    series = cycle_input.get("series_id")
+    if (not isinstance(series, str) or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,127}", series)
+            or ".." in series):
+        raise ValueError("Invalid series_id path component")
+    ledger = Path(output_dir) / series / "events.jsonl"
+    events, head = _verify_event_chain(ledger)
+    prior = [e["cycle_record"] for e in events]
+    if prior_cycles is not None and prior_cycles != prior:
+        raise ValueError("Caller prior cycles differ from the verified ledger")
+    if cycle_input.get("cycle_number") != len(events) + 1:
+        raise ValueError("Review cycle number must follow the actual ledger predecessor")
+    if any(e["cycle_id"] == cycle_input.get("cycle_id") for e in events):
+        raise ValueError("Review cycle identity already exists")
+    predecessor = prior[-1] if prior else None
+    if (cycle_input.get("previous_cycle_id") != (predecessor["cycle_id"] if predecessor else None)
+            or cycle_input.get("predecessor_state_sha256") != (
+                predecessor["successor_state_sha256"] if predecessor else None)):
+        raise ValueError("Review must reference the actual predecessor state")
+    if predecessor is not None:
+        restored = recover_genealogical_review_state(
+            ledger, expected_head_sha256=head, plan_evidence_dir=plan_evidence_dir,
+            repository_root=repository_root)
+        expected_queue, expected_ladder, expected_graph = (
+            restored["queue"], restored["ladder"], restored["genealogy"])
+        # Undo only the new scheduling action; no prior history or item may vanish.
+        inherited = deepcopy(queue)
+        by_id = {item["target_id"]: item for item in inherited["items"]}
+        inherited["items"] = [by_id[x] for x in plan["prior_order"]]
+        inherited["genealogical_review_history"] = inherited["genealogical_review_history"][:-1]
+        if inherited != expected_queue:
+            raise ValueError("Review does not inherit the complete predecessor queue")
+        if ladder != expected_ladder:
+            raise ValueError("Review does not inherit the complete predecessor ladder")
+        if graph != expected_graph:
+            raise ValueError("Review does not inherit the complete predecessor genealogy")
+    return prior, head
+
+
 def execute_genealogical_review_step(queue, graph, ladder, cycle_input, *, change_id,
                                      plan_evidence_dir, repository_root, evidence_dir,
                                      output_dir, prior_cycles=None, relational_core_model_path=None):
@@ -1298,14 +1457,25 @@ def execute_genealogical_review_step(queue, graph, ladder, cycle_input, *, chang
     from .horizon import apply_ladder_step_cycle, persist_horizon_cycle
     plan = _verified_review_plan(queue, graph, change_id, plan_evidence_dir, repository_root)
     binding = _review_binding(queue, plan, cycle_input.get("rung_pass", {}).get("target_ids"))
+    verified_prior, prior_head = _verify_review_continuity(
+        queue, graph, ladder, cycle_input, plan, output_dir=output_dir, prior_cycles=prior_cycles,
+        plan_evidence_dir=plan_evidence_dir, repository_root=repository_root)
     result = apply_ladder_step_cycle(
-        queue, ladder, cycle_input, Path(evidence_dir), prior_cycles=prior_cycles,
+        queue, ladder, cycle_input, Path(evidence_dir), prior_cycles=verified_prior,
         relational_core_model_path=relational_core_model_path)
     record = result["cycle_record"]
     record["genealogical_review_binding"] = binding
     record["genealogical_review_recorded_at"] = datetime.now(timezone.utc).isoformat()
     record["genealogical_review_recovery"] = {
         "pending_queue": deepcopy(queue), "genealogy": deepcopy(graph)}
+    record["genealogical_review_successor"] = {
+        "mechanism_id": CONTINUITY_BINDING, "predecessor_event_sha256": prior_head,
+        "queue_sha256": _impact_digest(result["updated_queue"]),
+        "ladder_sha256": _impact_digest(result["updated_ladder"]),
+        "reopen_trigger": "Altered predecessor receipt, incomplete replay, stale queue, ladder or genealogy.",
+    }
+    if _restore_review_queue(record) != result["updated_queue"]:
+        raise ValueError("Cannot reproduce the complete successor queue before persistence")
     receipt = persist_horizon_cycle(record, Path(output_dir))
     result.update({"receipt": receipt, "updated_graph": deepcopy(graph),
                    "return_state": "INCOMPLETE_REVIEW_RECORDED"})

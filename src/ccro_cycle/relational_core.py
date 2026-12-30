@@ -108,7 +108,13 @@ def _has_nonempty_evidence(value: Any) -> bool:
         return bool(value) and all(_has_nonempty_evidence(item) for item in value.values())
     if isinstance(value, bool):
         return value
-    return value is not None
+    # Evidence must be representable as a finite, inspectable value.
+    # Presence alone is not authentication or independent validation.
+    if isinstance(value, int):
+        return True
+    if isinstance(value, float):
+        return float('-inf') < value < float('inf')
+    return False
 
 
 def validate_knowledge_state_transition(state_machine: Any, current_state: Any, next_state: Any, evidence: Any) -> dict[str, Any]:

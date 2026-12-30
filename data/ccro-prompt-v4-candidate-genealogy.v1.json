@@ -35,7 +35,8 @@
     "USER_MANDATE_2026-12-30_CCRO_DUAL_TRIUNE_RETROACTIVE_RESTRUCTURE",
     "docs/CCRO-GENEALOGICAL-REVIEW-RETURN-2026-12-30.md",
     "USER_MANDATE_2026-12-30_CCRO_CONTINUOUS_DUAL_TRIUNE_EVOLUTION",
-    "docs/CCRO-GENEALOGICAL-SUCCESSOR-CONTINUITY-2026-12-30.md"
+    "docs/CCRO-GENEALOGICAL-SUCCESSOR-CONTINUITY-2026-12-30.md",
+    "docs/CCRO-ISOLAMENTO-SERIE-2026-12-30.md"
   ],
   "nodes": [
     {
@@ -11735,6 +11736,40 @@
         ],
         "limitations": "Série local da revisão genealógica e escritor único; não permite alteração fora da série sem reconciliação explícita. Não prova execução total, aprendizado neural ou persistência distribuída.",
         "reopen_trigger": "Alteração do estado, perda de fonte, versão de contrato, divergência de projeção, mudança de série, concorrência ou falha de replay."
+      }
+    },
+    {
+      "id": "PERSPECTIVE-REVIEW-SERIES-ISOLATION-20261230",
+      "kind": "PERSPECTIVE",
+      "label": "Isolamento local da revisão concorrente por série",
+      "status": "IMPLEMENTED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-30_CCRO_CONTINUOUS_DUAL_TRIUNE_EVOLUTION",
+        "docs/CCRO-ISOLAMENTO-SERIE-2026-12-30.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/genealogy_graph.py",
+        "tests/test_review_series_lock.py"
+      ],
+      "source_record": {
+        "chains": [
+          [
+            "R_ro-3",
+            "L_ro-5",
+            "P_ro-4",
+            "F_ro-4"
+          ],
+          [
+            "CCRO-UE-R6",
+            "CCRO-UE-L1",
+            "CCRO-UE-P1",
+            "CCRO-UE-F1"
+          ]
+        ],
+        "purpose": "Preservar a unicidade da sucessão e a distinção entre tentativa e fruto confirmado.",
+        "mechanism": "Exclusão por série desde a leitura do predecessor até a projeção. Releitura sob bloqueio. Recuperação compartilhada.",
+        "limitations": "Processos cooperantes em diretório POSIX local estável. Sem garantia distribuída ou de atomicidade após queda.",
+        "reopen_trigger": "Concorrência, timeout, escritor alternativo, armazenamento ou contrato alterado, leitura incompleta."
       }
     }
   ],
@@ -26015,6 +26050,81 @@
         "src/ccro_cycle/genealogy_graph.py",
         "tests/test_genealogical_successor_continuity.py"
       ]
+    },
+    {
+      "id": "E-REVIEW-SERIES-0",
+      "source_id": "PERSPECTIVE-REVIEW-SERIES-ISOLATION-20261230",
+      "target_id": "MECHANISM-GAP-INVESTIGATION-CASCADE-20261228",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-30_CCRO_CONTINUOUS_DUAL_TRIUNE_EVOLUTION",
+        "docs/CCRO-ISOLAMENTO-SERIE-2026-12-30.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/genealogy_graph.py",
+        "tests/test_review_series_lock.py"
+      ]
+    },
+    {
+      "id": "E-REVIEW-SERIES-1",
+      "source_id": "PERSPECTIVE-REVIEW-SERIES-ISOLATION-20261230",
+      "target_id": "PERSPECTIVE-GENEALOGICAL-SUCCESSOR-CONTINUITY-20261230",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-30_CCRO_CONTINUOUS_DUAL_TRIUNE_EVOLUTION",
+        "docs/CCRO-ISOLAMENTO-SERIE-2026-12-30.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/genealogy_graph.py",
+        "tests/test_review_series_lock.py"
+      ]
+    },
+    {
+      "id": "E-REVIEW-SERIES-2",
+      "source_id": "PERSPECTIVE-REVIEW-SERIES-ISOLATION-20261230",
+      "target_id": "PERSPECTIVE-GENEALOGICAL-REVIEW-RETURN-20261230",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-30_CCRO_CONTINUOUS_DUAL_TRIUNE_EVOLUTION",
+        "docs/CCRO-ISOLAMENTO-SERIE-2026-12-30.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/genealogy_graph.py",
+        "tests/test_review_series_lock.py"
+      ]
+    },
+    {
+      "id": "E-REVIEW-SERIES-3",
+      "source_id": "PERSPECTIVE-REVIEW-SERIES-ISOLATION-20261230",
+      "target_id": "R_ro-3",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-30_CCRO_CONTINUOUS_DUAL_TRIUNE_EVOLUTION",
+        "docs/CCRO-ISOLAMENTO-SERIE-2026-12-30.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/genealogy_graph.py",
+        "tests/test_review_series_lock.py"
+      ]
+    },
+    {
+      "id": "E-REVIEW-SERIES-4",
+      "source_id": "PERSPECTIVE-REVIEW-SERIES-ISOLATION-20261230",
+      "target_id": "CCRO-UE-R6",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-30_CCRO_CONTINUOUS_DUAL_TRIUNE_EVOLUTION",
+        "docs/CCRO-ISOLAMENTO-SERIE-2026-12-30.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/genealogy_graph.py",
+        "tests/test_review_series_lock.py"
+      ]
     }
   ],
   "layers": [
@@ -27678,6 +27788,21 @@
         "E-CONTINUITY-EXPANSION-5"
       ],
       "recorded_at": "2026-12-30T03:22:11.919798+00:00"
+    },
+    {
+      "layer_id": "LAYER-REVIEW-SERIES-20261230",
+      "source_ref": "docs/CCRO-ISOLAMENTO-SERIE-2026-12-30.md",
+      "added_node_ids": [
+        "PERSPECTIVE-REVIEW-SERIES-ISOLATION-20261230"
+      ],
+      "added_edge_ids": [
+        "E-REVIEW-SERIES-0",
+        "E-REVIEW-SERIES-1",
+        "E-REVIEW-SERIES-2",
+        "E-REVIEW-SERIES-3",
+        "E-REVIEW-SERIES-4"
+      ],
+      "recorded_at": "2026-12-30T03:34:44.200535+00:00"
     }
   ],
   "operation_topology": {

@@ -5,6 +5,7 @@ cross-version hypotheses without canonizing incomplete sources.
 """
 from __future__ import annotations
 
+from contextlib import contextmanager
 from copy import deepcopy
 from datetime import datetime, timezone
 from importlib.resources import files
@@ -1334,7 +1335,55 @@ def _restore_review_queue(record):
     return queue
 
 
+SERIES_LOCK_BINDING = "PERSPECTIVE-REVIEW-SERIES-ISOLATION-20261230"
+
+
+@contextmanager
+def _review_series_lock(directory, *, exclusive, timeout=5.0):
+    """Coordinate participating local processes on one stable directory inode."""
+    import os
+    import time
+    try:
+        import fcntl
+    except ImportError as exc:
+        raise RuntimeError("Review series requires local POSIX locking") from exc
+    fd = os.open(directory, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW)
+    try:
+        deadline = time.monotonic() + timeout
+        mode = fcntl.LOCK_EX if exclusive else fcntl.LOCK_SH
+        while True:
+            try:
+                fcntl.flock(fd, mode | fcntl.LOCK_NB)
+                break
+            except BlockingIOError as exc:
+                remaining = deadline - time.monotonic()
+                if remaining <= 0:
+                    raise TimeoutError("Review series busy. Recover the latest head before retry.") from exc
+                time.sleep(min(remaining, 0.025))
+        yield
+    finally:
+        os.close(fd)
+
+
 def recover_genealogical_review_state(ledger_path, *, expected_head_sha256,
+                                      plan_evidence_dir, repository_root):
+    """Read the confirmed or attempt chain under the same series lock."""
+    from pathlib import Path
+    path = Path(ledger_path)
+    directory = path.parent
+    if directory.name == "attempts":
+        # A confirmed series can itself be named attempts. Resolve the ambiguity
+        # by locking its parent and itself in a stable order in that case.
+        with _review_series_lock(directory.parent, exclusive=False):
+            with _review_series_lock(directory, exclusive=False):
+                return _recover_review_locked(path, expected_head_sha256=expected_head_sha256,
+                                              plan_evidence_dir=plan_evidence_dir, repository_root=repository_root)
+    with _review_series_lock(directory, exclusive=False):
+        return _recover_review_locked(path, expected_head_sha256=expected_head_sha256,
+                                      plan_evidence_dir=plan_evidence_dir, repository_root=repository_root)
+
+
+def _recover_review_locked(ledger_path, *, expected_head_sha256,
                                       plan_evidence_dir, repository_root):
     """Read the complete latest review state through its verified ledger head.
 
@@ -1425,7 +1474,7 @@ def _verify_review_continuity(queue, graph, ladder, cycle_input, plan, *,
                 predecessor["successor_state_sha256"] if predecessor else None)):
         raise ValueError("Review must reference the actual predecessor state")
     if predecessor is not None:
-        restored = recover_genealogical_review_state(
+        restored = _recover_review_locked(
             ledger, expected_head_sha256=head, plan_evidence_dir=plan_evidence_dir,
             repository_root=repository_root)
         expected_queue, expected_ladder, expected_graph = (
@@ -1445,6 +1494,31 @@ def _verify_review_continuity(queue, graph, ladder, cycle_input, plan, *,
 
 
 def execute_genealogical_review_step(queue, graph, ladder, cycle_input, *, change_id,
+                                     plan_evidence_dir, repository_root, evidence_dir,
+                                     output_dir, prior_cycles=None, relational_core_model_path=None):
+    """Serialize predecessor checks, execution, persistence and return per series."""
+    import re
+    from pathlib import Path
+    series = cycle_input.get("series_id")
+    if (not isinstance(series, str) or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,127}", series)
+            or ".." in series):
+        raise ValueError("Invalid series_id path component")
+    binding = validate_fplr_binding(graph, mechanism_id=SERIES_LOCK_BINDING,
+                                   chains=IMPACT_CHAINS, code_prefix="SERIES_LOCK_FPLR",
+                                   expected_kind="PERSPECTIVE", predecessor_id=IMPACT_PREDECESSOR)
+    if not binding["valid"]:
+        raise ValueError("Series isolation genealogy invalid: " + str(binding["findings"]))
+    directory = Path(output_dir) / series
+    directory.mkdir(parents=True, exist_ok=True)
+    with _review_series_lock(directory, exclusive=True):
+        return _execute_review_locked(
+            queue, graph, ladder, cycle_input, change_id=change_id,
+            plan_evidence_dir=plan_evidence_dir, repository_root=repository_root,
+            evidence_dir=evidence_dir, output_dir=output_dir, prior_cycles=prior_cycles,
+            relational_core_model_path=relational_core_model_path)
+
+
+def _execute_review_locked(queue, graph, ladder, cycle_input, *, change_id,
                                      plan_evidence_dir, repository_root, evidence_dir,
                                      output_dir, prior_cycles=None, relational_core_model_path=None):
     """Extend the existing scheduler with an evidence-bound reciprocal return.
@@ -1470,6 +1544,8 @@ def execute_genealogical_review_step(queue, graph, ladder, cycle_input, *, chang
         "pending_queue": deepcopy(queue), "genealogy": deepcopy(graph)}
     record["genealogical_review_successor"] = {
         "mechanism_id": CONTINUITY_BINDING, "predecessor_event_sha256": prior_head,
+        "series_isolation": {"mechanism_id": SERIES_LOCK_BINDING, "scope": "LOCAL_COOPERATING_PROCESSES",
+                             "series_id": cycle_input["series_id"], "mode": "EXCLUSIVE"},
         "queue_sha256": _impact_digest(result["updated_queue"]),
         "ladder_sha256": _impact_digest(result["updated_ladder"]),
         "reopen_trigger": "Altered predecessor receipt, incomplete replay, stale queue, ladder or genealogy.",

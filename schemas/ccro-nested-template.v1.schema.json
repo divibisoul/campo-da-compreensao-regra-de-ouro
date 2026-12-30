@@ -1,0 +1,300 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "template_id": {
+      "const": "CCRO-TRIUNE-FOUNDATION-NESTING-20261230-1433"
+    },
+    "state": {
+      "const": "PROJETADO"
+    },
+    "matrix_id": {
+      "const": "CCRO-27-POSITION-UNIFIED-001"
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "message_id": {
+          "const": "Sentinel_7387a615a4788191901d43099940b6fa"
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "capture": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        }
+      },
+      "required": [
+        "message_id",
+        "path",
+        "sha256",
+        "capture"
+      ],
+      "additionalProperties": false
+    },
+    "predecessor": {
+      "type": "object",
+      "properties": {
+        "commit": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "tree": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 8192
+        },
+        "cycle_resource_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "fusion_resource_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "commit",
+        "tree",
+        "cycle_resource_sha256",
+        "fusion_resource_sha256"
+      ],
+      "additionalProperties": false
+    },
+    "pairs": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "properties": {
+          "nucleus_ref": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "identity_refs": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 8192
+            }
+          },
+          "phase_anchor": {
+            "enum": [
+              "BEGINNING",
+              "MIDDLE",
+              "END"
+            ]
+          },
+          "foundation_refs": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 8192
+            }
+          },
+          "canonical_foundation_candidate_refs": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 8192
+            }
+          },
+          "phase_order": {
+            "const": [
+              "BEGINNING",
+              "MIDDLE",
+              "END"
+            ]
+          },
+          "simultaneous_modes": {
+            "const": [
+              "CREATE",
+              "PRESERVE",
+              "TRANSFORM"
+            ]
+          },
+          "cycle_matrix_ref": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          }
+        },
+        "required": [
+          "nucleus_ref",
+          "identity_refs",
+          "phase_anchor",
+          "foundation_refs",
+          "canonical_foundation_candidate_refs",
+          "phase_order",
+          "simultaneous_modes",
+          "cycle_matrix_ref"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "edge_policy": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 8192
+    },
+    "self_policy": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 8192
+    },
+    "containment_policy": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 8192
+    },
+    "inter_scale_policy": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 8192
+    },
+    "review_policy": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 8192
+    },
+    "bounds": {
+      "type": "object",
+      "properties": {
+        "max_depth": {
+          "const": 8
+        },
+        "max_instances": {
+          "const": 64
+        },
+        "max_visits": {
+          "const": 384
+        },
+        "max_edges": {
+          "const": 4096
+        }
+      },
+      "required": [
+        "max_depth",
+        "max_instances",
+        "max_visits",
+        "max_edges"
+      ],
+      "additionalProperties": false
+    },
+    "infinite_execution": {
+      "const": false
+    },
+    "scientific_basis": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "refs": {
+            "type": "array",
+            "minItems": 4,
+            "maxItems": 4,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 8192
+            }
+          },
+          "invariant": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          }
+        },
+        "required": [
+          "source",
+          "refs",
+          "invariant"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "gaps": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "object",
+        "properties": {
+          "owner": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "state": {
+            "enum": [
+              "NÃO DEMONSTRADO",
+              "HIPÓTESE"
+            ]
+          },
+          "reopen": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          }
+        },
+        "required": [
+          "owner",
+          "state",
+          "reopen"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "template_id",
+    "state",
+    "matrix_id",
+    "source",
+    "predecessor",
+    "pairs",
+    "edge_policy",
+    "self_policy",
+    "containment_policy",
+    "inter_scale_policy",
+    "review_policy",
+    "bounds",
+    "infinite_execution",
+    "scientific_basis",
+    "gaps"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://divibisoul.github.io/ccro-nested-template.v1.schema.json",
+  "title": "CCRO nested triune foundation template"
+}

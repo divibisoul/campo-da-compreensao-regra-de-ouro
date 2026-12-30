@@ -1,0 +1,341 @@
+{
+  "type": "object",
+  "properties": {
+    "matrix_id": {
+      "const": "CCRO-27-POSITION-UNIFIED-001"
+    },
+    "template_id": {
+      "const": "CCRO-TRIUNE-FOUNDATION-NESTING-20261230-1433"
+    },
+    "template_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "scope": {
+      "const": "EXPLICIT_NESTED_LOGICAL_REVIEW_NOT_RUNTIME"
+    },
+    "max_depth": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 8
+    },
+    "max_instances": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 64
+    },
+    "instances": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 64,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "parent_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "host_identity": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "scale": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "owner": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "depth": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 8
+          },
+          "template_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "identities": {
+            "type": "array",
+            "minItems": 6,
+            "maxItems": 6,
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 8192
+                },
+                "identity_ref": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 8192
+                },
+                "role": {
+                  "enum": [
+                    "STRUCTURING",
+                    "MANIFESTING"
+                  ]
+                },
+                "nucleus_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 8192
+                },
+                "foundation_refs": {
+                  "type": "array",
+                  "minItems": 2,
+                  "maxItems": 2,
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 8192
+                  }
+                }
+              },
+              "required": [
+                "id",
+                "identity_ref",
+                "role",
+                "nucleus_id",
+                "foundation_refs"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "pairs": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "items": {
+              "type": "object"
+            }
+          },
+          "self_reviews": {
+            "type": "array",
+            "minItems": 6,
+            "maxItems": 6,
+            "items": {
+              "type": "object"
+            }
+          },
+          "epistemic_state": {
+            "const": "PROJETADO"
+          }
+        },
+        "required": [
+          "id",
+          "parent_id",
+          "host_identity",
+          "scale",
+          "owner",
+          "depth",
+          "template_sha256",
+          "identities",
+          "pairs",
+          "self_reviews",
+          "epistemic_state"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "edges": {
+      "type": "array",
+      "minItems": 30,
+      "maxItems": 4096,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "reciprocal_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "send": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "receive": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "foundation_refs": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 6,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 8192
+            }
+          },
+          "scope": {
+            "enum": [
+              "INTRA_SCALE",
+              "INTER_SCALE"
+            ]
+          },
+          "structural_cell_ref": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "view": {
+            "enum": [
+              "DIRECT_STRUCTURAL_VIEW",
+              "CROSS_INVERSE_VIEW",
+              "CONTAINS_REVIEW",
+              "NESTED_IN_REVIEW"
+            ]
+          },
+          "lineage_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "state": {
+            "const": "PROJETADO"
+          },
+          "transport_observed": {
+            "const": false
+          }
+        },
+        "required": [
+          "id",
+          "reciprocal_id",
+          "send",
+          "receive",
+          "foundation_refs",
+          "scope",
+          "structural_cell_ref",
+          "view",
+          "lineage_id",
+          "state",
+          "transport_observed"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "lineage": {
+      "type": "array",
+      "maxItems": 63,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "parent_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "child_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "host_identity": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "host_pair_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "child_pair_ids": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 8192
+            }
+          },
+          "directions": {
+            "const": [
+              "CONTAINS",
+              "NESTED_IN"
+            ]
+          },
+          "foundation_refs": {
+            "type": "array",
+            "minItems": 6,
+            "maxItems": 6,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 8192
+            }
+          },
+          "state": {
+            "const": "PROJETADO"
+          }
+        },
+        "required": [
+          "id",
+          "parent_id",
+          "child_id",
+          "host_identity",
+          "host_pair_id",
+          "child_pair_ids",
+          "directions",
+          "foundation_refs",
+          "state"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "infinite_execution": {
+      "const": false
+    },
+    "semantic_execution": {
+      "const": false
+    }
+  },
+  "required": [
+    "matrix_id",
+    "template_id",
+    "template_sha256",
+    "scope",
+    "max_depth",
+    "max_instances",
+    "instances",
+    "edges",
+    "lineage",
+    "infinite_execution",
+    "semantic_execution"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://divibisoul.github.io/ccro-nested-graph.v1.schema.json",
+  "title": "CCRO bounded nested logical graph"
+}

@@ -294,5 +294,18 @@ class GenerativeGenealogyTests(unittest.TestCase):
         self.assertIn("FOUNDATION_CONTAINMENT_CYCLE", {item["code"] for item in result["findings"]})
 
 
+    def test_evidence_rejects_opaque_and_nonfinite_values(self):
+        from ccro_cycle.relational_core import _has_nonempty_evidence
+        for value in (object(), float("nan"), float("inf"), float("-inf"), {"nested": [float("nan")]}):
+            with self.subTest(value=repr(value)):
+                self.assertFalse(_has_nonempty_evidence(value))
+
+    def test_evidence_preserves_finite_numeric_observations(self):
+        from ccro_cycle.relational_core import _has_nonempty_evidence
+        for value in (0, -1, 0.0, 1.25, {"nested": [0, "source"]}):
+            with self.subTest(value=value):
+                self.assertTrue(_has_nonempty_evidence(value))
+
+
 if __name__ == "__main__":
     unittest.main()

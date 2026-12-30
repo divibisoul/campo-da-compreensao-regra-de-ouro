@@ -1,0 +1,968 @@
+{
+  "schema": "ccro.capability-genealogy@1.0.0",
+  "knowledge_state": "PROJETADO",
+  "canonical_promotion": false,
+  "runtime_execution": false,
+  "as_of": "2026-12-30T19:32:00Z",
+  "audit_anchor": {
+    "heads": 964,
+    "gitlinks": 3699,
+    "historical_sources": 14,
+    "sha256": "8e59019cb1ba02cbfd08521be447e9fd31982323307950736d60636b104b6ba3",
+    "scope": "SOURCE_AUDIT_ONLY"
+  },
+  "prior_inventory": {
+    "origin_count": 51,
+    "sha256": "0b374bc9243ce4a70c9e36c47d0b08eb38dafbe2935f12a74cc66ef341222ee1",
+    "superseded": false
+  },
+  "refs": {
+    "SARA67": {
+      "repo": "divibisoul/SARA",
+      "pr": 67,
+      "head": "23f743629427ae83240f741ab9264b5ac1c51463",
+      "tree": "13f34a79c916aedc6bb354978dc539b21afe0d37",
+      "base": "66d819a7bc32e9548ca3e135fcd71f48df894ef2",
+      "draft": true,
+      "merged": false,
+      "scope": "PINNED_REVIEW_CANDIDATE"
+    },
+    "SARA68": {
+      "repo": "divibisoul/SARA",
+      "pr": 68,
+      "head": "74a562c8a2bc6a99d9a5114933e35d4ce4614a7e",
+      "tree": "2b38c6abe77b18aae473ebfdac64a159b4cd27c6",
+      "base": "23f743629427ae83240f741ab9264b5ac1c51463",
+      "draft": true,
+      "merged": false,
+      "scope": "PINNED_REVIEW_CANDIDATE"
+    },
+    "SARA69": {
+      "repo": "divibisoul/SARA",
+      "pr": 69,
+      "head": "bb1fc66b85f98f8bbdfb509c70e4a0b864c4e79c",
+      "tree": "dcad6e8eee9ddee45e619d6159b6b3c995da5397",
+      "base": "74a562c8a2bc6a99d9a5114933e35d4ce4614a7e",
+      "draft": true,
+      "merged": false,
+      "scope": "PINNED_REVIEW_CANDIDATE"
+    },
+    "SARA70": {
+      "repo": "divibisoul/SARA",
+      "pr": 70,
+      "head": "71772ea28d2dc2fcb748cca5941e6fbf2277a1d8",
+      "tree": "ba8ce15f0da3eba40164796066bea339787d706f",
+      "base": "bb1fc66b85f98f8bbdfb509c70e4a0b864c4e79c",
+      "draft": true,
+      "merged": false,
+      "scope": "PINNED_REVIEW_CANDIDATE"
+    },
+    "N07-205": {
+      "repo": "divibisoul/Orquestrador-",
+      "pr": 205,
+      "head": "3b765a1473bb5c38bd8be588df4faf568067cf98",
+      "tree": "499a2cc9b082216d80dab66af83dddace77b6f59",
+      "base": "5bbfab300e84de92f2a8523ac7f318a350dd1139",
+      "draft": true,
+      "merged": false,
+      "scope": "PINNED_REVIEW_CANDIDATE"
+    },
+    "N07-206": {
+      "repo": "divibisoul/Orquestrador-",
+      "pr": 206,
+      "head": "a8381f0765b62543c99a3ca0cbfb40e548a623a6",
+      "tree": "0e3d55263d8a74a0849beb51ec21f20ce224422d",
+      "base": "3b765a1473bb5c38bd8be588df4faf568067cf98",
+      "draft": true,
+      "merged": false,
+      "scope": "PINNED_REVIEW_CANDIDATE"
+    },
+    "N07-207": {
+      "repo": "divibisoul/Orquestrador-",
+      "pr": 207,
+      "head": "1bfddb52d0ea445f6651fd645de523136885d6f7",
+      "tree": "cb98c9d7d2c2288c397b614b96f6ffae68ac964a",
+      "base": "a8381f0765b62543c99a3ca0cbfb40e548a623a6",
+      "draft": true,
+      "merged": false,
+      "scope": "PINNED_REVIEW_CANDIDATE"
+    },
+    "N07-208": {
+      "repo": "divibisoul/Orquestrador-",
+      "pr": 208,
+      "head": "a909298c560ebf79692df02cfffef013e5f300e1",
+      "tree": "a0ea2b8abf249da9df5a70c24677bffe39d1a343",
+      "base": "1bfddb52d0ea445f6651fd645de523136885d6f7",
+      "draft": true,
+      "merged": false,
+      "scope": "PINNED_REVIEW_CANDIDATE"
+    },
+    "N01-124": {
+      "repo": "divibisoul/aeternum-core-29",
+      "pr": 124,
+      "head": "488701be257dfa827540d7c55c964d208cd79061",
+      "tree": "7f841c546c5be5920ab1f9675bfd6333f14f4298",
+      "base": "648f906bebf03198ee7b45fd0f5e8a4e969685bb",
+      "draft": true,
+      "merged": false,
+      "scope": "PINNED_REVIEW_CANDIDATE"
+    },
+    "N02-75": {
+      "repo": "divibisoul/Eternium-",
+      "pr": 75,
+      "head": "42cc94b8afdabde3d856a04d0002ffe949aa75dd",
+      "tree": "893d0e758b95e55d341edc6302379e3d1858ba49",
+      "base": "4103d35ca5ca91cb8e30c2448f3bd3f47ae20781",
+      "draft": true,
+      "merged": false,
+      "scope": "PINNED_REVIEW_CANDIDATE"
+    },
+    "N03-58": {
+      "repo": "divibisoul/nexus-aeternum-fusion",
+      "pr": 58,
+      "head": "782e8978fb2437d992e295c1d89eb89a336d5bb4",
+      "tree": "d05729cef9856e4da793064e81c17b769f692887",
+      "base": "8ba0033343fadcb11571803744592154d5fe30f4",
+      "draft": true,
+      "merged": false,
+      "scope": "PINNED_REVIEW_CANDIDATE"
+    },
+    "N04-59": {
+      "repo": "divibisoul/nextjs-ai-chatbots",
+      "pr": 59,
+      "head": "341e71cce79c8301b160afa62fc59f2fe3567c7a",
+      "tree": "3b2198b1398611de8ad2e2d3b3ce9ec26ed6d3b9",
+      "base": "81bd89e560d26cca4ace22047b8d80781c881965",
+      "draft": true,
+      "merged": false,
+      "scope": "PINNED_REVIEW_CANDIDATE"
+    },
+    "N05-61": {
+      "repo": "divibisoul/nextjs-ai-chatbot",
+      "pr": 61,
+      "head": "e71d6d1773504a072a3184e96dc82973de4cbe8a",
+      "tree": "fa39f1dab301cae2049130dc70a7648e7e0fce92",
+      "base": "a27646e4fd1b3b4606c9ff73cbe7541a46d55dec",
+      "draft": true,
+      "merged": false,
+      "scope": "PINNED_REVIEW_CANDIDATE"
+    },
+    "N06-55": {
+      "repo": "divibisoul/nextjs-ai-chatbot-2000",
+      "pr": 55,
+      "head": "3163c485f95fbacc831a5295be2ecd38b3621d55",
+      "tree": "0ded28ad6e54a6cfd73acc448614c3ccabf578d5",
+      "base": "227e5acdb5fbf240813fe0c61eb15943d9a7329d",
+      "draft": true,
+      "merged": false,
+      "scope": "PINNED_REVIEW_CANDIDATE"
+    },
+    "JEV-11": {
+      "repo": "divibisoul/jev-api",
+      "pr": 11,
+      "head": "b85912fbf2e1f741741b454d7fbd80fe271140f0",
+      "tree": "3990035bca657b3fd64c44e9b83d476e8a43ec9f",
+      "base": "c9dfa7efc1b8470c1bd8e278c59cc0c8fb515801",
+      "draft": true,
+      "merged": false,
+      "scope": "PINNED_REVIEW_CANDIDATE"
+    }
+  },
+  "capabilities": [
+    {
+      "id": "guarded-vagus",
+      "ref": "SARA67",
+      "source": {
+        "identity": "SARA native guard and CCRO #60",
+        "pin": "66d819a7bc32e9548ca3e135fcd71f48df894ef2"
+      },
+      "evidence_state": "REAL_LOCAL",
+      "deployment_state": "NOT_EXECUTED",
+      "canonical_promotion": false,
+      "evidence_group": "guard",
+      "evidence_artifact": {
+        "title": "SARA guarded recovery evidence",
+        "sha256": "2019cc2f2323bc8e1db27f692fa40824f84e85007daea3f28ff91f98111263d3"
+      },
+      "evidence": "241 tests; authenticated fixture invalid, wrong priority rejected, correct 8→4 once and duplicate rejected; 3 typed local events, 5 raw facts and independent reload",
+      "limitation": "No post-effect recovery or three separate transport sends",
+      "reversal": "SOUL_SANDHI_RECOVERY_ENABLED=false",
+      "fplr": {
+        "F": {
+          "id": "CAPABILITY-GENEALOGY:guarded-vagus:F",
+          "definition": "Causal fault observation"
+        },
+        "P": {
+          "id": "CAPABILITY-GENEALOGY:guarded-vagus:P",
+          "definition": "Preserve source and semantic intent"
+        },
+        "L": {
+          "id": "CAPABILITY-GENEALOGY:guarded-vagus:L",
+          "definition": "Invalid or changed correction cannot change effect; one authorized success"
+        },
+        "R": {
+          "id": "CAPABILITY-GENEALOGY:guarded-vagus:R",
+          "definition": "Compare identity and contract, run triune checks, append local event chain"
+        }
+      },
+      "inherits": [
+        "SANDHI-NETWORK:F4",
+        "SANDHI-NETWORK:R4",
+        "SANDHI-NETWORK:R5"
+      ]
+    },
+    {
+      "id": "mem0-history",
+      "ref": "SARA68",
+      "source": {
+        "identity": "mem0ai/mem0",
+        "pin": "abb81c88e1f738a8117d8293530fbc31a5ef8fd9",
+        "historical_candidate": "ea6b0ff2ddb36d4003a1ebfda3521b3eb60ed7c2",
+        "sha256": "5f5ecdadd2b260fd14f36a0f338336eb760275465dd1056a99a47e1ef07702bd"
+      },
+      "evidence_state": "REAL_LOCAL",
+      "deployment_state": "NOT_EXECUTED",
+      "canonical_promotion": false,
+      "evidence_group": "mem",
+      "evidence_artifact": {
+        "title": "NATS/Mem0 proof and recovery",
+        "sha256": "8a747a13ae801cdd638673eb945063da3f1f9ffd5de990cc6cad5c906bc096c7"
+      },
+      "evidence": "244 tests; 2 authenticated fixture requests, 2 canonical version records/fruits, actual SQLite metadata witness and restart",
+      "limitation": "Not second authoritative storage, semantic memory or external effect; bounded 512 versions/16MiB",
+      "reversal": "SARA_MEM0_HISTORY_PROJECTION=0",
+      "fplr": {
+        "F": {
+          "id": "CAPABILITY-GENEALOGY:mem0-history:F",
+          "definition": "Canonical ledger only"
+        },
+        "P": {
+          "id": "CAPABILITY-GENEALOGY:mem0-history:P",
+          "definition": "Faithful derived memory witness"
+        },
+        "L": {
+          "id": "CAPABILITY-GENEALOGY:mem0-history:L",
+          "definition": "Complete bounded retained versions reconstruct same hash"
+        },
+        "R": {
+          "id": "CAPABILITY-GENEALOGY:mem0-history:R",
+          "definition": "Project ephemerally and verify readback"
+        }
+      },
+      "inherits": [
+        "SANDHI-NETWORK:F4",
+        "SANDHI-NETWORK:R4",
+        "SANDHI-NETWORK:R5"
+      ]
+    },
+    {
+      "id": "ouro-reflection",
+      "ref": "SARA69",
+      "source": {
+        "identity": "victorvvedtion/ouro-loop",
+        "pin": "52f97e22dc2a72a45ffa025d452ea02c58cb6b94",
+        "historical_candidate": "3264c431d7c4af03b1fe15e4785241187f0aca9a",
+        "sha256": "d55cbe7228c8f58e54a6f097b9db5a0cbd0505cafa8af2facf9fc1fdef854203"
+      },
+      "evidence_state": "REAL_LOCAL",
+      "deployment_state": "NOT_EXECUTED",
+      "canonical_promotion": false,
+      "evidence_group": "ouro",
+      "evidence_artifact": {
+        "title": "Ouro Loop recovered",
+        "sha256": "828403d1345102e3ce6dba6e91ff09d49f2fce0f5a67ad5c16cf896edc39a9e3"
+      },
+      "evidence": "247 tests; six native Horta HTTP verdicts retained; replay not counted; advisory after 3 distinct refusals",
+      "limitation": "No automatic governance authority, mutation, or durable reflection window",
+      "reversal": "SARA_OURO_REFLECTION=0",
+      "fplr": {
+        "F": {
+          "id": "CAPABILITY-GENEALOGY:ouro-reflection:F",
+          "definition": "Native verdict is authority"
+        },
+        "P": {
+          "id": "CAPABILITY-GENEALOGY:ouro-reflection:P",
+          "definition": "Reflect within proposal and configuration epoch"
+        },
+        "L": {
+          "id": "CAPABILITY-GENEALOGY:ouro-reflection:L",
+          "definition": "Correlation replay adds no observation"
+        },
+        "R": {
+          "id": "CAPABILITY-GENEALOGY:ouro-reflection:R",
+          "definition": "Bounded original detect_patterns produces advisory only"
+        }
+      },
+      "inherits": [
+        "SANDHI-NETWORK:F4",
+        "SANDHI-NETWORK:R4",
+        "SANDHI-NETWORK:R5"
+      ]
+    },
+    {
+      "id": "decision-trace-integrity",
+      "ref": "SARA70",
+      "source": {
+        "identity": "dvampire/autogenesis",
+        "pin": "5b070d5cd497e951a188a01409138e8b530eaf4a",
+        "historical_candidate": "f594af2193f043c4fab15f5438c576d78730c3be",
+        "sha256": "ebb5aee6489333f6c2129901c9ba54c15329d6b249b00314021c5763bb3315d6"
+      },
+      "evidence_state": "REAL_LOCAL",
+      "deployment_state": "NOT_EXECUTED",
+      "canonical_promotion": false,
+      "evidence_group": "trace",
+      "evidence_artifact": {
+        "title": "DecisionTrace Autogenesis recovered",
+        "sha256": "05d33d173ecd5baf875dfebd4925611eafea4e6f7d9d742cef9a4d5852c6c85d"
+      },
+      "evidence": "251 tests; 3 red/4 green; original content hashes unchanged; actual signed HTTP trace stable",
+      "limitation": "No distributed persistence or structural witness claimed",
+      "reversal": "Mandatory invariant; code review only, preserve protection",
+      "fplr": {
+        "F": {
+          "id": "CAPABILITY-GENEALOGY:decision-trace-integrity:F",
+          "definition": "Append-only facts"
+        },
+        "P": {
+          "id": "CAPABILITY-GENEALOGY:decision-trace-integrity:P",
+          "definition": "External observations isolated from owner mutation"
+        },
+        "L": {
+          "id": "CAPABILITY-GENEALOGY:decision-trace-integrity:L",
+          "definition": "Index and prior link match actual sequence and hash"
+        },
+        "R": {
+          "id": "CAPABILITY-GENEALOGY:decision-trace-integrity:R",
+          "definition": "Deep-copy reads and verify all chain metadata"
+        }
+      },
+      "inherits": [
+        "SANDHI-NETWORK:F4",
+        "SANDHI-NETWORK:R4",
+        "SANDHI-NETWORK:R5"
+      ]
+    },
+    {
+      "id": "bijux-octacore",
+      "ref": "N07-205",
+      "source": {
+        "identity": "bijux/bijux-core",
+        "pin": "f0f5f56b49f380196918c4c6910b725b2b30ab7d",
+        "historical_candidate": "5388e31c1cbb36bd9df74e61512c0b7900a25195"
+      },
+      "evidence_state": "REAL_LOCAL",
+      "deployment_state": "NOT_EXECUTED",
+      "canonical_promotion": false,
+      "evidence_group": "bijux",
+      "evidence_artifact": {
+        "title": "Bijux preflight recovered",
+        "sha256": "942088a7eb9b65dec601a3dab419e566ed813726c0fa74933e0bbacfda945fbc"
+      },
+      "evidence": "260 tests, 14 skips, 729 finite topology cases, invalid zero effects, valid DAG 3 effects",
+      "limitation": "Ray baseline excluded; topology safety not all execution semantics",
+      "reversal": "Mandatory native preflight retained; omit optional Bijux binary variables",
+      "fplr": {
+        "F": {
+          "id": "CAPABILITY-GENEALOGY:bijux-octacore:F",
+          "definition": "DAG precondition"
+        },
+        "P": {
+          "id": "CAPABILITY-GENEALOGY:bijux-octacore:P",
+          "definition": "Reject before side effects"
+        },
+        "L": {
+          "id": "CAPABILITY-GENEALOGY:bijux-octacore:L",
+          "definition": "Unique producers, no residual cycle, valid barrier dependency"
+        },
+        "R": {
+          "id": "CAPABILITY-GENEALOGY:bijux-octacore:R",
+          "definition": "Mandatory finite O(n) gate, optional native witness"
+        }
+      },
+      "inherits": [
+        "SANDHI-NETWORK:F4",
+        "SANDHI-NETWORK:R4",
+        "SANDHI-NETWORK:R5"
+      ]
+    },
+    {
+      "id": "fedml-snapshot",
+      "ref": "N07-206",
+      "source": {
+        "identity": "fedml-ai/fedml",
+        "pin": "03e11dfee69a458a9820ec4e05b531a5f935eb2b",
+        "historical_candidate": "8c9b832366186e4f134f70d877c41024b003ebef",
+        "sha256": "7530a456920ca75333a5920d511489abcf2e0cfeaa610d208563c4e36c3ad768"
+      },
+      "evidence_state": "REAL_LOCAL",
+      "deployment_state": "NOT_EXECUTED",
+      "canonical_promotion": false,
+      "evidence_group": "fedml",
+      "evidence_artifact": {
+        "title": "FedML full test log",
+        "sha256": "0a6f6d079a544e660a1477e95b8ae9ead331fb36eae5b7430fbe8e4c40536a46"
+      },
+      "evidence": "266 tests,14 skips; 4 native observations, 3 positive, weighted .75, unweighted 5/6",
+      "limitation": "Diagnostic not training, weight changes or external provider; Ray excluded",
+      "reversal": "Retain mandatory snapshot consistency; omit optional FedML bridge variables",
+      "fplr": {
+        "F": {
+          "id": "CAPABILITY-GENEALOGY:fedml-snapshot:F",
+          "definition": "One consistent route snapshot"
+        },
+        "P": {
+          "id": "CAPABILITY-GENEALOGY:fedml-snapshot:P",
+          "definition": "Nonmutating observation"
+        },
+        "L": {
+          "id": "CAPABILITY-GENEALOGY:fedml-snapshot:L",
+          "definition": "Count equals same map, weight positive reward by support"
+        },
+        "R": {
+          "id": "CAPABILITY-GENEALOGY:fedml-snapshot:R",
+          "definition": "Derive finite result from snapshot and verify original source"
+        }
+      },
+      "inherits": [
+        "SANDHI-NETWORK:F4",
+        "SANDHI-NETWORK:R4",
+        "SANDHI-NETWORK:R5"
+      ]
+    },
+    {
+      "id": "langfuse-trace",
+      "ref": "N07-207",
+      "source": {
+        "identity": "langfuse/langfuse",
+        "pin": "f75c661dbe8c6b85523c81486b39e8403ac2c141",
+        "historical_candidate": "2abf30e9ed03d566b9a2716049a0bf650eba3efd",
+        "sha256": "99eff9a6b40968beaf79507610941b133f7f67e96ee62d1f937625e957d3d3d9"
+      },
+      "evidence_state": "REAL_LOCAL",
+      "deployment_state": "NOT_EXECUTED",
+      "canonical_promotion": false,
+      "evidence_group": "lang",
+      "evidence_artifact": {
+        "title": "Langfuse trace recovery",
+        "sha256": "731b811d835a6cda00ddeab19620fc6d531a9559704a513800fd5cdbe668e5d0"
+      },
+      "evidence": "271 Go, 14 skips, 2 Node tests, live local HTTP witness 5/6, legacy remains recorded",
+      "limitation": "Not OTLP export, SaaS or recorder replacement; Ray excluded",
+      "reversal": "Omit optional N07_LANGFUSE bridge settings, keep native recorder",
+      "fplr": {
+        "F": {
+          "id": "CAPABILITY-GENEALOGY:langfuse-trace:F",
+          "definition": "Native trace intact"
+        },
+        "P": {
+          "id": "CAPABILITY-GENEALOGY:langfuse-trace:P",
+          "definition": "Strict optional metadata-only projection"
+        },
+        "L": {
+          "id": "CAPABILITY-GENEALOGY:langfuse-trace:L",
+          "definition": "Canonical nonzero IDs and bounded times, preserve legacy"
+        },
+        "R": {
+          "id": "CAPABILITY-GENEALOGY:langfuse-trace:R",
+          "definition": "Verify source bytes and native shape, mark exclusions"
+        }
+      },
+      "inherits": [
+        "SANDHI-NETWORK:F4",
+        "SANDHI-NETWORK:R4",
+        "SANDHI-NETWORK:R5"
+      ]
+    },
+    {
+      "id": "matrix-six-role",
+      "ref": "N07-208",
+      "source": {
+        "identity": "N07 native Machine + CCRO + SARA + N01",
+        "pin": "1bfddb52d0ea445f6651fd645de523136885d6f7"
+      },
+      "evidence_state": "REAL_LOCAL",
+      "deployment_state": "NOT_EXECUTED",
+      "canonical_promotion": false,
+      "evidence_group": "six",
+      "evidence_artifact": {
+        "title": "Matrix six-role native proof",
+        "sha256": "e289f25feff373241076bc6dced4b8840dbf1a373421e68b54b658743184edfd"
+      },
+      "evidence": "18 typed local stages, 3 pairs, 2 cross handoffs; native learning 0→1, repeat NO_EFFECT; signed fruit and independent five-fact reload",
+      "limitation": "Deterministic finite fixture only, not six LLMs/divinity, no all 27 positions or 30 physical sends; no production",
+      "reversal": "N07_MATRIX_ROLE_PROOF_ENABLED=false and N07_MATRIX_ROLE_PROOF_FIXTURE_ONLY=false",
+      "fplr": {
+        "F": {
+          "id": "CAPABILITY-GENEALOGY:matrix-six-role:F",
+          "definition": "Distinct identities and owner authority"
+        },
+        "P": {
+          "id": "CAPABILITY-GENEALOGY:matrix-six-role:P",
+          "definition": "Reciprocal finite pair workers"
+        },
+        "L": {
+          "id": "CAPABILITY-GENEALOGY:matrix-six-role:L",
+          "definition": "Causal predecessor seals, one effect, limited IDs"
+        },
+        "R": {
+          "id": "CAPABILITY-GENEALOGY:matrix-six-role:R",
+          "definition": "Fixture-only route, 3 stages per identity, readback and independent fruit proof"
+        }
+      },
+      "inherits": [
+        "SANDHI-NETWORK:R3",
+        "SANDHI-NETWORK:R4",
+        "SANDHI-NETWORK:R5",
+        "SANDHI-NETWORK:R7"
+      ]
+    },
+    {
+      "id": "n01-native",
+      "ref": "N01-124",
+      "source": {
+        "identity": "N01 native",
+        "pin": "648f906bebf03198ee7b45fd0f5e8a4e969685bb"
+      },
+      "evidence_state": "REAL_LOCAL",
+      "deployment_state": "NOT_EXECUTED",
+      "canonical_promotion": false,
+      "evidence_group": "n01jev",
+      "evidence_artifact": {
+        "title": "N01 JEV signed native proof",
+        "sha256": "8f001af5892547b0e82cc8f4eb403e447afed6caf6e4872639de79e2f6c41cf8"
+      },
+      "evidence": "Joint N01/JEV proof: six native receipts, four fruits, 17 facts, Vagus 8→4 and EventBus consume",
+      "limitation": "Legacy signed route only; no whole-network guarantee",
+      "reversal": "SOUL_N01_SANDHI_OBSERVATION_ENABLED=false",
+      "fplr": {
+        "F": {
+          "id": "CAPABILITY-GENEALOGY:n01-native:F",
+          "definition": "Existing local owner"
+        },
+        "P": {
+          "id": "CAPABILITY-GENEALOGY:n01-native:P",
+          "definition": "Authenticated bilateral effect observation"
+        },
+        "L": {
+          "id": "CAPABILITY-GENEALOGY:n01-native:L",
+          "definition": "No effect produces no new fruit"
+        },
+        "R": {
+          "id": "CAPABILITY-GENEALOGY:n01-native:R",
+          "definition": "Observe actual native Vagus/EventBus via existing N01/SARA route"
+        }
+      },
+      "inherits": [
+        "SANDHI-NETWORK:F4",
+        "SANDHI-NETWORK:R4",
+        "SANDHI-NETWORK:R5"
+      ]
+    },
+    {
+      "id": "n02-peer-reference",
+      "ref": "N02-75",
+      "source": {
+        "identity": "n02 native",
+        "pin": "4103d35ca5ca91cb8e30c2448f3bd3f47ae20781"
+      },
+      "evidence_state": "REAL_LOCAL",
+      "deployment_state": "NOT_EXECUTED",
+      "canonical_promotion": false,
+      "evidence_group": "peer",
+      "evidence_artifact": {
+        "title": "N02 N03 reciprocal peer references",
+        "sha256": "08168c147f8c96cb7e27250453e09d52610f540c5f0bdc00b5a8017dcedd8391"
+      },
+      "evidence": "Joint N02/N03 proof: two stored references, two repeated no-effect, eight HMAC checks",
+      "limitation": "Process-local reference cache, no new fruit/causal edge or receiver CCRO revalidation",
+      "reversal": "SOUL_PEER_FRUIT_EXCHANGE_ENABLED=false",
+      "fplr": {
+        "F": {
+          "id": "CAPABILITY-GENEALOGY:n02-peer-reference:F",
+          "definition": "Distinct owner references"
+        },
+        "P": {
+          "id": "CAPABILITY-GENEALOGY:n02-peer-reference:P",
+          "definition": "Reciprocal send and receive"
+        },
+        "L": {
+          "id": "CAPABILITY-GENEALOGY:n02-peer-reference:L",
+          "definition": "Verified owner receipt identity and cap 128, duplicate no mutation"
+        },
+        "R": {
+          "id": "CAPABILITY-GENEALOGY:n02-peer-reference:R",
+          "definition": "Signed V3 reference exchange; no new canonical fruit"
+        }
+      },
+      "inherits": [
+        "SANDHI-NETWORK:R3",
+        "SANDHI-NETWORK:R4",
+        "SANDHI-NETWORK:R5"
+      ]
+    },
+    {
+      "id": "n03-peer-reference",
+      "ref": "N03-58",
+      "source": {
+        "identity": "n03 native",
+        "pin": "8ba0033343fadcb11571803744592154d5fe30f4"
+      },
+      "evidence_state": "REAL_LOCAL",
+      "deployment_state": "NOT_EXECUTED",
+      "canonical_promotion": false,
+      "evidence_group": "peer",
+      "evidence_artifact": {
+        "title": "N02 N03 reciprocal peer references",
+        "sha256": "08168c147f8c96cb7e27250453e09d52610f540c5f0bdc00b5a8017dcedd8391"
+      },
+      "evidence": "Joint N02/N03 proof: two stored references, two repeated no-effect, eight HMAC checks",
+      "limitation": "Process-local reference cache, no new fruit/causal edge or receiver CCRO revalidation",
+      "reversal": "SOUL_PEER_FRUIT_EXCHANGE_ENABLED=false",
+      "fplr": {
+        "F": {
+          "id": "CAPABILITY-GENEALOGY:n03-peer-reference:F",
+          "definition": "Distinct owner references"
+        },
+        "P": {
+          "id": "CAPABILITY-GENEALOGY:n03-peer-reference:P",
+          "definition": "Reciprocal send and receive"
+        },
+        "L": {
+          "id": "CAPABILITY-GENEALOGY:n03-peer-reference:L",
+          "definition": "Verified owner receipt identity and cap 128, duplicate no mutation"
+        },
+        "R": {
+          "id": "CAPABILITY-GENEALOGY:n03-peer-reference:R",
+          "definition": "Signed V3 reference exchange; no new canonical fruit"
+        }
+      },
+      "inherits": [
+        "SANDHI-NETWORK:R3",
+        "SANDHI-NETWORK:R4",
+        "SANDHI-NETWORK:R5"
+      ]
+    },
+    {
+      "id": "n04-native",
+      "ref": "N04-59",
+      "source": {
+        "identity": "n04 native",
+        "pin": "81bd89e560d26cca4ace22047b8d80781c881965"
+      },
+      "evidence_state": "REAL_LOCAL",
+      "deployment_state": "NOT_EXECUTED",
+      "canonical_promotion": false,
+      "evidence_group": "n456",
+      "evidence_artifact": {
+        "title": "N04 N05 N06 native proof",
+        "sha256": "891341edf098357ce1f342c2d73c82348b98247c08733d1259488dceefd24b50"
+      },
+      "evidence": "Joint N04/N05/N06 proof: signed Vagus 8→4 one per owner, three fruits reloaded, repeats no effect; nine regressions and three tests",
+      "limitation": "No UI/provider/learning/lateral scope proof",
+      "reversal": "SOUL_SANDHI_OBSERVATION_ENABLED=false",
+      "fplr": {
+        "F": {
+          "id": "CAPABILITY-GENEALOGY:n04-native:F",
+          "definition": "Existing local owner"
+        },
+        "P": {
+          "id": "CAPABILITY-GENEALOGY:n04-native:P",
+          "definition": "Authenticated bilateral effect observation"
+        },
+        "L": {
+          "id": "CAPABILITY-GENEALOGY:n04-native:L",
+          "definition": "No effect produces no new fruit"
+        },
+        "R": {
+          "id": "CAPABILITY-GENEALOGY:n04-native:R",
+          "definition": "Observe actual native Vagus/EventBus via existing N01/SARA route"
+        }
+      },
+      "inherits": [
+        "SANDHI-NETWORK:F4",
+        "SANDHI-NETWORK:R4",
+        "SANDHI-NETWORK:R5"
+      ]
+    },
+    {
+      "id": "n05-native",
+      "ref": "N05-61",
+      "source": {
+        "identity": "n05 native",
+        "pin": "a27646e4fd1b3b4606c9ff73cbe7541a46d55dec"
+      },
+      "evidence_state": "REAL_LOCAL",
+      "deployment_state": "NOT_EXECUTED",
+      "canonical_promotion": false,
+      "evidence_group": "n456",
+      "evidence_artifact": {
+        "title": "N04 N05 N06 native proof",
+        "sha256": "891341edf098357ce1f342c2d73c82348b98247c08733d1259488dceefd24b50"
+      },
+      "evidence": "Joint N04/N05/N06 proof: signed Vagus 8→4 one per owner, three fruits reloaded, repeats no effect; nine regressions and three tests",
+      "limitation": "No UI/provider/learning/lateral scope proof",
+      "reversal": "SOUL_SANDHI_OBSERVATION_ENABLED=false",
+      "fplr": {
+        "F": {
+          "id": "CAPABILITY-GENEALOGY:n05-native:F",
+          "definition": "Existing local owner"
+        },
+        "P": {
+          "id": "CAPABILITY-GENEALOGY:n05-native:P",
+          "definition": "Authenticated bilateral effect observation"
+        },
+        "L": {
+          "id": "CAPABILITY-GENEALOGY:n05-native:L",
+          "definition": "No effect produces no new fruit"
+        },
+        "R": {
+          "id": "CAPABILITY-GENEALOGY:n05-native:R",
+          "definition": "Observe actual native Vagus/EventBus via existing N01/SARA route"
+        }
+      },
+      "inherits": [
+        "SANDHI-NETWORK:F4",
+        "SANDHI-NETWORK:R4",
+        "SANDHI-NETWORK:R5"
+      ]
+    },
+    {
+      "id": "n06-native",
+      "ref": "N06-55",
+      "source": {
+        "identity": "n06 native",
+        "pin": "227e5acdb5fbf240813fe0c61eb15943d9a7329d"
+      },
+      "evidence_state": "REAL_LOCAL",
+      "deployment_state": "NOT_EXECUTED",
+      "canonical_promotion": false,
+      "evidence_group": "n456",
+      "evidence_artifact": {
+        "title": "N04 N05 N06 native proof",
+        "sha256": "891341edf098357ce1f342c2d73c82348b98247c08733d1259488dceefd24b50"
+      },
+      "evidence": "Joint N04/N05/N06 proof: signed Vagus 8→4 one per owner, three fruits reloaded, repeats no effect; nine regressions and three tests",
+      "limitation": "No UI/provider/learning/lateral scope proof",
+      "reversal": "SOUL_SANDHI_OBSERVATION_ENABLED=false",
+      "fplr": {
+        "F": {
+          "id": "CAPABILITY-GENEALOGY:n06-native:F",
+          "definition": "Existing local owner"
+        },
+        "P": {
+          "id": "CAPABILITY-GENEALOGY:n06-native:P",
+          "definition": "Authenticated bilateral effect observation"
+        },
+        "L": {
+          "id": "CAPABILITY-GENEALOGY:n06-native:L",
+          "definition": "No effect produces no new fruit"
+        },
+        "R": {
+          "id": "CAPABILITY-GENEALOGY:n06-native:R",
+          "definition": "Observe actual native Vagus/EventBus via existing N01/SARA route"
+        }
+      },
+      "inherits": [
+        "SANDHI-NETWORK:F4",
+        "SANDHI-NETWORK:R4",
+        "SANDHI-NETWORK:R5"
+      ]
+    },
+    {
+      "id": "jev-native",
+      "ref": "JEV-11",
+      "source": {
+        "identity": "JEV native",
+        "pin": "c9dfa7efc1b8470c1bd8e278c59cc0c8fb515801"
+      },
+      "evidence_state": "REAL_LOCAL",
+      "deployment_state": "NOT_EXECUTED",
+      "canonical_promotion": false,
+      "evidence_group": "n01jev",
+      "evidence_artifact": {
+        "title": "N01 JEV signed native proof",
+        "sha256": "8f001af5892547b0e82cc8f4eb403e447afed6caf6e4872639de79e2f6c41cf8"
+      },
+      "evidence": "Joint N01/JEV proof: six receipts, four fruits, 17 facts; two JEV owner fruits",
+      "limitation": "No external JEV provider",
+      "reversal": "JEV_SANDHI_OBSERVATION_ENABLED=false",
+      "fplr": {
+        "F": {
+          "id": "CAPABILITY-GENEALOGY:jev-native:F",
+          "definition": "Gateway distinct from model"
+        },
+        "P": {
+          "id": "CAPABILITY-GENEALOGY:jev-native:P",
+          "definition": "Authenticated native route"
+        },
+        "L": {
+          "id": "CAPABILITY-GENEALOGY:jev-native:L",
+          "definition": "Same origin scope and idempotence"
+        },
+        "R": {
+          "id": "CAPABILITY-GENEALOGY:jev-native:R",
+          "definition": "Observe approved local admission only"
+        }
+      },
+      "inherits": [
+        "SANDHI-NETWORK:F4",
+        "SANDHI-NETWORK:R4",
+        "SANDHI-NETWORK:R5"
+      ]
+    },
+    {
+      "id": "nats-receipt",
+      "ref": "N07-208",
+      "source": {
+        "identity": "nats-io/nats.go",
+        "pin": "f90b0a9f9df8f42a634a4f5351df1594dada4184",
+        "historical_candidate": "a8d01d2e0aa4ea670b205f0a1adcaee1aadc75bb"
+      },
+      "evidence_state": "HISTORICAL_LOCAL_TREE_CARRY",
+      "deployment_state": "NOT_EXECUTED",
+      "canonical_promotion": false,
+      "evidence_group": "mem",
+      "evidence_artifact": {
+        "title": "NATS/Mem0 proof and recovery",
+        "sha256": "8a747a13ae801cdd638673eb945063da3f1f9ffd5de990cc6cad5c906bc096c7"
+      },
+      "evidence": "Historical exported JetStream ACK/restart and recent exact #204/#67 native revalidation observed; recent raw log lost; #208 mechanism carry only",
+      "limitation": "Transport witness not effect, no payload, #208 not specifically rerun; do not infer concurrent delivery",
+      "reversal": "Omit N07_VAGUS_NATS_URL, default build; preserve receipts",
+      "fplr": {
+        "F": {
+          "id": "CAPABILITY-GENEALOGY:nats-receipt:F",
+          "definition": "SARA sole acceptance authority"
+        },
+        "P": {
+          "id": "CAPABILITY-GENEALOGY:nats-receipt:P",
+          "definition": "Transport witness distinct from effect"
+        },
+        "L": {
+          "id": "CAPABILITY-GENEALOGY:nats-receipt:L",
+          "definition": "Signed bounded stream acknowledgement metadata"
+        },
+        "R": {
+          "id": "CAPABILITY-GENEALOGY:nats-receipt:R",
+          "definition": "Optional loopback broker, dedupe, no retry"
+        }
+      },
+      "inherits": [
+        "SANDHI-NETWORK:F4",
+        "SANDHI-NETWORK:R4",
+        "SANDHI-NETWORK:R5"
+      ]
+    }
+  ],
+  "historical_sources": [
+    {
+      "id": "ECC",
+      "pin": "ef648e01899ba3e8dc6371642deaaf64b4477775",
+      "current_state": "CURRENT_LACUNA",
+      "historical_scope": "LOCAL_MECHANISM_ONLY"
+    },
+    {
+      "id": "Bijux",
+      "pin": "f0f5f56b49f380196918c4c6910b725b2b30ab7d",
+      "current_state": "RESTORED_BOUNDED_LOCAL",
+      "historical_scope": "LOCAL_MECHANISM_ONLY"
+    },
+    {
+      "id": "Autogenesis",
+      "pin": "5b070d5cd497e951a188a01409138e8b530eaf4a",
+      "current_state": "RESTORED_BOUNDED_LOCAL",
+      "historical_scope": "LOCAL_MECHANISM_ONLY"
+    },
+    {
+      "id": "FedML",
+      "pin": "03e11dfee69a458a9820ec4e05b531a5f935eb2b",
+      "current_state": "RESTORED_BOUNDED_LOCAL",
+      "historical_scope": "LOCAL_MECHANISM_ONLY"
+    },
+    {
+      "id": "Recuris",
+      "pin": "7d3745ab787b1206ccd981cb1511100476097266",
+      "current_state": "CURRENT_LACUNA",
+      "historical_scope": "LOCAL_MECHANISM_ONLY"
+    },
+    {
+      "id": "Langfuse",
+      "pin": "f75c661dbe8c6b85523c81486b39e8403ac2c141",
+      "current_state": "RESTORED_BOUNDED_LOCAL",
+      "historical_scope": "LOCAL_MECHANISM_ONLY"
+    },
+    {
+      "id": "Octos",
+      "pin": "26a916be14dee49bcc48fbc048947d018c7de6ba",
+      "current_state": "CURRENT_LACUNA",
+      "historical_scope": "LOCAL_MECHANISM_ONLY"
+    },
+    {
+      "id": "Mem0",
+      "pin": "abb81c88e1f738a8117d8293530fbc31a5ef8fd9",
+      "current_state": "RESTORED_BOUNDED_LOCAL",
+      "historical_scope": "LOCAL_MECHANISM_ONLY"
+    },
+    {
+      "id": "Mycelium",
+      "pin": "26156b5e9f169e74c73848908ad5e3bad76cd6fa",
+      "current_state": "CURRENT_LACUNA",
+      "historical_scope": "LOCAL_MECHANISM_ONLY"
+    },
+    {
+      "id": "nats.go",
+      "pin": "f90b0a9f9df8f42a634a4f5351df1594dada4184",
+      "current_state": "HISTORICAL_LOCAL_TREE_CARRY",
+      "historical_scope": "LOCAL_MECHANISM_ONLY"
+    },
+    {
+      "id": "Ravana",
+      "pin": "c5d5095b2f918657b9261a6b958e2f4f013305cb",
+      "current_state": "CURRENT_LACUNA",
+      "historical_scope": "LOCAL_MECHANISM_ONLY"
+    },
+    {
+      "id": "OpenMind-Conductor",
+      "pin": null,
+      "current_state": "LACUNA",
+      "historical_scope": "LACUNA"
+    },
+    {
+      "id": "Cognitive-Workspace",
+      "pin": "6740fc3b69a842ccc49663ac6c371600d0d9fc2e",
+      "current_state": "CURRENT_LACUNA",
+      "historical_scope": "LOCAL_MECHANISM_ONLY"
+    },
+    {
+      "id": "Ouro-Loop",
+      "pin": "52f97e22dc2a72a45ffa025d452ea02c58cb6b94",
+      "current_state": "RESTORED_BOUNDED_LOCAL",
+      "historical_scope": "LOCAL_MECHANISM_ONLY"
+    }
+  ],
+  "unresolved_concurrent": {
+    "four_owner_case": {
+      "requested": 4,
+      "confirmed": 4,
+      "reopened": 4
+    },
+    "ten_owner_case": {
+      "requested": 10,
+      "file_records_observed": 10,
+      "origin_ack_observed": 1,
+      "native_receipts_observed": 8,
+      "independent_reopen": "NOT_EXECUTED",
+      "raw_evidence": "UNAVAILABLE_AFTER_RESET",
+      "state": "UNCONFIRMED"
+    },
+    "same_session_serial": {
+      "requested": 10,
+      "confirmed": 10,
+      "reopened": 10
+    }
+  },
+  "all_27_positions_executed": false,
+  "all_964_branches_executed": false,
+  "all_30_physical_sends_executed": false
+}

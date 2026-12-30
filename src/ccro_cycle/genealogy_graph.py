@@ -983,3 +983,173 @@ def validate_fplr_binding(genealogy: Any, *, mechanism_id: str,
             verified += 1
     return {"valid": not findings, "verified_chain_count": verified, "findings": findings,
             "mechanism_id": mechanism_id, "canonical_promotion": False}
+
+
+# The relation policy describes a review, not a transfer of execution rights.
+# A recorded candidate can require investigation without being canonized.
+IMPACT_PREDECESSOR = "MECHANISM-GAP-INVESTIGATION-CASCADE-20261228"
+IMPACT_BINDING = "PERSPECTIVE-GENEALOGICAL-IMPACT-REVIEW-20261229"
+IMPACT_CHAINS = (
+    ("R_ro-3", "L_ro-5", "P_ro-4", "F_ro-4"),
+    ("CCRO-UE-R6", "CCRO-UE-L1", "CCRO-UE-P1", "CCRO-UE-F1"),
+)
+_IMPACT_DESCENT = {"DERIVES_FROM", "DEPENDS_ON", "AUDITS_BACK_TO", "EXTENDS"}
+_IMPACT_ASCENT_REVERSE = {"DERIVES_FROM", "DEPENDS_ON", "EXTENDS", "USES_MODULE"}
+_IMPACT_FORWARD = {"MANIFESTS_AS", "FEEDS_NEXT_CYCLE", "RETROACTIVELY_UPDATES",
+                   "PRODUCES", "CONSTRAINS", "FEEDS", "ROUTES", "REPAIR_FEEDBACK"}
+_IMPACT_REVIEW_ONLY = {"POTENTIAL_CROSSWALK_TO", "CONFLICTS_WITH", "RELATES_TO",
+                       "PAIRED_WITH", "COMPLEMENTS", "SUPPORTS"}
+
+
+def _impact_digest(value: Any) -> str:
+    import hashlib
+    return hashlib.sha256(json.dumps(value, sort_keys=True, ensure_ascii=False,
+                                     separators=(",", ":"), allow_nan=False).encode()).hexdigest()
+
+
+def trace_genealogical_impact(graph: Mapping[str, Any], changed_node_ids: list[str],
+                             *, max_nodes: int = 1024) -> dict[str, Any]:
+    """Discover review candidates via typed directional edges, with a bounded frontier.
+
+    One deterministic witness per node and every inspected relationship are
+    retained. Proposed edges can open a review but never prove a dependency in
+    the deployed system. Crosswalk/conflict edges never merge identities.
+    """
+    from collections import deque
+    checked = validate_genealogy_graph(graph)
+    if not checked["valid"]:
+        raise ValueError("Invalid genealogy: " + ", ".join(
+            x["code"] for x in checked["findings"] if x["severity"] == "ERROR"))
+    binding = validate_fplr_binding(graph, mechanism_id=IMPACT_BINDING,
+                      chains=IMPACT_CHAINS, code_prefix="IMPACT_FPLR",
+                      expected_kind="PERSPECTIVE", predecessor_id=IMPACT_PREDECESSOR)
+    if not binding["valid"]:
+        raise ValueError("Impact genealogy invalid: " + ", ".join(x["code"] for x in binding["findings"]))
+    if (not isinstance(changed_node_ids, list) or not changed_node_ids
+            or any(not _text(x) for x in changed_node_ids)
+            or len(set(changed_node_ids)) != len(changed_node_ids)):
+        raise ValueError("Change requires unique explicit genealogy node IDs")
+    if not isinstance(max_nodes, int) or isinstance(max_nodes, bool) or max_nodes <= 0:
+        raise ValueError("max_nodes must be a positive integer")
+    nodes = {n["id"]: n for n in graph["nodes"]}
+    if set(changed_node_ids) - nodes.keys():
+        raise ValueError("Unknown change node: " + ", ".join(sorted(set(changed_node_ids)-nodes.keys())))
+    adjacency = {ident: [] for ident in nodes}
+    for edge in sorted(graph["edges"], key=lambda e:e["id"]):
+        a,b,relation=edge["source_id"],edge["target_id"],edge["relation"]
+        adjacency[a].append((b,edge,"DESCENT" if relation in _IMPACT_DESCENT else
+                              "FEEDBACK" if relation in _IMPACT_FORWARD else "REVIEW_ONLY"))
+        adjacency[b].append((a,edge,"ASCENT" if relation in _IMPACT_ASCENT_REVERSE else "REVIEW_ONLY"))
+    agenda=deque((ident,[]) for ident in changed_node_ids)
+    scheduled=set(changed_node_ids)
+    visits=[]
+    reviewed=[]
+    frontier=[]
+    inspected=set()
+    while agenda and len(visits)<max_nodes:
+        current,witness=agenda.popleft()
+        node=nodes[current]
+        blocked=node["kind"]=="GAP" or node["status"] in GAP_STATUSES
+        visits.append({"node_id":current,"kind":node["kind"],"node_status":node["status"],
+                       "witness":witness,"review_state":"SOURCE_OR_EVIDENCE_BLOCKED" if blocked else "PENDING_REVIEW"})
+        for target,edge,direction in adjacency[current]:
+            key=(current,edge["id"])
+            if key in inspected:
+                continue
+            inspected.add(key)
+            step={"edge_id":edge["id"],"from":current,"to":target,
+                  "relation":edge["relation"],"relation_status":edge["status"],
+                  "direction":direction,"provenance_refs":deepcopy(edge["provenance_refs"]),
+                  "evidence_refs":deepcopy(edge.get("evidence_refs",[])),
+                  "declared_edge_reason":edge.get("reason")}
+            if blocked or edge["status"]=="BLOCKED_SOURCE":
+                frontier.append({**step,"reason":"SOURCE_OR_EVIDENCE_BLOCKED"})
+                continue
+            if edge["status"]=="NOT_APPLICABLE_WITH_REASON":
+                frontier.append({**step,"reason":"NOT_APPLICABLE_WITH_REASON"})
+                continue
+            if direction=="REVIEW_ONLY" or edge["relation"] in _IMPACT_REVIEW_ONLY:
+                frontier.append({**step,"reason":"RELATION_REQUIRES_REVIEW_NOT_PROPAGATION"})
+                continue
+            reviewed.append(step)
+            if target not in scheduled:
+                scheduled.add(target)
+                agenda.append((target,witness+[step]))
+    pending=[{"node_id":ident,"witness":witness} for ident,witness in agenda]
+    return {"mechanism_id":IMPACT_BINDING,"predecessor_id":IMPACT_PREDECESSOR,
+            "genealogy_sha256":_impact_digest(graph),"seed_node_ids":list(changed_node_ids),
+            "status":"BLOCKED_PROPAGATION_SATURATION" if pending else "REVIEW_FRONTIER_DISCOVERED",
+            "traversal_complete":not pending,"max_nodes":max_nodes,"visits":visits,
+            "traversed_relations":reviewed,"review_frontier":frontier,"pending_frontier":pending,
+            "semantic_execution":False,"canonical_promotion":False,
+            "reopen_trigger":"New evidence, node, relation, source or scope; saturation, conflict or dependency change."}
+
+
+def route_genealogical_review(queue: Mapping[str, Any], graph: Mapping[str, Any], *,
+                              change_id: str, changed_node_ids: list[str], evidence_refs: list[dict[str, str]],
+                              evidence_dir: Any, repository_root: Any,
+                              max_nodes: int = 1024) -> dict[str, Any]:
+    """Reorder only the existing pending review queue, retaining its full inventory.
+
+    Exact IDs or the already verified PR02 historical receipt crosswalk may
+    prioritize review. The latter is documentary provenance, not equivalence.
+    No completed target or semantic status is changed by this scheduling step.
+    """
+    from pathlib import Path
+    from .engine_v2 import verify_evidence_refs
+    from .horizon import build_category_manifest
+    from .reapplication_reconciliation import reconcile_pr02
+    ok, reason=verify_evidence_refs(evidence_refs,Path(evidence_dir))
+    if not ok:
+        raise ValueError("Evidence is invalid: "+reason)
+    if not _text(change_id):
+        raise ValueError("change_id is required")
+    if (not isinstance(queue,Mapping) or queue.get("cycle_executed") is not False
+            or not isinstance(queue.get("items"),list) or not queue["items"]
+            or any(not isinstance(x,dict) or x.get("cycle_executed") is not False for x in queue["items"])):
+        raise ValueError("Only a pending existing horizon can be reordered")
+    if build_category_manifest(queue["items"])!=queue.get("manifest"):
+        raise ValueError("Existing horizon manifest does not match its items")
+    history=queue.get("genealogical_review_history",[])
+    if not isinstance(history,list) or any(not isinstance(x,dict) for x in history):
+        raise ValueError("Existing review history is invalid")
+    if any(x.get("change_id")==change_id for x in history):
+        raise ValueError("Genealogical change already exists")
+    plan=trace_genealogical_impact(graph,changed_node_ids,max_nodes=max_nodes)
+    root=Path(repository_root)
+    record_path=root/"records/PR02-FORENSIC-REAPPLICATION-RECONCILIATION-20261229.json"
+    record=json.loads(record_path.read_text(encoding="utf-8"))
+    check=reconcile_pr02(root,record,graph)
+    if not check["valid"]:
+        raise ValueError("Historical receipt crosswalk is invalid; review before routing: "+str(check["findings"]))
+    receipt_map={row["graph_receipt_id"]:row["target_id"] for row in record["rows"]}
+    prior_order=[x["target_id"] for x in queue["items"]]
+    target_set=set(prior_order)
+    mapped=[]
+    unmapped=[]
+    scheduled=[]
+    for visit in plan["visits"]:
+        ident=visit["node_id"]
+        if visit["review_state"]!="PENDING_REVIEW":
+            unmapped.append(ident)
+            continue
+        target=ident if ident in target_set else receipt_map.get(ident)
+        if target not in target_set:
+            unmapped.append(ident)
+            continue
+        mapped.append({"node_id":ident,"target_id":target,
+                       "basis":"EXACT_ID" if ident==target else "VERIFIED_PR02_DOCUMENTARY_RECEIPT_REVIEW_ONLY"})
+        if target not in scheduled:
+            scheduled.append(target)
+    if not plan["traversal_complete"]:
+        scheduled=[]  # preserve the pending frontier and do not prioritize partial scope
+    new_order=scheduled+[x for x in prior_order if x not in scheduled]
+    record={**plan,"change_id":change_id,"evidence_refs":deepcopy(evidence_refs),
+            "prioritized_target_ids":scheduled,"mapped_reviews":mapped,
+            "unmapped_review_node_ids":unmapped,"prior_order":prior_order,"review_order":new_order,
+            "queue_status":"PENDING_REVIEW_ONLY; NO_OPERATIONAL_EXECUTION"}
+    result=deepcopy(dict(queue))
+    by_id={x["target_id"]:x for x in result["items"]}
+    result["items"]=[by_id[x] for x in new_order]
+    result["genealogical_review_history"]=[*deepcopy(history),record]
+    return result

@@ -412,6 +412,8 @@ def retroactively_apply_rule(
     rule_id: str,
     cycle_id: str,
     applications_by_rung: dict[str, dict[str, Any]],
+    changed_genealogy_ids: list[str] | None = None,
+    max_impact_nodes: int = 1024,
 ) -> dict[str, Any]:
     """Apply a newly registered mandatory rule to every existing rung, append-only.
 
@@ -474,6 +476,17 @@ def retroactively_apply_rule(
         raise ValueError("Descent genealogy invalid: " + ", ".join(
             item["code"] for item in binding["findings"]))
 
+    # A known rule identity can seed review automatically. Other identities
+    # require a caller-supplied, explicit graph node; never match by label.
+    graph_ids = {node["id"] for node in genealogy["nodes"]}
+    seeds = changed_genealogy_ids if changed_genealogy_ids is not None else (
+        [rule_id] if rule_id in graph_ids else None)
+    impact = None
+    if seeds is not None:
+        from .genealogy_graph import trace_genealogical_impact
+        impact = trace_genealogical_impact(genealogy, seeds, max_nodes=max_impact_nodes)
+        if not impact["traversal_complete"]:
+            raise ValueError("Descent impact propagation incomplete; preserve frontier before descent")
     applied_rung_ids: list[str] = []
     not_applicable_rung_ids: list[str] = []
     traversal = []
@@ -560,6 +573,23 @@ def retroactively_apply_rule(
         "not_applicable_count": len(not_applicable_rung_ids),
         "recorded_at": _stamp(),
     })
+    # Capture the bounded impact computation, not a claim that it has been
+    # semantically assimilated. Existing descendants still require assessments.
+    if impact is not None:
+        known_visits = {visit["node_id"] for visit in impact["visits"]}
+        mapped = []
+        for rung in rungs:
+            origin = rung.get("origin_record", {})
+            refs = {ref for ref in (rung.get("rung_id"), origin.get("source_id")) if isinstance(ref, str)}
+            refs.update(rel["target"] for rel in rung.get("relations", [])
+                        if isinstance(rel, dict) and isinstance(rel.get("target"), str))
+            mapped.append({"rung_id": rung["rung_id"],
+                           "matched_graph_ids": sorted(refs & known_visits),
+                           "mapping_state": "EXPLICIT_ID_MATCH" if refs & known_visits else "NO_EXPLICIT_MATCH_REVIEW_STILL_REQUIRED"})
+        cycles[-1]["impact_review"] = impact
+        cycles[-1]["impact_review_sha256"] = _lineage_digest(impact)
+        cycles[-1]["rung_impact_matches"] = mapped
+        cycles[-1]["rung_impact_matches_sha256"] = _lineage_digest(mapped)
     return result
 
 def _lineage_digest(value: Any) -> str:
@@ -613,6 +643,18 @@ def _validate_retroactive_lineage(ladder: dict[str, Any], known_rule_ids: set[st
                 or not isinstance(graph_digest, str) or len(graph_digest) != 64
                 or any(char not in "0123456789abcdef" for char in graph_digest)):
             findings.append(f"RETROACTIVE_GENEALOGY_INVALID:{cid}")
+        if "impact_review" in cycle or "impact_review_sha256" in cycle or "rung_impact_matches" in cycle:
+            impact = cycle.get("impact_review")
+            matches = cycle.get("rung_impact_matches")
+            if (not isinstance(impact, dict) or impact.get("traversal_complete") is not True
+                    or impact.get("semantic_execution") is not False
+                    or impact.get("genealogy_sha256") != graph_digest
+                    or _lineage_digest(impact) != cycle.get("impact_review_sha256")
+                    or not isinstance(matches, list)
+                    or any(not isinstance(match, dict) for match in matches)
+                    or [match.get("rung_id") for match in matches] != targets
+                    or _lineage_digest(matches) != cycle.get("rung_impact_matches_sha256")):
+                findings.append(f"RETROACTIVE_IMPACT_INVALID:{cid}")
         if not isinstance(cycle.get("reopen_trigger"), str) or not cycle["reopen_trigger"].strip():
             findings.append(f"RETROACTIVE_REOPEN_TRIGGER_REQUIRED:{cid}")
         if (cycle.get("frontier_before") != targets[-1] or cycle.get("frontier_after") != targets[-1]

@@ -30,7 +30,8 @@
     "USER_MANDATE_2026-12-29_INTEGRAL_RO_SOUL_AND_LOCAL_ENGINEERING_PROPOSAL",
     "LOCAL_SOURCE_REVIEW_2026-12-29",
     "USER_MANDATE_2026-12-29_FPLR_OPERATIONAL_NO_PLACEHOLDERS",
-    "USER_SUPPLIED_JACO_RETRO_01_AND_JACO_01_10_FORMULATION_20261229"
+    "USER_SUPPLIED_JACO_RETRO_01_AND_JACO_01_10_FORMULATION_20261229",
+    "USER_MANDATE_2026-12-29_CONTINUE_RIGOR_CCRO_PROPAGATION"
   ],
   "nodes": [
     {
@@ -11625,6 +11626,43 @@
         "history": [
           "Expansão vinculada ao mecanismo existente da PR49; dado histórico original imutável."
         ]
+      }
+    },
+    {
+      "id": "PERSPECTIVE-GENEALOGICAL-IMPACT-REVIEW-20261229",
+      "kind": "PERSPECTIVE",
+      "label": "Expansão da cascata existente: descoberta direcional de impacto e priorização documental do horizonte de revisão",
+      "status": "IMPLEMENTED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_CONTINUE_RIGOR_CCRO_PROPAGATION",
+        "docs/CCRO-GENEALOGICAL-IMPACT-REVIEW-2026-12-29.md",
+        "docs/CCRO-JACOB-LADDER-PROMPT-MESTRE-V4-RECONCILIATION-PLAN-2026-12-28.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/genealogy_graph.py#trace_genealogical_impact",
+        "src/ccro_cycle/genealogy_graph.py#route_genealogical_review"
+      ],
+      "source_record": {
+        "original_record_id": "MECHANISM-GAP-INVESTIGATION-CASCADE-20261228",
+        "purpose": "Encontrar efeitos potenciais de mudança por relações tipadas e encaminhar revisões pertinentes sem destruir o horizonte existente.",
+        "mechanism": "Percorrer grafo por identidade e direção, limitar saturação, conservar fronteiras de lacuna/conflito; conferir fontes reais e recibos PR02 e reordenar a fila pendente existente.",
+        "chains": [
+          [
+            "R_ro-3",
+            "L_ro-5",
+            "P_ro-4",
+            "F_ro-4"
+          ],
+          [
+            "CCRO-UE-R6",
+            "CCRO-UE-L1",
+            "CCRO-UE-P1",
+            "CCRO-UE-F1"
+          ]
+        ],
+        "reopen_trigger": "Mudança de nó, aresta, fonte, estado, evidência, saturação ou resultado de revisão.",
+        "limitations": "Descoberta e roteamento de revisão; não prova dependência operacional, não executa, não funde identidades, não altera a cobertura global; mapeamentos não resolvidos permanecem abertos.",
+        "observed_fruit": "LOCAL_TESTED_DIRECTIONAL_TRAVERSAL_AND_EXISTING_QUEUE_PRIORITIZATION; SEMANTIC_EXECUTION_NOT_DEMONSTRATED"
       }
     }
   ],
@@ -25713,6 +25751,48 @@
       "evidence_refs": [
         "src/ccro_cycle/rung_ladder.py"
       ]
+    },
+    {
+      "id": "E-IMPACT-EXPANSION-EXTENDS",
+      "source_id": "PERSPECTIVE-GENEALOGICAL-IMPACT-REVIEW-20261229",
+      "target_id": "MECHANISM-GAP-INVESTIGATION-CASCADE-20261228",
+      "relation": "EXTENDS",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_CONTINUE_RIGOR_CCRO_PROPAGATION",
+        "docs/CCRO-GENEALOGICAL-IMPACT-REVIEW-2026-12-29.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/genealogy_graph.py"
+      ]
+    },
+    {
+      "id": "E-IMPACT-EXPANSION-DEPENDS-1",
+      "source_id": "PERSPECTIVE-GENEALOGICAL-IMPACT-REVIEW-20261229",
+      "target_id": "R_ro-3",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_CONTINUE_RIGOR_CCRO_PROPAGATION",
+        "docs/CCRO-GENEALOGICAL-IMPACT-REVIEW-2026-12-29.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/genealogy_graph.py"
+      ]
+    },
+    {
+      "id": "E-IMPACT-EXPANSION-DEPENDS-2",
+      "source_id": "PERSPECTIVE-GENEALOGICAL-IMPACT-REVIEW-20261229",
+      "target_id": "CCRO-UE-R6",
+      "relation": "DEPENDS_ON",
+      "status": "PROPOSED",
+      "provenance_refs": [
+        "USER_MANDATE_2026-12-29_CONTINUE_RIGOR_CCRO_PROPAGATION",
+        "docs/CCRO-GENEALOGICAL-IMPACT-REVIEW-2026-12-29.md"
+      ],
+      "evidence_refs": [
+        "src/ccro_cycle/genealogy_graph.py"
+      ]
     }
   ],
   "layers": [
@@ -27333,6 +27413,19 @@
         "E-RETRO-LINEAGE-DEPENDS-2"
       ],
       "recorded_at": "2026-12-30T02:32:49.411025+00:00"
+    },
+    {
+      "layer_id": "GENEALOGICAL-IMPACT-REVIEW-20261229",
+      "source_ref": "USER_MANDATE_2026-12-29_CONTINUE_RIGOR_CCRO_PROPAGATION",
+      "added_node_ids": [
+        "PERSPECTIVE-GENEALOGICAL-IMPACT-REVIEW-20261229"
+      ],
+      "added_edge_ids": [
+        "E-IMPACT-EXPANSION-EXTENDS",
+        "E-IMPACT-EXPANSION-DEPENDS-1",
+        "E-IMPACT-EXPANSION-DEPENDS-2"
+      ],
+      "recorded_at": "2026-12-30T02:49:58.717538+00:00"
     }
   ],
   "operation_topology": {

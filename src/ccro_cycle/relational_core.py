@@ -368,9 +368,31 @@ def _validate_generation_contract(contract: Any, registry: dict[str, Any], recor
         if not isinstance(interactions, list) or not interactions:
             findings.append(_finding("FRUIT_INTERACTIONS_REQUIRED", "generation_contract.fruit_relations.interactions", "Fruit-to-element and fruit-to-fruit interactions must be represented, even when unobserved."))
         else:
+            interaction_targets: set[str] = set()
+            expected_fruit_ref = feedback_record.get("fruit_ref") if isinstance(feedback_record, dict) else None
             for index, interaction in enumerate(interactions):
-                if not isinstance(interaction, dict) or interaction.get("status") not in {"NOT_OBSERVED", "HYPOTHESIS", "OBSERVED", "VALIDATED"}:
-                    findings.append(_finding("FRUIT_INTERACTION_STATE_INVALID", f"generation_contract.fruit_relations.interactions[{index}]", "Each fruit interaction requires an explicit epistemic state."))
+                interaction_path = f"generation_contract.fruit_relations.interactions[{index}]"
+                if not isinstance(interaction, dict):
+                    findings.append(_finding("FRUIT_INTERACTION_STATE_INVALID", interaction_path, "Each fruit interaction requires an object and explicit epistemic state."))
+                    continue
+                if interaction.get("status") not in {"NOT_OBSERVED", "HYPOTHESIS", "OBSERVED", "VALIDATED"}:
+                    findings.append(_finding("FRUIT_INTERACTION_STATE_INVALID", interaction_path, "Each fruit interaction requires an explicit epistemic state."))
+                if interaction.get("fruit_ref") != expected_fruit_ref:
+                    findings.append(_finding("FRUIT_INTERACTION_SOURCE_MISMATCH", interaction_path + ".fruit_ref", "Every interaction must preserve the registered fruit identity."))
+                target_ref = interaction.get("target_ref")
+                if isinstance(target_ref, str) and target_ref.strip():
+                    interaction_targets.add(target_ref)
+            expected_target_set = {
+                value for value in expected_feedback_targets
+                if isinstance(value, str) and value.strip()
+            } if isinstance(expected_feedback_targets, list) else set()
+            missing_targets = expected_target_set - interaction_targets
+            if missing_targets:
+                findings.append(_finding(
+                    "FRUIT_FEEDBACK_INTERACTION_COVERAGE_INCOMPLETE",
+                    "generation_contract.fruit_relations.interactions",
+                    "Every explicit feedback target requires a corresponding fruit interaction: " + ", ".join(sorted(missing_targets)) + ".",
+                ))
 
     ladder = contract.get("jacob_ladder")
     if not isinstance(ladder, dict) or ladder.get("first_rung_id") != "JACOB-0001" or ladder.get("first_rung_label") != "Óvulo fecundado" or ladder.get("append_only") is not True or ladder.get("future_rungs_prefilled") is not False or ladder.get("revisit_without_reversal") is not True:

@@ -3,6 +3,8 @@ from __future__ import annotations
 
 from copy import deepcopy
 from datetime import datetime, timezone
+import hashlib
+import json
 from typing import Any
 
 SCHEMA_VERSION = "1.1.0"
@@ -10,6 +12,12 @@ AXES = ("height", "length", "depth")
 ORIENTATION = "INVERTED_PYRAMID_NARROW_ORIGIN_WIDENS_UPWARD"
 REVISIT_DIRECTIONS = {"ASCENDING", "DESCENDING", "REVISIT_WITHOUT_REVERSING_PROGRESSION"}
 TRIAD_RULE_ID = "CCRO-TRIAD-APPLICATION-01"
+DESCENT_PREDECESSOR_ID = "MECHANISM-RETROACTIVE-DESCENT-20261228"
+DESCENT_BINDING_ID = "PERSPECTIVE-RETROACTIVE-DESCENT-LINEAGE-20261229"
+DESCENT_FPLR_CHAINS = (
+    ("R_ro-3", "L_ro-5", "P_ro-4", "F_ro-4"),
+    ("CCRO-UE-R6", "CCRO-UE-L1", "CCRO-UE-P1", "CCRO-UE-F1"),
+)
 NOU_RGO_CORE_RULE_ID = "NOU-RGO-CORE"
 RG77_RULE_ID = "RG-77"
 RG109_RULE_ID = "RG-109"
@@ -404,6 +412,8 @@ def retroactively_apply_rule(
     rule_id: str,
     cycle_id: str,
     applications_by_rung: dict[str, dict[str, Any]],
+    changed_genealogy_ids: list[str] | None = None,
+    max_impact_nodes: int = 1024,
 ) -> dict[str, Any]:
     """Apply a newly registered mandatory rule to every existing rung, append-only.
 
@@ -454,9 +464,35 @@ def retroactively_apply_rule(
     if any(isinstance(item, dict) and item.get("cycle_id") == cycle_id for item in cycles):
         raise ValueError(f"retroactive cycle already exists: {cycle_id}")
 
+    # Reuse the typed operational dependency validator shared with the
+    # matrix. A missing relationship blocks the operation before appending.
+    from .genealogy_graph import load_genealogy_graph, validate_fplr_binding
+    genealogy = load_genealogy_graph()
+    binding = validate_fplr_binding(
+        genealogy, mechanism_id=DESCENT_BINDING_ID, chains=DESCENT_FPLR_CHAINS,
+        code_prefix="DESCENT_FPLR", expected_kind="PERSPECTIVE",
+        predecessor_id=DESCENT_PREDECESSOR_ID)
+    if not binding["valid"]:
+        raise ValueError("Descent genealogy invalid: " + ", ".join(
+            item["code"] for item in binding["findings"]))
+
+    # A known rule identity can seed review automatically. Other identities
+    # require a caller-supplied, explicit graph node; never match by label.
+    graph_ids = {node["id"] for node in genealogy["nodes"]}
+    seeds = changed_genealogy_ids if changed_genealogy_ids is not None else (
+        [rule_id] if rule_id in graph_ids else None)
+    impact = None
+    if seeds is not None:
+        from .genealogy_graph import trace_genealogical_impact
+        impact = trace_genealogical_impact(genealogy, seeds, max_nodes=max_impact_nodes)
+        if not impact["traversal_complete"]:
+            raise ValueError("Descent impact propagation incomplete; preserve frontier before descent")
     applied_rung_ids: list[str] = []
     not_applicable_rung_ids: list[str] = []
-    for rung in rungs:
+    traversal = []
+    # Preserve the base-to-frontier inventory but actually traverse from
+    # frontier to origin. The frontier itself is not moved or reduced.
+    for rung in reversed(rungs):
         rung_id = rung["rung_id"]
         application = applications_by_rung[rung_id]
         if not isinstance(application, dict):
@@ -481,9 +517,12 @@ def retroactively_apply_rule(
         if not isinstance(existing_applications, list) or not isinstance(existing_layers, list):
             raise ValueError(f"rung {rung_id} must preserve rule_applications and layers as lists")
         start_index = len(existing_applications) + 1
+        previous_layers_hash = _lineage_digest(existing_layers)
+        previous_applications_hash = _lineage_digest(existing_applications)
         normalized = _normalize_rule_applications(
             result, [item], rung_id, start_index
         )[0]
+        normalized["retroactive_cycle_id"] = cycle_id
         rung["rule_applications"].append(normalized)
         layer_no = len(rung["layers"]) + 1
         rung["layers"].append({
@@ -494,6 +533,18 @@ def retroactively_apply_rule(
             "provenance": item["source_ref"],
             "recorded_at": _stamp(),
             "rule_application_layer_id": normalized["layer_id"],
+            "retroactive_cycle_id": cycle_id,
+        })
+        traversal.append({
+            "rung_id": rung_id,
+            "layer_id": rung["layers"][-1]["layer_id"],
+            "rule_application_layer_id": normalized["layer_id"],
+            "prior_layer_count": layer_no - 1,
+            "prior_application_count": start_index - 1,
+            "prior_layers_sha256": previous_layers_hash,
+            "prior_applications_sha256": previous_applications_hash,
+            "new_layer_sha256": _lineage_digest(rung["layers"][-1]),
+            "new_application_sha256": _lineage_digest(normalized),
         })
 
     cycles.append({
@@ -501,17 +552,164 @@ def retroactively_apply_rule(
         "rule_id": rule_id,
         "direction": "DESCENDING",
         "target_rung_ids": expected_ids,
+        "traversal_version": 2,
+        "genealogy_binding_ref": DESCENT_BINDING_ID,
+        "genealogy_predecessor_ref": DESCENT_PREDECESSOR_ID,
+        "genealogy_chains": [list(c) for c in DESCENT_FPLR_CHAINS],
+        "genealogy_snapshot_sha256": _lineage_digest(genealogy),
+        "traversal_rung_ids": [visit["rung_id"] for visit in traversal],
+        "visit_records": traversal,
+        "frontier_before": expected_ids[-1],
+        "frontier_after": result.get("current_rung_id"),
+        "evidence_scope": "ASSESSMENT_RECORD_ONLY",
+        "reopen_trigger": "Nova evidência, mudança de regra ou de relação, divergência de assinatura, falha do mecanismo ou novo degrau pertinente.",
         "beginning": "A newly registered mandatory rule enters the retrospective cycle.",
         "middle": "Every existing rung receives an explicit application or reasoned non-applicability assessment.",
         "end": "The rule is appended to every existing rung without erasing prior layers or lowering the developmental frontier.",
         "status": "ASSESSED_ALL_EXISTING_RUNGS",
-        "applied_rung_ids": applied_rung_ids,
-        "not_applicable_rung_ids": not_applicable_rung_ids,
+        "applied_rung_ids": [rung_id for rung_id in expected_ids if rung_id in applied_rung_ids],
+        "not_applicable_rung_ids": [rung_id for rung_id in expected_ids if rung_id in not_applicable_rung_ids],
         "applied_count": len(applied_rung_ids),
         "not_applicable_count": len(not_applicable_rung_ids),
         "recorded_at": _stamp(),
     })
+    # Capture the bounded impact computation, not a claim that it has been
+    # semantically assimilated. Existing descendants still require assessments.
+    if impact is not None:
+        known_visits = {visit["node_id"] for visit in impact["visits"]}
+        mapped = []
+        for rung in rungs:
+            origin = rung.get("origin_record", {})
+            refs = {ref for ref in (rung.get("rung_id"), origin.get("source_id")) if isinstance(ref, str)}
+            refs.update(rel["target"] for rel in rung.get("relations", [])
+                        if isinstance(rel, dict) and isinstance(rel.get("target"), str))
+            mapped.append({"rung_id": rung["rung_id"],
+                           "matched_graph_ids": sorted(refs & known_visits),
+                           "mapping_state": "EXPLICIT_ID_MATCH" if refs & known_visits else "NO_EXPLICIT_MATCH_REVIEW_STILL_REQUIRED"})
+        cycles[-1]["impact_review"] = impact
+        cycles[-1]["impact_review_sha256"] = _lineage_digest(impact)
+        cycles[-1]["rung_impact_matches"] = mapped
+        cycles[-1]["rung_impact_matches_sha256"] = _lineage_digest(mapped)
     return result
+
+def _lineage_digest(value: Any) -> str:
+    return hashlib.sha256(json.dumps(value, sort_keys=True, separators=(",", ":"),
+                                     ensure_ascii=False, allow_nan=False).encode("utf-8")).hexdigest()
+
+
+def _validate_retroactive_lineage(ladder: dict[str, Any], known_rule_ids: set[str]) -> list[str]:
+    """Check new descent records while retaining historical assessment records.
+
+    A legacy record is not promoted to a verified descent. For new records,
+    check bounded integrity and the concrete recorded visits, not the truth
+    of the caller's semantic assessment.
+    """
+    findings = []
+    cycles = ladder.get("retroactive_cycles", [])
+    if not isinstance(cycles, list):
+        return ["RETROACTIVE_CYCLES_INVALID"]
+    rungs = ladder["rungs"]
+    rung_ids = [r["rung_id"] for r in rungs]
+    by_id = {r["rung_id"]: r for r in rungs}
+    seen_cycles = set()
+    bound = set()
+    for cycle in cycles:
+        if not isinstance(cycle, dict) or not isinstance(cycle.get("cycle_id"), str) or not cycle["cycle_id"].strip():
+            findings.append("RETROACTIVE_CYCLE_INVALID")
+            continue
+        cid = cycle["cycle_id"]
+        if cid in seen_cycles:
+            findings.append(f"RETROACTIVE_DUPLICATE_CYCLE:{cid}")
+        seen_cycles.add(cid)
+        if "traversal_version" not in cycle:
+            # Predecessor records are preserved with no new verification claim.
+            continue
+        targets = cycle.get("target_rung_ids")
+        visits = cycle.get("visit_records")
+        if (cycle.get("traversal_version") != 2
+                or not isinstance(targets, list) or not targets
+                or targets != rung_ids[:len(targets)]
+                or cycle.get("direction") != "DESCENDING"
+                or cycle.get("traversal_rung_ids") != list(reversed(targets))
+                or not isinstance(visits, list)
+                or any(not isinstance(v, dict) for v in visits)
+                or [v.get("rung_id") for v in visits] != list(reversed(targets))):
+            findings.append(f"RETROACTIVE_TRAVERSAL_INVALID:{cid}")
+            continue
+        graph_digest = cycle.get("genealogy_snapshot_sha256")
+        if (cycle.get("genealogy_binding_ref") != DESCENT_BINDING_ID
+                or cycle.get("genealogy_predecessor_ref") != DESCENT_PREDECESSOR_ID
+                or cycle.get("genealogy_chains") != [list(c) for c in DESCENT_FPLR_CHAINS]
+                or not isinstance(graph_digest, str) or len(graph_digest) != 64
+                or any(char not in "0123456789abcdef" for char in graph_digest)):
+            findings.append(f"RETROACTIVE_GENEALOGY_INVALID:{cid}")
+        if "impact_review" in cycle or "impact_review_sha256" in cycle or "rung_impact_matches" in cycle:
+            impact = cycle.get("impact_review")
+            matches = cycle.get("rung_impact_matches")
+            if (not isinstance(impact, dict) or impact.get("traversal_complete") is not True
+                    or impact.get("semantic_execution") is not False
+                    or impact.get("genealogy_sha256") != graph_digest
+                    or _lineage_digest(impact) != cycle.get("impact_review_sha256")
+                    or not isinstance(matches, list)
+                    or any(not isinstance(match, dict) for match in matches)
+                    or [match.get("rung_id") for match in matches] != targets
+                    or _lineage_digest(matches) != cycle.get("rung_impact_matches_sha256")):
+                findings.append(f"RETROACTIVE_IMPACT_INVALID:{cid}")
+        if not isinstance(cycle.get("reopen_trigger"), str) or not cycle["reopen_trigger"].strip():
+            findings.append(f"RETROACTIVE_REOPEN_TRIGGER_REQUIRED:{cid}")
+        if (cycle.get("frontier_before") != targets[-1] or cycle.get("frontier_after") != targets[-1]
+                or cycle.get("evidence_scope") != "ASSESSMENT_RECORD_ONLY"
+                or cycle.get("status") != "ASSESSED_ALL_EXISTING_RUNGS"
+                or not isinstance(cycle.get("rule_id"), str) or cycle["rule_id"] not in known_rule_ids):
+            findings.append(f"RETROACTIVE_CYCLE_STATE_INVALID:{cid}")
+        applied, nonapplicable = [], []
+        for visit in visits:
+            rid = visit["rung_id"]
+            rung = by_id[rid]
+            layers, apps = rung.get("layers"), rung.get("rule_applications")
+            li, ai = visit.get("prior_layer_count"), visit.get("prior_application_count")
+            if (not isinstance(layers, list) or not isinstance(apps, list)
+                    or not isinstance(li, int) or isinstance(li, bool) or not 0 <= li < len(layers)
+                    or not isinstance(ai, int) or isinstance(ai, bool) or not 0 <= ai < len(apps)
+                    or not isinstance(layers[li], dict) or not isinstance(apps[ai], dict)):
+                findings.append(f"RETROACTIVE_VISIT_INVALID:{cid}:{rid}")
+                continue
+            layer, app = layers[li], apps[ai]
+            if (layer.get("layer_id") != visit.get("layer_id") or app.get("layer_id") != visit.get("rule_application_layer_id")
+                    or layer.get("retroactive_cycle_id") != cid or app.get("retroactive_cycle_id") != cid
+                    or layer.get("rule_application_layer_id") != app.get("layer_id")
+                    or layer.get("direction") != "DESCENDING" or layer.get("pass_type") != "RETROACTIVE_RULE_APPLICATION"
+                    or app.get("rule_id") != cycle.get("rule_id")):
+                findings.append(f"RETROACTIVE_VISIT_INVALID:{cid}:{rid}")
+                continue
+            bound.add((rid, li))
+            bound.add((rid, "application", ai))
+            if (_lineage_digest(layers[:li]) != visit.get("prior_layers_sha256")
+                    or _lineage_digest(apps[:ai]) != visit.get("prior_applications_sha256")
+                    or _lineage_digest(layer) != visit.get("new_layer_sha256")
+                    or _lineage_digest(app) != visit.get("new_application_sha256")):
+                findings.append(f"RETROACTIVE_PREFIX_MISMATCH:{cid}:{rid}")
+            if app.get("application_status") == "APPLIED":
+                applied.append(rid)
+            elif app.get("application_status") == "NOT_APPLICABLE_WITH_REASON":
+                nonapplicable.append(rid)
+            else:
+                findings.append(f"RETROACTIVE_ASSESSMENT_INVALID:{cid}:{rid}")
+        if (cycle.get("applied_rung_ids") != [rid for rid in targets if rid in applied]
+                or cycle.get("not_applicable_rung_ids") != [rid for rid in targets if rid in nonapplicable]
+                or cycle.get("applied_count") != len(applied)
+                or cycle.get("not_applicable_count") != len(nonapplicable)):
+            findings.append(f"RETROACTIVE_COVERAGE_INVALID:{cid}")
+    for rung in rungs:
+        rid = rung["rung_id"]
+        for i, layer in enumerate(rung.get("layers") or []):
+            if isinstance(layer, dict) and "retroactive_cycle_id" in layer and (rid, i) not in bound:
+                findings.append(f"RETROACTIVE_ORPHAN_LAYER:{rid}:{i}")
+        for i, app in enumerate(rung.get("rule_applications") or []):
+            if isinstance(app, dict) and "retroactive_cycle_id" in app and (rid, "application", i) not in bound:
+                findings.append(f"RETROACTIVE_ORPHAN_APPLICATION:{rid}:{i}")
+    return findings
+
 
 def validate_ladder(ladder: dict[str, Any]) -> list[str]:
     findings: list[str] = []
@@ -574,4 +772,5 @@ def validate_ladder(ladder: dict[str, Any]) -> list[str]:
                 findings.append(f"AXIS_HISTORY_MISSING:{rung.get('rung_id')}:{axis}")
     if ladder.get("orientation") != ORIENTATION:
         findings.append("ORIENTATION_CHANGED")
+    findings.extend(_validate_retroactive_lineage(ladder, known_rule_ids))
     return findings

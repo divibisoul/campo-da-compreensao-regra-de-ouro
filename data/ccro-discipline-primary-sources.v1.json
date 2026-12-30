@@ -1,0 +1,2184 @@
+{
+  "schema_version": "1.0.0",
+  "inventory_id": "CCRO-DISCIPLINE-PRIMARY-SOURCES-2026-12-29",
+  "retrieved_on": "2026-12-29",
+  "status": "RECEIVED_NOT_SEMANTICALLY_REVIEWED",
+  "sources": [
+    {
+      "id": "DISCIPLINE-SRC-01",
+      "title": "Guide to the Software Engineering Body of Knowledge (SWEBOK Guide), Version 4.0a",
+      "authors": "Hironori Washizaki (editor); IEEE Computer Society",
+      "year": 2025,
+      "publication_date": "September 2025",
+      "source_type": "CONSENSUS_BASED_BODY_OF_KNOWLEDGE",
+      "epistemic_type": "CURATED_DISCIPLINE_KNOWLEDGE",
+      "domain": [
+        "software engineering",
+        "software architecture",
+        "software operations",
+        "software security"
+      ],
+      "url": "https://ieeecs-media.computer.org/media/education/swebok/swebok-v4.pdf",
+      "doi": null,
+      "summary": "Official IEEE Computer Society guide describing 18 software-engineering knowledge areas and associated processes, practices, inputs, outputs, tools and techniques.",
+      "supports": [
+        "domain boundaries and accepted knowledge map",
+        "requirements and traceability",
+        "software architecture",
+        "software engineering operations",
+        "software security"
+      ],
+      "limitations": [
+        "Not a theorem or universal law.",
+        "A consensus guide, not proof that every listed practice is suitable in every system.",
+        "Must be combined with primary sources and project-specific evidence."
+      ],
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+    },
+    {
+      "id": "DISCIPLINE-SRC-02",
+      "title": "PROV-DM: The PROV Data Model",
+      "authors": "W3C Provenance Working Group",
+      "year": 2013,
+      "publication_date": "2013-04-30",
+      "source_type": "W3C_RECOMMENDATION",
+      "epistemic_type": "CONCEPTUAL_DATA_MODEL",
+      "domain": [
+        "data engineering",
+        "data provenance",
+        "knowledge representation"
+      ],
+      "url": "https://www.w3.org/TR/prov-dm/",
+      "doi": null,
+      "summary": "Domain-agnostic conceptual model for provenance; distinguishes entities, activities, agents, derivations, bundles, identity links and collections.",
+      "supports": [
+        "source and derivation lineage",
+        "responsibility and agents",
+        "provenance of provenance",
+        "validity constraints as a companion specification"
+      ],
+      "limitations": [
+        "Models provenance statements; does not prove the truth of the represented claims.",
+        "Valid instances require the companion PROV constraints.",
+        "Not a metaphysical theory of causality."
+      ],
+      "crosswalk_state": "PARTIAL_CROSSWALK_VALIDATION",
+      "candidate_crosswalk_ids": [
+        "XW-SRC02-DF-R03"
+      ],
+      "validated_crosswalk_ids": [
+        "XW-SRC02-DF-P04"
+      ]
+    },
+    {
+      "id": "DISCIPLINE-SRC-03",
+      "title": "PROV-O: The PROV Ontology",
+      "authors": "Timothy Lebo, Satya Sahoo and Deborah McGuinness (editors); W3C",
+      "year": 2013,
+      "publication_date": "2013-04-30",
+      "source_type": "W3C_RECOMMENDATION",
+      "epistemic_type": "OWL2_ONTOLOGY",
+      "domain": [
+        "data provenance",
+        "semantic web",
+        "knowledge representation"
+      ],
+      "url": "https://www.w3.org/TR/prov-o/",
+      "doi": null,
+      "summary": "OWL2 ontology expressing the PROV data model through interoperable classes, properties and restrictions, with extension points for domain-specific provenance.",
+      "supports": [
+        "typed provenance entities and activities",
+        "interoperability across heterogeneous systems",
+        "domain-specific provenance extensions"
+      ],
+      "limitations": [
+        "Ontology conformance does not demonstrate runtime persistence or correct source attribution.",
+        "The model must be instantiated and validated by the implementing system."
+      ],
+      "crosswalk_state": "PARTIAL_CROSSWALK_VALIDATION",
+      "candidate_crosswalk_ids": [
+        "XW-SRC03-DF-R03"
+      ],
+      "validated_crosswalk_ids": [
+        "XW-SRC03-DF-P04"
+      ]
+    },
+    {
+      "id": "DISCIPLINE-SRC-04",
+      "title": "Brewer’s Conjecture and the Feasibility of Consistent, Available, Partition-Tolerant Web Services",
+      "authors": "Seth Gilbert and Nancy Lynch",
+      "year": 2002,
+      "publication_date": "2002-06",
+      "source_type": "PEER_REVIEWED_FORMAL_PROOF",
+      "epistemic_type": "IMPOSSIBILITY_RESULT_UNDER_STATED_MODEL",
+      "domain": [
+        "distributed systems",
+        "consistency",
+        "availability"
+      ],
+      "url": "https://doi.org/10.1145/564585.564601",
+      "doi": "10.1145/564585.564601",
+      "summary": "Formalizes and proves the CAP impossibility in an asynchronous network model: under partition conditions, atomic consistency and availability cannot both be guaranteed.",
+      "supports": [
+        "model-specific limits of distributed service guarantees",
+        "explicit assumptions about asynchrony and partitions"
+      ],
+      "limitations": [
+        "Not the slogan 'choose any two' without qualification.",
+        "The result depends on the formal model and definitions of consistency, availability and partition tolerance.",
+        "Not a universal law of all software or all network conditions."
+      ],
+      "crosswalk_state": "CANDIDATE_CROSSWALK_REVIEW_PENDING",
+      "candidate_crosswalk_ids": [
+        "XW-SRC04-DF-L04",
+        "XW-SRC04-DF-P06",
+        "XW-SRC04-DF-R06"
+      ]
+    },
+    {
+      "id": "DISCIPLINE-SRC-05",
+      "title": "On Computable Numbers, with an Application to the Entscheidungsproblem",
+      "authors": "Alan M. Turing",
+      "year": 1936,
+      "publication_date": "1936 received/read; published 1936–1937",
+      "source_type": "FOUNDATIONAL_THEORETICAL_PAPER",
+      "epistemic_type": "FORMAL_COMPUTABILITY_RESULT",
+      "domain": [
+        "mathematical logic",
+        "computability",
+        "theoretical computer science"
+      ],
+      "url": "https://cs.stanford.edu/people/trevisan/cs172-07/turing36.pdf",
+      "doi": null,
+      "summary": "Defines computing machines and computable numbers, develops the universal machine and diagonal argument, and establishes a limit result for the Entscheidungsproblem.",
+      "supports": [
+        "formal models of computation",
+        "computability limits",
+        "distinguishing computable from merely definable"
+      ],
+      "limitations": [
+        "A formal result about effective computation under a model, not a theory of all intelligence or consciousness.",
+        "The Church–Turing thesis is a thesis about effective calculability, not a theorem derived solely from the machine definition."
+      ],
+      "crosswalk_state": "CANDIDATE_CROSSWALK_REVIEW_PENDING",
+      "candidate_crosswalk_ids": [
+        "XW-SRC05-DF-L02",
+        "XW-SRC05-DF-P12"
+      ]
+    },
+    {
+      "id": "DISCIPLINE-SRC-06",
+      "title": "The Complexity of Theorem-Proving Procedures",
+      "authors": "Stephen A. Cook",
+      "year": 1971,
+      "publication_date": "1971-05",
+      "source_type": "FOUNDATIONAL_COMPLEXITY_PAPER",
+      "epistemic_type": "POLYNOMIAL_REDUCTION_AND_NP_COMPLETENESS_RESULT",
+      "domain": [
+        "computational complexity",
+        "algorithms",
+        "mathematical logic"
+      ],
+      "url": "https://doi.org/10.1145/800157.805047",
+      "doi": "10.1145/800157.805047",
+      "summary": "Introduces polynomial-time reductions and a foundational completeness result for propositional theorem-proving/tautology problems.",
+      "supports": [
+        "complexity classes and reductions",
+        "distinguishing tractability from computability"
+      ],
+      "limitations": [
+        "Does not resolve P versus NP.",
+        "The exact formulation and SAT/TAUT conventions must be preserved from the paper rather than simplified into a universal 'law'."
+      ],
+      "crosswalk_state": "CANDIDATE_CROSSWALK_REVIEW_PENDING",
+      "candidate_crosswalk_ids": [
+        "XW-SRC06-DF-L03",
+        "XW-SRC06-DF-P12"
+      ]
+    },
+    {
+      "id": "DISCIPLINE-SRC-07",
+      "title": "Impossibility of Distributed Consensus with One Faulty Process",
+      "authors": "Michael J. Fischer, Nancy A. Lynch and Michael S. Paterson",
+      "year": 1985,
+      "publication_date": "1985-04",
+      "source_type": "PEER_REVIEWED_FORMAL_PROOF",
+      "epistemic_type": "DISTRIBUTED_CONSENSUS_IMPOSSIBILITY_RESULT",
+      "domain": [
+        "distributed systems",
+        "fault tolerance",
+        "consensus"
+      ],
+      "url": "https://doi.org/10.1145/3149.214121",
+      "doi": "10.1145/3149.214121",
+      "summary": "Shows that in an asynchronous message-passing system with one faulty process, deterministic consensus protocols may fail to terminate.",
+      "supports": [
+        "limits of deterministic consensus under asynchrony and faults",
+        "explicit assumptions for distributed coordination"
+      ],
+      "limitations": [
+        "Not an impossibility result for synchronous systems or all randomized/partially synchronous protocols.",
+        "The fault model and liveness assumptions are essential."
+      ],
+      "crosswalk_state": "CANDIDATE_CROSSWALK_REVIEW_PENDING",
+      "candidate_crosswalk_ids": [
+        "XW-SRC07-DF-L04",
+        "XW-SRC07-DF-P06",
+        "XW-SRC07-DF-R06"
+      ]
+    },
+    {
+      "id": "DISCIPLINE-SRC-08",
+      "title": "Learning Representations by Back-Propagating Errors",
+      "authors": "David E. Rumelhart, Geoffrey E. Hinton and Ronald J. Williams",
+      "year": 1986,
+      "publication_date": "1986-10-09",
+      "source_type": "PEER_REVIEWED_RESEARCH_LETTER",
+      "epistemic_type": "NEURAL_NETWORK_LEARNING_METHOD",
+      "domain": [
+        "neural networks",
+        "machine learning",
+        "optimization"
+      ],
+      "url": "https://doi.org/10.1038/323533a0",
+      "doi": "10.1038/323533a0",
+      "summary": "Describes back-propagation for networks of neuron-like units, adjusting connection weights to reduce output error and develop useful hidden representations.",
+      "supports": [
+        "gradient-based neural network training",
+        "error propagation and parameter adjustment"
+      ],
+      "limitations": [
+        "A learning algorithm for specified network objectives, not a universal law of cognition or biological learning.",
+        "Performance and generalization depend on architecture, data, optimization and evaluation."
+      ],
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+    },
+    {
+      "id": "DISCIPLINE-SRC-09",
+      "title": "Attention Is All You Need",
+      "authors": "Ashish Vaswani et al.",
+      "year": 2017,
+      "publication_date": "2017-06-12",
+      "source_type": "PEER_REVIEWED_CONFERENCE_PAPER",
+      "epistemic_type": "EMPIRICAL_MODEL_ARCHITECTURE",
+      "domain": [
+        "machine learning",
+        "neural networks",
+        "sequence modeling"
+      ],
+      "url": "https://arxiv.org/abs/1706.03762",
+      "doi": null,
+      "summary": "Introduces the Transformer architecture based on attention mechanisms, demonstrating results on machine-translation tasks and improved parallelization relative to recurrent sequence models.",
+      "supports": [
+        "attention-based sequence modeling",
+        "Transformer architecture"
+      ],
+      "limitations": [
+        "Does not prove general intelligence, consciousness or universal reasoning.",
+        "The paper's empirical claims are scoped to its tasks, datasets and experimental setup."
+      ],
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+    },
+    {
+      "id": "DISCIPLINE-SRC-10",
+      "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+      "authors": "Elham Tabassi; National Institute of Standards and Technology",
+      "year": 2023,
+      "publication_date": "2023-01-26",
+      "source_type": "VOLUNTARY_PUBLIC_RISK_FRAMEWORK",
+      "epistemic_type": "RISK_GOVERNANCE_FRAMEWORK",
+      "domain": [
+        "AI safety",
+        "AI governance",
+        "risk management"
+      ],
+      "url": "https://doi.org/10.6028/NIST.AI.100-1",
+      "doi": "10.6028/NIST.AI.100-1",
+      "summary": "Voluntary, rights-preserving framework for managing AI risks through GOVERN, MAP, MEASURE and MANAGE; GOVERN is cross-cutting and informs the other functions.",
+      "supports": [
+        "risk governance across AI lifecycle",
+        "context mapping and measurement",
+        "risk management and accountability"
+      ],
+      "limitations": [
+        "Voluntary framework, not a legal certification or guarantee of safety.",
+        "Implementation requires context-specific measures, evidence and risk tolerance."
+      ],
+      "crosswalk_state": "CANDIDATE_CROSSWALK_REVIEW_PENDING",
+      "candidate_crosswalk_ids": [
+        "XW-SRC10-DF-P11",
+        "XW-SRC10-DF-P15",
+        "XW-SRC10-DF-R09",
+        "XW-SRC10-DF-R13"
+      ]
+    },
+    {
+      "id": "DISCIPLINE-SRC-11",
+      "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1)",
+      "authors": "Chloe Autio et al.; National Institute of Standards and Technology",
+      "year": 2024,
+      "publication_date": "2024-07-26",
+      "source_type": "CROSS_SECTORAL_RISK_PROFILE",
+      "epistemic_type": "RISK_PROFILE_AND_SUGGESTED_ACTIONS",
+      "domain": [
+        "generative AI",
+        "AI safety",
+        "AI lifecycle governance"
+      ],
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "doi": "10.6028/NIST.AI.600-1",
+      "summary": "Companion profile for generative AI identifying risks unique to or exacerbated by GAI and suggesting actions across risk-governance functions and lifecycle contexts.",
+      "supports": [
+        "confabulation and information integrity risk",
+        "privacy, security, bias, human-AI configuration and component integration",
+        "risk actions across lifecycle stages"
+      ],
+      "limitations": [
+        "A profile and suggested-action resource, not proof that a system is safe or certified.",
+        "Actions depend on context, use case, lifecycle stage and risk tolerance."
+      ],
+      "crosswalk_state": "CANDIDATE_CROSSWALK_REVIEW_PENDING",
+      "candidate_crosswalk_ids": [
+        "XW-SRC11-DF-P15",
+        "XW-SRC11-DF-R13"
+      ]
+    },
+    {
+      "id": "DISCIPLINE-SRC-12",
+      "title": "Secure Software Development Framework (SSDF) Version 1.1: Recommendations for Mitigating the Risk of Software Vulnerabilities (NIST SP 800-218)",
+      "authors": "Murugiah Souppaya, Karen Scarfone and Donna Dodson; NIST",
+      "year": 2022,
+      "publication_date": "2022-02",
+      "source_type": "SECURE_SOFTWARE_PRACTICE_RECOMMENDATION",
+      "epistemic_type": "HIGH_LEVEL_SECURITY_PRACTICES",
+      "domain": [
+        "software engineering",
+        "software security",
+        "secure SDLC"
+      ],
+      "url": "https://csrc.nist.gov/pubs/sp/800/218/final",
+      "doi": null,
+      "summary": "Recommends high-level secure software development practices that can be integrated into different SDLC models to reduce vulnerabilities and address root causes.",
+      "supports": [
+        "security integrated throughout software development",
+        "supplier and producer common vocabulary",
+        "repeatable secure-development practices"
+      ],
+      "limitations": [
+        "Recommendations do not guarantee vulnerability-free software.",
+        "Must be tailored to each SDLC and validated through implementation and testing."
+      ],
+      "crosswalk_state": "CANDIDATE_CROSSWALK_REVIEW_PENDING",
+      "candidate_crosswalk_ids": [
+        "XW-SRC12-DF-P07",
+        "XW-SRC12-DF-P11",
+        "XW-SRC12-DF-R06",
+        "XW-SRC12-DF-R07"
+      ]
+    },
+    {
+      "id": "DISCIPLINE-SRC-13",
+      "title": "ISO/IEC 25010:2023 — Systems and software engineering: Product quality model",
+      "authors": "ISO/IEC JTC 1/SC 7",
+      "year": 2023,
+      "publication_date": "2023-11-15",
+      "source_type": "INTERNATIONAL_STANDARD",
+      "epistemic_type": "PRODUCT_QUALITY_REFERENCE_MODEL",
+      "domain": [
+        "software quality",
+        "systems engineering",
+        "quality assurance"
+      ],
+      "url": "https://www.iso.org/standard/25010",
+      "doi": null,
+      "summary": "Defines a product-quality reference model with nine characteristics and subcharacteristics for specification, measurement and evaluation across the product lifecycle.",
+      "supports": [
+        "quality requirements and acceptance criteria",
+        "quality measurement and evaluation",
+        "software and ICT product quality"
+      ],
+      "limitations": [
+        "A quality model does not prove that a product meets the characteristics.",
+        "The standard's criteria must be operationalized and measured; full text is copyrighted."
+      ],
+      "crosswalk_state": "CANDIDATE_CROSSWALK_REVIEW_PENDING",
+      "candidate_crosswalk_ids": [
+        "XW-SRC13-DF-F05",
+        "XW-SRC13-DF-P05",
+        "XW-SRC13-DF-R13"
+      ]
+    },
+    {
+      "id": "DISCIPLINE-SRC-14",
+      "title": "A Mathematical Theory of Communication",
+      "authors": "Claude E. Shannon",
+      "year": 1948,
+      "publication_date": "1948-07 and 1948-10 (two-part article)",
+      "source_type": "FOUNDATIONAL_MATHEMATICAL_THEORY_PAPER",
+      "epistemic_type": "MATHEMATICAL_INFORMATION_THEORY",
+      "domain": [
+        "information theory",
+        "communications",
+        "statistics"
+      ],
+      "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+      "related_urls": [
+        "https://doi.org/10.1002/j.1538-7305.1948.tb00917.x"
+      ],
+      "doi": "10.1002/j.1538-7305.1948.tb01338.x",
+      "summary": "Develops a mathematical theory of communication, including information entropy, channel capacity and coding results across two parts of the 1948 paper.",
+      "supports": [
+        "quantitative information and uncertainty",
+        "communication channel capacity",
+        "coding and noise models"
+      ],
+      "limitations": [
+        "Information-theoretic information is not identical to semantic meaning or understanding.",
+        "The model's assumptions about sources and channels must be preserved."
+      ],
+      "crosswalk_state": "CANDIDATE_CROSSWALK_REVIEW_PENDING",
+      "candidate_crosswalk_ids": [
+        "XW-SRC14-DF-F04"
+      ]
+    },
+    {
+      "id": "DISCIPLINE-SRC-15",
+      "title": "Cybernetics: Or Control and Communication in the Animal and the Machine",
+      "authors": "Norbert Wiener",
+      "year": 1948,
+      "publication_date": "1948",
+      "source_type": "FOUNDATIONAL_INTERDISCIPLINARY_BOOK",
+      "epistemic_type": "CYBERNETIC_THEORY_AND_SYNTHESIS",
+      "domain": [
+        "cybernetics",
+        "control theory",
+        "biology",
+        "communication"
+      ],
+      "url": "https://mitpress.mit.edu/9780262537841/cybernetics-or-control-and-communication-in-the-animal-and-the-machine/",
+      "doi": null,
+      "summary": "Foundational synthesis connecting control, feedback and communication in biological and mechanical systems.",
+      "supports": [
+        "feedback and control loops",
+        "information flow and regulation",
+        "cross-domain comparison of biological and engineered systems"
+      ],
+      "limitations": [
+        "A theoretical synthesis, not a single experimentally established law.",
+        "Analogies between organisms and machines require mechanism-specific evidence."
+      ],
+      "crosswalk_state": "CANDIDATE_CROSSWALK_REVIEW_PENDING",
+      "candidate_crosswalk_ids": [
+        "XW-SRC15-DF-F03",
+        "XW-SRC15-DF-P02",
+        "XW-SRC15-DF-P06"
+      ]
+    },
+    {
+      "id": "DISCIPLINE-SRC-16",
+      "title": "An Introduction to Cybernetics",
+      "authors": "W. Ross Ashby",
+      "year": 1956,
+      "publication_date": "1956",
+      "source_type": "FOUNDATIONAL_CYBERNETICS_BOOK",
+      "epistemic_type": "FORMAL_REGULATION_AND_VARIETY_THEORY",
+      "domain": [
+        "cybernetics",
+        "control theory",
+        "systems theory"
+      ],
+      "url": "https://www.ashby.info/bibliography.html",
+      "related_urls": [
+        "https://www.inist.org/Library/1956.Ashby.Introduction%20to%20Cybernetics.Chapman%20and%20Hall.pdf"
+      ],
+      "doi": null,
+      "summary": "Develops formal concepts of variety, regulation and requisite variety; the text derives a relation between disturbance variety, regulator variety and residual outcome variety under stated conditions.",
+      "supports": [
+        "regulation and requisite variety",
+        "feedback and variety attenuation",
+        "formalization of regulatory capacity"
+      ],
+      "limitations": [
+        "The law of requisite variety is conditional on the model and assumptions used in its derivation.",
+        "Do not turn the phrase into an unrestricted universal slogan."
+      ],
+      "crosswalk_state": "CANDIDATE_CROSSWALK_REVIEW_PENDING",
+      "candidate_crosswalk_ids": [
+        "XW-SRC16-DF-P06"
+      ]
+    },
+    {
+      "id": "DISCIPLINE-SRC-17",
+      "title": "A Quantitative Description of Membrane Current and Its Application to Conduction and Excitation in Nerve",
+      "authors": "Alan L. Hodgkin and Andrew F. Huxley",
+      "year": 1952,
+      "publication_date": "1952-08-28",
+      "source_type": "PEER_REVIEWED_EXPERIMENTAL_AND_MODELING_PAPER",
+      "epistemic_type": "BIOPHYSICAL_NEURON_MODEL",
+      "domain": [
+        "neuroscience",
+        "neurophysiology",
+        "biophysics"
+      ],
+      "url": "https://doi.org/10.1113/jphysiol.1952.sp004764",
+      "doi": "10.1113/jphysiol.1952.sp004764",
+      "summary": "Quantitative model of ionic membrane currents and action-potential conduction, developed from experiments on the squid giant axon.",
+      "supports": [
+        "mechanistic ion-current models",
+        "membrane excitability and action potentials",
+        "model-to-measurement comparison"
+      ],
+      "limitations": [
+        "The original preparation was a particular axon system; parameters and mechanisms are not identical across all neuron types.",
+        "A biophysical model is not a complete theory of cognition or consciousness."
+      ],
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+    },
+    {
+      "id": "DISCIPLINE-SRC-18",
+      "title": "The Organization of Behavior: A Neuropsychological Theory",
+      "authors": "Donald O. Hebb",
+      "year": 1949,
+      "publication_date": "1949",
+      "source_type": "FOUNDATIONAL_NEUROPSYCHOLOGY_BOOK",
+      "epistemic_type": "THEORETICAL_NEUROPSYCHOLOGICAL_MODEL",
+      "domain": [
+        "neuroscience",
+        "neuropsychology",
+        "learning"
+      ],
+      "url": "https://www.mpi.nl/publications/item2346268/organization-behavior-neuropsychological-theory",
+      "related_urls": [
+        "https://wellcomecollection.org/works/g4sfzum4"
+      ],
+      "doi": null,
+      "summary": "Proposes cell assemblies and phase sequences as a neuropsychological account of learning and thought, connecting repeated stimulation with changes in functional organization.",
+      "supports": [
+        "historical theory of neural assemblies",
+        "learning-related organization",
+        "bridging neural and behavioral levels"
+      ],
+      "limitations": [
+        "A foundational theory, not a universal experimentally proven rule for every form of plasticity.",
+        "Modern synaptic plasticity includes mechanisms and constraints beyond a simplified Hebbian slogan."
+      ],
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+    },
+    {
+      "id": "DISCIPLINE-SRC-19",
+      "title": "Causal Diagrams for Empirical Research",
+      "authors": "Judea Pearl",
+      "year": 1995,
+      "publication_date": "1995-12-01",
+      "source_type": "PEER_REVIEWED_METHODS_PAPER",
+      "epistemic_type": "CAUSAL_INFERENCE_FRAMEWORK",
+      "domain": [
+        "causal inference",
+        "statistics",
+        "decision science"
+      ],
+      "url": "https://doi.org/10.1093/biomet/82.4.669",
+      "doi": "10.1093/biomet/82.4.669",
+      "summary": "Develops causal diagrams as a mathematical language combining statistical and subject-matter assumptions, including tests of whether causal effects are identifiable from observational data.",
+      "supports": [
+        "explicit causal assumptions",
+        "distinguishing association from causation",
+        "identifiability and design of additional observations or experiments"
+      ],
+      "limitations": [
+        "Causal conclusions depend on graph structure and assumptions; diagrams do not make hidden confounding disappear.",
+        "Not every causal question is identifiable from available observational data."
+      ],
+      "crosswalk_state": "CANDIDATE_CROSSWALK_REVIEW_PENDING",
+      "candidate_crosswalk_ids": [
+        "XW-SRC19-DF-L14",
+        "XW-SRC19-DF-P09",
+        "XW-SRC19-DF-R03"
+      ]
+    },
+    {
+      "id": "DISCIPLINE-SRC-20",
+      "title": "A Behavioral Model of Rational Choice",
+      "authors": "Herbert A. Simon",
+      "year": 1955,
+      "publication_date": "1955-02",
+      "source_type": "PEER_REVIEWED_DECISION_THEORY_PAPER",
+      "epistemic_type": "BOUNDED_RATIONALITY_MODEL",
+      "domain": [
+        "decision theory",
+        "economics",
+        "cognitive science"
+      ],
+      "url": "https://doi.org/10.2307/1884852",
+      "doi": "10.2307/1884852",
+      "summary": "Models choice under limits on information and computation, challenging idealized assumptions of complete optimization.",
+      "supports": [
+        "bounded rationality",
+        "procedural decision-making",
+        "constraints on information and computation"
+      ],
+      "limitations": [
+        "A behavioral model, not a universal prescription for all decisions.",
+        "The model's assumptions and domain must be evaluated before transferring it to agents or organizations."
+      ],
+      "crosswalk_state": "CANDIDATE_CROSSWALK_REVIEW_PENDING",
+      "candidate_crosswalk_ids": [
+        "XW-SRC20-DF-F06",
+        "XW-SRC20-DF-P12"
+      ]
+    },
+    {
+      "id": "DISCIPLINE-SRC-21",
+      "title": "On the Origin of Species by Means of Natural Selection",
+      "authors": "Charles Darwin",
+      "year": 1859,
+      "publication_date": "1859",
+      "source_type": "FOUNDATIONAL_BIOLOGICAL_THEORY_BOOK",
+      "epistemic_type": "EVOLUTIONARY_THEORY",
+      "domain": [
+        "evolutionary biology",
+        "adaptation",
+        "ecology"
+      ],
+      "url": "https://wellcomecollection.org/works/ytv5whr6",
+      "related_urls": [
+        "https://www.gutenberg.org/files/22764/22764-h/22764-h.htm"
+      ],
+      "doi": null,
+      "summary": "Presents natural selection as a mechanism of evolutionary change through heritable variation and differential reproductive success, supported by comparative evidence available to Darwin.",
+      "supports": [
+        "population-level adaptation",
+        "heritable variation and selection",
+        "historical and comparative biological reasoning"
+      ],
+      "limitations": [
+        "Evolutionary theory has developed substantially since 1859; modern genetics and population biology add mechanisms and evidence.",
+        "Do not reduce evolution to individual striving or the slogan 'survival of the fittest'."
+      ],
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+    },
+    {
+      "id": "DISCIPLINE-SRC-22",
+      "title": "The Logic of Scientific Discovery",
+      "authors": "Karl Popper",
+      "year": 1959,
+      "publication_date": "1959 (English edition; originally published in German in 1934)",
+      "source_type": "PHILOSOPHY_OF_SCIENCE_BOOK",
+      "epistemic_type": "EPISTEMOLOGICAL_PROPOSAL",
+      "domain": [
+        "epistemology",
+        "philosophy of science",
+        "scientific methodology"
+      ],
+      "url": "https://ci.nii.ac.jp/ncid/BA43938418?l=en",
+      "related_urls": [
+        "https://www.routledge.com/The-Logic-of-Scientific-Discovery/Popper-Popper/p/book/9780415278447"
+      ],
+      "doi": null,
+      "summary": "Develops a philosophy of scientific testing centered on falsifiability, severe tests and the distinction between corroboration and proof.",
+      "supports": [
+        "testability and refutability",
+        "explicit empirical risk of a claim",
+        "provisional rather than final validation"
+      ],
+      "limitations": [
+        "A philosophical proposal with substantial debate and later refinements.",
+        "Falsifiability is not a mechanical test that alone classifies every field or every meaningful claim."
+      ],
+      "crosswalk_state": "CANDIDATE_CROSSWALK_REVIEW_PENDING",
+      "candidate_crosswalk_ids": [
+        "XW-SRC22-DF-P12",
+        "XW-SRC22-DF-P14",
+        "XW-SRC22-DF-R10"
+      ]
+    },
+    {
+      "id": "DISCIPLINE-SRC-23",
+      "title": "ACM Code of Ethics and Professional Conduct",
+      "authors": "Association for Computing Machinery; ACM Code 2018 Task Force",
+      "year": 2018,
+      "publication_date": "Adopted 2018-06-22",
+      "source_type": "PROFESSIONAL_ETHICS_CODE",
+      "epistemic_type": "NORMATIVE_PROFESSIONAL_GUIDANCE",
+      "domain": [
+        "ethics",
+        "computer science",
+        "technology governance"
+      ],
+      "url": "https://www.acm.org/code-of-ethics",
+      "doi": null,
+      "summary": "Professional code expressing responsibilities of computing professionals, with principles concerning public good, harm avoidance, honesty, fairness, privacy and professional conduct.",
+      "supports": [
+        "normative decision criteria for computing professionals",
+        "responsibility and public-interest orientation",
+        "ethical review and remediation"
+      ],
+      "limitations": [
+        "A professional code, not a scientific law or substitute for applicable law.",
+        "Application requires contextual interpretation and accountable governance."
+      ],
+      "crosswalk_state": "CANDIDATE_CROSSWALK_REVIEW_PENDING",
+      "candidate_crosswalk_ids": [
+        "XW-SRC23-DF-P11",
+        "XW-SRC23-DF-P15",
+        "XW-SRC23-DF-R09"
+      ]
+    },
+    {
+      "id": "DISCIPLINE-SRC-24",
+      "title": "Syntactic Structures",
+      "authors": "Noam Chomsky",
+      "year": 1957,
+      "publication_date": "1957",
+      "source_type": "FOUNDATIONAL_LINGUISTICS_BOOK",
+      "epistemic_type": "GENERATIVE_GRAMMAR_THEORY",
+      "domain": [
+        "linguistics",
+        "formal language theory",
+        "cognitive science"
+      ],
+      "url": "https://doi.org/10.1515/9783112316009",
+      "doi": "10.1515/9783112316009",
+      "summary": "Introduces a formal generative approach to syntax and argues for the explanatory role of grammatical structure in language description.",
+      "supports": [
+        "formal representation of syntactic structure",
+        "generative models and language competence debates",
+        "relations between grammar and computation"
+      ],
+      "limitations": [
+        "A historically influential theory, not a settled universal account of language or cognition.",
+        "Later linguistic frameworks contest or revise central assumptions."
+      ],
+      "crosswalk_state": "CANDIDATE_CROSSWALK_REVIEW_PENDING",
+      "candidate_crosswalk_ids": [
+        "XW-SRC24-DF-F04",
+        "XW-SRC24-DF-P01"
+      ]
+    },
+    {
+      "id": "DISCIPLINE-SRC-25",
+      "title": "Autopoiesis and Cognition: The Realization of the Living",
+      "authors": "Humberto R. Maturana and Francisco J. Varela",
+      "year": 1980,
+      "publication_date": "1980",
+      "source_type": "THEORETICAL_BIOLOGY_AND_PHILOSOPHY_BOOK",
+      "epistemic_type": "AUTOPOIETIC_SYSTEMS_THEORY",
+      "domain": [
+        "theoretical biology",
+        "cognition",
+        "philosophy of biology"
+      ],
+      "url": "https://doi.org/10.1007/978-94-009-8947-4",
+      "doi": "10.1007/978-94-009-8947-4",
+      "summary": "Develops autopoiesis as a theoretical account of the organization and self-production of living systems, connecting biological organization and cognition.",
+      "supports": [
+        "organizational closure and self-production as theoretical constructs",
+        "identity and organization of living systems",
+        "relations between cognition and biological organization"
+      ],
+      "limitations": [
+        "A theoretical framework with contested scope and interpretation; not a universally accepted biological law.",
+        "Do not equate computational self-modification with biological autopoiesis without a mechanism-level argument."
+      ],
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+    },
+    {
+      "id": "DISCIPLINE-SRC-26",
+      "title": "Theory of Games and Economic Behavior",
+      "authors": "John von Neumann and Oskar Morgenstern",
+      "year": 1944,
+      "publication_date": "1944",
+      "source_type": "FOUNDATIONAL_MATHEMATICAL_ECONOMICS_BOOK",
+      "epistemic_type": "FORMAL_STRATEGIC_INTERACTION_MODEL",
+      "domain": [
+        "game theory",
+        "economics",
+        "decision theory"
+      ],
+      "url": "https://press.princeton.edu/books/paperback/9780691130613/theory-of-games-and-economic-behavior",
+      "related_urls": [
+        "https://assets.press.princeton.edu/about_pup/PUP100/book/2cNeumann.pdf"
+      ],
+      "doi": null,
+      "summary": "Introduces a mathematical framework for strategic interaction and utility-based analysis, foundational to modern game theory.",
+      "supports": [
+        "strategic interdependence",
+        "formal incentives and payoff structures",
+        "decision analysis with interacting agents"
+      ],
+      "limitations": [
+        "Formal results depend on assumptions about players, strategies, information and utility.",
+        "Not a complete descriptive theory of all human or social behavior."
+      ],
+      "crosswalk_state": "CANDIDATE_CROSSWALK_REVIEW_PENDING",
+      "candidate_crosswalk_ids": [
+        "XW-SRC26-DF-F06",
+        "XW-SRC26-DF-P12"
+      ]
+    },
+    {
+      "id": "DISCIPLINE-SRC-27",
+      "title": "Time, Structure and Fluctuations",
+      "authors": "Ilya Prigogine",
+      "year": 1977,
+      "publication_date": "1977-12-08",
+      "source_type": "NOBEL_LECTURE",
+      "epistemic_type": "NON_EQUILIBRIUM_THERMODYNAMICS_SYNTHESIS",
+      "domain": [
+        "thermodynamics",
+        "non-equilibrium systems",
+        "complexity"
+      ],
+      "url": "https://www.nobelprize.org/uploads/2018/06/prigogine-lecture.pdf",
+      "doi": null,
+      "summary": "Nobel lecture on the relation between time, fluctuations, structure and the second law of thermodynamics, emphasizing non-equilibrium processes.",
+      "supports": [
+        "irreversibility and non-equilibrium dynamics",
+        "fluctuations and structure formation",
+        "limits of equilibrium-only descriptions"
+      ],
+      "limitations": [
+        "A scientific synthesis and lecture, not a universal rule that every complex system self-organizes.",
+        "Specific claims must be tied to thermodynamic models and boundary conditions."
+      ],
+      "crosswalk_state": "UNMAPPED_SOURCE_REVIEW_PENDING"
+    },
+    {
+      "id": "DISCIPLINE-SRC-28",
+      "title": "General System Theory: Foundations, Development, Applications",
+      "authors": "Ludwig von Bertalanffy",
+      "year": 1968,
+      "publication_date": "1968",
+      "source_type": "FOUNDATIONAL_SYSTEMS_THEORY_BOOK",
+      "epistemic_type": "GENERAL_SYSTEMS_THEORY_SYNTHESIS",
+      "domain": [
+        "systems theory",
+        "biology",
+        "psychology",
+        "social sciences"
+      ],
+      "url": "https://books.google.com/books/about/General_system_theory.html?id=yepEAAAAIAAJ",
+      "related_urls": [
+        "https://openlibrary.org/books/OL19227353M/General_system_theory"
+      ],
+      "doi": null,
+      "summary": "Presents general systems theory across biological, psychological and social domains, including open systems, organization, interaction and system-level concepts.",
+      "supports": [
+        "cross-domain systems vocabulary",
+        "open-system and organization concepts",
+        "comparison of structural relations across fields"
+      ],
+      "limitations": [
+        "A broad theoretical synthesis, not a single predictive theorem or proof that all systems share identical mechanisms.",
+        "Analogies must be tested against the actual domain mechanisms."
+      ],
+      "crosswalk_state": "CANDIDATE_CROSSWALK_REVIEW_PENDING",
+      "candidate_crosswalk_ids": [
+        "XW-SRC28-DF-F02",
+        "XW-SRC28-DF-P03"
+      ]
+    }
+  ],
+  "summary": {
+    "source_count": 28,
+    "primary_source_per_df_fplr_record_mapped": 0,
+    "semantic_crosswalks_validated": 2,
+    "domains_covered": [
+      "software engineering",
+      "software architecture",
+      "software operations",
+      "software security",
+      "data engineering",
+      "data provenance",
+      "knowledge representation",
+      "semantic web",
+      "distributed systems",
+      "consistency",
+      "availability",
+      "mathematical logic",
+      "computability",
+      "theoretical computer science",
+      "computational complexity",
+      "algorithms",
+      "fault tolerance",
+      "consensus",
+      "neural networks",
+      "machine learning",
+      "optimization",
+      "sequence modeling",
+      "AI safety",
+      "AI governance",
+      "risk management",
+      "generative AI",
+      "AI lifecycle governance",
+      "secure SDLC",
+      "software quality",
+      "systems engineering",
+      "quality assurance",
+      "information theory",
+      "communications",
+      "statistics",
+      "cybernetics",
+      "control theory",
+      "biology",
+      "communication",
+      "systems theory",
+      "neuroscience",
+      "neurophysiology",
+      "biophysics",
+      "neuropsychology",
+      "learning",
+      "causal inference",
+      "decision science",
+      "decision theory",
+      "economics",
+      "cognitive science",
+      "evolutionary biology",
+      "adaptation",
+      "ecology",
+      "epistemology",
+      "philosophy of science",
+      "scientific methodology",
+      "ethics",
+      "computer science",
+      "technology governance",
+      "linguistics",
+      "formal language theory",
+      "theoretical biology",
+      "cognition",
+      "philosophy of biology",
+      "game theory",
+      "thermodynamics",
+      "non-equilibrium systems",
+      "complexity",
+      "psychology",
+      "social sciences"
+    ],
+    "candidate_crosswalk_count": 47,
+    "validated_source_to_record_links": 2,
+    "unique_df_records_with_validated_source_support": 1,
+    "crosswalk_count": 49
+  },
+  "candidate_crosswalks": [
+    {
+      "id": "XW-SRC02-DF-R03",
+      "source_id": "DISCIPLINE-SRC-02",
+      "target_record_id": "DF-R03",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "PROV-DM tipa relações de proveniência e suas direções, oferecendo uma base formal para exigir tipo, contexto e linhagem em arestas.",
+      "non_equivalence": "A taxonomia PROV não substitui a taxonomia relacional CC–RO.",
+      "assumptions": "Requer mapear cada relação PROV a um contrato específico sem colapsar tipos.",
+      "scope_limit": "Somente relações de proveniência, não todas as relações do grafo."
+    },
+    {
+      "id": "XW-SRC03-DF-R03",
+      "source_id": "DISCIPLINE-SRC-03",
+      "target_record_id": "DF-R03",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "PROV-O oferece propriedades tipadas e extensíveis para relações entre entidades, atividades e agentes.",
+      "non_equivalence": "PROV-O não é uma taxonomia universal de todas as relações internas do SOUL.",
+      "assumptions": "Requer extensão de domínio e alinhamento de identidades.",
+      "scope_limit": "Somente relações representáveis no modelo PROV."
+    },
+    {
+      "id": "XW-SRC04-DF-L04",
+      "source_id": "DISCIPLINE-SRC-04",
+      "target_record_id": "DF-L04",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "A prova CAP formaliza limites de consistência e disponibilidade sob partições em um modelo assíncrono.",
+      "non_equivalence": "Não é o slogan simplificado 'escolher dois' nem uma lei universal de qualquer sistema.",
+      "assumptions": "Requer preservar as definições formais de consistência, disponibilidade, partição e as hipóteses de asynchrony.",
+      "scope_limit": "Somente sistemas distribuídos no modelo formal do artigo."
+    },
+    {
+      "id": "XW-SRC04-DF-P06",
+      "source_id": "DISCIPLINE-SRC-04",
+      "target_record_id": "DF-P06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O resultado CAP mostra por que partições e falhas parciais precisam ser tratadas explicitamente no desenho distribuído.",
+      "non_equivalence": "Não prescreve uma única estratégia de recuperação ou consistência.",
+      "assumptions": "Requer especificar o modelo de falhas e as garantias pretendidas.",
+      "scope_limit": "Relação de projeto sob o modelo CAP."
+    },
+    {
+      "id": "XW-SRC04-DF-R06",
+      "source_id": "DISCIPLINE-SRC-04",
+      "target_record_id": "DF-R06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O artigo evidencia a necessidade de declarar modelo de rede, consistência e comportamento durante partições em integrações distribuídas.",
+      "non_equivalence": "Não define por si só owner, timeout ou retry.",
+      "assumptions": "Requer complementação por protocolos e contratos concretos.",
+      "scope_limit": "Aplicável à modelagem de sistemas distribuídos."
+    },
+    {
+      "id": "XW-SRC05-DF-L02",
+      "source_id": "DISCIPLINE-SRC-05",
+      "target_record_id": "DF-L02",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "Turing fornece um modelo formal de computação e resultados sobre limites de decisão algorítmica.",
+      "non_equivalence": "A tese de Church–Turing não é um teorema derivado apenas da definição de máquina; computabilidade não equivale a inteligência.",
+      "assumptions": "Requer distinguir resultado formal de tese filosófica sobre calculabilidade efetiva.",
+      "scope_limit": "Problemas e modelos formais de computação."
+    },
+    {
+      "id": "XW-SRC05-DF-P12",
+      "source_id": "DISCIPLINE-SRC-05",
+      "target_record_id": "DF-P12",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O trabalho de Turing torna explícitos modelo de máquina, codificação e hipóteses ao estabelecer resultados de computabilidade.",
+      "non_equivalence": "Não oferece uma metodologia geral para todas as afirmações científicas.",
+      "assumptions": "Requer reconstrução do argumento formal completo.",
+      "scope_limit": "Escopo de computabilidade e decisão."
+    },
+    {
+      "id": "XW-SRC06-DF-L03",
+      "source_id": "DISCIPLINE-SRC-06",
+      "target_record_id": "DF-L03",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "Cook estabelece reduções polinomiais e um resultado fundamental de completude que fundamenta a classificação de complexidade.",
+      "non_equivalence": "Não resolve P versus NP e não fornece custo de runtime para qualquer algoritmo sem modelo de custo.",
+      "assumptions": "Requer preservar a formulação exata do problema e da redução.",
+      "scope_limit": "Complexidade computacional sob reduções formais."
+    },
+    {
+      "id": "XW-SRC06-DF-P12",
+      "source_id": "DISCIPLINE-SRC-06",
+      "target_record_id": "DF-P12",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O resultado de Cook depende de classes, reduções e modelos definidos, ilustrando a necessidade de declarar hipóteses formais.",
+      "non_equivalence": "Não é uma regra empírica de engenharia.",
+      "assumptions": "Requer revisão do texto original e da formulação SAT/TAUT usada.",
+      "scope_limit": "Somente argumentos formais de complexidade."
+    },
+    {
+      "id": "XW-SRC07-DF-L04",
+      "source_id": "DISCIPLINE-SRC-07",
+      "target_record_id": "DF-L04",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "FLP demonstra limites de terminação para consenso determinístico em um modelo assíncrono com processo defeituoso.",
+      "non_equivalence": "Não é impossibilidade de consenso em todo modelo síncrono, aleatorizado ou parcialmente síncrono.",
+      "assumptions": "Requer preservar modelo de falhas e hipótese de assincronia.",
+      "scope_limit": "Consenso distribuído sob o modelo FLP."
+    },
+    {
+      "id": "XW-SRC07-DF-P06",
+      "source_id": "DISCIPLINE-SRC-07",
+      "target_record_id": "DF-P06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "FLP mostra que projeto resiliente precisa explicitar falhas, liveness e garantias de progresso.",
+      "non_equivalence": "Não determina sozinho qual protocolo deve ser adotado.",
+      "assumptions": "Requer combinar com modelo de sincronismo e estratégia de recuperação.",
+      "scope_limit": "Sistemas de consenso e tolerância a falhas."
+    },
+    {
+      "id": "XW-SRC07-DF-R06",
+      "source_id": "DISCIPLINE-SRC-07",
+      "target_record_id": "DF-R06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O resultado justifica declarar owner, timeouts, retries e comportamento de falha em integrações que dependem de consenso.",
+      "non_equivalence": "O artigo não define os parâmetros operacionais específicos.",
+      "assumptions": "Requer protocolo e evidência de implementação separados.",
+      "scope_limit": "Integrações distribuídas sujeitas a falhas."
+    },
+    {
+      "id": "XW-SRC10-DF-P11",
+      "source_id": "DISCIPLINE-SRC-10",
+      "target_record_id": "DF-P11",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O NIST AI RMF inclui governança, responsabilidades e gestão de risco ao longo do ciclo de vida de IA.",
+      "non_equivalence": "Framework voluntário não é prova de segurança nem lei científica.",
+      "assumptions": "Requer adaptação ao contexto, risco, atores e autoridade do sistema.",
+      "scope_limit": "Governança de sistemas de IA."
+    },
+    {
+      "id": "XW-SRC10-DF-P15",
+      "source_id": "DISCIPLINE-SRC-10",
+      "target_record_id": "DF-P15",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O RMF orienta responsabilidades, accountability e consideração dos impactos sobre pessoas e sociedade.",
+      "non_equivalence": "Não substitui revisão humana real nem garante contestabilidade por si só.",
+      "assumptions": "Requer controles, processos e evidências concretas.",
+      "scope_limit": "Governança e risco de IA."
+    },
+    {
+      "id": "XW-SRC10-DF-R09",
+      "source_id": "DISCIPLINE-SRC-10",
+      "target_record_id": "DF-R09",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O RMF fornece orientação de governança para responsabilidades e controles sobre sistemas de IA e seus usos.",
+      "non_equivalence": "Não especifica as permissões de cada ferramenta ou agente.",
+      "assumptions": "Requer contrato de autorização e logs no sistema implementado.",
+      "scope_limit": "Ações de agentes e sistemas de IA."
+    },
+    {
+      "id": "XW-SRC10-DF-R13",
+      "source_id": "DISCIPLINE-SRC-10",
+      "target_record_id": "DF-R13",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O RMF organiza atividades de mapear, medir e gerenciar riscos, apoiando avaliações com escopo e critérios explícitos.",
+      "non_equivalence": "As funções do RMF não são equivalentes às funções CC–RO.",
+      "assumptions": "Requer indicadores, método, evidência e revisão humana apropriados.",
+      "scope_limit": "Gestão de risco de IA."
+    },
+    {
+      "id": "XW-SRC11-DF-P15",
+      "source_id": "DISCIPLINE-SRC-11",
+      "target_record_id": "DF-P15",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O perfil GAI identifica riscos e ações sugeridas que envolvem pessoas, usos e contextos ao longo do ciclo de vida.",
+      "non_equivalence": "Perfil de risco não é certificação nem substitui governança contextual.",
+      "assumptions": "Requer avaliação por caso de uso e impacto.",
+      "scope_limit": "Sistemas generativos."
+    },
+    {
+      "id": "XW-SRC11-DF-R13",
+      "source_id": "DISCIPLINE-SRC-11",
+      "target_record_id": "DF-R13",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O perfil NIST GAI oferece categorias de risco e ações sugeridas que podem alimentar avaliações documentadas.",
+      "non_equivalence": "Não demonstra que um sistema específico executou ou mitigou tais ações.",
+      "assumptions": "Requer evidência por risco, sistema, versão e contexto.",
+      "scope_limit": "Avaliação e mitigação de risco em GAI."
+    },
+    {
+      "id": "XW-SRC12-DF-P07",
+      "source_id": "DISCIPLINE-SRC-12",
+      "target_record_id": "DF-P07",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O SSDF recomenda integrar práticas seguras ao ciclo de desenvolvimento e reduzir vulnerabilidades por mudanças repetíveis.",
+      "non_equivalence": "Recomendação não garante ausência de vulnerabilidades.",
+      "assumptions": "Requer adaptação ao SDLC, ameaça e cadeia de fornecimento.",
+      "scope_limit": "Desenvolvimento seguro de software."
+    },
+    {
+      "id": "XW-SRC12-DF-P11",
+      "source_id": "DISCIPLINE-SRC-12",
+      "target_record_id": "DF-P11",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O SSDF inclui práticas de proteção de ambientes, ferramentas e artefatos de desenvolvimento.",
+      "non_equivalence": "Não é um modelo completo de autorização de agentes.",
+      "assumptions": "Requer controles técnicos e evidência de aplicação.",
+      "scope_limit": "Segurança de desenvolvimento."
+    },
+    {
+      "id": "XW-SRC12-DF-R06",
+      "source_id": "DISCIPLINE-SRC-12",
+      "target_record_id": "DF-R06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O SSDF orienta práticas de segurança e gestão de fornecedores no desenvolvimento, complementando contratos de integração.",
+      "non_equivalence": "Não define todos os campos de um contrato distribuído.",
+      "assumptions": "Requer mapear controles específicos ao owner e à integração.",
+      "scope_limit": "Cadeia de desenvolvimento e fornecedores."
+    },
+    {
+      "id": "XW-SRC12-DF-R07",
+      "source_id": "DISCIPLINE-SRC-12",
+      "target_record_id": "DF-R07",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O SSDF trata proteção e integridade de componentes e artefatos, relevante para controles de mudança e recuperação.",
+      "non_equivalence": "Não substitui testes de idempotência, concorrência ou recuperação do sistema concreto.",
+      "assumptions": "Requer evidência de backup, restauração e migração.",
+      "scope_limit": "Ciclo de vida de software seguro."
+    },
+    {
+      "id": "XW-SRC13-DF-F05",
+      "source_id": "DISCIPLINE-SRC-13",
+      "target_record_id": "DF-F05",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "ISO/IEC 25010 fornece um modelo de características de qualidade que podem ser especificadas e avaliadas.",
+      "non_equivalence": "Modelo de qualidade não é evidência de que um produto atende às características.",
+      "assumptions": "Requer critérios e medidas por característica.",
+      "scope_limit": "Qualidade de produto de software e sistemas."
+    },
+    {
+      "id": "XW-SRC13-DF-P05",
+      "source_id": "DISCIPLINE-SRC-13",
+      "target_record_id": "DF-P05",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O modelo de qualidade pode apoiar separação entre requisitos de qualidade, implementação, avaliação e resultados.",
+      "non_equivalence": "Não substitui processos de V&V nem testes específicos.",
+      "assumptions": "Requer critérios de aceitação e evidência mensurável.",
+      "scope_limit": "Avaliação de qualidade."
+    },
+    {
+      "id": "XW-SRC13-DF-R13",
+      "source_id": "DISCIPLINE-SRC-13",
+      "target_record_id": "DF-R13",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "ISO/IEC 25010 fornece características para estruturar escopo e critérios de avaliação de produto.",
+      "non_equivalence": "Não prescreve por si só métricas para todo contexto.",
+      "assumptions": "Requer operacionalizar características e medidas.",
+      "scope_limit": "Avaliação de qualidade de produto."
+    },
+    {
+      "id": "XW-SRC14-DF-F04",
+      "source_id": "DISCIPLINE-SRC-14",
+      "target_record_id": "DF-F04",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "Shannon formaliza informação, incerteza e capacidade de canal, apoiando a dimensão quantitativa da representação.",
+      "non_equivalence": "Informação de Shannon não é significado semântico nem compreensão.",
+      "assumptions": "Requer separar conteúdo semântico de medida estatística de informação.",
+      "scope_limit": "Teoria matemática da comunicação."
+    },
+    {
+      "id": "XW-SRC15-DF-F03",
+      "source_id": "DISCIPLINE-SRC-15",
+      "target_record_id": "DF-F03",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "A cibernética de Wiener descreve feedback e regulação em sistemas biológicos e mecânicos, oferecendo um modelo para estados e respostas.",
+      "non_equivalence": "A síntese cibernética não prova que organismos e softwares tenham mecanismos idênticos.",
+      "assumptions": "Requer identificar variáveis, sensor, controlador, ação e realimentação concretos.",
+      "scope_limit": "Sistemas de controle e comunicação."
+    },
+    {
+      "id": "XW-SRC15-DF-P02",
+      "source_id": "DISCIPLINE-SRC-15",
+      "target_record_id": "DF-P02",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "Feedback e regulação oferecem mecanismos para corrigir desvios e preservar invariantes de funcionamento.",
+      "non_equivalence": "A preservação de invariantes depende do sistema e do controlador.",
+      "assumptions": "Requer explicitar variável controlada, referência, perturbação e estabilidade.",
+      "scope_limit": "Controle e regulação."
+    },
+    {
+      "id": "XW-SRC15-DF-P06",
+      "source_id": "DISCIPLINE-SRC-15",
+      "target_record_id": "DF-P06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "A cibernética destaca perturbação, ruído e resposta regulatória em sistemas com feedback.",
+      "non_equivalence": "Não equivale ao modelo formal de falhas parciais em sistemas distribuídos.",
+      "assumptions": "Requer separar ruído, falha, perturbação e incerteza.",
+      "scope_limit": "Sistemas regulados."
+    },
+    {
+      "id": "XW-SRC16-DF-P06",
+      "source_id": "DISCIPLINE-SRC-16",
+      "target_record_id": "DF-P06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "A lei da variedade requerida relaciona variedade do regulador, perturbação e variedade residual sob condições formais.",
+      "non_equivalence": "Não é um princípio sem condições nem se aplica sem definir variedade e regulador.",
+      "assumptions": "Requer reproduzir a derivação e o modelo de regulação do texto.",
+      "scope_limit": "Teoria da regulação e cibernética."
+    },
+    {
+      "id": "XW-SRC19-DF-L14",
+      "source_id": "DISCIPLINE-SRC-19",
+      "target_record_id": "DF-L14",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "Pearl formaliza diagramas causais e condições de identificabilidade, distinguindo inferência causal de associação estatística.",
+      "non_equivalence": "Um DAG causal depende de hipóteses; não se infere causalidade apenas por desenhar arestas.",
+      "assumptions": "Requer estrutura causal, variáveis, confundidores e critérios de identificação.",
+      "scope_limit": "Inferência causal."
+    },
+    {
+      "id": "XW-SRC19-DF-P09",
+      "source_id": "DISCIPLINE-SRC-19",
+      "target_record_id": "DF-P09",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "Diagramas causais ajudam a separar dependências temporais e causais de ciclos genéricos em grafos relacionais.",
+      "non_equivalence": "Grafos causais acíclicos não devem ser impostos a todo grafo do SOUL.",
+      "assumptions": "Requer distinguir grafo causal de grafo genealógico/relacional.",
+      "scope_limit": "Causalidade e teoria dos grafos."
+    },
+    {
+      "id": "XW-SRC19-DF-R03",
+      "source_id": "DISCIPLINE-SRC-19",
+      "target_record_id": "DF-R03",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "A abordagem de Pearl usa relações e condições explícitas para que inferências sejam válidas sob hipóteses declaradas.",
+      "non_equivalence": "A semântica de arestas causais não substitui todas as relações do CC–RO.",
+      "assumptions": "Requer tipar arestas e registrar pressupostos causais.",
+      "scope_limit": "Modelos causais."
+    },
+    {
+      "id": "XW-SRC20-DF-F06",
+      "source_id": "DISCIPLINE-SRC-20",
+      "target_record_id": "DF-F06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "Simon descreve limites de informação e capacidade de cálculo na escolha, apoiando a consideração de recursos finitos.",
+      "non_equivalence": "Racionalidade limitada é um modelo descritivo, não uma lei universal de decisão.",
+      "assumptions": "Requer identificar limites cognitivos, informacionais e computacionais do agente.",
+      "scope_limit": "Decisão e economia comportamental."
+    },
+    {
+      "id": "XW-SRC20-DF-P12",
+      "source_id": "DISCIPLINE-SRC-20",
+      "target_record_id": "DF-P12",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O modelo de Simon explicita simplificações e limites que condicionam o processo de escolha.",
+      "non_equivalence": "Não determina o procedimento correto para todo agente.",
+      "assumptions": "Requer declarar objetivos, restrições e critérios de satisfação.",
+      "scope_limit": "Decisão sob limites."
+    },
+    {
+      "id": "XW-SRC22-DF-P12",
+      "source_id": "DISCIPLINE-SRC-22",
+      "target_record_id": "DF-P12",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "Popper enfatiza hipóteses testáveis e risco empírico, apoiando a explicitação de condições e limites.",
+      "non_equivalence": "Falsificabilidade é uma proposta epistemológica debatida, não um algoritmo universal.",
+      "assumptions": "Requer especificar testes e possíveis refutações para cada classe de afirmação.",
+      "scope_limit": "Filosofia da ciência."
+    },
+    {
+      "id": "XW-SRC22-DF-P14",
+      "source_id": "DISCIPLINE-SRC-22",
+      "target_record_id": "DF-P14",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "A crítica por contraexemplos pode atualizar hipóteses sem apagar formulações históricas anteriores.",
+      "non_equivalence": "A filosofia popperiana não especifica o versionamento de dados ou software.",
+      "assumptions": "Requer manter histórico e distinguir refutação, revisão e mudança de escopo.",
+      "scope_limit": "Método científico e revisão de hipóteses."
+    },
+    {
+      "id": "XW-SRC22-DF-R10",
+      "source_id": "DISCIPLINE-SRC-22",
+      "target_record_id": "DF-R10",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "A distinção entre corroboração e prova apoia estados de validação provisórios e reabríveis.",
+      "non_equivalence": "Não define estados técnicos do SOUL nem critérios de teste de runtime.",
+      "assumptions": "Requer critérios próprios e evidência adequada ao tipo de alegação.",
+      "scope_limit": "Epistemologia e validação."
+    },
+    {
+      "id": "XW-SRC23-DF-P11",
+      "source_id": "DISCIPLINE-SRC-23",
+      "target_record_id": "DF-P11",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O código ACM estabelece princípios profissionais sobre evitar dano, honestidade, justiça, privacidade e responsabilidade.",
+      "non_equivalence": "Código profissional normativo não é lei científica nem substituto da legislação.",
+      "assumptions": "Requer interpretação contextual, governança e prestação de contas.",
+      "scope_limit": "Ética profissional em computação."
+    },
+    {
+      "id": "XW-SRC23-DF-P15",
+      "source_id": "DISCIPLINE-SRC-23",
+      "target_record_id": "DF-P15",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O código ACM orienta a consideração do bem público e dos stakeholders afetados por sistemas computacionais.",
+      "non_equivalence": "Não implementa por si só supervisão ou contestabilidade técnica.",
+      "assumptions": "Requer mecanismos de participação, revisão e recurso.",
+      "scope_limit": "Ética e impacto social."
+    },
+    {
+      "id": "XW-SRC23-DF-R09",
+      "source_id": "DISCIPLINE-SRC-23",
+      "target_record_id": "DF-R09",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O código ACM fornece critérios normativos para responsabilidade e conduta de profissionais e operadores.",
+      "non_equivalence": "Não especifica permissões técnicas ou logs de agentes.",
+      "assumptions": "Requer política de autorização e auditoria implementada.",
+      "scope_limit": "Governança profissional."
+    },
+    {
+      "id": "XW-SRC24-DF-F04",
+      "source_id": "DISCIPLINE-SRC-24",
+      "target_record_id": "DF-F04",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "A gramática formal de Chomsky trata representação estrutural da linguagem, oferecendo um caso de estudo para modelos formais de representação.",
+      "non_equivalence": "Uma teoria particular de sintaxe não equivale a uma teoria geral de representação ou significado.",
+      "assumptions": "Requer limitar o crosswalk à representação sintática e revisar controvérsias linguísticas.",
+      "scope_limit": "Linguística formal."
+    },
+    {
+      "id": "XW-SRC24-DF-P01",
+      "source_id": "DISCIPLINE-SRC-24",
+      "target_record_id": "DF-P01",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "A distinção entre estrutura gramatical e expressão observável ilustra a necessidade de separar representação e instância.",
+      "non_equivalence": "A teoria gerativa não é uma taxonomia geral de tipos de software.",
+      "assumptions": "Requer análise linguística específica e comparação formal.",
+      "scope_limit": "Representação linguística."
+    },
+    {
+      "id": "XW-SRC26-DF-F06",
+      "source_id": "DISCIPLINE-SRC-26",
+      "target_record_id": "DF-F06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "A teoria dos jogos formaliza decisões estratégicas sob conjuntos de estratégias e estruturas de utilidade.",
+      "non_equivalence": "O modelo não descreve toda decisão humana nem remove limitações reais de informação.",
+      "assumptions": "Requer explicitar jogadores, estratégias, informação e utilidade.",
+      "scope_limit": "Interação estratégica."
+    },
+    {
+      "id": "XW-SRC26-DF-P12",
+      "source_id": "DISCIPLINE-SRC-26",
+      "target_record_id": "DF-P12",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "Os resultados de teoria dos jogos dependem de hipóteses explícitas sobre preferências, informação e racionalidade.",
+      "non_equivalence": "Não se deve aplicar resultados fora das hipóteses do jogo modelado.",
+      "assumptions": "Requer formalizar o jogo e suas premissas.",
+      "scope_limit": "Modelagem estratégica."
+    },
+    {
+      "id": "XW-SRC28-DF-F02",
+      "source_id": "DISCIPLINE-SRC-28",
+      "target_record_id": "DF-F02",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "A teoria geral de sistemas fornece vocabulário para relações, organização e interdependência entre componentes.",
+      "non_equivalence": "Semelhança sistêmica não prova identidade de mecanismos entre domínios.",
+      "assumptions": "Requer modelar relações concretas e validar no domínio.",
+      "scope_limit": "Teoria geral de sistemas."
+    },
+    {
+      "id": "XW-SRC28-DF-P03",
+      "source_id": "DISCIPLINE-SRC-28",
+      "target_record_id": "DF-P03",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "A comparação sistêmica pode revelar correspondências estruturais, desde que as relações sejam tipadas e não inferidas por nomes.",
+      "non_equivalence": "O texto de Bertalanffy não fornece por si só a tipagem do grafo CC–RO.",
+      "assumptions": "Requer explicitar a relação comparada e suas condições de validade.",
+      "scope_limit": "Comparação interdisciplinar de sistemas."
+    }
+  ],
+  "crosswalks": [
+    {
+      "id": "XW-SRC02-DF-P04",
+      "source_id": "DISCIPLINE-SRC-02",
+      "target_record_id": "DF-P04",
+      "relation": "SUPPORTS",
+      "status": "VALIDATED",
+      "crosswalk_state": "VALIDATED_PARTIAL_SUPPORT",
+      "rationale": "O PROV-DM define entidades, atividades, agentes e derivações para expressar proveniência; isso oferece um mecanismo concreto para linhagem de registros.",
+      "non_equivalence": "Modelo de proveniência não prova a verdade do conteúdo nem é identidade ontológica com a RO.",
+      "assumptions": "Requer instâncias PROV válidas e identificação das fontes reais.",
+      "scope_limit": "Escopo restrito à representação e validação de proveniência.",
+      "evidence_refs": [
+        "https://www.w3.org/TR/prov-dm/"
+      ],
+      "validation": {
+        "reviewed_on": "2026-12-29",
+        "review_method": "Leitura da Recomendação W3C PROV-DM, abstract e seções de componentes 1–6, entidades/atividades/agentes, derivação e relações de proveniência.",
+        "decision": "VALIDATED_PARTIAL_SUPPORT",
+        "scope": "PROV-DM fornece modelo conceitual para representar proveniência e linhagem por entidades, atividades, agentes e derivações; suporta a parte de preservação de origem/linhagem do DF-P04.",
+        "limitations": "PROV-DM não prova a verdade do conteúdo, não define sozinho todos os campos exigidos pelo SOUL e depende das constraints complementares para validação de instâncias. DF-P04 permanece candidato."
+      }
+    },
+    {
+      "id": "XW-SRC02-DF-R03",
+      "source_id": "DISCIPLINE-SRC-02",
+      "target_record_id": "DF-R03",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "PROV-DM tipa relações de proveniência e suas direções, oferecendo uma base formal para exigir tipo, contexto e linhagem em arestas.",
+      "non_equivalence": "A taxonomia PROV não substitui a taxonomia relacional CC–RO.",
+      "assumptions": "Requer mapear cada relação PROV a um contrato específico sem colapsar tipos.",
+      "scope_limit": "Somente relações de proveniência, não todas as relações do grafo."
+    },
+    {
+      "id": "XW-SRC03-DF-P04",
+      "source_id": "DISCIPLINE-SRC-03",
+      "target_record_id": "DF-P04",
+      "relation": "SUPPORTS",
+      "status": "VALIDATED",
+      "crosswalk_state": "VALIDATED_PARTIAL_SUPPORT",
+      "rationale": "PROV-O formaliza classes e propriedades interoperáveis para representar proveniência e extensão por domínio.",
+      "non_equivalence": "Uma ontologia de proveniência não valida afirmações nem substitui o modelo genealógico CC–RO.",
+      "assumptions": "Requer instâncias e validação semântica no domínio de aplicação.",
+      "scope_limit": "Correspondência limitada à proveniência interoperável.",
+      "evidence_refs": [
+        "https://www.w3.org/TR/prov-o/"
+      ],
+      "validation": {
+        "reviewed_on": "2026-12-29",
+        "review_method": "Leitura da Recomendação W3C PROV-O, abstract e seções introdutórias sobre mapeamento PROV-DM para classes, propriedades e restrições OWL2.",
+        "decision": "VALIDATED_PARTIAL_SUPPORT",
+        "scope": "PROV-O expressa PROV-DM em classes e propriedades OWL2 para representar e intercambiar proveniência; suporta a parte de representação interoperável da linhagem do DF-P04.",
+        "limitations": "Ontologia não comprova atribuição correta, persistência em runtime ou verdade das afirmações. DF-P04 permanece candidato e exige campos SOUL adicionais."
+      }
+    },
+    {
+      "id": "XW-SRC03-DF-R03",
+      "source_id": "DISCIPLINE-SRC-03",
+      "target_record_id": "DF-R03",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "PROV-O oferece propriedades tipadas e extensíveis para relações entre entidades, atividades e agentes.",
+      "non_equivalence": "PROV-O não é uma taxonomia universal de todas as relações internas do SOUL.",
+      "assumptions": "Requer extensão de domínio e alinhamento de identidades.",
+      "scope_limit": "Somente relações representáveis no modelo PROV."
+    },
+    {
+      "id": "XW-SRC04-DF-L04",
+      "source_id": "DISCIPLINE-SRC-04",
+      "target_record_id": "DF-L04",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "A prova CAP formaliza limites de consistência e disponibilidade sob partições em um modelo assíncrono.",
+      "non_equivalence": "Não é o slogan simplificado 'escolher dois' nem uma lei universal de qualquer sistema.",
+      "assumptions": "Requer preservar as definições formais de consistência, disponibilidade, partição e as hipóteses de asynchrony.",
+      "scope_limit": "Somente sistemas distribuídos no modelo formal do artigo."
+    },
+    {
+      "id": "XW-SRC04-DF-P06",
+      "source_id": "DISCIPLINE-SRC-04",
+      "target_record_id": "DF-P06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O resultado CAP mostra por que partições e falhas parciais precisam ser tratadas explicitamente no desenho distribuído.",
+      "non_equivalence": "Não prescreve uma única estratégia de recuperação ou consistência.",
+      "assumptions": "Requer especificar o modelo de falhas e as garantias pretendidas.",
+      "scope_limit": "Relação de projeto sob o modelo CAP."
+    },
+    {
+      "id": "XW-SRC04-DF-R06",
+      "source_id": "DISCIPLINE-SRC-04",
+      "target_record_id": "DF-R06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O artigo evidencia a necessidade de declarar modelo de rede, consistência e comportamento durante partições em integrações distribuídas.",
+      "non_equivalence": "Não define por si só owner, timeout ou retry.",
+      "assumptions": "Requer complementação por protocolos e contratos concretos.",
+      "scope_limit": "Aplicável à modelagem de sistemas distribuídos."
+    },
+    {
+      "id": "XW-SRC05-DF-L02",
+      "source_id": "DISCIPLINE-SRC-05",
+      "target_record_id": "DF-L02",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "Turing fornece um modelo formal de computação e resultados sobre limites de decisão algorítmica.",
+      "non_equivalence": "A tese de Church–Turing não é um teorema derivado apenas da definição de máquina; computabilidade não equivale a inteligência.",
+      "assumptions": "Requer distinguir resultado formal de tese filosófica sobre calculabilidade efetiva.",
+      "scope_limit": "Problemas e modelos formais de computação."
+    },
+    {
+      "id": "XW-SRC05-DF-P12",
+      "source_id": "DISCIPLINE-SRC-05",
+      "target_record_id": "DF-P12",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O trabalho de Turing torna explícitos modelo de máquina, codificação e hipóteses ao estabelecer resultados de computabilidade.",
+      "non_equivalence": "Não oferece uma metodologia geral para todas as afirmações científicas.",
+      "assumptions": "Requer reconstrução do argumento formal completo.",
+      "scope_limit": "Escopo de computabilidade e decisão."
+    },
+    {
+      "id": "XW-SRC06-DF-L03",
+      "source_id": "DISCIPLINE-SRC-06",
+      "target_record_id": "DF-L03",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "Cook estabelece reduções polinomiais e um resultado fundamental de completude que fundamenta a classificação de complexidade.",
+      "non_equivalence": "Não resolve P versus NP e não fornece custo de runtime para qualquer algoritmo sem modelo de custo.",
+      "assumptions": "Requer preservar a formulação exata do problema e da redução.",
+      "scope_limit": "Complexidade computacional sob reduções formais."
+    },
+    {
+      "id": "XW-SRC06-DF-P12",
+      "source_id": "DISCIPLINE-SRC-06",
+      "target_record_id": "DF-P12",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O resultado de Cook depende de classes, reduções e modelos definidos, ilustrando a necessidade de declarar hipóteses formais.",
+      "non_equivalence": "Não é uma regra empírica de engenharia.",
+      "assumptions": "Requer revisão do texto original e da formulação SAT/TAUT usada.",
+      "scope_limit": "Somente argumentos formais de complexidade."
+    },
+    {
+      "id": "XW-SRC07-DF-L04",
+      "source_id": "DISCIPLINE-SRC-07",
+      "target_record_id": "DF-L04",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "FLP demonstra limites de terminação para consenso determinístico em um modelo assíncrono com processo defeituoso.",
+      "non_equivalence": "Não é impossibilidade de consenso em todo modelo síncrono, aleatorizado ou parcialmente síncrono.",
+      "assumptions": "Requer preservar modelo de falhas e hipótese de assincronia.",
+      "scope_limit": "Consenso distribuído sob o modelo FLP."
+    },
+    {
+      "id": "XW-SRC07-DF-P06",
+      "source_id": "DISCIPLINE-SRC-07",
+      "target_record_id": "DF-P06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "FLP mostra que projeto resiliente precisa explicitar falhas, liveness e garantias de progresso.",
+      "non_equivalence": "Não determina sozinho qual protocolo deve ser adotado.",
+      "assumptions": "Requer combinar com modelo de sincronismo e estratégia de recuperação.",
+      "scope_limit": "Sistemas de consenso e tolerância a falhas."
+    },
+    {
+      "id": "XW-SRC07-DF-R06",
+      "source_id": "DISCIPLINE-SRC-07",
+      "target_record_id": "DF-R06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O resultado justifica declarar owner, timeouts, retries e comportamento de falha em integrações que dependem de consenso.",
+      "non_equivalence": "O artigo não define os parâmetros operacionais específicos.",
+      "assumptions": "Requer protocolo e evidência de implementação separados.",
+      "scope_limit": "Integrações distribuídas sujeitas a falhas."
+    },
+    {
+      "id": "XW-SRC10-DF-P11",
+      "source_id": "DISCIPLINE-SRC-10",
+      "target_record_id": "DF-P11",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O NIST AI RMF inclui governança, responsabilidades e gestão de risco ao longo do ciclo de vida de IA.",
+      "non_equivalence": "Framework voluntário não é prova de segurança nem lei científica.",
+      "assumptions": "Requer adaptação ao contexto, risco, atores e autoridade do sistema.",
+      "scope_limit": "Governança de sistemas de IA."
+    },
+    {
+      "id": "XW-SRC10-DF-P15",
+      "source_id": "DISCIPLINE-SRC-10",
+      "target_record_id": "DF-P15",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O RMF orienta responsabilidades, accountability e consideração dos impactos sobre pessoas e sociedade.",
+      "non_equivalence": "Não substitui revisão humana real nem garante contestabilidade por si só.",
+      "assumptions": "Requer controles, processos e evidências concretas.",
+      "scope_limit": "Governança e risco de IA."
+    },
+    {
+      "id": "XW-SRC10-DF-R09",
+      "source_id": "DISCIPLINE-SRC-10",
+      "target_record_id": "DF-R09",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O RMF fornece orientação de governança para responsabilidades e controles sobre sistemas de IA e seus usos.",
+      "non_equivalence": "Não especifica as permissões de cada ferramenta ou agente.",
+      "assumptions": "Requer contrato de autorização e logs no sistema implementado.",
+      "scope_limit": "Ações de agentes e sistemas de IA."
+    },
+    {
+      "id": "XW-SRC10-DF-R13",
+      "source_id": "DISCIPLINE-SRC-10",
+      "target_record_id": "DF-R13",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O RMF organiza atividades de mapear, medir e gerenciar riscos, apoiando avaliações com escopo e critérios explícitos.",
+      "non_equivalence": "As funções do RMF não são equivalentes às funções CC–RO.",
+      "assumptions": "Requer indicadores, método, evidência e revisão humana apropriados.",
+      "scope_limit": "Gestão de risco de IA."
+    },
+    {
+      "id": "XW-SRC11-DF-P15",
+      "source_id": "DISCIPLINE-SRC-11",
+      "target_record_id": "DF-P15",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O perfil GAI identifica riscos e ações sugeridas que envolvem pessoas, usos e contextos ao longo do ciclo de vida.",
+      "non_equivalence": "Perfil de risco não é certificação nem substitui governança contextual.",
+      "assumptions": "Requer avaliação por caso de uso e impacto.",
+      "scope_limit": "Sistemas generativos."
+    },
+    {
+      "id": "XW-SRC11-DF-R13",
+      "source_id": "DISCIPLINE-SRC-11",
+      "target_record_id": "DF-R13",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O perfil NIST GAI oferece categorias de risco e ações sugeridas que podem alimentar avaliações documentadas.",
+      "non_equivalence": "Não demonstra que um sistema específico executou ou mitigou tais ações.",
+      "assumptions": "Requer evidência por risco, sistema, versão e contexto.",
+      "scope_limit": "Avaliação e mitigação de risco em GAI."
+    },
+    {
+      "id": "XW-SRC12-DF-P07",
+      "source_id": "DISCIPLINE-SRC-12",
+      "target_record_id": "DF-P07",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O SSDF recomenda integrar práticas seguras ao ciclo de desenvolvimento e reduzir vulnerabilidades por mudanças repetíveis.",
+      "non_equivalence": "Recomendação não garante ausência de vulnerabilidades.",
+      "assumptions": "Requer adaptação ao SDLC, ameaça e cadeia de fornecimento.",
+      "scope_limit": "Desenvolvimento seguro de software."
+    },
+    {
+      "id": "XW-SRC12-DF-P11",
+      "source_id": "DISCIPLINE-SRC-12",
+      "target_record_id": "DF-P11",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O SSDF inclui práticas de proteção de ambientes, ferramentas e artefatos de desenvolvimento.",
+      "non_equivalence": "Não é um modelo completo de autorização de agentes.",
+      "assumptions": "Requer controles técnicos e evidência de aplicação.",
+      "scope_limit": "Segurança de desenvolvimento."
+    },
+    {
+      "id": "XW-SRC12-DF-R06",
+      "source_id": "DISCIPLINE-SRC-12",
+      "target_record_id": "DF-R06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O SSDF orienta práticas de segurança e gestão de fornecedores no desenvolvimento, complementando contratos de integração.",
+      "non_equivalence": "Não define todos os campos de um contrato distribuído.",
+      "assumptions": "Requer mapear controles específicos ao owner e à integração.",
+      "scope_limit": "Cadeia de desenvolvimento e fornecedores."
+    },
+    {
+      "id": "XW-SRC12-DF-R07",
+      "source_id": "DISCIPLINE-SRC-12",
+      "target_record_id": "DF-R07",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O SSDF trata proteção e integridade de componentes e artefatos, relevante para controles de mudança e recuperação.",
+      "non_equivalence": "Não substitui testes de idempotência, concorrência ou recuperação do sistema concreto.",
+      "assumptions": "Requer evidência de backup, restauração e migração.",
+      "scope_limit": "Ciclo de vida de software seguro."
+    },
+    {
+      "id": "XW-SRC13-DF-F05",
+      "source_id": "DISCIPLINE-SRC-13",
+      "target_record_id": "DF-F05",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "ISO/IEC 25010 fornece um modelo de características de qualidade que podem ser especificadas e avaliadas.",
+      "non_equivalence": "Modelo de qualidade não é evidência de que um produto atende às características.",
+      "assumptions": "Requer critérios e medidas por característica.",
+      "scope_limit": "Qualidade de produto de software e sistemas."
+    },
+    {
+      "id": "XW-SRC13-DF-P05",
+      "source_id": "DISCIPLINE-SRC-13",
+      "target_record_id": "DF-P05",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O modelo de qualidade pode apoiar separação entre requisitos de qualidade, implementação, avaliação e resultados.",
+      "non_equivalence": "Não substitui processos de V&V nem testes específicos.",
+      "assumptions": "Requer critérios de aceitação e evidência mensurável.",
+      "scope_limit": "Avaliação de qualidade."
+    },
+    {
+      "id": "XW-SRC13-DF-R13",
+      "source_id": "DISCIPLINE-SRC-13",
+      "target_record_id": "DF-R13",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "ISO/IEC 25010 fornece características para estruturar escopo e critérios de avaliação de produto.",
+      "non_equivalence": "Não prescreve por si só métricas para todo contexto.",
+      "assumptions": "Requer operacionalizar características e medidas.",
+      "scope_limit": "Avaliação de qualidade de produto."
+    },
+    {
+      "id": "XW-SRC14-DF-F04",
+      "source_id": "DISCIPLINE-SRC-14",
+      "target_record_id": "DF-F04",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "Shannon formaliza informação, incerteza e capacidade de canal, apoiando a dimensão quantitativa da representação.",
+      "non_equivalence": "Informação de Shannon não é significado semântico nem compreensão.",
+      "assumptions": "Requer separar conteúdo semântico de medida estatística de informação.",
+      "scope_limit": "Teoria matemática da comunicação."
+    },
+    {
+      "id": "XW-SRC15-DF-F03",
+      "source_id": "DISCIPLINE-SRC-15",
+      "target_record_id": "DF-F03",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "A cibernética de Wiener descreve feedback e regulação em sistemas biológicos e mecânicos, oferecendo um modelo para estados e respostas.",
+      "non_equivalence": "A síntese cibernética não prova que organismos e softwares tenham mecanismos idênticos.",
+      "assumptions": "Requer identificar variáveis, sensor, controlador, ação e realimentação concretos.",
+      "scope_limit": "Sistemas de controle e comunicação."
+    },
+    {
+      "id": "XW-SRC15-DF-P02",
+      "source_id": "DISCIPLINE-SRC-15",
+      "target_record_id": "DF-P02",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "Feedback e regulação oferecem mecanismos para corrigir desvios e preservar invariantes de funcionamento.",
+      "non_equivalence": "A preservação de invariantes depende do sistema e do controlador.",
+      "assumptions": "Requer explicitar variável controlada, referência, perturbação e estabilidade.",
+      "scope_limit": "Controle e regulação."
+    },
+    {
+      "id": "XW-SRC15-DF-P06",
+      "source_id": "DISCIPLINE-SRC-15",
+      "target_record_id": "DF-P06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "A cibernética destaca perturbação, ruído e resposta regulatória em sistemas com feedback.",
+      "non_equivalence": "Não equivale ao modelo formal de falhas parciais em sistemas distribuídos.",
+      "assumptions": "Requer separar ruído, falha, perturbação e incerteza.",
+      "scope_limit": "Sistemas regulados."
+    },
+    {
+      "id": "XW-SRC16-DF-P06",
+      "source_id": "DISCIPLINE-SRC-16",
+      "target_record_id": "DF-P06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "A lei da variedade requerida relaciona variedade do regulador, perturbação e variedade residual sob condições formais.",
+      "non_equivalence": "Não é um princípio sem condições nem se aplica sem definir variedade e regulador.",
+      "assumptions": "Requer reproduzir a derivação e o modelo de regulação do texto.",
+      "scope_limit": "Teoria da regulação e cibernética."
+    },
+    {
+      "id": "XW-SRC19-DF-L14",
+      "source_id": "DISCIPLINE-SRC-19",
+      "target_record_id": "DF-L14",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "Pearl formaliza diagramas causais e condições de identificabilidade, distinguindo inferência causal de associação estatística.",
+      "non_equivalence": "Um DAG causal depende de hipóteses; não se infere causalidade apenas por desenhar arestas.",
+      "assumptions": "Requer estrutura causal, variáveis, confundidores e critérios de identificação.",
+      "scope_limit": "Inferência causal."
+    },
+    {
+      "id": "XW-SRC19-DF-P09",
+      "source_id": "DISCIPLINE-SRC-19",
+      "target_record_id": "DF-P09",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "Diagramas causais ajudam a separar dependências temporais e causais de ciclos genéricos em grafos relacionais.",
+      "non_equivalence": "Grafos causais acíclicos não devem ser impostos a todo grafo do SOUL.",
+      "assumptions": "Requer distinguir grafo causal de grafo genealógico/relacional.",
+      "scope_limit": "Causalidade e teoria dos grafos."
+    },
+    {
+      "id": "XW-SRC19-DF-R03",
+      "source_id": "DISCIPLINE-SRC-19",
+      "target_record_id": "DF-R03",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "A abordagem de Pearl usa relações e condições explícitas para que inferências sejam válidas sob hipóteses declaradas.",
+      "non_equivalence": "A semântica de arestas causais não substitui todas as relações do CC–RO.",
+      "assumptions": "Requer tipar arestas e registrar pressupostos causais.",
+      "scope_limit": "Modelos causais."
+    },
+    {
+      "id": "XW-SRC20-DF-F06",
+      "source_id": "DISCIPLINE-SRC-20",
+      "target_record_id": "DF-F06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "Simon descreve limites de informação e capacidade de cálculo na escolha, apoiando a consideração de recursos finitos.",
+      "non_equivalence": "Racionalidade limitada é um modelo descritivo, não uma lei universal de decisão.",
+      "assumptions": "Requer identificar limites cognitivos, informacionais e computacionais do agente.",
+      "scope_limit": "Decisão e economia comportamental."
+    },
+    {
+      "id": "XW-SRC20-DF-P12",
+      "source_id": "DISCIPLINE-SRC-20",
+      "target_record_id": "DF-P12",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O modelo de Simon explicita simplificações e limites que condicionam o processo de escolha.",
+      "non_equivalence": "Não determina o procedimento correto para todo agente.",
+      "assumptions": "Requer declarar objetivos, restrições e critérios de satisfação.",
+      "scope_limit": "Decisão sob limites."
+    },
+    {
+      "id": "XW-SRC22-DF-P12",
+      "source_id": "DISCIPLINE-SRC-22",
+      "target_record_id": "DF-P12",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "Popper enfatiza hipóteses testáveis e risco empírico, apoiando a explicitação de condições e limites.",
+      "non_equivalence": "Falsificabilidade é uma proposta epistemológica debatida, não um algoritmo universal.",
+      "assumptions": "Requer especificar testes e possíveis refutações para cada classe de afirmação.",
+      "scope_limit": "Filosofia da ciência."
+    },
+    {
+      "id": "XW-SRC22-DF-P14",
+      "source_id": "DISCIPLINE-SRC-22",
+      "target_record_id": "DF-P14",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "A crítica por contraexemplos pode atualizar hipóteses sem apagar formulações históricas anteriores.",
+      "non_equivalence": "A filosofia popperiana não especifica o versionamento de dados ou software.",
+      "assumptions": "Requer manter histórico e distinguir refutação, revisão e mudança de escopo.",
+      "scope_limit": "Método científico e revisão de hipóteses."
+    },
+    {
+      "id": "XW-SRC22-DF-R10",
+      "source_id": "DISCIPLINE-SRC-22",
+      "target_record_id": "DF-R10",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "A distinção entre corroboração e prova apoia estados de validação provisórios e reabríveis.",
+      "non_equivalence": "Não define estados técnicos do SOUL nem critérios de teste de runtime.",
+      "assumptions": "Requer critérios próprios e evidência adequada ao tipo de alegação.",
+      "scope_limit": "Epistemologia e validação."
+    },
+    {
+      "id": "XW-SRC23-DF-P11",
+      "source_id": "DISCIPLINE-SRC-23",
+      "target_record_id": "DF-P11",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O código ACM estabelece princípios profissionais sobre evitar dano, honestidade, justiça, privacidade e responsabilidade.",
+      "non_equivalence": "Código profissional normativo não é lei científica nem substituto da legislação.",
+      "assumptions": "Requer interpretação contextual, governança e prestação de contas.",
+      "scope_limit": "Ética profissional em computação."
+    },
+    {
+      "id": "XW-SRC23-DF-P15",
+      "source_id": "DISCIPLINE-SRC-23",
+      "target_record_id": "DF-P15",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O código ACM orienta a consideração do bem público e dos stakeholders afetados por sistemas computacionais.",
+      "non_equivalence": "Não implementa por si só supervisão ou contestabilidade técnica.",
+      "assumptions": "Requer mecanismos de participação, revisão e recurso.",
+      "scope_limit": "Ética e impacto social."
+    },
+    {
+      "id": "XW-SRC23-DF-R09",
+      "source_id": "DISCIPLINE-SRC-23",
+      "target_record_id": "DF-R09",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "O código ACM fornece critérios normativos para responsabilidade e conduta de profissionais e operadores.",
+      "non_equivalence": "Não especifica permissões técnicas ou logs de agentes.",
+      "assumptions": "Requer política de autorização e auditoria implementada.",
+      "scope_limit": "Governança profissional."
+    },
+    {
+      "id": "XW-SRC24-DF-F04",
+      "source_id": "DISCIPLINE-SRC-24",
+      "target_record_id": "DF-F04",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "A gramática formal de Chomsky trata representação estrutural da linguagem, oferecendo um caso de estudo para modelos formais de representação.",
+      "non_equivalence": "Uma teoria particular de sintaxe não equivale a uma teoria geral de representação ou significado.",
+      "assumptions": "Requer limitar o crosswalk à representação sintática e revisar controvérsias linguísticas.",
+      "scope_limit": "Linguística formal."
+    },
+    {
+      "id": "XW-SRC24-DF-P01",
+      "source_id": "DISCIPLINE-SRC-24",
+      "target_record_id": "DF-P01",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "A distinção entre estrutura gramatical e expressão observável ilustra a necessidade de separar representação e instância.",
+      "non_equivalence": "A teoria gerativa não é uma taxonomia geral de tipos de software.",
+      "assumptions": "Requer análise linguística específica e comparação formal.",
+      "scope_limit": "Representação linguística."
+    },
+    {
+      "id": "XW-SRC26-DF-F06",
+      "source_id": "DISCIPLINE-SRC-26",
+      "target_record_id": "DF-F06",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "A teoria dos jogos formaliza decisões estratégicas sob conjuntos de estratégias e estruturas de utilidade.",
+      "non_equivalence": "O modelo não descreve toda decisão humana nem remove limitações reais de informação.",
+      "assumptions": "Requer explicitar jogadores, estratégias, informação e utilidade.",
+      "scope_limit": "Interação estratégica."
+    },
+    {
+      "id": "XW-SRC26-DF-P12",
+      "source_id": "DISCIPLINE-SRC-26",
+      "target_record_id": "DF-P12",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "Os resultados de teoria dos jogos dependem de hipóteses explícitas sobre preferências, informação e racionalidade.",
+      "non_equivalence": "Não se deve aplicar resultados fora das hipóteses do jogo modelado.",
+      "assumptions": "Requer formalizar o jogo e suas premissas.",
+      "scope_limit": "Modelagem estratégica."
+    },
+    {
+      "id": "XW-SRC28-DF-F02",
+      "source_id": "DISCIPLINE-SRC-28",
+      "target_record_id": "DF-F02",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "A teoria geral de sistemas fornece vocabulário para relações, organização e interdependência entre componentes.",
+      "non_equivalence": "Semelhança sistêmica não prova identidade de mecanismos entre domínios.",
+      "assumptions": "Requer modelar relações concretas e validar no domínio.",
+      "scope_limit": "Teoria geral de sistemas."
+    },
+    {
+      "id": "XW-SRC28-DF-P03",
+      "source_id": "DISCIPLINE-SRC-28",
+      "target_record_id": "DF-P03",
+      "relation": "POTENTIAL_CROSSWALK_TO",
+      "status": "PROPOSED",
+      "crosswalk_state": "CANDIDATE_UNVALIDATED",
+      "rationale": "A comparação sistêmica pode revelar correspondências estruturais, desde que as relações sejam tipadas e não inferidas por nomes.",
+      "non_equivalence": "O texto de Bertalanffy não fornece por si só a tipagem do grafo CC–RO.",
+      "assumptions": "Requer explicitar a relação comparada e suas condições de validade.",
+      "scope_limit": "Comparação interdisciplinar de sistemas."
+    }
+  ],
+  "validated_crosswalks": [
+    {
+      "id": "XW-SRC02-DF-P04",
+      "source_id": "DISCIPLINE-SRC-02",
+      "target_record_id": "DF-P04",
+      "relation": "SUPPORTS",
+      "status": "VALIDATED",
+      "crosswalk_state": "VALIDATED_PARTIAL_SUPPORT",
+      "rationale": "O PROV-DM define entidades, atividades, agentes e derivações para expressar proveniência; isso oferece um mecanismo concreto para linhagem de registros.",
+      "non_equivalence": "Modelo de proveniência não prova a verdade do conteúdo nem é identidade ontológica com a RO.",
+      "assumptions": "Requer instâncias PROV válidas e identificação das fontes reais.",
+      "scope_limit": "Escopo restrito à representação e validação de proveniência.",
+      "evidence_refs": [
+        "https://www.w3.org/TR/prov-dm/"
+      ],
+      "validation": {
+        "reviewed_on": "2026-12-29",
+        "review_method": "Leitura da Recomendação W3C PROV-DM, abstract e seções de componentes 1–6, entidades/atividades/agentes, derivação e relações de proveniência.",
+        "decision": "VALIDATED_PARTIAL_SUPPORT",
+        "scope": "PROV-DM fornece modelo conceitual para representar proveniência e linhagem por entidades, atividades, agentes e derivações; suporta a parte de preservação de origem/linhagem do DF-P04.",
+        "limitations": "PROV-DM não prova a verdade do conteúdo, não define sozinho todos os campos exigidos pelo SOUL e depende das constraints complementares para validação de instâncias. DF-P04 permanece candidato."
+      }
+    },
+    {
+      "id": "XW-SRC03-DF-P04",
+      "source_id": "DISCIPLINE-SRC-03",
+      "target_record_id": "DF-P04",
+      "relation": "SUPPORTS",
+      "status": "VALIDATED",
+      "crosswalk_state": "VALIDATED_PARTIAL_SUPPORT",
+      "rationale": "PROV-O formaliza classes e propriedades interoperáveis para representar proveniência e extensão por domínio.",
+      "non_equivalence": "Uma ontologia de proveniência não valida afirmações nem substitui o modelo genealógico CC–RO.",
+      "assumptions": "Requer instâncias e validação semântica no domínio de aplicação.",
+      "scope_limit": "Correspondência limitada à proveniência interoperável.",
+      "evidence_refs": [
+        "https://www.w3.org/TR/prov-o/"
+      ],
+      "validation": {
+        "reviewed_on": "2026-12-29",
+        "review_method": "Leitura da Recomendação W3C PROV-O, abstract e seções introdutórias sobre mapeamento PROV-DM para classes, propriedades e restrições OWL2.",
+        "decision": "VALIDATED_PARTIAL_SUPPORT",
+        "scope": "PROV-O expressa PROV-DM em classes e propriedades OWL2 para representar e intercambiar proveniência; suporta a parte de representação interoperável da linhagem do DF-P04.",
+        "limitations": "Ontologia não comprova atribuição correta, persistência em runtime ou verdade das afirmações. DF-P04 permanece candidato e exige campos SOUL adicionais."
+      }
+    }
+  ]
+}

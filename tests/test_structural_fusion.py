@@ -29,6 +29,38 @@ def profile(node_id, owner="N04", **overrides):
 
 
 class StructuralFusionTests(unittest.TestCase):
+    def test_canonical_registry_binds_matrix_to_every_federated_nucleus(self):
+        from pathlib import Path
+        import json
+        root = Path(__file__).resolve().parents[1]
+        registry = json.loads((root / "data" / "ccro-soul-structural-fusion.v1.json").read_text(encoding="utf-8"))
+        result = validate_registry(registry)
+        self.assertTrue(result["valid"], result["findings"])
+        self.assertEqual(result["nucleus_count"], 8)
+        self.assertEqual({n["id"] for n in registry["nuclei"]}, {*(f"N0{i}" for i in range(1, 8)), "SARA"})
+        for nucleus in registry["nuclei"]:
+            self.assertEqual(nucleus["matrix_governance"]["matrix_id"], "CCRO-27-POSITION-UNIFIED-001")
+            self.assertEqual(nucleus["matrix_governance"]["runtime_binding_state"], "PENDING_OWNER_ADAPTER")
+
+    def test_matrix_reference_requires_inheritance_on_every_federated_nucleus(self):
+        registry = {
+            "nodes": [], "edges": [], "proposals": [],
+            "nuclei": [{"id": "N01", "structure": ["gateway"], "function": "host", "relation": {"peers": []},
+                        "governance_refs": {}, "fruit_refs": []}],
+            "genealogy": {"foundations": [], "principles": [], "laws": [], "rules": [], "mechanisms": [], "links": []},
+            "fruits": [], "source_refs": [],
+            "operational_matrix_ref": {
+                "record_id": "CCRO-27-POSITION-UNIFIED-001",
+                "schema_path": "schemas/ccro-27-position-matrix.v1.schema.json",
+                "data_path": "data/ccro-27-position-matrix.v1.json",
+                "status": "CANDIDATE_NOT_CANONIZED"
+            }
+        }
+        result = validate_registry(registry)
+        codes = {item["code"] for item in result["findings"]}
+        self.assertIn("NUCLEUS_MATRIX_INHERITANCE_MISSING", codes)
+        self.assertIn("MATRIX_FEDERATION_OWNER_COVERAGE_INCOMPLETE", codes)
+
     def test_same_owner_and_same_contract_is_only_a_candidate(self):
         result = score_affinity(profile("A"), profile("B"))
         self.assertEqual(result["classification"], "SAME_FUNCTION_CANDIDATE")

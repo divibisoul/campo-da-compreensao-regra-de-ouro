@@ -1,0 +1,16 @@
+{
+  "scope": "LOCAL_ENGINE_REVIEW_ROUTING; NO_SEMANTIC_OR_FEDERATED_EXECUTION",
+  "source_file": "records/evidence/ccro-local-impact-20261229/local-impact-routing.full.json.gz",
+  "uncompressed_sha256": "d7ad39f1e3172970af1f7b58e7b4714619afec59b8e4b15706b69cae5c4596fa",
+  "compressed_sha256": "bcc9da7b0c04a61ca926200a823c45982805569d2501ff23486c8024af358945",
+  "graph_sha256": "b707b48da3cd090638b53f0270db170ff65ea069568970a48512555af10f81ea",
+  "source_cycle_id": "CYC-b4d54b6cec72404c99abbe1261e81f95",
+  "visited_nodes": 158,
+  "traversed_directed_relations": 673,
+  "review_frontier_entries": 645,
+  "prioritized_targets": 27,
+  "unmapped_review_nodes": 131,
+  "existing_horizon_targets": 402,
+  "cycle_executed": false,
+  "reopen_trigger": "New evidence, node, relation, source or scope; saturation, conflict or dependency change."
+}

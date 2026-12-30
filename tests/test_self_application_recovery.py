@@ -63,6 +63,13 @@ class SelfApplicationRecoveryTests(unittest.TestCase):
         item["manifestation"]["ci_status"] = "PENDING"
         self.assertIn("CI_NOT_VERIFIED:" + item["id"], validate_recovery_register(mutated))
 
+    def test_global_reopen_triggers_include_perspective_gap_and_retrospective_descent(self):
+        triggers = self.register["global_reopen_triggers"]
+        self.assertTrue(any("A→B/B→A" in item for item in triggers))
+        self.assertTrue(any("UNKNOWN" in item and "NOT_DEFINED" in item for item in triggers))
+        self.assertTrue(any("descida retrospectiva" in item for item in triggers))
+        self.assertTrue(any("perna federada" in item for item in triggers))
+
     def test_validator_accepts_current_fail_closed_register(self):
         self.assertEqual(validate_recovery_register(self.register), [])
 

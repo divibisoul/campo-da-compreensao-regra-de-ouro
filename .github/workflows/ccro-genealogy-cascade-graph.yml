@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - feat/ccro-genealogy-cascade-graph-20261228
+      - feat/ccro-dual-triune-operation-20261229
 
 permissions:
   contents: read
@@ -20,6 +21,16 @@ jobs:
           python-version: "3.12"
       - name: Install package
         run: python -m pip install -e .
+      - name: Run genealogy graph tests (focused dual-triune gate)
+        run: python -m unittest discover -s tests -p "test_genealogy_graph.py" -v
+      - name: Run generative genealogy and fruit-feedback tests
+        run: python -m unittest discover -s tests -p "test_generative_genealogy.py" -v
+      - name: Run engine integration tests
+        run: python -m unittest discover -s tests -p "test_engine_v2.py" -v
+      - name: Run semantic horizon-cycle tests
+        run: python -m unittest discover -s tests -p "test_horizon_semantic_cycles.py" -v
+      - name: Run packaged relational-model parity tests
+        run: python -m unittest discover -s tests -p "test_packaged_model.py" -v
       - name: Run complete unit test suite
         run: python -m unittest discover -s tests -v
       - name: Build distributable wheel
@@ -33,7 +44,106 @@ jobs:
           wheel = next(Path("dist").glob("ccro_cycle_engine-*.whl"))
           with ZipFile(wheel) as archive:
               module = archive.read("ccro_cycle/genealogy_graph.py").decode("utf-8")
+              for name in ("ccro-27-position-matrix.v1.json", "ccro-prompt-v4-candidate-genealogy.v1.json", "relational-core.v1.json"):
+                  assert archive.read("ccro_cycle/data/" + name) == Path("data", name).read_bytes(), name
           assert "def validate_genealogy_graph(" in module
           assert "def append_genealogy_layer(" in module
-          print({"wheel": wheel.name, "genealogy_graph_packaged": True})
+          assert "def validate_ccro_operation_topology(" in module
+          import json
+          from ccro_cycle.genealogy_graph import validate_ccro_operation_topology, validate_genealogy_graph, validate_self_control_architecture
+          from ccro_cycle.genealogy_graph import validate_rule_family_inventory
+          from ccro_cycle.genealogy_graph import validate_discipline_fplr_inventory
+          from ccro_cycle.genealogy_graph import validate_discipline_primary_sources
+          from ccro_cycle.genealogy_graph import NODE_STATUSES
+          from ccro_cycle.genealogy_graph import GAP_STATUSES
+          assert "NOT_DEMONSTRATED" in GAP_STATUSES
+          assert "NOT_DEMONSTRATED" in NODE_STATUSES
+          graph = json.loads(Path("data/ccro-prompt-v4-candidate-genealogy.v1.json").read_text(encoding="utf-8"))
+          topology = validate_ccro_operation_topology(graph)
+          assert topology["valid"], topology["findings"]
+          genealogy = validate_genealogy_graph(graph)
+          assert genealogy["valid"], genealogy["findings"]
+          self_control = validate_self_control_architecture(graph)
+          assert self_control["valid"], self_control["findings"]
+          assert graph["operation_topology"]["duality"] == "AUDIT_AND_RESTRUCTURE"
+          assert graph["operation_topology"]["triune"] == "DUAL_PLUS_EXECUTION"
+          nodes = {item["id"]: item for item in graph["nodes"]}
+          assert nodes["CAP-ROG-01"]["kind"] == "CAPABILITY"
+          assert nodes["PRIN-RECIP-01"]["kind"] == "PRINCIPLE"
+          assert nodes["PROC-RECIP-01"]["kind"] == "PROCESS"
+          assert all(f"M{i:02d}" in nodes for i in range(1, 11))
+          assert all(f"DG-{i:02d}" in nodes for i in range(1, 8))
+          assert "M11" not in nodes
+          ro_alias_ids = [f"F_ro-{i}" for i in range(1, 7)] + [f"P_ro-{i}" for i in range(1, 8)] + [f"L_ro-{i}" for i in range(1, 8)] + [f"R_ro-{i}" for i in range(1, 6)]
+          assert all(node_id in nodes for node_id in ro_alias_ids)
+          assert nodes["R_ro-5"]["status"] == "BLOCKED_SOURCE"
+          assert "GAP-RO-GATE-1-2-UNIVERSES" in nodes
+          self_control_meta = graph["self_control_architecture"]
+          assert self_control_meta["mode_counts"] == {"organs": 19, "gates": 3, "claim_states": 8, "total": 30}
+          assert len(self_control_meta["audit_dimension_node_ids"]) == 14
+          assert len(self_control_meta["p1_layer_node_ids"]) == 5
+          assert len(self_control_meta["nutrition_class_node_ids"]) == 6
+          assert nodes["RO-ORG-18"]["source_record"]["t1_mapping_state"] == "VARIANTS_PRESERVED_NO_EXCLUSIVE_SELECTION"
+          family_inventory = validate_rule_family_inventory(graph)
+          assert family_inventory["valid"], family_inventory["findings"]
+          family_meta = graph["rule_family_inventory"]
+          assert len(family_meta["family_node_ids"]) == 18
+          assert len(family_meta["failure_mode_node_ids"]) == 5
+          assert len(family_meta["lifecycle_stage_node_ids"]) == 10
+          assert len(family_meta["recursive_relation_node_ids"]) == 4
+          malformed_graph = json.loads(json.dumps(graph))
+          malformed_graph["edges"][0]["source_id"] = []
+          assert not validate_genealogy_graph(malformed_graph)["valid"]
+          assert "GAP-CCRO-FAM-RG-CROSSWALK" in nodes
+          discipline_inventory = validate_discipline_fplr_inventory(graph)
+          assert discipline_inventory["valid"], discipline_inventory["findings"]
+          discipline_meta = graph["discipline_fplr_inventory"]
+          assert len(discipline_meta["foundation_node_ids"]) == 6
+          assert len(discipline_meta["principle_node_ids"]) == 15
+          assert len(discipline_meta["law_node_ids"]) == 14
+          assert len(discipline_meta["rule_node_ids"]) == 16
+          assert len(discipline_meta["domain_catalog"]) == 15
+          assert discipline_meta["primary_source_per_record_recovered"] == 1
+          primary_sources = validate_discipline_primary_sources(graph)
+          assert primary_sources["valid"], primary_sources["findings"]
+          source_meta = graph["discipline_primary_sources"]
+          assert len(source_meta["source_node_ids"]) == 28
+          assert source_meta["primary_source_per_df_fplr_record_mapped"] == 1
+          assert source_meta["candidate_crosswalk_count"] == 47
+          assert source_meta["semantic_crosswalks_validated"] == 2
+          assert all(
+              edge["status"] == "PROPOSED" and edge["crosswalk_state"] == "CANDIDATE_UNVALIDATED"
+              and edge.get("rationale") and edge.get("non_equivalence")
+              for edge in graph["edges"] if edge.get("crosswalk_state") == "CANDIDATE_UNVALIDATED"
+          )
+          assert "DISCIPLINE-PRIMARY-SOURCE-REGISTER-001" in nodes
+          assert nodes["DISCIPLINE-SRC-04"]["source_record"]["epistemic_type"] == "IMPOSSIBILITY_RESULT_UNDER_STATED_MODEL"
+          assert nodes["DISCIPLINE-SRC-10"]["source_record"]["source_type"] == "VOLUNTARY_PUBLIC_RISK_FRAMEWORK"
+          assert nodes["DISCIPLINE-SRC-01"]["source_record"]["source_type"] == "CONSENSUS_BASED_BODY_OF_KNOWLEDGE"
+          assert nodes["DISCIPLINE-SRC-14"]["source_record"]["epistemic_type"] == "MATHEMATICAL_INFORMATION_THEORY"
+          assert nodes["DISCIPLINE-SRC-17"]["source_record"]["epistemic_type"] == "BIOPHYSICAL_NEURON_MODEL"
+          assert nodes["DISCIPLINE-SRC-22"]["source_record"]["epistemic_type"] == "EPISTEMOLOGICAL_PROPOSAL"
+          assert nodes["DISCIPLINE-SRC-28"]["source_record"]["epistemic_type"] == "GENERAL_SYSTEMS_THEORY_SYNTHESIS"
+          validated_prov = [e for e in graph["edges"] if e.get("crosswalk_state") == "VALIDATED_PARTIAL_SUPPORT"]
+          assert len(validated_prov) == 2
+          assert all(e["relation"] == "SUPPORTS" and e["status"] == "VALIDATED" and e["evidence_refs"] for e in validated_prov)
+          assert nodes["DF-P04"]["status"] == "CANDIDATE"
+          assert nodes["DF-P04"]["source_support_state"] == "PARTIAL_VALIDATED"
+          assert len(nodes["DF-P04"]["source_support_edge_ids"]) == 2
+          assert nodes["DISCIPLINE-PRIMARY-SOURCE-REGISTER-001"]["source_record"]["primary_source_per_df_fplr_record_mapped"] == 1
+          assert all(f"GAP-{i:03d}" in nodes for i in range(1, 11))
+          assert nodes["GAP-004"]["status"] == "BLOCKED_SOURCE"
+          assert nodes["GAP-010"]["status"] == "NOT_DEMONSTRATED"
+          assert nodes["R_ro-5"]["kind"] == "RULE"
+          assert ("R_ro-5", "GAP-RO-GATE-1-2-UNIVERSES", "DEPENDS_ON") in {
+              (edge["source_id"], edge["target_id"], edge["relation"]) for edge in graph["edges"]
+          }
+          import hashlib
+          relational_model = json.loads(Path("data/relational-core.v1.json").read_text(encoding="utf-8"))
+          for relative_path in ("src/ccro_cycle/relational_core.py", "tests/test_generative_genealogy.py"):
+              source_bytes = Path(relative_path).read_bytes()
+              git_blob_sha = hashlib.sha1(b"blob " + str(len(source_bytes)).encode() + b"\0" + source_bytes).hexdigest()
+              declared = next(item["git_blob_sha1"] for item in relational_model["source_refs"] if item["path"] == relative_path)
+              assert declared == git_blob_sha, {"path": relative_path, "declared": declared, "actual": git_blob_sha}
+          print({"wheel": wheel.name, "genealogy_graph_packaged": True, "dual_triune_topology_valid": True, "source_provenance_valid": True})
           PY

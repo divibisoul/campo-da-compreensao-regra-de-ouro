@@ -24,7 +24,7 @@
     },
     {
       "path": "src/ccro_cycle/engine_v2.py",
-      "git_blob_sha1": "3ae22c19499a1dd731b46175156dca635e47b0e6",
+      "git_blob_sha1": "9aa77f3ef7695fda3e70fa7dce1a91fb041f5c0a",
       "role": "Existing global cycle owner and CLI; self-audit source."
     },
     {
@@ -34,17 +34,17 @@
     },
     {
       "path": "src/ccro_cycle/relational_core.py",
-      "git_blob_sha1": "800f38ea69c1b990f53da0de8e8e61b3ec572801",
+      "git_blob_sha1": "166fdf4bbed198fb5dc7bfa19a65403c2d145937",
       "role": "Dual-triune model and rule contract validator; self-audit source."
     },
     {
       "path": "src/ccro_cycle/manifestation.py",
-      "git_blob_sha1": "7969ab88029ef23c38d6c6c01f22cb0b1e931cf1",
+      "git_blob_sha1": "88f9180226d60c5843a5aa824816e34aacfc6827",
       "role": "Evidence-bound manifestation and hash-chain validator; self-audit source."
     },
     {
       "path": "tests/test_engine_v2.py",
-      "git_blob_sha1": "e0b4c6185ee11e8f327643575883ae0df90c8ef4",
+      "git_blob_sha1": "a1768cdbae8184e42d95a32e4435eb27c90b7aba",
       "role": "Engine preflight and no-side-effect tests."
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "path": "tests/test_horizon_semantic_cycles.py",
-      "git_blob_sha1": "a701ddd1c008fedf3e77143a5aed937baa5bc723",
+      "git_blob_sha1": "a14f12ee1b25184a50bd25a1d1fe995875f81d71",
       "role": "Recursive self-application and semantic cycle tests."
     },
     {
@@ -74,7 +74,7 @@
     },
     {
       "path": "tests/test_global_horizon_inventory.py",
-      "git_blob_sha1": "3483440d21a39d09b9fee4ea93aaede66c9542c1",
+      "git_blob_sha1": "83356af0751c0ee5b987d62be0e35d502c452b05",
       "role": "Self-audit test suite."
     },
     {
@@ -99,7 +99,7 @@
     },
     {
       "path": "tests/test_generative_genealogy.py",
-      "git_blob_sha1": "6672452bb79a396b9f7fef7e65ecaa5ab6aea889",
+      "git_blob_sha1": "72e16bb6e14650a1a4af6730c1f95e86e4efcd93",
       "role": "Tests for generative genealogy, recursive mechanism audits and epistemic transitions."
     },
     {
@@ -109,7 +109,7 @@
     },
     {
       "path": "docs/CCRO-FOUNDATION-GENEALOGY-2026-12-27.md",
-      "git_blob_sha1": "07c223f9ff722ea187e10e8834c700348b1bdeec",
+      "git_blob_sha1": "3414d8a465f4f5cb50dd1b7fb603a4d67aef5442",
       "role": "recursive foundation genealogy and explicit blockers"
     },
     {
@@ -141,6 +141,21 @@
       "path": "docs/SOUL-DUAL-TRIAD-FEDERATED-RELATIONAL-FABRIC-v1.md",
       "git_blob_sha1": "f1e46bfe433c00a24d08a9675b157da44e9d5ef1",
       "role": "Architecture rationale, topology, recursion and evidence boundaries."
+    },
+    {
+      "path": "data/engine-config.v1.json",
+      "git_blob_sha1": "13ea3551c1ae870f937d76ab5cd113feef4d570c",
+      "role": "Recovered U1 gate order and explicitly provisional operational checks."
+    },
+    {
+      "path": "data/manifestations.v6.json",
+      "git_blob_sha1": "0675e2190b39096b55ff97fc115ccaaca299bad1",
+      "role": "User-defined gate nonterminal semantics and claim-state names/axis contract."
+    },
+    {
+      "path": "docs/CCRO-P3-GATES-AND-30-MODES-2026-12-28.md",
+      "git_blob_sha1": "291f6c3c1d65fd919e734a278dad449f39741d40",
+      "role": "P3 source recovery, gate-order contract, and 1-30-1 implementation rationale."
     }
   ],
   "nuclei": [
@@ -1267,7 +1282,8 @@
           "F-BS-001",
           "P-VL-001",
           "LAW-RELATIONAL-001",
-          "RULE-CCRO-RECURSIVE-001"
+          "RULE-CCRO-RECURSIVE-001",
+          "RULE-UNIVERSAL-CCRO-APPLICATION-001"
         ],
         "interactions": [
           {
@@ -1304,6 +1320,13 @@
             "target_ref": "FRUIT-RELATIONAL-002",
             "relation_kind": "FRUIT_TO_FRUIT_INTERACTION",
             "status": "HYPOTHESIS"
+          },
+          {
+            "id": "FRUIT-INTERACTION-006",
+            "fruit_ref": "FRUIT-RELATIONAL-001",
+            "target_ref": "RULE-UNIVERSAL-CCRO-APPLICATION-001",
+            "relation_kind": "FEEDBACK_TO_UNIVERSAL_APPLICATION_RULE",
+            "status": "NOT_OBSERVED"
           }
         ],
         "effects_tracking": "REQUIRED_BEFORE_PROMOTION",

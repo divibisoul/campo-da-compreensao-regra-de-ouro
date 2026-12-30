@@ -260,3 +260,70 @@ Portanto:
 4. Identificar duplicatas, especializações, extensões, tensões e contradições por relações tipadas.
 5. Recuperar os prompts literais ausentes da Biblioteca/conversas de origem; manter os 54 resumos como alvos, nunca como substitutos.
 6. Atualizar aditivamente a genealogia candidata e seus crosswalks; qualquer integração runtime exige contrato, ownership, testes e read-back próprios.
+
+
+
+## 11. Reauditoria cruzada das versões-fonte e do mapa MAR — 2026-12-29
+
+A comparação integral dos quatro arquivos-fonte do repositório confirmou uma linhagem aditiva, mas também uma colisão de numeração no arquivo sem sufixo. Os hashes, contagens e aliases estáveis estão registrados em `docs/CCRO-DUAL-TRIUNE-OPERATIONAL-INVARIANT-2026-12-29.md`, seções 11–13. Não renumerar nem fundir silenciosamente as fontes.
+
+A planilha `Mapa_Dependencias_CC_v2_Reciprocidade_extracao.txt` representa 115 nós, 313 relações e 23 casos listados; a aba `Arestas_298` e a aba `18_Testes` conservam nomes históricos desatualizados. O MAR v1.1 anterior registra 112 nós, 298 relações e 18 casos. A versão v2 adiciona a aba `Reciprocidade_v1`, que documenta `CAP-ROG-01`, `PRIN-RECIP-01` e `PROC-RECIP-01` em estado conceitual/proposto, sem runtime. O mapa mantém CORE-01..13, T01..T14 e matriz histórica bloqueados por fonte; P01..P32 são heterogêneos e não podem preencher as raízes por inferência.
+
+A aba de reciprocidade explicita ferramenta→Campo, Campo→ferramenta, ferramenta↔ferramenta e Campo→si mesmo. Ela também preserva M07 como Núcleo Metacognitivo e PROC-RECIP-01 como processo coordenador proposto, não M11. Esses registros serão crosswalkados com CCRO-UE sem duplicação.
+
+A desambiguação obrigatória agora distingue: (a) duas frentes de auditoria em 51.3; (b) três frentes de investigação em 51.7; (c) assimilação universal no adendo 49; (d) causa–efeito no adendo 50; (e) auditoria↔reestruturação como dualidade operacional atual; (f) dual+execução como triuno. Os itens (a)–(d) não são sinônimos de (e) ou (f).
+
+Os snapshots NOU-RGO e o protocolo RGO-00..12 permanecem históricos/propostos, com seus próprios limites de evidência. A recuperação dos arquivos não promove automaticamente os seus mecanismos a runtime atual.
+
+
+## 12. Integração parcial do MAR ao grafo CC–RO — estado verificável
+
+A branch cumulativa agora incorpora ao grafo CC–RO 21 nós e 39 relações derivados da aba `Reciprocidade_v1`, dos módulos M01–M10 e das funções DG-01–DG-07. Os registros preservam seus IDs originais e estados: `CAP-ROG-01` (capacidade conceitual), `PRIN-RECIP-01` (princípio proposto), `PROC-RECIP-01` (processo não implementado), M01–M10 (definições recebidas) e DG-01–DG-07 (especificações funcionais recebidas).
+
+O grafo CC–RO resultante tem 115 nós e 206 relações; não é o mesmo grafo MAR de 115 nós e 313 relações. Não declarar importação integral do MAR. O crosswalk preserva M07 como auditor metacognitivo, M09 como orquestrador e PROC-RECIP-01 como processo coordenador proposto, sem M11.
+
+**Execução:** CI #40 no HEAD de código `99d391b3e09ee3aa5f3a1ef6b3661cfc308c1339` aprovou 339 testes, construção do wheel e validação de empacotamento/proveniência. O HEAD mais recente `310be169d90c726616478ed702f3999d64347f9d` possui CI #41 em andamento no momento deste registro. Esta evidência não equivale à integração runtime global.
+
+
+## 13. Estado do grafo após integração dos aliases RO
+
+Os 25 identificadores F_ro/P_ro/L_ro/R_ro da seção 12 da habilidade universal foram adicionados ao grafo como aliases de origem, com 39 arestas genealógicas candidatas, 31 crosswalks potenciais e um GAP explícito para R_ro-5 (Gate 1=2 universos). Vinte e quatro registros permanecem RECEIVED; R_ro-5 permanece BLOCKED_SOURCE. Nenhum alias foi promovido a ID global canônico. O grafo CC–RO passa a 141 nós/277 relações; este grafo não é o MAR v2 de 115 nós/313 relações.
+
+O inventário `CCRO-RULE-FAMILY-INVENTORY-001` contém 18 famílias conceituais, não 18 novos IDs RG. As associações a RG são candidatas e requerem Auditoria de Conflitos, Tocha, formulações originais e proveniência. Não alocar números RG por inferência. O snapshot registra 127 regras indexadas, 168 registros Tocha, 6 formulações canônicas ausentes, 4 IDs referenciados não registrados e 0 ciclos executados naquele inventário; não tratar esses números como estado atual sem reauditoria da fonte.
+
+
+## 14. Integração do inventário de famílias de regras
+
+O grafo CC–RO agora contém 18 nós `RULE_FAMILY` distintos de IDs RG, cinco modos de falha do processo, dez itens de ciclo de vida e quatro relações recursivas CC×RO, RO×CC, CC×CC e RO×RO. As associações família→órgão permanecem `POTENTIAL_CROSSWALK_TO` e `CANDIDATE_ASSOCIATION_REQUIRES_AC`. Os candidate_rg_ids são preservados como metadados; não foram materializados como regras canônicas nem receberam numeração nova.
+
+Os dez itens de ciclo de vida mantêm sua ordem na fonte, mas não formam uma sequência canônica da Regra de Ouro. Os cinco modos de falha do processo não são os cinco riscos da Esfera Autoimune. O crosswalk das famílias para RG/Tocha permanece GAP até Auditoria de Conflitos e recuperação das formulações originais.
+
+O grafo CC–RO está em 247 nós/486 relações. CI #70 aprovou 350 testes completos e todas as verificações focadas, wheel e proveniência. Isso valida os contratos estruturais no escopo do repositório, não as associações candidatas nem runtime federado global.
+
+
+## 15. Registro candidato interdisciplinar F/P/L/R
+
+O grafo agora preserva 51 candidatos transversais: 6 fundamentos, 15 princípios, 14 leis/restrições e 16 regras, além de 15 domínios nomeados no catálogo. Todos permanecem `CANDIDATE / SUMMARY_ONLY`; não foram inventados IDs canônicos para os domínios sem ID na fonte. As 14 leis conservam o tipo epistemológico individual (`law_kind`). Nenhuma genealogia F→P→L→R foi criada sem fonte primária por item.
+
+O gap `GAP-DISCIPLINE-PRIMARY-SOURCES-CROSSWALK` impede promoção antes de recuperar fontes primárias, escopo, limites, condições de falha, evidência e relações semânticas. CI #76 aprovou 351 testes e o pacote 0.7.0; isso valida estrutura e preservação, não validação científica dos candidatos. O grafo CC–RO tem 300 nós/538 relações.
+
+
+## 16. Fontes externas recuperadas e estado do crosswalk
+
+O registro `data/ccro-discipline-primary-sources.v1.json` contém 13 fontes normativas, formais, empíricas e de engenharia: SWEBOK V4.0a; W3C PROV-DM/PROV-O; CAP (Gilbert–Lynch); Turing; Cook; FLP; backpropagation; Transformer; NIST AI RMF 1.0; NIST AI 600-1; NIST SSDF 1.1; ISO/IEC 25010:2023. Cada fonte registra escopo, tipo epistemológico, contribuição e limitações.
+
+As fontes foram recuperadas, mas ainda não foram associadas a DF-F/P/L/R individuais como suporte validado. O estado é `UNMAPPED_SOURCE_REVIEW_PENDING`; o gap de crosswalk permanece bloqueado. CI #84 aprovou 352 testes e o pacote 0.7.0. O grafo CC–RO está em 314 nós/552 relações.
+
+
+## 17. Segunda expansão das fontes externas
+
+O registro de fontes foi ampliado para 28 itens em 15 áreas, incluindo informação, cibernética, teoria da regulação, neurofisiologia, neuropsicologia, causalidade, decisão, evolução, epistemologia, ética, linguística, autopoiese, teoria dos jogos, termodinâmica e teoria geral dos sistemas. Cada novo nó preserva tipo epistemológico, escopo e limitações.
+
+Nenhuma das 28 fontes está ainda mapeada como suporte validado a DF-F/P/L/R individual. O crosswalk continua bloqueado até revisão por fonte. O grafo está em 329 nós/567 relações; CI #94 aprovou 352 testes completos, wheel e proveniência.
+
+
+## 18. Crosswalks candidatos de fontes para F/P/L/R
+
+Foram registradas 49 relações fonte→DF-F/P/L/R, conectando 20 das 28 fontes. Após revisão direta das Recomendações W3C, 47 permanecem `POTENTIAL_CROSSWALK_TO / PROPOSED / CANDIDATE_UNVALIDATED` e duas foram classificadas como `SUPPORTS / VALIDATED_PARTIAL_SUPPORT` para DF-P04. Cada relação conserva justificativa, não-equivalência, pressupostos e limite de escopo.
+
+O registro mantém `semantic_crosswalks_validated = 2` e apenas um registro DF-F/P/L/R com suporte parcial validado. DF-P04 continua CANDIDATE; nenhum vínculo `DERIVES_FROM` foi criado. Oito fontes continuam sem proposta de crosswalk. O gap global permanece BLOCKED_SOURCE. CI #119 aprovou 354 testes e verifica os estados e evidências. Grafo: 329 nós/616 relações.

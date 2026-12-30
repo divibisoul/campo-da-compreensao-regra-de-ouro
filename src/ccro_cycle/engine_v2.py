@@ -13,6 +13,24 @@ from typing import Any
 
 ENGINE_VERSION = "0.6.0"
 NONTERMINAL_RECOVERY = "TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE"
+EXPECTED_GATE_SEQUENCE = ("GATE-1", "GATE-2", "GATE-3")
+EXPECTED_GATE_CONTRACT = {
+    "GATE-1": {
+        "name": "Minério de verdade",
+        "question": "É minério de verdade?",
+        "user_defined_criteria": ("origem", "evidência"),
+    },
+    "GATE-2": {
+        "name": "Evolução sem abuso",
+        "question": "Pode evoluir sem virar abuso?",
+        "user_defined_criteria": ("limites", "cobertura", "riscos", "duplicações", "conflitos"),
+    },
+    "GATE-3": {
+        "name": "Completude",
+        "question": "A mudança está completa?",
+        "user_defined_criteria": ("identidade", "finalidade", "testes", "aposentadoria"),
+    },
+}
 
 def now() -> str:
     return datetime.now(timezone.utc).isoformat()
@@ -166,12 +184,24 @@ def build_global_reapplication_targets(
     manifestations: dict[str, Any],
     organ_inventory: dict[str, Any] | None = None,
     repository_root: Path | None = None,
+    gate_criteria: list[dict[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
     if organ_inventory is None:
         inventory_path = Path(__file__).resolve().parents[2] / "data" / "ccro-rule-family-inventory.v1.json"
         organ_inventory = load_json(inventory_path)
     organ_audit = audit_organ_inventory(organ_inventory, repository_root)
     organ_section = organ_inventory["organ_inventory"]
+    semantic_manifest = manifestations
+    if not all(key in manifestations for key in ("gate_nonterminal_semantics","claim_state_definitions","claim_state_axis_contract")):
+        semantic_roots = []
+        if repository_root is not None:
+            semantic_roots.append(repository_root)
+        semantic_roots.append(Path(__file__).resolve().parents[2])
+        for semantic_root in semantic_roots:
+            semantic_path = semantic_root / "data" / "manifestations.v6.json"
+            if semantic_path.exists():
+                semantic_manifest = load_json(semantic_path)
+                break
     targets: list[dict[str, Any]] = []
     def add(target_id: str, target_type: str, label: str, **metadata: Any) -> None:
         targets.append({"target_id":target_id,"target_type":target_type,"label":label,**metadata})
@@ -232,12 +262,49 @@ def build_global_reapplication_targets(
     for extra in rules_doc.get("additional_horizon_targets", []):
         add(extra["id"],extra.get("target_type","additional_horizon_target"),extra.get("label",extra["id"]))
     add("CLAIM-STATUS-MODEL","epistemic_model","Classificação epistemológica aplicada a afirmações (claims), não a entidades")
+    claim_state_defs = {
+        item.get("id"): item for item in semantic_manifest.get("claim_state_definitions", [])
+        if isinstance(item, dict) and isinstance(item.get("id"), str)
+    }
+    axis_contract = semantic_manifest.get("claim_state_axis_contract", {})
     for i in range(1,9):
-        add(f"STATE-SLOT-{i:02d}","claim_state_slot","Estado epistemológico de claim; definição canônica pendente",
-            structure_id="CC-1-30-1",component_role="claim_state_slot",canonicality="BLOCKED_SOURCE",cycle_executed=False)
-    for i in range(1,4):
-        add(f"GATE-{i}","gate","Critérios canônicos pendentes",
-            structure_id="CC-1-30-1",component_role="gate",canonicality="BLOCKED_SOURCE",cycle_executed=False)
+        state_id = f"STATE-SLOT-{i:02d}"
+        state = claim_state_defs.get(state_id)
+        if state:
+            add(state_id,"claim_state_slot",state.get("name",state_id),
+                structure_id="CC-1-30-1",component_role="claim_state_slot",
+                state_meaning=state.get("meaning"),
+                model_axis_variant=state.get("axis"),
+                axis_assignment_status="NOT_USER_CANONICAL",
+                axis_contract=axis_contract,
+                canonicality="USER_DEFINED_NAME_AND_MEANING_RECOVERED",
+                cycle_executed=False)
+        else:
+            add(state_id,"claim_state_slot","Definição de claim-state pendente",
+                structure_id="CC-1-30-1",component_role="claim_state_slot",
+                canonicality="BLOCKED_SOURCE",cycle_executed=False)
+    gate_criteria_by_id = {
+        item.get("id"): item for item in (gate_criteria or [])
+        if isinstance(item, dict) and isinstance(item.get("id"), str)
+    }
+    gate_definitions = {
+        item.get("id"): item for item in semantic_manifest.get("gate_nonterminal_semantics", [])
+        if isinstance(item, dict) and isinstance(item.get("id"), str)
+    }
+    for gate_id in EXPECTED_GATE_SEQUENCE:
+        gate = gate_definitions.get(gate_id, {})
+        criteria = gate_criteria_by_id.get(gate_id, {})
+        add(gate_id,"gate",gate.get("name",gate_id),
+            structure_id="CC-1-30-1",component_role="gate",
+            sequence_index=gate.get("cc_mode_index"),
+            question=criteria.get("question"),
+            user_defined_criteria=criteria.get("user_defined_criteria", []),
+            proposed_operational_checks=criteria.get("proposed_operational_checks", []),
+            failure_route=gate.get("failure_route",[]),
+            never=gate.get("never",[]),
+            canonicality="USER_DEFINED_GATE_SOURCE_RECOVERED",
+            operational_check_status=criteria.get("operational_check_status","PROPOSED_NOT_CANONICAL"),
+            cycle_executed=False)
     for organ in organ_section["organs"]:
         organ_id, organ_name, organ_definition = organ[:3]
         add(organ_id,"ccro_organ",organ_name,
@@ -247,8 +314,8 @@ def build_global_reapplication_targets(
             source_provenance_state=organ_audit["source_provenance_state"],
             inventory_record_id=organ_audit["record_id"],inventory_status=organ_audit["inventory_status"],
             canonicality="BLOCKED_SOURCE",
-            semantic_review_state="RECEIVED_NOT_SEMANTICALLY_REVIEWED",
-            five_layers_state="CONTENT_PENDING_FOR_ALL_19",cycle_executed=False)
+            semantic_review_state=organ_audit["semantic_review_state"],
+            five_layers_state=organ_audit["five_layers_state"],cycle_executed=False)
     for i in range(1,15):
         add(f"T{i:02d}","original_dimension_slot",f"T{i:02d} — definição canônica original não recuperada",
             namespace="T01-T14",canonicality="BLOCKED_SOURCE",cycle_executed=False)
@@ -305,6 +372,71 @@ def route_for_finding(item_id: str, finding: dict[str, Any]) -> dict[str, Any]:
             "canonical_source_recovered":False,"cycle_executed":False,
             "status":"ROTA_ALTERNATIVA_ATIVA","created_at":now()}
 
+def validate_gate_contract(cycle_input: dict[str, Any], config: dict[str, Any]) -> list[dict[str, Any]]:
+    """Validate only the three user-defined gate identities, criteria and order."""
+    findings: list[dict[str, Any]] = []
+    gate_criteria = config.get("gate_criteria")
+    if not isinstance(gate_criteria,list) or len(gate_criteria)!=3:
+        findings.append({"code":"GATE_CRITERIA_MISSING","detail":"Os três critérios U1 dos portões precisam estar carregados."})
+    else:
+        configured_gate_ids = [
+            item.get("id") if isinstance(item,dict) else None for item in gate_criteria
+        ]
+        if tuple(configured_gate_ids) != EXPECTED_GATE_SEQUENCE:
+            findings.append({
+                "code":"GATE_CRITERIA_ORDER_INVALID",
+                "detail":f"Critérios devem seguir {list(EXPECTED_GATE_SEQUENCE)}; recebido {configured_gate_ids}.",
+                "expected_gate_ids":list(EXPECTED_GATE_SEQUENCE),
+                "actual_gate_ids":configured_gate_ids,
+            })
+        for index,item in enumerate(gate_criteria):
+            if not isinstance(item,dict):
+                findings.append({
+                    "code":"GATE_CRITERIA_INCOMPLETE",
+                    "detail":f"gate_criteria[{index}] precisa ser um objeto.",
+                })
+                continue
+            gate_id = item.get("id")
+            expected_contract = EXPECTED_GATE_CONTRACT.get(gate_id)
+            if (not isinstance(item.get("question"),str) or not item.get("question").strip()
+                or not isinstance(item.get("user_defined_criteria"),list)
+                or not item.get("user_defined_criteria")):
+                findings.append({
+                    "code":"GATE_CRITERIA_INCOMPLETE",
+                    "detail":f"gate_criteria[{index}] precisa de pergunta e critérios U1 explícitos.",
+                })
+            elif expected_contract and (
+                item.get("name") != expected_contract["name"]
+                or item.get("question") != expected_contract["question"]
+                or tuple(item.get("user_defined_criteria",[])) != expected_contract["user_defined_criteria"]
+                or item.get("sequence_index") != index + 1
+            ):
+                findings.append({
+                    "code":"GATE_CRITERIA_CONTENT_INVALID",
+                    "detail":f"{gate_id} não corresponde ao contrato U1 recuperado.",
+                    "expected":expected_contract,
+                    "actual":{
+                        "name":item.get("name"),
+                        "question":item.get("question"),
+                        "user_defined_criteria":item.get("user_defined_criteria"),
+                    },
+                })
+    gate_results = cycle_input.get("gate_results")
+    if isinstance(gate_results,list) and len(gate_results)==3:
+        result_gate_ids = [
+            item.get("gate_id") if isinstance(item,dict) else None for item in gate_results
+        ]
+        if tuple(result_gate_ids) != EXPECTED_GATE_SEQUENCE:
+            findings.append({
+                "code":"GATE_RESULT_ORDER_INVALID",
+                "detail":f"Resultados devem seguir {list(EXPECTED_GATE_SEQUENCE)}; recebido {result_gate_ids}.",
+                "expected_gate_ids":list(EXPECTED_GATE_SEQUENCE),
+                "actual_gate_ids":result_gate_ids,
+            })
+    
+    return findings
+
+
 def validate_cycle_artifacts(cycle_input: dict[str, Any], config: dict[str, Any], targets: list[dict[str, Any]], evidence_dir: Path) -> list[dict[str, Any]]:
     findings=[]
     auth=cycle_input.get("authorization",{})
@@ -321,8 +453,7 @@ def validate_cycle_artifacts(cycle_input: dict[str, Any], config: dict[str, Any]
         ok,reason=verify_evidence_refs(source_refs,evidence_dir)
         if not ok:
             findings.append({"code":"SOURCE_EVIDENCE_UNVERIFIED","detail":reason})
-    if not isinstance(config.get("gate_criteria"),list) or len(config["gate_criteria"])!=3:
-        findings.append({"code":"GATE_CRITERIA_MISSING","detail":"Critérios canônicos dos três portões não recuperados."})
+    findings.extend(validate_gate_contract(cycle_input, config))
     if not isinstance(config.get("sdtan_phases"),list) or len(config["sdtan_phases"])!=9:
         findings.append({"code":"SDTAN_DEFINITIONS_MISSING","detail":"Definições canônicas das nove fases SDTAN não recuperadas."})
     if not isinstance(config.get("audit_dimensions"),list) or len(config["audit_dimensions"])!=14:
@@ -380,10 +511,81 @@ def validate_cycle_artifacts(cycle_input: dict[str, Any], config: dict[str, Any]
                 break
     return findings
 
+def inspect_cumulative_governance(*, relational_preflight: dict[str, Any] | None = None) -> dict[str, Any]:
+    """Read-only, opt-in structural preflight of existing candidate registries.
+
+    This does NOT execute matrix positions, apply a genealogy rule to a rung,
+    validate a semantic claim, or create a new persistence authority.
+    """
+    from importlib.resources import files
+    from .genealogy_graph import validate_genealogy_graph, expansion_frontier, validate_relational_lineage, validate_sandhi_extension, SANDHI_SOURCE, SANDHI_SOURCE_SHA256
+    from .matrix_27 import validate_27_position_matrix
+
+    resources = {
+        "genealogy": ("ccro-prompt-v4-candidate-genealogy.v1.json", validate_genealogy_graph),
+        "matrix": ("ccro-27-position-matrix.v1.json", validate_27_position_matrix),
+    }
+    result = {"status": "PASS", "scope": "STRUCTURAL_CANDIDATE_PREFLIGHT_ONLY",
+              "semantic_execution": False, "findings": [], "artifacts": {}}
+    root = Path(__file__).resolve().parents[2]
+    for name, (filename, validate) in resources.items():
+        try:
+            raw = files("ccro_cycle.data").joinpath(filename).read_bytes()
+            artifact = json.loads(raw)
+            checked = validate(artifact)
+            source = root / "data" / filename
+            if source.is_file() and source.read_bytes() != raw:
+                result["findings"].append({"code": "CUMULATIVE_RESOURCE_PARITY_MISMATCH",
+                                           "artifact": name})
+            result["artifacts"][name] = {
+                "sha256": hashlib.sha256(raw).hexdigest(),
+                "state": artifact.get("state", artifact.get("status")),
+                "validation": checked,
+            }
+            if name == "genealogy" and checked.get("valid") is True:
+                result["artifacts"][name]["unresolved_frontier"] = expansion_frontier(artifact)
+                result["findings"].extend({**f, "artifact": "genealogy"}
+                                          for f in validate_sandhi_extension(artifact, required=True))
+                sandhi_source = root / SANDHI_SOURCE
+                if sandhi_source.is_file() and hashlib.sha256(sandhi_source.read_bytes()).hexdigest() != SANDHI_SOURCE_SHA256:
+                    result["findings"].append({"code": "SANDHI_SOURCE_PARITY_MISMATCH", "artifact": "genealogy"})
+                packaged_core = files("ccro_cycle.data").joinpath("relational-core.v1.json").read_bytes()
+                root_core = root / "data" / "relational-core.v1.json"
+                active_raw = root_core.read_bytes() if root_core.is_file() else packaged_core
+                if active_raw != packaged_core:
+                    result["findings"].append({"code": "CUMULATIVE_RESOURCE_PARITY_MISMATCH",
+                                               "artifact": "relational-core"})
+                if relational_preflight is not None:
+                    # Re-read the actual model selected and provenance-checked by
+                    # the existing cycle preflight, not an unrelated package copy.
+                    if relational_preflight.get("status") != "PASS":
+                        raise ValueError("Active relational preflight has not passed.")
+                    ref = relational_preflight["source_ref"]
+                    active_path = (root / ref["path"]).resolve()
+                    if (root / "data").resolve() not in active_path.parents:
+                        raise ValueError("Active relational model is outside data/.")
+                    active_raw = active_path.read_bytes()
+                    if hashlib.sha256(active_raw).hexdigest() != ref["sha256"]:
+                        result["findings"].append({"code": "LINEAGE_ACTIVE_SOURCE_CHANGED",
+                                                   "artifact": "relational-core"})
+                active = json.loads(active_raw)
+                line_findings = validate_relational_lineage(artifact, active_model=active)
+                if line_findings:
+                    result["findings"].extend({**finding, "artifact": "relational-core"} for finding in line_findings)
+            if checked.get("valid") is not True:
+                result["findings"].append({"code": "CUMULATIVE_REGISTRY_INVALID", "artifact": name})
+        except (OSError, ValueError, TypeError, KeyError, RecursionError) as exc:
+            result["findings"].append({"code": "CUMULATIVE_REGISTRY_UNREADABLE",
+                                       "artifact": name, "detail": str(exc)})
+    if result["findings"]:
+        result["status"] = "BLOCKED"
+    return result
+
+
 def cycle(item_id: str, tocha_path: Path, rules_path: Path, config_path: Path,
           manifestations_path: Path, runtime_dir: Path, cycle_input_path: Path|None=None,
           evidence_dir: Path|None=None, relational_core_model_path: Path|None=None,
-          organ_inventory_path: Path|None=None) -> dict[str, Any]:
+          organ_inventory_path: Path|None=None, *, require_cumulative_governance: bool=False) -> dict[str, Any]:
     # Lazy import avoids a module cycle: horizon reuses verify_evidence_refs from this engine.
     from .horizon import load_relational_core_preflight
     relational_preflight = load_relational_core_preflight(relational_core_model_path)
@@ -407,6 +609,14 @@ def cycle(item_id: str, tocha_path: Path, rules_path: Path, config_path: Path,
             "started_at": now(),
             "finished_at": now(),
         }
+    cumulative_preflight = inspect_cumulative_governance(relational_preflight=relational_preflight) if require_cumulative_governance else None
+    if cumulative_preflight is not None and cumulative_preflight["status"] != "PASS":
+        return {"cycle_id": "CYC-" + uuid.uuid4().hex, "engine_version": ENGINE_VERSION,
+                "item_id": item_id, "status": "BLOCKED_CUMULATIVE_GOVERNANCE_PREFLIGHT",
+                "relational_core_preflight": relational_preflight,
+                "cumulative_governance_preflight": cumulative_preflight,
+                "cycle_executed": False, "global_reapplication_state": "NOT_ENQUEUED",
+                "terminal_blocked": True}
     tocha=load_json(tocha_path); rules_doc=load_json(rules_path); config=load_json(config_path)
     manifestations=load_json(manifestations_path)
     inventory_path = organ_inventory_path or (Path(__file__).resolve().parents[2] / "data" / "ccro-rule-family-inventory.v1.json")
@@ -415,7 +625,7 @@ def cycle(item_id: str, tocha_path: Path, rules_path: Path, config_path: Path,
     cycle_input=load_json(cycle_input_path) if cycle_input_path else {}
     rules_by_id={r["id"]:r for r in rules_doc.get("rules",[])}
     inventory=audit_inventory(tocha,rules_doc)
-    targets=build_global_reapplication_targets(rules_doc,manifestations,organ_inventory,Path(__file__).resolve().parents[2])
+    targets=build_global_reapplication_targets(rules_doc,manifestations,organ_inventory,Path(__file__).resolve().parents[2],config.get("gate_criteria"))
     cycle_id="CYC-"+uuid.uuid4().hex
     findings=[]
     if organ_inventory_audit["source_provenance_state"] != "VERIFIED":
@@ -493,6 +703,8 @@ def cycle(item_id: str, tocha_path: Path, rules_path: Path, config_path: Path,
         "relational_core_preflight":relational_preflight,
         "cycle_executed":False,"terminal_blocked":False,
         "started_at":now(),"finished_at":now(),"tocha_successor":str(runtime_dir/f"tocha.{successor['version']}.json")}
+    if cumulative_preflight is not None:
+        result["cumulative_governance_preflight"] = cumulative_preflight
     write_json_atomic(runtime_dir/"cycles"/(cycle_id+".json"),result)
     append_jsonl(event_path,{"event_type":"CYCLE_TRANSMUTED_AND_REAPPLICATION_ENQUEUED",**result})
     return result
@@ -509,8 +721,9 @@ def main() -> int:
     p.add_argument("--evidence-dir",type=Path,default=Path("evidence"))
     p.add_argument("--relational-core-model",type=Path,default=Path("data/relational-core.v1.json"))
     p.add_argument("--organ-inventory",type=Path,default=Path("data/ccro-rule-family-inventory.v1.json"))
+    p.add_argument("--require-cumulative-governance",action="store_true",help="Validate candidate graph and matrix resources before the affected cycle; no semantic execution.")
     a=p.parse_args()
-    result=cycle(a.item_id,a.tocha,a.rules,a.config,a.manifestations,a.runtime,a.input,a.evidence_dir,a.relational_core_model,a.organ_inventory)
+    result=cycle(a.item_id,a.tocha,a.rules,a.config,a.manifestations,a.runtime,a.input,a.evidence_dir,a.relational_core_model,a.organ_inventory,require_cumulative_governance=a.require_cumulative_governance)
     print(json.dumps(result,ensure_ascii=False,indent=2))
     return 0 if result["status"]==NONTERMINAL_RECOVERY else 2
 

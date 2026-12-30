@@ -1,0 +1,2210 @@
+{
+  "record_kind": "PR02_FORENSIC_REAPPLICATION_RECONCILIATION",
+  "version": "1.0.0",
+  "authority": "DOCUMENTARY_EVIDENCE_AND_CANDIDATE_RELATIONS_NOT_RUNTIME_AUTHORITY",
+  "date": "2026-12-29",
+  "source_refs": [
+    {
+      "id": "LEDGER",
+      "original_path": "data/reapplication-ledger.v1.json",
+      "archived_path": "records/evidence/pr02-f3c14c2/reapplication-ledger.v1.json",
+      "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+      "blob_sha": "44c697d65f0ccc70a6647ff7f57b5c13c1a0b8ee"
+    },
+    {
+      "id": "LOT001",
+      "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-2026-12-22.md",
+      "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-2026-12-22.md",
+      "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+      "blob_sha": "20e94f99a3fb217b7ddc22008da2de71c826698a"
+    },
+    {
+      "id": "TRIAD001",
+      "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+      "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+      "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+      "blob_sha": "123cd309f72f1e1ab96348c15df9b714304f0ca6"
+    },
+    {
+      "id": "TRIAD002",
+      "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+      "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+      "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+      "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+    },
+    {
+      "id": "TRIAD003",
+      "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-003-TRIAD-ADDENDUM-2026-12-26.md",
+      "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-003-TRIAD-ADDENDUM-2026-12-26.md",
+      "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+      "blob_sha": "b398caa3d8a2236b06785d5c23a9f0e362fde53d"
+    },
+    {
+      "id": "TRIAD005",
+      "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-005-RG127-129-TRIAD-ADDENDUM-2026-12-26.md",
+      "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-005-RG127-129-TRIAD-ADDENDUM-2026-12-26.md",
+      "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+      "blob_sha": "024985ba5d752516bd559ed582e426a9c73de748"
+    }
+  ],
+  "pr01": {
+    "head": "bd2b72ff9e07f1e6646bb7b75e551848e5183463",
+    "horizon_path": "data/horizon-cycle.v2.json",
+    "horizon_blob": "d06ed2ab8f674fd5595ce237d56bac37425d878f",
+    "crosswalk_path": "records/PR01-MATRIX-TRANSVERSAL-REVIEW-20261229.json",
+    "crosswalk_blob": "cd70fe7f4dbb35b1028f2e475936d2eb5e73cbcb"
+  },
+  "pr02": {
+    "head": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+    "state": "OPEN",
+    "ledger_id": "CCRO-REAPPLICATION-LEDGER-2026-12-22-001",
+    "base_horizon_id": "HORIZON-CCRO-2026-12-22-002",
+    "ledger_findings": 12,
+    "base_horizon_count": 364,
+    "remaining_in_ledger": 352,
+    "global_cycle_closed": false,
+    "operational_execution_demonstrated": false
+  },
+  "counts": {
+    "triad_unique_targets": 46,
+    "rg_targets": 39,
+    "non_rg_targets": 7,
+    "in_pr01_horizon": 27,
+    "outside_pr01_horizon": 19,
+    "by_batch": {
+      "TRIAD001": 12,
+      "TRIAD002": 28,
+      "TRIAD003": 3,
+      "TRIAD005": 3
+    }
+  },
+  "findings": [
+    {
+      "id": "PR02-01",
+      "state": "OBSERVED",
+      "detail": "Ledger e 4 adendos triádicos são fontes distintas; duplicar os 12 alvos do lote 001 inflaria a cobertura.",
+      "repair": "Conjunto de IDs únicos e classificação por tipo documental."
+    },
+    {
+      "id": "PR02-02",
+      "state": "OBSERVED",
+      "detail": "PR02 havia ficado fora da linha cumulativa; fonte ledger ausente no HEAD da PR54 antes desta alteração.",
+      "repair": "Arquivar blobs originais, relacionar registros existentes e não criar autoridade concorrente."
+    },
+    {
+      "id": "PR02-03",
+      "state": "OBSERVED",
+      "detail": "19 RG do adendo 002 não pertencem ao horizonte PR01 de 364; não reduzir 352 pendências do ledger por anexar adendos.",
+      "repair": "Separar universos e medir interseção."
+    },
+    {
+      "id": "PR02-04",
+      "state": "RECEIVED_NOT_INDEPENDENTLY_VERIFIED",
+      "detail": "Lote 005 relata uma execução individual RG-150 e 19 rotas persistidas. São afirmações históricas, não recibos examinados aqui.",
+      "repair": "Reabrir via CI 51880380877/artefato 17885607302 e fila sucessora; não contar como execução desta auditoria."
+    },
+    {
+      "id": "PR02-05",
+      "state": "OBSERVED",
+      "detail": "Lote 003 registra variantes RG-109/110 e fonte de RG-77; formulação ampliada não substitui resumo do índice.",
+      "repair": "Manter vínculo de fonte e diferenças, recuperar artefatos upstream."
+    },
+    {
+      "id": "PR02-06",
+      "state": "OBSERVED",
+      "detail": "Lote 004 é referenciado pelo lote 005, mas não é arquivo alterado da PR2.",
+      "repair": "Localizar em outras branches antes de contar; não declarar ausência global."
+    }
+  ],
+  "rows": [
+    {
+      "target_id": "RG-147",
+      "batch": "TRIAD001",
+      "section_heading": "### 3.1 RG-147 — Lakshmi e a Tridevi clássica",
+      "source_ref": {
+        "id": "TRIAD001",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "123cd309f72f1e1ab96348c15df9b714304f0ca6"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": {
+        "path": "data/rules.index.v1.json",
+        "ref": "bd2b72ff9e07f1e6646bb7b75e551848e5183463",
+        "blob": "77f8e8dd26a852a6d89fb22d9f815844f6750840"
+      },
+      "prior_fplr_refs": [
+        "F_RO-04",
+        "P_RO-04",
+        "P_RO-05"
+      ],
+      "candidate_fplr_refs": [
+        "F_RO-04",
+        "P_RO-04",
+        "P_RO-05",
+        "L_RO-01"
+      ],
+      "existing_graph_refs": [
+        "F_ro-4",
+        "P_ro-4",
+        "P_ro-5",
+        "L_ro-1",
+        "DIVINE-LAKSHMI-IDENTITY",
+        "CYCLE-VISHNU-LAKSHMI"
+      ],
+      "comparison": "Omissão de Lakshmi: preservar identidade e genealogia da tríade clássica distinguindo extensão; reabrir RG-151, modos e tabelas.",
+      "related_horizon_targets": [
+        "TRIDEVI-LAKSHMI",
+        "TRIDEVI-CLASSICAL-TRIAD",
+        "RG-151",
+        "SHAKTI-EXTENDED-FOUR-MODES"
+      ],
+      "cc_ro_semantic_ledger": {
+        "target_id": "RG-147",
+        "cc": "Tridevi clássica = Saraswati-Lakshmi-Parvati no escopo consultado; Lakshmi existia em registro paralelo, mas faltava na enumeração canônica.",
+        "ro": "Incluir Lakshmi; manter Kali como extensão, nunca substituta.",
+        "return": "Atualiza RG-151, os quatro registros de modalidade e tabelas consolidadas.",
+        "past": "Omissão parcial preservada como histórico.",
+        "present": "Regra refinada e aplicada.",
+        "future": "Auditar matrizes antigas por omissão.",
+        "status": "COMPLETE_FOR_THIS_TARGET"
+      },
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-147"
+    },
+    {
+      "target_id": "RG-148",
+      "batch": "TRIAD001",
+      "section_heading": "### 3.2 RG-148 — Parvati e TRIDEVI-002",
+      "source_ref": {
+        "id": "TRIAD001",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "123cd309f72f1e1ab96348c15df9b714304f0ca6"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": {
+        "path": "data/rules.index.v1.json",
+        "ref": "bd2b72ff9e07f1e6646bb7b75e551848e5183463",
+        "blob": "77f8e8dd26a852a6d89fb22d9f815844f6750840"
+      },
+      "prior_fplr_refs": [
+        "F_RO-04",
+        "P_RO-04"
+      ],
+      "candidate_fplr_refs": [
+        "F_RO-04",
+        "P_RO-04",
+        "P_RO-05",
+        "L_RO-09"
+      ],
+      "existing_graph_refs": [
+        "F_ro-4",
+        "P_ro-4",
+        "P_ro-5",
+        "CCRO-UE-L2",
+        "DIVINE-SHIVA-IDENTITY",
+        "DIVINE-SHAKTI-IDENTITY",
+        "CYCLE-SHIVA-SHAKTI"
+      ],
+      "comparison": "Preservar ramos Parvati–Shiva e overlay Parvati–Vishnu com evidência separada; não converter analogia em identidade.",
+      "related_horizon_targets": [
+        "CONFLICT-TRIDEVI-002",
+        "TRIDEVI-PARVATI"
+      ],
+      "cc_ro_semantic_ledger": {
+        "target_id": "RG-148",
+        "cc": "Parvati como esposa/Śakti de Shiva tem fonte; associação com Vishnu é analogia funcional anterior sem fonte tradicional demonstrada.",
+        "ro": "Preservar os dois ramos com estatutos epistemológicos distintos.",
+        "return": "TRIDEVI-002 permanece aberto; versão Shiva canônica no quadro consultado.",
+        "past": "Genealogia preservada.",
+        "present": "Conflito discriminado por proveniência.",
+        "future": "Investigar fontes primárias da analogia.",
+        "status": "COMPLETE_FOR_THIS_TARGET"
+      },
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-148"
+    },
+    {
+      "target_id": "RG-149",
+      "batch": "TRIAD001",
+      "section_heading": "### 3.3 RG-149 — categorias associadas a Brahma",
+      "source_ref": {
+        "id": "TRIAD001",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "123cd309f72f1e1ab96348c15df9b714304f0ca6"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": {
+        "path": "data/rules.index.v1.json",
+        "ref": "bd2b72ff9e07f1e6646bb7b75e551848e5183463",
+        "blob": "77f8e8dd26a852a6d89fb22d9f815844f6750840"
+      },
+      "prior_fplr_refs": [
+        "P_RO-04",
+        "P_RO-08"
+      ],
+      "candidate_fplr_refs": [
+        "P_RO-04",
+        "P_RO-08",
+        "P_RO-02"
+      ],
+      "existing_graph_refs": [
+        "P_ro-4",
+        "V4-P2",
+        "P_ro-2",
+        "DIVINE-BRAHMA-IDENTITY"
+      ],
+      "comparison": "Taxonomias não são equivalentes por nome ou função; a restrição a avatares depende da fonte.",
+      "related_horizon_targets": [
+        "BRAHMA-CREATION-TAXONOMY",
+        "AVATARA-TRADITION-VS-CCRO-DEFINITION"
+      ],
+      "cc_ro_semantic_ledger": {
+        "target_id": "RG-149",
+        "cc": "Prajapati, filhos mentais, Ṛṣis, Manus e emanação não são categorias intercambiáveis; listas variam por texto.",
+        "ro": "Classificar por fonte e não impor proibição universal sobre avatares de Brahma.",
+        "return": "Propagar distinção às genealogias e manifestações.",
+        "past": "Rótulos recebidos preservados.",
+        "present": "Taxonomia refinada.",
+        "future": "Completar proveniência por membro/texto.",
+        "status": "COMPLETE_FOR_THIS_TARGET"
+      },
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-149"
+    },
+    {
+      "target_id": "RG-150",
+      "batch": "TRIAD001",
+      "section_heading": "### 3.4 RG-150 — não-dualidade Shiva–Śakti",
+      "source_ref": {
+        "id": "TRIAD001",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "123cd309f72f1e1ab96348c15df9b714304f0ca6"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": {
+        "path": "data/rules.index.v1.json",
+        "ref": "bd2b72ff9e07f1e6646bb7b75e551848e5183463",
+        "blob": "77f8e8dd26a852a6d89fb22d9f815844f6750840"
+      },
+      "prior_fplr_refs": [
+        "F_RO-01",
+        "P_RO-05"
+      ],
+      "candidate_fplr_refs": [
+        "F_RO-01",
+        "P_RO-05",
+        "L_RO-09"
+      ],
+      "existing_graph_refs": [
+        "F_ro-1",
+        "P_ro-5",
+        "CCRO-UE-L2",
+        "CYCLE-SHIVA-SHAKTI",
+        "CCRO-FIELD-COMPREHENSION",
+        "CCRO-FIELD-GOLDEN-RULE"
+      ],
+      "comparison": "Distinguir não-dualidade no recorte tradicional de CC/RO como modelo analítico; não apagar polos nem universalizar metáfora.",
+      "related_horizon_targets": [
+        "CLAIM-SAT-CHIT-ANANDA-SHIVA",
+        "CLAIM-SHIVA-KALA-STATIC"
+      ],
+      "cc_ro_semantic_ledger": {
+        "target_id": "RG-150",
+        "cc": "Não-dualidade Shiva-Śakti é sustentada no escopo Trika/Pratyabhijñā consultado.",
+        "ro": "Distinguir aspectos funcionalmente sem inferir duas substâncias; tratar śava como fórmula/metáfora.",
+        "return": "Aplicar limite a relações consciência/poder sem universalizar.",
+        "past": "Formulações anteriores preservadas.",
+        "present": "Escopo limitado explicitamente.",
+        "future": "Buscar fonte primária para Sat-Cit-Ānanda e Kāla estático.",
+        "status": "COMPLETE_FOR_THIS_TARGET"
+      },
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-150"
+    },
+    {
+      "target_id": "RG-151",
+      "batch": "TRIAD001",
+      "section_heading": "### 3.5 RG-151 — cobertura integral da extensão de Śakti",
+      "source_ref": {
+        "id": "TRIAD001",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "123cd309f72f1e1ab96348c15df9b714304f0ca6"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": {
+        "path": "data/rules.index.v1.json",
+        "ref": "bd2b72ff9e07f1e6646bb7b75e551848e5183463",
+        "blob": "77f8e8dd26a852a6d89fb22d9f815844f6750840"
+      },
+      "prior_fplr_refs": [
+        "F_RO-03",
+        "L_RO-11",
+        "P_RO-05"
+      ],
+      "candidate_fplr_refs": [
+        "F_RO-03",
+        "L_RO-11",
+        "P_RO-05",
+        "L_RO-12"
+      ],
+      "existing_graph_refs": [
+        "F_ro-3",
+        "CCRO-UE-P2",
+        "P_ro-5",
+        "CCRO-UE-L1",
+        "PERSPECTIVE-RELATIONAL-360"
+      ],
+      "comparison": "Proporcionalidade é cobertura qualitativa, não equiparação artificial de quatro modos, três núcleos ou todas as funções.",
+      "related_horizon_targets": [
+        "RG-147",
+        "TRIDEVI-CLASSICAL-TRIAD",
+        "SHAKTI-EXTENDED-FOUR-MODES",
+        "HANUMAN-CLASSIFICATION"
+      ],
+      "cc_ro_semantic_ledger": {
+        "target_id": "RG-151",
+        "cc": "A extensão do modelo contém quatro modos; Tridevi clássica contém três; Hanuman não é Deusa.",
+        "ro": "360° significa cobertura integral, não igualdade artificial; Kali é extensão.",
+        "return": "Propagar a distinção a tabelas, colunas e contratos.",
+        "past": "Coberturas anteriores preservadas.",
+        "present": "Critério qualitativo refinado.",
+        "future": "Revisar os demais alvos relacionados.",
+        "status": "COMPLETE_FOR_THIS_TARGET"
+      },
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-151"
+    },
+    {
+      "target_id": "TRIDEVI-CLASSICAL-TRIAD",
+      "batch": "TRIAD001",
+      "section_heading": "### 3.6 TRIDEVI-CLASSICAL-TRIAD",
+      "source_ref": {
+        "id": "TRIAD001",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "123cd309f72f1e1ab96348c15df9b714304f0ca6"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "F_RO-04",
+        "P_RO-04",
+        "P_RO-05"
+      ],
+      "existing_graph_refs": [
+        "F_ro-4",
+        "P_ro-4",
+        "P_ro-5",
+        "DIVINE-SARASWATI-IDENTITY",
+        "DIVINE-LAKSHMI-IDENTITY",
+        "DIVINE-SHAKTI-IDENTITY"
+      ],
+      "comparison": "Tríade clássica e modelo de três núcleos são registros distintos, vinculáveis sem fusão.",
+      "related_horizon_targets": [
+        "RG-147",
+        "RG-151",
+        "TRIDEVI-SARASWATI",
+        "TRIDEVI-LAKSHMI",
+        "TRIDEVI-PARVATI"
+      ],
+      "cc_ro_semantic_ledger": {
+        "target_id": "TRIDEVI-CLASSICAL-TRIAD",
+        "cc": "Tríade Saraswati-Lakshmi-Parvati sustentada pela síntese de referência consultada.",
+        "ro": "Impedir omissão/substituição e registrar escopo.",
+        "return": "Serve de contraste para extensão CC-RO.",
+        "past": "Snapshot legado preservado.",
+        "present": "Tríade discriminada.",
+        "future": "Comparar outras tradições regionais.",
+        "status": "COMPLETE_FOR_THIS_TARGET"
+      },
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-TRIDEVI-CLASSICAL-TRIAD"
+    },
+    {
+      "target_id": "SHAKTI-EXTENDED-FOUR-MODES",
+      "batch": "TRIAD001",
+      "section_heading": "### 3.7 SHAKTI-EXTENDED-FOUR-MODES",
+      "source_ref": {
+        "id": "TRIAD001",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "123cd309f72f1e1ab96348c15df9b714304f0ca6"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "F_RO-04",
+        "P_RO-05",
+        "P_RO-08"
+      ],
+      "existing_graph_refs": [
+        "F_ro-4",
+        "P_ro-5",
+        "V4-P2",
+        "DIVINE-SHAKTI-IDENTITY"
+      ],
+      "comparison": "Extensão de quatro modos preservada sem substituir tríade tradicional ou matriz 3×3 do projeto.",
+      "related_horizon_targets": [
+        "RG-147",
+        "RG-151",
+        "SHAKTI-EXTENSION-KALI",
+        "TRIDEVI-CLASSICAL-TRIAD"
+      ],
+      "cc_ro_semantic_ledger": {
+        "target_id": "SHAKTI-EXTENDED-FOUR-MODES",
+        "cc": "Quatro modos do modelo: Saraswati, Lakshmi, Parvati e Kali; não é Tridevi clássica.",
+        "ro": "Manter rótulo de extensão e não forçar equivalência de função.",
+        "return": "Não altera composição da tríade tradicional.",
+        "past": "Configuração anterior preservada.",
+        "present": "Extensão nomeada distintamente.",
+        "future": "Aprofundar fonte específica por modalidade.",
+        "status": "COMPLETE_FOR_THIS_TARGET"
+      },
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-SHAKTI-EXTENDED-FOUR-MODES"
+    },
+    {
+      "target_id": "TRIDEVI-SARASWATI",
+      "batch": "TRIAD001",
+      "section_heading": "### 3.8 TRIDEVI-SARASWATI",
+      "source_ref": {
+        "id": "TRIAD001",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "123cd309f72f1e1ab96348c15df9b714304f0ca6"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "P_RO-04",
+        "P_RO-05",
+        "F_RO-03"
+      ],
+      "existing_graph_refs": [
+        "P_ro-4",
+        "P_ro-5",
+        "F_ro-3",
+        "DIVINE-SARASWATI-IDENTITY",
+        "CYCLE-BRAHMA-SARASWATI"
+      ],
+      "comparison": "Identidade de Sarasvati não se reduz à função de conhecimento; preservar relação e analogia separadamente.",
+      "related_horizon_targets": [
+        "TRIDEVI-CLASSICAL-TRIAD",
+        "RG-147"
+      ],
+      "cc_ro_semantic_ledger": {
+        "target_id": "TRIDEVI-SARASWATI",
+        "cc": "Associação a Brahma e função de conhecimento/estruturação no quadro consultado.",
+        "ro": "Não reduzir identidade da deusa à analogia CC-RO.",
+        "return": "Manter fonte e mapeamento P3/P4 em campos distintos.",
+        "past": "Registros anteriores preservados.",
+        "present": "Alvo discriminado.",
+        "future": "Investigar variações regionais.",
+        "status": "COMPLETE_FOR_THIS_TARGET"
+      },
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-TRIDEVI-SARASWATI"
+    },
+    {
+      "target_id": "TRIDEVI-LAKSHMI",
+      "batch": "TRIAD001",
+      "section_heading": "### 3.9 TRIDEVI-LAKSHMI",
+      "source_ref": {
+        "id": "TRIAD001",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "123cd309f72f1e1ab96348c15df9b714304f0ca6"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "F_RO-04",
+        "P_RO-04",
+        "F_RO-05"
+      ],
+      "existing_graph_refs": [
+        "F_ro-4",
+        "P_ro-4",
+        "F_ro-5",
+        "DIVINE-LAKSHMI-IDENTITY",
+        "CYCLE-VISHNU-LAKSHMI"
+      ],
+      "comparison": "Reintegração da identidade omitida e do registro paralelo sem reduzir Lakshmi à prosperidade.",
+      "related_horizon_targets": [
+        "SHAKTI-LAKSHMI",
+        "RG-147",
+        "TRIDEVI-CLASSICAL-TRIAD"
+      ],
+      "cc_ro_semantic_ledger": {
+        "target_id": "TRIDEVI-LAKSHMI",
+        "cc": "Associação a Vishnu e pertencimento à Tridevi no escopo consultado.",
+        "ro": "Corrigir omissão; não esgotar identidade em prosperidade.",
+        "return": "Revisar matrizes antigas Saraswati-Parvati-Kali.",
+        "past": "Registro paralelo legado preservado.",
+        "present": "Lakshmi incluída na tríade clássica.",
+        "future": "Revisar todos os alvos de preservação/nutrição.",
+        "status": "COMPLETE_FOR_THIS_TARGET"
+      },
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-TRIDEVI-LAKSHMI"
+    },
+    {
+      "target_id": "TRIDEVI-PARVATI",
+      "batch": "TRIAD001",
+      "section_heading": "### 3.10 TRIDEVI-PARVATI",
+      "source_ref": {
+        "id": "TRIAD001",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "123cd309f72f1e1ab96348c15df9b714304f0ca6"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "P_RO-04",
+        "P_RO-05",
+        "L_RO-09"
+      ],
+      "existing_graph_refs": [
+        "P_ro-4",
+        "P_ro-5",
+        "CCRO-UE-L2",
+        "DIVINE-SHAKTI-IDENTITY",
+        "CYCLE-SHIVA-SHAKTI"
+      ],
+      "comparison": "Parvati como identidade tradicional e Shakti como potência/nome do polo no modelo distinguem-se; o overlay fica aberto.",
+      "related_horizon_targets": [
+        "CONFLICT-TRIDEVI-002",
+        "RG-148",
+        "TRIDEVI-CLASSICAL-TRIAD"
+      ],
+      "cc_ro_semantic_ledger": {
+        "target_id": "TRIDEVI-PARVATI",
+        "cc": "Parvati é esposa e Śakti de Shiva, além de deusa em seu próprio direito.",
+        "ro": "Não reduzir a consorte nem equiparar analogia Vishnu à identidade tradicional.",
+        "return": "Preservar TRIDEVI-002.",
+        "past": "Relação anterior preservada como ramo.",
+        "present": "Identidade e analogia separadas.",
+        "future": "Investigar origem do overlay.",
+        "status": "COMPLETE_FOR_THIS_TARGET"
+      },
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-TRIDEVI-PARVATI"
+    },
+    {
+      "target_id": "SHAKTI-EXTENSION-KALI",
+      "batch": "TRIAD001",
+      "section_heading": "### 3.11 SHAKTI-EXTENSION-KALI",
+      "source_ref": {
+        "id": "TRIAD001",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "123cd309f72f1e1ab96348c15df9b714304f0ca6"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "P_RO-04",
+        "P_RO-05",
+        "P_RO-02"
+      ],
+      "existing_graph_refs": [
+        "P_ro-4",
+        "P_ro-5",
+        "P_ro-2",
+        "DIVINE-SHAKTI-IDENTITY"
+      ],
+      "comparison": "Investigar relações Kali/Parvati/Durga por tradição sem impor identidade universal.",
+      "related_horizon_targets": [
+        "SHAKTI-EXTENDED-FOUR-MODES",
+        "RG-151",
+        "TRIDEVI-PARVATI"
+      ],
+      "cc_ro_semantic_ledger": {
+        "target_id": "SHAKTI-EXTENSION-KALI",
+        "cc": "Relações Kali-Parvati-Durga variam por tradição e contexto.",
+        "ro": "Não universalizar identidade nem incluí-la na tríade clássica por extensão.",
+        "return": "Manter Kali como modo ampliado de dissolução.",
+        "past": "Versões anteriores preservadas.",
+        "present": "Escopo e categoria discriminados.",
+        "future": "Ampliar fontes por tradição.",
+        "status": "COMPLETE_FOR_THIS_TARGET"
+      },
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-SHAKTI-EXTENSION-KALI"
+    },
+    {
+      "target_id": "HANUMAN-CLASSIFICATION",
+      "batch": "TRIAD001",
+      "section_heading": "### 3.12 HANUMAN-CLASSIFICATION",
+      "source_ref": {
+        "id": "TRIAD001",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-001-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "123cd309f72f1e1ab96348c15df9b714304f0ca6"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "P_RO-02",
+        "P_RO-04",
+        "P_RO-08"
+      ],
+      "existing_graph_refs": [
+        "P_ro-2",
+        "P_ro-4",
+        "V4-P2",
+        "PERSPECTIVE-DHARMA-SVADHARMA"
+      ],
+      "comparison": "Classificação e analogia de serviço não tornam Hanuman ou Sun Wukong uma deusa, nem equivalentes.",
+      "related_horizon_targets": [
+        "CONFLICT-HANUMAN-SOURCE-VARIANTS",
+        "RUDRA-LINKED-MANIFESTATION-01",
+        "RG-151"
+      ],
+      "cc_ro_semantic_ledger": {
+        "target_id": "HANUMAN-CLASSIFICATION",
+        "cc": "Figura masculina/devocional; Rudra/11º Rudra é associação específica, não universal.",
+        "ro": "Excluir da classe de Deusas/Tridevi e preservar coluna e ramo Rudra-linked.",
+        "return": "Manter Sun Wukong em tradição chinesa separada.",
+        "past": "Associação alternativa anterior preservada.",
+        "present": "Categoria corrigida.",
+        "future": "Recuperar fonte primária para o ramo Vishnu/Shiva se existente.",
+        "status": "COMPLETE_FOR_THIS_TARGET"
+      },
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-HANUMAN-CLASSIFICATION"
+    },
+    {
+      "target_id": "RG-139",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-139 — reconciliação aritmética de contagens",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": {
+        "path": "data/rules.index.v1.json",
+        "ref": "bd2b72ff9e07f1e6646bb7b75e551848e5183463",
+        "blob": "77f8e8dd26a852a6d89fb22d9f815844f6750840"
+      },
+      "prior_fplr_refs": [
+        "P_RO-08"
+      ],
+      "candidate_fplr_refs": [
+        "P_RO-08",
+        "P_RO-04",
+        "R_RO-09"
+      ],
+      "existing_graph_refs": [
+        "V4-P2",
+        "P_ro-4",
+        "CCRO-UE-L5"
+      ],
+      "comparison": "Recalcular cardinalidade por conjunto verificável; preservar contagens históricas divergentes.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-139"
+    },
+    {
+      "target_id": "RG-140",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-140 — atribuição multidimensional de manifestações",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": {
+        "path": "data/rules.index.v1.json",
+        "ref": "bd2b72ff9e07f1e6646bb7b75e551848e5183463",
+        "blob": "77f8e8dd26a852a6d89fb22d9f815844f6750840"
+      },
+      "prior_fplr_refs": [
+        "F_RO-03",
+        "P_RO-05"
+      ],
+      "candidate_fplr_refs": [
+        "F_RO-03",
+        "P_RO-05",
+        "P_RO-04"
+      ],
+      "existing_graph_refs": [
+        "F_ro-3",
+        "P_ro-5",
+        "P_ro-4"
+      ],
+      "comparison": "Identidade, tradição, função, relação e interpretação não colapsam numa só atribuição.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-140"
+    },
+    {
+      "target_id": "RG-141",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-141 — escopo exato dos testes",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": {
+        "path": "data/rules.index.v1.json",
+        "ref": "bd2b72ff9e07f1e6646bb7b75e551848e5183463",
+        "blob": "77f8e8dd26a852a6d89fb22d9f815844f6750840"
+      },
+      "prior_fplr_refs": [
+        "F_RO-08",
+        "L_RO-04",
+        "R_RO-02"
+      ],
+      "candidate_fplr_refs": [
+        "F_RO-08",
+        "L_RO-04",
+        "R_RO-02"
+      ],
+      "existing_graph_refs": [
+        "CCRO-UE-F3",
+        "L_ro-4",
+        "R_ro-2"
+      ],
+      "comparison": "Distinguir teste unitário, semântica individual e prova de integração.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-141"
+    },
+    {
+      "target_id": "RG-142",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-142 — manifesto verificável de lotes",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": {
+        "path": "data/rules.index.v1.json",
+        "ref": "bd2b72ff9e07f1e6646bb7b75e551848e5183463",
+        "blob": "77f8e8dd26a852a6d89fb22d9f815844f6750840"
+      },
+      "prior_fplr_refs": [
+        "P_RO-04"
+      ],
+      "candidate_fplr_refs": [
+        "P_RO-04",
+        "L_RO-05",
+        "R_RO-09"
+      ],
+      "existing_graph_refs": [
+        "P_ro-4",
+        "L_ro-5",
+        "CCRO-UE-L5"
+      ],
+      "comparison": "Manifesto verificável define conjuntos e proveniência, não conclusão.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-142"
+    },
+    {
+      "target_id": "RG-143",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-143 — finding integral",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": {
+        "path": "data/rules.index.v1.json",
+        "ref": "bd2b72ff9e07f1e6646bb7b75e551848e5183463",
+        "blob": "77f8e8dd26a852a6d89fb22d9f815844f6750840"
+      },
+      "prior_fplr_refs": [
+        "F_RO-10",
+        "R_RO-03"
+      ],
+      "candidate_fplr_refs": [
+        "F_RO-10",
+        "R_RO-03",
+        "L_RO-02"
+      ],
+      "existing_graph_refs": [
+        "F_ro-5",
+        "R_ro-3",
+        "L_ro-2"
+      ],
+      "comparison": "Finding preserva causa, alvo, evidência e rota de reparação.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-143"
+    },
+    {
+      "target_id": "RG-144",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-144 — evidência externa rastreável",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": {
+        "path": "data/rules.index.v1.json",
+        "ref": "bd2b72ff9e07f1e6646bb7b75e551848e5183463",
+        "blob": "77f8e8dd26a852a6d89fb22d9f815844f6750840"
+      },
+      "prior_fplr_refs": [
+        "P_RO-04"
+      ],
+      "candidate_fplr_refs": [
+        "P_RO-04",
+        "L_RO-04",
+        "R_RO-09"
+      ],
+      "existing_graph_refs": [
+        "P_ro-4",
+        "L_ro-4",
+        "CCRO-UE-L5"
+      ],
+      "comparison": "Recebimento de log ou artefato exige vínculo ao commit/run, não mera menção.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-144"
+    },
+    {
+      "target_id": "RG-145",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-145 — execução individual antes de estado operacional",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": {
+        "path": "data/rules.index.v1.json",
+        "ref": "bd2b72ff9e07f1e6646bb7b75e551848e5183463",
+        "blob": "77f8e8dd26a852a6d89fb22d9f815844f6750840"
+      },
+      "prior_fplr_refs": [
+        "F_RO-08",
+        "L_RO-04",
+        "R_RO-02"
+      ],
+      "candidate_fplr_refs": [
+        "F_RO-08",
+        "L_RO-04",
+        "R_RO-02"
+      ],
+      "existing_graph_refs": [
+        "CCRO-UE-F3",
+        "L_ro-4",
+        "R_ro-2"
+      ],
+      "comparison": "Fila, tentativa, execução individual e operação global têm estados distintos.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-145"
+    },
+    {
+      "target_id": "RG-146",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-146 — premissa interna explicitada",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": {
+        "path": "data/rules.index.v1.json",
+        "ref": "bd2b72ff9e07f1e6646bb7b75e551848e5183463",
+        "blob": "77f8e8dd26a852a6d89fb22d9f815844f6750840"
+      },
+      "prior_fplr_refs": [
+        "P_RO-04"
+      ],
+      "candidate_fplr_refs": [
+        "P_RO-04",
+        "P_RO-03",
+        "L_RO-09"
+      ],
+      "existing_graph_refs": [
+        "P_ro-4",
+        "P_ro-3",
+        "CCRO-UE-L2"
+      ],
+      "comparison": "Premissas internas do modelo não se promovem a afirmações empíricas.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-146"
+    },
+    {
+      "target_id": "RG-152",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-152 — elevação integral do horizonte",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": {
+        "path": "data/rules.index.v1.json",
+        "ref": "bd2b72ff9e07f1e6646bb7b75e551848e5183463",
+        "blob": "77f8e8dd26a852a6d89fb22d9f815844f6750840"
+      },
+      "prior_fplr_refs": [
+        "F_RO-09",
+        "L_RO-06",
+        "L_RO-07"
+      ],
+      "candidate_fplr_refs": [
+        "F_RO-09",
+        "L_RO-06",
+        "L_RO-07"
+      ],
+      "existing_graph_refs": [
+        "CCRO-UE-F2",
+        "L_ro-6",
+        "L_ro-7"
+      ],
+      "comparison": "Retorno após expansão revê o horizonte inteiro sem substituir passado.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-152"
+    },
+    {
+      "target_id": "RG-159",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-159 — auditoria periódica de nivelamento 360°",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "LATER_INDEX_NOT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "P_RO-07",
+        "L_RO-11",
+        "L_RO-12"
+      ],
+      "existing_graph_refs": [
+        "P_ro-7",
+        "CCRO-UE-P2",
+        "CCRO-UE-L1"
+      ],
+      "comparison": "Nivelamento periódico por dimensões com gatilhos, sem homogenização.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-159"
+    },
+    {
+      "target_id": "RG-160",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-160 — órgão como manifestação",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "LATER_INDEX_NOT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "F_RO-03",
+        "P_RO-05",
+        "L_RO-04"
+      ],
+      "existing_graph_refs": [
+        "F_ro-3",
+        "P_ro-5",
+        "L_ro-4"
+      ],
+      "comparison": "Órgão como manifestação tem função e evidência distintas da designação.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-160"
+    },
+    {
+      "target_id": "RG-161",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-161 — portão como sinal, não muro",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "LATER_INDEX_NOT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "L_RO-08",
+        "F_RO-10",
+        "L_RO-02"
+      ],
+      "existing_graph_refs": [
+        "V2-SUMMARY-L6",
+        "F_ro-5",
+        "L_ro-2"
+      ],
+      "comparison": "Portão sinaliza investigação; não autoriza bypass de evidência/consentimento.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-161"
+    },
+    {
+      "target_id": "RG-162",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-162 — estado pertence à afirmação",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "LATER_INDEX_NOT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "P_RO-04",
+        "L_RO-09",
+        "F_RO-06"
+      ],
+      "existing_graph_refs": [
+        "P_ro-4",
+        "CCRO-UE-L2",
+        "F_ro-6"
+      ],
+      "comparison": "Estado pertence à afirmação e ao escopo, não indiscriminadamente ao objeto.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-162"
+    },
+    {
+      "target_id": "RG-163",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-163 — 14 dimensões em 360°",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "LATER_INDEX_NOT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "L_RO-11",
+        "L_RO-12",
+        "R_RO-09"
+      ],
+      "existing_graph_refs": [
+        "CCRO-UE-P2",
+        "CCRO-UE-L1",
+        "CCRO-UE-L5"
+      ],
+      "comparison": "Quatorze dimensões como cobertura explícita; não simular auditoria integral.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-163"
+    },
+    {
+      "target_id": "RG-164",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-164 — classe como modo de metabolização",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "LATER_INDEX_NOT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "P_RO-05",
+        "P_RO-02",
+        "L_RO-02"
+      ],
+      "existing_graph_refs": [
+        "P_ro-5",
+        "P_ro-2",
+        "L_ro-2"
+      ],
+      "comparison": "Classe analítica organiza metabolização sem substituir identidade.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-164"
+    },
+    {
+      "target_id": "RG-165",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-165 — tradição como manifestação interpretada",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "LATER_INDEX_NOT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "P_RO-04",
+        "P_RO-05",
+        "L_RO-09"
+      ],
+      "existing_graph_refs": [
+        "P_ro-4",
+        "P_ro-5",
+        "CCRO-UE-L2"
+      ],
+      "comparison": "Tradição interpretada depende de proveniência e escopo.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-165"
+    },
+    {
+      "target_id": "RG-166",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-166 — sistema como manifestação",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "LATER_INDEX_NOT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "F_RO-03",
+        "P_RO-05",
+        "L_RO-04"
+      ],
+      "existing_graph_refs": [
+        "F_ro-3",
+        "P_ro-5",
+        "L_ro-4"
+      ],
+      "comparison": "Sistema/manifestação exige mecanismo e efeito observável, não apenas rótulo.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-166"
+    },
+    {
+      "target_id": "RG-167",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-167 — distinção analítica sem separação ontológica",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "LATER_INDEX_NOT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "F_RO-01",
+        "P_RO-05",
+        "L_RO-09"
+      ],
+      "existing_graph_refs": [
+        "F_ro-1",
+        "P_ro-5",
+        "CCRO-UE-L2"
+      ],
+      "comparison": "Distinção analítica pode preservar unidade postulada sem eliminar a diferença funcional.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-167"
+    },
+    {
+      "target_id": "RG-168",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-168 — ENR/MRO/RE como órgãos conceituais",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "LATER_INDEX_NOT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "P_RO-05",
+        "P_RO-08",
+        "L_RO-04"
+      ],
+      "existing_graph_refs": [
+        "P_ro-5",
+        "V4-P2",
+        "L_ro-4"
+      ],
+      "comparison": "ENR/MRO/RE são órgãos conceituais no registro, não execução comprovada.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-168"
+    },
+    {
+      "target_id": "RG-169",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-169 — análise formal de cobertura",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "LATER_INDEX_NOT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "L_RO-12",
+        "R_RO-09",
+        "P_RO-04"
+      ],
+      "existing_graph_refs": [
+        "CCRO-UE-L1",
+        "CCRO-UE-L5",
+        "P_ro-4"
+      ],
+      "comparison": "Cobertura formal precisa de universo, conjunto e evidência por alvo.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-169"
+    },
+    {
+      "target_id": "RG-170",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-170 — manual autocontido para outra IA",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "LATER_INDEX_NOT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "P_RO-04",
+        "L_RO-05",
+        "R_RO-02"
+      ],
+      "existing_graph_refs": [
+        "P_ro-4",
+        "L_ro-5",
+        "R_ro-2"
+      ],
+      "comparison": "Manual autocontido requer contratos e lacunas explícitas.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-170"
+    },
+    {
+      "target_id": "RG-171",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-171 — namespaces de categorias distintas",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "LATER_INDEX_NOT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "P_RO-08",
+        "P_RO-02",
+        "L_RO-09"
+      ],
+      "existing_graph_refs": [
+        "V4-P2",
+        "P_ro-2",
+        "CCRO-UE-L2"
+      ],
+      "comparison": "Namespaces preservam categorias e evitam fusão por nome.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-171"
+    },
+    {
+      "target_id": "RG-172",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-172 — definição cardeal de pilar",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "LATER_INDEX_NOT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "P_RO-05",
+        "L_RO-05",
+        "P_RO-04"
+      ],
+      "existing_graph_refs": [
+        "P_ro-5",
+        "L_ro-5",
+        "P_ro-4"
+      ],
+      "comparison": "Pilar requer definição constitutiva e rastreabilidade.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-172"
+    },
+    {
+      "target_id": "RG-173",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-173 — definição tridimensional e temporal das habilidades",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "LATER_INDEX_NOT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "L_RO-11",
+        "F_RO-09",
+        "L_RO-09"
+      ],
+      "existing_graph_refs": [
+        "CCRO-UE-P2",
+        "CCRO-UE-F2",
+        "CCRO-UE-L2"
+      ],
+      "comparison": "Dimensões e tempo são ortogonais; não confundir escalas.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-173"
+    },
+    {
+      "target_id": "RG-174",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-174 — síntese consolidada após novas regras",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "LATER_INDEX_NOT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "L_RO-07",
+        "F_RO-04",
+        "R_RO-03"
+      ],
+      "existing_graph_refs": [
+        "L_ro-7",
+        "F_ro-4",
+        "R_ro-3"
+      ],
+      "comparison": "Consolidação após novas regras deve conservar genealogia.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-174"
+    },
+    {
+      "target_id": "RG-175",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-175 — arquitetura 1–30–1 do próprio Campo da Compreensão",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "LATER_INDEX_NOT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "P_RO-08",
+        "F_RO-03",
+        "F_RO-09"
+      ],
+      "existing_graph_refs": [
+        "V4-P2",
+        "F_ro-3",
+        "CCRO-UE-F2"
+      ],
+      "comparison": "Notação 1–30–1 possui contexto próprio e não substitui matriz de 27.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-175"
+    },
+    {
+      "target_id": "RG-176",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-176 — expansão recíproca CC–RO",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "LATER_INDEX_NOT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "F_RO-01",
+        "F_RO-09",
+        "L_RO-12"
+      ],
+      "existing_graph_refs": [
+        "F_ro-1",
+        "CCRO-UE-F2",
+        "CCRO-UE-L1"
+      ],
+      "comparison": "Expansão recíproca CC–RO em ambos sentidos, sem reduzir a ordem.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-176"
+    },
+    {
+      "target_id": "RG-177",
+      "batch": "TRIAD002",
+      "section_heading": "### RG-177 — autoverificação do Campo da Compreensão",
+      "source_ref": {
+        "id": "TRIAD002",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-002-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "8fde91e64f96acf20a9993556124ceb2a41c0dc1"
+      },
+      "horizon_membership": "LATER_INDEX_NOT_IN_PR01_HORIZON",
+      "pr01_rg_source": null,
+      "prior_fplr_refs": [],
+      "candidate_fplr_refs": [
+        "F_RO-07",
+        "R_RO-01",
+        "R_RO-09"
+      ],
+      "existing_graph_refs": [
+        "CCRO-UE-P1",
+        "R_ro-1",
+        "CCRO-UE-L5"
+      ],
+      "comparison": "O Campo está sujeito a sua própria verificação; guardar contraprov​as.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-177"
+    },
+    {
+      "target_id": "RG-77",
+      "batch": "TRIAD003",
+      "section_heading": "## 2. RG-77 — Evolução Tridimensional da Compreensão",
+      "source_ref": {
+        "id": "TRIAD003",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-003-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-003-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "b398caa3d8a2236b06785d5c23a9f0e362fde53d"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": {
+        "path": "data/rules.index.v1.json",
+        "ref": "bd2b72ff9e07f1e6646bb7b75e551848e5183463",
+        "blob": "77f8e8dd26a852a6d89fb22d9f815844f6750840"
+      },
+      "prior_fplr_refs": [
+        "P_RO-08",
+        "L_RO-09",
+        "L_RO-11"
+      ],
+      "candidate_fplr_refs": [
+        "P_RO-08",
+        "L_RO-09",
+        "L_RO-11"
+      ],
+      "existing_graph_refs": [
+        "V4-P2",
+        "CCRO-UE-L2",
+        "CCRO-UE-P2"
+      ],
+      "comparison": "Três eixos separados e simultâneos; C001 não é degrau simbólico nem prova global.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-77"
+    },
+    {
+      "target_id": "RG-109",
+      "batch": "TRIAD003",
+      "section_heading": "## 3. RG-109 — Expansão 360° / Lei dos Níveis Iguais",
+      "source_ref": {
+        "id": "TRIAD003",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-003-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-003-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "b398caa3d8a2236b06785d5c23a9f0e362fde53d"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": {
+        "path": "data/rules.index.v1.json",
+        "ref": "bd2b72ff9e07f1e6646bb7b75e551848e5183463",
+        "blob": "77f8e8dd26a852a6d89fb22d9f815844f6750840"
+      },
+      "prior_fplr_refs": [
+        "F_RO-06",
+        "P_RO-07",
+        "L_RO-03",
+        "R_RO-07"
+      ],
+      "candidate_fplr_refs": [
+        "F_RO-06",
+        "P_RO-07",
+        "L_RO-03",
+        "R_RO-07",
+        "L_RO-12"
+      ],
+      "existing_graph_refs": [
+        "F_ro-6",
+        "P_ro-7",
+        "L_ro-3",
+        "CCRO-UE-R6",
+        "CCRO-UE-L1"
+      ],
+      "comparison": "Reauditoria 360° amplia a variante histórica; cobertura não é igualdade matemática.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-109"
+    },
+    {
+      "target_id": "RG-110",
+      "batch": "TRIAD003",
+      "section_heading": "## 4. RG-110 — Não-Apego à Autoria do Erro (Erro como Combustível)",
+      "source_ref": {
+        "id": "TRIAD003",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-003-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-003-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "b398caa3d8a2236b06785d5c23a9f0e362fde53d"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": {
+        "path": "data/rules.index.v1.json",
+        "ref": "bd2b72ff9e07f1e6646bb7b75e551848e5183463",
+        "blob": "77f8e8dd26a852a6d89fb22d9f815844f6750840"
+      },
+      "prior_fplr_refs": [
+        "P_RO-03",
+        "L_RO-05",
+        "R_RO-03",
+        "R_RO-06"
+      ],
+      "candidate_fplr_refs": [
+        "P_RO-03",
+        "L_RO-05",
+        "R_RO-03",
+        "R_RO-06",
+        "F_RO-10"
+      ],
+      "existing_graph_refs": [
+        "P_ro-3",
+        "L_ro-5",
+        "R_ro-3",
+        "CCRO-UE-R1",
+        "F_ro-5"
+      ],
+      "comparison": "Variante não-apego à autoria complementa preservação da responsabilidade e do texto original.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-110"
+    },
+    {
+      "target_id": "RG-127",
+      "batch": "TRIAD005",
+      "section_heading": "## 1. RG-127 — bloqueio como sinal de transmutação",
+      "source_ref": {
+        "id": "TRIAD005",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-005-RG127-129-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-005-RG127-129-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "024985ba5d752516bd559ed582e426a9c73de748"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": {
+        "path": "data/rules.index.v1.json",
+        "ref": "bd2b72ff9e07f1e6646bb7b75e551848e5183463",
+        "blob": "77f8e8dd26a852a6d89fb22d9f815844f6750840"
+      },
+      "prior_fplr_refs": [
+        "F_RO-05",
+        "F_RO-10",
+        "L_RO-02"
+      ],
+      "candidate_fplr_refs": [
+        "F_RO-05",
+        "F_RO-10",
+        "L_RO-02"
+      ],
+      "existing_graph_refs": [
+        "F_ro-5",
+        "L_ro-2"
+      ],
+      "comparison": "Bloqueio aciona finding e rota alternativa, sem transformar proposta em execução.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-127"
+    },
+    {
+      "target_id": "RG-128",
+      "batch": "TRIAD005",
+      "section_heading": "## 2. RG-128 — reaplicação integral no escopo global",
+      "source_ref": {
+        "id": "TRIAD005",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-005-RG127-129-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-005-RG127-129-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "024985ba5d752516bd559ed582e426a9c73de748"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": {
+        "path": "data/rules.index.v1.json",
+        "ref": "bd2b72ff9e07f1e6646bb7b75e551848e5183463",
+        "blob": "77f8e8dd26a852a6d89fb22d9f815844f6750840"
+      },
+      "prior_fplr_refs": [
+        "F_RO-10",
+        "P_RO-07",
+        "L_RO-07"
+      ],
+      "candidate_fplr_refs": [
+        "F_RO-10",
+        "P_RO-07",
+        "L_RO-07",
+        "L_RO-12"
+      ],
+      "existing_graph_refs": [
+        "F_ro-5",
+        "P_ro-7",
+        "L_ro-7",
+        "CCRO-UE-L1"
+      ],
+      "comparison": "Fila 364 preservada; resultado RG-150 citado não reclassifica os 363 restantes.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-128"
+    },
+    {
+      "target_id": "RG-129",
+      "batch": "TRIAD005",
+      "section_heading": "## 3. RG-129 — bloqueio não terminal e transição responsável",
+      "source_ref": {
+        "id": "TRIAD005",
+        "original_path": "records/REAPLICACAO-SEMANTICA-CCRO-LOTE-005-RG127-129-TRIAD-ADDENDUM-2026-12-26.md",
+        "archived_path": "records/evidence/pr02-f3c14c2/REAPLICACAO-SEMANTICA-CCRO-LOTE-005-RG127-129-TRIAD-ADDENDUM-2026-12-26.md",
+        "commit": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+        "blob_sha": "024985ba5d752516bd559ed582e426a9c73de748"
+      },
+      "horizon_membership": "PRESENT_IN_PR01_HORIZON",
+      "pr01_rg_source": {
+        "path": "data/rules.index.v1.json",
+        "ref": "bd2b72ff9e07f1e6646bb7b75e551848e5183463",
+        "blob": "77f8e8dd26a852a6d89fb22d9f815844f6750840"
+      },
+      "prior_fplr_refs": [
+        "L_RO-02",
+        "R_RO-07"
+      ],
+      "candidate_fplr_refs": [
+        "L_RO-02",
+        "R_RO-07",
+        "L_RO-08"
+      ],
+      "existing_graph_refs": [
+        "L_ro-2",
+        "CCRO-UE-R6",
+        "V2-SUMMARY-L6"
+      ],
+      "comparison": "Transição responsável resguarda condições de evidência, autorização e segurança.",
+      "related_horizon_targets": [],
+      "cc_ro_semantic_ledger": null,
+      "triad_documented": true,
+      "runtime_execution_verified_in_this_audit": false,
+      "relation_status": "CANDIDATE_RELATIONAL_CROSSWALK",
+      "reopen_trigger": "Novas fontes/contratos, contraprov​a, resultado individual ou alteração de escopo: revisar a relação e o retorno sem sobrescrever a fonte.",
+      "graph_receipt_id": "PR02-EVIDENCE-RG-129"
+    }
+  ],
+  "reverse_fplr_index": {
+    "F_RO-04": [
+      "RG-147",
+      "RG-148",
+      "TRIDEVI-CLASSICAL-TRIAD",
+      "SHAKTI-EXTENDED-FOUR-MODES",
+      "TRIDEVI-LAKSHMI",
+      "RG-174"
+    ],
+    "P_RO-04": [
+      "RG-147",
+      "RG-148",
+      "RG-149",
+      "TRIDEVI-CLASSICAL-TRIAD",
+      "TRIDEVI-SARASWATI",
+      "TRIDEVI-LAKSHMI",
+      "TRIDEVI-PARVATI",
+      "SHAKTI-EXTENSION-KALI",
+      "HANUMAN-CLASSIFICATION",
+      "RG-139",
+      "RG-140",
+      "RG-142",
+      "RG-144",
+      "RG-146",
+      "RG-162",
+      "RG-165",
+      "RG-169",
+      "RG-170",
+      "RG-172"
+    ],
+    "P_RO-05": [
+      "RG-147",
+      "RG-148",
+      "RG-150",
+      "RG-151",
+      "TRIDEVI-CLASSICAL-TRIAD",
+      "SHAKTI-EXTENDED-FOUR-MODES",
+      "TRIDEVI-SARASWATI",
+      "TRIDEVI-PARVATI",
+      "SHAKTI-EXTENSION-KALI",
+      "RG-140",
+      "RG-160",
+      "RG-164",
+      "RG-165",
+      "RG-166",
+      "RG-167",
+      "RG-168",
+      "RG-172"
+    ],
+    "L_RO-01": [
+      "RG-147"
+    ],
+    "L_RO-09": [
+      "RG-148",
+      "RG-150",
+      "TRIDEVI-PARVATI",
+      "RG-146",
+      "RG-162",
+      "RG-165",
+      "RG-167",
+      "RG-171",
+      "RG-173",
+      "RG-77"
+    ],
+    "P_RO-08": [
+      "RG-149",
+      "SHAKTI-EXTENDED-FOUR-MODES",
+      "HANUMAN-CLASSIFICATION",
+      "RG-139",
+      "RG-168",
+      "RG-171",
+      "RG-175",
+      "RG-77"
+    ],
+    "P_RO-02": [
+      "RG-149",
+      "SHAKTI-EXTENSION-KALI",
+      "HANUMAN-CLASSIFICATION",
+      "RG-164",
+      "RG-171"
+    ],
+    "F_RO-01": [
+      "RG-150",
+      "RG-167",
+      "RG-176"
+    ],
+    "F_RO-03": [
+      "RG-151",
+      "TRIDEVI-SARASWATI",
+      "RG-140",
+      "RG-160",
+      "RG-166",
+      "RG-175"
+    ],
+    "L_RO-11": [
+      "RG-151",
+      "RG-159",
+      "RG-163",
+      "RG-173",
+      "RG-77"
+    ],
+    "L_RO-12": [
+      "RG-151",
+      "RG-159",
+      "RG-163",
+      "RG-169",
+      "RG-176",
+      "RG-109",
+      "RG-128"
+    ],
+    "F_RO-05": [
+      "TRIDEVI-LAKSHMI",
+      "RG-127"
+    ],
+    "R_RO-09": [
+      "RG-139",
+      "RG-142",
+      "RG-144",
+      "RG-163",
+      "RG-169",
+      "RG-177"
+    ],
+    "F_RO-08": [
+      "RG-141",
+      "RG-145"
+    ],
+    "L_RO-04": [
+      "RG-141",
+      "RG-144",
+      "RG-145",
+      "RG-160",
+      "RG-166",
+      "RG-168"
+    ],
+    "R_RO-02": [
+      "RG-141",
+      "RG-145",
+      "RG-170"
+    ],
+    "L_RO-05": [
+      "RG-142",
+      "RG-170",
+      "RG-172",
+      "RG-110"
+    ],
+    "F_RO-10": [
+      "RG-143",
+      "RG-161",
+      "RG-110",
+      "RG-127",
+      "RG-128"
+    ],
+    "R_RO-03": [
+      "RG-143",
+      "RG-174",
+      "RG-110"
+    ],
+    "L_RO-02": [
+      "RG-143",
+      "RG-161",
+      "RG-164",
+      "RG-127",
+      "RG-129"
+    ],
+    "P_RO-03": [
+      "RG-146",
+      "RG-110"
+    ],
+    "F_RO-09": [
+      "RG-152",
+      "RG-173",
+      "RG-175",
+      "RG-176"
+    ],
+    "L_RO-06": [
+      "RG-152"
+    ],
+    "L_RO-07": [
+      "RG-152",
+      "RG-174",
+      "RG-128"
+    ],
+    "P_RO-07": [
+      "RG-159",
+      "RG-109",
+      "RG-128"
+    ],
+    "L_RO-08": [
+      "RG-161",
+      "RG-129"
+    ],
+    "F_RO-06": [
+      "RG-162",
+      "RG-109"
+    ],
+    "F_RO-07": [
+      "RG-177"
+    ],
+    "R_RO-01": [
+      "RG-177"
+    ],
+    "L_RO-03": [
+      "RG-109"
+    ],
+    "R_RO-07": [
+      "RG-109",
+      "RG-129"
+    ],
+    "R_RO-06": [
+      "RG-110"
+    ]
+  },
+  "recursive_findings_original": [
+    "RG-147 deve explicitar tríade clássica versus extensão em sua própria aplicação.",
+    "RG-148 deve distinguir estatutos de evidência, não apenas manter duas versões em paralelo.",
+    "RG-149 não pode criar proibição universal ao corrigir achatamento taxonômico.",
+    "RG-150 permite distinção analítica de aspectos sem separação ontológica no escopo não-dual.",
+    "RG-151 exige cobertura integral sem simetria artificial.",
+    "Um subconjunto auditado não autoriza declarar o horizonte inteiro elevado ou concluído."
+  ],
+  "operation": {
+    "cc_x_ro": "examinar a regra por origem, status e cobertura; confrontar as afirmações com o horizonte original",
+    "ro_x_cc": "acolher as diferenças, persistir fontes exatas, projetar vínculos recíprocos e testar a reconciliação",
+    "cc_x_cc": "auditar contagens e escopo da investigação",
+    "ro_x_ro": "testar proteção contra duplicação, falsos estados e perda de proveniência",
+    "triune": "auditoria, reestruturação, execução de validação estrutural (não execução semântica global)"
+  },
+  "rollback": "Reverter apenas a camada e os arquivos adicionados em commit dedicado, sem alterar históricos PR01/PR02.",
+  "next": "PR03 — manifesto federado e relacionamento de alvos; PR04 — índice candidato e fontes; verificar artefatos lote 005."
+}

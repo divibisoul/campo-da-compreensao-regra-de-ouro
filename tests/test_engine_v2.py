@@ -3,7 +3,7 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
-from ccro_cycle.engine_v2 import audit_inventory, build_global_reapplication_targets, cycle, verify_evidence_refs
+from ccro_cycle.engine_v2 import audit_inventory, build_global_reapplication_targets, cycle, validate_cycle_artifacts, verify_evidence_refs
 
 ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/"data"
@@ -38,16 +38,16 @@ class EngineV2Tests(unittest.TestCase):
             self.runtime,DATA/"rg109-demo.received.json",self.evidence)
         self.assertEqual(result["status"],"TRANSMUTADO_REAPLICACAO_INTEGRAL_PENDENTE")
         self.assertEqual(result["relational_core_preflight"]["status"], "PASS")
-        self.assertEqual(result["relational_core_preflight"]["source_ref_count"], 27)
+        self.assertEqual(result["relational_core_preflight"]["source_ref_count"], len(self.load("relational-core.v1.json")["source_refs"]))
         self.assertFalse(result["cycle_executed"])
         self.assertFalse(result["terminal_blocked"])
-        self.assertEqual(result["finding_count"],19)
+        self.assertEqual(result["finding_count"],18)
         self.assertEqual(result["organ_inventory_audit"]["source_provenance_state"],"VERIFIED")
         reapp=json.loads((self.runtime/"reapplications"/(result["global_reapplication_id"]+".json")).read_text(encoding="utf-8"))
-        self.assertEqual(reapp["target_count"],403)
+        self.assertEqual(reapp["target_count"],402)
         targets={x["target_id"] for x in reapp["targets"]}
         self.assertTrue(set(result["alternative_rules_created"]).issubset(targets))
-        self.assertEqual(len(list((self.runtime/"recovery_rules").glob("*.json"))),19)
+        self.assertEqual(len(list((self.runtime/"recovery_rules").glob("*.json"))),18)
     def test_missing_original_rule_uses_contextual_alternative_without_claiming_source_recovery(self):
         result=cycle("RG-31",DATA/"tocha.v1.json",DATA/"rules.index.v1.json",
             DATA/"engine-config.v1.json",DATA/"manifestations.v1.json",
@@ -75,8 +75,48 @@ class EngineV2Tests(unittest.TestCase):
         self.assertEqual(result["relational_core_preflight"]["status"],"PASS")
         self.assertEqual(result["relational_core_preflight"]["nucleus_count"],3)
 
+    def _gate_cycle_input(self, gate_ids):
+        path=self.evidence/"gate-evidence.txt"
+        path.write_text("verified gate evidence\n",encoding="utf-8")
+        digest=hashlib.sha256(path.read_bytes()).hexdigest()
+        return {"gate_results":[
+            {"gate_id":gate_id,"status":"PASS","evidence_refs":[{"path":"gate-evidence.txt","sha256":digest}]}
+            for gate_id in gate_ids
+        ]}
+
+    def test_gate_criteria_and_results_follow_recovered_user_order(self):
+        config=self.load("engine-config.v1.json")
+        cycle_input=self._gate_cycle_input(["GATE-1","GATE-2","GATE-3"])
+        codes={x["code"] for x in validate_cycle_artifacts(cycle_input,config,[],self.evidence)}
+        self.assertNotIn("GATE_CRITERIA_MISSING",codes)
+        self.assertNotIn("GATE_CRITERIA_ORDER_INVALID",codes)
+        self.assertNotIn("GATE_CRITERIA_INCOMPLETE",codes)
+        self.assertNotIn("GATE_CRITERIA_CONTENT_INVALID",codes)
+        self.assertNotIn("GATE_RESULT_ORDER_INVALID",codes)
+
+    def test_gate_results_reject_inversion_or_skipping(self):
+        config=self.load("engine-config.v1.json")
+        cycle_input=self._gate_cycle_input(["GATE-1","GATE-3","GATE-2"])
+        codes={x["code"] for x in validate_cycle_artifacts(cycle_input,config,[],self.evidence)}
+        self.assertIn("GATE_RESULT_ORDER_INVALID",codes)
+
+    def test_gate_config_rejects_wrong_order_and_changed_user_criteria(self):
+        config=self.load("engine-config.v1.json")
+        config["gate_criteria"]=[config["gate_criteria"][1],config["gate_criteria"][0],config["gate_criteria"][2]]
+        cycle_input=self._gate_cycle_input(["GATE-1","GATE-2","GATE-3"])
+        codes={x["code"] for x in validate_cycle_artifacts(cycle_input,config,[],self.evidence)}
+        self.assertIn("GATE_CRITERIA_ORDER_INVALID",codes)
+        config=self.load("engine-config.v1.json")
+        config["gate_criteria"][0]["user_defined_criteria"]=["evidência"]
+        codes={x["code"] for x in validate_cycle_artifacts(cycle_input,config,[],self.evidence)}
+        self.assertIn("GATE_CRITERIA_CONTENT_INVALID",codes)
+        config=self.load("engine-config.v1.json")
+        config["gate_criteria"][1]["sequence_index"]=1
+        codes={x["code"] for x in validate_cycle_artifacts(cycle_input,config,[],self.evidence)}
+        self.assertIn("GATE_CRITERIA_CONTENT_INVALID",codes)
+
     def test_global_scope_contains_full_known_manifest_and_placeholder_slots(self):
-        targets=build_global_reapplication_targets(self.load("rules.index.v1.json"),self.load("manifestations.v1.json"))
+        targets=build_global_reapplication_targets(self.load("rules.index.v1.json"),self.load("manifestations.v1.json"),gate_criteria=self.load("engine-config.v1.json")["gate_criteria"])
         ids={x["target_id"] for x in targets}
         self.assertTrue({f"RG-{i:02d}" for i in range(135)}.issubset(ids))
         self.assertTrue({f"STATE-SLOT-{i:02d}" for i in range(1,9)}.issubset(ids))
@@ -92,6 +132,18 @@ class EngineV2Tests(unittest.TestCase):
         self.assertEqual(sum(x.get("component_role")=="organ" for x in organs),19)
         self.assertEqual(sum(x.get("component_role")=="gate" for x in organs),3)
         self.assertEqual(sum(x.get("component_role")=="claim_state_slot" for x in organs),8)
+        gate_targets=[x for x in organs if x.get("component_role")=="gate"]
+        self.assertEqual([x["target_id"] for x in gate_targets],["GATE-1","GATE-2","GATE-3"])
+        self.assertEqual([x["sequence_index"] for x in gate_targets],[1,2,3])
+        self.assertEqual([x["question"] for x in gate_targets],[
+            "É minério de verdade?","Pode evoluir sem virar abuso?","A mudança está completa?"
+        ])
+        state_targets=[x for x in organs if x.get("component_role")=="claim_state_slot"]
+        self.assertEqual([x["label"] for x in state_targets],[
+            "REAL","PROJETADO","HIPÓTESE","NÃO MENSURÁVEL","INDETERMINADO","NÃO DEMONSTRADO","BLOQUEADO","NEGADO"
+        ])
+        self.assertTrue(all(x["axis_assignment_status"]=="NOT_USER_CANONICAL" for x in state_targets))
+        self.assertTrue(all(x["cycle_executed"] is False for x in organs))
         self.assertTrue({f"AUDIT-DIMENSION-{i:02d}" for i in range(1,15)}.issubset(ids))
         self.assertTrue({"CONSCIOUSNESS-MODE-PHENOMENAL","CONSCIOUSNESS-MODE-ACCESS","CONSCIOUSNESS-MODE-SELF-AWARENESS","CONSCIOUSNESS-MODE-META","MANUAL-VOLUME-I-BRAHMA","CLAIM-STATUS-MODEL"}.issubset(ids))
         self.assertTrue({f"ERROR-E{i}" for i in range(55,60)}.issubset(ids))

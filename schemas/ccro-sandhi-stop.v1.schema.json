@@ -1,0 +1,284 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CCRO Sandhi local review-only receipt (not runtime authorization)",
+  "type": "object",
+  "required": [
+    "id",
+    "hash_factual_imutavel",
+    "fato_bruto",
+    "dual_par",
+    "estagio_predominante",
+    "estagios_simultaneos",
+    "fruto_dual",
+    "relacao_parceiro",
+    "infinito_finito",
+    "estado_epistemologico",
+    "escopo",
+    "conexoes_rede",
+    "criterio_desempate_S4",
+    "evidencia_validacao_triuna",
+    "reopen_trigger",
+    "promocao",
+    "retomada"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "hash_factual_imutavel": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "fato_bruto": {
+      "type": "object"
+    },
+    "dual_par": {
+      "type": "object",
+      "required": [
+        "polo_a",
+        "polo_b",
+        "variantes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "polo_a": {
+          "type": "string",
+          "minLength": 1
+        },
+        "polo_b": {
+          "type": "string",
+          "minLength": 1
+        },
+        "variantes": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "estagio_predominante": {
+      "enum": [
+        "B–S",
+        "V–L",
+        "S–S"
+      ]
+    },
+    "estagios_simultaneos": {
+      "const": [
+        "B–S",
+        "V–L",
+        "S–S"
+      ]
+    },
+    "fruto_dual": {
+      "type": "object",
+      "required": [
+        "preventivo",
+        "generativo"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "preventivo": {
+          "type": "string",
+          "minLength": 1
+        },
+        "generativo": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "relacao_parceiro": {
+      "type": "string",
+      "minLength": 1
+    },
+    "infinito_finito": {
+      "type": "object",
+      "required": [
+        "caso_concreto",
+        "possibilidades"
+      ],
+      "properties": {
+        "caso_concreto": {
+          "type": "string",
+          "minLength": 1
+        },
+        "possibilidades": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "estado_epistemologico": {
+      "enum": [
+        "REAL",
+        "HIP/CA",
+        "PROJETADO",
+        "BLOQUEADO",
+        "LACUNA"
+      ]
+    },
+    "escopo": {
+      "type": "string",
+      "minLength": 1
+    },
+    "conexoes_rede": {
+      "type": "object",
+      "required": [
+        "ancestrais",
+        "contemporaneos",
+        "descendentes",
+        "internos",
+        "genealogia_versao"
+      ],
+      "properties": {
+        "ancestrais": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "contemporaneos": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "descendentes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "internos": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "genealogia_versao": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "criterio_desempate_S4": {
+      "type": "object",
+      "required": [
+        "hierarquia",
+        "niveis",
+        "decision",
+        "preferred_index",
+        "authorized"
+      ],
+      "properties": {
+        "hierarquia": {
+          "const": [
+            "FOUNDATION",
+            "PRINCIPLE",
+            "LAW",
+            "RULE",
+            "OPTIMIZATION",
+            "CLOSURE"
+          ]
+        },
+        "niveis": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "decision": {
+          "enum": [
+            "STOP_UNMAPPED_LEVEL",
+            "STOP_EQUAL_PRIORITY",
+            "STOP_REVIEW_PREFERRED_LEVEL"
+          ]
+        },
+        "preferred_index": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "authorized": {
+          "const": false
+        }
+      }
+    },
+    "evidencia_validacao_triuna": {
+      "type": "object",
+      "required": [
+        "fidelidade",
+        "coerencia",
+        "responsabilidade",
+        "reconstrucao_fiel"
+      ],
+      "properties": {
+        "fidelidade": {
+          "type": "string",
+          "minLength": 1
+        },
+        "coerencia": {
+          "type": "string",
+          "minLength": 1
+        },
+        "responsabilidade": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reconstrucao_fiel": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "reopen_trigger": {
+      "type": "object",
+      "required": [
+        "events",
+        "review_period_days"
+      ],
+      "properties": {
+        "events": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "review_period_days": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 366
+        }
+      }
+    },
+    "promocao": {
+      "const": "BLOCKED_REVIEW_REQUIRED"
+    },
+    "retomada": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

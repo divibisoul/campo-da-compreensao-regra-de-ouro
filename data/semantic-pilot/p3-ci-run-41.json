@@ -1,0 +1,28 @@
+{
+  "source_universe": "U3",
+  "provider": "GitHub Actions",
+  "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+  "run_id": 52375776694,
+  "commit_sha": "fc244cce109ea1dce9ddd9b5567791cad7401c28",
+  "conclusion": "success",
+  "test_suite": "python -m unittest discover -s tests -v",
+  "tests_run": 246,
+  "tests_failed": 0,
+  "tests_errored": 0,
+  "wheel_build": "success",
+  "smoke_test": {
+    "modes": 30,
+    "organs": 19,
+    "gates": 3,
+    "claim_state_slots": 8,
+    "gate_sequence": [
+      "GATE-1",
+      "GATE-2",
+      "GATE-3"
+    ],
+    "source_provenance_state": "VERIFIED",
+    "cycle_executed_count": 0,
+    "canonicality": "BLOCKED_SOURCE"
+  },
+  "scope": "P3 contract and inventory validation in CI; not production runtime and not execution of the 19 organ handlers."
+}

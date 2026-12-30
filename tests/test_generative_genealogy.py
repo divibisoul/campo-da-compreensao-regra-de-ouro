@@ -294,5 +294,28 @@ class GenerativeGenealogyTests(unittest.TestCase):
         self.assertIn("FOUNDATION_CONTAINMENT_CYCLE", {item["code"] for item in result["findings"]})
 
 
+
+    def test_every_fruit_feedback_target_has_an_explicit_interaction(self):
+        feedback_targets = set(self.model["domain_registry"]["fruit_feedback"]["feeds_back_to"])
+        interaction_targets = {
+            item["target_ref"]
+            for item in self.contract["fruit_relations"]["interactions"]
+            if isinstance(item, dict) and isinstance(item.get("target_ref"), str)
+        }
+        self.assertTrue(feedback_targets.issubset(interaction_targets))
+
+    def test_missing_fruit_feedback_interaction_fails_closed(self):
+        broken = deepcopy(self.model["domain_registry"])
+        broken["generation_contract"]["fruit_relations"]["interactions"] = [
+            item for item in broken["generation_contract"]["fruit_relations"]["interactions"]
+            if item.get("target_ref") != "RULE-UNIVERSAL-CCRO-APPLICATION-001"
+        ]
+        result = validate_domain_registry(broken, self.model)
+        self.assertFalse(result["valid"])
+        self.assertIn(
+            "FRUIT_FEEDBACK_INTERACTION_COVERAGE_INCOMPLETE",
+            {item["code"] for item in result["findings"]},
+        )
+
 if __name__ == "__main__":
     unittest.main()

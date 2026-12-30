@@ -1039,7 +1039,8 @@ class SemanticCycleTests(unittest.TestCase):
         self.assertEqual(preflight["nucleus_count"], 3)
         self.assertEqual(preflight["identity_count"], 6)
         self.assertEqual(preflight["recursive_mode_count"], 4)
-        self.assertEqual(preflight["source_ref_count"], 27)
+        model = json.loads((Path(__file__).resolve().parents[1] / "data" / "relational-core.v1.json").read_text(encoding="utf-8"))
+        self.assertEqual(preflight["source_ref_count"], len(model["source_refs"]))
         self.assertEqual(len(preflight["source_ref"]["sha256"]), 64)
 
     def test_invalid_relational_core_model_blocks_all_target_completion(self):

@@ -1,0 +1,52 @@
+{
+  "scope": "ACTUAL_N06_PINNED_SOURCE_RECOVERY_RECHECK",
+  "ravana": {
+    "guardBlocks": 3,
+    "projectedFailures": 1,
+    "native": {
+      "total_failures": 1,
+      "most_common_categories": [
+        [
+          "technical_error",
+          1
+        ]
+      ],
+      "lessons_learned": [
+        "OBSERVED_PROVIDER_TRANSPORT_OR_SERVICE_FAILURE"
+      ],
+      "improvement_trends": []
+    },
+    "sourcePin": "c5d5095b2f918657b9261a6b958e2f4f013305cb"
+  },
+  "cognitiveWorkspace": {
+    "selectedIds": [
+      "full",
+      "partial"
+    ],
+    "ranked": [
+      {
+        "id": "full",
+        "score": 0.5,
+        "relation": "WHOLE_TOKEN_OVERLAP"
+      },
+      {
+        "id": "partial",
+        "score": 0.25,
+        "relation": "WHOLE_TOKEN_OVERLAP"
+      },
+      {
+        "id": "wall",
+        "score": 0.25,
+        "relation": "SUBSTRING_ONLY_UNCONFIRMED"
+      },
+      {
+        "id": "none",
+        "score": 0,
+        "relation": "NO_LEXICAL_SIGNAL"
+      }
+    ],
+    "sourcePin": "6740fc3b69a842ccc49663ac6c371600d0d9fc2e"
+  },
+  "externalServiceUsed": false,
+  "trainingExecuted": false
+}

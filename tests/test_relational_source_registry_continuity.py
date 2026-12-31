@@ -12,6 +12,7 @@ PACKAGED=ROOT/"src/ccro_cycle/data/relational-core.v1.json"
 PRESERVED_ANCESTOR={
     "src/ccro_cycle/relational_core.py":"7c4b6ad478bdf24c3dc15037ff73dab177fd1037",
     "tests/test_generative_genealogy.py":"6672452bb79a396b9f7fef7e65ecaa5ab6aea889",
+    "docs/CCRO-FOUNDATION-GENEALOGY-2026-12-27.md":"07c223f9ff722ea187e10e8834c700348b1bdeec",
 }
 
 

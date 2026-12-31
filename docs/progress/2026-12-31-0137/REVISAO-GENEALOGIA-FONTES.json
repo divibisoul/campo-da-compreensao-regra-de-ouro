@@ -1,0 +1,372 @@
+{
+  "schema": "ccro.capability-genealogy.evidence-review@1.0.0",
+  "source_registry_blob": "4f77a92b64a192d254635600098c48ad60e531f0",
+  "scope": "SIX_HISTORICAL_LACUNAS_REVIEWED_FOUR_CURRENT_SOURCE_NATIVE_MECHANISMS_TWO_BOUNDARIES_ONLY",
+  "rows": [
+    {
+      "id": "ECC",
+      "ancestral_source": {
+        "id": "ECC",
+        "pin": "ef648e01899ba3e8dc6371642deaaf64b4477775",
+        "current_state": "CURRENT_LACUNA",
+        "historical_scope": "LOCAL_MECHANISM_ONLY"
+      },
+      "owner_repo": "divibisoul/Orquestrador-",
+      "historical_proof": {
+        "draft_pr": 209,
+        "head": "f01c2d9f2b8754dd77274aae22db0735f0f1eb98",
+        "code_path": "orchestrator/ecc_lineage.go",
+        "code_blob": "eac59521587d7b7f88177bb84913af01318c1c44",
+        "source_document": "docs/SOUL_ECC_LINEAGE_CURRENT_RESTORE_20261230.md",
+        "source_document_blob": "6669dd87da22c2ec552893597a80c37871b58724",
+        "reported_original_evidence": "Restauração cumulativa e opcional sobre #208: referência histórica everything-claude-code ef648e01899ba3e8dc6371642deaaf64b4477775, distinta da versão Arsenal preexistente. Comparação pura de metadados de hooks por fonte pinada, não executa hooks nem agentes. Autenticidade de origem do transporte segundo contrato Mesh existente; alinhamento de metadados não significa identidade criptográfica dos hooks nem autorização de execução. Recusa diagnóstica não contamina o efeito neural existente.\n\nRED 2 falhas esperadas na base; GREEN 5 focados e 4 Node nativos. Prova em binário N07 isolado com chamador sintético N06: 7 respostas HMAC verificadas independentemente; 24 identidades, 7 grupos, quatro divergências recusadas e efeito neural seguinte preservado. Regressão: 280 Go aprovados, 14 skips, 23 pacotes OK, teste Ray externo TestRayCapacityReadOnlyOnActualRuntime excluído explicitamente. Log integral SHA-256 ed2b8994413554725650d92ac7e00ae16ed87d8b4e0f7c638c8dbc6234d89e39; prova HTTP JSON SHA d5a39b539360f61dc82e73a1e6d242bf0499e0e99824debc73ba573fc4b26c73. Árvore 28d7f30dd299c295355d1869bb89ba8a224b72af. No main, merge, deploy ou serviços pagos. Reversão: configuração ausente ou não adoção do candidato, preservando história.",
+        "scope": "HISTORICAL_LOCAL_REPORTED_EXECUTION_NOT_REEXECUTED_BY_THIS_RECORD"
+      },
+      "current": {
+        "head": "cace5325d3cba4fb08d232c4427cf69cbb667d5f",
+        "code_blob": "eac59521587d7b7f88177bb84913af01318c1c44",
+        "byte_identical_to_historical": true,
+        "observed_guard_revision": null,
+        "scope": "CURRENT_SOURCE_DERIVED_NATIVE_COMPARISON_AND_SIGNED_LOCAL_GATEWAY",
+        "run": 52902165480,
+        "job": 163779284207,
+        "tests": [
+          "TestECCLineageSignedNativeDiagnosticsDoNotTripCircuit",
+          "TestECCLineageIsOwnedByExistingOptionalArsenal"
+        ],
+        "preventive": "Four metadata drifts rejected; no hooks executed",
+        "generative": "Pinned baseline metadata alignment plus unrelated neural forward preserved",
+        "limit": "Local httptest signed envelope, not deployed or hook execution",
+        "runtime_activation": false,
+        "canonical_promotion": false,
+        "herdada": false
+      },
+      "genealogy": {
+        "ancestral_pin": "ef648e01899ba3e8dc6371642deaaf64b4477775",
+        "lateral_relation": "REVIEWED_IN_SAME_RECOVERY_MISSION_NOT_CONTEMPORARY_SANDHI_BIRTH_PROOF",
+        "descendant_heredada": "LACUNA"
+      },
+      "fplr_source": {
+        "repo": "divibisoul/Orquestrador-",
+        "head": "f01c2d9f2b8754dd77274aae22db0735f0f1eb98",
+        "path": "docs/SOUL_ECC_LINEAGE_CURRENT_RESTORE_20261230.md",
+        "blob": "6669dd87da22c2ec552893597a80c37871b58724",
+        "scope": "PRESERVE_HISTORICAL_FORMULATION_NO_NEW_CANONICAL_IDS"
+      }
+    },
+    {
+      "id": "Mycelium",
+      "ancestral_source": {
+        "id": "Mycelium",
+        "pin": "26156b5e9f169e74c73848908ad5e3bad76cd6fa",
+        "current_state": "CURRENT_LACUNA",
+        "historical_scope": "LOCAL_MECHANISM_ONLY"
+      },
+      "owner_repo": "divibisoul/Orquestrador-",
+      "historical_proof": {
+        "draft_pr": 211,
+        "head": "1b759a23d0dd4403ccd8882232475a00f176af5a",
+        "code_path": "protocol/executable_capabilities.go",
+        "code_blob": "38472c2a9f98076b5d7407ed03fd0d66371cda5a",
+        "source_document": "docs/SOUL_MYCELIUM_CURRENT_RESTORE_20261230.md",
+        "source_document_blob": "bcec97f7ed494944d223e9c81879ea51b0e45a56",
+        "reported_original_evidence": "Candidata cumulativa sobre #210. Recupera referência histórica e método de janela de descoberta Mycelium Apache-2.0, sem reinstalar serviço inteiro. Parser comum distingue explicitamente autoridade executável de anúncio; N01 legado mantém somente allowlist observada de rotas somente-leitura quando lista explícita ausente, nunca quando vazia/malformada. Cache cópia profunda e proteção por geração, testemunha opcional de renovação half-window. Não concede autorização a declarações de provedor/agente/vizinho.\n\nRED 4 falhas em casos declarados/sintéticos: autorização ampla, alias e descoberta. GREEN 9 testes focados e 4 subcasos. Prova real N06 #56 assinada: opção desabilitada excluída, zero dispatch; habilitada, reutilização de cache fresco, renovação após 2.2s e classificação lexical VERIFIED. Base real desabilitada já passava via mesh.describe; não confundir com caso sintético RED. Race focal PASS. Regressão abrangente: 299 testes aprovados, 23 skips, 23 pacotes OK, 11 sem testes; única exclusão explícita TestRayCapacityReadOnlyOnActualRuntime com falha preexistente igualmente reproduzida na base. Árvore cd1851044fc352790afddc8f7ebb921726c20397, ZIP SHA-256 5f9c364f87086550ceed0f9fb90998762a7cf6de43742a3bed3d1f8d8b0c902e. Sem main/merge/deploy, nem serviços pagos. Reversão não adotar proposta; identidades históricas intactas.",
+        "scope": "HISTORICAL_LOCAL_REPORTED_EXECUTION_NOT_REEXECUTED_BY_THIS_RECORD"
+      },
+      "current": {
+        "head": "cace5325d3cba4fb08d232c4427cf69cbb667d5f",
+        "code_blob": "38472c2a9f98076b5d7407ed03fd0d66371cda5a",
+        "byte_identical_to_historical": true,
+        "observed_guard_revision": null,
+        "scope": "CURRENT_PINNED_SOURCE_WINDOW_AND_CACHE_GUARD",
+        "run": 52902165480,
+        "job": 163779284207,
+        "tests": [
+          "TestMyceliumGenerationGuardCannotDeleteNewerRefresh",
+          "TestMyceliumConcurrentCacheReadersCannotMutateStoredAuthority",
+          "TestMyceliumNativeWindowProofBoundaries",
+          "TestExecutableCapabilityEvidenceIsDirect",
+          "TestExecutableEvidenceRejectsUnsignedWrapperAndMalformedExplicitField"
+        ],
+        "preventive": "Old refresh cannot delete newer generation; forged mapping cannot confer authority; invalid witness fails closed",
+        "generative": "Pinned source window fresh/stale/expired classified with local native checker",
+        "limit": "No live deployed adapter or new authority",
+        "runtime_activation": false,
+        "canonical_promotion": false,
+        "herdada": false
+      },
+      "genealogy": {
+        "ancestral_pin": "26156b5e9f169e74c73848908ad5e3bad76cd6fa",
+        "lateral_relation": "REVIEWED_IN_SAME_RECOVERY_MISSION_NOT_CONTEMPORARY_SANDHI_BIRTH_PROOF",
+        "descendant_heredada": "LACUNA"
+      },
+      "fplr_source": {
+        "repo": "divibisoul/Orquestrador-",
+        "head": "1b759a23d0dd4403ccd8882232475a00f176af5a",
+        "path": "docs/SOUL_MYCELIUM_CURRENT_RESTORE_20261230.md",
+        "blob": "bcec97f7ed494944d223e9c81879ea51b0e45a56",
+        "scope": "PRESERVE_HISTORICAL_FORMULATION_NO_NEW_CANONICAL_IDS"
+      }
+    },
+    {
+      "id": "Octos",
+      "ancestral_source": {
+        "id": "Octos",
+        "pin": "26a916be14dee49bcc48fbc048947d018c7de6ba",
+        "current_state": "CURRENT_LACUNA",
+        "historical_scope": "LOCAL_MECHANISM_ONLY"
+      },
+      "owner_repo": "divibisoul/Orquestrador-",
+      "historical_proof": {
+        "draft_pr": 212,
+        "head": "49dffd07c7a9388037ebfbcf408b4945d525abf5",
+        "code_path": "cognitive/octos_progress.go",
+        "code_blob": "784735a534d515c38e8037bc4056264422a0de2a",
+        "source_document": "docs/SOUL_OCTOS_CURRENT_RECOVERY_20261230.md",
+        "source_document_blob": "df6804d22c068c1ecb34473db4526f50669bc84f",
+        "reported_original_evidence": "Continuidade cumulativa de #211, sem alterar autoridade, main ou produção. Fonte original Apache-2.0, pin 26a916be14dee49bcc48fbc048947d018c7de6ba. O Octos observa resultados de leitura reais N07/N06; sinal de repetição é oportunidade de revisão, não decisão nem interrupção. Desligado por padrão, limite por objetivo, digest nativo fixo, regressão e retorno preservados.\n\n**Evidência posterior à preparação da documentação (que conserva o estado PROJETADO anterior):** árvore exata 52457463a8badfc2bea3cdeedf012ee27de8d5f0; 15 operações reais N07/N06, resultado sinalizado apenas na terceira resposta semanticamente idêntica, isolamento por objetivo, digest inválido não altera sucesso. 4 testes focais + 4 com detector de corrida aprovados; regressão geral 302 aprovados, 24 skips; exclusão Ray preexistente já registrada. Arquivo de evidências SOUL Octos atual SHA-256 b1900062d6f9263b20f56e81f63d813795378cbad5c13b5543372d01699943cf.\n\nLimite: prova local descartável, dois contratos de leitura, não auditoria de todos os núcleos nem LLM ativo. Reversão ao desligar opção; sem merge ou deploy.",
+        "scope": "HISTORICAL_LOCAL_REPORTED_EXECUTION_NOT_REEXECUTED_BY_THIS_RECORD"
+      },
+      "current": {
+        "head": "cace5325d3cba4fb08d232c4427cf69cbb667d5f",
+        "code_blob": "784735a534d515c38e8037bc4056264422a0de2a",
+        "byte_identical_to_historical": true,
+        "observed_guard_revision": null,
+        "scope": "CURRENT_UNREVIEWED_BINARY_REJECTION_ONLY",
+        "run": 52902165480,
+        "job": 163779284207,
+        "tests": [
+          "TestOctosRejectsUnreviewedBinaryAndBoundsOutput"
+        ],
+        "preventive": "Unreviewed binary rejected and output bound enforced",
+        "generative": "Historical diagnostic source retained, native progress not re-executed in current job",
+        "limit": "Exact reviewed binary absent; no fresh repetition measurement",
+        "runtime_activation": false,
+        "canonical_promotion": false,
+        "herdada": false
+      },
+      "genealogy": {
+        "ancestral_pin": "26a916be14dee49bcc48fbc048947d018c7de6ba",
+        "lateral_relation": "REVIEWED_IN_SAME_RECOVERY_MISSION_NOT_CONTEMPORARY_SANDHI_BIRTH_PROOF",
+        "descendant_heredada": "LACUNA"
+      },
+      "fplr_source": {
+        "repo": "divibisoul/Orquestrador-",
+        "head": "49dffd07c7a9388037ebfbcf408b4945d525abf5",
+        "path": "docs/SOUL_OCTOS_CURRENT_RECOVERY_20261230.md",
+        "blob": "df6804d22c068c1ecb34473db4526f50669bc84f",
+        "scope": "PRESERVE_HISTORICAL_FORMULATION_NO_NEW_CANONICAL_IDS"
+      }
+    },
+    {
+      "id": "Recuris",
+      "ancestral_source": {
+        "id": "Recuris",
+        "pin": "7d3745ab787b1206ccd981cb1511100476097266",
+        "current_state": "CURRENT_LACUNA",
+        "historical_scope": "LOCAL_MECHANISM_ONLY"
+      },
+      "owner_repo": "divibisoul/Orquestrador-",
+      "historical_proof": {
+        "draft_pr": 213,
+        "head": "6f60415c7cf2d95693534e430bfbf3219d2bc0e9",
+        "code_path": "orchestrator/recuris_readonly_ops.go",
+        "code_blob": "9da6620e806398e617b7fbb6fbee593c0d129115",
+        "source_document": "docs/SOUL_RECURIS_CURRENT_READONLY_20261230.md",
+        "source_document_blob": "23b51579636f52b243544cf020e61fd75c046c3c",
+        "reported_original_evidence": "Continuidade cumulativa #212, fonte e runner históricos exatos (Apache-2.0 pin 7d3745ab787b1206ccd981cb1511100476097266). Reutiliza Engine N07 existente, operação opt-in autenticada grce.recuris.assess@1.0.0. Sem novo executor ou autoridade, sem efeito de aprendizado, sem nova rota Mesh, sem alegação de GRCE integral. Fonte baseline runtime devolveu HTTP 400 sem rota. Prova final HTTP autenticada: 195 pares históricos de desenvolvimento + 8 não pareados, diferença média 0, IC [0,0], rejeição; input e parâmetros neurais preservados. Fixture sintética favorável separada: aceitação aritmética nunca promove. Não há prova held-out independente. Rejeita duplicata, overlap, controles, fonte/digest incorretos, autenticação inválida; desativado mantém comportamento nativo.\n\nÁrvore exata ff7e30d6268d2f73d6376289e4f4a766b7715393; patch SHA-256 ff693a7dca6ab5dace0769cb505c94d07f001e0ec3b7b2b0a12440fceb86c2b4. Provas: 305 Go aprovados e 24 skips, 24 packages pass/10 sem testes, única exclusão Ray preexistente, 3 focais race aprovados, 9 testes Python históricos aprovados. Estado da operação demonstrado localmente; aprovação/promoção permanece PROJECTED/false. No main, merge, force, deploy, serviço pago ou evidência fabricada.",
+        "scope": "HISTORICAL_LOCAL_REPORTED_EXECUTION_NOT_REEXECUTED_BY_THIS_RECORD"
+      },
+      "current": {
+        "head": "cace5325d3cba4fb08d232c4427cf69cbb667d5f",
+        "code_blob": "9da6620e806398e617b7fbb6fbee593c0d129115",
+        "byte_identical_to_historical": true,
+        "observed_guard_revision": null,
+        "scope": "CURRENT_PARSER_AND_CONTRACT_BOUNDARIES_ONLY",
+        "run": 52902165480,
+        "job": 163779284207,
+        "tests": [
+          "test_contract_preserves_source_and_authority",
+          "test_duplicate_key",
+          "test_nan"
+        ],
+        "preventive": "Duplicate and nonfinite rejected; contract authority false",
+        "generative": "Historical paired assessment implementation retained, no fresh 195-pair run",
+        "limit": "6 captured-evidence tests explicitly skipped, historical paired fixture unavailable",
+        "runtime_activation": false,
+        "canonical_promotion": false,
+        "herdada": false
+      },
+      "genealogy": {
+        "ancestral_pin": "7d3745ab787b1206ccd981cb1511100476097266",
+        "lateral_relation": "REVIEWED_IN_SAME_RECOVERY_MISSION_NOT_CONTEMPORARY_SANDHI_BIRTH_PROOF",
+        "descendant_heredada": "LACUNA"
+      },
+      "fplr_source": {
+        "repo": "divibisoul/Orquestrador-",
+        "head": "6f60415c7cf2d95693534e430bfbf3219d2bc0e9",
+        "path": "docs/SOUL_RECURIS_CURRENT_READONLY_20261230.md",
+        "blob": "23b51579636f52b243544cf020e61fd75c046c3c",
+        "scope": "PRESERVE_HISTORICAL_FORMULATION_NO_NEW_CANONICAL_IDS"
+      }
+    },
+    {
+      "id": "Cognitive-Workspace",
+      "ancestral_source": {
+        "id": "Cognitive-Workspace",
+        "pin": "6740fc3b69a842ccc49663ac6c371600d0d9fc2e",
+        "current_state": "CURRENT_LACUNA",
+        "historical_scope": "LOCAL_MECHANISM_ONLY"
+      },
+      "owner_repo": "divibisoul/nextjs-ai-chatbot-2000",
+      "historical_proof": {
+        "draft_pr": 56,
+        "head": "a5f98a23898019a3ac63cb73c5d004ecdf2c370d",
+        "code_path": "lib/soul-core/N06ContextRanking.ts",
+        "code_blob": "4507bfc781f499f1b9e4635c534f35cf7ad5aec1",
+        "source_document": "docs/SOUL_COGNITIVE_WORKSPACE_RECONCILIATION_20261230.md",
+        "source_document_blob": "2749dfb6a4bbac4140ddcc6f49e7903b1e44e5bb",
+        "reported_original_evidence": "Candidato aditivo sobre #55; recupera arquivos históricos fdb4f337ca347781e7beb783c640bcb5de6de3b8, fonte MIT exata 6740fc3b69a842ccc49663ac6c371600d0d9fc2e, bridge original e forma histórica `query/candidates[{id,content}]/topK`. Não substitui `support.context`, não importa PoC/modelo, não cria segunda autoridade. Scorer lexical puro pinado, testemunha Unicode separada, digest do bridge fixo, bytes verificados executados, dados em stdin, chave compartilhada Mesh e correlação obrigatória. Não confundir classificação lexical com semântica ou identidade criptográfica exclusiva de origem.\n\nRED real na #55: rank ausente/HTTP 500, legado 200. GREEN 6 unitários, prova Next local assinada com chamador sintético N05: escores 2/3,1/3,1/3,0; falso substring não selecionado, Unicode NFC, pontuação, zero sinal, duplicate/empty 400, HMAC/correlação incorreta 401, legado preservado, fonte e assinatura verificadas, sem retorno de conteúdo bruto. TypeScript observado 0 diagnósticos em ambos (logs vazios perdidos no reset, não recriados como evidência). Regressão ampla NÃO EXECUTADA por desconexão do ambiente. Árvore 20fa7d03e5d3543874a8c2b156ed83e12161e0e0 recuperada byte a byte; ZIP evidências SHA-256 be01518122a57ca95773c49555ae72a66992820988e47ada51f7a53c933be252. Sem promoção canônica, main, merge, deploy ou serviço pago. Reversão: configuração desativada e reinício ou não adoção do candidato.",
+        "scope": "HISTORICAL_LOCAL_REPORTED_EXECUTION_NOT_REEXECUTED_BY_THIS_RECORD"
+      },
+      "current": {
+        "head": "e022352b51c4405ec68425fdb41c653889f81b33",
+        "code_blob": "4507bfc781f499f1b9e4635c534f35cf7ad5aec1",
+        "byte_identical_to_historical": true,
+        "observed_guard_revision": null,
+        "scope": "CURRENT_SOURCE_DERIVED_LEXICAL_SCORER",
+        "run": 52901968294,
+        "job": 163778647373,
+        "tests": [
+          "6 existing local unit tests",
+          "ACTUAL_N06_PINNED_SOURCE_RECOVERY_RECHECK"
+        ],
+        "preventive": "False substring not selected, identities retained, forged bridge denied",
+        "generative": "Two whole-token matches selected using exact source score",
+        "limit": "Local scorer, no semantic truth or live service",
+        "runtime_activation": false,
+        "canonical_promotion": false,
+        "herdada": false
+      },
+      "genealogy": {
+        "ancestral_pin": "6740fc3b69a842ccc49663ac6c371600d0d9fc2e",
+        "lateral_relation": "REVIEWED_IN_SAME_RECOVERY_MISSION_NOT_CONTEMPORARY_SANDHI_BIRTH_PROOF",
+        "descendant_heredada": "LACUNA"
+      },
+      "fplr_source": {
+        "repo": "divibisoul/nextjs-ai-chatbot-2000",
+        "head": "a5f98a23898019a3ac63cb73c5d004ecdf2c370d",
+        "path": "docs/SOUL_COGNITIVE_WORKSPACE_RECONCILIATION_20261230.md",
+        "blob": "2749dfb6a4bbac4140ddcc6f49e7903b1e44e5bb",
+        "scope": "PRESERVE_HISTORICAL_FORMULATION_NO_NEW_CANONICAL_IDS"
+      }
+    },
+    {
+      "id": "Ravana",
+      "ancestral_source": {
+        "id": "Ravana",
+        "pin": "c5d5095b2f918657b9261a6b958e2f4f013305cb",
+        "current_state": "CURRENT_LACUNA",
+        "historical_scope": "LOCAL_MECHANISM_ONLY"
+      },
+      "owner_repo": "divibisoul/nextjs-ai-chatbot-2000",
+      "historical_proof": {
+        "draft_pr": 57,
+        "head": "64627aa3c264b0a1fd9e454dab3304809673daf1",
+        "code_path": "lib/soul-core/N06RavanaReflection.ts",
+        "code_blob": "38268a8b053af538edc8002312077e1dcc8fe3b2",
+        "source_document": "docs/SOUL_RAVANA_CURRENT_RECOVERY_20261230.md",
+        "source_document_blob": "45bd61b278a372e32baada7f9e8b618c720918da",
+        "reported_original_evidence": "Continuidade de #56. Fonte MIT fixada c5d5095b2f918657b9261a6b958e2f4f013305cb; módulo completo inseguro/não importável não é executado. Adaptador AST preserva enum e agregação originais + guard vazio, sem ramo LLM. Operação opt-in learning.affinity.inspect@1.0.0, consulta sem vetores, HMAC/nonce/correlação e anti-replay. Distingue falha de serviço observada de skip/indisponibilidade de configuração/guard/efeito ambíguo. Nenhuma promoção ou treino. \n\nProva local: N05 fixture assinada→N06→N07 #213; N06→N01 #124→SARA #75 Mesh ativo com correlação real; duas consultas saudáveis, 1 skip, 0 falhas, N07 antes/depois igual. N07 processo parado: 1 falha de transporte, SARA continua. HMAC/correlação 401, vetor 400, replay 409, disabled/digest inválido 501. Corrigida consulta exclusivamente read-only de {} para {values:[]}; treinamento legacy e gate faltante permanecem lacuna explícita, sem alteração automática. \n\n77 testes escopo aprovados, 2 opt-in skip (prova live 4 fases separada), tsc baseline e candidata zero diagnósticos. Árvore final 999d287cd731ae3a07e3ec1d290ab649980b55d0, prova árvore 73b72d28... (única diferença posterior documentação), patch SHA-256 1080fb45f98c0eb10a9f3438b3c3fb5f407ddeebbbe37c52246b74dac23438ec. Não equivale a módulo completo, seis agentes autônomos, aprendizado durável ou todos os donos. Sem custo/main/merge/deploy.",
+        "scope": "HISTORICAL_LOCAL_REPORTED_EXECUTION_NOT_REEXECUTED_BY_THIS_RECORD"
+      },
+      "current": {
+        "head": "e022352b51c4405ec68425fdb41c653889f81b33",
+        "code_blob": "45e817b02ad2034e8854f443f23f9ee4482da20a",
+        "byte_identical_to_historical": false,
+        "observed_guard_revision": "Adds three N07 action/size/parameter authorization errors to guard classification; actual current local regression exercised",
+        "scope": "CURRENT_SOURCE_DERIVED_AGGREGATION",
+        "run": 52901968294,
+        "job": 163778647373,
+        "tests": [
+          "3 opt-in native tests, zero skips",
+          "ACTUAL_N06_PINNED_SOURCE_RECOVERY_RECHECK"
+        ],
+        "preventive": "Three current guards separate from one observed transport-failure fixture; fabricated bridge denied",
+        "generative": "Native aggregation counts one technical error without LLM or training",
+        "limit": "Bounded source aggregation; fixture transport error deliberately supplied, not service failure today",
+        "runtime_activation": false,
+        "canonical_promotion": false,
+        "herdada": false
+      },
+      "genealogy": {
+        "ancestral_pin": "c5d5095b2f918657b9261a6b958e2f4f013305cb",
+        "lateral_relation": "REVIEWED_IN_SAME_RECOVERY_MISSION_NOT_CONTEMPORARY_SANDHI_BIRTH_PROOF",
+        "descendant_heredada": "LACUNA"
+      },
+      "fplr_source": {
+        "repo": "divibisoul/nextjs-ai-chatbot-2000",
+        "head": "64627aa3c264b0a1fd9e454dab3304809673daf1",
+        "path": "docs/SOUL_RAVANA_CURRENT_RECOVERY_20261230.md",
+        "blob": "45bd61b278a372e32baada7f9e8b618c720918da",
+        "scope": "PRESERVE_HISTORICAL_FORMULATION_NO_NEW_CANONICAL_IDS"
+      }
+    }
+  ],
+  "unreopened_remaining": [
+    {
+      "id": "Bijux",
+      "pin": "f0f5f56b49f380196918c4c6910b725b2b30ab7d",
+      "current_state": "RESTORED_BOUNDED_LOCAL",
+      "historical_scope": "LOCAL_MECHANISM_ONLY"
+    },
+    {
+      "id": "Autogenesis",
+      "pin": "5b070d5cd497e951a188a01409138e8b530eaf4a",
+      "current_state": "RESTORED_BOUNDED_LOCAL",
+      "historical_scope": "LOCAL_MECHANISM_ONLY"
+    },
+    {
+      "id": "FedML",
+      "pin": "03e11dfee69a458a9820ec4e05b531a5f935eb2b",
+      "current_state": "RESTORED_BOUNDED_LOCAL",
+      "historical_scope": "LOCAL_MECHANISM_ONLY"
+    },
+    {
+      "id": "Langfuse",
+      "pin": "f75c661dbe8c6b85523c81486b39e8403ac2c141",
+      "current_state": "RESTORED_BOUNDED_LOCAL",
+      "historical_scope": "LOCAL_MECHANISM_ONLY"
+    },
+    {
+      "id": "Mem0",
+      "pin": "abb81c88e1f738a8117d8293530fbc31a5ef8fd9",
+      "current_state": "RESTORED_BOUNDED_LOCAL",
+      "historical_scope": "LOCAL_MECHANISM_ONLY"
+    },
+    {
+      "id": "nats.go",
+      "pin": "f90b0a9f9df8f42a634a4f5351df1594dada4184",
+      "current_state": "HISTORICAL_LOCAL_TREE_CARRY",
+      "historical_scope": "LOCAL_MECHANISM_ONLY"
+    },
+    {
+      "id": "OpenMind-Conductor",
+      "pin": null,
+      "current_state": "LACUNA",
+      "historical_scope": "LACUNA"
+    },
+    {
+      "id": "Ouro-Loop",
+      "pin": "52f97e22dc2a72a45ffa025d452ea02c58cb6b94",
+      "current_state": "RESTORED_BOUNDED_LOCAL",
+      "historical_scope": "LOCAL_MECHANISM_ONLY"
+    }
+  ],
+  "openmind": "LACUNA_NO_PIN_OR_EXECUTION",
+  "native_current_rechecked": 4,
+  "boundary_only_current_rechecked": 2,
+  "canonical_promotion": false,
+  "runtime_activation": false,
+  "herdada": false
+}

@@ -1,0 +1,27 @@
+{
+  "head": "cace5325d3cba4fb08d232c4427cf69cbb667d5f",
+  "run": 52902165480,
+  "job": 163779284207,
+  "lines": [
+    "2026-12-31T04:34:19.1460396Z --- PASS: TestECCLineageSignedNativeDiagnosticsDoNotTripCircuit (0.15s)",
+    "2026-12-31T04:34:19.1461648Z --- PASS: TestMyceliumGenerationGuardCannotDeleteNewerRefresh (0.00s)",
+    "2026-12-31T04:34:19.1466373Z --- PASS: TestMyceliumConcurrentCacheReadersCannotMutateStoredAuthority (0.00s)",
+    "2026-12-31T04:34:19.2260052Z --- PASS: TestMyceliumNativeWindowProofBoundaries (0.08s)",
+    "2026-12-31T04:34:19.2260395Z PASS",
+    "2026-12-31T04:34:20.0333898Z --- PASS: TestECCLineageIsOwnedByExistingOptionalArsenal (0.00s)",
+    "2026-12-31T04:34:20.0334106Z PASS",
+    "2026-12-31T04:34:20.2096303Z --- PASS: TestExecutableCapabilityEvidenceIsDirect (0.00s)",
+    "2026-12-31T04:34:20.2096879Z     --- PASS: TestExecutableCapabilityEvidenceIsDirect/nested_provider_excluded (0.00s)",
+    "2026-12-31T04:34:20.2097246Z     --- PASS: TestExecutableCapabilityEvidenceIsDirect/explicit_empty (0.00s)",
+    "2026-12-31T04:34:20.2097642Z     --- PASS: TestExecutableCapabilityEvidenceIsDirect/envelope_cannot_override_payload (0.00s)",
+    "2026-12-31T04:34:20.2098000Z     --- PASS: TestExecutableCapabilityEvidenceIsDirect/invalid (0.00s)",
+    "2026-12-31T04:34:20.2098758Z --- PASS: TestExecutableEvidenceRejectsUnsignedWrapperAndMalformedExplicitField (0.00s)",
+    "2026-12-31T04:34:20.2099074Z PASS",
+    "2026-12-31T04:34:20.2180477Z \u001b[36;1mecho \"Octos exact pinned binary and Recuris captured 195-pair fixture: NOT_EXECUTED, unavailable to this job.\"\u001b[0m",
+    "2026-12-31T04:34:20.4180067Z --- PASS: TestOctosRejectsUnreviewedBinaryAndBoundsOutput (0.00s)",
+    "2026-12-31T04:34:20.4182095Z PASS",
+    "2026-12-31T04:34:20.4782103Z Ran 9 tests in 0.000s",
+    "2026-12-31T04:34:20.4782517Z OK (skipped=6)",
+    "2026-12-31T04:34:20.4850864Z Octos exact pinned binary and Recuris captured 195-pair fixture: NOT_EXECUTED, unavailable to this job."
+  ]
+}

@@ -118,3 +118,36 @@ class ReturnTests(unittest.TestCase):
         undone = withdraw(saved, reason="projection must not bypass compensation", **inputs)
         with self.assertRaises(ValueError):
             describe_observed_return_attributes(undone, **inputs)
+
+    def test_second_matrix_continuation_uses_authenticated_return(self):
+        from ccro_cycle.matrix_return_continuation import run_matrix_return_continuation
+        pair.MatrixLearningPairTests.setUpClass()
+        case = pair.MatrixLearningPairTests()
+        inputs = dict(fact_refs=case.refs, continuation_receipt=case.prior, prior_fruit_id=case.fruit_id,
+                      expected_recorded_snapshot_sha256=case.snapshot, request=case.proposal(),
+                      key=KEY, nonce=NONCE)
+        saved = register_return(case.state, outer=REPLY, **inputs)
+        before = deepcopy(saved)
+        result = run_matrix_return_continuation(saved, **inputs)
+        self.assertEqual(result["executed_positions"], [13,14,15])
+        self.assertEqual(result["cumulative_local_structural_positions"], list(range(1,16)))
+        self.assertEqual(result["unexecuted_positions"], list(range(16,28)))
+        p13,p14,p15 = result["position_receipts"]
+        self.assertEqual(p13["proof"]["fact_count"], len(saved["facts"]))
+        self.assertTrue(p14["proof"]["redistilled_missing_fact_rejected"])
+        self.assertFalse(p14["proof"]["raw_pruned"])
+        self.assertEqual(p15["proof"]["finite_read_comparison"]["matched"], len(saved["facts"])+1)
+        self.assertEqual(len(p15["proof"]["defective_candidate_mismatch"]["mismatches"]), 1)
+        self.assertEqual(saved,before)
+        self.assertEqual(result["continuation_receipt_sha256"], _digest({k:v for k,v in result.items()
+                                                                         if k!="continuation_receipt_sha256"}))
+        self.assertFalse(result["new_sandhi_registered"] or result["native_manifestation_verified"])
+        retired = withdraw(saved, reason="continuation after compensation forbidden", **inputs)
+        with self.assertRaises(ValueError):
+            run_matrix_return_continuation(retired, **inputs)
+        print(json.dumps({"scope":"LOCAL_RETURN_BOUND_CONTINUATION_TEST_VECTOR",
+                          "position_receipts":[p["position_receipt_sha256"] for p in (p13,p14,p15)],
+                          "continuation_receipt_sha256":result["continuation_receipt_sha256"],
+                          "facts":len(saved["facts"]),"equivalent_cases":p15["proof"]["finite_read_comparison"]["matched"],
+                          "defective_mismatches":p15["proof"]["defective_candidate_mismatch"]["mismatches"],
+                          "native_effect":"NOT_EXECUTED"},sort_keys=True))

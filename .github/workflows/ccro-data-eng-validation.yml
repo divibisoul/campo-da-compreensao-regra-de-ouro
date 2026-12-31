@@ -34,6 +34,8 @@ jobs:
         run: python -m pytest tests/test_soul_foundational_order.py tests/test_soul_lineage.py -q -s
       - name: Verify declared Data and Computer Science source fruits
         run: python -m pytest tests/test_matrix_learning_ancestry.py -q -s
+      - name: Verify two-source dual and triune absorption plan
+        run: python -m pytest tests/test_matrix_learning_absorption.py -q -s
       - name: Emit deterministic evidence of three bounded local matrix operations
         run: |
           python - <<'PY'

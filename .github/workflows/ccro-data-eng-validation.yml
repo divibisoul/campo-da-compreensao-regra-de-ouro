@@ -27,7 +27,7 @@ jobs:
           python -m pip install "pytest>=8,<10" "jsonschema>=4.21,<5"
       - name: Run existing matrix, its identity, genealogical relations and DATA-ENG focal tests
         run: |
-          python -m pytest tests/test_regenerative_contract.py tests/test_matrix_27.py tests/test_pole_source_projection.py tests/test_matrix_sandhi_identity.py tests/test_matrix_fusion.py tests/test_matrix_cycles.py tests/test_sandhi_fruit.py tests/test_sandhi_relations.py tests/test_matrix_fplr_binding.py tests/test_genealogy_graph.py tests/test_matrix_causal_review.py tests/test_matrix_initial_pilot.py tests/test_matrix_continuation_pilot.py tests/test_matrix_local_fruit.py tests/test_matrix_cross_audit_pilot.py tests/test_soul_structure.py -q
+          python -m pytest tests/test_regenerative_contract.py tests/test_matrix_27.py tests/test_pole_source_projection.py tests/test_matrix_sandhi_identity.py tests/test_matrix_fusion.py tests/test_matrix_cycles.py tests/test_sandhi_fruit.py tests/test_sandhi_relations.py tests/test_matrix_fplr_binding.py tests/test_genealogy_graph.py tests/test_matrix_causal_review.py tests/test_matrix_initial_pilot.py tests/test_matrix_continuation_pilot.py tests/test_matrix_local_fruit.py tests/test_matrix_cross_audit_pilot.py tests/test_soul_structure.py tests/test_matrix_learning_pair_review.py -q
       - name: Emit deterministic evidence of three bounded local matrix operations
         run: |
           python - <<'PY'
@@ -73,3 +73,5 @@ jobs:
           result=run_matrix_cross_audit(registered["state"],fact_refs=refs,continuation_receipt=prior,prior_fruit_id=registered["summary"]["fruit_id"],expected_recorded_snapshot_sha256=registered["summary"]["recorded_snapshot_sha256"])
           print({"cross_audit_receipt_sha256":result["cross_audit_receipt_sha256"],"registered_predecessor":result["registered_predecessor"],"cumulative_local_structural_positions":result["cumulative_local_structural_positions"],"unexecuted_positions":result["unexecuted_positions"],"native_manifestation_verified":result["native_manifestation_verified"],"new_sandhi_registered":result["new_sandhi_registered"]})
           PY
+      - name: Emit exact reciprocal plan context from existing local Sandhi
+        run: python -m pytest tests/test_matrix_learning_pair_review.py -k test_actual_both_side_read_only_plan_not_operational_approval -q -s

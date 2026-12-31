@@ -7,13 +7,15 @@ authority, native learning, durable commits or a third completed Sandhi.
 from copy import deepcopy
 from .matrix_cycles import _digest,snapshot_digest
 from .matrix_initial_pilot import _position,_need
-from .sandhi_birth import reopen_protected_cycle,repair_index,_index
+from .sandhi_birth import reopen_protected_cycle,repair_index,_index,_challenge
+from .cc2_ro2_gate import preflight
 from .mission_affinity import load_affinity_view,assess_affinity_view,verify_combined_coverage
 
 def apply_audited_index_repair(saved, view, *, source_ids, n07_root, **verification):
     """Fail closed before touching the protected mechanism if one source is omitted."""
-    coverage=verify_combined_coverage(source_ids)
     before=snapshot_digest(saved)
+    preflight(saved, anchor=before)
+    coverage=verify_combined_coverage(source_ids)
     verified=reopen_protected_cycle(saved,n07_root=n07_root,**verification)
     raw=verified["state"]["facts"][:-4]
     policy=verified["positions"][1]["proof"]["policy"]
@@ -24,6 +26,7 @@ def apply_audited_index_repair(saved, view, *, source_ids, n07_root, **verificat
 
 def run_audited_synthesis(saved,*,source_ids,n07_root,**verification):
     before=snapshot_digest(saved)
+    preflight(saved, anchor=before)
     coverage=verify_combined_coverage(source_ids)
     reopened=reopen_protected_cycle(saved,n07_root=n07_root,**verification)
     summary=reopened["summary"]
@@ -31,6 +34,11 @@ def run_audited_synthesis(saved,*,source_ids,n07_root,**verification):
           "AUDITED_PREDECESSOR_SCOPE")
     raw=reopened["state"]["facts"][:-4]
     policy=reopened["positions"][1]["proof"]["policy"]
+    # Exercise the actual inherited repair policy before position 19.
+    trial=_challenge(raw,policy)
+    _need(trial==summary["trial"] and trial["mutant_policy_rejected"]
+          and trial["healthy_unchanged"] and trial["ambiguous_held"]==3
+          and snapshot_digest(saved)==before,"RO2_REPAIR_POLICY_DRIFT")
     correct=_index(raw)
     trimmed=deepcopy(correct)
     removed=raw[-2]["id"];del trimmed[removed]

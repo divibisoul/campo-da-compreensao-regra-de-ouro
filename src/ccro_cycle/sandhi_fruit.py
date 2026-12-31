@@ -137,7 +137,10 @@ def assess_sandhi_fruit(graph: Any, raw_state: Any, *, instance_id: str,
 
 def record_sandhi_fruit(graph: Any, raw_state: Any, **kwargs: Any) -> dict:
     """Copy-on-write append in the preexisting state; exact repeats do not reapply."""
+    from .cc2_ro2_gate import preflight, verify_candidate
+    checks=preflight(raw_state, anchor=snapshot_digest(raw_state), poles=kwargs["fruit_poles"])
     receipt=assess_sandhi_fruit(graph,raw_state,**kwargs)
+    verify_candidate(checks, raw_state, receipt)
     if not receipt["local_record_complete"]: raise ValueError("Only complete phase records yield Sandhi fruit")
     prior=_read_prior(raw_state).get(receipt["fruit_id"])
     if prior is not None:

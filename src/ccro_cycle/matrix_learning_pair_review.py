@@ -111,6 +111,9 @@ def _review_reciprocal_plan(context,request):
 def review_matrix_learning_repair(recorded_state,*,fact_refs,continuation_receipt,prior_fruit_id,expected_recorded_snapshot_sha256,request):
     """Review a plan on both existing identities without granting execution."""
     before=snapshot_digest(recorded_state)
+    from .cc2_ro2_gate import preflight
+    preflight(recorded_state,anchor=expected_recorded_snapshot_sha256,
+              poles={"structuring":IDENTITY,"manifesting":MACHINE})
     _need(isinstance(request,dict) and set(request)==REQUEST_KEYS,"PAIR_REQUEST_SHAPE")
     context=describe_matrix_learning_pair()
     cross=run_matrix_cross_audit(recorded_state,fact_refs=fact_refs,continuation_receipt=continuation_receipt,prior_fruit_id=prior_fruit_id,expected_recorded_snapshot_sha256=expected_recorded_snapshot_sha256)

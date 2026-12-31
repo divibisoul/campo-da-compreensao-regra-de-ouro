@@ -25,3 +25,28 @@ def test_audit_genealogy_without_false_ancestry_or_cohort():
     s=load_genealogy_audit();s["records"][0]["herdada"]=True
     with pytest.raises(ValueError,match="NO_FALSE_HERITAGE"):assess_genealogy_audit(s)
     print({"scope":"SANDHI_IDENTITY_GENEALOGY_REVIEW",**r})
+
+
+@pytest.mark.parametrize("field", ["groups","sources","append_entry"])
+def test_reject_float_references(field):
+    view = load_affinity_view()
+    if field == "sources":
+        view[field][0]["number"] *= 1.0
+    else:
+        (view[field][0] if field == "groups" else view[field])["related"][0] *= 1.0
+    with pytest.raises(ValueError):
+        assess_affinity_view(view)
+
+
+def test_cumulative_application():
+    from ccro_cycle.mission_application import apply_unified_mission, receipt
+    result = apply_unified_mission()
+    m = result["manifest"]
+    assert [r["number"] for r in m["sources"]] == list(range(1,54))
+    links = m["review_links"]
+    assert len(links) == 25 and len(m["shared_reviews"]) == 6
+    assert [i for i,r in enumerate(links,1) if len(r["recorded_references"]) == 1] == [6,8,14,15,19,22]
+    assert sum(len(r["impact_review"]) for r in links) == 87
+    assert result == apply_unified_mission()
+    with pytest.raises(ValueError,match="MISSION_DRIFT"):
+        receipt(result, [])

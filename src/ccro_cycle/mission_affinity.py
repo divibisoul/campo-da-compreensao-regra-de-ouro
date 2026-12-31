@@ -40,9 +40,9 @@ def assess_affinity_view(candidate):
     order=[n for g in groups for n in g["primary"]]
     _require(all(type(n) is int for n in order) and sorted(order)==list(range(1,51)),
              "AFFINITY_SOURCE_LOSS_OR_DUPLICATION")
-    _require(groups==original["groups"],"AFFINITY_CLASSIFICATION_REVISION_REQUIRED")
+    _require(_digest(groups)==_digest(original["groups"]),"AFFINITY_CLASSIFICATION_REVISION_REQUIRED")
     pointers=candidate["sources"]
-    _require(type(pointers) is list and [r.get("number") for r in pointers]==order,"AFFINITY_POINTER_ORDER")
+    _require(type(pointers) is list and all(type(r) is dict and type(r.get("number")) is int for r in pointers) and [r.get("number") for r in pointers]==order,"AFFINITY_POINTER_ORDER")
     for r in pointers:
         n=r["number"];h=r["original_text_sha256"]
         _require(set(r)=={"number","source_id","source_extraction","original_text_sha256"} and
@@ -52,7 +52,7 @@ def assess_affinity_view(candidate):
         else:
             _require(r["source_extraction"]=="SOURCE_REFERENCE_ONLY_READ_UNAVAILABLE" and h is None,
                      "AFFINITY_NO_FABRICATED_SOURCE")
-    _require(pointers==original["sources"] and candidate["append_entry"]==original["append_entry"],
+    _require(pointers==original["sources"] and _digest(candidate["append_entry"])==_digest(original["append_entry"]),
              "AFFINITY_SOURCE_OR_APPEND_REWRITTEN")
     revision=review_cumulative_revision(base["entries"]+accounting["append_entries"]+[candidate["append_entry"]])
     missing=[r["number"] for r in pointers if r["original_text_sha256"] is None]

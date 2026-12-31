@@ -27,7 +27,7 @@ jobs:
           python -m pip install "pytest>=8,<10" "jsonschema>=4.21,<5"
       - name: Run existing matrix, its identity, genealogical relations and DATA-ENG focal tests
         run: |
-          python -m pytest tests/test_regenerative_contract.py tests/test_matrix_27.py tests/test_pole_source_projection.py tests/test_matrix_sandhi_identity.py tests/test_matrix_fusion.py tests/test_matrix_cycles.py tests/test_sandhi_fruit.py tests/test_sandhi_relations.py tests/test_matrix_fplr_binding.py tests/test_genealogy_graph.py tests/test_matrix_causal_review.py tests/test_matrix_initial_pilot.py -q
+          python -m pytest tests/test_regenerative_contract.py tests/test_matrix_27.py tests/test_pole_source_projection.py tests/test_matrix_sandhi_identity.py tests/test_matrix_fusion.py tests/test_matrix_cycles.py tests/test_sandhi_fruit.py tests/test_sandhi_relations.py tests/test_matrix_fplr_binding.py tests/test_genealogy_graph.py tests/test_matrix_causal_review.py tests/test_matrix_initial_pilot.py tests/test_matrix_continuation_pilot.py -q
       - name: Emit deterministic evidence of three bounded local matrix operations
         run: |
           python - <<'PY'
@@ -36,4 +36,15 @@ jobs:
           refs={k:"matrix-pilot:"+k for k in ("F1.E","F1.M","P1.1")}
           result=run_matrix_initial_positions(state,fact_refs=refs)
           print({"pilot_receipt_sha256":result["pilot_receipt_sha256"],"executed_positions":result["executed_positions"],"unexecuted_positions":result["unexecuted_positions"],"native_manifestation_verified":result["native_manifestation_verified"],"new_sandhi_registered":result["new_sandhi_registered"]})
+          PY
+      - name: Emit six additional local operation receipts and measured time
+        run: |
+          python - <<'PY'
+          from ccro_cycle.matrix_initial_pilot import source_fixture_facts,run_matrix_initial_positions
+          from ccro_cycle.matrix_continuation_pilot import run_matrix_continuation
+          state={"facts":source_fixture_facts(),"interpretations":[],"links":[],"cursor":{"position":1,"step_id":"matrix-initial-local","offset":0}}
+          refs={k:"matrix-pilot:"+k for k in ("F1.E","F1.M","P1.1")}
+          prior=run_matrix_initial_positions(state,fact_refs=refs)
+          result=run_matrix_continuation(state,fact_refs=refs,initial_receipt=prior)
+          print({"continuation_receipt_sha256":result["continuation_receipt_sha256"],"cumulative_local_structural_positions":result["cumulative_local_structural_positions"],"observed_timing":result["observed_timing"],"unexecuted_positions":result["unexecuted_positions"],"native_manifestation_verified":result["native_manifestation_verified"],"new_sandhi_registered":result["new_sandhi_registered"]})
           PY

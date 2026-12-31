@@ -94,7 +94,7 @@ jobs:
 
   matrix-operational-ancestry:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
         with:
@@ -117,3 +117,5 @@ jobs:
         run: |
           PYTHONPATH=src python -m unittest discover -s tests -p test_birth_recovery.py -v
           PYTHONPATH=src:tests python scripts/verify_protected_birth.py .donor-n07
+      - name: Verify protected matrix review consumes all original mission source references (19 to 21)
+        run: PYTHONPATH=src:tests python scripts/verify_audited_synthesis.py .donor-n07

@@ -1,0 +1,298 @@
+{
+  "scope": "LOCAL_ANCESTRAL_SOURCE_PILOTS",
+  "source_fruits": [
+    {
+      "identity": "SANDHI-DATA",
+      "fruit_id": "SANDHI-FRUIT:867808a7e10aa0bfb5c8dc79b8176e156cb38cab6dcf046f8f2a63e4b4ba11b9",
+      "record_sha256": "029f84a3c895470a8edf7ad07bc296f0f7b6c2001a4443f13e83071e41bf4d2a",
+      "source_fplr": [
+        {
+          "kind": "FOUNDATION",
+          "id": "DF-F04",
+          "fact_id": "ancestor-source:0d4aa0a34db42bb37205b98e74838c65efc024e218e3873ddc3462a3d4071e4d",
+          "sha256": "cadcd4bbb2a904c895b2aecf9d5b543ec0ec6a691a8943603d619a483e22d010"
+        },
+        {
+          "kind": "PRINCIPLE",
+          "id": "DF-P04",
+          "fact_id": "ancestor-source:79a27623dccfc7c6512b0c182c40e0514ee826d9f3a4c843243f97b37c9d9476",
+          "sha256": "a98a5e6d28b82ab364ab2363aaf0043e6b4bd26d936d49aa3d546033edb86240"
+        },
+        {
+          "kind": "LAW",
+          "id": "DF-L08",
+          "fact_id": "ancestor-source:58db914d505f53d18a9529e34a5d94c8e3c770f8fa2f342882fbf11a61b86b4e",
+          "sha256": "2f47cd88a866c7667325c472e4a974dc02b687f48b456986bf4463d461366322"
+        },
+        {
+          "kind": "RULE",
+          "id": "DF-R10",
+          "fact_id": "ancestor-source:4dc4748497700d5f453cc1b0503c2982953afe0ec7923f1023097ac529d02c3e",
+          "sha256": "6c3bce3652d21488d1e2a101f35bc49bfb870a0c716117556b326397d688b5e6"
+        }
+      ],
+      "phase_observations": [
+        {
+          "source_fplr_refs": [
+            {
+              "kind": "FOUNDATION",
+              "id": "DF-F04",
+              "fact_id": "ancestor-source:0d4aa0a34db42bb37205b98e74838c65efc024e218e3873ddc3462a3d4071e4d",
+              "sha256": "cadcd4bbb2a904c895b2aecf9d5b543ec0ec6a691a8943603d619a483e22d010"
+            },
+            {
+              "kind": "PRINCIPLE",
+              "id": "DF-P04",
+              "fact_id": "ancestor-source:79a27623dccfc7c6512b0c182c40e0514ee826d9f3a4c843243f97b37c9d9476",
+              "sha256": "a98a5e6d28b82ab364ab2363aaf0043e6b4bd26d936d49aa3d546033edb86240"
+            },
+            {
+              "kind": "LAW",
+              "id": "DF-L08",
+              "fact_id": "ancestor-source:58db914d505f53d18a9529e34a5d94c8e3c770f8fa2f342882fbf11a61b86b4e",
+              "sha256": "2f47cd88a866c7667325c472e4a974dc02b687f48b456986bf4463d461366322"
+            },
+            {
+              "kind": "RULE",
+              "id": "DF-R10",
+              "fact_id": "ancestor-source:4dc4748497700d5f453cc1b0503c2982953afe0ec7923f1023097ac529d02c3e",
+              "sha256": "6c3bce3652d21488d1e2a101f35bc49bfb870a0c716117556b326397d688b5e6"
+            }
+          ],
+          "actual_source_record_count": 4
+        },
+        {
+          "raw_snapshot_sha256": "18b62a9e8f64569fe9f1f387ad5da46ccea2dddc1d1a917e6375ac69fa184a73",
+          "reconstructed_count": 4,
+          "byte_identical": true
+        },
+        {
+          "removed_source_rejected": true,
+          "raw_pruned": false,
+          "semantic_truth_verified": false
+        }
+      ],
+      "attribute_candidate": "REPRESENTATION_PROVENANCE_AND_BYTE_FIDELITY",
+      "scope": "COMPLETE_LOCAL_SOURCE_RECORD_NOT_INDIVIDUAL_FPLR_CERTIFICATE"
+    },
+    {
+      "identity": "SANDHI-COMPUTER-SCIENCE-CANDIDATE",
+      "fruit_id": "SANDHI-FRUIT:8d059930abdad5fb8dd646ed555fed30a22ca1b974eba8d70dc5a415e6857d6e",
+      "record_sha256": "d440203d26ae0818ea627c1b35e30fced407be8837f8a23d914c769457f2e75c",
+      "source_fplr": [
+        {
+          "kind": "FOUNDATION",
+          "id": "DF-F02",
+          "fact_id": "ancestor-source:1eb69fe1b23921da553fcc1f3cffc7fca4493d23d1868503a685f1c51e917c1d",
+          "sha256": "83a9666cbd6fb26ca814911d2c1a6e98464cf4eddae7cc7d918c825f6701f99f"
+        },
+        {
+          "kind": "PRINCIPLE",
+          "id": "DF-P09",
+          "fact_id": "ancestor-source:ece37a485ff98286b081528001881f50ab10a053570e86e4f1395f2907e0bb16",
+          "sha256": "6601df144aeeaeba1eabef1229484c9d34c5678ecde23dfbb5a3a5702951fc6d"
+        },
+        {
+          "kind": "LAW",
+          "id": "DF-L14",
+          "fact_id": "ancestor-source:f1c264c8357edd2667e22cb389db5e2aa6e76ac3f1a1c9286df6e45a26b086b1",
+          "sha256": "78710d807791e13342311e4a68c987ad2861305ba2b7971a2cdddc85c81fe612"
+        },
+        {
+          "kind": "RULE",
+          "id": "DF-R03",
+          "fact_id": "ancestor-source:547fe035f5d034bb35934566d7d1158a2ac3f761fa2e1d84deb8ac950c6934d3",
+          "sha256": "19c11ee58d024a0c8a09cad93b898003ca0903a4528a9b68e77e88678c98ddb8"
+        }
+      ],
+      "phase_observations": [
+        {
+          "source_fplr_refs": [
+            {
+              "kind": "FOUNDATION",
+              "id": "DF-F02",
+              "fact_id": "ancestor-source:1eb69fe1b23921da553fcc1f3cffc7fca4493d23d1868503a685f1c51e917c1d",
+              "sha256": "83a9666cbd6fb26ca814911d2c1a6e98464cf4eddae7cc7d918c825f6701f99f"
+            },
+            {
+              "kind": "PRINCIPLE",
+              "id": "DF-P09",
+              "fact_id": "ancestor-source:ece37a485ff98286b081528001881f50ab10a053570e86e4f1395f2907e0bb16",
+              "sha256": "6601df144aeeaeba1eabef1229484c9d34c5678ecde23dfbb5a3a5702951fc6d"
+            },
+            {
+              "kind": "LAW",
+              "id": "DF-L14",
+              "fact_id": "ancestor-source:f1c264c8357edd2667e22cb389db5e2aa6e76ac3f1a1c9286df6e45a26b086b1",
+              "sha256": "78710d807791e13342311e4a68c987ad2861305ba2b7971a2cdddc85c81fe612"
+            },
+            {
+              "kind": "RULE",
+              "id": "DF-R03",
+              "fact_id": "ancestor-source:547fe035f5d034bb35934566d7d1158a2ac3f761fa2e1d84deb8ac950c6934d3",
+              "sha256": "19c11ee58d024a0c8a09cad93b898003ca0903a4528a9b68e77e88678c98ddb8"
+            }
+          ],
+          "actual_source_record_count": 4
+        },
+        {
+          "forward_order_accepted": true,
+          "causal_verified": false
+        },
+        {
+          "reverse_order_rejected": true,
+          "equal_order_rejected": true,
+          "cases": 3,
+          "historical_genesis_verified": false
+        }
+      ],
+      "attribute_candidate": "TYPED_EVENT_ORDER_DISTINCT_FROM_CAUSATION",
+      "scope": "COMPLETE_LOCAL_SOURCE_RECORD_NOT_INDIVIDUAL_FPLR_CERTIFICATE"
+    }
+  ],
+  "review_sha256": "b7248cf88ba2d21f5ab1b57c7cda5970fcf52aea7367f9fcd16d1c0678187723",
+  "candidate_attributes": [
+    {
+      "target_identity": "CCRO-27-POSITION-UNIFIED-001",
+      "prior_attribute_record_sha256": "de95778d470c049d3b92240ae7ec31b8793c9f132cfe2ef5925a7d62a8831dbf",
+      "source_identity": "SANDHI-DATA",
+      "source_fruit_id": "SANDHI-FRUIT:867808a7e10aa0bfb5c8dc79b8176e156cb38cab6dcf046f8f2a63e4b4ba11b9",
+      "source_record_sha256": "029f84a3c895470a8edf7ad07bc296f0f7b6c2001a4443f13e83071e41bf4d2a",
+      "source_fplr": [
+        {
+          "kind": "FOUNDATION",
+          "id": "DF-F04",
+          "fact_id": "ancestor-source:0d4aa0a34db42bb37205b98e74838c65efc024e218e3873ddc3462a3d4071e4d",
+          "sha256": "cadcd4bbb2a904c895b2aecf9d5b543ec0ec6a691a8943603d619a483e22d010"
+        },
+        {
+          "kind": "PRINCIPLE",
+          "id": "DF-P04",
+          "fact_id": "ancestor-source:79a27623dccfc7c6512b0c182c40e0514ee826d9f3a4c843243f97b37c9d9476",
+          "sha256": "a98a5e6d28b82ab364ab2363aaf0043e6b4bd26d936d49aa3d546033edb86240"
+        },
+        {
+          "kind": "LAW",
+          "id": "DF-L08",
+          "fact_id": "ancestor-source:58db914d505f53d18a9529e34a5d94c8e3c770f8fa2f342882fbf11a61b86b4e",
+          "sha256": "2f47cd88a866c7667325c472e4a974dc02b687f48b456986bf4463d461366322"
+        },
+        {
+          "kind": "RULE",
+          "id": "DF-R10",
+          "fact_id": "ancestor-source:4dc4748497700d5f453cc1b0503c2982953afe0ec7923f1023097ac529d02c3e",
+          "sha256": "6c3bce3652d21488d1e2a101f35bc49bfb870a0c716117556b326397d688b5e6"
+        }
+      ],
+      "attribute": "REPRESENTATION_PROVENANCE_AND_BYTE_FIDELITY",
+      "state": "SOURCE_LOCAL_RECORD_VERIFIED_TARGET_EFFECT_LACUNA"
+    },
+    {
+      "target_identity": "CCRO-27-POSITION-UNIFIED-001",
+      "prior_attribute_record_sha256": "de95778d470c049d3b92240ae7ec31b8793c9f132cfe2ef5925a7d62a8831dbf",
+      "source_identity": "SANDHI-COMPUTER-SCIENCE-CANDIDATE",
+      "source_fruit_id": "SANDHI-FRUIT:8d059930abdad5fb8dd646ed555fed30a22ca1b974eba8d70dc5a415e6857d6e",
+      "source_record_sha256": "d440203d26ae0818ea627c1b35e30fced407be8837f8a23d914c769457f2e75c",
+      "source_fplr": [
+        {
+          "kind": "FOUNDATION",
+          "id": "DF-F02",
+          "fact_id": "ancestor-source:1eb69fe1b23921da553fcc1f3cffc7fca4493d23d1868503a685f1c51e917c1d",
+          "sha256": "83a9666cbd6fb26ca814911d2c1a6e98464cf4eddae7cc7d918c825f6701f99f"
+        },
+        {
+          "kind": "PRINCIPLE",
+          "id": "DF-P09",
+          "fact_id": "ancestor-source:ece37a485ff98286b081528001881f50ab10a053570e86e4f1395f2907e0bb16",
+          "sha256": "6601df144aeeaeba1eabef1229484c9d34c5678ecde23dfbb5a3a5702951fc6d"
+        },
+        {
+          "kind": "LAW",
+          "id": "DF-L14",
+          "fact_id": "ancestor-source:f1c264c8357edd2667e22cb389db5e2aa6e76ac3f1a1c9286df6e45a26b086b1",
+          "sha256": "78710d807791e13342311e4a68c987ad2861305ba2b7971a2cdddc85c81fe612"
+        },
+        {
+          "kind": "RULE",
+          "id": "DF-R03",
+          "fact_id": "ancestor-source:547fe035f5d034bb35934566d7d1158a2ac3f761fa2e1d84deb8ac950c6934d3",
+          "sha256": "19c11ee58d024a0c8a09cad93b898003ca0903a4528a9b68e77e88678c98ddb8"
+        }
+      ],
+      "attribute": "TYPED_EVENT_ORDER_DISTINCT_FROM_CAUSATION",
+      "state": "SOURCE_LOCAL_RECORD_VERIFIED_TARGET_EFFECT_LACUNA"
+    },
+    {
+      "target_identity": "PRAKRITI_MANIFESTATION",
+      "prior_attribute_record_sha256": "2139dfe59db1ffb28153fa3672321e8af5fce4cc76c324dc4edca82b885f6e23",
+      "source_identity": "SANDHI-DATA",
+      "source_fruit_id": "SANDHI-FRUIT:867808a7e10aa0bfb5c8dc79b8176e156cb38cab6dcf046f8f2a63e4b4ba11b9",
+      "source_record_sha256": "029f84a3c895470a8edf7ad07bc296f0f7b6c2001a4443f13e83071e41bf4d2a",
+      "source_fplr": [
+        {
+          "kind": "FOUNDATION",
+          "id": "DF-F04",
+          "fact_id": "ancestor-source:0d4aa0a34db42bb37205b98e74838c65efc024e218e3873ddc3462a3d4071e4d",
+          "sha256": "cadcd4bbb2a904c895b2aecf9d5b543ec0ec6a691a8943603d619a483e22d010"
+        },
+        {
+          "kind": "PRINCIPLE",
+          "id": "DF-P04",
+          "fact_id": "ancestor-source:79a27623dccfc7c6512b0c182c40e0514ee826d9f3a4c843243f97b37c9d9476",
+          "sha256": "a98a5e6d28b82ab364ab2363aaf0043e6b4bd26d936d49aa3d546033edb86240"
+        },
+        {
+          "kind": "LAW",
+          "id": "DF-L08",
+          "fact_id": "ancestor-source:58db914d505f53d18a9529e34a5d94c8e3c770f8fa2f342882fbf11a61b86b4e",
+          "sha256": "2f47cd88a866c7667325c472e4a974dc02b687f48b456986bf4463d461366322"
+        },
+        {
+          "kind": "RULE",
+          "id": "DF-R10",
+          "fact_id": "ancestor-source:4dc4748497700d5f453cc1b0503c2982953afe0ec7923f1023097ac529d02c3e",
+          "sha256": "6c3bce3652d21488d1e2a101f35bc49bfb870a0c716117556b326397d688b5e6"
+        }
+      ],
+      "attribute": "REPRESENTATION_PROVENANCE_AND_BYTE_FIDELITY",
+      "state": "SOURCE_LOCAL_RECORD_VERIFIED_TARGET_EFFECT_LACUNA"
+    },
+    {
+      "target_identity": "PRAKRITI_MANIFESTATION",
+      "prior_attribute_record_sha256": "2139dfe59db1ffb28153fa3672321e8af5fce4cc76c324dc4edca82b885f6e23",
+      "source_identity": "SANDHI-COMPUTER-SCIENCE-CANDIDATE",
+      "source_fruit_id": "SANDHI-FRUIT:8d059930abdad5fb8dd646ed555fed30a22ca1b974eba8d70dc5a415e6857d6e",
+      "source_record_sha256": "d440203d26ae0818ea627c1b35e30fced407be8837f8a23d914c769457f2e75c",
+      "source_fplr": [
+        {
+          "kind": "FOUNDATION",
+          "id": "DF-F02",
+          "fact_id": "ancestor-source:1eb69fe1b23921da553fcc1f3cffc7fca4493d23d1868503a685f1c51e917c1d",
+          "sha256": "83a9666cbd6fb26ca814911d2c1a6e98464cf4eddae7cc7d918c825f6701f99f"
+        },
+        {
+          "kind": "PRINCIPLE",
+          "id": "DF-P09",
+          "fact_id": "ancestor-source:ece37a485ff98286b081528001881f50ab10a053570e86e4f1395f2907e0bb16",
+          "sha256": "6601df144aeeaeba1eabef1229484c9d34c5678ecde23dfbb5a3a5702951fc6d"
+        },
+        {
+          "kind": "LAW",
+          "id": "DF-L14",
+          "fact_id": "ancestor-source:f1c264c8357edd2667e22cb389db5e2aa6e76ac3f1a1c9286df6e45a26b086b1",
+          "sha256": "78710d807791e13342311e4a68c987ad2861305ba2b7971a2cdddc85c81fe612"
+        },
+        {
+          "kind": "RULE",
+          "id": "DF-R03",
+          "fact_id": "ancestor-source:547fe035f5d034bb35934566d7d1158a2ac3f761fa2e1d84deb8ac950c6934d3",
+          "sha256": "19c11ee58d024a0c8a09cad93b898003ca0903a4528a9b68e77e88678c98ddb8"
+        }
+      ],
+      "attribute": "TYPED_EVENT_ORDER_DISTINCT_FROM_CAUSATION",
+      "state": "SOURCE_LOCAL_RECORD_VERIFIED_TARGET_EFFECT_LACUNA"
+    }
+  ],
+  "recorded_snapshot_sha256": "5bc5d8c0e1512257ec25e403f47479a21ac42a0e92f19e7e60633c7f64854fad",
+  "herdada": false
+}

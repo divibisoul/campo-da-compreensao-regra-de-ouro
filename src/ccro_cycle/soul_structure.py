@@ -160,9 +160,16 @@ if __name__ == "__main__":
     mode.add_argument("--trace")
     mode.add_argument("--follow")
     mode.add_argument("--foundational-order", action="store_true")
+    mode.add_argument("--mission-audit", action="store_true")
     args = parser.parse_args()
     heads = json.loads(args.heads.read_text(encoding="utf8")) if args.heads else None
     state = json.loads(args.state.read_text(encoding="utf8")) if args.state else None
+    if args.mission_audit:
+        from .soul_mission_audit import load_unified_mission,validate_mission_registry
+        registry=load_unified_mission()
+        print(json.dumps({"registry":registry,"verification":validate_mission_registry(registry)},
+                         ensure_ascii=False,indent=2))
+        raise SystemExit(0)
     if args.foundational_order:
         from .soul_foundational_order import describe_foundational_order
         print(json.dumps(describe_foundational_order(), ensure_ascii=False, indent=2))

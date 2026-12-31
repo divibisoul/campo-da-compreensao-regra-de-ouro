@@ -121,3 +121,5 @@ jobs:
         run: PYTHONPATH=src:tests python scripts/verify_audited_synthesis.py .donor-n07
       - name: Verify actual local reciprocal S4 guard from the protected mission (22 to 24)
         run: PYTHONPATH=src:tests python scripts/verify_reciprocal_guard.py .donor-n07
+      - name: Verify recursive vaccine and register/reopen complete third local Matrix fruit (25 to 27)
+        run: PYTHONPATH=src:tests python scripts/verify_third_local_cycle.py .donor-n07

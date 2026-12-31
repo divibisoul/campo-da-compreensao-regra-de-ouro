@@ -1,0 +1,22 @@
+{
+  "learning_context": {
+    "kind": "ccro.matrix.learning-context.review@1.0.0",
+    "matrix_identity": "CCRO-27-POSITION-UNIFIED-001",
+    "matrix_identity_review_sha256": "de95778d470c049d3b92240ae7ec31b8793c9f132cfe2ef5925a7d62a8831dbf",
+    "matrix_position_receipt_sha256": "c95bdc291ddeac972689db272035b54c6451c6b3dc7b85684b92eda599e61b01",
+    "matrix_source_pin": "14668ab14d2aae3897ebc05bc8aec67fde62a48b",
+    "next_cycle_id": "ec383a6ebff2317f3565f7bb40191eb25b4011372c122419820c270ecb75de1b",
+    "pair_ref": "6a78ee9253c5ab59f840b3726fe162a9d26a9a1bd12dfc5da120fd34d7e7b35a",
+    "pair_repair_plan_sha256": "f53589321342e574864f542fbc6a98418550dee90e189265acbd86367f18e9ef",
+    "prior_cycle_id": "cdbb4184f9974127225f8ec12ff1d7b1891168a413425ed1dfbda46459ecea58",
+    "prior_local_fruit_id": "SANDHI-FRUIT:e2a30b10c3a38e8fc44526a23f872fb5763bfbe83b9c9adc9137c6fccb315e07",
+    "prior_manifest_scope": "COMPLETE_LOCAL_RECORD_NOT_NATIVE_OR_CAUSAL_PARENT",
+    "prior_record_sha256": "5b896d48993cc035e7fa3b812ec9c306b10ad6c3a4b40e6700bc1f7292c34dd9",
+    "prior_snapshot_sha256": "a2667b894d88484f1efa4e4e47ea0259d8f8a02a3931ab9ae852e9e16eafc7ba",
+    "requested_review_kind": "LEARNING_REPAIR_AUDIT_ONLY"
+  },
+  "learning_context_sha256": "21382a7c360c0348bc7502f00352626d1bba77c03b636037d1a0fbb91de1761c",
+  "native_effect_state": "LACUNA",
+  "pair_repair_plan_sha256": "f53589321342e574864f542fbc6a98418550dee90e189265acbd86367f18e9ef",
+  "repair_review_sha256": "973597b6eb929a2f1147c69475887536a95d477a52acffef848f3901eb22192b"
+}

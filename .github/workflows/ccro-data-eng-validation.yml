@@ -105,3 +105,7 @@ jobs:
           persist-credentials: false
       - name: Verify both Sandhi source records and all four inherited bindings
         run: PYTHONPATH=src:tests python scripts/verify_matrix_ancestry.py .donor-n07
+      - name: Verify recovery limits and protected birth at positions 16 to 18
+        run: |
+          PYTHONPATH=src python -m unittest discover -s tests -p test_birth_recovery.py -v
+          PYTHONPATH=src:tests python scripts/verify_protected_birth.py .donor-n07

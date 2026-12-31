@@ -1,0 +1,30 @@
+name: CCRO DATA-ENG Focal Validation
+
+on:
+  push:
+    branches:
+      - feat/ccro-pole-source-projection-20261230
+  pull_request:
+    branches:
+      - feat/ccro-sandhi-fplr-inheritance-20261230
+
+permissions:
+  contents: read
+
+jobs:
+  data-eng-focal:
+    if: github.event_name == 'push' || github.head_ref == 'feat/ccro-pole-source-projection-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install package and focal test dependencies
+        run: |
+          python -m pip install -e .
+          python -m pip install "pytest>=8,<10" "jsonschema>=4.21,<5"
+      - name: Run DATA-ENG, 27-position matrix and historical pole-source tests only
+        run: |
+          python -m pytest tests/test_regenerative_contract.py tests/test_matrix_27.py tests/test_pole_source_projection.py -q

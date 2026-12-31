@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "owner",
+    "operation",
+    "correlation_id",
+    "trace_id",
+    "action_sha256",
+    "source_commit",
+    "artifact_sha256",
+    "contract_sha256",
+    "matrix_sha256",
+    "degree",
+    "positions",
+    "data_refs",
+    "eng_refs"
+  ],
+  "properties": {
+    "schema": {
+      "const": "ccro.sandhi.regenerative-contract@1.0.0"
+    },
+    "owner": {
+      "enum": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "SARA",
+        "CCRO",
+        "JEV"
+      ]
+    },
+    "operation": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.:@-]{1,128}$"
+    },
+    "correlation_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.:@-]{1,128}$"
+    },
+    "trace_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.:@-]{1,128}$"
+    },
+    "action_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "source_commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "artifact_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "contract_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "matrix_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "degree": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 64
+    },
+    "positions": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 27
+      },
+      "maxItems": 27,
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "data_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "position",
+          "kind",
+          "ref_id",
+          "sha256"
+        ],
+        "properties": {
+          "position": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 27
+          },
+          "kind": {
+            "enum": [
+              "RAW_FACT",
+              "SCHEMA",
+              "PROVENANCE",
+              "INTERPRETATION"
+            ]
+          },
+          "ref_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_.:@-]{1,128}$"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      },
+      "maxItems": 64,
+      "minItems": 0
+    },
+    "eng_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "position",
+          "kind",
+          "ref_id",
+          "sha256"
+        ],
+        "properties": {
+          "position": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 27
+          },
+          "kind": {
+            "enum": [
+              "CONTRACT",
+              "ADMISSION",
+              "MECHANISM",
+              "NEGATIVE_TEST",
+              "REGRESSION_TEST",
+              "BOUND",
+              "ROLLBACK"
+            ]
+          },
+          "ref_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_.:@-]{1,128}$"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      },
+      "maxItems": 64,
+      "minItems": 0
+    }
+  }
+}

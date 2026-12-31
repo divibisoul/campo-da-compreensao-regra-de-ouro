@@ -1,0 +1,688 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://divibisoul.github.io/ccro-soul-structural-fusion.v1.schema.json",
+  "title": "CCRO SOUL Structural Fusion Registry v1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "registry_id",
+    "status",
+    "source_refs",
+    "nodes",
+    "edges",
+    "proposals",
+    "nuclei",
+    "genealogy",
+    "fruits",
+    "affinity_groups",
+    "unresolved"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.1.0"
+    },
+    "registry_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "CANDIDATE_REGISTRY",
+        "PARTIALLY_VALIDATED",
+        "VALIDATED"
+      ]
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "repository",
+          "commit_sha",
+          "path",
+          "status"
+        ],
+        "properties": {
+          "repository": {
+            "type": "string"
+          },
+          "commit_sha": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{40}$"
+          },
+          "path": {
+            "type": "string"
+          },
+          "blob_sha": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{40}$"
+          },
+          "status": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "kind",
+          "owner",
+          "purpose"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "owner": {
+            "type": "string"
+          },
+          "purpose": {
+            "type": "string"
+          },
+          "inputs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "outputs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "function_tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "operation_tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "dependency_tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "constraint_tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "failure_modes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "evidence_kinds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "fruit_signals": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "source_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "from",
+          "to",
+          "relation",
+          "status",
+          "rationale"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "from": {
+            "type": "string"
+          },
+          "to": {
+            "type": "string"
+          },
+          "relation": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "rationale": {
+            "type": "string"
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "proposals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "members",
+          "mode",
+          "status",
+          "rationale",
+          "owner_refs",
+          "evidence_refs",
+          "approval_required",
+          "automatic_merge",
+          "preserve_source_nodes",
+          "dual_triad"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "members": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "string"
+            }
+          },
+          "mode": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "rationale": {
+            "type": "string"
+          },
+          "owner_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "approval_required": {
+            "const": true
+          },
+          "automatic_merge": {
+            "const": false
+          },
+          "preserve_source_nodes": {
+            "const": true
+          },
+          "dual_triad": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "status",
+              "pair_count",
+              "pairs",
+              "composition_relation",
+              "simultaneous_modes"
+            ],
+            "properties": {
+              "status": {
+                "const": "PROPOSED_NOT_EXECUTED"
+              },
+              "pair_count": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "pairs": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "id",
+                    "depth",
+                    "scale",
+                    "domain",
+                    "simultaneous",
+                    "poles",
+                    "relation",
+                    "triune_modes",
+                    "axes",
+                    "active_coordinates",
+                    "nested_cycle_refs",
+                    "epistemic_status"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string"
+                    },
+                    "depth": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "scale": {
+                      "type": "string"
+                    },
+                    "domain": {
+                      "type": "string"
+                    },
+                    "simultaneous": {
+                      "const": true
+                    },
+                    "poles": {
+                      "type": "array",
+                      "minItems": 2,
+                      "maxItems": 2,
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "id",
+                          "identity_ref",
+                          "role"
+                        ],
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "identity_ref": {
+                            "type": "string"
+                          },
+                          "role": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "relation": {
+                      "type": "object",
+                      "required": [
+                        "id",
+                        "kind",
+                        "directions",
+                        "feedback_enabled",
+                        "fruit_ref",
+                        "fruit_status"
+                      ],
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "kind": {
+                          "type": "string"
+                        },
+                        "directions": {
+                          "const": [
+                            "A_TO_B",
+                            "B_TO_A"
+                          ]
+                        },
+                        "feedback_enabled": {
+                          "const": true
+                        },
+                        "feedback_state": {
+                          "type": "string"
+                        },
+                        "fruit_ref": {
+                          "type": "string"
+                        },
+                        "fruit_status": {
+                          "const": "NOT_OBSERVED"
+                        }
+                      }
+                    },
+                    "triune_modes": {
+                      "type": "array",
+                      "minItems": 3,
+                      "maxItems": 3,
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "mode",
+                          "simultaneous",
+                          "mechanism_ref"
+                        ],
+                        "properties": {
+                          "mode": {
+                            "enum": [
+                              "CREATE",
+                              "PRESERVE",
+                              "TRANSFORM"
+                            ]
+                          },
+                          "simultaneous": {
+                            "const": true
+                          },
+                          "mechanism_ref": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "axes": {
+                      "type": "object"
+                    },
+                    "active_coordinates": {
+                      "type": "array"
+                    },
+                    "nested_cycle_refs": {
+                      "type": "array"
+                    },
+                    "epistemic_status": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": true
+                }
+              },
+              "composition_relation": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "participant_refs",
+                  "kind",
+                  "fruit_ref",
+                  "fruit_status",
+                  "triune_modes",
+                  "simultaneous",
+                  "status"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "participant_refs": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "minItems": 2
+                  },
+                  "kind": {
+                    "type": "string"
+                  },
+                  "fruit_ref": {
+                    "type": "string"
+                  },
+                  "fruit_status": {
+                    "const": "NOT_OBSERVED"
+                  },
+                  "triune_modes": {
+                    "const": [
+                      "CREATE",
+                      "PRESERVE",
+                      "TRANSFORM"
+                    ]
+                  },
+                  "simultaneous": {
+                    "const": true
+                  },
+                  "status": {
+                    "const": "PROPOSED_NOT_EXECUTED"
+                  }
+                },
+                "additionalProperties": false
+              },
+              "simultaneous_modes": {
+                "const": true
+              }
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "nuclei": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "repository",
+          "source_ref",
+          "structure",
+          "function",
+          "relation",
+          "fruit_refs",
+          "fruit_state"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "repository": {
+            "type": "string"
+          },
+          "source_ref": {
+            "type": "string"
+          },
+          "structure": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "function": {
+            "type": "string"
+          },
+          "relation": {
+            "type": "object"
+          },
+          "fruit_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "fruit_state": {
+            "type": "string"
+          },
+          "governance_refs": {
+            "type": "object"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "genealogy": {
+      "type": "object",
+      "required": [
+        "foundations",
+        "principles",
+        "laws",
+        "rules",
+        "mechanisms",
+        "links"
+      ],
+      "properties": {
+        "foundations": {
+          "type": "array"
+        },
+        "principles": {
+          "type": "array"
+        },
+        "laws": {
+          "type": "array"
+        },
+        "rules": {
+          "type": "array"
+        },
+        "mechanisms": {
+          "type": "array"
+        },
+        "links": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "from",
+              "to",
+              "relation"
+            ],
+            "properties": {
+              "from": {
+                "type": "string"
+              },
+              "to": {
+                "type": "string"
+              },
+              "relation": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "fruits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "status",
+          "outcome",
+          "evidence_refs"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "outcome": {
+            "type": "string"
+          },
+          "observed_behavior": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "feedback_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "affinity_groups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "organ_refs",
+          "family_refs",
+          "status",
+          "rationale"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "organ_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "family_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "status": {
+            "type": "string"
+          },
+          "rationale": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "unresolved": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "dual_triad_fabric_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_id",
+        "schema_path",
+        "data_path",
+        "status"
+      ],
+      "properties": {
+        "record_id": {
+          "const": "SOUL-DUAL-TRIAD-FABRIC-001"
+        },
+        "schema_path": {
+          "const": "schemas/soul-dual-triad-fabric.v1.schema.json"
+        },
+        "data_path": {
+          "const": "data/soul-dual-triad-fabric.v1.json"
+        },
+        "status": {
+          "enum": [
+            "PROJETADO",
+            "PARTIALLY_MAPPED",
+            "IMPLEMENTED",
+            "VERIFIED"
+          ]
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}

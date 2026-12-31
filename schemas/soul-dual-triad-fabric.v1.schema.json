@@ -1,0 +1,670 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/main/schemas/soul-dual-triad-fabric.v1.schema.json",
+  "title": "SOUL Dual–Triad Federated Fabric v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "record_id",
+    "status",
+    "epistemic_scope",
+    "central_core",
+    "3x1_contract",
+    "axes",
+    "recursion",
+    "polarity",
+    "topology",
+    "nucleus_profiles",
+    "cycles",
+    "fruit_contract",
+    "source_refs"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "record_id": {
+      "const": "SOUL-DUAL-TRIAD-FABRIC-001"
+    },
+    "status": {
+      "enum": [
+        "PROJETADO",
+        "PARTIALLY_MAPPED",
+        "IMPLEMENTED",
+        "VERIFIED"
+      ]
+    },
+    "epistemic_scope": {
+      "type": "string"
+    },
+    "theological_scope": {
+      "type": "string"
+    },
+    "central_core": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "nucleus_refs",
+        "identity_refs",
+        "simultaneous",
+        "triune_modes",
+        "epistemic_status",
+        "source_ref"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "nucleus_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 3,
+          "maxItems": 3,
+          "uniqueItems": true
+        },
+        "identity_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 6,
+          "maxItems": 6,
+          "uniqueItems": true
+        },
+        "simultaneous": {
+          "const": true
+        },
+        "triune_modes": {
+          "const": [
+            "CREATE",
+            "PRESERVE",
+            "TRANSFORM"
+          ]
+        },
+        "epistemic_status": {
+          "type": "string"
+        },
+        "source_ref": {
+          "type": "string"
+        }
+      }
+    },
+    "3x1_contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "definition",
+        "poles_required",
+        "relation_is_first_class",
+        "reciprocal_directions",
+        "triune_modes",
+        "simultaneous",
+        "feedback_required",
+        "fruit_is_independent_record"
+      ],
+      "properties": {
+        "definition": {
+          "type": "string"
+        },
+        "poles_required": {
+          "const": 2
+        },
+        "relation_is_first_class": {
+          "const": true
+        },
+        "reciprocal_directions": {
+          "const": [
+            "A_TO_B",
+            "B_TO_A"
+          ]
+        },
+        "triune_modes": {
+          "const": [
+            "CREATE",
+            "PRESERVE",
+            "TRANSFORM"
+          ]
+        },
+        "simultaneous": {
+          "const": true
+        },
+        "feedback_required": {
+          "const": true
+        },
+        "fruit_is_independent_record": {
+          "const": true
+        }
+      }
+    },
+    "axes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "temporal",
+        "spatial",
+        "process",
+        "coordinate_cell_count",
+        "interpretation"
+      ],
+      "properties": {
+        "temporal": {
+          "const": [
+            "PAST",
+            "PRESENT",
+            "FUTURE"
+          ]
+        },
+        "spatial": {
+          "const": [
+            "HEIGHT",
+            "LENGTH",
+            "DEPTH"
+          ]
+        },
+        "process": {
+          "const": [
+            "BEGINNING",
+            "MIDDLE",
+            "END"
+          ]
+        },
+        "coordinate_cell_count": {
+          "const": 27
+        },
+        "interpretation": {
+          "type": "string"
+        }
+      }
+    },
+    "recursion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "nested_cycles_allowed",
+        "relational_cycles_allowed",
+        "containment_cycles_allowed",
+        "max_depth_default",
+        "max_depth_configurable",
+        "rule"
+      ],
+      "properties": {
+        "nested_cycles_allowed": {
+          "const": true
+        },
+        "relational_cycles_allowed": {
+          "const": true
+        },
+        "containment_cycles_allowed": {
+          "const": false
+        },
+        "max_depth_default": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_depth_configurable": {
+          "type": "boolean"
+        },
+        "rule": {
+          "type": "string"
+        }
+      }
+    },
+    "polarity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "role_semantics",
+        "supported_kinds",
+        "gender_scope",
+        "rule"
+      ],
+      "properties": {
+        "role_semantics": {
+          "const": "CONTEXTUAL_NOT_ESSENTIALIST"
+        },
+        "supported_kinds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "gender_scope": {
+          "type": "string"
+        },
+        "rule": {
+          "type": "string"
+        }
+      }
+    },
+    "topology": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "shape",
+        "center",
+        "spoke_relation",
+        "logical_360_degree_expansion",
+        "direct_peer_edges",
+        "center_owns_native_capabilities",
+        "ownership_transfer",
+        "note"
+      ],
+      "properties": {
+        "shape": {
+          "const": "RADIAL_FEDERATED"
+        },
+        "center": {
+          "type": "string"
+        },
+        "spoke_relation": {
+          "type": "string"
+        },
+        "logical_360_degree_expansion": {
+          "const": true
+        },
+        "direct_peer_edges": {
+          "type": "string"
+        },
+        "center_owns_native_capabilities": {
+          "const": false
+        },
+        "ownership_transfer": {
+          "const": false
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "nucleus_profiles": {
+      "type": "array",
+      "minItems": 9,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "owner",
+          "repository",
+          "responsibility",
+          "pair_inventory_state",
+          "dual_pairs",
+          "center_relation",
+          "ownership_transfer",
+          "epistemic_status"
+        ],
+        "properties": {
+          "owner": {
+            "enum": [
+              "N01",
+              "N02",
+              "N03",
+              "N04",
+              "N05",
+              "N06",
+              "N07",
+              "SARA",
+              "CCRO"
+            ]
+          },
+          "repository": {
+            "type": "string"
+          },
+          "responsibility": {
+            "type": "string"
+          },
+          "pair_inventory_state": {
+            "enum": [
+              "SOURCE_REVIEW_PENDING",
+              "PARTIALLY_MAPPED",
+              "SOURCE_VERIFIED"
+            ]
+          },
+          "dual_pairs": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "center_relation": {
+            "const": "RADIAL_FEDERATED_SPOKE"
+          },
+          "ownership_transfer": {
+            "const": false
+          },
+          "epistemic_status": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "cycles": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/cycle"
+      }
+    },
+    "fruit_contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fruit_identity_required",
+        "fruit_status",
+        "causal_claim_requires_evidence",
+        "feedback_targets",
+        "rule"
+      ],
+      "properties": {
+        "fruit_identity_required": {
+          "const": true
+        },
+        "fruit_status": {
+          "const": "NOT_OBSERVED"
+        },
+        "causal_claim_requires_evidence": {
+          "const": true
+        },
+        "feedback_targets": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "rule": {
+          "type": "string"
+        }
+      }
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "repository",
+          "commit_sha",
+          "path",
+          "blob_sha",
+          "status"
+        ],
+        "properties": {
+          "repository": {
+            "type": "string"
+          },
+          "commit_sha": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{40}$"
+          },
+          "path": {
+            "type": "string"
+          },
+          "blob_sha": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{40}$"
+          },
+          "status": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "pole": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "identity_ref",
+        "role"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "identity_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "relation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "kind",
+        "directions",
+        "feedback_enabled",
+        "fruit_ref"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "type": "string",
+          "minLength": 1
+        },
+        "directions": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "A_TO_B",
+              "B_TO_A"
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 2,
+          "uniqueItems": true
+        },
+        "feedback_enabled": {
+          "const": true
+        },
+        "fruit_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "interaction_pattern": {
+          "enum": [
+            "RECIPROCAL",
+            "A_TO_B",
+            "B_TO_A",
+            "ASYMMETRIC_WITH_FEEDBACK",
+            "OBSERVATIONAL_WITH_FEEDBACK",
+            "PROPOSED"
+          ]
+        },
+        "feedback_state": {
+          "enum": [
+            "PENDING_OWNER_REVIEW",
+            "PROPOSED_NOT_IMPLEMENTED",
+            "DELAYED_FEEDBACK",
+            "OBSERVATIONAL_FEEDBACK",
+            "OBSERVED"
+          ]
+        }
+      }
+    },
+    "triuneMode": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mode",
+        "simultaneous",
+        "mechanism_ref"
+      ],
+      "properties": {
+        "mode": {
+          "enum": [
+            "CREATE",
+            "PRESERVE",
+            "TRANSFORM"
+          ]
+        },
+        "simultaneous": {
+          "const": true
+        },
+        "mechanism_ref": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "coordinate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "temporal",
+        "spatial",
+        "process"
+      ],
+      "properties": {
+        "temporal": {
+          "enum": [
+            "PAST",
+            "PRESENT",
+            "FUTURE"
+          ]
+        },
+        "spatial": {
+          "enum": [
+            "HEIGHT",
+            "LENGTH",
+            "DEPTH"
+          ]
+        },
+        "process": {
+          "enum": [
+            "BEGINNING",
+            "MIDDLE",
+            "END"
+          ]
+        }
+      }
+    },
+    "cycle": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "depth",
+        "scale",
+        "domain",
+        "simultaneous",
+        "poles",
+        "relation",
+        "triune_modes",
+        "axes",
+        "active_coordinates",
+        "nested_cycle_refs",
+        "epistemic_status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "parent_cycle_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "depth": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 64
+        },
+        "scale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "domain": {
+          "type": "string",
+          "minLength": 1
+        },
+        "simultaneous": {
+          "const": true
+        },
+        "poles": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pole"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "relation": {
+          "$ref": "#/$defs/relation"
+        },
+        "triune_modes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/triuneMode"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "axes": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "temporal",
+            "spatial",
+            "process"
+          ],
+          "properties": {
+            "temporal": {
+              "const": [
+                "PAST",
+                "PRESENT",
+                "FUTURE"
+              ]
+            },
+            "spatial": {
+              "const": [
+                "HEIGHT",
+                "LENGTH",
+                "DEPTH"
+              ]
+            },
+            "process": {
+              "const": [
+                "BEGINNING",
+                "MIDDLE",
+                "END"
+              ]
+            }
+          }
+        },
+        "active_coordinates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/coordinate"
+          }
+        },
+        "nested_cycle_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "epistemic_status": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

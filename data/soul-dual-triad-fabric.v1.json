@@ -1,0 +1,262 @@
+{
+  "schema_version": "1.0.0",
+  "record_id": "SOUL-DUAL-TRIAD-FABRIC-001",
+  "status": "PROJETADO",
+  "epistemic_scope": "INTERNAL_SOUL_ARCHITECTURE_MODEL",
+  "theological_scope": "USER_MODEL_PREMISE; NOT A UNIVERSAL CLAIM ABOUT ALL HINDU SCHOOLS",
+  "central_core": {
+    "id": "TRIMURTI_DUAL_TRIAD_CENTER",
+    "nucleus_refs": [
+      "BRAHMA_SARASWATI",
+      "VISHNU_LAKSHMI",
+      "SHIVA_SHAKTI"
+    ],
+    "identity_refs": [
+      "BRAHMA",
+      "SARASWATI",
+      "VISHNU",
+      "LAKSHMI",
+      "SHIVA",
+      "SHAKTI"
+    ],
+    "simultaneous": true,
+    "triune_modes": [
+      "CREATE",
+      "PRESERVE",
+      "TRANSFORM"
+    ],
+    "epistemic_status": "USER_MODEL_PREMISE",
+    "source_ref": "CCRO-RELATIONAL-CORE-001"
+  },
+  "3x1_contract": {
+    "definition": "Two distinct poles plus their constitutive relation; the relation is not a third pole and does not erase either identity.",
+    "poles_required": 2,
+    "relation_is_first_class": true,
+    "reciprocal_directions": [
+      "A_TO_B",
+      "B_TO_A"
+    ],
+    "triune_modes": [
+      "CREATE",
+      "PRESERVE",
+      "TRANSFORM"
+    ],
+    "simultaneous": true,
+    "feedback_required": true,
+    "fruit_is_independent_record": true
+  },
+  "axes": {
+    "temporal": [
+      "PAST",
+      "PRESENT",
+      "FUTURE"
+    ],
+    "spatial": [
+      "HEIGHT",
+      "LENGTH",
+      "DEPTH"
+    ],
+    "process": [
+      "BEGINNING",
+      "MIDDLE",
+      "END"
+    ],
+    "coordinate_cell_count": 27,
+    "interpretation": "3×3×3 coordinate frame; not a closed inventory of all possible scales, dimensions, domains or cycles."
+  },
+  "recursion": {
+    "nested_cycles_allowed": true,
+    "relational_cycles_allowed": true,
+    "containment_cycles_allowed": false,
+    "max_depth_default": 64,
+    "max_depth_configurable": true,
+    "rule": "Cycles may contain cycles; containment must remain acyclic and bounded. Feedback relations may be cyclic."
+  },
+  "polarity": {
+    "role_semantics": "CONTEXTUAL_NOT_ESSENTIALIST",
+    "supported_kinds": [
+      "COMPLEMENTARY",
+      "CONTRASTING",
+      "RECIPROCAL",
+      "PRODUCER_CONSUMER",
+      "STRUCTURE_FUNCTION",
+      "PRESENCE_POTENCY",
+      "CUSTOM"
+    ],
+    "gender_scope": "OPTIONAL_DOMAIN_SPECIFIC_NOT_UNIVERSAL",
+    "rule": "Do not assign gender, metaphysical identity or opposite polarity to a technical component without source-backed owner review."
+  },
+  "topology": {
+    "shape": "RADIAL_FEDERATED",
+    "center": "TRIMURTI_DUAL_TRIAD_CENTER",
+    "spoke_relation": "CENTER_TO_NUCLEUS",
+    "logical_360_degree_expansion": true,
+    "direct_peer_edges": "REQUIRE_PAIRWISE_CONTRACT_VALIDATION",
+    "center_owns_native_capabilities": false,
+    "ownership_transfer": false,
+    "note": "360° expresses the full relational field, not unrestricted direct network connectivity or a physical geometry claim."
+  },
+  "nucleus_profiles": [
+    {
+      "owner": "N01",
+      "repository": "divibisoul/aeternum-core-29",
+      "responsibility": "Device, Android, gateway, registry and Mesh foundation.",
+      "pair_inventory_state": "SOURCE_REVIEW_PENDING",
+      "dual_pairs": [],
+      "center_relation": "RADIAL_FEDERATED_SPOKE",
+      "ownership_transfer": false,
+      "epistemic_status": "PROJETADO"
+    },
+    {
+      "owner": "N02",
+      "repository": "divibisoul/Eternium-",
+      "responsibility": "Reasoning, specialist cognition and provider coordination.",
+      "pair_inventory_state": "SOURCE_REVIEW_PENDING",
+      "dual_pairs": [],
+      "center_relation": "RADIAL_FEDERATED_SPOKE",
+      "ownership_transfer": false,
+      "epistemic_status": "PROJETADO"
+    },
+    {
+      "owner": "N03",
+      "repository": "divibisoul/nexus-aeternum-fusion",
+      "responsibility": "Audio, speech and multimodal perception.",
+      "pair_inventory_state": "SOURCE_REVIEW_PENDING",
+      "dual_pairs": [],
+      "center_relation": "RADIAL_FEDERATED_SPOKE",
+      "ownership_transfer": false,
+      "epistemic_status": "PROJETADO"
+    },
+    {
+      "owner": "N04",
+      "repository": "divibisoul/nextjs-ai-chatbots",
+      "responsibility": "Tools, documents, artifacts and workflow execution.",
+      "pair_inventory_state": "SOURCE_REVIEW_PENDING",
+      "dual_pairs": [],
+      "center_relation": "RADIAL_FEDERATED_SPOKE",
+      "ownership_transfer": false,
+      "epistemic_status": "PROJETADO"
+    },
+    {
+      "owner": "N05",
+      "repository": "divibisoul/nextjs-ai-chatbot",
+      "responsibility": "Inference, conversation and retrieval/RAG.",
+      "pair_inventory_state": "SOURCE_REVIEW_PENDING",
+      "dual_pairs": [],
+      "center_relation": "RADIAL_FEDERATED_SPOKE",
+      "ownership_transfer": false,
+      "epistemic_status": "PROJETADO"
+    },
+    {
+      "owner": "N06",
+      "repository": "divibisoul/nextjs-ai-chatbot-2000",
+      "responsibility": "Cognition, planning, governance and bounded dispatch.",
+      "pair_inventory_state": "SOURCE_REVIEW_PENDING",
+      "dual_pairs": [],
+      "center_relation": "RADIAL_FEDERATED_SPOKE",
+      "ownership_transfer": false,
+      "epistemic_status": "PROJETADO"
+    },
+    {
+      "owner": "N07",
+      "repository": "divibisoul/Orquestrador-",
+      "responsibility": "Federated control plane, routing and resource coordination.",
+      "pair_inventory_state": "SOURCE_REVIEW_PENDING",
+      "dual_pairs": [],
+      "center_relation": "RADIAL_FEDERATED_SPOKE",
+      "ownership_transfer": false,
+      "epistemic_status": "PROJETADO"
+    },
+    {
+      "owner": "SARA",
+      "repository": "divibisoul/SARA",
+      "responsibility": "Regenerative governance, continuity, provenance, memory and recovery.",
+      "pair_inventory_state": "SOURCE_REVIEW_PENDING",
+      "dual_pairs": [],
+      "center_relation": "RADIAL_FEDERATED_SPOKE",
+      "ownership_transfer": false,
+      "epistemic_status": "PROJETADO"
+    },
+    {
+      "owner": "CCRO",
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "responsibility": "Canonical semantic foundations, relations, rules, cycles and epistemic governance.",
+      "pair_inventory_state": "SOURCE_REVIEW_PENDING",
+      "dual_pairs": [],
+      "center_relation": "RADIAL_FEDERATED_SPOKE",
+      "ownership_transfer": false,
+      "epistemic_status": "PROJETADO"
+    }
+  ],
+  "cycles": [],
+  "fruit_contract": {
+    "fruit_identity_required": true,
+    "fruit_status": "NOT_OBSERVED",
+    "causal_claim_requires_evidence": true,
+    "feedback_targets": [
+      "POLES",
+      "RELATION",
+      "PARENT_CYCLE",
+      "CENTER_GOVERNANCE"
+    ],
+    "rule": "Do not infer a fruit from a declared relation, schema validation or an authored test."
+  },
+  "source_refs": [
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "commit_sha": "5cad6c2ed1638227e4b19450d7820a35e4b9b48a",
+      "path": "data/relational-core.v1.json",
+      "blob_sha": "0792a427ba39d5123b92c9e778bf989640a05f38",
+      "status": "BLOB_SHA_VERIFIED"
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "commit_sha": "5cad6c2ed1638227e4b19450d7820a35e4b9b48a",
+      "path": "src/ccro_cycle/relational_core.py",
+      "blob_sha": "f946ffc214029f85d27a6208a105ff4b5b14524f",
+      "status": "BLOB_SHA_VERIFIED"
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "commit_sha": "5cad6c2ed1638227e4b19450d7820a35e4b9b48a",
+      "path": "tests/test_relational_core.py",
+      "blob_sha": "1058cb0117837ec65035f83557208d01e28c1860",
+      "status": "BLOB_SHA_VERIFIED"
+    },
+    {
+      "repository": "divibisoul/Orquestrador-",
+      "commit_sha": "5bcfdea178d72bc93a03f364fc41b7f0bc8b6bab",
+      "path": "docs/SOUL_CCRO_OPTIMIZATION_FABRIC_V1.md",
+      "blob_sha": "1f6dd8ce75c69f69c462da3fb42887a5a5a3857e",
+      "status": "BLOB_SHA_VERIFIED"
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "commit_sha": "8f2a3ba4571d26a51ba8d2d74325c4244e26595d",
+      "path": "src/ccro_cycle/relational_core.py",
+      "blob_sha": "7c4b6ad478bdf24c3dc15037ff73dab177fd1037",
+      "status": "BLOB_SHA_VERIFIED"
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "commit_sha": "8f2a3ba4571d26a51ba8d2d74325c4244e26595d",
+      "path": "tests/test_relational_core.py",
+      "blob_sha": "647599c78d5ec4eef02d3d24f3cd5ece57850660",
+      "status": "BLOB_SHA_VERIFIED"
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "commit_sha": "8f2a3ba4571d26a51ba8d2d74325c4244e26595d",
+      "path": "schemas/soul-dual-triad-fabric.v1.schema.json",
+      "blob_sha": "d8c3233ee9b5290fa1c713095c58f39bee057b11",
+      "status": "BLOB_SHA_VERIFIED"
+    },
+    {
+      "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "commit_sha": "f3b14de8ab21334e7260ed3086d0396877a21f10",
+      "path": "docs/SOUL-DUAL-TRIAD-FEDERATED-RELATIONAL-FABRIC-v1.md",
+      "blob_sha": "f1e46bfe433c00a24d08a9675b157da44e9d5ef1",
+      "status": "BLOB_SHA_VERIFIED"
+    }
+  ]
+}

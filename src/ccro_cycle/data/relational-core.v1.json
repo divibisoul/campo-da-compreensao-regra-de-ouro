@@ -34,7 +34,7 @@
     },
     {
       "path": "src/ccro_cycle/relational_core.py",
-      "git_blob_sha1": "f946ffc214029f85d27a6208a105ff4b5b14524f",
+      "git_blob_sha1": "1ca8d6534ea86b203ae7edbfa767967dfe3b4c6b",
       "role": "Dual-triune model and rule contract validator; self-audit source."
     },
     {
@@ -44,12 +44,12 @@
     },
     {
       "path": "tests/test_engine_v2.py",
-      "git_blob_sha1": "7b5f73e20eed5b20023378489cb39f842c6b8aec",
+      "git_blob_sha1": "e0b4c6185ee11e8f327643575883ae0df90c8ef4",
       "role": "Engine preflight and no-side-effect tests."
     },
     {
       "path": "tests/test_relational_core.py",
-      "git_blob_sha1": "1058cb0117837ec65035f83557208d01e28c1860",
+      "git_blob_sha1": "3c89629a652c485b3a8f90030c73700dfc056451",
       "role": "Dual-triune and faith relation validator tests."
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "path": "tests/test_horizon_semantic_cycles.py",
-      "git_blob_sha1": "6e9570efa96b1938c6c798344fd06f2a7b41b6c7",
+      "git_blob_sha1": "bfe7f4a8630f5026de8129ab8569eba80ab39ffb",
       "role": "Recursive self-application and semantic cycle tests."
     },
     {
@@ -99,7 +99,7 @@
     },
     {
       "path": "tests/test_generative_genealogy.py",
-      "git_blob_sha1": "6672452bb79a396b9f7fef7e65ecaa5ab6aea889",
+      "git_blob_sha1": "181fb58c31572f91b8f509a4a217438d23671b9e",
       "role": "Tests for generative genealogy, recursive mechanism audits and epistemic transitions."
     },
     {
@@ -109,7 +109,7 @@
     },
     {
       "path": "docs/CCRO-FOUNDATION-GENEALOGY-2026-12-27.md",
-      "git_blob_sha1": "07c223f9ff722ea187e10e8834c700348b1bdeec",
+      "git_blob_sha1": "3414d8a465f4f5cb50dd1b7fb603a4d67aef5442",
       "role": "recursive foundation genealogy and explicit blockers"
     },
     {
@@ -126,6 +126,21 @@
       "path": "tests/test_packaged_model.py",
       "git_blob_sha1": "c9037a239ec22549ab6feb65eab9a8aead8800e2",
       "role": "packaged model parity and validation tests"
+    },
+    {
+      "path": "schemas/soul-dual-triad-fabric.v1.schema.json",
+      "git_blob_sha1": "d8c3233ee9b5290fa1c713095c58f39bee057b11",
+      "role": "Draft 2020-12 contract for the additive dual-triad fabric."
+    },
+    {
+      "path": "data/soul-dual-triad-fabric.v1.json",
+      "git_blob_sha1": "7c2ad7c34e28a9be7302b2cd0dd8cfc1ccddc15d",
+      "role": "Nine-owner federated dual-triad model, 3x1 contract and 27-cell axis frame."
+    },
+    {
+      "path": "docs/SOUL-DUAL-TRIAD-FEDERATED-RELATIONAL-FABRIC-v1.md",
+      "git_blob_sha1": "f1e46bfe433c00a24d08a9675b157da44e9d5ef1",
+      "role": "Architecture rationale, topology, recursion and evidence boundaries."
     }
   ],
   "nuclei": [

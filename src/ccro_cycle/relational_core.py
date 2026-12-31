@@ -108,7 +108,13 @@ def _has_nonempty_evidence(value: Any) -> bool:
         return bool(value) and all(_has_nonempty_evidence(item) for item in value.values())
     if isinstance(value, bool):
         return value
-    return value is not None
+    # Evidence must be representable as a finite, inspectable value.
+    # Presence alone is not authentication or independent validation.
+    if isinstance(value, int):
+        return True
+    if isinstance(value, float):
+        return float('-inf') < value < float('inf')
+    return False
 
 
 def validate_knowledge_state_transition(state_machine: Any, current_state: Any, next_state: Any, evidence: Any) -> dict[str, Any]:
@@ -1564,3 +1570,250 @@ def evaluate_rule(contract: dict[str, Any], context: dict[str, Any]) -> dict[str
         "findings": [],
         "matched_predicates": matched,
     }
+
+
+"""Recursive dual-polarity / triune-cycle contracts for the canonical CC–RO relational core.
+
+Extends the existing six-identity, three-dual-nucleus model. No second relation
+engine is created. Relational cycles are allowed; containment nesting is acyclic.
+"""
+from itertools import product
+from typing import Any, Mapping
+
+TEMPORAL_AXIS = ("PAST", "PRESENT", "FUTURE")
+SPATIAL_AXIS = ("HEIGHT", "LENGTH", "DEPTH")
+PROCESS_AXIS = ("BEGINNING", "MIDDLE", "END")
+TRIUNE_MODES = ("CREATE", "PRESERVE", "TRANSFORM")
+DUAL_DIRECTIONS = ("A_TO_B", "B_TO_A")
+
+
+def enumerate_3x3x3_cells() -> list[dict[str, str]]:
+    """Return 27 coordinate cells; this is a finite frame, not an exhaustive ontology."""
+    return [
+        {"temporal": t, "spatial": s, "process": p}
+        for t, s, p in product(TEMPORAL_AXIS, SPATIAL_AXIS, PROCESS_AXIS)
+    ]
+
+
+def _cycle_finding(code: str, path: str, detail: str, severity: str = "ERROR") -> dict[str, str]:
+    return {"code": code, "path": path, "detail": detail, "severity": severity}
+
+
+def _cycle_text(value: Any) -> bool:
+    return isinstance(value, str) and bool(value.strip())
+
+
+def validate_dual_triad_cycle(cycle: Any, max_depth: int = 64) -> dict[str, Any]:
+    """Validate two distinct poles, their first-class relation and three simultaneous modes."""
+    findings: list[dict[str, str]] = []
+    if not isinstance(max_depth, int) or isinstance(max_depth, bool) or max_depth < 1:
+        return {"valid": False, "findings": [_cycle_finding("MAX_DEPTH_INVALID", "max_depth", "Maximum recursion depth must be a positive integer.")], "cell_count": 27}
+    if not isinstance(cycle, Mapping):
+        return {"valid": False, "findings": [_cycle_finding("CYCLE_NOT_OBJECT", "cycle", "Cycle must be an object.")], "cell_count": 0}
+    for key in ("id", "scale", "domain"):
+        if not _cycle_text(cycle.get(key)):
+            findings.append(_cycle_finding("CYCLE_FIELD_REQUIRED", key, key + " must be a non-empty string."))
+    if cycle.get("simultaneous") is not True:
+        findings.append(_cycle_finding("TRIUNE_NOT_SIMULTANEOUS", "simultaneous", "Create, preserve and transform coexist in the same cycle."))
+    depth = cycle.get("depth", 0)
+    if not isinstance(depth, int) or isinstance(depth, bool) or depth < 0 or depth > max_depth:
+        findings.append(_cycle_finding("CYCLE_DEPTH_OUT_OF_BOUNDS", "depth", "Depth must be an integer within the configured recursion bound."))
+
+    poles = cycle.get("poles")
+    pole_ids: list[str] = []
+    if not isinstance(poles, list) or len(poles) != 2:
+        findings.append(_cycle_finding("DUAL_POLES_REQUIRED", "poles", "A dual cycle requires exactly two distinct poles."))
+    else:
+        for i, pole in enumerate(poles):
+            path = "poles[" + str(i) + "]"
+            if not isinstance(pole, Mapping):
+                findings.append(_cycle_finding("DUAL_POLE_INVALID", path, "Pole must be an object."))
+                continue
+            pid = pole.get("id")
+            if not _cycle_text(pid):
+                findings.append(_cycle_finding("DUAL_POLE_ID_REQUIRED", path + ".id", "Stable pole identity is required."))
+            else:
+                pole_ids.append(pid)
+            if not _cycle_text(pole.get("identity_ref")):
+                findings.append(_cycle_finding("DUAL_POLE_IDENTITY_REF_REQUIRED", path + ".identity_ref", "Pole must resolve to an identity or source-backed pending reference."))
+            if not _cycle_text(pole.get("role")):
+                findings.append(_cycle_finding("DUAL_POLE_ROLE_REQUIRED", path + ".role", "Pole role must be contextual and explicit."))
+    if len(pole_ids) == 2 and pole_ids[0] == pole_ids[1]:
+        findings.append(_cycle_finding("DUAL_POLES_NOT_DISTINCT", "poles", "The poles must retain distinct identities."))
+
+    relation = cycle.get("relation")
+    if not isinstance(relation, Mapping):
+        findings.append(_cycle_finding("RELATION_REQUIRED", "relation", "Relation is a first-class part of 3×1."))
+    else:
+        if not _cycle_text(relation.get("id")):
+            findings.append(_cycle_finding("RELATION_ID_REQUIRED", "relation.id", "Relation needs its own stable identity."))
+        if not _cycle_text(relation.get("kind")):
+            findings.append(_cycle_finding("RELATION_KIND_REQUIRED", "relation.kind", "Relation kind must be explicit."))
+        directions = relation.get("directions")
+        pattern = relation.get("interaction_pattern", "RECIPROCAL")
+        allowed_patterns = {"RECIPROCAL", "A_TO_B", "B_TO_A", "ASYMMETRIC_WITH_FEEDBACK", "OBSERVATIONAL_WITH_FEEDBACK", "PROPOSED"}
+        valid_directions = isinstance(directions, list) and bool(directions) and all(isinstance(x, str) and x in DUAL_DIRECTIONS for x in directions)
+        if not valid_directions:
+            findings.append(_cycle_finding("RELATION_DIRECTIONS_INVALID", "relation.directions", "At least one valid influence direction is required."))
+        elif pattern not in allowed_patterns:
+            findings.append(_cycle_finding("RELATION_INTERACTION_PATTERN_INVALID", "relation.interaction_pattern", "Interaction pattern must be explicitly supported."))
+        elif pattern == "RECIPROCAL" and set(directions) != set(DUAL_DIRECTIONS):
+            findings.append(_cycle_finding("RECIPROCAL_DIRECTIONS_REQUIRED", "relation.directions", "RECIPROCAL pattern requires both directions; asymmetric patterns may use one direction with feedback."))
+        elif pattern == "A_TO_B" and set(directions) != {"A_TO_B"}:
+            findings.append(_cycle_finding("RELATION_DIRECTION_PATTERN_MISMATCH", "relation.directions", "A_TO_B pattern must declare only A_TO_B."))
+        elif pattern == "B_TO_A" and set(directions) != {"B_TO_A"}:
+            findings.append(_cycle_finding("RELATION_DIRECTION_PATTERN_MISMATCH", "relation.directions", "B_TO_A pattern must declare only B_TO_A."))
+        feedback_state = relation.get("feedback_state")
+        if feedback_state is not None and feedback_state not in {"PENDING_OWNER_REVIEW", "PROPOSED_NOT_IMPLEMENTED", "DELAYED_FEEDBACK", "OBSERVATIONAL_FEEDBACK", "OBSERVED"}:
+            findings.append(_cycle_finding("RELATION_FEEDBACK_STATE_INVALID", "relation.feedback_state", "Feedback state must use a supported evidence state."))
+        if relation.get("feedback_enabled") is not True:
+            findings.append(_cycle_finding("RELATIONAL_FEEDBACK_REQUIRED", "relation.feedback_enabled", "A bounded feedback path is required."))
+        if not _cycle_text(relation.get("fruit_ref")):
+            findings.append(_cycle_finding("RELATIONAL_FRUIT_REF_REQUIRED", "relation.fruit_ref", "Reserve an independent fruit identity, even when not observed."))
+
+    modes = cycle.get("triune_modes")
+    mode_ids: set[str] = set()
+    if not isinstance(modes, list):
+        findings.append(_cycle_finding("TRIUNE_MODES_REQUIRED", "triune_modes", "Triune modes must be an array."))
+    else:
+        for i, mode in enumerate(modes):
+            path = "triune_modes[" + str(i) + "]"
+            if not isinstance(mode, Mapping):
+                findings.append(_cycle_finding("TRIUNE_MODE_INVALID", path, "Mode must be an object."))
+                continue
+            mode_id = mode.get("mode")
+            if mode_id not in TRIUNE_MODES:
+                findings.append(_cycle_finding("TRIUNE_MODE_UNKNOWN", path + ".mode", "Only CREATE, PRESERVE and TRANSFORM are canonical modes."))
+            else:
+                mode_ids.add(mode_id)
+            if mode.get("simultaneous") is not True:
+                findings.append(_cycle_finding("TRIUNE_MODE_NOT_SIMULTANEOUS", path + ".simultaneous", "Each mode participates simultaneously, not as an exclusive phase."))
+            if not _cycle_text(mode.get("mechanism_ref")):
+                findings.append(_cycle_finding("TRIUNE_MECHANISM_REF_REQUIRED", path + ".mechanism_ref", "Mode must reference an owner mechanism or explicit pending slot."))
+        if mode_ids != set(TRIUNE_MODES):
+            findings.append(_cycle_finding("TRIUNE_MODE_SET_INCOMPLETE", "triune_modes", "All three simultaneous modes are required as a set."))
+
+    axes = cycle.get("axes")
+    expected = {"temporal": set(TEMPORAL_AXIS), "spatial": set(SPATIAL_AXIS), "process": set(PROCESS_AXIS)}
+    if not isinstance(axes, Mapping):
+        findings.append(_cycle_finding("THREE_AXES_REQUIRED", "axes", "Temporal, spatial and process axes are required."))
+    else:
+        for axis, values in expected.items():
+            actual = axes.get(axis)
+            if not isinstance(actual, list) or any(not isinstance(x, str) for x in actual) or set(actual) != values:
+                findings.append(_cycle_finding("AXIS_FRAME_INVALID", "axes." + axis, "Axis must preserve its canonical three coordinates."))
+
+    coordinates = cycle.get("active_coordinates", [])
+    if not isinstance(coordinates, list):
+        findings.append(_cycle_finding("ACTIVE_COORDINATES_INVALID", "active_coordinates", "Active coordinates must be an array."))
+    else:
+        for i, item in enumerate(coordinates):
+            if not isinstance(item, Mapping) or any(not isinstance(item.get(k), str) or item.get(k) not in expected[k] for k in expected):
+                findings.append(_cycle_finding("ACTIVE_COORDINATE_OUT_OF_FRAME", "active_coordinates[" + str(i) + "]", "Coordinate must resolve on all three axes."))
+    if not isinstance(cycle.get("nested_cycle_refs", []), list):
+        findings.append(_cycle_finding("NESTED_CYCLE_REFS_INVALID", "nested_cycle_refs", "Nested cycle references must be an array."))
+    if not _cycle_text(cycle.get("epistemic_status")):
+        findings.append(_cycle_finding("CYCLE_EPISTEMIC_STATUS_REQUIRED", "epistemic_status", "Epistemic status must be explicit."))
+    errors = [x for x in findings if x["severity"] == "ERROR"]
+    return {"valid": not errors, "error_count": len(errors), "warning_count": len(findings)-len(errors), "findings": findings, "cell_count": 27}
+
+
+def validate_dual_triad_fabric(fabric: Any, max_depth: int = 64) -> dict[str, Any]:
+    """Validate Trimurti center, all nine owners and nested cycles; allow relational feedback loops."""
+    findings: list[dict[str, str]] = []
+    if not isinstance(max_depth, int) or isinstance(max_depth, bool) or max_depth < 1:
+        return {"valid": False, "findings": [_cycle_finding("MAX_DEPTH_INVALID", "max_depth", "Maximum recursion depth must be a positive integer.")], "cycle_count": 0}
+    if not isinstance(fabric, Mapping):
+        return {"valid": False, "findings": [_cycle_finding("FABRIC_NOT_OBJECT", "fabric", "Fabric must be an object.")], "cycle_count": 0}
+    expected_nuclei = {"BRAHMA_SARASWATI", "VISHNU_LAKSHMI", "SHIVA_SHAKTI"}
+    expected_ids = {"BRAHMA", "SARASWATI", "VISHNU", "LAKSHMI", "SHIVA", "SHAKTI"}
+    center = fabric.get("center", fabric.get("central_core"))
+    if not isinstance(center, Mapping):
+        findings.append(_cycle_finding("TRIMURTI_CENTER_REQUIRED", "center", "Central Trimurti model is required."))
+    else:
+        if center.get("simultaneous") is not True:
+            findings.append(_cycle_finding("TRIMURTI_CENTER_NOT_SIMULTANEOUS", "center.simultaneous", "Three dual nuclei participate simultaneously."))
+        nucleus_refs = center.get("nucleus_refs", [])
+        if not isinstance(nucleus_refs, list) or any(not isinstance(x, str) for x in nucleus_refs) or set(nucleus_refs) != expected_nuclei:
+            findings.append(_cycle_finding("TRIMURTI_NUCLEI_INCOMPLETE", "center.nucleus_refs", "Three canonical dual nuclei must be preserved."))
+        identity_refs = center.get("identity_refs", [])
+        if not isinstance(identity_refs, list) or any(not isinstance(x, str) for x in identity_refs) or set(identity_refs) != expected_ids:
+            findings.append(_cycle_finding("TRIMURTI_IDENTITIES_INCOMPLETE", "center.identity_refs", "All six identities must remain distinct."))
+
+    required = {"N01","N02","N03","N04","N05","N06","N07","SARA","CCRO"}
+    profiles = fabric.get("nucleus_profiles")
+    owners: set[str] = set()
+    if not isinstance(profiles, list):
+        findings.append(_cycle_finding("NUCLEUS_PROFILES_REQUIRED", "nucleus_profiles", "All nucleus profiles are required."))
+        profiles = []
+    for i, profile in enumerate(profiles):
+        path = "nucleus_profiles[" + str(i) + "]"
+        if not isinstance(profile, Mapping):
+            findings.append(_cycle_finding("NUCLEUS_PROFILE_INVALID", path, "Profile must be an object."))
+            continue
+        owner = profile.get("owner")
+        if not _cycle_text(owner):
+            findings.append(_cycle_finding("NUCLEUS_OWNER_REQUIRED", path + ".owner", "Owner is required."))
+        elif owner in owners:
+            findings.append(_cycle_finding("NUCLEUS_OWNER_DUPLICATE", path + ".owner", "Owner must appear once."))
+        else:
+            owners.add(owner)
+        if not _cycle_text(profile.get("repository")):
+            findings.append(_cycle_finding("NUCLEUS_REPOSITORY_REQUIRED", path + ".repository", "Repository is required."))
+        if profile.get("pair_inventory_state") not in {"SOURCE_REVIEW_PENDING","PARTIALLY_MAPPED","SOURCE_VERIFIED"}:
+            findings.append(_cycle_finding("PAIR_INVENTORY_STATE_INVALID", path + ".pair_inventory_state", "Pair inventory evidence state is required."))
+        if not isinstance(profile.get("dual_pairs"), list):
+            findings.append(_cycle_finding("DUAL_PAIR_INVENTORY_INVALID", path + ".dual_pairs", "Do not infer missing pairs."))
+        if profile.get("center_relation") != "RADIAL_FEDERATED_SPOKE":
+            findings.append(_cycle_finding("CENTER_RELATION_INVALID", path + ".center_relation", "Each nucleus is a federated spoke."))
+        if profile.get("ownership_transfer") is not False:
+            findings.append(_cycle_finding("OWNERSHIP_TRANSFER_FORBIDDEN", path + ".ownership_transfer", "Center cannot absorb native ownership."))
+    for missing in sorted(required - owners):
+        findings.append(_cycle_finding("NUCLEUS_PROFILE_MISSING", "nucleus_profiles", "Missing owner: " + missing))
+
+    cycles = fabric.get("cycles")
+    if not isinstance(cycles, list):
+        findings.append(_cycle_finding("CYCLE_COLLECTION_REQUIRED", "cycles", "Cycle collection is required."))
+        cycles = []
+    by_id: dict[str, Mapping[str, Any]] = {}
+    for i, cycle in enumerate(cycles):
+        result = validate_dual_triad_cycle(cycle, max_depth)
+        findings.extend({**item, "path": "cycles[" + str(i) + "]." + item["path"]} for item in result["findings"])
+        if isinstance(cycle, Mapping) and _cycle_text(cycle.get("id")):
+            cid = cycle["id"]
+            if cid in by_id:
+                findings.append(_cycle_finding("CYCLE_ID_DUPLICATE", "cycles[" + str(i) + "].id", "Cycle IDs must be unique."))
+            by_id[cid] = cycle
+
+    parents: dict[str, str] = {}
+    for cid, cycle in by_id.items():
+        parent = cycle.get("parent_cycle_ref")
+        if parent is not None:
+            if not isinstance(parent, str) or parent not in by_id:
+                findings.append(_cycle_finding("PARENT_CYCLE_UNRESOLVED", cid + ".parent_cycle_ref", "Parent reference must be a resolvable cycle ID."))
+            else:
+                parents[cid] = parent
+        children = cycle.get("nested_cycle_refs", [])
+        if isinstance(children, list):
+            for child in children:
+                if not isinstance(child, str) or child not in by_id:
+                    findings.append(_cycle_finding("NESTED_CYCLE_UNRESOLVED", cid + ".nested_cycle_refs", "Child reference must resolve to a cycle ID."))
+                elif by_id[child].get("parent_cycle_ref") != cid:
+                    findings.append(_cycle_finding("NESTED_CYCLE_PARENT_MISMATCH", cid + ".nested_cycle_refs", "Child must point back to its parent."))
+
+    for start in by_id:
+        seen: set[str] = set()
+        current = start
+        depth = 0
+        while current in parents:
+            if current in seen:
+                findings.append(_cycle_finding("CONTAINMENT_CYCLE_FORBIDDEN", start, "Containment must be acyclic; relational feedback cycles remain allowed."))
+                break
+            seen.add(current)
+            current = parents[current]
+            depth += 1
+            if depth > max_depth:
+                findings.append(_cycle_finding("CONTAINMENT_DEPTH_EXCEEDED", start, "Containment exceeds configured maximum depth."))
+                break
+    errors = [x for x in findings if x["severity"] == "ERROR"]
+    return {"valid": not errors, "error_count": len(errors), "warning_count": len(findings)-len(errors), "findings": findings, "cycle_count": len(by_id), "owner_count": len(owners), "required_owner_count": len(required), "coordinate_cell_count": 27, "relational_cycles_allowed": True, "containment_cycles_allowed": False}

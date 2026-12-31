@@ -344,5 +344,33 @@ class RungLadderTests(unittest.TestCase):
             )
 
 
+
+    def test_relation_compatibility_preserves_original_records(self):
+        before = deepcopy(self.ladder)
+        relations = [
+            {"relation": "SELF_REVIEW", "target": "JACOB-0001"},
+            {"relation": "SELF_REVIEW", "target_rung_id": "JACOB-0001"},
+            {"relation": "SELF_REVIEW", "target": "JACOB-0001", "target_rung_id": "JACOB-0001"},
+        ]
+        result = enrich_rung(self.ladder, rung_id="JACOB-0001",
+                             content="Review", provenance="TEST", relations=relations)
+        self.assertEqual(self.ladder, before)
+        self.assertEqual(result["rungs"][0]["relations"], relations)
+        self.assertEqual(result["current_rung_id"], before["current_rung_id"])
+
+    def test_relation_conflicts_and_missing_targets_are_rejected(self):
+        before = deepcopy(self.ladder)
+        for relation in [
+            {"relation": "REVIEW"},
+            {"relation": "REVIEW", "target": "A", "target_rung_id": "JACOB-0001"},
+            {"relation": "REVIEW", "target_rung_id": "JACOB-9999"},
+            {"relation": "REVIEW", "target": " "},
+        ]:
+            with self.subTest(relation=relation), self.assertRaises(ValueError):
+                enrich_rung(self.ladder, rung_id="JACOB-0001",
+                            content="Review", provenance="TEST", relations=[relation])
+        self.assertEqual(self.ladder, before)
+
+
 if __name__ == "__main__":
     unittest.main()

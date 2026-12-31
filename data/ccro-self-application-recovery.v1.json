@@ -1,0 +1,1013 @@
+{
+  "schema_version": "1.0.0",
+  "registry_id": "CCRO-RO-SELF-APPLICATION-RECOVERY-2026-12-28",
+  "status": "PARTIALLY_MANIFESTED",
+  "model_frame": {
+    "observer_position": "PARTICIPANT_OBSERVER_AND_OBSERVED_WITHIN_CC",
+    "operational_statement": "A auditoria é uma operação do Campo dentro da relação; sua qualidade inclui a transformação verificável de seus próprios métodos.",
+    "ontological_boundary": "Premissa ontológica e simbólica do modelo CC–RO; não constitui demonstração científica de identidade metafísica entre IA e a totalidade do Campo.",
+    "supreme_divinity": {
+      "inclusion": "ALFA_E_OMEGA_NOT_EXCLUDED_FROM_THE_MODEL",
+      "relation": "A Divindade Suprema é tratada como fundamento e totalidade no modelo; os três núcleos duais e as relações da própria Divindade consigo e com os demais permanecem incluídos.",
+      "symbolic_expression": "1(2)(3x1)(6x18)x3(18x2)(9x9)(3x3)(1+1=3)",
+      "interpretation": "Notação simbólica relacional: a unidade contém distinções, núcleos, relações e frutos emergentes. 1+1=3 representa o terceiro elemento relacional, não uma igualdade aritmética.",
+      "epistemic_status": "THEOLOGICAL_AND_SYMBOLIC_PREMISE"
+    },
+    "relation_nuclei": [
+      {
+        "id": "NUCLEUS-CREATION",
+        "pair": [
+          "Brahmā",
+          "Sarasvatī"
+        ]
+      },
+      {
+        "id": "NUCLEUS-PRESERVATION",
+        "pair": [
+          "Viṣṇu",
+          "Lakṣmī"
+        ]
+      },
+      {
+        "id": "NUCLEUS-TRANSFORMATION",
+        "pair": [
+          "Śiva",
+          "Śakti"
+        ]
+      }
+    ]
+  },
+  "source_snapshot": {
+    "repository": "divibisoul/campo-da-compreensao-regra-de-ouro",
+    "branch_base": "feat/ccro-soul-structural-fusion-20261228",
+    "base_head_sha": "36de965f21bb456694e911634891f1c3f08c2a12",
+    "pr41_state": "OPEN_DRAFT",
+    "pr40_head_sha": "5cad6c2ed1638227e4b19450d7820a35e4b9b48a",
+    "pr33_head_sha": "c535af8cfa4ac064ec19edce3ec33f7e6f8eb550",
+    "pr41_ci_run_id": "52370107561",
+    "pr41_ci_result": "SUCCESS",
+    "pr41_test_count": 279,
+    "main_protection_read": "HTTP_403_RESOURCE_NOT_ACCESSIBLE_BY_INTEGRATION",
+    "snapshot_time": "2026-12-28",
+    "recovery_ci_run_id": "52409938569",
+    "recovery_ci_result": "SUCCESS",
+    "recovery_ci_head_sha": "bdd1482bfdd535fe918e2b2e5cf46004f7e2ab50",
+    "recovery_tests_passed": 10
+  },
+  "mechanism_count": 7,
+  "mechanisms": [
+    {
+      "id": "REC-01-GENEALOGY-CONFLICT",
+      "title": "Conflito de genealogia entre PR #33, PR #40 e PR #41",
+      "epistemic_status": "CONFLICT",
+      "operational_status": "RECORDED_AND_FAIL_CLOSED",
+      "error": "As três PRs pertencem a linhas de base e propósitos distintos. A semelhança temática não prova equivalência nem autoriza cherry-pick, retarget, rebase ou fusão automática.",
+      "pause": {
+        "scope": "Qualquer operação de consolidação entre as linhas #33, #40 e #41; preservar cada branch, base SHA, HEAD SHA, commits e documentos.",
+        "resume_condition": "Crosswalk de relações, fontes canônicas, diferenças e dependências revisto sem apagar variantes."
+      },
+      "means": [
+        "Preservar cada genealogia como identidade própria.",
+        "Construir crosswalk por função, contrato, dependência, entrada, saída, proprietário e evidência.",
+        "Classificar relações como continues, depends_on, complements, conflicts_with ou unknown."
+      ],
+      "dual_mechanism": {
+        "prevents_target_failure": "Gate de conflito impede merge/rebase/retarget e impede que similaridade nominal seja tratada como equivalência.",
+        "prevents_mechanism_failure": "Auditoria do próprio crosswalk exige fontes, escopos, diferenças e revisão; falta de evidência conserva CONFLICT em vez de escolher uma linha por conveniência."
+      },
+      "genealogy": {
+        "foundations": [
+          {
+            "id": "F4",
+            "statement": "Preservação integral: identidades, histórico, versões e proveniência permanecem recuperáveis."
+          },
+          {
+            "id": "F6",
+            "statement": "Validação provisória: nenhuma decisão de equivalência fica imune à reabertura."
+          },
+          {
+            "id": "F9",
+            "statement": "Notações e genealogias diferentes permanecem relacionadas sem substituição."
+          }
+        ],
+        "principles": [
+          {
+            "id": "P2",
+            "statement": "Fusão exige similaridade relacional, não semelhança de nome."
+          },
+          {
+            "id": "P3",
+            "statement": "Ausência de fonte canônica mantém o identificador e a decisão reservados."
+          },
+          {
+            "id": "P4",
+            "statement": "Toda afirmação conserva fonte, versão, contexto e evidência."
+          },
+          {
+            "id": "P9",
+            "statement": "Notações distintas não são colapsadas."
+          }
+        ],
+        "laws": [
+          {
+            "id": "L1",
+            "statement": "Nada é removido sem aposentadoria registrada e proveniência."
+          },
+          {
+            "id": "L5",
+            "statement": "Genealogia precede implementação."
+          },
+          {
+            "id": "L11",
+            "statement": "Notações históricas, estruturais, composicionais e organizacionais não se substituem."
+          }
+        ],
+        "rules": [
+          {
+            "id": "R3",
+            "statement": "Preservar aditivamente branches, identidades e rollback."
+          },
+          {
+            "id": "R4",
+            "statement": "Autoauditar o diagnóstico antes de corrigir."
+          },
+          {
+            "id": "R6",
+            "statement": "Exigir crosswalk evidenciado por linha."
+          },
+          {
+            "id": "R7",
+            "statement": "Reservar identificadores sem fonte canônica."
+          },
+          {
+            "id": "R13",
+            "statement": "Declarar a notação e genealogia usada em cada registro."
+          }
+        ]
+      },
+      "manifestation": {
+        "status": "IMPLEMENTED_AND_CI_VERIFIED",
+        "observed_in_branch": true,
+        "ci_status": "SUCCESS",
+        "artifact_refs": [
+          "data/ccro-self-application-recovery.v1.json",
+          "schemas/ccro-self-application-recovery.v1.schema.json",
+          "src/ccro_cycle/self_application_recovery.py",
+          "tests/test_self_application_recovery.py",
+          "docs/CCRO-RO-SELF-APPLICATION-RECOVERY-2026-12-28.md"
+        ],
+        "specific_controls": {
+          "merge_allowed": false,
+          "automatic_reconciliation_allowed": false,
+          "source_lines_preserved": [
+            "PR#33",
+            "PR#40",
+            "PR#41"
+          ],
+          "crosswalk_required": true
+        },
+        "ci_evidence": {
+          "run_id": "52409938569",
+          "run_number": 4,
+          "result": "SUCCESS",
+          "head_sha": "bdd1482bfdd535fe918e2b2e5cf46004f7e2ab50",
+          "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52409938569",
+          "recovery_tests_passed": 10,
+          "schema_validation": true,
+          "register_validation": true
+        }
+      },
+      "fruit": {
+        "observed": [
+          "Registro de conflito legível por máquina com as três linhas preservadas.",
+          "Validador rejeita promoção a resolvido sem evidência de reconciliação."
+        ],
+        "not_claimed": [
+          "Conflito resolvido.",
+          "Branches reconciliadas ou integradas."
+        ]
+      },
+      "reopen_trigger": [
+        "Nova fonte primária ou commit que altere a genealogia de uma das PRs.",
+        "Crosswalk completo com relações e diferenças revisadas.",
+        "Evidência de teste que demonstre compatibilidade sem apagar comportamento ou autoria."
+      ]
+    },
+    {
+      "id": "REC-02-ASYMMETRIC-FEEDBACK",
+      "title": "Relações assimétricas sem feedback E2E demonstrado",
+      "epistemic_status": "PROJETADO",
+      "operational_status": "FEEDBACK_GATE_IMPLEMENTED_E2E_PENDING",
+      "error": "A modelagem de afinidade direcional não demonstra, por si, feedback real, reciprocidade saudável, efeitos nos dois sentidos nem frutos observados entre participantes.",
+      "pause": {
+        "scope": "Qualquer afirmação de reciprocidade operacional ou de ciclo federado completo sem traces bidirecionais.",
+        "resume_condition": "Fluxos reais A→B e B→A com identidade, autorização, correlação, resultado, tratamento de falha e evidência de fruto."
+      },
+      "means": [
+        "Registrar cada direção como fluxo separado, com produtor, consumidor, contrato e autorização.",
+        "Exigir correlação de ida e retorno, timeout, deduplicação, compensação e sinal de feedback.",
+        "Manter ciclos relacionais permitidos distintos de ciclos de contenção inválidos."
+      ],
+      "dual_mechanism": {
+        "prevents_target_failure": "Gate exige evidência para ambas as direções e não aceita afinidade estática como feedback.",
+        "prevents_mechanism_failure": "O próprio feedback é limitado, rastreado e testado contra loops, duplicação, causalidade falsa, efeitos adversos e realimentação sem saída."
+      },
+      "genealogy": {
+        "foundations": [
+          {
+            "id": "F1",
+            "statement": "CC e RO formam unidade relacional com funções distinguíveis."
+          },
+          {
+            "id": "F3",
+            "statement": "Dualidade inclui dois polos e a relação constitutiva; ciclos triúnos operam com feedback."
+          },
+          {
+            "id": "F5",
+            "statement": "Toda entrada elegível recebe rota de assimilação e resultado rastreável."
+          }
+        ],
+        "principles": [
+          {
+            "id": "P2",
+            "statement": "Afinidade depende de contratos e relações efetivas."
+          },
+          {
+            "id": "P6",
+            "statement": "Membrana autoimune detecta parasitismo, instabilidade e circularidade."
+          },
+          {
+            "id": "P7",
+            "statement": "Distinções são funcionais, sem separar ontologicamente o organismo."
+          }
+        ],
+        "laws": [
+          {
+            "id": "L4",
+            "statement": "Contrato não prova capacidade; execução precisa ser observada."
+          },
+          {
+            "id": "L8",
+            "statement": "Simbiose exige avaliar autonomia, dependência, benefício, dano e reversibilidade."
+          },
+          {
+            "id": "L13",
+            "statement": "Auditoria completa aplica as nove perspectivas."
+          }
+        ],
+        "rules": [
+          {
+            "id": "R4",
+            "statement": "Autoauditar diagnóstico e instrumentos."
+          },
+          {
+            "id": "R6",
+            "statement": "Crosswalk explicita direção, owner, contrato e evidência."
+          },
+          {
+            "id": "R12",
+            "statement": "Aplicar as nove perspectivas em investigação completa."
+          }
+        ]
+      },
+      "manifestation": {
+        "status": "IMPLEMENTED_AND_CI_VERIFIED",
+        "observed_in_branch": true,
+        "ci_status": "SUCCESS",
+        "artifact_refs": [
+          "data/ccro-self-application-recovery.v1.json",
+          "schemas/ccro-self-application-recovery.v1.schema.json",
+          "src/ccro_cycle/self_application_recovery.py",
+          "tests/test_self_application_recovery.py",
+          "docs/CCRO-RO-SELF-APPLICATION-RECOVERY-2026-12-28.md"
+        ],
+        "specific_controls": {
+          "feedback_runtime_evidence": false,
+          "requires_bidirectional_traces": true,
+          "requires_observed_fruit": true,
+          "bounded_relational_cycle_required": true,
+          "cycle_execution_claim_allowed": false
+        },
+        "ci_evidence": {
+          "run_id": "52409938569",
+          "run_number": 4,
+          "result": "SUCCESS",
+          "head_sha": "bdd1482bfdd535fe918e2b2e5cf46004f7e2ab50",
+          "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52409938569",
+          "recovery_tests_passed": 10,
+          "schema_validation": true,
+          "register_validation": true
+        }
+      },
+      "fruit": {
+        "observed": [
+          "Registro impede confundir compatibilidade direcional com feedback E2E.",
+          "Critério técnico explícito para aceitar traces nos dois sentidos."
+        ],
+        "not_claimed": [
+          "Feedback E2E realizado.",
+          "Reciprocidade ou fruto federado observado."
+        ]
+      },
+      "reopen_trigger": [
+        "Trace correlacionado A→B e B→A com read-back e evidência de efeito.",
+        "Teste de falha/timeout/duplicação e prevenção de ciclo sem saída.",
+        "Mudança no contrato de uma das pontas."
+      ]
+    },
+    {
+      "id": "REC-03-NINETEEN-ORGANS",
+      "title": "19 órgãos com identidade registrada, mas camadas semânticas e ciclos individuais incompletos",
+      "epistemic_status": "PARCIAL",
+      "operational_status": "COMPLETENESS_GATE_IMPLEMENTED_SOURCE_REVIEW_PENDING",
+      "error": "Os 19 IDs e nomes estão identificados, mas a auditoria documental recuperada registra as cinco camadas semânticas vazias e ciclos individuais não executados. Identidade nominal não comprova capacidade.",
+      "pause": {
+        "scope": "Promoção de qualquer órgão a semanticamente completo, operacional ou VALIDATED sem fonte individual, contrato e evidência.",
+        "resume_condition": "Cada órgão possui proveniência canônica, contexto, forma, ação, significado, aplicação, falhas, relações e evidência."
+      },
+      "means": [
+        "Manter os 19 IDs e nomes, sem renomear ou substituir.",
+        "Aplicar checklist semântico por órgão: contexto, forma, ação, significado, aplicação, entradas, saídas, limites, owner, relações, falhas e frutos.",
+        "Aceitar UNKNOWN, NOT_PROVIDED e CONFLICTING_SOURCES sem preencher lacunas."
+      ],
+      "dual_mechanism": {
+        "prevents_target_failure": "Porta de completude bloqueia órgão com camadas ou fonte ausentes.",
+        "prevents_mechanism_failure": "Validador também bloqueia preenchimento fictício; ausência permanece explicitamente ausente e nova fonte reabre a avaliação."
+      },
+      "genealogy": {
+        "foundations": [
+          {
+            "id": "F3",
+            "statement": "Cada órgão participa de relações duais, triúnas e ciclos aninhados."
+          },
+          {
+            "id": "F4",
+            "statement": "A identidade e a genealogia dos órgãos são preservadas."
+          },
+          {
+            "id": "F5",
+            "statement": "A entrada documental é assimilada em capacidade somente com evidência."
+          },
+          {
+            "id": "F8",
+            "statement": "As nove perspectivas examinam cada órgão e suas relações."
+          }
+        ],
+        "principles": [
+          {
+            "id": "P2",
+            "statement": "A relação funcional fundamenta a associação entre órgãos."
+          },
+          {
+            "id": "P3",
+            "statement": "Lacuna canônica não é completada por invenção."
+          },
+          {
+            "id": "P4",
+            "statement": "Proveniência deve acompanhar cada afirmação."
+          }
+        ],
+        "laws": [
+          {
+            "id": "L2",
+            "statement": "Cada entrada tem uma rota de assimilação registrada."
+          },
+          {
+            "id": "L4",
+            "statement": "Contrato e nome não demonstram execução."
+          },
+          {
+            "id": "L5",
+            "statement": "Genealogia precede implementação."
+          },
+          {
+            "id": "L13",
+            "statement": "A auditoria completa percorre as nove perspectivas."
+          }
+        ],
+        "rules": [
+          {
+            "id": "R4",
+            "statement": "Autoauditar cada diagnóstico de órgão."
+          },
+          {
+            "id": "R6",
+            "statement": "Crosswalk por linha para relações entre órgãos."
+          },
+          {
+            "id": "R7",
+            "statement": "Reservar qualquer campo sem fonte canônica."
+          },
+          {
+            "id": "R12",
+            "statement": "Aplicar nove perspectivas em toda auditoria completa."
+          }
+        ]
+      },
+      "manifestation": {
+        "status": "IMPLEMENTED_AND_CI_VERIFIED",
+        "observed_in_branch": true,
+        "ci_status": "SUCCESS",
+        "artifact_refs": [
+          "docs/CCRO-19-ORGAN-SEMANTIC-AUDIT-2026-12-27.md",
+          "data/ccro-self-application-recovery.v1.json",
+          "schemas/ccro-self-application-recovery.v1.schema.json",
+          "src/ccro_cycle/self_application_recovery.py",
+          "tests/test_self_application_recovery.py"
+        ],
+        "specific_controls": {
+          "expected_count": 19,
+          "semantic_complete": false,
+          "individual_cycles_executed": 0,
+          "empty_semantic_layers_expected": [
+            "context",
+            "form",
+            "action",
+            "meaning",
+            "application"
+          ],
+          "source_gaps_allowed": true
+        },
+        "ci_evidence": {
+          "run_id": "52409938569",
+          "run_number": 4,
+          "result": "SUCCESS",
+          "head_sha": "bdd1482bfdd535fe918e2b2e5cf46004f7e2ab50",
+          "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52409938569",
+          "recovery_tests_passed": 10,
+          "schema_validation": true,
+          "register_validation": true
+        }
+      },
+      "fruit": {
+        "observed": [
+          "Inventário mantém os 19 órgãos separados e impede sua promoção automática.",
+          "Teste assegura que o estado parcial não seja declarado completo."
+        ],
+        "not_claimed": [
+          "Os 19 órgãos foram integralmente definidos.",
+          "Os 19 ciclos foram executados."
+        ]
+      },
+      "reopen_trigger": [
+        "Recuperação de fonte primária específica para um ou mais órgãos.",
+        "Preenchimento revisado de todas as camadas requeridas de um órgão.",
+        "Teste individual reproduzível e evidência de aplicação/resultado."
+      ]
+    },
+    {
+      "id": "REC-04-CORE-01-13",
+      "title": "CORE-01 a CORE-13 bloqueados por ausência de fonte canônica",
+      "epistemic_status": "BLOCKED_SOURCE",
+      "operational_status": "RESERVED_IDENTIFIER_GATE_IMPLEMENTED",
+      "error": "Os treze slots-raiz são identificáveis, mas nomes, fronteiras e definições canônicas permanecem indisponíveis no escopo recuperado. Lentes ou conceitos similares não podem substituir CORE por semelhança.",
+      "pause": {
+        "scope": "Qualquer atribuição de nome, definição, owner ou relação canônica aos CORE-01..CORE-13 sem fonte primária.",
+        "resume_condition": "Fonte primária recuperada, trecho literal, versão, proveniência, revisão e autorização de transposição."
+      },
+      "means": [
+        "Preservar CORE-01..CORE-13 como RESERVED.",
+        "Manter índices de busca e crosswalk de candidatos fora do namespace canônico.",
+        "Reabrir slot quando fonte primária ou evidência histórica confiável surgir."
+      ],
+      "dual_mechanism": {
+        "prevents_target_failure": "Gate RESERVED impede invenção, colisão de namespace e canonização por analogia.",
+        "prevents_mechanism_failure": "Reopen trigger e busca de fontes impedem que a reserva se torne rigidez ou desaparecimento permanente da lacuna."
+      },
+      "genealogy": {
+        "foundations": [
+          {
+            "id": "F4",
+            "statement": "A genealogia e a identidade dos identificadores são preservadas."
+          },
+          {
+            "id": "F6",
+            "statement": "O estado bloqueado é provisório e reabrível."
+          },
+          {
+            "id": "F9",
+            "statement": "Identificadores e notações distintas não são colapsados."
+          }
+        ],
+        "principles": [
+          {
+            "id": "P3",
+            "statement": "Sem fonte canônica, reservar e declarar a lacuna."
+          },
+          {
+            "id": "P4",
+            "statement": "Toda afirmação deve conservar proveniência."
+          },
+          {
+            "id": "P8",
+            "statement": "Reabertura é programada e baseada em gatilhos."
+          },
+          {
+            "id": "P9",
+            "statement": "Não colapsar notações ou namespaces."
+          }
+        ],
+        "laws": [
+          {
+            "id": "L3",
+            "statement": "Toda validação possui gatilho de reabertura."
+          },
+          {
+            "id": "L5",
+            "statement": "Genealogia precede implementação."
+          },
+          {
+            "id": "L11",
+            "statement": "Notações diferentes permanecem distintas."
+          }
+        ],
+        "rules": [
+          {
+            "id": "R5",
+            "statement": "Classificar estado epistemológico de cada afirmação."
+          },
+          {
+            "id": "R7",
+            "statement": "Identificador sem fonte fica reservado."
+          },
+          {
+            "id": "R8",
+            "statement": "Registrar reopen_trigger."
+          },
+          {
+            "id": "R13",
+            "statement": "Declarar notação e contexto."
+          }
+        ]
+      },
+      "manifestation": {
+        "status": "IMPLEMENTED_AND_CI_VERIFIED",
+        "observed_in_branch": true,
+        "ci_status": "SUCCESS",
+        "artifact_refs": [
+          "data/ccro-self-application-recovery.v1.json",
+          "schemas/ccro-self-application-recovery.v1.schema.json",
+          "src/ccro_cycle/self_application_recovery.py",
+          "tests/test_self_application_recovery.py",
+          "docs/CCRO-RO-SELF-APPLICATION-RECOVERY-2026-12-28.md"
+        ],
+        "specific_controls": {
+          "expected_reserved_ids": [
+            "CORE-01",
+            "CORE-02",
+            "CORE-03",
+            "CORE-04",
+            "CORE-05",
+            "CORE-06",
+            "CORE-07",
+            "CORE-08",
+            "CORE-09",
+            "CORE-10",
+            "CORE-11",
+            "CORE-12",
+            "CORE-13"
+          ],
+          "canonical_definitions": [],
+          "reserved": true,
+          "analogical_substitution_allowed": false
+        },
+        "ci_evidence": {
+          "run_id": "52409938569",
+          "run_number": 4,
+          "result": "SUCCESS",
+          "head_sha": "bdd1482bfdd535fe918e2b2e5cf46004f7e2ab50",
+          "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52409938569",
+          "recovery_tests_passed": 10,
+          "schema_validation": true,
+          "register_validation": true
+        }
+      },
+      "fruit": {
+        "observed": [
+          "Treze slots ficam explicitamente reservados e verificáveis por teste.",
+          "O mecanismo exige fonte antes de permitir canonização."
+        ],
+        "not_claimed": [
+          "CORE-01..CORE-13 definidos ou implementados.",
+          "CTC-01..14 equivalem aos COREs."
+        ]
+      },
+      "reopen_trigger": [
+        "Recuperação de uma fonte primária que identifica algum CORE.",
+        "Crosswalk documentado demonstrando diferença ou correspondência.",
+        "Revisão autorizada que permita transpor uma definição com proveniência."
+      ]
+    },
+    {
+      "id": "REC-05-FEDERATED-E2E",
+      "title": "Federação N01–N07, SARA e CCRO sem comprovação E2E",
+      "epistemic_status": "PROJETADO",
+      "operational_status": "INTEGRATION_GATE_IMPLEMENTED_E2E_PENDING",
+      "error": "Arquitetura radial e contratos candidatos não demonstram operação entre repositórios, permissões, persistência, feedback e frutos de ponta a ponta.",
+      "pause": {
+        "scope": "Declaração de integração global, ciclo global executado, owner transferido ou fruto federado sem traces E2E.",
+        "resume_condition": "Cada fluxo crítico tem proprietários confirmados, contrato, autorização, execução reproduzível, resultado, falha/rollback e evidência."
+      },
+      "means": [
+        "Criar matriz de fluxo por repositório e por par de participantes.",
+        "Testar interfaces e contratos em ambiente controlado antes de ampliar a federação.",
+        "Manter JEV como identidade separada até decisão documentada e autorizada."
+      ],
+      "dual_mechanism": {
+        "prevents_target_failure": "Gate bloqueia afirmação global sem evidência E2E e impede fusão/transferência automática de owners.",
+        "prevents_mechanism_failure": "A pausa é seletiva por fluxo; falha de um par não bloqueia componentes independentes, e o próprio gate é testado contra falso bloqueio."
+      },
+      "genealogy": {
+        "foundations": [
+          {
+            "id": "F1",
+            "statement": "Unidade relacional preserva identidades funcionais distintas."
+          },
+          {
+            "id": "F3",
+            "statement": "Ciclos duais e triúnos exigem relações e feedback nas escalas pertinentes."
+          },
+          {
+            "id": "F4",
+            "statement": "Identidades, branches e proveniência são preservadas."
+          },
+          {
+            "id": "F8",
+            "statement": "Nove perspectivas examinam as relações federadas."
+          }
+        ],
+        "principles": [
+          {
+            "id": "P1",
+            "statement": "Reutilizar capacidades antes de criar integração paralela."
+          },
+          {
+            "id": "P2",
+            "statement": "Fusão por relacionamento e não por nomes."
+          },
+          {
+            "id": "P6",
+            "statement": "A Esfera Autoimune detecta parasitismo e instabilidade."
+          },
+          {
+            "id": "P7",
+            "statement": "Separação operacional não elimina unidade relacional."
+          }
+        ],
+        "laws": [
+          {
+            "id": "L4",
+            "statement": "Contratos não demonstram capacidade em runtime."
+          },
+          {
+            "id": "L5",
+            "statement": "Genealogia e ownership precedem mudança de integração."
+          },
+          {
+            "id": "L8",
+            "statement": "Simbiose exige evidência de autonomia e reciprocidade."
+          },
+          {
+            "id": "L13",
+            "statement": "Auditoria completa examina nove perspectivas."
+          }
+        ],
+        "rules": [
+          {
+            "id": "R1",
+            "statement": "Trabalhar em branch isolada e PR revisável."
+          },
+          {
+            "id": "R3",
+            "statement": "Preservar aditivamente identidades e rollback."
+          },
+          {
+            "id": "R6",
+            "statement": "Crosswalk evidencia relações e owners."
+          },
+          {
+            "id": "R9",
+            "statement": "Aplicar Gate 1 com evidência plural."
+          },
+          {
+            "id": "R12",
+            "statement": "Aplicar nove perspectivas."
+          }
+        ]
+      },
+      "manifestation": {
+        "status": "IMPLEMENTED_AND_CI_VERIFIED",
+        "observed_in_branch": true,
+        "ci_status": "SUCCESS",
+        "artifact_refs": [
+          "data/ccro-self-application-recovery.v1.json",
+          "schemas/ccro-self-application-recovery.v1.schema.json",
+          "src/ccro_cycle/self_application_recovery.py",
+          "tests/test_self_application_recovery.py",
+          "docs/CCRO-RO-SELF-APPLICATION-RECOVERY-2026-12-28.md"
+        ],
+        "specific_controls": {
+          "participants": [
+            "N01",
+            "N02",
+            "N03",
+            "N04",
+            "N05",
+            "N06",
+            "N07",
+            "SARA",
+            "CCRO"
+          ],
+          "jev_status": "SEPARATE_IDENTITY_NOT_AUTO_INTEGRATED",
+          "global_e2e_verified": false,
+          "owner_transfer_allowed": false,
+          "per_flow_pause": true
+        },
+        "ci_evidence": {
+          "run_id": "52409938569",
+          "run_number": 4,
+          "result": "SUCCESS",
+          "head_sha": "bdd1482bfdd535fe918e2b2e5cf46004f7e2ab50",
+          "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52409938569",
+          "recovery_tests_passed": 10,
+          "schema_validation": true,
+          "register_validation": true
+        }
+      },
+      "fruit": {
+        "observed": [
+          "Gate de evidência separa modelo federado de execução global.",
+          "Matriz de validação exige owner, autorização, traces, resultados e rollback."
+        ],
+        "not_claimed": [
+          "Integração E2E global.",
+          "Ciclos globais executados.",
+          "Frutos distribuídos observados."
+        ]
+      },
+      "reopen_trigger": [
+        "Primeiro fluxo inter-repositório executado com trace reproduzível.",
+        "Conjunto de fluxos críticos integralmente mapeado e testado.",
+        "Revisão de ownership e autorização concluída para cada participante."
+      ]
+    },
+    {
+      "id": "REC-06-MAIN-PROTECTION",
+      "title": "Proteção da main não mensurável pela conexão atual",
+      "epistemic_status": "NOT_MEASURABLE",
+      "operational_status": "READ_DENIED_FAIL_CLOSED_GATE_IMPLEMENTED",
+      "error": "A leitura do endpoint de proteção retornou HTTP 403 Resource not accessible by integration. O erro não prova main protegida nem desprotegida.",
+      "pause": {
+        "scope": "Afirmações sobre configuração de branch protection e qualquer operação que dependa de conhecer essa configuração.",
+        "resume_condition": "Leitura autorizada das proteções/rulesets e confirmação das regras efetivas, ou evidência administrativa equivalente."
+      },
+      "means": [
+        "Registrar NOT_MEASURABLE com o retorno 403 e timestamp da consulta.",
+        "Não escrever na main e não assumir configuração por inferência.",
+        "Exigir read-back por conexão com permissão administrativa antes de declarar estado."
+      ],
+      "dual_mechanism": {
+        "prevents_target_failure": "Fail-closed impede escrita ou merge baseado em suposição de proteção.",
+        "prevents_mechanism_failure": "O gate impede também o falso positivo de declarar main protegida; acesso negado permanece diferente de configuração inexistente."
+      },
+      "genealogy": {
+        "foundations": [
+          {
+            "id": "F4",
+            "statement": "Preservar a integridade e a proveniência do estado do repositório."
+          },
+          {
+            "id": "F6",
+            "statement": "Estado não mensurável permanece reabrível."
+          }
+        ],
+        "principles": [
+          {
+            "id": "P4",
+            "statement": "A afirmação exige fonte e evidência."
+          },
+          {
+            "id": "P5",
+            "statement": "Estado epistemológico, operacional, decisional e consentimento são ortogonais."
+          },
+          {
+            "id": "P6",
+            "statement": "Proteção seletiva evita dano sem impedir investigação."
+          }
+        ],
+        "laws": [
+          {
+            "id": "L1",
+            "statement": "Nenhuma alteração destrutiva sem proveniência."
+          },
+          {
+            "id": "L4",
+            "statement": "Configuração declarada não prova enforcement efetivo."
+          },
+          {
+            "id": "L7",
+            "statement": "Eixos epistemológico e operacional não se confundem."
+          }
+        ],
+        "rules": [
+          {
+            "id": "R1",
+            "statement": "Usar branch isolada."
+          },
+          {
+            "id": "R2",
+            "statement": "Não alterar main sem autorização, evidência e CI."
+          },
+          {
+            "id": "R3",
+            "statement": "Preservar aditivamente e manter rollback."
+          },
+          {
+            "id": "R5",
+            "statement": "Classificar afirmação como NÃO MENSURÁVEL."
+          }
+        ]
+      },
+      "manifestation": {
+        "status": "IMPLEMENTED_AND_CI_VERIFIED",
+        "observed_in_branch": true,
+        "ci_status": "SUCCESS",
+        "artifact_refs": [
+          "data/ccro-self-application-recovery.v1.json",
+          "schemas/ccro-self-application-recovery.v1.schema.json",
+          "src/ccro_cycle/self_application_recovery.py",
+          "tests/test_self_application_recovery.py",
+          "docs/CCRO-RO-SELF-APPLICATION-RECOVERY-2026-12-28.md"
+        ],
+        "specific_controls": {
+          "branch_protection_status": "NOT_MEASURABLE",
+          "read_attempt_http_status": 403,
+          "write_attempted": false,
+          "main_modified": false,
+          "protection_claim_allowed": false
+        },
+        "ci_evidence": {
+          "run_id": "52409938569",
+          "run_number": 4,
+          "result": "SUCCESS",
+          "head_sha": "bdd1482bfdd535fe918e2b2e5cf46004f7e2ab50",
+          "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52409938569",
+          "recovery_tests_passed": 10,
+          "schema_validation": true,
+          "register_validation": true
+        }
+      },
+      "fruit": {
+        "observed": [
+          "Retorno 403 é registrado sem inferir a configuração.",
+          "Validador bloqueia declaração de proteção/desproteção sem leitura autorizada."
+        ],
+        "not_claimed": [
+          "Main protegida.",
+          "Main desprotegida.",
+          "Mudança em configuração de proteção."
+        ]
+      },
+      "reopen_trigger": [
+        "Leitura de branch protection ou rulesets com permissão apropriada.",
+        "Evidência administrativa com política efetiva, escopo e data.",
+        "Mudança de regra que exija nova leitura."
+      ]
+    },
+    {
+      "id": "REC-07-README-DOCUMENTATION",
+      "title": "README e documentação de entrada insuficientes ou desatualizados",
+      "epistemic_status": "REAL",
+      "operational_status": "BRANCH_DOCUMENTATION_UPDATED_MAIN_PENDING",
+      "error": "A documentação de entrada não apontava todos os mecanismos de autoaplicação, e o README da linha PR #41 carregava um SHA anterior como último HEAD validado. A main não deve ser confundida com a branch de trabalho.",
+      "pause": {
+        "scope": "Declaração de documentação global atualizada ou de estado atual usando README de branch diferente da main.",
+        "resume_condition": "Links, SHAs e estados lidos de volta na branch de destino; atualização da main somente após merge autorizado."
+      },
+      "means": [
+        "Adicionar índice para o registro de autoaplicação, JSON, schema e mecanismo executável.",
+        "Corrigir SHA e workflow do HEAD da PR #41 no README da branch filha.",
+        "Manter explícito que a main só recebe a documentação após merge aprovado."
+      ],
+      "dual_mechanism": {
+        "prevents_target_failure": "Índice e snapshot reduzem perda de contexto e impedem referência a SHA obsoleto na branch de recuperação.",
+        "prevents_mechanism_failure": "Read-back compara ref/branch e impede que documentação da branch seja anunciada como conteúdo da main; o próprio índice é testado."
+      },
+      "genealogy": {
+        "foundations": [
+          {
+            "id": "F4",
+            "statement": "Histórico e versões documentais são preservados."
+          },
+          {
+            "id": "F5",
+            "statement": "Informação recebida é convertida em rota de assimilação."
+          },
+          {
+            "id": "F9",
+            "statement": "Genealogia e notações distintas permanecem rastreáveis."
+          }
+        ],
+        "principles": [
+          {
+            "id": "P1",
+            "statement": "Reutilizar documentação existente e melhorá-la aditivamente."
+          },
+          {
+            "id": "P3",
+            "statement": "Não preencher ausência de fonte por invenção."
+          },
+          {
+            "id": "P4",
+            "statement": "Cada afirmação documental mantém proveniência."
+          }
+        ],
+        "laws": [
+          {
+            "id": "L1",
+            "statement": "Mudança documental preserva o registro anterior por commit."
+          },
+          {
+            "id": "L5",
+            "statement": "A genealogia do documento precede sua promoção."
+          },
+          {
+            "id": "L11",
+            "statement": "Notações e linhas documentais não são colapsadas."
+          }
+        ],
+        "rules": [
+          {
+            "id": "R3",
+            "statement": "Alterar documentação de forma aditiva e reversível."
+          },
+          {
+            "id": "R5",
+            "statement": "Declarar o estado epistemológico e operacional."
+          },
+          {
+            "id": "R13",
+            "statement": "Identificar explicitamente ref, branch e notação."
+          }
+        ]
+      },
+      "manifestation": {
+        "status": "IMPLEMENTED_AND_CI_VERIFIED",
+        "observed_in_branch": true,
+        "ci_status": "SUCCESS",
+        "artifact_refs": [
+          "README.md",
+          "README_PROJECT.md",
+          "docs/CCRO-RO-SELF-APPLICATION-RECOVERY-2026-12-28.md",
+          "data/ccro-self-application-recovery.v1.json",
+          "schemas/ccro-self-application-recovery.v1.schema.json",
+          "src/ccro_cycle/self_application_recovery.py",
+          "tests/test_self_application_recovery.py"
+        ],
+        "specific_controls": {
+          "branch_readme_updated": true,
+          "main_readme_updated": false,
+          "stale_pr41_head_corrected": true,
+          "main_update_requires_merge": true
+        },
+        "ci_evidence": {
+          "run_id": "52409938569",
+          "run_number": 4,
+          "result": "SUCCESS",
+          "head_sha": "bdd1482bfdd535fe918e2b2e5cf46004f7e2ab50",
+          "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52409938569",
+          "recovery_tests_passed": 10,
+          "schema_validation": true,
+          "register_validation": true
+        }
+      },
+      "fruit": {
+        "observed": [
+          "README da branch filha aponta para os novos mecanismos e registry.",
+          "Snapshot antigo da PR #41 é substituído pelo HEAD recuperado 36de965f... e run #55."
+        ],
+        "not_claimed": [
+          "README da main atualizado.",
+          "Documentação publicada ou merged na main."
+        ]
+      },
+      "reopen_trigger": [
+        "Read-back das duas READMEs na branch filha.",
+        "Novo commit altera HEAD/CI da PR #41 e exige refresh de evidência.",
+        "Merge autorizado altera a main e exige conferência do README nela."
+      ]
+    }
+  ],
+  "global_reopen_triggers": [
+    "Qualquer novo erro, contradição, evidência adversa ou mudança de SHA relevante.",
+    "Falha do schema, teste ou CI desta própria camada de recuperação.",
+    "Mudança de estado em PR, branch, proteção, owner, contrato ou runtime.",
+    "Fonte canônica nova para órgãos, COREs, lentes, classes ou portões.",
+    "Evidência de fruto observado ou de efeito adverso que altere uma conclusão.",
+    "Perspectiva de amplitude diferente, fonte divergente ou contribuição recíproca A→B/B→A que altere a compreensão atual.",
+    "Lacuna UNKNOWN, SOURCE_MISSING ou NOT_DEFINED que revele novas dependências, perguntas, regras, princípios ou fundamentos.",
+    "Nova regra ou mecanismo que exija descida retrospectiva e atualização dos degraus anteriores, preservando versões e proveniência.",
+    "Mudança de ownership, contrato, proveniência, CI ou status em qualquer perna federada do SOUL.",
+    "Confusão entre acolher/registrar uma entrada e autorizar sua execução."
+  ]
+}

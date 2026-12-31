@@ -1,0 +1,43 @@
+name: CCRO Self-Application Recovery Gate
+
+on:
+  push:
+    branches:
+      - feat/ccro-ro-self-application-recovery-20261228
+  pull_request:
+    branches:
+      - feat/ccro-soul-structural-fusion-20261228
+
+permissions:
+  contents: read
+
+jobs:
+  self-application-recovery:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install package and JSON Schema validator
+        run: |
+          python -m pip install -e .
+          python -m pip install "jsonschema>=4.21,<5"
+      - name: Run recovery gate tests
+        run: python -m unittest discover -s tests -p 'test_self_application_recovery.py' -v
+      - name: Validate recovery registry against Draft 2020-12 schema
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from jsonschema import Draft202012Validator
+          from ccro_cycle.self_application_recovery import validate_recovery_register
+
+          schema = json.loads(Path("schemas/ccro-self-application-recovery.v1.schema.json").read_text(encoding="utf-8"))
+          registry = json.loads(Path("data/ccro-self-application-recovery.v1.json").read_text(encoding="utf-8"))
+          Draft202012Validator.check_schema(schema)
+          Draft202012Validator(schema).validate(registry)
+          findings = validate_recovery_register(registry)
+          assert not findings, findings
+          print({"schema_valid": True, "registry_valid": True, "mechanisms": registry["mechanism_count"], "findings": findings})
+          PY

@@ -1,0 +1,92 @@
+{
+  "heads": {
+    "CCRO": "41a09108f79b9b34d77f183de5f35cb92003a1a1",
+    "N01": "0adc333fc2768930104024f51505507447337ab8",
+    "N07": "a723ffa7d1d5ff09da3c10b5ebb2d6ced410c3ed"
+  },
+  "reopened": true,
+  "scope": "ACTUAL_ABSORPTION_REVIEW_FRUIT",
+  "summary": {
+    "canonical_promotion": false,
+    "cycle_id": "05997a36a41072b9312007dd52e7477857281c19b63f5b1c422b357172cdef90",
+    "durable_commit": false,
+    "evidence_scope": "LIVE_LOCAL_EXECUTED_OWNER_REVIEW",
+    "external_execution_verified": false,
+    "fruit_id": "SANDHI-FRUIT:33a7aaf57cfa8575648cfa07d84a8523298175f465747e0660ba23972622767f",
+    "fruit_record_sha256": "5c875d32f27188f8afd2ea80ca3c97debee3527d648d4f4ff23de439fb8e794f",
+    "generative_receipts": [
+      "156dd0ae930ecb97f9818127aa44dd7f7000af4b026cb5b1318c96db625d3f39",
+      "7c7273bb2759e71abc2f4b2ae67408dbcd64fe6146b1e77781a205f14a53d04b"
+    ],
+    "herdada": false,
+    "learning_steps": [
+      0,
+      0
+    ],
+    "native_learning_effect": "NOT_EXECUTED",
+    "opposite_gate_state": "LACUNA_ROOT_PAIR_BINDING_AND_TEMPORAL_RELATIONS",
+    "phase_refs": [
+      {
+        "evidence_fact_id": "absorption-phase:a1e2a34f1fb74a59ced2c1fbdba628ff5a9bf80261f19f17e25bc35897fe192d",
+        "evidence_sha256": "a90f46fae99682b3ec2db471354b498a1157fa5b02f9f40c91ccb279c89446ee",
+        "outcome": "OBSERVED",
+        "phase": "BEGINNING",
+        "previous_evidence_fact_id": null
+      },
+      {
+        "evidence_fact_id": "absorption-phase:9c1250ac0fcaffb9268c217a50895c6b8bcecd8566749ed0ff2243b9b5982e01",
+        "evidence_sha256": "c7c8f951dd04a49a3b85696157e7876452b4f7b4a98dd9df095b32a3448077f4",
+        "outcome": "OBSERVED",
+        "phase": "MIDDLE",
+        "previous_evidence_fact_id": "absorption-phase:a1e2a34f1fb74a59ced2c1fbdba628ff5a9bf80261f19f17e25bc35897fe192d"
+      },
+      {
+        "evidence_fact_id": "absorption-phase:125d4623f45cb1853096e8cdc1156ae12f758b13f5e6d4ca7ffeeb2cbfe3a262",
+        "evidence_sha256": "460a17ed7c95827b761d87d6cbf181cb95aaf04d213b1a7bcf1bff5845abe40f",
+        "outcome": "OBSERVED",
+        "phase": "END",
+        "previous_evidence_fact_id": "absorption-phase:9c1250ac0fcaffb9268c217a50895c6b8bcecd8566749ed0ff2243b9b5982e01"
+      }
+    ],
+    "preventive_cases": [
+      {
+        "body_sha256": "ad63c756a24204b50aa5bf963b455e6f7f849b31d0f5fc01a843aa75bb9473cc",
+        "gateway_disposition": "SOUL_MESH_REMOTE_ERROR:N07:502:MATRIX_ORDER_ROLE_INVALID",
+        "scope": "SOURCE_VERIFIED_GATEWAY_DISPOSITION_OBSERVATION"
+      },
+      {
+        "body_sha256": "52c2fb1dd3a8b5d878529816b1dc7b69171bbe9c5db5f727ad80261de8a0206e",
+        "gateway_disposition": "SOUL_MESH_REMOTE_ERROR:N07:502:MATRIX_ORDER_ROLE_INVALID",
+        "scope": "SOURCE_VERIFIED_GATEWAY_DISPOSITION_OBSERVATION"
+      },
+      {
+        "body_sha256": "e42b8fb27ed653ede03924c7797bc90228d8a75ae9f262dd097052b4845a2caf",
+        "gateway_disposition": "SOUL_MESH_REMOTE_ERROR:N07:502:MATRIX_ABSORPTION_DUAL_REQUIRED",
+        "scope": "SOURCE_VERIFIED_GATEWAY_DISPOSITION_OBSERVATION"
+      }
+    ],
+    "registered_snapshot_sha256": "0c521c4a4baeb49fd3529e5295559328e42790911bd5870a91e459b418ddc207",
+    "root_pair": "6a78ee9253c5ab59f840b3726fe162a9d26a9a1bd12dfc5da120fd34d7e7b35a",
+    "rule_case_refs": {
+      "generative": {
+        "evidence_fact_id": "absorption-phase:125d4623f45cb1853096e8cdc1156ae12f758b13f5e6d4ca7ffeeb2cbfe3a262",
+        "evidence_sha256": "460a17ed7c95827b761d87d6cbf181cb95aaf04d213b1a7bcf1bff5845abe40f",
+        "outcome": "OBSERVED",
+        "phase": "END",
+        "previous_evidence_fact_id": "absorption-phase:9c1250ac0fcaffb9268c217a50895c6b8bcecd8566749ed0ff2243b9b5982e01"
+      },
+      "preventive": {
+        "evidence_fact_id": "absorption-phase:9c1250ac0fcaffb9268c217a50895c6b8bcecd8566749ed0ff2243b9b5982e01",
+        "evidence_sha256": "c7c8f951dd04a49a3b85696157e7876452b4f7b4a98dd9df095b32a3448077f4",
+        "outcome": "OBSERVED",
+        "phase": "MIDDLE",
+        "previous_evidence_fact_id": "absorption-phase:a1e2a34f1fb74a59ced2c1fbdba628ff5a9bf80261f19f17e25bc35897fe192d"
+      }
+    },
+    "schema": "ccro.soul.absorption-return-fruit@1.0.0",
+    "scope": "LOCAL_AUTHENTICATED_REVIEW_FRUIT_NOT_NATIVE_INHERITANCE",
+    "source_snapshot_sha256": "5bc5d8c0e1512257ec25e403f47479a21ac42a0e92f19e7e60633c7f64854fad",
+    "summary_sha256": "32c2c3559365a6bf338c7fe942da1e063410642af7a5e958eb5926e8ed2fec5b",
+    "training_authorized": false
+  }
+}

@@ -27,4 +27,4 @@ jobs:
           python -m pip install "pytest>=8,<10" "jsonschema>=4.21,<5"
       - name: Run existing matrix, its identity, genealogical relations and DATA-ENG focal tests
         run: |
-          python -m pytest tests/test_regenerative_contract.py tests/test_matrix_27.py tests/test_pole_source_projection.py tests/test_matrix_sandhi_identity.py tests/test_matrix_fusion.py tests/test_matrix_cycles.py tests/test_sandhi_fruit.py tests/test_sandhi_relations.py tests/test_matrix_fplr_binding.py tests/test_genealogy_graph.py -q
+          python -m pytest tests/test_regenerative_contract.py tests/test_matrix_27.py tests/test_pole_source_projection.py tests/test_matrix_sandhi_identity.py tests/test_matrix_fusion.py tests/test_matrix_cycles.py tests/test_sandhi_fruit.py tests/test_sandhi_relations.py tests/test_matrix_fplr_binding.py tests/test_genealogy_graph.py tests/test_matrix_causal_review.py -q

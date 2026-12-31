@@ -159,9 +159,14 @@ if __name__ == "__main__":
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--trace")
     mode.add_argument("--follow")
+    mode.add_argument("--foundational-order", action="store_true")
     args = parser.parse_args()
     heads = json.loads(args.heads.read_text(encoding="utf8")) if args.heads else None
     state = json.loads(args.state.read_text(encoding="utf8")) if args.state else None
+    if args.foundational_order:
+        from .soul_foundational_order import describe_foundational_order
+        print(json.dumps(describe_foundational_order(), ensure_ascii=False, indent=2))
+        raise SystemExit(0)
     review = review_structure(heads, raw_state=state)
     if args.trace:
         review = trace(review, args.trace)

@@ -58,6 +58,7 @@ def prepare_foundational_absorption(original,recorded,*,target_owner="N07"):
 def verify_foundational_absorption(original,recorded,proposal,*,target_owner="N07"):
     """Reopen the source linkage; reject changed data even with recomputed hashes."""
     expected=prepare_foundational_absorption(original,recorded,target_owner=target_owner)
-    if proposal!=expected:
+    # Preserve typed JSON evidence even when Python considers 0 and False equal.
+    if proposal != expected or _digest(proposal) != _digest(expected):
         raise ValueError("ABSORPTION_CONTEXT_OR_ATTRIBUTION_CHANGED")
     return expected

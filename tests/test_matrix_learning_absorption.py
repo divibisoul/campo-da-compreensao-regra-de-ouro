@@ -19,6 +19,11 @@ def test_root_absorption_links_two_typed_sources_and_rejects_drift():
         "IDENTIFY_AND_PRESERVE_ORIGIN","AUTOIMMUNE_PREVENTIVE",
         "AUTOEVOLUTIONARY_INVARIANT","AUTOEVOLUTIONARY_OPERATIVE"]
     assert all(len(r["dual_sources"])==2 and len(r["phases"])==3 for r in plan["relations"])
+    # Python equality alone treats zero and False as equal. Preserve JSON types.
+    changed = deepcopy(result)
+    changed["training_authorized"] = 0
+    with pytest.raises(ValueError, match="ABSORPTION_CONTEXT"):
+        verify_foundational_absorption(original, registered["state"], changed)
     assert result==verify_foundational_absorption(original,registered["state"],result)
     bad=deepcopy(result);bad["data"]["source_context"]["source_fruits"].pop()
     bad["data"]["source_context_sha256"]=_digest(bad["data"]["source_context"])

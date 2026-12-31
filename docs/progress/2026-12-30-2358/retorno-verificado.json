@@ -1,0 +1,95 @@
+{
+  "loopback": {
+    "SARA_service_used": false,
+    "authenticated_owner_receipt": {
+      "bodySha256": "f7c62a11f0a64541f70f454b6e0cd26e58119445db9cb2792220afcda668295d",
+      "consumer": "N07",
+      "correlationId": "matrix-b1fb8be2889f8d87dbf8fdd2ede21aec",
+      "dataSha256": "21382a7c360c0348bc7502f00352626d1bba77c03b636037d1a0fbb91de1761c",
+      "eventId": "review-f53589321342e574864f542fbc6a98418550dee90e189265acbd86367f18e9ef-b1fb8be2889f8d87dbf8fdd2ede21aec",
+      "matrix_context_review": {
+        "canonical_promotion": false,
+        "causal_generation_verified": false,
+        "context": {
+          "kind": "ccro.matrix.learning-context.review@1.0.0",
+          "matrix_identity": "CCRO-27-POSITION-UNIFIED-001",
+          "matrix_identity_review_sha256": "de95778d470c049d3b92240ae7ec31b8793c9f132cfe2ef5925a7d62a8831dbf",
+          "matrix_position_receipt_sha256": "c95bdc291ddeac972689db272035b54c6451c6b3dc7b85684b92eda599e61b01",
+          "matrix_source_pin": "14668ab14d2aae3897ebc05bc8aec67fde62a48b",
+          "next_cycle_id": "ec383a6ebff2317f3565f7bb40191eb25b4011372c122419820c270ecb75de1b",
+          "pair_ref": "6a78ee9253c5ab59f840b3726fe162a9d26a9a1bd12dfc5da120fd34d7e7b35a",
+          "pair_repair_plan_sha256": "f53589321342e574864f542fbc6a98418550dee90e189265acbd86367f18e9ef",
+          "prior_cycle_id": "cdbb4184f9974127225f8ec12ff1d7b1891168a413425ed1dfbda46459ecea58",
+          "prior_local_fruit_id": "SANDHI-FRUIT:e2a30b10c3a38e8fc44526a23f872fb5763bfbe83b9c9adc9137c6fccb315e07",
+          "prior_manifest_scope": "COMPLETE_LOCAL_RECORD_NOT_NATIVE_OR_CAUSAL_PARENT",
+          "prior_record_sha256": "5b896d48993cc035e7fa3b812ec9c306b10ad6c3a4b40e6700bc1f7292c34dd9",
+          "prior_snapshot_sha256": "a2667b894d88484f1efa4e4e47ea0259d8f8a02a3931ab9ae852e9e16eafc7ba",
+          "requested_review_kind": "LEARNING_REPAIR_AUDIT_ONLY"
+        },
+        "correlation_id": "matrix-b1fb8be2889f8d87dbf8fdd2ede21aec",
+        "event_id": "review-f53589321342e574864f542fbc6a98418550dee90e189265acbd86367f18e9ef-b1fb8be2889f8d87dbf8fdd2ede21aec",
+        "learning_steps_after": 0,
+        "learning_steps_before": 0,
+        "machine_after_sha256": "81e83717a4288df28912b6d5a9b5cc0c25e39dc0a6b10c426e0f1dcc1504906f",
+        "machine_before_sha256": "81e83717a4288df28912b6d5a9b5cc0c25e39dc0a6b10c426e0f1dcc1504906f",
+        "native_effect": "NOT_EXECUTED",
+        "origin": "CCRO",
+        "readback_scope": "TWO_LOCAL_OBSERVATIONS_NOT_ATOMIC_GLOBAL_STATE",
+        "receipt_sha256": "238efe9956c11f185e7dd377ca49d7f9b949f6aa04d2ca99729394350614e308",
+        "request_body_sha256": "f7c62a11f0a64541f70f454b6e0cd26e58119445db9cb2792220afcda668295d",
+        "schema": "ccro.matrix.learning-context.review-receipt@1.0.0",
+        "scope": "CCRO_AUTHENTICATED_CONTEXT_ATTESTATION_NOT_INDEPENDENT_FACT_VERIFICATION",
+        "status": "SOURCE_ATTESTED_CONTEXT_REVIEWED",
+        "target": "N07",
+        "training_authorized": false
+      },
+      "origin": "CCRO",
+      "scope": "PROCESS_LOCAL_OBSERVATION_SUBSCRIBER",
+      "state": "CONSUMED"
+    },
+    "heads": {
+      "CCRO": "0e2ab313fad0595224ecb93c75484ba13ea64999",
+      "N01": "0adc333fc2768930104024f51505507447337ab8",
+      "N07": "5d5c67908cfa5110e03335b5c23b87d64ede8f76",
+      "SARA_transport_source_only": "9c251a5b177b7e7babd90a38a4dcba8a56e6e22b"
+    },
+    "learning_steps_after": 0,
+    "learning_steps_before": 0,
+    "matrix_source": {
+      "learning_context": {
+        "kind": "ccro.matrix.learning-context.review@1.0.0",
+        "matrix_identity": "CCRO-27-POSITION-UNIFIED-001",
+        "matrix_identity_review_sha256": "de95778d470c049d3b92240ae7ec31b8793c9f132cfe2ef5925a7d62a8831dbf",
+        "matrix_position_receipt_sha256": "c95bdc291ddeac972689db272035b54c6451c6b3dc7b85684b92eda599e61b01",
+        "matrix_source_pin": "14668ab14d2aae3897ebc05bc8aec67fde62a48b",
+        "next_cycle_id": "ec383a6ebff2317f3565f7bb40191eb25b4011372c122419820c270ecb75de1b",
+        "pair_ref": "6a78ee9253c5ab59f840b3726fe162a9d26a9a1bd12dfc5da120fd34d7e7b35a",
+        "pair_repair_plan_sha256": "f53589321342e574864f542fbc6a98418550dee90e189265acbd86367f18e9ef",
+        "prior_cycle_id": "cdbb4184f9974127225f8ec12ff1d7b1891168a413425ed1dfbda46459ecea58",
+        "prior_local_fruit_id": "SANDHI-FRUIT:e2a30b10c3a38e8fc44526a23f872fb5763bfbe83b9c9adc9137c6fccb315e07",
+        "prior_manifest_scope": "COMPLETE_LOCAL_RECORD_NOT_NATIVE_OR_CAUSAL_PARENT",
+        "prior_record_sha256": "5b896d48993cc035e7fa3b812ec9c306b10ad6c3a4b40e6700bc1f7292c34dd9",
+        "prior_snapshot_sha256": "a2667b894d88484f1efa4e4e47ea0259d8f8a02a3931ab9ae852e9e16eafc7ba",
+        "requested_review_kind": "LEARNING_REPAIR_AUDIT_ONLY"
+      },
+      "learning_context_sha256": "21382a7c360c0348bc7502f00352626d1bba77c03b636037d1a0fbb91de1761c",
+      "native_effect_state": "LACUNA",
+      "pair_repair_plan_sha256": "f53589321342e574864f542fbc6a98418550dee90e189265acbd86367f18e9ef",
+      "repair_review_sha256": "973597b6eb929a2f1147c69475887536a95d477a52acffef848f3901eb22192b"
+    },
+    "native_effect": "NOT_EXECUTED",
+    "pair_replay_rejected": true,
+    "scope": "ACTUAL_LOOPBACK_CCRO_N01_N07_CONTEXT_REVIEW_NO_TRAINING",
+    "wrong_pair_rejected": true
+  },
+  "withdrawal": {
+    "scope": "MATRIX_VERIFIED_RETURN_REOPEN_WITHDRAW",
+    "owner_fact_sha256": "bd24013405b627be5f57b10eace1e793e5524d390d331313592c1748cc006855",
+    "review_id": "PAIR-REVIEW:f7c62a11f0a64541f70f454b6e0cd26e58119445db9cb2792220afcda668295d",
+    "prefix_preserved": true,
+    "reopened": true,
+    "withdrawal_enforced": true,
+    "sara_persisted": false
+  },
+  "job": "https://github.com/divibisoul/Orquestrador-/actions/runs/52889908288/job/163739125018"
+}

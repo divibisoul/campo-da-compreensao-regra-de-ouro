@@ -9,7 +9,7 @@ import unittest
 import test_matrix_learning_pair_review as pair
 from ccro_cycle.matrix_cycles import _digest
 from ccro_cycle.matrix_learning_return import (
-    prepare_review, register_return, reopen, withdraw, _verify, _proof, _consistent, _bytes,
+    prepare_review, register_return, reopen, withdraw, describe_observed_return_attributes, _verify, _proof, _consistent, _bytes,
 )
 
 KEY = b"matrix-context-key-distinct-xxxxxxxxxxxxxxxx"
@@ -78,3 +78,43 @@ class ReturnTests(unittest.TestCase):
             request[group][0][key][0]["fplr_refs"][-1] = "R3"
             with self.assertRaisesRegex(ValueError, "PAIR_BINDING_DRIFT"):
                 _consistent(request)
+
+    def test_observed_attributes_are_redacted_versioned_projection_only(self):
+        pair.MatrixLearningPairTests.setUpClass()
+        case = pair.MatrixLearningPairTests()
+        inputs = dict(fact_refs=case.refs, continuation_receipt=case.prior, prior_fruit_id=case.fruit_id,
+                      expected_recorded_snapshot_sha256=case.snapshot, request=case.proposal(),
+                      key=KEY, nonce=NONCE)
+        saved = register_return(case.state, outer=REPLY, **inputs)
+        before = deepcopy(saved)
+        projection = describe_observed_return_attributes(saved, **inputs)
+        self.assertEqual(saved, before)
+        self.assertEqual(projection["source_record_id"], saved["facts"][-1]["id"])
+        self.assertEqual(projection["source_record_sha256"], saved["facts"][-1]["sha256"])
+        self.assertEqual(projection["pair_repair_plan_sha256"], BODY["data"]["pair_repair_plan_sha256"])
+        self.assertEqual(projection["prior_local_fruit_id"], case.fruit_id)
+        self.assertEqual(projection["projection_sha256"],
+                         _digest({k:v for k,v in projection.items() if k!="projection_sha256"}))
+        self.assertEqual(projection, describe_observed_return_attributes(saved, **inputs))
+        self.assertEqual(len(projection["observed_attributes"]), 3)
+        bindings = [{"identity":s["identity"], "fplr_refs":s["fplr_refs"]} for s in inputs["request"]["sides"]]
+        for a in projection["observed_attributes"]:
+            self.assertEqual(a["state"], "OBSERVED_LOCAL_REVIEW")
+            self.assertEqual(a["return_factual_sha256"], saved["facts"][-2]["sha256"])
+            self.assertEqual(a["fplr_by_side"], bindings)
+            self.assertFalse(a["planned_actions_executed"])
+            self.assertEqual(a["planned_phase_refs"], ["BEGINNING","MIDDLE","END"])
+            self.assertEqual(len(a["planned_direction_refs"]), 2)
+        self.assertEqual(len(projection["planned_phase_fplr_bindings"]), 3)
+        self.assertEqual(len(projection["planned_direction_fplr_bindings"]), 2)
+        machine = projection["observed_attributes"][1]
+        self.assertEqual(machine["machine_before_sha256"], machine["machine_after_sha256"])
+        self.assertEqual(machine["learning_steps_before"], machine["learning_steps_after"])
+        self.assertFalse(projection["canonical_attributes_added"] or projection["individual_fplr_promotion"]
+                         or projection["new_sandhi_registered"] or projection["training_authorized"])
+        self.assertNotIn("consumerProof", json.dumps(projection))
+        self.assertNotIn(REPLY["consumerProof"], json.dumps(projection))
+        self.assertNotIn(KEY.decode(), json.dumps(projection))
+        undone = withdraw(saved, reason="projection must not bypass compensation", **inputs)
+        with self.assertRaises(ValueError):
+            describe_observed_return_attributes(undone, **inputs)

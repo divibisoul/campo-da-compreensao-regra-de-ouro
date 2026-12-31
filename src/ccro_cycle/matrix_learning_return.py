@@ -159,3 +159,57 @@ def withdraw(state, *, reason, **verification):
     result["facts"].append(make_fact(record["id"] + ":withdrawal", _bytes(withdrawal), SCHEMA))
     snapshot_digest(result)
     return result
+
+
+def describe_observed_return_attributes(state, *, key, nonce, **inputs):
+    """Read-only versioned projection of the observed dimension, not a new fruit.
+
+    Reopen verifies the full history and original owner MAC; the projection
+    deliberately excludes wire secrets, candidate attribute names and raw facts.
+    """
+    metadata = reopen(state, key=key, nonce=nonce, **inputs)
+    evidence, record = state["facts"][-2:]
+    observed = json.loads(_raw(evidence))["matrix_context_review"]
+    request = inputs["request"]
+    bindings = [{"identity": s["identity"], "fplr_refs": deepcopy(s["fplr_refs"])}
+                for s in request["sides"]]
+    phase_bindings = [{"phase": p["phase"],
+                       "fplr_by_side": [{"identity": a["identity"], "fplr_refs": deepcopy(a["fplr_refs"])}
+                                        for a in p["actions"]]} for p in request["phases"]]
+    direction_bindings = [{"from": d["from"], "to": d["to"],
+                           "investigator": d["investigator"], "mine": d["mine"],
+                           "fplr_by_side": deepcopy(d["fplr_by_side"])}
+                          for d in request["directions"]]
+    common = {"state": "OBSERVED_LOCAL_REVIEW", "dimension": "LOCAL_STRUCTURAL",
+              "return_factual_sha256": evidence["sha256"],
+              "fplr_by_side": bindings, "planned_phase_refs": metadata["phases"],
+              "planned_direction_refs": [[d["from"], d["to"]] for d in direction_bindings],
+              "planned_actions_executed": False}
+    attributes = [
+        {**common, "name": "MATRIX_SOURCE_REVIEW_RECONSTRUCTIBLE",
+         "subject": bindings[0]["identity"], "observed_stage_scope": "SOURCE_REOPEN",
+         "prior_record_sha256": observed["context"]["prior_record_sha256"]},
+        {**common, "name": "MACHINE_REVIEW_READBACK_STABLE",
+         "subject": bindings[1]["identity"], "observed_stage_scope": "OWNER_LOCAL_READBACK",
+         **{k: observed[k] for k in ("machine_before_sha256", "machine_after_sha256",
+                                   "learning_steps_before", "learning_steps_after")}},
+        {**common, "name": "PAIR_AUTHENTICATED_CONTEXT_BINDING",
+         "subject": request["pair_ref"], "observed_stage_scope": "SIGNED_RETURN",
+         "receipt_sha256": observed["receipt_sha256"]},
+    ]
+    projection = {"schema": "ccro.matrix.learning-return.attributes@1.0.0",
+                  "source_record_id": record["id"], "source_record_sha256": record["sha256"],
+                  "source_snapshot_sha256": metadata["source_snapshot"],
+                  "prior_local_fruit_id": observed["context"]["prior_local_fruit_id"],
+                  "pair_repair_plan_sha256": observed["context"]["pair_repair_plan_sha256"],
+                  "observed_attributes": attributes,
+                  "attribute_predecessors": [{"identity": s["identity"],
+                                              "prior_record_sha256": s["attribute_delta"]["prior_record_sha256"]}
+                                             for s in request["sides"]],
+                  "planned_phase_fplr_bindings": phase_bindings,
+                  "planned_direction_fplr_bindings": direction_bindings,
+                  "genealogy": deepcopy(request["genealogy"]),
+                  "canonical_attributes_added": False, "individual_fplr_promotion": False,
+                  "new_sandhi_registered": False, "training_authorized": False,
+                  "joint_native_effect": "NOT_EXECUTED"}
+    return {**projection, "projection_sha256": _digest(projection)}

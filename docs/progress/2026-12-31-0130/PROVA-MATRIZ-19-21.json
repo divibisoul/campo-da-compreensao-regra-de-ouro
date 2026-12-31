@@ -1,0 +1,123 @@
+{
+  "receipt": {
+    "canonical_promotion": false,
+    "durable_commit": false,
+    "herdada": false,
+    "local_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "native_manifestation_verified": false,
+    "new_sandhi_registered": false,
+    "open_positions": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "parent_fruit": "SANDHI-FRUIT:f76262b72cc16616f654ee78f6d76995e3fe5c6ce6f3eb34b53685ebccc8d5b8",
+    "positions": [
+      {
+        "native_manifestation_verified": false,
+        "operation": "REOPEN_PROTECTED_MATRIX_AND_ALL_DIRECTIVE_SOURCES",
+        "position": 19,
+        "position_receipt_sha256": "6606ec4c8ae6443498fc280e61a237e7df15cef5ebf0c43ee5d4795077e2ac5d",
+        "proof": {
+          "foundational_refs": [
+            "F3.E",
+            "F3.M"
+          ],
+          "parent_fruit": "SANDHI-FRUIT:f76262b72cc16616f654ee78f6d76995e3fe5c6ce6f3eb34b53685ebccc8d5b8",
+          "parent_record_sha256": "e39898301a7114c90bfe0ca985726ee0ef0b33d11c78a7a3935898e9096a81f4",
+          "raw_snapshot_sha256": "eefc1e93b09306b76701c49486a5134a0bbaab360362d894fc17f29e0922d839",
+          "source_count": 53,
+          "source_export_lacuna": [
+            25,
+            31,
+            33
+          ],
+          "source_refs_sha256": "5657d62557ed98f8698bcfc05fd638a80070f986874687538125865e329f12b4",
+          "structural_scope": "PROTECTED_INDEX_CYCLE_LOCAL"
+        },
+        "scope": "PINNED_SOURCE_RECORDS_ONLY",
+        "state": "EXECUTED_LOCAL_STRUCTURAL_OPERATION"
+      },
+      {
+        "native_manifestation_verified": false,
+        "operation": "ABSORB_POSITIVE_AND_NEGATIVE_CASES_BEFORE_REPAIR",
+        "position": 20,
+        "position_receipt_sha256": "a03445a5bb98b3f564c9e3a16a8d19536b26d22d3e47d6a3f78b8da8048644e3",
+        "proof": {
+          "ambiguous_held": true,
+          "healthy_unchanged": true,
+          "missing_directive_rejected": true,
+          "one_reference_restored": "PAIR-REVIEW:b3488b6a46393b560d789189d758ce04beff9004c083e5bc2ec7b8bebaae5f8b:receipt",
+          "previous_receipt_sha256": "6606ec4c8ae6443498fc280e61a237e7df15cef5ebf0c43ee5d4795077e2ac5d",
+          "principles": [
+            "P3.1",
+            "P3.2"
+          ],
+          "raw_preserved": true
+        },
+        "scope": "PINNED_SOURCE_RECORDS_ONLY",
+        "state": "EXECUTED_LOCAL_STRUCTURAL_OPERATION"
+      },
+      {
+        "native_manifestation_verified": false,
+        "operation": "MANIFEST_BOUNDED_AUDITED_REPAIR",
+        "position": 21,
+        "position_receipt_sha256": "dd438542336e41a34793f68836591ab09c967da75f0e50de7650f675dc1d566d",
+        "proof": {
+          "generative": "EXACT_DERIVED_REFERENCE_RESTORED_USING_COMPLETE_SOURCE_REVIEW",
+          "laws": [
+            "L3.1",
+            "L3.3"
+          ],
+          "preventive": "MISSING_DIRECTIVE_REJECTED_AND_AMBIGUOUS_INDEX_HELD",
+          "previous_receipt_sha256": "a03445a5bb98b3f564c9e3a16a8d19536b26d22d3e47d6a3f78b8da8048644e3",
+          "raw_mutated": false,
+          "result_index_sha256": "4000bf65a3fe29f0ce241d7ac38e527372fc2bd24f95e3d4920553093d60fa5d",
+          "rules": [
+            "R3.1",
+            "R3.2"
+          ],
+          "source_count": 53
+        },
+        "scope": "PINNED_SOURCE_RECORDS_ONLY",
+        "state": "EXECUTED_LOCAL_STRUCTURAL_OPERATION"
+      }
+    ],
+    "receipt_sha256": "8ea79ba4feaed794ad3e6c5ce3d700e7790a2d180bd1fa38d9e8b106f2da138f",
+    "schema": "ccro.matrix.audited-synthesis@1.0.0",
+    "scope": "LOCAL_AUDITED_DERIVED_INDEX_RECOVERY",
+    "source_export_lacuna": [
+      25,
+      31,
+      33
+    ],
+    "source_set_verified": true,
+    "source_snapshot_sha256": "eefc1e93b09306b76701c49486a5134a0bbaab360362d894fc17f29e0922d839"
+  },
+  "scope": "ACTUAL_LOCAL_AUDITED_SYNTHESIS"
+}

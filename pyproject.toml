@@ -10,7 +10,7 @@ requires-python = ">=3.11"
 dependencies = []
 
 [tool.setuptools.package-data]
-"ccro_cycle.data" = ["relational-core.v1.json", "ccro-27-position-matrix.v1.json", "ccro-matrix-fusion.v1.json", "ccro-matrix-cycles.v1.json", "ccro-nested-template.v1.json", "ccro-prompt-v4-candidate-genealogy.v1.json", "ccro-sandhi-network.v1.json", "ccro-capability-genealogy.v1.json", "ccro-fusao-relacional.v1.json", "ccro-expanded-fusion.v1.json", "ccro-sandhi-identity-review-catalog.v1.json"]
+"ccro_cycle.data" = ["relational-core.v1.json", "ccro-27-position-matrix.v1.json", "ccro-matrix-fusion.v1.json", "ccro-matrix-cycles.v1.json", "ccro-nested-template.v1.json", "ccro-prompt-v4-candidate-genealogy.v1.json", "ccro-sandhi-network.v1.json", "ccro-capability-genealogy.v1.json", "ccro-fusao-relacional.v1.json", "ccro-expanded-fusion.v1.json", "ccro-sandhi-identity-review-catalog.v1.json", "ccro-sandhi-identity-review-catalog.logical.v1.json"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

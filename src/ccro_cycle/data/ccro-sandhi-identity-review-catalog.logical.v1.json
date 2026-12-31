@@ -1,0 +1,196 @@
+{
+  "archive": {
+    "audit_path": "run-569157a5133d/reopen.json",
+    "audit_sha256": "a0454a846ce6994d3f4ad43ad3bf4d7e6c7bb491e9bd0b220ad8c3c2669322e2",
+    "extra": [
+      {
+        "path": "run-569157a5133d/pins.json",
+        "sha256": "5365ae7e7ae2e42380cb23f0f8188da9e8c9b48a63a51d959af380b1c0510fb7"
+      },
+      {
+        "path": "run-569157a5133d/pin-proof.txt",
+        "sha256": "ad6f08ef1372f0c0be00cf2cd1e06f7f858248c64e07acc456f5dcf15a7592a4"
+      },
+      {
+        "path": "run-569157a5133d/source-acks.json",
+        "sha256": "40b04b178c6a56c042caa6b8f16b44c77d376e49d01cd0d530e126a28ee954e0"
+      },
+      {
+        "path": "run-569157a5133d/references.json",
+        "sha256": "604b1e58982d6dffc8fb3e7f5edd3bde6ee1a7a0573f047d86c41af8d43df117"
+      },
+      {
+        "path": "source-manifest.json",
+        "sha256": "db7e0525b32ce2f9a970dce8758e68c63c080f6ac81e602da5b46f3f8fb53dab"
+      }
+    ],
+    "identity_count": 2,
+    "memory_path": "run-569157a5133d/memory.json",
+    "memory_sha256": "25bfbd1e63490d2bc8afaca149ecbd52f843f7529c7a59bcfbd64d67dff41e5d",
+    "raw_fact_count": 9,
+    "raw_snapshot_sha256": "96b2dd2a55b08e4f9a60365db849790367153fd74876e2fe67ed2d6f58a565c5",
+    "sha256": "3bfbc4f084746ab1f21ca2b8d1b00450847d4464a9672cad8500e4e159ee3fb9",
+    "summary_path": "run-569157a5133d/native-results.json",
+    "summary_sha256": "c9f5faf5ce2e7e435660bb8bd94fec5ca1ff98578185a7e7942885f83299c7f3"
+  },
+  "records": [
+    {
+      "ack_scope": "SOURCE_VERIFIED_ACK_AND_SARA_ATTESTED_HORTA_REFERENCE_MATCHED_REOPENED_LEDGER",
+      "e2_eligible": true,
+      "fplr": [
+        {
+          "definition": "CCRO logical owner identity remains distinct inside the SARA-hosted runtime.",
+          "id": "SANDHI-NATIVE-CANDIDATE:CCRO:F",
+          "kind": "FOUNDATION"
+        },
+        {
+          "definition": "Observe the CCRO native logical admission scope, not a claim of entire engine operation.",
+          "id": "SANDHI-NATIVE-CANDIDATE:CCRO:P",
+          "kind": "PRINCIPLE"
+        },
+        {
+          "definition": "Unchanged admission and recursive event consumption do not produce another observation.",
+          "id": "SANDHI-NATIVE-CANDIDATE:CCRO:L",
+          "kind": "LAW"
+        },
+        {
+          "definition": "Use the bounded CCRO logical owner source through existing SARA host, without conflating owner or repeating effect.",
+          "id": "SANDHI-NATIVE-CANDIDATE:CCRO:R",
+          "kind": "RULE"
+        }
+      ],
+      "fplr_provenance": {
+        "not_canonical_rg": true,
+        "registry_id": null,
+        "state": "CANDIDATE_SOURCE_DERIVED"
+      },
+      "fruit_id": "SANDHI-FRUIT:6f7503dbeda47e412506038da91d623a553d936058d0660a592edb0dab598e59",
+      "horta_link_sha256": "7ab172d0971e016041ea095837ad6792e9f57ce357a40503bae1f7feecdbd68e",
+      "logical_owner_scope": "SARA_HOSTED_CCRO_LOGICAL_VAGUS_ADMISSION_NOT_STANDALONE",
+      "manifestation_record": {
+        "path": "evidence/CCRO-manifestation-record.json",
+        "sha256": "056e6e396d3615b2e3b94c73ece16816dc7a34b93d5cffa748f6fdf67497d220",
+        "test_count": 1,
+        "test_log_sha256": "c9f5faf5ce2e7e435660bb8bd94fec5ca1ff98578185a7e7942885f83299c7f3",
+        "test_run_id": "run-569157a5133d:CCRO"
+      },
+      "native_state": "APPLIED",
+      "operation": "soul.vagus.regulate@1.0.0",
+      "operation_correlation_id": "21fc205355f545afbf37e78b5e446630",
+      "owner": "CCRO",
+      "phase_artifact_hashes": [
+        "d2acda62447b0f40373739a40832305220de25f8aea391ada6f9cc4bcdfb3d4e",
+        "6b71af070c5068737c1fae8eea4868b9c9c2f8d72b1a74bfebeeb8c241479bbb",
+        "33e29e7e751896c67647c0f7c808c0c38df7c6606be19bbfc5778b43c5f7e18d"
+      ],
+      "phase_fact_hashes": [
+        "050cfee4313f03a022e7405d0fa4c3f183e4f74198c9be1e7d863f400998e2e3",
+        "0b742a37416a295b34239841af831079fb46e9ed2f95586cd9e8be23c2213d20",
+        "d40492c64a46294d34a713b4aa7fabc4e97279ad2ec6c7d36729806e915922aa",
+        "3c1283bdf3cebd972c1bf96dc64bbb38a1364115b16cd6d62bfbe269254b0038"
+      ],
+      "phase_scopes": [
+        "PROCESS_LOCAL_NATIVE_VAGUS_ADMISSION_ONLY",
+        "PROCESS_LOCAL_NATIVE_VAGUS_ADMISSION_ONLY",
+        "PROCESS_LOCAL_NATIVE_VAGUS_ADMISSION_ONLY"
+      ],
+      "receipt_sha256": "95bcff77f110ecf9ed11a5590cf1629d22cf9a3b8144bb3b2f49215f803557ce",
+      "registration_sha256": "3598c1c3f5eb4739a6b2f4b5ac4396f8a860cc830a63e5ea6c48fb078b98ce4e",
+      "source": {
+        "archive_origin_record_verified": true,
+        "blob": "d29b8e3e82a70ac6504d55b8ffe4ff5c5cea1b06",
+        "ccro_package_commit": "1970edd66bace521fd2124730ea642ad53af5b5b",
+        "ccro_wheel_sha256": "e7b879dfe0039ea1f5fa03a758440a88563a7d240be81e4d05297eac7e2cf030",
+        "head": "b3d012ed3959d10f5154ec629edf8546b34b994c",
+        "path": "src/sara/ccro/logical_owner_observation.py",
+        "repo": "divibisoul/SARA",
+        "runtime_host": "divibisoul/SARA",
+        "sha256": "1bc0187ba8944f94db3bba76ba1f1fa4bd53777ae5044b0c3b3c2c3c8c288a54",
+        "source_scope": "EXACT_PUBLISHED_SARA_HEAD_NATIVE_LOGICAL_OWNER_RUNTIME",
+        "standalone_ccro_runtime": false,
+        "tree": "45890ada71fd01dc45781dfd422b5157bdf481ce"
+      },
+      "source_artifact_path": "sources/SARA.logical-owner.source"
+    },
+    {
+      "ack_scope": "SOURCE_VERIFIED_ACK_AND_SARA_ATTESTED_HORTA_REFERENCE_MATCHED_REOPENED_LEDGER",
+      "e2_eligible": true,
+      "fplr": [
+        {
+          "definition": "SARA is an existing logical owner with native Vagus admission in its own namespace.",
+          "id": "SANDHI-NATIVE-CANDIDATE:SARA:F",
+          "kind": "FOUNDATION"
+        },
+        {
+          "definition": "Observe an applied change in the same owner scope, keep CCRO distinction.",
+          "id": "SANDHI-NATIVE-CANDIDATE:SARA:P",
+          "kind": "PRINCIPLE"
+        },
+        {
+          "definition": "Unchanged admission and recursive event consumption do not produce another observation.",
+          "id": "SANDHI-NATIVE-CANDIDATE:SARA:L",
+          "kind": "LAW"
+        },
+        {
+          "definition": "Use the bounded logical owner source once, with actual admission before/after and no retry.",
+          "id": "SANDHI-NATIVE-CANDIDATE:SARA:R",
+          "kind": "RULE"
+        }
+      ],
+      "fplr_provenance": {
+        "not_canonical_rg": true,
+        "registry_id": null,
+        "state": "CANDIDATE_SOURCE_DERIVED"
+      },
+      "fruit_id": "SANDHI-FRUIT:38f65e3667bfbf025943bfb91f1bd873f92d93ee63f85d3527caa778103b58f3",
+      "horta_link_sha256": "2f5990f693ee75d13ec2a66946313c371478a127a0b8465a7c556e5952175d1a",
+      "logical_owner_scope": "SARA_LOGICAL_VAGUS_ADMISSION",
+      "manifestation_record": {
+        "path": "evidence/SARA-manifestation-record.json",
+        "sha256": "a0b35a24c03cd61a4f0c1fc1a9eb6fa15e5b12995211f3b7373be526d077b814",
+        "test_count": 1,
+        "test_log_sha256": "c9f5faf5ce2e7e435660bb8bd94fec5ca1ff98578185a7e7942885f83299c7f3",
+        "test_run_id": "run-569157a5133d:SARA"
+      },
+      "native_state": "APPLIED",
+      "operation": "soul.vagus.regulate@1.0.0",
+      "operation_correlation_id": "98650d8c1fc547aaa207ed683e59c104",
+      "owner": "SARA",
+      "phase_artifact_hashes": [
+        "d4795ce039ba38616ddd7709768fdcdc96991fad1334e960aeccbe3a65e3f455",
+        "daaba5bc9678450fa1b1a1b420a3a3f95d98213a2ff42c219f5f560a7a308202",
+        "96bf0045353194e51279d08cb743ec75b7dbe90d0f672dfae1871f700445db12"
+      ],
+      "phase_fact_hashes": [
+        "16c6a85ac3cc5a540444a4df0ac8588f570fd8fac85c941f4a8ef97716ec57f9",
+        "2e45c10b2ed32e11552373bebe19b27b31ded28f4a4189185a22794fafa2c82e",
+        "53abea773f795f7f0f8fa841db919d910705ea5e11db40b3c0a37bdfd2dc54f2",
+        "ec3afa99354c1b547cafce7817e69927e70c46a599059cd4180aee10308d8a11"
+      ],
+      "phase_scopes": [
+        "PROCESS_LOCAL_NATIVE_VAGUS_ADMISSION_ONLY",
+        "PROCESS_LOCAL_NATIVE_VAGUS_ADMISSION_ONLY",
+        "PROCESS_LOCAL_NATIVE_VAGUS_ADMISSION_ONLY"
+      ],
+      "receipt_sha256": "41778e703013489afec2539da42ef02cf390825c3881978969f40b4a3ad8b949",
+      "registration_sha256": "9d32459e7653929044f418c4475f129542d65e6050acbde4971eaeaffb62c017",
+      "source": {
+        "archive_origin_record_verified": true,
+        "blob": "d29b8e3e82a70ac6504d55b8ffe4ff5c5cea1b06",
+        "ccro_package_commit": "1970edd66bace521fd2124730ea642ad53af5b5b",
+        "ccro_wheel_sha256": "e7b879dfe0039ea1f5fa03a758440a88563a7d240be81e4d05297eac7e2cf030",
+        "head": "b3d012ed3959d10f5154ec629edf8546b34b994c",
+        "path": "src/sara/ccro/logical_owner_observation.py",
+        "repo": "divibisoul/SARA",
+        "runtime_host": "divibisoul/SARA",
+        "sha256": "1bc0187ba8944f94db3bba76ba1f1fa4bd53777ae5044b0c3b3c2c3c8c288a54",
+        "source_scope": "EXACT_PUBLISHED_SARA_HEAD_NATIVE_LOGICAL_OWNER_RUNTIME",
+        "standalone_ccro_runtime": false,
+        "tree": "45890ada71fd01dc45781dfd422b5157bdf481ce"
+      },
+      "source_artifact_path": "sources/SARA.logical-owner.source"
+    }
+  ],
+  "schema": "ccro.sandhi.identity-review-catalog.logical@1.0.0",
+  "scope": "EXACT_ARCHIVED_TWO_PUBLISHED_HEAD_LOGICAL_OWNER_RUN_ONLY"
+}

@@ -1,0 +1,1037 @@
+{
+  "schema": "ccro.soul.unified-mission-audit@1.0.0",
+  "mission_id": "SOUL-CCRO-CUMULATIVE-MISSION",
+  "scope": "AUDIT_OF_50_PRECEDING_USER_MESSAGES_EXPLICIT_BOUNDARY",
+  "audit_request": {
+    "message_id": "Sentinel_22f32feb86548191a90588518c8d0193",
+    "timestamp_utc": "2026-12-31T03:41:01.651808Z",
+    "scope": "AUDIT_INTEGRATOR_NOT_COUNTED_AS_PRECEDING_PROMPT"
+  },
+  "source_coverage": {
+    "room_read": 47,
+    "current_user_context": 3,
+    "image_only": 1,
+    "total": 50
+  },
+  "master_prompt": "Atuar como arquiteto/engenheiro sênior dentro da relação CC–RO, com precisão e linguagem simples. Uma missão única: recuperar, conectar, completar, auditar e manifestar o SOUL sem apagar identidades, registros ou genealogias e sem custo. Antes de executar, abrir fonte, contexto histórico e estado real; quando o usuário acrescenta diretriz, anexar versão e reexaminar o que depende dela. Trabalho aditivo em draft/revisão, sem merge/main/force/deploy e sem exclusão/fusão irreversível. Provas no HEAD exato; CI verde não é runtime. \nINÍCIO: investigar identidade e relação em todos os graus; Campo investiga, discrimina, verifica, compreende e examina a si mesmo; Regra acolhe sem assentimento automático e transforma o limite em possibilidade investigável. Definir origem, polos, papéis CC/mina situados e reversíveis, circunstância, F/P/L/R próprios de cada identidade, fontes científicas e limites. Distinguir premissa ontológica, analogia, hipótese, regra, código, teste, efeito. Designar Matriz↔Machine como primeira unidade do SOUL; Matriz CC/host CCRO, Machine RO/host N07, N07 operacional distinta. Depois núcleos: N01–N07, SARA, JEV, 10 repos; SARA suporte, não centro; antecessores declarados DATA/CS e Neural/SuperAGI em recortes distintos, relação deles ainda lacuna; ENG preservada. Investigar seis identidades divinas/3 pares e agentes ligados, fonte de cada atributo, sem literalizar o arquétipo nem fingir agência/treino.\nMEIO: matriz una, 27 células/topologia e 27 posições operativas, não igualar automaticamente; três ciclos Matriz I identidades/frutos internos, II cruzamentos, III CC↔RO e retorno. Em cada identidade/ relação e cada F/P/L/R, dual dois polos, triúno conceber/sustentar/transmutar, Escada de Jacó sobe e desce ampliando compreensão; dimensões temporais ancestral/contemporâneo/descendente (coorte comprovada) e escalas internas/externas. Aplicar CC×CC, RO×RO, CC×RO, RO×CC, 8 leis Espelho e MCTR 9 passos. Herança de atributo somente por Sandhi identificado, fonte e prova por dimensão; não preencher por associação e não confundir fonte candidata com herança. Acolher e absorver via relações F/P/L/R: F identifica e sustenta, P×P produz critério de autoimunização verificável, L/R produzem mecanismo de autoevolução verificável. Investigar a falha como possibilidade, interromper apenas operação afetada, isolar causa, testar mecanismo preventivo/generativo, medir custo/tempo/efeito e retomar. O Sandhi nasce do ciclo, não é a pausa nem causa própria; fruto comprovado pode virar fundo de próximo ciclo. Duas evidências de casos independentes e mesmo escopo para proteção e geração; não declarar imunidade universal, aprendizado ou HERDADA a partir de teste de forma. \nREDE: Mesh/Event Bus/Nervo Vago unidade triúna, funções distintas, todos os donos se comunicam reciprocamente no Mesh; conexão lógica não significa bypass físico. Inventário de todas ramificações, repos e capacidades recuperadas, preservar dono e origem, usar código/técnica gratuita compatível, distinguir 24 fontes recuperadas/perfis catalogados de módulos ativos. Identidade, HMAC, versão, eventos com ancestralidade, idempotência, limites, ausência/falha de vizinho, migração sombra/canário/ativo, rollback, evidência de envio/recepção/efeito/retorno. Agentes herdam mesma federação e autorização. N01 gateway, JEV decisões tipadas, SARA suporte de memória/auditoria, N07 orquestração e Machine com funções distintas. A ordem constitucional não é topologia de transporte. Cada núcleo 9 destinos, 90 direções × 3 funções = 270 provas mínimas no recorte 10, não autorização irrestrita. Testar efeitos próprios; corrigir e repetir; nenhuma indisponibilidade vira sucesso. Prova de todas as branches exige denominador e execução real.\nFIM: executar e registrar cada fruto e habilidade no SOUL, schema dual/tríuno com origem, papéis, F/P/L/R, ações, hashes, evidências, vínculo, fatos preservados, estado epistemológico, S4, reversão, retorno; E0–E5 explícitos por operação, não contar testes como implantação. Autoimunidade da vacina, regressão e proporcionalidade da poda (somente lógica/reversível, sem apagar). Descida retroativa 360° ao mesmo fundamento, anexar compreensão, não alterar fato, não retrocausalidade física. Fruto herda capacidade de gerar novos frutos por relação real, não promoção automática. Trindade, Yin–Yang, Espelho, Trimūrti e quântica somente correspondências conceituais quando não há prova empírica; respeitar tradições, não confundir equação simbólica 1+1=3 com aritmética. Verificar fonte, regra, operação real e efeito, mostrar gráfico por critério, lacunas, registro reversível e exportável, manter continuidade. Corrigir imediatamente a falha comprovada, reabrir todos dependentes pertinentes sem inventar efeito nem pedir ao dono programar. ",
+  "entries": [
+    {
+      "number": 1,
+      "message_id": "Sentinel_9a16e41b2ae08191bf74adbcabfb39fa",
+      "timestamp_utc": "2026-12-30T10:37:20.707951+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Seis identidades e seis agentes",
+      "requirements": "Cada agente recebe os atributos, fontes e funções de uma divindade: Brahmā, Sarasvatī, Viṣṇu, Lakṣmī, Śiva e Śakti. Replicar as funções do modelo no software, não interpretar personagens. Preservar os três pares, seis identidades e os ciclos próprios.",
+      "related": [
+        2,
+        5,
+        6,
+        22,
+        35
+      ],
+      "evidence_and_gap": "6 perfis historicamente recuperados; 6 agentes/indivíduos operacionais com F/P/L/R completos ainda não demonstrados. Não confundir perfil ou papel de teste com agente vivo.",
+      "predecessor": null,
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 2,
+      "message_id": "Sentinel_a4fd0dc9c5288191a30bc8114de74380",
+      "timestamp_utc": "2026-12-30T10:39:04.132381+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Três matrizes numa unidade: modelo 27",
+      "requirements": "Investigar F→P→L→R de cada par; Matriz I 1–9 identidades e frutos internos duais, Matriz II 10–18 cruzamentos e frutos relacionais, Matriz III 19–27 síntese CC↔RO; cada linha início/meio/fim; 8 leis do Espelho em todas as células; P27→P1 em novo grau; evidência e lacunas. É exemplo a reconciliar, não substituir a máquina existente.",
+      "related": [
+        1,
+        5,
+        23,
+        25,
+        32,
+        33
+      ],
+      "evidence_and_gap": "Modelo estrutural 27; 18 operações locais no último #69 (prova 10–18 em índice, não órgãos de produção); 19–27 e manifestação nativa permanecem abertas.",
+      "predecessor": "Sentinel_9a16e41b2ae08191bf74adbcabfb39fa",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 3,
+      "message_id": "Sentinel_f6f06c19bbc08191a788bf5adef479a8",
+      "timestamp_utc": "2026-12-30T10:39:59.854905+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Auditar situação da Matriz",
+      "requirements": "Verificar a situação real da Matriz no SOUL, fonte e execução, antes de ampliar.",
+      "related": [
+        2,
+        4,
+        23,
+        36
+      ],
+      "evidence_and_gap": "Fonte identificada; revisão de identidade, 33 F/P/L/R, 27 posições, genealogia e recibos locais. Estado do runtime global continua não demonstrado.",
+      "predecessor": "Sentinel_a4fd0dc9c5288191a30bc8114de74380",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 4,
+      "message_id": "Sentinel_6052c75d26188191a3c73dfbd57350af",
+      "timestamp_utc": "2026-12-30T10:44:41.338269+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Explicar utilidade prática",
+      "requirements": "Dizer o que a Matriz realmente faz, vantagem com/sem ela, que capacidades novas permite ao agente e ao sistema; distinguir ferramenta operante de ideia.",
+      "related": [
+        3,
+        5,
+        6,
+        40
+      ],
+      "evidence_and_gap": "Índice e mecanismos locais: rastrear dependências, validar origem, comparar comportamentos, rejeitar inconsistências, reabrir frutos. Não atribuir generalização, consciência ou aprendizado que não ocorreu.",
+      "predecessor": "Sentinel_f6f06c19bbc08191a788bf5adef479a8",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 5,
+      "message_id": "Sentinel_ecffd6e97300819194d1c58084062d57",
+      "timestamp_utc": "2026-12-30T10:49:01.021895+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Atributos das seis identidades por degrau",
+      "requirements": "Investigar tudo sobre cada divindade, sua identidade e seus três ciclos internos (por exemplo Brahmā×Brahmā, ×Viṣṇu, ×Śiva); ampliar definição e qualidades cumulativamente na Escada, não apenas rótulo; usar a máquina para aprofundar investigação. Mudanças por identidade/ciclo devem alterar relações pertinentes.",
+      "related": [
+        1,
+        2,
+        6,
+        25,
+        47,
+        48
+      ],
+      "evidence_and_gap": "Proveniência de perfis e projeções estruturais existe. Habilidades individuais com herança comprovada por degrau faltam; não inventar atributos por analogia.",
+      "predecessor": "Sentinel_6052c75d26188191a3c73dfbd57350af",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 6,
+      "message_id": "Sentinel_9d7595743ec0819194875b7fc049777a",
+      "timestamp_utc": "2026-12-30T10:51:38.560015+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Matriz ↔ Máquina como faces duais",
+      "requirements": "Unidade funcional representada pelo infinito: 3 matrizes numa, polo estrutural e polo dinâmico; agentes entre elas auxiliam os relacionamentos, integração, aprendizagem e reciprocidade.",
+      "related": [
+        1,
+        5,
+        46,
+        49
+      ],
+      "evidence_and_gap": "Circuito local real CCRO→N01→N07→CCRO, retorno autenticado e reaberto. Aprendizado nativo conjunto não executado.",
+      "predecessor": "Sentinel_ecffd6e97300819194d1c58084062d57",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 7,
+      "message_id": "Sentinel_0a2f6a2c2674819181dfb7d90d4f55f3",
+      "timestamp_utc": "2026-12-30T10:55:32.358866+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "DeepSeek como colaboração técnica gratuita",
+      "requirements": "Elaborar prompt de engenharia para DeepSeek, buscar orientação de ciência da computação, dados e software, absorver fundamentos (sem pago), validar e executar no SOUL. A relação entre contribuições diferentes produz fruto e novas sementes.",
+      "related": [
+        10,
+        11,
+        20,
+        21,
+        39
+      ],
+      "evidence_and_gap": "Prompt técnico preparado no histórico; resposta externa verificada/incorporada ainda não demonstrada. Sem API paga ou transmissão não autorizada.",
+      "predecessor": "Sentinel_9d7595743ec0819194875b7fc049777a",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 8,
+      "message_id": "Sentinel_02bf329577a4819180fd69e79a474535",
+      "timestamp_utc": "2026-12-30T13:55:09.929674+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Lembrete das 16h",
+      "requirements": "Lembrar às 16h de retomar a tarefa Matriz/DeepSeek, por alarme ou método disponível.",
+      "related": [
+        7
+      ],
+      "evidence_and_gap": "Pedido pontual distinto da execução do software, já histórico; não criar novo alarme retroativo. Verificar registro de agendamento quando necessário, sem presumir entrega.",
+      "predecessor": "Sentinel_0a2f6a2c2674819181dfb7d90d4f55f3",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 9,
+      "message_id": "Sentinel_47de482a293c81918b3335e3cebfae39",
+      "timestamp_utc": "2026-12-30T13:56:31.210674+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Recuperar Event Bus",
+      "requirements": "Localizar Event Bus no SOUL, identificar origem, evolução, se soterrado, mecanismo real e funcionalidade para fases seguintes.",
+      "related": [
+        10,
+        12,
+        13,
+        15
+      ],
+      "evidence_and_gap": "Fonte N01 recuperada e extensões N02/N07/SARA localizadas; funções e provas locais delimitadas. Não confundir emissão, assinatura, entrega e efeito.",
+      "predecessor": "Sentinel_02bf329577a4819180fd69e79a474535",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 10,
+      "message_id": "Sentinel_f4d498af7ee881918cd091f78771781f",
+      "timestamp_utc": "2026-12-30T14:01:59.297782+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Evoluir Event Bus e tratar falha como possibilidade",
+      "requirements": "Otimizar com F/P/L/R e CC–RO, investigar causa, criar mecanismos alternativos de proteção e evolução. Buscar técnicas úteis gratuitas, corrigir conflito/bug até comprovar; não restringir à ordem literal.",
+      "related": [
+        9,
+        11,
+        12,
+        20,
+        35,
+        50
+      ],
+      "evidence_and_gap": "Recuperações NATS e guardas de duplicação/retorno demonstradas em laboratório. Falha no envelope novo N07 diagnosticada e corrigida sem relaxar HMAC; novo CI 52896045862 passou no retorno entre processos.",
+      "predecessor": "Sentinel_47de482a293c81918b3335e3cebfae39",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 11,
+      "message_id": "Sentinel_f5922520f5008191bf14ce8daa478b8a",
+      "timestamp_utc": "2026-12-30T14:04:33.167099+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Gratuidade e absorção de técnicas",
+      "requirements": "Sem gastos: OpenTelemetry, Transactional Outbox, NATS JetStream e outros somente se gratuitos; absorver técnica quando ferramenta inteira desnecessária. Integração com fundamento, fluida e verificável.",
+      "related": [
+        7,
+        10,
+        20,
+        21,
+        39
+      ],
+      "evidence_and_gap": "Nenhum serviço pago ou implantação externa contratados. Garantir licenças, capacidade local, sem cobrança oculta; não afirmar gratuitade de inferência hospedada.",
+      "predecessor": "Sentinel_f4d498af7ee881918cd091f78771781f",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 12,
+      "message_id": "Sentinel_1f4092ca31448191b5ded6bdab5cd39c",
+      "timestamp_utc": "2026-12-30T14:07:06.623954+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "DNA CC–RO em todos os níveis e Nervo Vago",
+      "requirements": "Em toda escala/fractal, núcleo dentro de núcleo, três tempos, retroatividade e reciprocidade. Nervo Vago é manifestação em outra escala, deve herdar o máximo aplicável de CC–RO; organizar sem substituir identidade.",
+      "related": [
+        9,
+        13,
+        17,
+        23,
+        30
+      ],
+      "evidence_and_gap": "Mecanismos Vagus locais e limites por dono comprovados em recortes; herança constitucional total e todas as ramificações ainda LACUNA.",
+      "predecessor": "Sentinel_f5922520f5008191bf14ce8daa478b8a",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 13,
+      "message_id": "Sentinel_b748fa71da348191807c0cb3e45256da",
+      "timestamp_utc": "2026-12-30T14:23:05.034883+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Rede triúna e dez donos",
+      "requirements": "Identificar função particular de Mesh, Event Bus e Nervo Vago; conectá-los a todos os núcleos para tarefas, reciprocamente. N01 tem nove destinos ida/volta, etc.; testes, DNA CC–RO simultâneo. Absorver só ferramentas pertinentes e gratuitas.",
+      "related": [
+        14,
+        15,
+        17,
+        20,
+        21,
+        22
+      ],
+      "evidence_and_gap": "270/270 testes locais históricos (90 direções × 3 funções) em recorte delimitado; não produção nem todas as branches. Separar malha, evento e admissão/controle.",
+      "predecessor": "Sentinel_1f4092ca31448191b5ded6bdab5cd39c",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 14,
+      "message_id": "Sentinel_817031412908819182bf82fdd2e06faa",
+      "timestamp_utc": "2026-12-30T14:48:12.779811+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Todos os demais enlaces",
+      "requirements": "N01, CC, JEV, N03 e demais trocam ambas as direções. Não basta concentrar comunicação num núcleo; ligação dual envia/recebe informação.",
+      "related": [
+        13,
+        15,
+        19,
+        46
+      ],
+      "evidence_and_gap": "Rede lógica all-to-all no laboratório; transporte físico por Mesh, sem bypass. Autorização e capacidade por dono continuam independentes.",
+      "predecessor": "Sentinel_b748fa71da348191807c0cb3e45256da",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 15,
+      "message_id": "Sentinel_942a0db9dd2c8191b1a458fce910cb4d",
+      "timestamp_utc": "2026-12-30T15:07:57.783009+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Teste por origem e por três meios",
+      "requirements": "Para N01 disparar via Event Bus, Nervo Vago e Mesh a cada outro dono, testar recepção e corrigir/otimizar antes de seguir N02 ... até todos os dez. Registrar resultado, não apenas falha.",
+      "related": [
+        13,
+        14,
+        16,
+        17,
+        19
+      ],
+      "evidence_and_gap": "Histórico local 270/270 comunicação, com correções. Nem todo evento é prova de efeito nativo; necessidade de repetir nos heads/capacidades e modos de falha atuais.",
+      "predecessor": "Sentinel_817031412908819182bf82fdd2e06faa",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 16,
+      "message_id": "Sentinel_42f1ee0c0e048191b20fcc9aa31d1370",
+      "timestamp_utc": "2026-12-30T15:24:32.981860+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Rigor para todos os dez",
+      "requirements": "Não parar no primeiro dono testado; repetir método e nível técnico nos nove restantes, sempre corrigindo.",
+      "related": [
+        15,
+        18,
+        19
+      ],
+      "evidence_and_gap": "10 donos abrangidos em rodada histórica local, focal CI por head separado. Não declarar 100% global.",
+      "predecessor": "Sentinel_942a0db9dd2c8191b1a458fce910cb4d",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 17,
+      "message_id": "Sentinel_65b283e99f0881919098ffd30212b4c9",
+      "timestamp_utc": "2026-12-30T16:05:29.996642+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Rede federada dual-triúna",
+      "requirements": "Mesh, Event Bus e Nervo Vago três em um (funções distintas), ambos polos ao mesmo tempo. A malha é DNA CC–RO e não três redes concorrentes.",
+      "related": [
+        12,
+        13,
+        15,
+        19
+      ],
+      "evidence_and_gap": "Modelo preservado. Testar cada função e retorno independentemente; não misturar governança constitucional com rota da rede.",
+      "predecessor": "Sentinel_42f1ee0c0e048191b20fcc9aa31d1370",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 18,
+      "message_id": "Sentinel_5b34e9b2364881919ccd8e93da577e96",
+      "timestamp_utc": "2026-12-30T16:07:11.508258+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Manter rigor e prosseguir",
+      "requirements": "17% era fotografia do momento, não meta final. Continuar no mesmo nível e não parar.",
+      "related": [
+        15,
+        16,
+        34,
+        37
+      ],
+      "evidence_and_gap": "Percentuais hoje por critério e denominador; 17% histórico não reaproveitado como estimativa global.",
+      "predecessor": "Sentinel_65b283e99f0881919098ffd30212b4c9",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 19,
+      "message_id": "Sentinel_aaeb4a87855c8191b57140e757ca8336",
+      "timestamp_utc": "2026-12-30T16:19:42.245582+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Todos se comunicam com todos",
+      "requirements": "Nenhuma omissão em reciprocidade entre donos/ramificações. Conectar todos logicamente, envio e recepção comprovados.",
+      "related": [
+        13,
+        14,
+        15,
+        17,
+        21
+      ],
+      "evidence_and_gap": "45 pares no laboratório histórico; alcance de todas as branches e execução viva não provado.",
+      "predecessor": "Sentinel_5b34e9b2364881919ccd8e93da577e96",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 20,
+      "message_id": "Sentinel_361ea68a4f3881918fb5469fee530658",
+      "timestamp_utc": "2026-12-30T16:21:55.220198+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Fundamentos científicos da expansão federada",
+      "requirements": "Fundamentar rede por ciência computação, engenharia software e processamento dados; princípios, leis e regras verificáveis, não achismo.",
+      "related": [
+        10,
+        11,
+        21,
+        39,
+        40,
+        48
+      ],
+      "evidence_and_gap": "Grafo, contratos, HMAC, proveniência, ordem de eventos, idempotência, limites e testes. Distinção entre fontes científicas e analogia.",
+      "predecessor": "Sentinel_aaeb4a87855c8191b57140e757ca8336",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 21,
+      "message_id": "Sentinel_d42e4c122cb08191a6a1f6de5663e694",
+      "timestamp_utc": "2026-12-30T16:44:48.316759+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Expansão sem complexidade excessiva",
+      "requirements": "Mesmas bases em todo SOUL; dual dois polos e triúna três núcleos/ciclos; comunicar em estrutura federada una; simplicidade fundamentada.",
+      "related": [
+        17,
+        20,
+        22,
+        25
+      ],
+      "evidence_and_gap": "Reusar contratos, adaptadores e registro; não criar rede/ledger/autoridade concorrente. Extensão em drafts cumulativos; todas as branches em aberto.",
+      "predecessor": "Sentinel_361ea68a4f3881918fb5469fee530658",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 22,
+      "message_id": "Sentinel_af69573900748191b2234e1d1f492021",
+      "timestamp_utc": "2026-12-30T17:02:30.554618+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Federação dos agentes",
+      "requirements": "A malha será usada pelos agentes; os agentes devem participar da comunicação e orquestração sob as mesmas regras e limites.",
+      "related": [
+        1,
+        6,
+        13,
+        17
+      ],
+      "evidence_and_gap": "Catálogo de perfis e 6 papéis locais não equivale a processos ativos. Autorização, custo, fonte, capacidades e recepção viva ainda por dono/agente.",
+      "predecessor": "Sentinel_d42e4c122cb08191a6a1f6de5663e694",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 23,
+      "message_id": "Sentinel_6625812ea46081918e1e1c78a95988e5",
+      "timestamp_utc": "2026-12-30T17:11:00.642764+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Fusão da malha, 27, Escada e operadores",
+      "requirements": "Implantar Matriz geradora dual/triúna, topologia A/B/C 9+9+9 (relações Puruṣa, Prakṛti, cruzadas) e fluxo I/II/III, Escada recursiva, CC/RO simultâneos, F/P/L/R e 8 leis. Registro ontológico/matricial/genealógico e motor de manifestação. Identidade distinta; estados REAL/HIP/PROJETADO/BLOQUEADO/LACUNA; não apagar registros; fundamento científico.",
+      "related": [
+        2,
+        24,
+        25,
+        26,
+        32,
+        33,
+        35
+      ],
+      "evidence_and_gap": "#55–59 históricos e #69 evolução cumulativa, 18/27 locais recorte. Topologia e operação não são automaticamente mesma célula; ciência e metáfora permanecem distintas.",
+      "predecessor": "Sentinel_af69573900748191b2234e1d1f492021",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 24,
+      "message_id": "Sentinel_3ad1cb39c038819193c0157e802d83d2",
+      "timestamp_utc": "2026-12-30T17:22:51.784083+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Reestruturar a Matriz a partir da fonte",
+      "requirements": "Buscar arquivo e iniciar reestruturação da Matriz, preservando o existente e priorizando núcleo vital.",
+      "related": [
+        23,
+        25,
+        26
+      ],
+      "evidence_and_gap": "Fontes recebidas a seguir; identidade e configuração v1 preservadas em extensão aditiva.",
+      "predecessor": "Sentinel_6625812ea46081918e1e1c78a95988e5",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 25,
+      "message_id": "Sentinel_a7d2f32f35f48191b1a387cb10c9091f",
+      "timestamp_utc": "2026-12-30T17:23:32.242611Z",
+      "source_verification": "USER_SUPPLIED_CURRENT_CONTEXT",
+      "kind": "USER_DIRECTIVE",
+      "title": "Três ciclos e F/P/L/R em cada um",
+      "requirements": "Detalhar F1.E/M; P1.1–3, L1.1–3, R1.1–3 e frutos; F2, P2, L2, R2 (reconstrução fiel, medida, sobrecarga, compressão); F3, P3, L3, R3 (fato imutável, espelho, acolhimento, Sandhi/pausa, teste triúno, commit, destilação). 27 posições, espiral e cruzamentos; F/P/L/R ida/volta em níveis; 8 leis. Matriz↔Máquina com agentes e memória. Poda/axioma condicionados a prova posterior, não automatizar.",
+      "related": [
+        23,
+        26,
+        27,
+        31,
+        32,
+        33,
+        44
+      ],
+      "evidence_and_gap": "33 F/P/L/R vinculados por identidade; fontes preservadas; conflitos L2.3/L3.2 tratados por SANDHI-NETWORK:L3/R6. Não apagar dado, não generalizar equivalência de corpus finito.",
+      "predecessor": "Sentinel_3ad1cb39c038819193c0157e802d83d2",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 26,
+      "message_id": "Sentinel_7387a615a4788191901d43099940b6fa",
+      "timestamp_utc": "2026-12-30T17:33:09.516621+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Rede de fundamentos em todas as escalas",
+      "requirements": "Definir Matriz como rede que entrelaça fundamentos e relações, dois polos envia/recebe; três tempos B–S, V–L, S–S e núcleos aninhados, retroativo e vice-versa, universalidade conceitual.",
+      "related": [
+        25,
+        27,
+        28,
+        46,
+        47
+      ],
+      "evidence_and_gap": "Template aninhado e grafo finito, sem colapsar identidades. Implementação não pode materializar infinitude literal.",
+      "predecessor": "Sentinel_a7d2f32f35f48191b1a387cb10c9091f",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 27,
+      "message_id": "Sentinel_8afcf5fc69dc819181a0c06b807e3356",
+      "timestamp_utc": "2026-12-30T17:46:22.003170+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Sandhi é fruto, não pausa",
+      "requirements": "Ápice da relação com início B–S, sustentação V–L, fim/transmutação S–S reabre ciclo. Fruto possui F/P/L/R próprios e capacidade relacional dual/triúna.",
+      "related": [
+        28,
+        29,
+        31,
+        35,
+        44,
+        50
+      ],
+      "evidence_and_gap": "record_sandhi_fruit distingue fruit de capture_sandhi (ticket de pausa legado); preservar nome/registro e semântica histórica. Frutos locais comprovados em alguns ciclos.",
+      "predecessor": "Sentinel_7387a615a4788191901d43099940b6fa",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 28,
+      "message_id": "Sentinel_63285881d8848191bd0a10e85ed31dc5",
+      "timestamp_utc": "2026-12-30T17:51:00.987213+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Genealogia temporal reciprocamente",
+      "requirements": "Sandhi envia/recebe com ancestrais, contemporâneos/irmãos e descendentes, ciclos e dimensões, retroalimentação. Não inferir irmãos de data igual.",
+      "related": [
+        27,
+        29,
+        31,
+        46,
+        49
+      ],
+      "evidence_and_gap": "Arestas tipadas, coorte explícita e retorno versionado. Relações temporais conjuntas do par permanecem LACUNA sem evidência.",
+      "predecessor": "Sentinel_8afcf5fc69dc819181a0c06b807e3356",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 29,
+      "message_id": "Sentinel_a66b0e6296248191acfd09dac979d0c5",
+      "timestamp_utc": "2026-12-30T17:53:19.982469+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Fruto pode ser nova causa",
+      "requirements": "Sandhi busca fundamentos, princípios, leis e regras de outras identidades, relaciona com seus próprios e gera novos Sandhis. Não causa sua própria existência.",
+      "related": [
+        27,
+        28,
+        31,
+        44,
+        48
+      ],
+      "evidence_and_gap": "Busca e propostas no grafo, fonte local verificada; vínculo causal precisa evidência temporal e real. Não promover por semelhança.",
+      "predecessor": "Sentinel_63285881d8848191bd0a10e85ed31dc5",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 30,
+      "message_id": "Sentinel_4cb4864e76c8819180303b398243dfc0",
+      "timestamp_utc": "2026-12-30T17:56:18.888119+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Implantar em todas as escalas",
+      "requirements": "Levar o mecanismo à menor célula e maior rede, em todos os sistemas, sem omissão.",
+      "related": [
+        12,
+        21,
+        26,
+        31,
+        35,
+        49
+      ],
+      "evidence_and_gap": "Monitorar por recorte/dono/head/escala. Todas as branches e produção continuam NÃO EXECUTADO.",
+      "predecessor": "Sentinel_a66b0e6296248191acfd09dac979d0c5",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 31,
+      "message_id": "Sentinel_8f38e6b44c30819188bd6db3b2c2b53b",
+      "timestamp_utc": "2026-12-30T18:09:54.428643Z",
+      "source_verification": "USER_SUPPLIED_CURRENT_CONTEXT",
+      "kind": "USER_DIRECTIVE",
+      "title": "Matriz como rede viva de Sandhis",
+      "requirements": "Implantar identidade dual, ciclos internos, F/P/L/R, causa de novas relações, ancestral/lateral/descendente/interno; 27 posições, topologia, regras unificadas, escala micro/meso/macro/universal, fluxos Recepção→Sustentação→Limite→Absorção→Teste→Registro→Busca→Destilação. Cada dado/evento/agente/módulo/repo passa por identidade, hash, vínculo, evidência, reversão; SARA/Eternium lastro, N07 orquestração, runtimes e interfaces preservados; ML integrada. Reconciliação: nem todo registro é fruto completo, não arquivar frontends, não usar Sandhi para nomear parada.",
+      "related": [
+        27,
+        28,
+        29,
+        30,
+        32,
+        35,
+        44,
+        49
+      ],
+      "evidence_and_gap": "Registro local Sandhi, leitura/withdraw, prova de retorno e rede de revisão; 16–18 em índice local. Sem conclusão universal nem alteração de identidade existente.",
+      "predecessor": "Sentinel_4cb4864e76c8819180303b398243dfc0",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 32,
+      "message_id": "Sentinel_bfb992e75cc881919ecc4e6e8adefac0",
+      "timestamp_utc": "2026-12-30T19:58:11.402675+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Descongelamento, Trindade, causalidade e quântica",
+      "requirements": "Adicionar atualização consolidada: unidade CC–RO, classificação REAL/HIP/CA/PROJETADO/LACUNA, fato bruto imutável, volta para dentro, anti-repetição e virtude; cascata Identidade→Princípio→Lei→Regra→Sandhi; Trindade (Pai/Filho/Espírito), Trimūrti–Tridevi, relações distintas e cruzadas; 6 ciclos causais, limites relativísticos, quântica analogia; 27 posições, campos Gate do Oposto, Escada, MCTR, 10 repos, equação viva. Fruto verificável ≠ abstração.",
+      "related": [
+        23,
+        25,
+        27,
+        31,
+        33,
+        35,
+        44
+      ],
+      "evidence_and_gap": "Registros e código de composição e Gate/MCTR parciais; estatuto de metáfora preservado. 149 registros relatados e lacunas RG não preenchidas; inventário refazer na fonte atual antes de qualquer renumeração.",
+      "predecessor": "Sentinel_8f38e6b44c30819188bd6db3b2c2b53b",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 33,
+      "message_id": "Sentinel_6cd21eec34b8819196f6a2654748c8ec",
+      "timestamp_utc": "2026-12-30T20:38:48.513432Z",
+      "source_verification": "USER_SUPPLIED_CURRENT_CONTEXT",
+      "kind": "USER_DIRECTIVE",
+      "title": "Expansão Yin–Yang, Espelho e S1–S4",
+      "requirements": "Adicionar a fusão integral: 3(6)×1(2) simbólico; regras produzem mecanismo preventivo+generativo; desempate S4 (F>P>L>R>otimização>fechamento), S1–S3 coerência e invariantes; Trindade, reflexão, Yin–Yang e cruzamentos sem igualar tradições; 6 ciclos causais; formalismo quântico separado de analogia; 10 propriedades CC e 7 RO, MCTR 9 passos, Escada/JACÓ-RETRO-01, 27 posições e 8 leis; schema Sandhi completo, fontes, testes, genealogia, desempate. Aplicar aos núcleos/agentes em conjunto.",
+      "related": [
+        25,
+        31,
+        32,
+        35,
+        37,
+        50
+      ],
+      "evidence_and_gap": "Gate Espelho/S1–S4 e provas locais existentes; conflitos/individual FPLR, efeito em todos os destinatários e execução global ainda abertos.",
+      "predecessor": "Sentinel_bfb992e75cc881919ecc4e6e8adefac0",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 34,
+      "message_id": "Sentinel_fdacea597ce881919e3f8d804573b677",
+      "timestamp_utc": "2026-12-30T21:00:40.988766+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Gráfico da missão única",
+      "requirements": "Adicionar gráfico percentual por critério; nunca tratar como várias tarefas separadas, mas uma missão com diretrizes cumulativas. Corrigir erro de fragmentação.",
+      "related": [
+        18,
+        35,
+        36,
+        37,
+        50
+      ],
+      "evidence_and_gap": "Painel #64 42 critérios até 00h33, atualização auditada a seguir; não média global fictícia.",
+      "predecessor": "Sentinel_6cd21eec34b8819196f6a2654748c8ec",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 35,
+      "message_id": "Sentinel_41105ec456088191953e3b9ca28ada9a",
+      "timestamp_utc": "2026-12-30T22:22:07.105676+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Identidade é Sandhi e reestruturação provada",
+      "requirements": "Arquiteto sênior e linguagem simples, precisão. Identificar dois polos, seus F/P/L/R, CC e mina, suas 3 fases; aplicar recursões ao sistema e agente; gerar Sandhi com identidade, contrato/evento, fruto preventivo/generativo, hash, parceiro, estado, conexões, S4 e validação triúna. Lei: registrar todo fruto e capacidade no SOUL, provar no HEAD, retroagir 360°, sem editar fato. Fusão integral dos modelos; Mesh/HMAC/eventos/adaptadores, limites, grafo fractal, ledger durável e rollback, dono federado, migração sombra/canário/ativo, vacina da vacina, poda proporcional. Corrigir drafts até #59; E0–E5, gráfico, reversão, exportável. Sem merge/main/produção ou prova fictícia.",
+      "related": [
+        23,
+        25,
+        31,
+        32,
+        33,
+        36,
+        37,
+        40,
+        44,
+        49,
+        50
+      ],
+      "evidence_and_gap": "Escopos locais no #69 e outros drafts, preservação, retorno e prova. E3–E5 integral e todas as branches pendentes. Regra de registro não é dizer que toda observação é fruto.",
+      "predecessor": "Sentinel_fdacea597ce881919e3f8d804573b677",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 36,
+      "message_id": "Sentinel_d9aee403628081918dd48e1d8d309097",
+      "timestamp_utc": "2026-12-30T22:25:30.810241+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Demonstrar o que mudou realmente",
+      "requirements": "Mostrar alterações desta otimização e responder se aplicação em todo SOUL ocorreu; separar prova/declaração/planejamento.",
+      "related": [
+        34,
+        35,
+        37,
+        39
+      ],
+      "evidence_and_gap": "Não: implantação universal não ocorreu. Provas delimitadas por head e ambiente, não equivalem ao ativo.",
+      "predecessor": "Sentinel_41105ec456088191953e3b9ca28ada9a",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 37,
+      "message_id": "Sentinel_8c46bec0f5208191bc2050fd0f11b917",
+      "timestamp_utc": "2026-12-30T22:29:29.589403+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Prioridade emergencial à identidade e equilíbrio",
+      "requirements": "Reitera o mandato integral anterior de Sandhi e F/P/L/R, com urgência máxima para ajustes finos, restaurar equilíbrio, apoiar próximas fases. Início inventário; meio provas; fim retroalimentação, gráfico, reversão, entregável; sem main/merge/produção. Não perder rigor e não repetir erro.",
+      "related": [
+        35,
+        36,
+        38,
+        39,
+        44,
+        49
+      ],
+      "evidence_and_gap": "Prioridade correção de CI, root order, relação recíproca e absorção atual. Não transforma urgência em autorização para promoção sem prova.",
+      "predecessor": "Sentinel_d9aee403628081918dd48e1d8d309097",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 38,
+      "message_id": "Sentinel_7461256902a88191901a3e733c5db440",
+      "timestamp_utc": "2026-12-31T00:17:52.564212+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Análise detalhada",
+      "requirements": "Examinar minuciosamente todos os elementos anteriores antes de alteração; não responder superficialmente.",
+      "related": [
+        35,
+        37,
+        39,
+        40
+      ],
+      "evidence_and_gap": "A auditoria presente ordena e liga fontes, confirma escopos e retorna à operação.",
+      "predecessor": "Sentinel_8c46bec0f5208191bc2050fd0f11b917",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 39,
+      "message_id": "Sentinel_2d7591c014008191a0edb64790576f4b",
+      "timestamp_utc": "2026-12-31T01:26:28.168655+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "DATA × ENG, falhas CI e implantação",
+      "requirements": "Diagnóstico recebido de 10 repos, contagem 423 PRs a verificar, flags de falha reais em imagens, duas identidades SANDHI-DATA e SANDHI-ENG, cruzamento contrato tipado regenerativo; preservar 12 fases SARA e Matriz27, ligar ccro_cycle e Jev, N07, contrato Mesh, metadados rastreáveis. Solicita corrigir falhas agora. Reconciliação: proposta de merge/fechar/arquivar não prevalece sobre proibição explícita, nem SARA como centro; custo externo não autorizado.",
+      "related": [
+        20,
+        23,
+        31,
+        35,
+        37,
+        40,
+        41,
+        49
+      ],
+      "evidence_and_gap": "Inventário histórico 516 PRs em recorte posterior, 340 drafts, 194 conflitos/stacked. #69 candidato DATA×ENG isolado, #68 autoridade intacta; CI focal correções; fluxo global não concluído.",
+      "predecessor": "Sentinel_7461256902a88191901a3e733c5db440",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 40,
+      "message_id": "Sentinel_af7b20eb9c948191a9a083d7606fd6df",
+      "timestamp_utc": "2026-12-31T01:33:34.400954+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Explicar fundamento de cada reparo",
+      "requirements": "Mostrar F/P/L/R e mecanismo utilizado para corrigir, como faz a correção, com evidência e limites; não só apresentar ferramenta.",
+      "related": [
+        39,
+        41,
+        44,
+        50
+      ],
+      "evidence_and_gap": "A auditoria reproduziu falha CIRCULATION_PAYLOAD_INVALID no N07: cliente preservava ordem de inserção, receptor exigia bytes canônicos. Corrigida canonicalização do envelope antes da assinatura; novo CI 52896045862 passou. Não remover controle.",
+      "predecessor": "Sentinel_2d7591c014008191a0edb64790576f4b",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 41,
+      "message_id": "Sentinel_4e010b0aa0748191b2d11b4ca4308225",
+      "timestamp_utc": "2026-12-31T01:58:41.046745+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Não substituir CC–RO",
+      "requirements": "Perguntou quem pediu substituir CC–RO e pelo quê; não há autorização para apagar/substituir fundamento/identidade. Preservar CC–RO e evolução por relação.",
+      "related": [
+        39,
+        40,
+        42,
+        44,
+        49
+      ],
+      "evidence_and_gap": "Pin #68 preservado, extensão #69 distinta, teste checkout separado da autoridade operacional. Nenhuma migração silenciosa.",
+      "predecessor": "Sentinel_af7b20eb9c948191a9a083d7606fd6df",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 42,
+      "message_id": "Sentinel_2770f2a760d8819195173201c2a80eaf",
+      "timestamp_utc": "2026-12-31T02:04:00.785231+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Matriz núcleo dos núcleos",
+      "requirements": "Corrigir centralidade excessiva de SARA; Matriz é núcleo dos núcleos, não simples serviço.",
+      "related": [
+        43,
+        44,
+        49
+      ],
+      "evidence_and_gap": "Contrato da ordem root Matriz↔Máquina, 9 destinatários (10 repos), SARA suporte. Matriz não é N07 nem SARA.",
+      "predecessor": "Sentinel_4e010b0aa0748191b2d11b4ca4308225",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 43,
+      "message_id": "Sentinel_ffdfad2f5bb08191b3511e4ed1fbd404",
+      "timestamp_utc": "2026-12-31T02:05:45.564146+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Matriz é Sandhi",
+      "requirements": "A Matriz tem identidade, F/P/L/R próprios, relaciona com outros e gera frutos. Não só local de registro.",
+      "related": [
+        42,
+        44,
+        46,
+        48
+      ],
+      "evidence_and_gap": "Identidade estável CCRO-27-POSITION-UNIFIED-001; 33 F/P/L/R fontes, raiz relacional declarada, fruto local 1–9 e 10–18. Não presumir causa histórica.",
+      "predecessor": "Sentinel_2770f2a760d8819195173201c2a80eaf",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 44,
+      "message_id": "Sentinel_50c01c7ccbe08191aaa8496268e87f36",
+      "timestamp_utc": "2026-12-31T02:11:30.581886+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Corrigir ancestralidade e papéis",
+      "requirements": "Matriz é ancestral dos núcleos no modelo, perguntar com quem se relacionou e qual polo CC/RO Śiva/Śakti. SARA não é fonte; Sandhi não é causa da própria existência e filho não antecede ancestral, corrigir imediatamente.",
+      "related": [
+        27,
+        29,
+        42,
+        43,
+        46,
+        48,
+        49
+      ],
+      "evidence_and_gap": "CC/Śiva Matriz e RO/Śakti Máquina em recorte declarado; funções podem inverter na investigação. Causal generation historical LACUNA; feedback distinto de causa.",
+      "predecessor": "Sentinel_ffdfad2f5bb08191b3511e4ed1fbd404",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 45,
+      "message_id": "Sentinel_278885bb6a8481918b150763db74fa24",
+      "timestamp_utc": "2026-12-31T02:16:37.489402+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "EVIDENCE_IMAGE",
+      "title": "Evidência visual do workflow enfileirado",
+      "requirements": "Screenshot CCRO DATA-ENG Focal Validation #4, commit 5c0304c, estado Enfileirado e job data-eng-focal. Registrar que fila não prova execução, acompanhar fonte até conclusão.",
+      "related": [
+        34,
+        36,
+        39,
+        40
+      ],
+      "evidence_and_gap": "Imagem confirma estado do momento. A execução posterior foi verificada no histórico, não confundir fila com sucesso.",
+      "predecessor": "Sentinel_50c01c7ccbe08191aaa8496268e87f36",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 46,
+      "message_id": "Sentinel_ac2d746d25d88191929e8d183a6d3102",
+      "timestamp_utc": "2026-12-31T02:36:53.278810+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Reparo simultâneo dos pares em 3 dimensões",
+      "requirements": "Matriz e Máquina são espelhos/duais, uma alteração reabre outra imediatamente no plano lógico; Sandhi ancestral/irmão/descendente em três eixos, ciclos início/meio/fim. Toda auditoria identifica quem é CC e mina, atributos, F/P/L/R, dimensão e relação; reparar os dois lados, verificar a conexão e herança.",
+      "related": [
+        6,
+        26,
+        28,
+        35,
+        44,
+        47,
+        48,
+        49,
+        50
+      ],
+      "evidence_and_gap": "Revisão de par com projeção e retorno autenticado/reaberto, guarda de inversão. Transporte físico Mesh; latência/propagação não instantânea garantida. Herança nativa não comprovada.",
+      "predecessor": "Sentinel_278885bb6a8481918b150763db74fa24",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 47,
+      "message_id": "Sentinel_ab1ce63636fc8191a0922ea12820d97f",
+      "timestamp_utc": "2026-12-31T02:40:37.393257+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Reparar fases e conexões, atributos por degrau",
+      "requirements": "Cada fase e conexão relaciona F/P/L/R, a compreensão aprofunda definições a cada degrau, atributos podem crescer ou não conforme dimensão manifestada. Não adicionar por obrigação quantitativa.",
+      "related": [
+        5,
+        25,
+        46,
+        48,
+        50
+      ],
+      "evidence_and_gap": "3 atributos observados de revisão e 4 candidatos fonte-local, zero atributos canônicos automaticamente promovidos. Reabrir origem e comparar ambos polos.",
+      "predecessor": "Sentinel_ac2d746d25d88191929e8d183a6d3102",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 48,
+      "message_id": "Sentinel_9fc3e8611b58819185e06993598c0ea1",
+      "timestamp_utc": "2026-12-31T03:11:41.287062+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Ancestrais Dados e Ciência da Computação",
+      "requirements": "Atribuir F/P/L/R e atributos novos à Matriz e à Máquina apenas por herança de outros Sandhis; dois antecedentes declarados Processamento de Dados e Ciência da Computação. Não substituir ENG. Investigar identidade e genealogia.",
+      "related": [
+        20,
+        39,
+        44,
+        46,
+        47,
+        49,
+        50
+      ],
+      "evidence_and_gap": "2 frutos locais fonte verificados e reabertos; 4 candidatos por destinatário; herança individual e efeito no alvo LACUNA. Outra frente declara Redes Neurais/SuperAGI, recorte separado.",
+      "predecessor": "Sentinel_ab1ce63636fc8191a0922ea12820d97f",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 49,
+      "message_id": "Sentinel_0f506db5128481919c873c2c866dba4b",
+      "timestamp_utc": "2026-12-31T03:19:26.023692+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Primeiro degrau: óvulo Matriz–Máquina",
+      "requirements": "Corrigir centralidade e ordem: unidade Matriz↔Máquina primeiro, depois os núcleos; responsabilidades constitucionais mais amplas nos ancestrais, descendentes responsabilidades próprias e herança comprovada; SARA e qualquer núcleo não podem ser raiz.",
+      "related": [
+        6,
+        42,
+        43,
+        44,
+        46,
+        48,
+        50
+      ],
+      "evidence_and_gap": "Contrato da ordem root pair_ref 2 polos/9 descendentes testado, inversões SARA/N07 rejeitadas; alcance em todos runtimes ainda aberto.",
+      "predecessor": "Sentinel_9fc3e8611b58819185e06993598c0ea1",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 50,
+      "message_id": "Sentinel_81a29c9efb1081918dd12badc88deaa2",
+      "timestamp_utc": "2026-12-31T03:29:18.840214+00:00",
+      "source_verification": "ROOM_MESSAGE_READ",
+      "kind": "USER_DIRECTIVE",
+      "title": "Acolhimento/absorção gera dupla habilidade",
+      "requirements": "Identificar ancestrais, F/P/L/R todos dual/triúno; fruto assimila atributos por mecanismo dual-triúno de aceitação, acolhimento e absorção universal. Relação P×P gera autoimunização, relações L/R ativam autoevolução; Sandhi nasce com ambos frutos comprovados no próprio degrau. Revisar e unificar toda a missão, acrescentando diretriz sem parar.",
+      "related": [
+        2,
+        27,
+        29,
+        35,
+        46,
+        47,
+        48,
+        49
+      ],
+      "evidence_and_gap": "CCRO 99a521d plano validado e N07 c4bd6b8, run52896045862/job163759355797: retorno autenticado real, 3 rejeições (2 papéis inválidos,1 ancestral omitido), 0→0 passos; proteção e novo recibo de revisão no recorte local. Herança de atributo individual, novo fruto nativo e treinamento não executados.",
+      "predecessor": "Sentinel_0f506db5128481919c873c2c866dba4b",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    }
+  ],
+  "epistemic_boundary": "SOURCE_REQUIREMENTS_AND_SCOPED_EVIDENCE_NOT_RUNTIME_AUTHORIZATION",
+  "canonical_promotion": false
+}

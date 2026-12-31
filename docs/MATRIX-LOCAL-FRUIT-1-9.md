@@ -1,0 +1,7 @@
+# Sandhi local da Matriz · primeiro ciclo operacional 1–9
+
+O fruto não é um novo núcleo nem causa de sua própria existência. O mecanismo reutiliza a identidade original `CCRO-27-POSITION-UNIFIED-001`, a projeção de instância local do template existente e o registrador de Sandhi já existente. Executa operações reais 1–9 em contexto delimitado de fontes do projeto e usa três recibos de fase efetivamente produzidos como fatos de evidência. Em seguida registra um fruto local e reabre os bytes, preservando toda a sequência original de fatos. 
+
+Polos do fruto local: preservação e reconstrução dos FPLR/relação; exercício observado da guarda anti-repetição e interpretação em quarentena. São diferentes dos polos declarados Matriz/Máquina de Aprendizado; não se alega que a Máquina tenha realizado um efeito, nem que os dois registros F1.E/F1.M sejam pais factuais da Matriz. O produtor é a execução local do código nestas condições, não uma genealogia histórica ou nuclear inventada.
+
+O primeiro predecessor local não está demonstrado. A próxima identificação de ciclo é reservada; o gate existente exige o fruto anterior e retorna PARTIAL enquanto as novas fases não foram executadas. A outra operação de continuação deve efetivamente consumir o fruto registrado, sem usar um recibo solto nem reexecutar efeito histórico. Nenhuma persistência SARA, herança completa, causalidade empírica, treinamento ou produção. Antes de afirmar resultado, validar CI e registrar o exato recibo.

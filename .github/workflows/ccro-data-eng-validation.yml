@@ -79,3 +79,25 @@ jobs:
           PY
       - name: Emit exact reciprocal plan context from existing local Sandhi
         run: python -m pytest tests/test_matrix_learning_pair_review.py -k test_actual_both_side_read_only_plan_not_operational_approval -q -s
+
+  matrix-operational-ancestry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/checkout@v4
+        with:
+          repository: divibisoul/Orquestrador-
+          ref: 1cb0191d416b060494e9ffb17a807b53b2d8c88d
+          path: .donor-n07
+          sparse-checkout: |
+            neural
+            orchestrator
+          persist-credentials: false
+      - name: Verify both Sandhi source records and all four inherited bindings
+        run: PYTHONPATH=src:tests python scripts/verify_matrix_ancestry.py .donor-n07

@@ -1,0 +1,9 @@
+# Primeiro Sandhi local da Matriz · prova 23h32 BRT
+
+CCRO #69 head47c216eb9163a29a0f115fe3e6efbeff558f8f78 treeec71dbe1a6a7c94cb6132943014f57ee3c6b2811. Push [52886781349/job163728816018](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52886781349/job/163728816018) e PR [52886786238/job163728831294](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52886786238/job/163728831294): ambos 169 testes +40 subtestes, e mesma linha de summary, comparada byte a byte. JSON anexo neste diretório é a transcrição do resumo produzido pelos jobs, não um novo registro factual independente.
+
+Fruit ID SANDHI-FRUIT:e2a30b10c3a38e8fc44526a23f872fb5763bfbe83b9c9adc9137c6fccb315e07; record_sha256 5b896d48993cc035e7fa3b812ec9c306b10ad6c3a4b40e6700bc1f7292c34dd9; summary_sha256 e9bd9824466316fa396fa0ee7fe2efb8a10c5a37d0017977424f91f93628c77b; recorded snapshot a2667b894d88484f1efa4e4e47ea0259d8f8a02a3931ab9ae852e9e16eafc7ba. Três observações das posições 1–3, 4–6 e 7–9 e um fruto appended a uma cópia da sequência original; readback íntegro. A identidade da Matriz continua CCRO-27-POSITION-UNIFIED-001; fonte ancestral não alterada.
+
+Polos efetivamente circunscritos: preservação de FPLR e bytes reconstruídos; rejeição observada de duplicação, interpretação candidata em quarentena. A Máquina de Aprendizado não atuou nesse recorte. Os dois registros F1.E e F1.M são participantes de evidência e não se promovem a pais históricos. Nenhuma origem factual inventada.
+
+Próximo ciclo ec383a6ebff2317f3565f7bb40191eb25b4011372c122419820c270ecb75de1b: PARTIAL, faltam observações novas; omitir o predecessor verdadeiro é rejeitado. Este é um efeito local do registro copy-on-write, não commit durável em SARA. Herança, manifestação nativa, geração empírica e produção seguem LACUNA. A evidência de CI não substitui a leitura futura de um ledger durável.

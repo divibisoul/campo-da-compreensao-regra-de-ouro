@@ -1,0 +1,78 @@
+{
+  "schema": "ccro.matrix.local-structural-fruit@1.0.0",
+  "matrix_identity": "CCRO-27-POSITION-UNIFIED-001",
+  "identity_review_sha256": "de95778d470c049d3b92240ae7ec31b8793c9f132cfe2ef5925a7d62a8831dbf",
+  "matrix_declared_poles": [
+    "PURUSHA_CONSTITUTION",
+    "PRAKRITI_MANIFESTATION"
+  ],
+  "source_record_participants": [
+    {
+      "source_id": "F1.E",
+      "fact_id": "matrix-pilot:F1.E",
+      "fact_sha256": "318eff0f39d38a3ee1aa2e57eb044bf4e821b41b77423068fd4bf411ee9947ea",
+      "record_sha256": "318eff0f39d38a3ee1aa2e57eb044bf4e821b41b77423068fd4bf411ee9947ea"
+    },
+    {
+      "source_id": "F1.M",
+      "fact_id": "matrix-pilot:F1.M",
+      "fact_sha256": "0dbe1fa39c80ade09fa4c7307019154046efe0a5dc97b6e199b306a78ceff695",
+      "record_sha256": "0dbe1fa39c80ade09fa4c7307019154046efe0a5dc97b6e199b306a78ceff695"
+    }
+  ],
+  "participant_scope": "SOURCE_RECORDS_NOT_CAUSAL_PARENT_IDENTITIES",
+  "generation_parent_ids_verified": false,
+  "learning_machine_effect_verified": false,
+  "source_snapshot_sha256": "411e2ef735a07d3257726f717cc0a5a58b61733c1b49978b76654592513d1c49",
+  "recorded_snapshot_sha256": "a2667b894d88484f1efa4e4e47ea0259d8f8a02a3931ab9ae852e9e16eafc7ba",
+  "initial_pilot_sha256": "2ac1402acdfd7c6521eeddc502447073dd403b6d75f5d9012ccb49db3bb76386",
+  "continuation_pilot_sha256": "ae524dea429114542354fa846db1a2200f9136be2985d59039f33c76dbb36242",
+  "fruit_id": "SANDHI-FRUIT:e2a30b10c3a38e8fc44526a23f872fb5763bfbe83b9c9adc9137c6fccb315e07",
+  "fruit_record_sha256": "5b896d48993cc035e7fa3b812ec9c306b10ad6c3a4b40e6700bc1f7292c34dd9",
+  "cycle_id": "cdbb4184f9974127225f8ec12ff1d7b1891168a413425ed1dfbda46459ecea58",
+  "next_cycle_id": "ec383a6ebff2317f3565f7bb40191eb25b4011372c122419820c270ecb75de1b",
+  "phase_fact_refs": [
+    {
+      "phase": "BEGINNING",
+      "evidence_fact_id": "matrix-local-phase:dfeb3d8e928d0722cdce0d6806be11ef1f17a5cd7ce8d676a0871d88e2cfce31",
+      "evidence_sha256": "522629c3a9809ac427410027de089dc2038af4a179292788517657dfef962957",
+      "outcome": "OBSERVED",
+      "previous_evidence_fact_id": null
+    },
+    {
+      "phase": "MIDDLE",
+      "evidence_fact_id": "matrix-local-phase:144b71e9cbd1a22eb95b3e113a6fab7b749585ea1269cb9d4f196ebc25eda1d3",
+      "evidence_sha256": "a0dc80ab3db25d1e0af53f8428bb04621e6a963fa735cddbf8b8c6e263922021",
+      "outcome": "OBSERVED",
+      "previous_evidence_fact_id": "matrix-local-phase:dfeb3d8e928d0722cdce0d6806be11ef1f17a5cd7ce8d676a0871d88e2cfce31"
+    },
+    {
+      "phase": "END",
+      "evidence_fact_id": "matrix-local-phase:f1c06f8ff55b1fd67a40db355851b57aa590c4369e6484d9bc7ec394705f116c",
+      "evidence_sha256": "c9aee9c7499b03b953ec0dd0db3b98e1dad87d16555c21f19b714efb285276d3",
+      "outcome": "OBSERVED",
+      "previous_evidence_fact_id": "matrix-local-phase:144b71e9cbd1a22eb95b3e113a6fab7b749585ea1269cb9d4f196ebc25eda1d3"
+    }
+  ],
+  "appended_fact_count": 4,
+  "state": "COMPLETE_LOCAL_RECORD",
+  "local_readback_verified": true,
+  "prior_local_cycle_state": "LACUNA_NO_PREDECESSOR_DEMONSTRATED",
+  "matrix_origin_state": "LACUNA",
+  "next_cycle_gate": {
+    "state": "PARTIAL",
+    "prior_fruit_id": "SANDHI-FRUIT:e2a30b10c3a38e8fc44526a23f872fb5763bfbe83b9c9adc9137c6fccb315e07",
+    "cycle_id": "ec383a6ebff2317f3565f7bb40191eb25b4011372c122419820c270ecb75de1b",
+    "missing_predecessor_rejected": true,
+    "receipt_sha256": "158286626c8d62f289a4b796d5faa9f430127481013af038c9b8cedccd2f8693",
+    "execution_verified": false
+  },
+  "new_native_fruit_verified": false,
+  "durable_commit": false,
+  "sara_persisted": false,
+  "causal_generation_verified": false,
+  "canonical_promotion": false,
+  "herdada": false,
+  "raw_input_mutated": false,
+  "summary_sha256": "e9bd9824466316fa396fa0ee7fe2efb8a10c5a37d0017977424f91f93628c77b"
+}

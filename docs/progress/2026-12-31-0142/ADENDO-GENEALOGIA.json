@@ -1,0 +1,109 @@
+{
+  "schema": "ccro.soul.sandhi-genealogy-addendum@1.0.0",
+  "scope": "HISTORICAL_17_ID_VIEW_PLUS_TWO_OBSERVED_LOCAL_RECORDS_NOT_CAPABILITY_COUNT",
+  "predecessor_catalog_commit": "5cb550590934b79ff495dce9b9dbbf786a6e0c3b",
+  "prior_identity_count": 17,
+  "added_record_count": 2,
+  "distinct_record_count_in_review": 19,
+  "heredada_native": false,
+  "records": [
+    {
+      "identity": "Terceiro ciclo local Matriz",
+      "fruit_id": "SANDHI-FRUIT:ef93085258bc9f9ca0ed98518a06e8e3873a8bf748639e422acd753fefef01d1",
+      "record_sha256": "102dcc4eefb2aad9cf14accb9867287f6df3ce99d9f754d873b050d2dc70c922",
+      "ancestral": {
+        "state": "REAL_LOCAL_PREDECESSOR_NOT_NATIVE_HERITAGE",
+        "parent": "SANDHI-FRUIT:f76262b72cc16616f654ee78f6d76995e3fe5c6ce6f3eb34b53685ebccc8d5b8",
+        "grandparent": "SANDHI-FRUIT:e2a30b10c3a38e8fc44526a23f872fb5763bfbe83b9c9adc9137c6fccb315e07"
+      },
+      "lateral": {
+        "state": "LACUNA",
+        "reason": "Sem coorte contemporânea comprovada"
+      },
+      "descendant": {
+        "state": "PROJETADO_RESERVADO",
+        "cycle": "e26f547dcb63c69af84d9832404a037c6561faf9fe707c08a2c74768d039ec1a",
+        "executed": false
+      },
+      "attributes": {
+        "preventive": "Quarentena de conflito, proteção contra omissão e mutação da própria vacina",
+        "generative": "Recuperação exata de índice derivado, auditoria e registro de ciclo local reaberto"
+      },
+      "fplr_refs": [
+        "F3.E",
+        "F3.M",
+        "P3.1",
+        "P3.2",
+        "P3.3",
+        "L3.1",
+        "L3.2",
+        "L3.3",
+        "R3.1",
+        "R3.2",
+        "R3.3"
+      ],
+      "evidence": {
+        "head": "14295dad4ba45626ac3efd9312bd61a5faad27db",
+        "run": 52902263642,
+        "job": 163779604475,
+        "summary_sha256": "ee9d82a82b59dab0bae5de98ed78f3364203cb3bcfd99b3e5a10d7d8e71e2a08",
+        "phase_refs": [
+          {
+            "evidence_fact_id": "third-phase:b10b010f67e257c6a66673b7408d80642e44468d6b586a5c55c4f4e5de02e0fa",
+            "evidence_sha256": "b10b010f67e257c6a66673b7408d80642e44468d6b586a5c55c4f4e5de02e0fa",
+            "outcome": "OBSERVED",
+            "phase": "BEGINNING",
+            "previous_evidence_fact_id": null
+          },
+          {
+            "evidence_fact_id": "third-phase:160c6ac146bb7b8cae76b504126d1729397ba35e272e8c7f590e18b6bc32f115",
+            "evidence_sha256": "160c6ac146bb7b8cae76b504126d1729397ba35e272e8c7f590e18b6bc32f115",
+            "outcome": "OBSERVED",
+            "phase": "MIDDLE",
+            "previous_evidence_fact_id": "third-phase:b10b010f67e257c6a66673b7408d80642e44468d6b586a5c55c4f4e5de02e0fa"
+          },
+          {
+            "evidence_fact_id": "third-phase:3baba97b0b7f050812a1ad672d1c54164f0993167ffe0ad2714835992b7a32f1",
+            "evidence_sha256": "3baba97b0b7f050812a1ad672d1c54164f0993167ffe0ad2714835992b7a32f1",
+            "outcome": "OBSERVED",
+            "phase": "END",
+            "previous_evidence_fact_id": "third-phase:160c6ac146bb7b8cae76b504126d1729397ba35e272e8c7f590e18b6bc32f115"
+          }
+        ]
+      },
+      "heredada": false
+    },
+    {
+      "identity": "Reexecução revisão de absorção Matriz–Máquina",
+      "fruit_id": "SANDHI-FRUIT:38210d4e16c3e11c70162c598196c30fb8e949add0397badc97b4ac26fecf100",
+      "record_sha256": "b17f6de7ad4c3440a0ea2178677e6ce6d2d197db162ee4f6768b6545ecae002a",
+      "ancestral": {
+        "state": "LACUNA",
+        "reason": "Independente, mesma fonte e mecanismo; não é sucessor do ensaio anterior"
+      },
+      "lateral": {
+        "state": "LACUNA",
+        "reason": "Mesmo mecanismo, não nascimento contemporâneo provado"
+      },
+      "descendant": {
+        "state": "LACUNA"
+      },
+      "attributes": {
+        "preventive": "Três rejeições autenticadas",
+        "generative": "Dois recibos de revisão e registro reaberto",
+        "learning_steps": [
+          0,
+          0
+        ]
+      },
+      "evidence": {
+        "head": "cace5325d3cba4fb08d232c4427cf69cbb667d5f",
+        "run": 52902165480,
+        "job": 163779284193,
+        "summary_sha256": "13d8ee486e262c712fcff29a9b181c24ce42ad879405e130906d82d99f9fad04"
+      },
+      "heredada": false
+    }
+  ],
+  "canonical_promotion": false
+}

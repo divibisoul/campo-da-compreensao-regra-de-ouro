@@ -1,0 +1,546 @@
+{
+  "schema": "ccro.soul.mission-affinity-view@1.0.0",
+  "scope": "RELATIONAL_ORDER_SOURCE_POINTERS_NOT_TEXT_REPLACEMENT",
+  "base_registry_sha256": "04f22dea2d5566ace7a2515ec7203b1c88bd962cba41df3f26df855868f49ac4",
+  "accounting_edition_sha256": "8b4ceadba0265d2ee210ac8e7f8642b996bc2ade31b8485cc7ae132bbc1af8c2",
+  "groups": [
+    {
+      "id": "ROOT-CCRO",
+      "label": "Fundamentos CC–RO, genealogia e origem do SOUL",
+      "phase": "BEGINNING",
+      "primary": [
+        41,
+        20,
+        48,
+        49,
+        42,
+        44,
+        27,
+        26,
+        28,
+        29,
+        50
+      ],
+      "related": [
+        2,
+        6,
+        23,
+        25,
+        31,
+        32,
+        33,
+        35,
+        43,
+        46,
+        47
+      ]
+    },
+    {
+      "id": "MATRIX-CYCLES",
+      "label": "Matriz, máquina de aprendizado, 27 posições e atributos",
+      "phase": "BEGINNING",
+      "primary": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        23,
+        24,
+        25,
+        43,
+        46,
+        47
+      ],
+      "related": [
+        1,
+        20,
+        26,
+        27,
+        28,
+        29,
+        31,
+        32,
+        33,
+        35,
+        48,
+        49,
+        50
+      ]
+    },
+    {
+      "id": "SANDHI-MANIFESTATION",
+      "label": "Identidade, Sandhi, registro, herança, retroalimentação e manifestação",
+      "phase": "MIDDLE",
+      "primary": [
+        30,
+        31,
+        32,
+        33,
+        35,
+        37
+      ],
+      "related": [
+        2,
+        5,
+        6,
+        25,
+        26,
+        27,
+        28,
+        29,
+        43,
+        44,
+        46,
+        47,
+        48,
+        49,
+        50
+      ]
+    },
+    {
+      "id": "FEDERATION",
+      "label": "Rede federada, três funções, todos os núcleos e conexões",
+      "phase": "MIDDLE",
+      "primary": [
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        21
+      ],
+      "related": [
+        11,
+        20,
+        22,
+        26,
+        30,
+        31,
+        35,
+        39,
+        46,
+        49,
+        50
+      ]
+    },
+    {
+      "id": "AGENTS-ABSORPTION",
+      "label": "Agentes, ferramentas externas, pesquisa gratuita e aplicação técnica",
+      "phase": "MIDDLE",
+      "primary": [
+        1,
+        7,
+        8,
+        11,
+        22,
+        39
+      ],
+      "related": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        12,
+        20,
+        23,
+        25,
+        31,
+        32,
+        33,
+        35,
+        41,
+        48,
+        49,
+        50
+      ]
+    },
+    {
+      "id": "VERIFICATION-CORRECTION",
+      "label": "Correção real, auditoria, provas, contabilidade e continuidade",
+      "phase": "END",
+      "primary": [
+        18,
+        34,
+        36,
+        38,
+        40,
+        45
+      ],
+      "related": [
+        3,
+        4,
+        9,
+        10,
+        13,
+        15,
+        16,
+        20,
+        23,
+        25,
+        27,
+        31,
+        32,
+        33,
+        35,
+        37,
+        39,
+        41,
+        42,
+        43,
+        44,
+        46,
+        47,
+        48,
+        49,
+        50
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "number": 41,
+      "source_id": "Sentinel_4e010b0aa0748191b2d11b4ca4308225",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "c128230da8f08b46f3d54e106719af4ad8177a26ba0c891a84e21954f43b19d9"
+    },
+    {
+      "number": 20,
+      "source_id": "Sentinel_361ea68a4f3881918fb5469fee530658",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "d3ef5911471bbf7aa47734c5b15582903a0e7f86707987815995140093ec953d"
+    },
+    {
+      "number": 48,
+      "source_id": "Sentinel_9fc3e8611b58819185e06993598c0ea1",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "e425a501d403b9650bdbb237c951aa916ff7d467b5e28478062ed9ad024821f8"
+    },
+    {
+      "number": 49,
+      "source_id": "Sentinel_0f506db5128481919c873c2c866dba4b",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "3cae6fe53991ba510a1cef08f0910d35b7d1df984e7b1f75857235e3b8c074be"
+    },
+    {
+      "number": 42,
+      "source_id": "Sentinel_2770f2a760d8819195173201c2a80eaf",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "c6e76827e7ca655d9dc7c8347e87eaa4c2861ac21ec93199dd695bfc678f2af6"
+    },
+    {
+      "number": 44,
+      "source_id": "Sentinel_50c01c7ccbe08191aaa8496268e87f36",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "1f145cf9d61d548fb0e230549d5cfceec847d29145c0a220557a164b77e6914b"
+    },
+    {
+      "number": 27,
+      "source_id": "Sentinel_8afcf5fc69dc819181a0c06b807e3356",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "05f7be51d091deb4ee18c287b471c02ab424ba94353e7b87643024f1d4720089"
+    },
+    {
+      "number": 26,
+      "source_id": "Sentinel_7387a615a4788191901d43099940b6fa",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "d3e8d8588e1ab3e024a79efa3c0ae56644750ee333d1d37972975bdff80d7303"
+    },
+    {
+      "number": 28,
+      "source_id": "Sentinel_63285881d8848191bd0a10e85ed31dc5",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "dda6ab57fc7a17dbe0d6acf4bfba5df08031d6181eee984337c927c15256b0c6"
+    },
+    {
+      "number": 29,
+      "source_id": "Sentinel_a66b0e6296248191acfd09dac979d0c5",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "a3681b9c816a1b82066eb0cd38f6b0e983f65829c1dce5e2cf288d881a1de3d5"
+    },
+    {
+      "number": 50,
+      "source_id": "Sentinel_81a29c9efb1081918dd12badc88deaa2",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "93024ee6fda935023407c76e86bf610e93c1ee69a58f8bb96c5917df7c461891"
+    },
+    {
+      "number": 2,
+      "source_id": "Sentinel_a4fd0dc9c5288191a30bc8114de74380",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "0bb4fd148c7cd7b4011b433872c50ac803138f02275c8ed2f7241b4ec8f64e91"
+    },
+    {
+      "number": 3,
+      "source_id": "Sentinel_f6f06c19bbc08191a788bf5adef479a8",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "41da59477cc84e286f481cf174a11593aa65895efef396e47e40f9c6b78a5b9e"
+    },
+    {
+      "number": 4,
+      "source_id": "Sentinel_6052c75d26188191a3c73dfbd57350af",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "ddabc38ef8158de531202c82a011e6cfff85012a68dd1c90d75ef03d2ad46c6b"
+    },
+    {
+      "number": 5,
+      "source_id": "Sentinel_ecffd6e97300819194d1c58084062d57",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "4dba2a5434a9760ec40674bae2b0f5e0dd1db5ff21672f7b66fdd447860375d4"
+    },
+    {
+      "number": 6,
+      "source_id": "Sentinel_9d7595743ec0819194875b7fc049777a",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "72baffa5a74fdbca511dda7c7960c96b4ac5228df0d080b80773c6cea9d2ce13"
+    },
+    {
+      "number": 23,
+      "source_id": "Sentinel_6625812ea46081918e1e1c78a95988e5",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "8b5c5d5e79d78b546e625be610c4aa82109f3d6d16c7995ef9062b4574655b1a"
+    },
+    {
+      "number": 24,
+      "source_id": "Sentinel_3ad1cb39c038819193c0157e802d83d2",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "25d3cfd3a5f59818a19da74309c80fc130e2c63949a9edfe1836eb2f70bc4557"
+    },
+    {
+      "number": 25,
+      "source_id": "Sentinel_a7d2f32f35f48191b1a387cb10c9091f",
+      "source_extraction": "SOURCE_REFERENCE_ONLY_READ_UNAVAILABLE",
+      "original_text_sha256": null
+    },
+    {
+      "number": 43,
+      "source_id": "Sentinel_ffdfad2f5bb08191b3511e4ed1fbd404",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "db4af7c535081924fd20f6e0a760040dc70cbab1b2ccd5c0a187cf125d2165c4"
+    },
+    {
+      "number": 46,
+      "source_id": "Sentinel_ac2d746d25d88191929e8d183a6d3102",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "3988f168aa20a108f81af08426abae144e796a5dbe05e47f0da8eedceaa6be77"
+    },
+    {
+      "number": 47,
+      "source_id": "Sentinel_ab1ce63636fc8191a0922ea12820d97f",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "f40552346917f0d58c632aeac1c3c561dac4f9dfdef4fba48dcbb5106b701726"
+    },
+    {
+      "number": 30,
+      "source_id": "Sentinel_4cb4864e76c8819180303b398243dfc0",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "fc3ae0972eebd0e179d6c2be8c99f02b7274ca0a4517c8953f8447da6219a05d"
+    },
+    {
+      "number": 31,
+      "source_id": "Sentinel_8f38e6b44c30819188bd6db3b2c2b53b",
+      "source_extraction": "SOURCE_REFERENCE_ONLY_READ_UNAVAILABLE",
+      "original_text_sha256": null
+    },
+    {
+      "number": 32,
+      "source_id": "Sentinel_bfb992e75cc881919ecc4e6e8adefac0",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "1a7954a142b2c61d7d684325fcfddc66f5ed36bcbe35c8910ccd52362ee11e5d"
+    },
+    {
+      "number": 33,
+      "source_id": "Sentinel_6cd21eec34b8819196f6a2654748c8ec",
+      "source_extraction": "SOURCE_REFERENCE_ONLY_READ_UNAVAILABLE",
+      "original_text_sha256": null
+    },
+    {
+      "number": 35,
+      "source_id": "Sentinel_41105ec456088191953e3b9ca28ada9a",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "5b579e25e11a28d2e36ec0287a51078f775916a0658556e0bd862abcc7e5e463"
+    },
+    {
+      "number": 37,
+      "source_id": "Sentinel_8c46bec0f5208191bc2050fd0f11b917",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "4bd0ab69df462fdee0d0214cb56e743997a29140508bd2b1ef470a0c54f6315f"
+    },
+    {
+      "number": 9,
+      "source_id": "Sentinel_47de482a293c81918b3335e3cebfae39",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "15cd22044da47f36fb0754c642033cf15db9665b62af172a73aa11745a3dc145"
+    },
+    {
+      "number": 10,
+      "source_id": "Sentinel_f4d498af7ee881918cd091f78771781f",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "d71e692423a830ab0bed0889ec108026e05c26caca49f6c8d45cd62713d8c9bb"
+    },
+    {
+      "number": 12,
+      "source_id": "Sentinel_1f4092ca31448191b5ded6bdab5cd39c",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "9e2ba2e239c0e8fe65c9627ed0fe299192b5cfb0d865c75839bc16a1aec1ec71"
+    },
+    {
+      "number": 13,
+      "source_id": "Sentinel_b748fa71da348191807c0cb3e45256da",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "a66d4ca9b182c5e8161bb1fa493df6b490e9de1598b16eb4c10c5d04d2300841"
+    },
+    {
+      "number": 14,
+      "source_id": "Sentinel_817031412908819182bf82fdd2e06faa",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "c9c37e160aa3e3e14857dfdba4adc43b766c511ee2ce0b6955d5e1aa5271ca40"
+    },
+    {
+      "number": 15,
+      "source_id": "Sentinel_942a0db9dd2c8191b1a458fce910cb4d",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "785dd30ea4c9d2d86bad74b56cd75ad0be8ef9aecdae25db86f7db1968a47b91"
+    },
+    {
+      "number": 16,
+      "source_id": "Sentinel_42f1ee0c0e048191b20fcc9aa31d1370",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "f9a5d6a65e776a7311ab1ea9a91ada8c74b486d3dbc42a2a651fa73cb853444d"
+    },
+    {
+      "number": 17,
+      "source_id": "Sentinel_65b283e99f0881919098ffd30212b4c9",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "d8a73dcce554f4da27402f2c1acb6096d5ae731c63e84dc23dd0c0d38cbea81c"
+    },
+    {
+      "number": 19,
+      "source_id": "Sentinel_aaeb4a87855c8191b57140e757ca8336",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "d2cc50cd96d703878675d9aef8ed4a57f07cbc17fd6822eb08c5b666f751992f"
+    },
+    {
+      "number": 21,
+      "source_id": "Sentinel_d42e4c122cb08191a6a1f6de5663e694",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "ab30835519f89935692f9e67f5a9f9e20f66a628a06a02d502e132bbfa21359a"
+    },
+    {
+      "number": 1,
+      "source_id": "Sentinel_9a16e41b2ae08191bf74adbcabfb39fa",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "00507e400b75bf28c2188b9d209f7ece7d0537c550263b7be4437f71fcb97f1c"
+    },
+    {
+      "number": 7,
+      "source_id": "Sentinel_0a2f6a2c2674819181dfb7d90d4f55f3",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "eb482a1de9881805fafeee7f92fe324fbb668348a903727e22780b44ef90ec79"
+    },
+    {
+      "number": 8,
+      "source_id": "Sentinel_02bf329577a4819180fd69e79a474535",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "7b758d5d17b36f0e69c8f2744cd973db9702c9d96364b96bedddfdaaf6edb356"
+    },
+    {
+      "number": 11,
+      "source_id": "Sentinel_f5922520f5008191bf14ce8daa478b8a",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "e734a2e2f3f46ae865da9710c1cbe9e4390000a5e8a60bf17163da4109d9f0bf"
+    },
+    {
+      "number": 22,
+      "source_id": "Sentinel_af69573900748191b2234e1d1f492021",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "e4d7472b30253e0429eaaffe0f0b6e7b7ca43712b974d9f4193865cf5c72c22f"
+    },
+    {
+      "number": 39,
+      "source_id": "Sentinel_2d7591c014008191a0edb64790576f4b",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "cdc6405cc551c530af1b6ab948f9905d132ac1e704161750097f31ae551ee7f7"
+    },
+    {
+      "number": 18,
+      "source_id": "Sentinel_5b34e9b2364881919ccd8e93da577e96",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "80ce02885a8ea20545c472fd06ba7d12ba82aa0658678924d5c5cf077babb3c0"
+    },
+    {
+      "number": 34,
+      "source_id": "Sentinel_fdacea597ce881919e3f8d804573b677",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "6013b9430d3f3be1e78e4c7b68f0568a160258b0d081b058937d53c6b5986331"
+    },
+    {
+      "number": 36,
+      "source_id": "Sentinel_d9aee403628081918dd48e1d8d309097",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "43b260c3461f8aff990d882305646d7733373fb4f6d292660d8c1ed299a821ec"
+    },
+    {
+      "number": 38,
+      "source_id": "Sentinel_7461256902a88191901a3e733c5db440",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "f90ef3f2d5f75be17a362ec3f151cd3ba77944eb21686f68ae8973c8a9430b54"
+    },
+    {
+      "number": 40,
+      "source_id": "Sentinel_af7b20eb9c948191a9a083d7606fd6df",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "8528f26c42d37ee4e0fa889344a7a81defe0e2308a40b345eea645b35351f470"
+    },
+    {
+      "number": 45,
+      "source_id": "Sentinel_278885bb6a8481918b150763db74fa24",
+      "source_extraction": "EXACT_ROOM_READ",
+      "original_text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "append_entry": {
+    "number": 53,
+    "message_id": "Sentinel_0a6027d254ac8191831caeffbd9ef188",
+    "timestamp_utc": "2026-12-31T04:09:14.703987Z",
+    "source_verification": "USER_SUPPLIED_CURRENT_CONTEXT",
+    "kind": "USER_DIRECTIVE",
+    "title": "Ordenação por relação e similaridade, identificação e execução íntegra",
+    "requirements": "Organizar as diretrizes por relação e similaridade preservando integralmente cada texto original; identificar cada Sandhi e atributos F/P/L/R, ancestral, irmão de fruto contemporâneo, ascendente/descendente mediante relações duais, triúnas e cíclicas e evidência. Aplicar CC–RO à união de todas as diretrizes simultaneamente sem resumir, editar, simplificar ou substituir.",
+    "related": [
+      1,
+      2,
+      5,
+      6,
+      23,
+      25,
+      26,
+      27,
+      28,
+      29,
+      31,
+      35,
+      43,
+      44,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52
+    ],
+    "evidence_and_gap": "Visão relacional de 50 fontes originais por referência; 47 recuperadas e 3 por link. 17 identidades fonte discriminadas, 1 par de predecessência local, 2 fontes usadas em revisão, parentesco temporal e herança de capacidade sem prova permanecem LACUNA. Teste de cobertura não é execução de todas as operações.",
+    "predecessor": "Sentinel_a3747cde8dd881918dcb048ff065275d",
+    "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+    "canonical_promotion": false
+  },
+  "all_directives_required": true,
+  "similarity_is_not_genealogy": true,
+  "canonical_promotion": false
+}

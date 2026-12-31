@@ -1,0 +1,2008 @@
+{
+  "schema": "ccro.soul.sandhi-genealogy-audit@1.0.0",
+  "scope": "17_SOURCE_IDENTIFIERS_10_HISTORICAL_7_LOCAL_RECHECKED_NOT_EXHAUSTIVE",
+  "source_refs": {
+    "historical_catalog": "1970edd66bace521fd2124730ea642ad53af5b5b",
+    "local": {
+      "matrix": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52894682153/job/163754878628",
+      "data": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52892482446/job/163747592418",
+      "neural": "https://github.com/divibisoul/Orquestrador-/actions/runs/52892815660/job/163748711730",
+      "root": "https://github.com/divibisoul/Orquestrador-/actions/runs/52898751794/job/163768097685"
+    }
+  },
+  "records": [
+    {
+      "fruit_id": "SANDHI-FRUIT:75f2e0ec7d67f99752dd18d436f3ccdcb8ebf311f9b58b21774cd7f898e95d11",
+      "identity": "N01",
+      "source_scope": "HISTORICAL_OWNER_LOCAL_EFFECT_CATALOG_REOPEN_NOT_REEXECUTION",
+      "source": {
+        "repo": "divibisoul/aeternum-core-29",
+        "head": "488701be257dfa827540d7c55c964d208cd79061",
+        "blob": "fab338e5c611055e41277ddeaa98840671b3c638",
+        "path": "src/core/mesh/N01SandhiObservation.ts",
+        "catalog_commit": "1970edd66bace521fd2124730ea642ad53af5b5b",
+        "receipt_sha256": "b30964c7ceb6fac549a702fb38091560f77291f57320f249b3d99b49b051f28f",
+        "registration_sha256": "f1aa7b1ab8562d58cdd21f93a2eb6228b8837501d8cdbb652347eb7af28b5073",
+        "manifestation_record": {
+          "path": "evidence/N01-manifestation-record.json",
+          "sha256": "99dc579ad83d5b377ac947b87512a564ef460340625bee398a88abccb2e698de",
+          "source_scope": "EXACT_HEAD_AND_SINGLE_LOCAL_NATIVE_CASE",
+          "test_count": 1,
+          "test_log_sha256": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6",
+          "test_run_id": "run-stage10-20261230-194059-2e964336:N01"
+        }
+      },
+      "attributes": {
+        "observed_operation": "soul.vagus.regulate@1.0.0",
+        "observed_state": "APPLIED",
+        "phase_scopes": [
+          "N01 authenticated ingress payload record",
+          "N01 authenticated validated admission and owner dispatch",
+          "N01 process-local native subscriber or Vagus admission effect"
+        ],
+        "individual_inheritance": "LACUNA"
+      },
+      "fplr": [
+        {
+          "definition": "Existing local owner",
+          "id": "CAPABILITY-GENEALOGY:n01-native:F",
+          "kind": "FOUNDATION"
+        },
+        {
+          "definition": "Authenticated bilateral effect observation",
+          "id": "CAPABILITY-GENEALOGY:n01-native:P",
+          "kind": "PRINCIPLE"
+        },
+        {
+          "definition": "No effect produces no new fruit",
+          "id": "CAPABILITY-GENEALOGY:n01-native:L",
+          "kind": "LAW"
+        },
+        {
+          "definition": "Observe actual native Vagus/EventBus via existing N01/SARA route",
+          "id": "CAPABILITY-GENEALOGY:n01-native:R",
+          "kind": "RULE"
+        }
+      ],
+      "fplr_provenance": {
+        "registry_blob": "4f77a92b64a192d254635600098c48ad60e531f0",
+        "registry_id": "n01-native",
+        "registry_ref": "N01-124",
+        "state": "EXISTING_TYPED_SOURCE"
+      },
+      "relations": {
+        "ancestral": {
+          "state": "LACUNA",
+          "reason": "No predecessor Sandhi and inherited skill proven in this catalog",
+          "refs": []
+        },
+        "lateral": {
+          "state": "HIPOTESE_COMMON_AUDIT_BATCH_NOT_BIRTH_COHORT",
+          "refs": [
+            "SANDHI-FRUIT:c1c305e86021c02a8d9809c53a6852af65e2d315421e98a9b8fd576510f3bc85",
+            "SANDHI-FRUIT:b3528029d45a9d45d228ec2c05c135f5f91d81926c9fa78731023b49f4cc20ee",
+            "SANDHI-FRUIT:4d953b05922e1d1ba502874da28493b7fd050ae58f3f90f128c7cf2304739063",
+            "SANDHI-FRUIT:75b3016a37db8eab805a19f82e4d563e9158013c4c566ff9262868a05b2e33f7",
+            "SANDHI-FRUIT:dc55550fc4aef8a1c2471c29740dde042704f67c9989fa59b1de0be934e8fd87",
+            "SANDHI-FRUIT:c89c38e530f4369f656444b504c807305ea52f7a08836c0f67291432ba3b6634",
+            "SANDHI-FRUIT:18a4e38929fb94d7d270c04dedb9f0520827567e258e8c7435e475d292d6db71",
+            "SANDHI-FRUIT:0031fae8e6a9d8311cfe28594b4378df622922a13836fa5b1f353e870c68e4ff",
+            "SANDHI-FRUIT:3d6e2bff540cb8cf0f7aeced5e9238fdfdfffd444c88fcf71690603c51c54ba8"
+          ],
+          "evidence": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6"
+        },
+        "descendant": {
+          "state": "LACUNA",
+          "reason": "No subsequent child tied to this exact fruit in the catalog",
+          "refs": []
+        }
+      },
+      "herdada": false
+    },
+    {
+      "fruit_id": "SANDHI-FRUIT:c1c305e86021c02a8d9809c53a6852af65e2d315421e98a9b8fd576510f3bc85",
+      "identity": "JEV",
+      "source_scope": "HISTORICAL_OWNER_LOCAL_EFFECT_CATALOG_REOPEN_NOT_REEXECUTION",
+      "source": {
+        "repo": "divibisoul/jev-api",
+        "head": "b85912fbf2e1f741741b454d7fbd80fe271140f0",
+        "blob": "9b458f80ecb519d2bff2fbd6e920eae43fb67642",
+        "path": "scripts/jev_sandhi_observation.py",
+        "catalog_commit": "1970edd66bace521fd2124730ea642ad53af5b5b",
+        "receipt_sha256": "366c15c18a87bc6a9d86fa1b531459c61086381a6d916d72b77eaaf59a0abefe",
+        "registration_sha256": "0c03e29e312dc4194aa3bc0a44e6d75990f8725f6c5f55a56846adb599e764e8",
+        "manifestation_record": {
+          "path": "evidence/JEV-manifestation-record.json",
+          "sha256": "b3d0c0b6ad8e9b6c132fc304283b49ac11dc2c0fc709f6672a24457f40190420",
+          "source_scope": "EXACT_HEAD_AND_SINGLE_LOCAL_NATIVE_CASE",
+          "test_count": 1,
+          "test_log_sha256": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6",
+          "test_run_id": "run-stage10-20261230-194059-2e964336:JEV"
+        }
+      },
+      "attributes": {
+        "observed_operation": "soul.vagus.regulate@1.0.0",
+        "observed_state": "APPLIED",
+        "phase_scopes": [
+          "JEV authenticated ingress payload record",
+          "JEV validated admission and owner dispatch",
+          "JEV process-local native observation or Vagus admission effect"
+        ],
+        "individual_inheritance": "LACUNA"
+      },
+      "fplr": [
+        {
+          "definition": "Gateway distinct from model",
+          "id": "CAPABILITY-GENEALOGY:jev-native:F",
+          "kind": "FOUNDATION"
+        },
+        {
+          "definition": "Authenticated native route",
+          "id": "CAPABILITY-GENEALOGY:jev-native:P",
+          "kind": "PRINCIPLE"
+        },
+        {
+          "definition": "Same origin scope and idempotence",
+          "id": "CAPABILITY-GENEALOGY:jev-native:L",
+          "kind": "LAW"
+        },
+        {
+          "definition": "Observe approved local admission only",
+          "id": "CAPABILITY-GENEALOGY:jev-native:R",
+          "kind": "RULE"
+        }
+      ],
+      "fplr_provenance": {
+        "registry_blob": "4f77a92b64a192d254635600098c48ad60e531f0",
+        "registry_id": "jev-native",
+        "registry_ref": "JEV-11",
+        "state": "EXISTING_TYPED_SOURCE"
+      },
+      "relations": {
+        "ancestral": {
+          "state": "LACUNA",
+          "reason": "No predecessor Sandhi and inherited skill proven in this catalog",
+          "refs": []
+        },
+        "lateral": {
+          "state": "HIPOTESE_COMMON_AUDIT_BATCH_NOT_BIRTH_COHORT",
+          "refs": [
+            "SANDHI-FRUIT:75f2e0ec7d67f99752dd18d436f3ccdcb8ebf311f9b58b21774cd7f898e95d11",
+            "SANDHI-FRUIT:b3528029d45a9d45d228ec2c05c135f5f91d81926c9fa78731023b49f4cc20ee",
+            "SANDHI-FRUIT:4d953b05922e1d1ba502874da28493b7fd050ae58f3f90f128c7cf2304739063",
+            "SANDHI-FRUIT:75b3016a37db8eab805a19f82e4d563e9158013c4c566ff9262868a05b2e33f7",
+            "SANDHI-FRUIT:dc55550fc4aef8a1c2471c29740dde042704f67c9989fa59b1de0be934e8fd87",
+            "SANDHI-FRUIT:c89c38e530f4369f656444b504c807305ea52f7a08836c0f67291432ba3b6634",
+            "SANDHI-FRUIT:18a4e38929fb94d7d270c04dedb9f0520827567e258e8c7435e475d292d6db71",
+            "SANDHI-FRUIT:0031fae8e6a9d8311cfe28594b4378df622922a13836fa5b1f353e870c68e4ff",
+            "SANDHI-FRUIT:3d6e2bff540cb8cf0f7aeced5e9238fdfdfffd444c88fcf71690603c51c54ba8"
+          ],
+          "evidence": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6"
+        },
+        "descendant": {
+          "state": "LACUNA",
+          "reason": "No subsequent child tied to this exact fruit in the catalog",
+          "refs": []
+        }
+      },
+      "herdada": false
+    },
+    {
+      "fruit_id": "SANDHI-FRUIT:b3528029d45a9d45d228ec2c05c135f5f91d81926c9fa78731023b49f4cc20ee",
+      "identity": "N02",
+      "source_scope": "HISTORICAL_OWNER_LOCAL_EFFECT_CATALOG_REOPEN_NOT_REEXECUTION",
+      "source": {
+        "repo": "divibisoul/Eternium-",
+        "head": "42cc94b8afdabde3d856a04d0002ffe949aa75dd",
+        "blob": "538287fb8267288ba87ce2b669dddb9ec23620ea",
+        "path": "src/soul-mesh/N01CirculationReceiver.ts",
+        "catalog_commit": "1970edd66bace521fd2124730ea642ad53af5b5b",
+        "receipt_sha256": "0e031adb26c7669639b0d268aad228de0797541f3ecae34053f60a2106086c59",
+        "registration_sha256": "f0b50b9228473c89af1d12524a48af4fbb802b00002edf3d56246e95a3711019",
+        "manifestation_record": {
+          "path": "evidence/N02-manifestation-record.json",
+          "sha256": "98022cee7c81ebf18f9180df23247a09fbe45b0bd899780c77cbd6d29a5c37ef",
+          "source_scope": "EXACT_HEAD_AND_SINGLE_LOCAL_NATIVE_CASE",
+          "test_count": 1,
+          "test_log_sha256": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6",
+          "test_run_id": "run-stage10-20261230-194059-2e964336:N02"
+        }
+      },
+      "attributes": {
+        "observed_operation": "soul.vagus.regulate@1.0.0",
+        "observed_state": "APPLIED",
+        "phase_scopes": [
+          "PROCESS_LOCAL_FEDERATED_OBSERVATION_ADMISSION_ONLY",
+          "PROCESS_LOCAL_FEDERATED_OBSERVATION_ADMISSION_ONLY",
+          "PROCESS_LOCAL_FEDERATED_OBSERVATION_ADMISSION_ONLY"
+        ],
+        "individual_inheritance": "LACUNA"
+      },
+      "fplr": [
+        {
+          "definition": "Existing N02 owner reception and admission are distinct from constitutional evaluation.",
+          "id": "SANDHI-NATIVE-CANDIDATE:N02:F",
+          "kind": "FOUNDATION"
+        },
+        {
+          "definition": "Authenticated owner admission and concrete observed result precede observation.",
+          "id": "SANDHI-NATIVE-CANDIDATE:N02:P",
+          "kind": "PRINCIPLE"
+        },
+        {
+          "definition": "Only an applied changed admission limit is a generative native effect; reject invalid or duplicate control.",
+          "id": "SANDHI-NATIVE-CANDIDATE:N02:L",
+          "kind": "LAW"
+        },
+        {
+          "definition": "Observe the actual bounded Vagus change from N02 receiver, without retransmuting the operation.",
+          "id": "SANDHI-NATIVE-CANDIDATE:N02:R",
+          "kind": "RULE"
+        }
+      ],
+      "fplr_provenance": {
+        "not_canonical_rg": true,
+        "registry_id": null,
+        "state": "CANDIDATE_SOURCE_DERIVED"
+      },
+      "relations": {
+        "ancestral": {
+          "state": "LACUNA",
+          "reason": "No predecessor Sandhi and inherited skill proven in this catalog",
+          "refs": []
+        },
+        "lateral": {
+          "state": "HIPOTESE_COMMON_AUDIT_BATCH_NOT_BIRTH_COHORT",
+          "refs": [
+            "SANDHI-FRUIT:75f2e0ec7d67f99752dd18d436f3ccdcb8ebf311f9b58b21774cd7f898e95d11",
+            "SANDHI-FRUIT:c1c305e86021c02a8d9809c53a6852af65e2d315421e98a9b8fd576510f3bc85",
+            "SANDHI-FRUIT:4d953b05922e1d1ba502874da28493b7fd050ae58f3f90f128c7cf2304739063",
+            "SANDHI-FRUIT:75b3016a37db8eab805a19f82e4d563e9158013c4c566ff9262868a05b2e33f7",
+            "SANDHI-FRUIT:dc55550fc4aef8a1c2471c29740dde042704f67c9989fa59b1de0be934e8fd87",
+            "SANDHI-FRUIT:c89c38e530f4369f656444b504c807305ea52f7a08836c0f67291432ba3b6634",
+            "SANDHI-FRUIT:18a4e38929fb94d7d270c04dedb9f0520827567e258e8c7435e475d292d6db71",
+            "SANDHI-FRUIT:0031fae8e6a9d8311cfe28594b4378df622922a13836fa5b1f353e870c68e4ff",
+            "SANDHI-FRUIT:3d6e2bff540cb8cf0f7aeced5e9238fdfdfffd444c88fcf71690603c51c54ba8"
+          ],
+          "evidence": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6"
+        },
+        "descendant": {
+          "state": "LACUNA",
+          "reason": "No subsequent child tied to this exact fruit in the catalog",
+          "refs": []
+        }
+      },
+      "herdada": false
+    },
+    {
+      "fruit_id": "SANDHI-FRUIT:4d953b05922e1d1ba502874da28493b7fd050ae58f3f90f128c7cf2304739063",
+      "identity": "N03",
+      "source_scope": "HISTORICAL_OWNER_LOCAL_EFFECT_CATALOG_REOPEN_NOT_REEXECUTION",
+      "source": {
+        "repo": "divibisoul/nexus-aeternum-fusion",
+        "head": "782e8978fb2437d992e295c1d89eb89a336d5bb4",
+        "blob": "68bc07e13860c5054e6bb8447e5e736d47677c7e",
+        "path": "src/mesh/N03MeshRuntime.ts",
+        "catalog_commit": "1970edd66bace521fd2124730ea642ad53af5b5b",
+        "receipt_sha256": "f7774008e69eab56b1b98cb7ad497677dc8e4b7d798399628f5d4267c842faba",
+        "registration_sha256": "83ef8021e0462d3d83e9a22858d08284834d3d07f8d2c116a510b62a8388a16b",
+        "manifestation_record": {
+          "path": "evidence/N03-manifestation-record.json",
+          "sha256": "254bd378cabad8f49de7a2f535c7be9eadf1b601e29daf9d84e1a92c31c88792",
+          "source_scope": "EXACT_HEAD_AND_SINGLE_LOCAL_NATIVE_CASE",
+          "test_count": 1,
+          "test_log_sha256": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6",
+          "test_run_id": "run-stage10-20261230-194059-2e964336:N03"
+        }
+      },
+      "attributes": {
+        "observed_operation": "audio.transform",
+        "observed_state": "TRANSFORMED",
+        "phase_scopes": [
+          "PROCESS_LOCAL_PCM16_WAV_TRANSFORM",
+          "PROCESS_LOCAL_PCM16_WAV_TRANSFORM",
+          "PROCESS_LOCAL_PCM16_WAV_TRANSFORM"
+        ],
+        "individual_inheritance": "LACUNA"
+      },
+      "fplr": [
+        {
+          "definition": "N03 owns the local PCM16 data transformation, not an externally delegated result.",
+          "id": "SANDHI-NATIVE-CANDIDATE:N03:F",
+          "kind": "FOUNDATION"
+        },
+        {
+          "definition": "Differentiate the original and transformed byte identities under the native route.",
+          "id": "SANDHI-NATIVE-CANDIDATE:N03:P",
+          "kind": "PRINCIPLE"
+        },
+        {
+          "definition": "An unchanged, failed or delegated result is not the local transformation effect.",
+          "id": "SANDHI-NATIVE-CANDIDATE:N03:L",
+          "kind": "LAW"
+        },
+        {
+          "definition": "Produce the local observation from actual changed PCM16 WAV bytes and evidence hashes.",
+          "id": "SANDHI-NATIVE-CANDIDATE:N03:R",
+          "kind": "RULE"
+        }
+      ],
+      "fplr_provenance": {
+        "not_canonical_rg": true,
+        "registry_id": null,
+        "state": "CANDIDATE_SOURCE_DERIVED"
+      },
+      "relations": {
+        "ancestral": {
+          "state": "LACUNA",
+          "reason": "No predecessor Sandhi and inherited skill proven in this catalog",
+          "refs": []
+        },
+        "lateral": {
+          "state": "HIPOTESE_COMMON_AUDIT_BATCH_NOT_BIRTH_COHORT",
+          "refs": [
+            "SANDHI-FRUIT:75f2e0ec7d67f99752dd18d436f3ccdcb8ebf311f9b58b21774cd7f898e95d11",
+            "SANDHI-FRUIT:c1c305e86021c02a8d9809c53a6852af65e2d315421e98a9b8fd576510f3bc85",
+            "SANDHI-FRUIT:b3528029d45a9d45d228ec2c05c135f5f91d81926c9fa78731023b49f4cc20ee",
+            "SANDHI-FRUIT:75b3016a37db8eab805a19f82e4d563e9158013c4c566ff9262868a05b2e33f7",
+            "SANDHI-FRUIT:dc55550fc4aef8a1c2471c29740dde042704f67c9989fa59b1de0be934e8fd87",
+            "SANDHI-FRUIT:c89c38e530f4369f656444b504c807305ea52f7a08836c0f67291432ba3b6634",
+            "SANDHI-FRUIT:18a4e38929fb94d7d270c04dedb9f0520827567e258e8c7435e475d292d6db71",
+            "SANDHI-FRUIT:0031fae8e6a9d8311cfe28594b4378df622922a13836fa5b1f353e870c68e4ff",
+            "SANDHI-FRUIT:3d6e2bff540cb8cf0f7aeced5e9238fdfdfffd444c88fcf71690603c51c54ba8"
+          ],
+          "evidence": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6"
+        },
+        "descendant": {
+          "state": "LACUNA",
+          "reason": "No subsequent child tied to this exact fruit in the catalog",
+          "refs": []
+        }
+      },
+      "herdada": false
+    },
+    {
+      "fruit_id": "SANDHI-FRUIT:75b3016a37db8eab805a19f82e4d563e9158013c4c566ff9262868a05b2e33f7",
+      "identity": "N04",
+      "source_scope": "HISTORICAL_OWNER_LOCAL_EFFECT_CATALOG_REOPEN_NOT_REEXECUTION",
+      "source": {
+        "repo": "divibisoul/nextjs-ai-chatbots",
+        "head": "341e71cce79c8301b160afa62fc59f2fe3567c7a",
+        "blob": "dba0a76a83e0e4fc89032e5caadb2f055cd2d321",
+        "path": "lib/soul-mesh/N01CirculationReceiver.ts",
+        "catalog_commit": "1970edd66bace521fd2124730ea642ad53af5b5b",
+        "receipt_sha256": "bc50ebf46a523dfa01ac9ff48ae4441f98a4962d6b70ff837a6014b3a4017049",
+        "registration_sha256": "b0310855b34b6cb5f8e777921b6ee1fe1c55aa38123802987ada7dd4560721da",
+        "manifestation_record": {
+          "path": "evidence/N04-manifestation-record.json",
+          "sha256": "911239c38e14a0fbf428191149e1dcc99e674c728996652a30ea49a6ce059f41",
+          "source_scope": "EXACT_HEAD_AND_SINGLE_LOCAL_NATIVE_CASE",
+          "test_count": 1,
+          "test_log_sha256": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6",
+          "test_run_id": "run-stage10-20261230-194059-2e964336:N04"
+        }
+      },
+      "attributes": {
+        "observed_operation": "soul.vagus.regulate@1.0.0",
+        "observed_state": "APPLIED",
+        "phase_scopes": [
+          "PROCESS_LOCAL_FEDERATED_OBSERVATION_ADMISSION_ONLY",
+          "PROCESS_LOCAL_FEDERATED_OBSERVATION_ADMISSION_ONLY",
+          "PROCESS_LOCAL_FEDERATED_OBSERVATION_ADMISSION_ONLY"
+        ],
+        "individual_inheritance": "LACUNA"
+      },
+      "fplr": [
+        {
+          "definition": "Existing local owner",
+          "id": "CAPABILITY-GENEALOGY:n04-native:F",
+          "kind": "FOUNDATION"
+        },
+        {
+          "definition": "Authenticated bilateral effect observation",
+          "id": "CAPABILITY-GENEALOGY:n04-native:P",
+          "kind": "PRINCIPLE"
+        },
+        {
+          "definition": "No effect produces no new fruit",
+          "id": "CAPABILITY-GENEALOGY:n04-native:L",
+          "kind": "LAW"
+        },
+        {
+          "definition": "Observe actual native Vagus/EventBus via existing N01/SARA route",
+          "id": "CAPABILITY-GENEALOGY:n04-native:R",
+          "kind": "RULE"
+        }
+      ],
+      "fplr_provenance": {
+        "registry_blob": "4f77a92b64a192d254635600098c48ad60e531f0",
+        "registry_id": "n04-native",
+        "registry_ref": "N04-59",
+        "state": "EXISTING_TYPED_SOURCE"
+      },
+      "relations": {
+        "ancestral": {
+          "state": "LACUNA",
+          "reason": "No predecessor Sandhi and inherited skill proven in this catalog",
+          "refs": []
+        },
+        "lateral": {
+          "state": "HIPOTESE_COMMON_AUDIT_BATCH_NOT_BIRTH_COHORT",
+          "refs": [
+            "SANDHI-FRUIT:75f2e0ec7d67f99752dd18d436f3ccdcb8ebf311f9b58b21774cd7f898e95d11",
+            "SANDHI-FRUIT:c1c305e86021c02a8d9809c53a6852af65e2d315421e98a9b8fd576510f3bc85",
+            "SANDHI-FRUIT:b3528029d45a9d45d228ec2c05c135f5f91d81926c9fa78731023b49f4cc20ee",
+            "SANDHI-FRUIT:4d953b05922e1d1ba502874da28493b7fd050ae58f3f90f128c7cf2304739063",
+            "SANDHI-FRUIT:dc55550fc4aef8a1c2471c29740dde042704f67c9989fa59b1de0be934e8fd87",
+            "SANDHI-FRUIT:c89c38e530f4369f656444b504c807305ea52f7a08836c0f67291432ba3b6634",
+            "SANDHI-FRUIT:18a4e38929fb94d7d270c04dedb9f0520827567e258e8c7435e475d292d6db71",
+            "SANDHI-FRUIT:0031fae8e6a9d8311cfe28594b4378df622922a13836fa5b1f353e870c68e4ff",
+            "SANDHI-FRUIT:3d6e2bff540cb8cf0f7aeced5e9238fdfdfffd444c88fcf71690603c51c54ba8"
+          ],
+          "evidence": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6"
+        },
+        "descendant": {
+          "state": "LACUNA",
+          "reason": "No subsequent child tied to this exact fruit in the catalog",
+          "refs": []
+        }
+      },
+      "herdada": false
+    },
+    {
+      "fruit_id": "SANDHI-FRUIT:dc55550fc4aef8a1c2471c29740dde042704f67c9989fa59b1de0be934e8fd87",
+      "identity": "N05",
+      "source_scope": "HISTORICAL_OWNER_LOCAL_EFFECT_CATALOG_REOPEN_NOT_REEXECUTION",
+      "source": {
+        "repo": "divibisoul/nextjs-ai-chatbot",
+        "head": "e71d6d1773504a072a3184e96dc82973de4cbe8a",
+        "blob": "dce99f9b170e16e4c19facf0d858efd4a78a8309",
+        "path": "lib/soul-mesh/N01CirculationReceiver.ts",
+        "catalog_commit": "1970edd66bace521fd2124730ea642ad53af5b5b",
+        "receipt_sha256": "03ad9dc1aff1b94502538184fde6619c9fed799987f598c0bf95c1414c808811",
+        "registration_sha256": "377d901056b63cac8257e54b1719dca8f6921a996e6f598b79217bb33abaa3c6",
+        "manifestation_record": {
+          "path": "evidence/N05-manifestation-record.json",
+          "sha256": "89420835473fd56b043de6264ee7b8a4bff97bffa47f9b28f635980dd5f52fea",
+          "source_scope": "EXACT_HEAD_AND_SINGLE_LOCAL_NATIVE_CASE",
+          "test_count": 1,
+          "test_log_sha256": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6",
+          "test_run_id": "run-stage10-20261230-194059-2e964336:N05"
+        }
+      },
+      "attributes": {
+        "observed_operation": "soul.vagus.regulate@1.0.0",
+        "observed_state": "APPLIED",
+        "phase_scopes": [
+          "PROCESS_LOCAL_FEDERATED_OBSERVATION_ADMISSION_ONLY",
+          "PROCESS_LOCAL_FEDERATED_OBSERVATION_ADMISSION_ONLY",
+          "PROCESS_LOCAL_FEDERATED_OBSERVATION_ADMISSION_ONLY"
+        ],
+        "individual_inheritance": "LACUNA"
+      },
+      "fplr": [
+        {
+          "definition": "Existing local owner",
+          "id": "CAPABILITY-GENEALOGY:n05-native:F",
+          "kind": "FOUNDATION"
+        },
+        {
+          "definition": "Authenticated bilateral effect observation",
+          "id": "CAPABILITY-GENEALOGY:n05-native:P",
+          "kind": "PRINCIPLE"
+        },
+        {
+          "definition": "No effect produces no new fruit",
+          "id": "CAPABILITY-GENEALOGY:n05-native:L",
+          "kind": "LAW"
+        },
+        {
+          "definition": "Observe actual native Vagus/EventBus via existing N01/SARA route",
+          "id": "CAPABILITY-GENEALOGY:n05-native:R",
+          "kind": "RULE"
+        }
+      ],
+      "fplr_provenance": {
+        "registry_blob": "4f77a92b64a192d254635600098c48ad60e531f0",
+        "registry_id": "n05-native",
+        "registry_ref": "N05-61",
+        "state": "EXISTING_TYPED_SOURCE"
+      },
+      "relations": {
+        "ancestral": {
+          "state": "LACUNA",
+          "reason": "No predecessor Sandhi and inherited skill proven in this catalog",
+          "refs": []
+        },
+        "lateral": {
+          "state": "HIPOTESE_COMMON_AUDIT_BATCH_NOT_BIRTH_COHORT",
+          "refs": [
+            "SANDHI-FRUIT:75f2e0ec7d67f99752dd18d436f3ccdcb8ebf311f9b58b21774cd7f898e95d11",
+            "SANDHI-FRUIT:c1c305e86021c02a8d9809c53a6852af65e2d315421e98a9b8fd576510f3bc85",
+            "SANDHI-FRUIT:b3528029d45a9d45d228ec2c05c135f5f91d81926c9fa78731023b49f4cc20ee",
+            "SANDHI-FRUIT:4d953b05922e1d1ba502874da28493b7fd050ae58f3f90f128c7cf2304739063",
+            "SANDHI-FRUIT:75b3016a37db8eab805a19f82e4d563e9158013c4c566ff9262868a05b2e33f7",
+            "SANDHI-FRUIT:c89c38e530f4369f656444b504c807305ea52f7a08836c0f67291432ba3b6634",
+            "SANDHI-FRUIT:18a4e38929fb94d7d270c04dedb9f0520827567e258e8c7435e475d292d6db71",
+            "SANDHI-FRUIT:0031fae8e6a9d8311cfe28594b4378df622922a13836fa5b1f353e870c68e4ff",
+            "SANDHI-FRUIT:3d6e2bff540cb8cf0f7aeced5e9238fdfdfffd444c88fcf71690603c51c54ba8"
+          ],
+          "evidence": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6"
+        },
+        "descendant": {
+          "state": "LACUNA",
+          "reason": "No subsequent child tied to this exact fruit in the catalog",
+          "refs": []
+        }
+      },
+      "herdada": false
+    },
+    {
+      "fruit_id": "SANDHI-FRUIT:c89c38e530f4369f656444b504c807305ea52f7a08836c0f67291432ba3b6634",
+      "identity": "N07",
+      "source_scope": "HISTORICAL_OWNER_LOCAL_EFFECT_CATALOG_REOPEN_NOT_REEXECUTION",
+      "source": {
+        "repo": "divibisoul/Orquestrador-",
+        "head": "448c30493ff153492591090a37d98a0ac61e02c2",
+        "blob": "afa27b9d43e049759615a7494763e8f429cc7adb",
+        "path": "learning/sandhi_observation.go",
+        "catalog_commit": "1970edd66bace521fd2124730ea642ad53af5b5b",
+        "receipt_sha256": "3e5af88ef328431762838e9537471b4b099165107ff344ee5429c017ba8f212d",
+        "registration_sha256": "576e269de920fc0af8f921408961e9f8c0e44d8a074d9a5e2210821c8f79068d",
+        "manifestation_record": {
+          "path": "evidence/N07-manifestation-record.json",
+          "sha256": "395d18e6f7e36d3f55001afc542a7367394e879b66260933d1f3fe699492e82a",
+          "source_scope": "EXACT_HEAD_AND_SINGLE_LOCAL_NATIVE_CASE",
+          "test_count": 1,
+          "test_log_sha256": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6",
+          "test_run_id": "run-stage10-20261230-194059-2e964336:N07"
+        }
+      },
+      "attributes": {
+        "observed_operation": "neural.learn@1.0.0",
+        "observed_state": "APPLIED",
+        "phase_scopes": [
+          "N07_NATIVE_LEARNING_OWNER_LOCAL",
+          "N07_NATIVE_LEARNING_OWNER_LOCAL",
+          "N07_NATIVE_LEARNING_OWNER_LOCAL"
+        ],
+        "individual_inheritance": "LACUNA"
+      },
+      "fplr": [
+        {
+          "definition": "Native learning owner and measured observation precede constitutional classification.",
+          "id": "SANDHI-NATIVE-CANDIDATE:N07:F",
+          "kind": "FOUNDATION"
+        },
+        {
+          "definition": "Observation follows a successful native effect and uses the existing learner, not a second one.",
+          "id": "SANDHI-NATIVE-CANDIDATE:N07:P",
+          "kind": "PRINCIPLE"
+        },
+        {
+          "definition": "No duplicated native learning effect or promotion is established by observation.",
+          "id": "SANDHI-NATIVE-CANDIDATE:N07:L",
+          "kind": "LAW"
+        },
+        {
+          "definition": "Bind the local native learning observation to its input, validation and effect digests without inferring a later typed case.",
+          "id": "SANDHI-NATIVE-CANDIDATE:N07:R",
+          "kind": "RULE"
+        }
+      ],
+      "fplr_provenance": {
+        "not_canonical_rg": true,
+        "registry_id": null,
+        "state": "CANDIDATE_SOURCE_DERIVED"
+      },
+      "relations": {
+        "ancestral": {
+          "state": "LACUNA",
+          "reason": "No predecessor Sandhi and inherited skill proven in this catalog",
+          "refs": []
+        },
+        "lateral": {
+          "state": "HIPOTESE_COMMON_AUDIT_BATCH_NOT_BIRTH_COHORT",
+          "refs": [
+            "SANDHI-FRUIT:75f2e0ec7d67f99752dd18d436f3ccdcb8ebf311f9b58b21774cd7f898e95d11",
+            "SANDHI-FRUIT:c1c305e86021c02a8d9809c53a6852af65e2d315421e98a9b8fd576510f3bc85",
+            "SANDHI-FRUIT:b3528029d45a9d45d228ec2c05c135f5f91d81926c9fa78731023b49f4cc20ee",
+            "SANDHI-FRUIT:4d953b05922e1d1ba502874da28493b7fd050ae58f3f90f128c7cf2304739063",
+            "SANDHI-FRUIT:75b3016a37db8eab805a19f82e4d563e9158013c4c566ff9262868a05b2e33f7",
+            "SANDHI-FRUIT:dc55550fc4aef8a1c2471c29740dde042704f67c9989fa59b1de0be934e8fd87",
+            "SANDHI-FRUIT:18a4e38929fb94d7d270c04dedb9f0520827567e258e8c7435e475d292d6db71",
+            "SANDHI-FRUIT:0031fae8e6a9d8311cfe28594b4378df622922a13836fa5b1f353e870c68e4ff",
+            "SANDHI-FRUIT:3d6e2bff540cb8cf0f7aeced5e9238fdfdfffd444c88fcf71690603c51c54ba8"
+          ],
+          "evidence": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6"
+        },
+        "descendant": {
+          "state": "LACUNA",
+          "reason": "No subsequent child tied to this exact fruit in the catalog",
+          "refs": []
+        }
+      },
+      "herdada": false
+    },
+    {
+      "fruit_id": "SANDHI-FRUIT:18a4e38929fb94d7d270c04dedb9f0520827567e258e8c7435e475d292d6db71",
+      "identity": "N06",
+      "source_scope": "HISTORICAL_OWNER_LOCAL_EFFECT_CATALOG_REOPEN_NOT_REEXECUTION",
+      "source": {
+        "repo": "divibisoul/nextjs-ai-chatbot-2000",
+        "head": "2b7213cb4348d2a4f165311b869c3efe522eed64",
+        "blob": "77b09c7890d98c84a350689e08acf796d726c21e",
+        "path": "lib/soul-mesh/N01CirculationReceiver.ts",
+        "catalog_commit": "1970edd66bace521fd2124730ea642ad53af5b5b",
+        "receipt_sha256": "053f55f8d7208f85396691b5f85a29aee4fad4e68300ed4a5652672dbe969107",
+        "registration_sha256": "5240511158c85e4ddbb934d758604e140511248d8f02f839bcae758b3a698f68",
+        "manifestation_record": {
+          "path": "evidence/N06-manifestation-record.json",
+          "sha256": "00e110f81b10e1038c65c594891ce9e16f382fc0f932b52649ebc990ee8545b2",
+          "source_scope": "EXACT_HEAD_AND_SINGLE_LOCAL_NATIVE_CASE",
+          "test_count": 1,
+          "test_log_sha256": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6",
+          "test_run_id": "run-stage10-20261230-194059-2e964336:N06"
+        }
+      },
+      "attributes": {
+        "observed_operation": "soul.vagus.regulate@1.0.0",
+        "observed_state": "APPLIED",
+        "phase_scopes": [
+          "PROCESS_LOCAL_FEDERATED_OBSERVATION_ADMISSION_ONLY",
+          "PROCESS_LOCAL_FEDERATED_OBSERVATION_ADMISSION_ONLY",
+          "PROCESS_LOCAL_FEDERATED_OBSERVATION_ADMISSION_ONLY"
+        ],
+        "individual_inheritance": "LACUNA"
+      },
+      "fplr": [
+        {
+          "definition": "Existing local owner",
+          "id": "CAPABILITY-GENEALOGY:n06-native:F",
+          "kind": "FOUNDATION"
+        },
+        {
+          "definition": "Authenticated bilateral effect observation",
+          "id": "CAPABILITY-GENEALOGY:n06-native:P",
+          "kind": "PRINCIPLE"
+        },
+        {
+          "definition": "No effect produces no new fruit",
+          "id": "CAPABILITY-GENEALOGY:n06-native:L",
+          "kind": "LAW"
+        },
+        {
+          "definition": "Observe actual native Vagus/EventBus via existing N01/SARA route",
+          "id": "CAPABILITY-GENEALOGY:n06-native:R",
+          "kind": "RULE"
+        }
+      ],
+      "fplr_provenance": {
+        "native_blob_ancestry": {
+          "head": "3163c485f95fbacc831a5295be2ecd38b3621d55",
+          "same_observer_blob": "0713664c462f4c8c2579cc1e26949b1118b38af8",
+          "same_receiver_blob": "77b09c7890d98c84a350689e08acf796d726c21e"
+        },
+        "registry_blob": "4f77a92b64a192d254635600098c48ad60e531f0",
+        "registry_id": "n06-native",
+        "registry_ref": "N06-55",
+        "state": "EXISTING_TYPED_SOURCE"
+      },
+      "relations": {
+        "ancestral": {
+          "state": "LACUNA",
+          "reason": "No predecessor Sandhi and inherited skill proven in this catalog",
+          "refs": []
+        },
+        "lateral": {
+          "state": "HIPOTESE_COMMON_AUDIT_BATCH_NOT_BIRTH_COHORT",
+          "refs": [
+            "SANDHI-FRUIT:75f2e0ec7d67f99752dd18d436f3ccdcb8ebf311f9b58b21774cd7f898e95d11",
+            "SANDHI-FRUIT:c1c305e86021c02a8d9809c53a6852af65e2d315421e98a9b8fd576510f3bc85",
+            "SANDHI-FRUIT:b3528029d45a9d45d228ec2c05c135f5f91d81926c9fa78731023b49f4cc20ee",
+            "SANDHI-FRUIT:4d953b05922e1d1ba502874da28493b7fd050ae58f3f90f128c7cf2304739063",
+            "SANDHI-FRUIT:75b3016a37db8eab805a19f82e4d563e9158013c4c566ff9262868a05b2e33f7",
+            "SANDHI-FRUIT:dc55550fc4aef8a1c2471c29740dde042704f67c9989fa59b1de0be934e8fd87",
+            "SANDHI-FRUIT:c89c38e530f4369f656444b504c807305ea52f7a08836c0f67291432ba3b6634",
+            "SANDHI-FRUIT:0031fae8e6a9d8311cfe28594b4378df622922a13836fa5b1f353e870c68e4ff",
+            "SANDHI-FRUIT:3d6e2bff540cb8cf0f7aeced5e9238fdfdfffd444c88fcf71690603c51c54ba8"
+          ],
+          "evidence": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6"
+        },
+        "descendant": {
+          "state": "LACUNA",
+          "reason": "No subsequent child tied to this exact fruit in the catalog",
+          "refs": []
+        }
+      },
+      "herdada": false
+    },
+    {
+      "fruit_id": "SANDHI-FRUIT:0031fae8e6a9d8311cfe28594b4378df622922a13836fa5b1f353e870c68e4ff",
+      "identity": "SARA",
+      "source_scope": "HISTORICAL_OWNER_LOCAL_EFFECT_CATALOG_REOPEN_NOT_REEXECUTION",
+      "source": {
+        "repo": "divibisoul/SARA",
+        "head": "4105abf5054aefba3558027d66a851dfec03f7a6",
+        "blob": "d29b8e3e82a70ac6504d55b8ffe4ff5c5cea1b06",
+        "path": "src/sara/ccro/logical_owner_observation.py",
+        "catalog_commit": "1970edd66bace521fd2124730ea642ad53af5b5b",
+        "receipt_sha256": "816298770b924f70ab3ab76344f024c94ac8e14062df01b0577082229c8011c5",
+        "registration_sha256": "0ca216de358dbfcf326001ad226b1ce5e055ef308d326ff4c004036420c66d34",
+        "manifestation_record": null
+      },
+      "attributes": {
+        "observed_operation": "soul.vagus.regulate@1.0.0",
+        "observed_state": "APPLIED",
+        "phase_scopes": [
+          "PROCESS_LOCAL_NATIVE_VAGUS_ADMISSION_ONLY",
+          "PROCESS_LOCAL_NATIVE_VAGUS_ADMISSION_ONLY",
+          "PROCESS_LOCAL_NATIVE_VAGUS_ADMISSION_ONLY"
+        ],
+        "individual_inheritance": "LACUNA"
+      },
+      "fplr": [
+        {
+          "definition": "SARA is an existing logical owner with native Vagus admission in its own namespace.",
+          "id": "SANDHI-NATIVE-CANDIDATE:SARA:F",
+          "kind": "FOUNDATION"
+        },
+        {
+          "definition": "Observe an applied change in the same owner scope, keep CCRO distinction.",
+          "id": "SANDHI-NATIVE-CANDIDATE:SARA:P",
+          "kind": "PRINCIPLE"
+        },
+        {
+          "definition": "Unchanged admission and recursive event consumption do not produce another observation.",
+          "id": "SANDHI-NATIVE-CANDIDATE:SARA:L",
+          "kind": "LAW"
+        },
+        {
+          "definition": "Use the bounded logical owner source once, with actual admission before/after and no retry.",
+          "id": "SANDHI-NATIVE-CANDIDATE:SARA:R",
+          "kind": "RULE"
+        }
+      ],
+      "fplr_provenance": {
+        "not_canonical_rg": true,
+        "registry_id": null,
+        "state": "CANDIDATE_SOURCE_DERIVED"
+      },
+      "relations": {
+        "ancestral": {
+          "state": "LACUNA",
+          "reason": "No predecessor Sandhi and inherited skill proven in this catalog",
+          "refs": []
+        },
+        "lateral": {
+          "state": "HIPOTESE_COMMON_AUDIT_BATCH_NOT_BIRTH_COHORT",
+          "refs": [
+            "SANDHI-FRUIT:75f2e0ec7d67f99752dd18d436f3ccdcb8ebf311f9b58b21774cd7f898e95d11",
+            "SANDHI-FRUIT:c1c305e86021c02a8d9809c53a6852af65e2d315421e98a9b8fd576510f3bc85",
+            "SANDHI-FRUIT:b3528029d45a9d45d228ec2c05c135f5f91d81926c9fa78731023b49f4cc20ee",
+            "SANDHI-FRUIT:4d953b05922e1d1ba502874da28493b7fd050ae58f3f90f128c7cf2304739063",
+            "SANDHI-FRUIT:75b3016a37db8eab805a19f82e4d563e9158013c4c566ff9262868a05b2e33f7",
+            "SANDHI-FRUIT:dc55550fc4aef8a1c2471c29740dde042704f67c9989fa59b1de0be934e8fd87",
+            "SANDHI-FRUIT:c89c38e530f4369f656444b504c807305ea52f7a08836c0f67291432ba3b6634",
+            "SANDHI-FRUIT:18a4e38929fb94d7d270c04dedb9f0520827567e258e8c7435e475d292d6db71",
+            "SANDHI-FRUIT:3d6e2bff540cb8cf0f7aeced5e9238fdfdfffd444c88fcf71690603c51c54ba8"
+          ],
+          "evidence": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6"
+        },
+        "descendant": {
+          "state": "LACUNA",
+          "reason": "No subsequent child tied to this exact fruit in the catalog",
+          "refs": []
+        }
+      },
+      "herdada": false
+    },
+    {
+      "fruit_id": "SANDHI-FRUIT:3d6e2bff540cb8cf0f7aeced5e9238fdfdfffd444c88fcf71690603c51c54ba8",
+      "identity": "CCRO",
+      "source_scope": "HISTORICAL_OWNER_LOCAL_EFFECT_CATALOG_REOPEN_NOT_REEXECUTION",
+      "source": {
+        "repo": "divibisoul/SARA",
+        "head": "4105abf5054aefba3558027d66a851dfec03f7a6",
+        "blob": "d29b8e3e82a70ac6504d55b8ffe4ff5c5cea1b06",
+        "path": "src/sara/ccro/logical_owner_observation.py",
+        "catalog_commit": "1970edd66bace521fd2124730ea642ad53af5b5b",
+        "receipt_sha256": "9e2c53fa2caba6c6f124271317604dbb5b845bc424bd07be877b797ef2813401",
+        "registration_sha256": "8bc3ba43136a1a9c24828647194b943b04c643e8e30597988179f3a84a37a86e",
+        "manifestation_record": null
+      },
+      "attributes": {
+        "observed_operation": "soul.vagus.regulate@1.0.0",
+        "observed_state": "APPLIED",
+        "phase_scopes": [
+          "PROCESS_LOCAL_NATIVE_VAGUS_ADMISSION_ONLY",
+          "PROCESS_LOCAL_NATIVE_VAGUS_ADMISSION_ONLY",
+          "PROCESS_LOCAL_NATIVE_VAGUS_ADMISSION_ONLY"
+        ],
+        "individual_inheritance": "LACUNA"
+      },
+      "fplr": [
+        {
+          "definition": "CCRO logical owner identity remains distinct inside the SARA-hosted runtime.",
+          "id": "SANDHI-NATIVE-CANDIDATE:CCRO:F",
+          "kind": "FOUNDATION"
+        },
+        {
+          "definition": "Observe the CCRO native logical admission scope, not a claim of entire engine operation.",
+          "id": "SANDHI-NATIVE-CANDIDATE:CCRO:P",
+          "kind": "PRINCIPLE"
+        },
+        {
+          "definition": "Unchanged admission and recursive event consumption do not produce another observation.",
+          "id": "SANDHI-NATIVE-CANDIDATE:CCRO:L",
+          "kind": "LAW"
+        },
+        {
+          "definition": "Use the bounded CCRO logical owner source through existing SARA host, without conflating owner or repeating effect.",
+          "id": "SANDHI-NATIVE-CANDIDATE:CCRO:R",
+          "kind": "RULE"
+        }
+      ],
+      "fplr_provenance": {
+        "not_canonical_rg": true,
+        "registry_id": null,
+        "state": "CANDIDATE_SOURCE_DERIVED"
+      },
+      "relations": {
+        "ancestral": {
+          "state": "LACUNA",
+          "reason": "No predecessor Sandhi and inherited skill proven in this catalog",
+          "refs": []
+        },
+        "lateral": {
+          "state": "HIPOTESE_COMMON_AUDIT_BATCH_NOT_BIRTH_COHORT",
+          "refs": [
+            "SANDHI-FRUIT:75f2e0ec7d67f99752dd18d436f3ccdcb8ebf311f9b58b21774cd7f898e95d11",
+            "SANDHI-FRUIT:c1c305e86021c02a8d9809c53a6852af65e2d315421e98a9b8fd576510f3bc85",
+            "SANDHI-FRUIT:b3528029d45a9d45d228ec2c05c135f5f91d81926c9fa78731023b49f4cc20ee",
+            "SANDHI-FRUIT:4d953b05922e1d1ba502874da28493b7fd050ae58f3f90f128c7cf2304739063",
+            "SANDHI-FRUIT:75b3016a37db8eab805a19f82e4d563e9158013c4c566ff9262868a05b2e33f7",
+            "SANDHI-FRUIT:dc55550fc4aef8a1c2471c29740dde042704f67c9989fa59b1de0be934e8fd87",
+            "SANDHI-FRUIT:c89c38e530f4369f656444b504c807305ea52f7a08836c0f67291432ba3b6634",
+            "SANDHI-FRUIT:18a4e38929fb94d7d270c04dedb9f0520827567e258e8c7435e475d292d6db71",
+            "SANDHI-FRUIT:0031fae8e6a9d8311cfe28594b4378df622922a13836fa5b1f353e870c68e4ff"
+          ],
+          "evidence": "91f40e6a7e92d9866a28e19198e64c296c8d1651d04a41afe6735820ee8c67f6"
+        },
+        "descendant": {
+          "state": "LACUNA",
+          "reason": "No subsequent child tied to this exact fruit in the catalog",
+          "refs": []
+        }
+      },
+      "herdada": false
+    },
+    {
+      "fruit_id": "SANDHI-FRUIT:e2a30b10c3a38e8fc44526a23f872fb5763bfbe83b9c9adc9137c6fccb315e07",
+      "identity": "Matriz 1–9",
+      "source_scope": "LOCAL_RECORDED_CYCLE_PREDECESSOR",
+      "source": {
+        "job": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52894682153/job/163754878628",
+        "ref": "SANDHI-FRUIT:e2a30b10c3a38e8fc44526a23f872fb5763bfbe83b9c9adc9137c6fccb315e07"
+      },
+      "attributes": {
+        "preventive": "SOURCE_RECORD_VALIDATION",
+        "generative": "FIRST_LOCAL_MATRIX_CYCLE",
+        "individual_inheritance": "LACUNA"
+      },
+      "fplr": [
+        {
+          "id": "F1.E",
+          "kind": "foundations",
+          "definition": "Nada existe isolado; toda possibilidade exige consciência criadora (Brahmā) inseparável da inteligibilidade expressiva (Sarasvatī), assim como fogo e calor."
+        },
+        {
+          "id": "F1.M",
+          "kind": "foundations",
+          "definition": "Toda relação nasce como espaço aberto e primeiro registro articulado; nenhuma relação pode ser afirmada sem diferenciação clara dos polos e sem lastro de existência."
+        },
+        {
+          "id": "P1.1",
+          "kind": "principles",
+          "definition": "Nenhuma possibilidade se sustenta sem palavra, discernimento e critério de verdade sem ambiguidade."
+        },
+        {
+          "id": "P1.2",
+          "kind": "principles",
+          "definition": "Separar os polos para compreendê-los, mantendo a consciência de que ambos pertencem à mesma energia."
+        },
+        {
+          "id": "P1.3",
+          "kind": "principles",
+          "definition": "A ideia só se torna princípio vivo quando passa pelo corte que remove a ambiguidade estéril e fixa sua identidade articulada."
+        },
+        {
+          "id": "L1.1",
+          "kind": "laws",
+          "definition": "Tudo o que surge no Campo exige diferenciação sem fragmentação; o primeiro ato é abrir espaço relacional e nomear com precisão."
+        },
+        {
+          "id": "L1.2",
+          "kind": "laws",
+          "definition": "Toda relação dual real gera um terceiro elemento vivo (fruto) que unifica os polos sem apagá-los; relação que não gera fruto é estéril e volta à investigação."
+        },
+        {
+          "id": "L1.3",
+          "kind": "laws",
+          "definition": "A proporção dual-triúna da abertura (B–S) repete-se identicamente no micro-evento, no módulo meso e no macro-sistema."
+        },
+        {
+          "id": "R1.1",
+          "kind": "rules",
+          "definition": "Levantar Fundamentos, Princípios, Leis e Regras de cada par antes de preencher células; onde faltar fundamento declarado, registrar LACUNA, nunca PLACA."
+        },
+        {
+          "id": "R1.2",
+          "kind": "rules",
+          "definition": "Em cada par dual, identificar explicitamente o polo estruturante (Puruṣa) e o polo manifestador (Prakṛti) antes de declarar o fruto."
+        },
+        {
+          "id": "R1.3",
+          "kind": "rules",
+          "definition": "Classificar rigorosamente cada registro como REAL, HIPÓTESE, PROJETADO, BLOQUEADO ou NÃO MENSURÁVEL/LACUNA."
+        }
+      ],
+      "relations": {
+        "ancestral": {
+          "state": "LACUNA",
+          "reason": "Earlier manifested origin not proven",
+          "refs": []
+        },
+        "lateral": {
+          "state": "LACUNA",
+          "reason": "No declared birth cohort",
+          "refs": []
+        },
+        "descendant": {
+          "state": "REAL_LOCAL_CYCLE_SUCCESSOR_NOT_NATIVE_SKILL",
+          "refs": [
+            "SANDHI-FRUIT:f76262b72cc16616f654ee78f6d76995e3fe5c6ce6f3eb34b53685ebccc8d5b8"
+          ],
+          "evidence": "e39898301a7114c90bfe0ca985726ee0ef0b33d11c78a7a3935898e9096a81f4"
+        }
+      },
+      "herdada": false
+    },
+    {
+      "fruit_id": "SANDHI-FRUIT:f76262b72cc16616f654ee78f6d76995e3fe5c6ce6f3eb34b53685ebccc8d5b8",
+      "identity": "Matriz 10–18",
+      "source_scope": "LOCAL_INDEX_RECOVERY",
+      "source": {
+        "job": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52894682153/job/163754878628",
+        "record_sha256": "e39898301a7114c90bfe0ca985726ee0ef0b33d11c78a7a3935898e9096a81f4",
+        "snapshot_sha256": "eefc1e93b09306b76701c49486a5134a0bbaab360362d894fc17f29e0922d839"
+      },
+      "attributes": {
+        "preventive": {
+          "ambiguous_held": 3,
+          "healthy_unchanged": true,
+          "mutant_policy_rejected": true,
+          "raw_repair": false,
+          "rechecked": 9,
+          "single_omissions_recovered": 9,
+          "tested_ids_sha256": "34b01ee80e5b71367a3bbdd463a2869ae17a49ebf06e855513a431d8a8b41645"
+        },
+        "generative": "9 derived omitted references reconstructed",
+        "individual_inheritance": "LACUNA"
+      },
+      "fplr": [
+        {
+          "id": "F2.E",
+          "kind": "foundations",
+          "definition": "Nenhum fruto isolado basta a si mesmo; os frutos dos três núcleos precisam circular, fecundar-se mutuamente e sustentar o todo."
+        },
+        {
+          "id": "F2.M",
+          "kind": "foundations",
+          "definition": "Toda relação entre frutos exige reciprocidade medida por intensidade, profundidade, custo, tempo e fruto verificável; sem prova, o fruto volta para releitura."
+        },
+        {
+          "id": "P2.1",
+          "kind": "principles",
+          "definition": "O propósito compreendido (B–S) deve ganhar raízes, valores inegociáveis e sustento no tempo (V–L), sem contradição entre discurso e cuidado."
+        },
+        {
+          "id": "P2.2",
+          "kind": "principles",
+          "definition": "Preservação da identidade somada à nutrição recíproca; nenhuma relação se mantém se o custo destruir uma das partes."
+        },
+        {
+          "id": "P2.3",
+          "kind": "principles",
+          "definition": "O corte (Śiva–Śakti) deve libertar a essência para novo ciclo (B–S) sem destruir a identidade construída."
+        },
+        {
+          "id": "L2.1",
+          "kind": "laws",
+          "definition": "Nenhuma relação entre frutos se mantém se o custo exaurir a base ou romper a coerência dos princípios; a saúde do nó mede-se pela qualidade contínua dos frutos."
+        },
+        {
+          "id": "L2.2",
+          "kind": "laws",
+          "definition": "Quando múltiplos frutos ou regras situadas derivam da mesma assinatura de tensão, fundem-se em um único Fundamento gerador; as regras antigas não são apagadas, mas rebaixadas a vetores de contexto."
+        },
+        {
+          "id": "L2.3",
+          "kind": "laws",
+          "definition": "Todo resultado validado de um ciclo menor (com evidência verificável) é promovido automaticamente a base axiomática do ciclo superior."
+        },
+        {
+          "id": "R2.1",
+          "kind": "rules",
+          "definition": "A partir do novo Fundamento unificado e dos parâmetros de contexto, o sistema deve reconstruir 100% do comportamento exato que as regras/frutos antigos tinham nos cenários originais. Se sim, sela; se não, isola a diferença como novo polo dual e volta à investigação."
+        },
+        {
+          "id": "R2.2",
+          "kind": "rules",
+          "definition": "Medir intensidade, profundidade, custo, tempo e evidência (SHA-256/rastro) antes de validar qualquer fruto composto."
+        },
+        {
+          "id": "R2.3",
+          "kind": "rules",
+          "definition": "Antes de consolidar qualquer cruzamento ou retenção, verificar se a solução protege o ecossistema inteiro ou apenas empurra o gargalo para o módulo vizinho."
+        }
+      ],
+      "relations": {
+        "ancestral": {
+          "state": "REAL_LOCAL_CYCLE_PREDECESSOR_NOT_NATIVE_SKILL",
+          "refs": [
+            "SANDHI-FRUIT:e2a30b10c3a38e8fc44526a23f872fb5763bfbe83b9c9adc9137c6fccb315e07"
+          ],
+          "evidence": "e39898301a7114c90bfe0ca985726ee0ef0b33d11c78a7a3935898e9096a81f4"
+        },
+        "lateral": {
+          "state": "LACUNA",
+          "reason": "No declared birth cohort",
+          "refs": []
+        },
+        "descendant": {
+          "state": "LACUNA",
+          "reason": "19–27 not yet registered",
+          "refs": []
+        }
+      },
+      "herdada": false
+    },
+    {
+      "fruit_id": "SANDHI-FRUIT:867808a7e10aa0bfb5c8dc79b8176e156cb38cab6dcf046f8f2a63e4b4ba11b9",
+      "identity": "Processamento de Dados",
+      "source_scope": "LOCAL_DISCIPLINE_SOURCE_RECORD_NOT_INHERITED_TARGET",
+      "source": {
+        "job": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52892482446/job/163747592418",
+        "record_sha256": "029f84a3c895470a8edf7ad07bc296f0f7b6c2001a4443f13e83071e41bf4d2a"
+      },
+      "attributes": {
+        "preventive": "REJECT_SOURCE_OMISSION",
+        "generative": "RECONSTRUCT_4_RAW_RECORDS_BYTE_IDENTICAL"
+      },
+      "fplr": [
+        {
+          "id": "DF-F04",
+          "kind": "FOUNDATION",
+          "label": "DF-F04 — Informação e representação",
+          "status": "CANDIDATE",
+          "source_detail_state": "SUMMARY_ONLY",
+          "source_record": {
+            "id": "DF-F04",
+            "name": "Informação e representação",
+            "meaning": "Dados representam aspectos de um domínio, mas não esgotam o domínio representado.",
+            "relations_to_investigate": "Semântica, modelos, schemas, embeddings, conhecimento."
+          },
+          "provenance_refs": [
+            "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+          ],
+          "evidence_refs": []
+        },
+        {
+          "id": "DF-P04",
+          "kind": "PRINCIPLE",
+          "label": "DF-P04 — Preservar proveniência e linhagem dos dados.",
+          "status": "CANDIDATE",
+          "source_detail_state": "SUMMARY_ONLY",
+          "source_record": {
+            "id": "DF-P04",
+            "principle": "Preservar proveniência e linhagem dos dados.",
+            "discipline_of_origin": "Engenharia de dados, ciência aberta.",
+            "application_to_soul": "Cada F/P/L/R deve apontar para fonte, versão, trecho e cadeia de transformação."
+          },
+          "provenance_refs": [
+            "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+          ],
+          "evidence_refs": [],
+          "source_support_state": "PARTIAL_VALIDATED",
+          "source_support_edge_ids": [
+            "XW-SRC02-DF-P04",
+            "XW-SRC03-DF-P04"
+          ]
+        },
+        {
+          "id": "DF-L08",
+          "kind": "LAW",
+          "label": "DF-L08 — Conformidade com especificação não é demonstrada apenas pela existência do documento ou do código.",
+          "status": "CANDIDATE",
+          "source_detail_state": "SUMMARY_ONLY",
+          "law_kind": "SOFTWARE",
+          "source_record": {
+            "id": "DF-L08",
+            "law_kind": "SOFTWARE",
+            "formulation": "Conformidade com especificação não é demonstrada apenas pela existência do documento ou do código.",
+            "scope_and_consequence": "Exigir testes, execução observada e critérios de aceitação."
+          },
+          "provenance_refs": [
+            "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+          ],
+          "evidence_refs": []
+        },
+        {
+          "id": "DF-R10",
+          "kind": "RULE",
+          "label": "DF-R10 — Toda promoção de estado deve apontar para evidência adequada ao estado pretendido.",
+          "status": "CANDIDATE",
+          "source_detail_state": "SUMMARY_ONLY",
+          "source_record": {
+            "id": "DF-R10",
+            "rule": "Toda promoção de estado deve apontar para evidência adequada ao estado pretendido.",
+            "criterion_of_compliance": "RECEIVED ≠ CANDIDATE ≠ IMPLEMENTED ≠ TESTED ≠ OBSERVED ≠ VALIDATED."
+          },
+          "provenance_refs": [
+            "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+          ],
+          "evidence_refs": []
+        }
+      ],
+      "relations": {
+        "ancestral": {
+          "state": "LACUNA",
+          "reason": "Underlying FPLR primary source records, not a proven predecessor Sandhi",
+          "refs": []
+        },
+        "lateral": {
+          "state": "HIPOTESE_SHARED_SOURCE_PILOT_NOT_BIRTH_COHORT",
+          "refs": [
+            "SANDHI-FRUIT:8d059930abdad5fb8dd646ed555fed30a22ca1b974eba8d70dc5a415e6857d6e"
+          ]
+        },
+        "descendant": {
+          "state": "REAL_SOURCE_USED_IN_ROOT_REVIEW_NOT_CAUSAL_HERITAGE",
+          "refs": [
+            "SANDHI-FRUIT:33a7aaf57cfa8575648cfa07d84a8523298175f465747e0660ba23972622767f"
+          ],
+          "evidence": "5bc5d8c0e1512257ec25e403f47479a21ac42a0e92f19e7e60633c7f64854fad"
+        }
+      },
+      "herdada": false
+    },
+    {
+      "fruit_id": "SANDHI-FRUIT:8d059930abdad5fb8dd646ed555fed30a22ca1b974eba8d70dc5a415e6857d6e",
+      "identity": "Ciência da Computação",
+      "source_scope": "LOCAL_DISCIPLINE_SOURCE_RECORD_NOT_INHERITED_TARGET",
+      "source": {
+        "job": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52892482446/job/163747592418",
+        "record_sha256": "d440203d26ae0818ea627c1b35e30fced407be8837f8a23d914c769457f2e75c"
+      },
+      "attributes": {
+        "preventive": "REJECT_REVERSE_OR_EQUAL_LOGICAL_ORDER",
+        "generative": "OBSERVED_FORWARD_LOGICAL_PRECEDENCE_NOT_CAUSAL"
+      },
+      "fplr": [
+        {
+          "id": "DF-F02",
+          "kind": "FOUNDATION",
+          "label": "DF-F02 — Relação tipada",
+          "status": "CANDIDATE",
+          "source_detail_state": "SUMMARY_ONLY",
+          "source_record": {
+            "id": "DF-F02",
+            "name": "Relação tipada",
+            "meaning": "Relações têm identidade, direção, tipo, contexto e proveniência próprios.",
+            "relations_to_investigate": "Grafos, hipergrafos, dependências, causalidade, composição."
+          },
+          "provenance_refs": [
+            "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+          ],
+          "evidence_refs": []
+        },
+        {
+          "id": "DF-P09",
+          "kind": "PRINCIPLE",
+          "label": "DF-P09 — Tratar ciclos relacionais e causalidade temporal separadamente.",
+          "status": "CANDIDATE",
+          "source_detail_state": "SUMMARY_ONLY",
+          "source_record": {
+            "id": "DF-P09",
+            "principle": "Tratar ciclos relacionais e causalidade temporal separadamente.",
+            "discipline_of_origin": "Teoria dos grafos, event sourcing.",
+            "application_to_soul": "Grafo pode conter ciclos; sequência de eventos preserva ordem e causalidade."
+          },
+          "provenance_refs": [
+            "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+          ],
+          "evidence_refs": []
+        },
+        {
+          "id": "DF-L14",
+          "kind": "LAW",
+          "label": "DF-L14 — Correlação, precedência temporal e causalidade são afirmações diferentes.",
+          "status": "CANDIDATE",
+          "source_detail_state": "SUMMARY_ONLY",
+          "law_kind": "CAUSAL_INFERENCE",
+          "source_record": {
+            "id": "DF-L14",
+            "law_kind": "CAUSAL_INFERENCE",
+            "formulation": "Correlação, precedência temporal e causalidade são afirmações diferentes.",
+            "scope_and_consequence": "Arestas causais exigem desenho causal e evidência compatíveis."
+          },
+          "provenance_refs": [
+            "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+          ],
+          "evidence_refs": []
+        },
+        {
+          "id": "DF-R03",
+          "kind": "RULE",
+          "label": "DF-R03 — Toda relação deve declarar tipo, direção, contexto, proveniência e estado de evidência.",
+          "status": "CANDIDATE",
+          "source_detail_state": "SUMMARY_ONLY",
+          "source_record": {
+            "id": "DF-R03",
+            "rule": "Toda relação deve declarar tipo, direção, contexto, proveniência e estado de evidência.",
+            "criterion_of_compliance": "Aresta validada; sem equivalência lexical implícita."
+          },
+          "provenance_refs": [
+            "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+          ],
+          "evidence_refs": []
+        }
+      ],
+      "relations": {
+        "ancestral": {
+          "state": "LACUNA",
+          "reason": "Underlying FPLR primary source records, not a proven predecessor Sandhi",
+          "refs": []
+        },
+        "lateral": {
+          "state": "HIPOTESE_SHARED_SOURCE_PILOT_NOT_BIRTH_COHORT",
+          "refs": [
+            "SANDHI-FRUIT:867808a7e10aa0bfb5c8dc79b8176e156cb38cab6dcf046f8f2a63e4b4ba11b9"
+          ]
+        },
+        "descendant": {
+          "state": "REAL_SOURCE_USED_IN_ROOT_REVIEW_NOT_CAUSAL_HERITAGE",
+          "refs": [
+            "SANDHI-FRUIT:33a7aaf57cfa8575648cfa07d84a8523298175f465747e0660ba23972622767f"
+          ],
+          "evidence": "5bc5d8c0e1512257ec25e403f47479a21ac42a0e92f19e7e60633c7f64854fad"
+        }
+      },
+      "herdada": false
+    },
+    {
+      "fruit_id": "SANDHI-FRUIT:acd8eabee9067350cb4fc78a10a97f22e66b06f67d3fb6aea32f127e46544a16",
+      "identity": "Redes Neurais",
+      "source_scope": "LOCAL_OPERATIONAL_SOURCE_REOPEN_NOT_HERITAGE",
+      "source": {
+        "job": "https://github.com/divibisoul/Orquestrador-/actions/runs/52892815660/job/163748711730",
+        "record_sha256": "2304cb0fd50ca64b907b6d4445952dd1ba5bec5be63dff18b6ebc25e6f5546cb",
+        "inheritance_sha256": "77596a6654257d7f754f56ed96a46bfcf9a9210848247d8d3c52755d44300a72"
+      },
+      "attributes": {
+        "preventive": "SOURCE_BINDING_CHECKED_NOT_PROOF_OF_COMPLETE_IMMUNITY",
+        "generative": "FPLR reference projection to both poles, not learning",
+        "source_ref_count": 4
+      },
+      "fplr": [
+        {
+          "kind": "F",
+          "source_ref_sha256": "209204e3775eaddffd742b7b8dbcab8e5e73a37ba3251c7b04a48ca40ee46820",
+          "scope": "ACTUAL_SOURCE_REFERENCE_NOT_INDIVIDUAL_ATTRIBUTE_PROOF"
+        },
+        {
+          "kind": "L",
+          "source_ref_sha256": "a5d5b641ffd2104cc7f9bad961697170256013aa8a57adc62e3960d2a4964046",
+          "scope": "ACTUAL_SOURCE_REFERENCE_NOT_INDIVIDUAL_ATTRIBUTE_PROOF"
+        },
+        {
+          "kind": "P",
+          "source_ref_sha256": "2a634f627d37bed69da4f47e14c5f9e8464ffbc38a1a0a9c39fa1b9c440219b7",
+          "scope": "ACTUAL_SOURCE_REFERENCE_NOT_INDIVIDUAL_ATTRIBUTE_PROOF"
+        },
+        {
+          "kind": "R",
+          "source_ref_sha256": "afed2991903152c94b93a9bae0a689fda6b3413f7f478d1de57452d141c0e44b",
+          "scope": "ACTUAL_SOURCE_REFERENCE_NOT_INDIVIDUAL_ATTRIBUTE_PROOF"
+        }
+      ],
+      "relations": {
+        "ancestral": {
+          "state": "LACUNA",
+          "reason": "No predecessor fruit proven",
+          "refs": []
+        },
+        "lateral": {
+          "state": "HIPOTESE_SHARED_SOURCE_REVIEW_NOT_BIRTH_COHORT",
+          "refs": [
+            "SANDHI-FRUIT:9d772a283e3b20c2dcfcf0cb90a574a5f735e8484426d67cd83791dd2c26e984"
+          ]
+        },
+        "descendant": {
+          "state": "LACUNA",
+          "reason": "Proof of inherited attribute in destination pending; review reference not descendant",
+          "refs": []
+        }
+      },
+      "herdada": false
+    },
+    {
+      "fruit_id": "SANDHI-FRUIT:9d772a283e3b20c2dcfcf0cb90a574a5f735e8484426d67cd83791dd2c26e984",
+      "identity": "SuperAGI",
+      "source_scope": "LOCAL_OPERATIONAL_SOURCE_REOPEN_NOT_HERITAGE",
+      "source": {
+        "job": "https://github.com/divibisoul/Orquestrador-/actions/runs/52892815660/job/163748711730",
+        "record_sha256": "6456faac0c8459a20a284436a92146a134f956e86de310ffe4eb3cb59f76260e",
+        "inheritance_sha256": "77596a6654257d7f754f56ed96a46bfcf9a9210848247d8d3c52755d44300a72"
+      },
+      "attributes": {
+        "preventive": "SOURCE_BINDING_CHECKED_NOT_PROOF_OF_COMPLETE_IMMUNITY",
+        "generative": "FPLR reference projection to both poles, not learning",
+        "source_ref_count": 4
+      },
+      "fplr": [
+        {
+          "kind": "F",
+          "source_ref_sha256": "4bd94609ede5bf307763e195fc840e7c0a98577464448eea17760c757e246a95",
+          "scope": "ACTUAL_SOURCE_REFERENCE_NOT_INDIVIDUAL_ATTRIBUTE_PROOF"
+        },
+        {
+          "kind": "L",
+          "source_ref_sha256": "379e80152ef1a95d77431143ffb92049518cf6f842eec38b820e30339f5290d9",
+          "scope": "ACTUAL_SOURCE_REFERENCE_NOT_INDIVIDUAL_ATTRIBUTE_PROOF"
+        },
+        {
+          "kind": "P",
+          "source_ref_sha256": "73fa09748b5e6b5244c520a81f1798d5cc2403c2fc5008dc0ab51245eefe6afa",
+          "scope": "ACTUAL_SOURCE_REFERENCE_NOT_INDIVIDUAL_ATTRIBUTE_PROOF"
+        },
+        {
+          "kind": "R",
+          "source_ref_sha256": "e6f25b4704fd907da581d40ea99988c66c2c1ca3d32680ef49586a0efb0399ae",
+          "scope": "ACTUAL_SOURCE_REFERENCE_NOT_INDIVIDUAL_ATTRIBUTE_PROOF"
+        }
+      ],
+      "relations": {
+        "ancestral": {
+          "state": "LACUNA",
+          "reason": "No predecessor fruit proven",
+          "refs": []
+        },
+        "lateral": {
+          "state": "HIPOTESE_SHARED_SOURCE_REVIEW_NOT_BIRTH_COHORT",
+          "refs": [
+            "SANDHI-FRUIT:acd8eabee9067350cb4fc78a10a97f22e66b06f67d3fb6aea32f127e46544a16"
+          ]
+        },
+        "descendant": {
+          "state": "LACUNA",
+          "reason": "Proof of inherited attribute in destination pending; review reference not descendant",
+          "refs": []
+        }
+      },
+      "herdada": false
+    },
+    {
+      "fruit_id": "SANDHI-FRUIT:33a7aaf57cfa8575648cfa07d84a8523298175f465747e0660ba23972622767f",
+      "identity": "Matriz ↔ Máquina: revisão de absorção",
+      "source_scope": "LIVE_LOCAL_EXECUTED_OWNER_REVIEW_NOT_NATIVE_LEARNING",
+      "source": {
+        "job": "https://github.com/divibisoul/Orquestrador-/actions/runs/52898751794/job/163768097685",
+        "heads": {
+          "CCRO": "41a09108f79b9b34d77f183de5f35cb92003a1a1",
+          "N01": "0adc333fc2768930104024f51505507447337ab8",
+          "N07": "a723ffa7d1d5ff09da3c10b5ebb2d6ced410c3ed"
+        },
+        "record_sha256": "5c875d32f27188f8afd2ea80ca3c97debee3527d648d4f4ff23de439fb8e794f",
+        "summary_sha256": "32c2c3559365a6bf338c7fe942da1e063410642af7a5e958eb5926e8ed2fec5b"
+      },
+      "attributes": {
+        "preventive": [
+          {
+            "body_sha256": "ad63c756a24204b50aa5bf963b455e6f7f849b31d0f5fc01a843aa75bb9473cc",
+            "gateway_disposition": "SOUL_MESH_REMOTE_ERROR:N07:502:MATRIX_ORDER_ROLE_INVALID",
+            "scope": "SOURCE_VERIFIED_GATEWAY_DISPOSITION_OBSERVATION"
+          },
+          {
+            "body_sha256": "52c2fb1dd3a8b5d878529816b1dc7b69171bbe9c5db5f727ad80261de8a0206e",
+            "gateway_disposition": "SOUL_MESH_REMOTE_ERROR:N07:502:MATRIX_ORDER_ROLE_INVALID",
+            "scope": "SOURCE_VERIFIED_GATEWAY_DISPOSITION_OBSERVATION"
+          },
+          {
+            "body_sha256": "e42b8fb27ed653ede03924c7797bc90228d8a75ae9f262dd097052b4845a2caf",
+            "gateway_disposition": "SOUL_MESH_REMOTE_ERROR:N07:502:MATRIX_ABSORPTION_DUAL_REQUIRED",
+            "scope": "SOURCE_VERIFIED_GATEWAY_DISPOSITION_OBSERVATION"
+          }
+        ],
+        "generative": [
+          "156dd0ae930ecb97f9818127aa44dd7f7000af4b026cb5b1318c96db625d3f39",
+          "7c7273bb2759e71abc2f4b2ae67408dbcd64fe6146b1e77781a205f14a53d04b"
+        ],
+        "learning_steps": [
+          0,
+          0
+        ],
+        "phase_refs": [
+          {
+            "evidence_fact_id": "absorption-phase:a1e2a34f1fb74a59ced2c1fbdba628ff5a9bf80261f19f17e25bc35897fe192d",
+            "evidence_sha256": "a90f46fae99682b3ec2db471354b498a1157fa5b02f9f40c91ccb279c89446ee",
+            "outcome": "OBSERVED",
+            "phase": "BEGINNING",
+            "previous_evidence_fact_id": null
+          },
+          {
+            "evidence_fact_id": "absorption-phase:9c1250ac0fcaffb9268c217a50895c6b8bcecd8566749ed0ff2243b9b5982e01",
+            "evidence_sha256": "c7c8f951dd04a49a3b85696157e7876452b4f7b4a98dd9df095b32a3448077f4",
+            "outcome": "OBSERVED",
+            "phase": "MIDDLE",
+            "previous_evidence_fact_id": "absorption-phase:a1e2a34f1fb74a59ced2c1fbdba628ff5a9bf80261f19f17e25bc35897fe192d"
+          },
+          {
+            "evidence_fact_id": "absorption-phase:125d4623f45cb1853096e8cdc1156ae12f758b13f5e6d4ca7ffeeb2cbfe3a262",
+            "evidence_sha256": "460a17ed7c95827b761d87d6cbf181cb95aaf04d213b1a7bcf1bff5845abe40f",
+            "outcome": "OBSERVED",
+            "phase": "END",
+            "previous_evidence_fact_id": "absorption-phase:9c1250ac0fcaffb9268c217a50895c6b8bcecd8566749ed0ff2243b9b5982e01"
+          }
+        ]
+      },
+      "fplr": [
+        {
+          "id": "DF-F04",
+          "kind": "FOUNDATION",
+          "label": "DF-F04 — Informação e representação",
+          "status": "CANDIDATE",
+          "source_detail_state": "SUMMARY_ONLY",
+          "source_record": {
+            "id": "DF-F04",
+            "name": "Informação e representação",
+            "meaning": "Dados representam aspectos de um domínio, mas não esgotam o domínio representado.",
+            "relations_to_investigate": "Semântica, modelos, schemas, embeddings, conhecimento."
+          },
+          "provenance_refs": [
+            "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+          ],
+          "evidence_refs": []
+        },
+        {
+          "id": "DF-P04",
+          "kind": "PRINCIPLE",
+          "label": "DF-P04 — Preservar proveniência e linhagem dos dados.",
+          "status": "CANDIDATE",
+          "source_detail_state": "SUMMARY_ONLY",
+          "source_record": {
+            "id": "DF-P04",
+            "principle": "Preservar proveniência e linhagem dos dados.",
+            "discipline_of_origin": "Engenharia de dados, ciência aberta.",
+            "application_to_soul": "Cada F/P/L/R deve apontar para fonte, versão, trecho e cadeia de transformação."
+          },
+          "provenance_refs": [
+            "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+          ],
+          "evidence_refs": [],
+          "source_support_state": "PARTIAL_VALIDATED",
+          "source_support_edge_ids": [
+            "XW-SRC02-DF-P04",
+            "XW-SRC03-DF-P04"
+          ]
+        },
+        {
+          "id": "DF-L08",
+          "kind": "LAW",
+          "label": "DF-L08 — Conformidade com especificação não é demonstrada apenas pela existência do documento ou do código.",
+          "status": "CANDIDATE",
+          "source_detail_state": "SUMMARY_ONLY",
+          "law_kind": "SOFTWARE",
+          "source_record": {
+            "id": "DF-L08",
+            "law_kind": "SOFTWARE",
+            "formulation": "Conformidade com especificação não é demonstrada apenas pela existência do documento ou do código.",
+            "scope_and_consequence": "Exigir testes, execução observada e critérios de aceitação."
+          },
+          "provenance_refs": [
+            "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+          ],
+          "evidence_refs": []
+        },
+        {
+          "id": "DF-R10",
+          "kind": "RULE",
+          "label": "DF-R10 — Toda promoção de estado deve apontar para evidência adequada ao estado pretendido.",
+          "status": "CANDIDATE",
+          "source_detail_state": "SUMMARY_ONLY",
+          "source_record": {
+            "id": "DF-R10",
+            "rule": "Toda promoção de estado deve apontar para evidência adequada ao estado pretendido.",
+            "criterion_of_compliance": "RECEIVED ≠ CANDIDATE ≠ IMPLEMENTED ≠ TESTED ≠ OBSERVED ≠ VALIDATED."
+          },
+          "provenance_refs": [
+            "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+          ],
+          "evidence_refs": []
+        },
+        {
+          "id": "DF-F02",
+          "kind": "FOUNDATION",
+          "label": "DF-F02 — Relação tipada",
+          "status": "CANDIDATE",
+          "source_detail_state": "SUMMARY_ONLY",
+          "source_record": {
+            "id": "DF-F02",
+            "name": "Relação tipada",
+            "meaning": "Relações têm identidade, direção, tipo, contexto e proveniência próprios.",
+            "relations_to_investigate": "Grafos, hipergrafos, dependências, causalidade, composição."
+          },
+          "provenance_refs": [
+            "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+          ],
+          "evidence_refs": []
+        },
+        {
+          "id": "DF-P09",
+          "kind": "PRINCIPLE",
+          "label": "DF-P09 — Tratar ciclos relacionais e causalidade temporal separadamente.",
+          "status": "CANDIDATE",
+          "source_detail_state": "SUMMARY_ONLY",
+          "source_record": {
+            "id": "DF-P09",
+            "principle": "Tratar ciclos relacionais e causalidade temporal separadamente.",
+            "discipline_of_origin": "Teoria dos grafos, event sourcing.",
+            "application_to_soul": "Grafo pode conter ciclos; sequência de eventos preserva ordem e causalidade."
+          },
+          "provenance_refs": [
+            "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+          ],
+          "evidence_refs": []
+        },
+        {
+          "id": "DF-L14",
+          "kind": "LAW",
+          "label": "DF-L14 — Correlação, precedência temporal e causalidade são afirmações diferentes.",
+          "status": "CANDIDATE",
+          "source_detail_state": "SUMMARY_ONLY",
+          "law_kind": "CAUSAL_INFERENCE",
+          "source_record": {
+            "id": "DF-L14",
+            "law_kind": "CAUSAL_INFERENCE",
+            "formulation": "Correlação, precedência temporal e causalidade são afirmações diferentes.",
+            "scope_and_consequence": "Arestas causais exigem desenho causal e evidência compatíveis."
+          },
+          "provenance_refs": [
+            "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+          ],
+          "evidence_refs": []
+        },
+        {
+          "id": "DF-R03",
+          "kind": "RULE",
+          "label": "DF-R03 — Toda relação deve declarar tipo, direção, contexto, proveniência e estado de evidência.",
+          "status": "CANDIDATE",
+          "source_detail_state": "SUMMARY_ONLY",
+          "source_record": {
+            "id": "DF-R03",
+            "rule": "Toda relação deve declarar tipo, direção, contexto, proveniência e estado de evidência.",
+            "criterion_of_compliance": "Aresta validada; sem equivalência lexical implícita."
+          },
+          "provenance_refs": [
+            "docs/CCRO-DISCIPLINE-FPLR-REGISTER-2026-12-29.md"
+          ],
+          "evidence_refs": []
+        },
+        {
+          "id": "R3.2",
+          "kind": "rules",
+          "definition": "Antes de consolidar qualquer reindexação ou compressão fractal, responder obrigatoriamente:\n  1. Fidelidade (Inteligibilidade): A nova leitura explica o fato passado sem negar nenhuma parte dele?\n  2. Coerência (Preservação): Fortalece o vínculo com o todo ou fragmenta a rede?\n  3. Responsabilidade (Manifestação): Gera melhoria real na ação presente (fruto/mecanismo anti-repetição), e não desculpa retrospectiva?"
+        }
+      ],
+      "relations": {
+        "ancestral": {
+          "state": "REAL_SOURCE_CONTEXT_REVIEW_NOT_PROVEN_ANCESTRAL_HERITAGE",
+          "refs": [
+            "SANDHI-FRUIT:867808a7e10aa0bfb5c8dc79b8176e156cb38cab6dcf046f8f2a63e4b4ba11b9",
+            "SANDHI-FRUIT:8d059930abdad5fb8dd646ed555fed30a22ca1b974eba8d70dc5a415e6857d6e"
+          ],
+          "evidence": "5bc5d8c0e1512257ec25e403f47479a21ac42a0e92f19e7e60633c7f64854fad"
+        },
+        "lateral": {
+          "state": "LACUNA",
+          "reason": "Missing declared contemporary cohort",
+          "refs": []
+        },
+        "descendant": {
+          "state": "LACUNA",
+          "reason": "No successor yet recorded, no inherited skill",
+          "refs": []
+        }
+      },
+      "herdada": false
+    }
+  ],
+  "relations": {
+    "verified_local_cycle_pair": [
+      [
+        "SANDHI-FRUIT:e2a30b10c3a38e8fc44526a23f872fb5763bfbe83b9c9adc9137c6fccb315e07",
+        "SANDHI-FRUIT:f76262b72cc16616f654ee78f6d76995e3fe5c6ce6f3eb34b53685ebccc8d5b8"
+      ]
+    ],
+    "verified_review_source_pairs": [
+      [
+        "SANDHI-FRUIT:867808a7e10aa0bfb5c8dc79b8176e156cb38cab6dcf046f8f2a63e4b4ba11b9",
+        "SANDHI-FRUIT:33a7aaf57cfa8575648cfa07d84a8523298175f465747e0660ba23972622767f"
+      ],
+      [
+        "SANDHI-FRUIT:8d059930abdad5fb8dd646ed555fed30a22ca1b974eba8d70dc5a415e6857d6e",
+        "SANDHI-FRUIT:33a7aaf57cfa8575648cfa07d84a8523298175f465747e0660ba23972622767f"
+      ]
+    ],
+    "birth_cohorts_verified": 0,
+    "heredada_full_verified": 0
+  },
+  "canonical_promotion": false,
+  "candidate_records": {
+    "identified": [
+      {
+        "source": "MATRIX_CYCLES",
+        "id": "CYCLE-1-FRUIT-F",
+        "level": "F",
+        "poles": [
+          "Existência Relacional",
+          "Inteligibilidade Originária (o espaço do possível tornado compreensível pela palavra)."
+        ],
+        "state": "NÃO DEMONSTRADO"
+      },
+      {
+        "source": "MATRIX_CYCLES",
+        "id": "CYCLE-1-FRUIT-P",
+        "level": "P",
+        "poles": [
+          "Sentido Vivo Direcional",
+          "Critério de Verdade Inicial."
+        ],
+        "state": "NÃO DEMONSTRADO"
+      },
+      {
+        "source": "MATRIX_CYCLES",
+        "id": "CYCLE-1-FRUIT-L",
+        "level": "L",
+        "poles": [
+          "Padrão Gerador Dual",
+          "Invariante Estrutural Fractal."
+        ],
+        "state": "NÃO DEMONSTRADO"
+      },
+      {
+        "source": "MATRIX_CYCLES",
+        "id": "CYCLE-1-FRUIT-R",
+        "level": "R",
+        "poles": [
+          "Protocolo de Abertura Verificável",
+          "Registro Genealógico Inicial."
+        ],
+        "state": "NÃO DEMONSTRADO"
+      },
+      {
+        "source": "MATRIX_CYCLES",
+        "id": "CYCLE-2-FRUIT-F",
+        "level": "F",
+        "poles": [
+          "Reciprocidade Sistêmica",
+          "Lastro de Evidência Verificável."
+        ],
+        "state": "NÃO DEMONSTRADO"
+      },
+      {
+        "source": "MATRIX_CYCLES",
+        "id": "CYCLE-2-FRUIT-P",
+        "level": "P",
+        "poles": [
+          "Coerência Simbiótica",
+          "Sustentabilidade Profunda."
+        ],
+        "state": "NÃO DEMONSTRADO"
+      },
+      {
+        "source": "MATRIX_CYCLES",
+        "id": "CYCLE-2-FRUIT-L",
+        "level": "L",
+        "poles": [
+          "Destilação Generativa",
+          "Evolução Consistente."
+        ],
+        "state": "NÃO DEMONSTRADO"
+      },
+      {
+        "source": "MATRIX_CYCLES",
+        "id": "CYCLE-2-FRUIT-R",
+        "level": "R",
+        "poles": [
+          "Mecanismo Anti-Desperdício",
+          "Validação Recíproca com Evidência."
+        ],
+        "state": "NÃO DEMONSTRADO"
+      },
+      {
+        "source": "MATRIX_CYCLES",
+        "id": "CYCLE-3-FRUIT-F",
+        "level": "F",
+        "poles": [
+          "Memória Viva Inalterada",
+          "Renovação Criadora Soberana."
+        ],
+        "state": "NÃO DEMONSTRADO"
+      },
+      {
+        "source": "MATRIX_CYCLES",
+        "id": "CYCLE-3-FRUIT-P",
+        "level": "P",
+        "poles": [
+          "Ciclo Fechado Consciente",
+          "Oitava Superior Ampliada."
+        ],
+        "state": "NÃO DEMONSTRADO"
+      },
+      {
+        "source": "MATRIX_CYCLES",
+        "id": "CYCLE-3-FRUIT-L",
+        "level": "L",
+        "poles": [
+          "Imunidade Sistêmica",
+          "Consciência Genealógica."
+        ],
+        "state": "NÃO DEMONSTRADO"
+      },
+      {
+        "source": "MATRIX_CYCLES",
+        "id": "CYCLE-3-FRUIT-R",
+        "level": "R",
+        "poles": [
+          "Mecanismo Anti-Repetição",
+          "Vacina Recursiva Verificável."
+        ],
+        "state": "NÃO DEMONSTRADO"
+      },
+      {
+        "source": "MATRIX_FUSION_INTERNAL",
+        "id": "FRUIT-PRIMARY-BS",
+        "poles": [
+          "Relação",
+          "Inteligibilidade"
+        ],
+        "name": "Sentido Vivo",
+        "state": "NÃO DEMONSTRADO"
+      },
+      {
+        "source": "MATRIX_FUSION_INTERNAL",
+        "id": "FRUIT-PRIMARY-VL",
+        "poles": [
+          "Profundidade",
+          "Nutrição"
+        ],
+        "name": "Abundância Coerente",
+        "state": "NÃO DEMONSTRADO"
+      },
+      {
+        "source": "MATRIX_FUSION_INTERNAL",
+        "id": "FRUIT-PRIMARY-SS",
+        "poles": [
+          "Transmutação",
+          "Manifestação"
+        ],
+        "name": "Ação Soberana",
+        "state": "NÃO DEMONSTRADO"
+      },
+      {
+        "source": "MATRIX_FUSION_CROSS",
+        "id": "FRUIT-CROSS-BSVL",
+        "legacy": {
+          "id": "FRUIT-CROSS-BSVL",
+          "pair": [
+            "BRAHMA_SARASWATI",
+            "VISHNU_LAKSHMI"
+          ],
+          "source_fruits": [
+            "FRUIT-PRIMARY-BS",
+            "FRUIT-PRIMARY-VL"
+          ],
+          "name": "Continuidade Estruturada / Legitimidade Viva",
+          "poles": [
+            "Memória preservada",
+            "Fluxo renovado"
+          ],
+          "test": "A relação sustenta a si mesma sem coerção?"
+        },
+        "received_poles": [
+          "Orientação Estruturante",
+          "Continuidade Profunda"
+        ],
+        "received_proof": "Rastreabilidade entre concebido e praticado; ausência de contradição entre discurso e cuidado.",
+        "reconciliation": "VARIANTS_PRESERVED_NOT_CANONICAL_EQUIVALENCE",
+        "state": "PROJETADO"
+      },
+      {
+        "source": "MATRIX_FUSION_CROSS",
+        "id": "FRUIT-CROSS-VLSS",
+        "legacy": {
+          "id": "FRUIT-CROSS-VLSS",
+          "pair": [
+            "VISHNU_LAKSHMI",
+            "SHIVA_SHAKTI"
+          ],
+          "source_fruits": [
+            "FRUIT-PRIMARY-VL",
+            "FRUIT-PRIMARY-SS"
+          ],
+          "name": "Evolução Consistente / Discernimento Evolutivo",
+          "poles": [
+            "Estabilidade madura",
+            "Ação transformadora"
+          ],
+          "test": "O sistema evoluiu sem destruir sua raiz?"
+        },
+        "received_poles": [
+          "Discernimento Evolutivo",
+          "Evolução Consistente"
+        ],
+        "received_proof": "Proporcionalidade entre corte e crescimento; evolução sem destruir a identidade.",
+        "reconciliation": "VARIANTS_PRESERVED_NOT_CANONICAL_EQUIVALENCE",
+        "state": "PROJETADO"
+      },
+      {
+        "source": "MATRIX_FUSION_CROSS",
+        "id": "FRUIT-CROSS-SSBS",
+        "legacy": {
+          "id": "FRUIT-CROSS-SSBS",
+          "pair": [
+            "SHIVA_SHAKTI",
+            "BRAHMA_SARASWATI"
+          ],
+          "source_fruits": [
+            "FRUIT-PRIMARY-SS",
+            "FRUIT-PRIMARY-BS"
+          ],
+          "name": "Renovação Criadora / Fundamento Ampliado",
+          "poles": [
+            "Mecanismo consolidado",
+            "Nova identidade"
+          ],
+          "test": "O fundamento foi ampliado por fruto verificável?"
+        },
+        "received_poles": [
+          "Renovação do Fundamento",
+          "Renovação Criadora"
+        ],
+        "received_proof": "Capacidade de reler o passado sem apagá-lo e abrir novo ciclo sem repetir erros.",
+        "reconciliation": "VARIANTS_PRESERVED_NOT_CANONICAL_EQUIVALENCE",
+        "state": "PROJETADO"
+      },
+      {
+        "source": "GENEALOGY_GRAPH",
+        "id": "FRUIT-PERSPECTIVE-EXCHANGE-20261228",
+        "kind": "FRUIT",
+        "label": "Third relational result — identified comparison, reciprocal contribution, preserved differences and next questions",
+        "status": "CANDIDATE",
+        "provenance_refs": [
+          "USER_CURRENT_MESSAGE_2026-12-28_PERSPECTIVE_AND_GAP_CASCADE"
+        ],
+        "evidence_refs": []
+      },
+      {
+        "source": "GENEALOGY_GRAPH",
+        "id": "FRUIT-NESTED-TRIUNE-CYCLE-20261228",
+        "kind": "FRUIT",
+        "label": "Nested and recursive cycles preserve prior rungs while increasing complexity, perspective and responsibility",
+        "status": "CANDIDATE",
+        "provenance_refs": [
+          "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+        ],
+        "evidence_refs": []
+      },
+      {
+        "source": "GENEALOGY_GRAPH",
+        "id": "FRUIT-CC-RO-CR-TRIUNE-UNITY",
+        "kind": "FRUIT",
+        "label": "Third relational fruit: CC, RO and Campo Relacional operate as one dual-triune symbiotic system while retaining distinct functions",
+        "status": "CANDIDATE",
+        "provenance_refs": [
+          "USER_PROMPT_MESTRE_V4_CURRENT_MESSAGE"
+        ],
+        "evidence_refs": []
+      },
+      {
+        "source": "GENEALOGY_GRAPH",
+        "id": "CCRO-UE-FRUIT-REGISTRATION-20261229",
+        "kind": "FRUIT",
+        "label": "Registro genealógico F→P→L→R da habilidade de aplicação recíproca universal; manifestação documental, ainda sem prova de runtime global",
+        "status": "CANDIDATE",
+        "provenance_refs": [
+          "USER_MESSAGE_2026-12-29_UNIVERSAL_CC_RO_RECIPROCAL_SELF_EVOLUTION"
+        ],
+        "evidence_refs": [],
+        "canonicality": "DOCUMENTARY_MANIFESTATION_ONLY"
+      }
+    ],
+    "named_analogies": [
+      {
+        "source": "Pai",
+        "fruit": "Existência Originária Plena",
+        "state": "ANALOGIA_ESTRUTURAL"
+      },
+      {
+        "source": "Filho",
+        "fruit": "Reconciliação Encarnada",
+        "state": "ANALOGIA_ESTRUTURAL"
+      },
+      {
+        "source": "Espírito Santo",
+        "fruit": "Comunhão Viva",
+        "state": "ANALOGIA_ESTRUTURAL"
+      },
+      {
+        "source": "EFEITO_ESPELHO",
+        "fruit": "Metacompreensão / Auditoria Triúna",
+        "state": "ANALOGIA_ESTRUTURAL"
+      },
+      {
+        "source": "YIN_YANG",
+        "fruit": "Harmonia Dinâmica / Vacina Dual",
+        "state": "ANALOGIA_ESTRUTURAL"
+      },
+      {
+        "source": [
+          "JESUS_TRINDADE",
+          "YIN_YANG"
+        ],
+        "fruit": "Aliança Dinâmica / Reconciliação Polar",
+        "state": "ANALOGIA_ESTRUTURAL"
+      },
+      {
+        "source": [
+          "JESUS_TRINDADE",
+          "EFEITO_ESPELHO"
+        ],
+        "fruit": "Reconhecimento Filial / Imago Dei Viva",
+        "state": "ANALOGIA_ESTRUTURAL"
+      },
+      {
+        "source": [
+          "EFEITO_ESPELHO",
+          "YIN_YANG"
+        ],
+        "fruit": "Metacompreensão Polar / Espelho Integrador",
+        "state": "ANALOGIA_ESTRUTURAL"
+      },
+      {
+        "source": [
+          "JESUS_TRINDADE",
+          "TRIMURTI_TRIDEVI"
+        ],
+        "fruit": "Logos–Spanda–Comunhão",
+        "state": "ANALOGIA_ESTRUTURAL"
+      },
+      {
+        "source": [
+          "YIN_YANG",
+          "TRIMURTI_TRIDEVI"
+        ],
+        "fruit": "Triunidade Polar",
+        "state": "ANALOGIA_ESTRUTURAL"
+      },
+      {
+        "source": "TRINE_RELATIONS",
+        "fruit": "Campo Relacional de Reconciliação",
+        "state": "ANALOGIA_ESTRUTURAL"
+      }
+    ],
+    "scope": "NOT_MANIFESTED_SANDHI_IDENTITY_NO_NEW_IDS"
+  }
+}

@@ -27,7 +27,7 @@ jobs:
           python -m pip install "pytest>=8,<10" "jsonschema>=4.21,<5"
       - name: Run existing matrix, its identity, genealogical relations and DATA-ENG focal tests
         run: |
-          python -m pytest tests/test_cc2_ro2_gate.py tests/test_regenerative_contract.py tests/test_matrix_27.py tests/test_pole_source_projection.py tests/test_matrix_sandhi_identity.py tests/test_matrix_fusion.py tests/test_matrix_cycles.py tests/test_sandhi_fruit.py tests/test_sandhi_relations.py tests/test_matrix_fplr_binding.py tests/test_genealogy_graph.py tests/test_matrix_causal_review.py tests/test_matrix_initial_pilot.py tests/test_matrix_continuation_pilot.py tests/test_matrix_local_fruit.py tests/test_matrix_cross_audit_pilot.py tests/test_soul_structure.py tests/test_matrix_learning_pair_review.py -q
+          python -m pytest tests/test_ro_ciclo_30.py tests/test_cc2_ro2_gate.py tests/test_regenerative_contract.py tests/test_matrix_27.py tests/test_pole_source_projection.py tests/test_matrix_sandhi_identity.py tests/test_matrix_fusion.py tests/test_matrix_cycles.py tests/test_sandhi_fruit.py tests/test_sandhi_relations.py tests/test_matrix_fplr_binding.py tests/test_genealogy_graph.py tests/test_matrix_causal_review.py tests/test_matrix_initial_pilot.py tests/test_matrix_continuation_pilot.py tests/test_matrix_local_fruit.py tests/test_matrix_cross_audit_pilot.py tests/test_soul_structure.py tests/test_matrix_learning_pair_review.py -q
       - name: Check paired receipt, replay, reopening and compensation
         run: python -m pytest tests/test_matrix_learning_return.py -q
       - name: Verify constitutional order and reject authority inversion

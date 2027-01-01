@@ -118,3 +118,17 @@ def materialize(entry, records):
             "7_relacao_triuna_interna":[phases[k]["hash"] for k in PHASES],
             "8_promocao_fundamento_L1":entry["promovido_a_fundamento"],
             "9_escada_jaco_360":[r["record_sha256"] for r in lineage]}}
+
+
+def review_growth(available, *, scope, events, base):
+    """Join structural coverage with an independent, non-promoting attribute journal.
+
+    A paused local audit may keep findings. Topological closure never certifies them.
+    """
+    from .sandhi_growth import catalogue_inputs, review
+    coverage = audit(available, scope=scope)
+    groups, sources, gaps = catalogue_inputs()
+    growth = review(groups, sources, events, anchor=base)
+    return {"coverage": coverage, "growth": growth, "source_gaps": gaps,
+            "pending_nodes": coverage["missing"] + coverage["blocked"],
+            "scope": "REVIEW_ONLY", "canonical_promotion": False}

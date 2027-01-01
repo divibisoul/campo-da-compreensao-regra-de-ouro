@@ -52,3 +52,79 @@ class ThreeTests(unittest.TestCase):
         m=s["properties"]["matriz_3x1"]["properties"]
         self.assertEqual(len(m["registro_sandhi"]["required"]),9)
         self.assertEqual(set(m["matriz_1"]["required"]+m["matriz_2"]["required"]),self.all)
+
+
+class AttributeGrowthTests(unittest.TestCase):
+    def setUp(self):
+        from ccro_cycle.sandhi_growth import seed, review
+        from ccro_cycle.matrix_cycles import _digest
+        self.groups = {o: seed(o, {k:o+k for k in "FPLR"})[o] for o in ("A","B","C")}
+        self.evidence = {"p":"negative case", "g":"positive case"}
+        self.base = _digest([self.groups, self.evidence])
+        self.start = review(self.groups, self.evidence, [], anchor=self.base)
+        self.event = {"id":"first", "from":"AF", "to":"BR", "direction":"descida",
+                      "kind":"R", "attribute":"BR2", "definition":"check return",
+                      "preventive":"p", "generative":"g", "prior":self.base}
+
+    def test_every_direction_and_cross_class(self):
+        from ccro_cycle.sandhi_growth import resume, DIRECTIONS
+        for d in DIRECTIONS:
+            for x in "FPLR":
+                for y in "FPLR":
+                    with self.subTest(d=d, x=x, y=y):
+                        event = {**self.event,"direction":d,"from":"A"+x,"to":"B"+y}
+                        r = resume(self.start,self.groups,self.evidence,[event],trusted_head=self.base)
+                        self.assertEqual(r["reference_count"],13)
+                        self.assertEqual(r["groups"]["B"]["R"],["BR","BR2"])
+                        self.assertEqual(r["groups"]["C"],self.groups["C"])
+                        self.assertEqual(r["pending_review"],["B"])
+                        self.assertFalse(r["native_inheritance"] or r["canonical_promotion"])
+        self.assertEqual(self.start["reference_count"],12)
+
+    def test_revisit_without_rewriting(self):
+        from ccro_cycle.sandhi_growth import resume
+        r = resume(self.start,self.groups,self.evidence,[self.event],trusted_head=self.base)
+        second = {**self.event,"id":"second","prior":r["head"],"direction":"subida",
+                  "from":"BR2","to":"AF","attribute":"AF2","kind":"F"}
+        s = resume(r,self.groups,self.evidence,[second],trusted_head=r["head"])
+        self.assertEqual(s["groups"]["A"]["F"],["AF","AF2"])
+        self.assertEqual(s["pending_review"],["A","B"])
+        self.assertEqual(r["journal"],s["journal"][:1])
+        for bad in (self.start, {**r,"pending_review":[]}):
+            with self.assertRaises(ValueError):
+                resume(bad,self.groups,self.evidence,[],trusted_head=r["head"])
+
+    def test_no_empty_or_replaced_source(self):
+        from ccro_cycle.sandhi_growth import resume, seed
+        for field, value in (("kind",""),("direction",""),("prior","x"),("to","unknown"),
+                             ("attribute","BR"),("preventive","g"),("definition"," "),
+                             ("generative","absent")):
+            with self.assertRaises(ValueError):
+                resume(self.start,self.groups,self.evidence,[{**self.event,field:value}],
+                       trusted_head=self.base)
+        with self.assertRaises(ValueError):
+            seed("A", {"F":"a","P":"b","L":"c"})
+
+    def test_review_actual_catalogue(self):
+        from ccro_cycle.sandhi_growth import catalogue_review
+        r = catalogue_review()
+        self.assertEqual((len(r["groups"]),r["reference_count"],r["ordered_questions"]),
+                         (17,87,7569))
+        self.assertEqual(len(r["source_gaps"]),8)
+        self.assertEqual(sorted(sum(map(len,g.values())) for g in r["groups"].values()),
+                         [4]*14+[9,11,11])
+
+    def test_pause_preserves_findings_without_changing_coverage(self):
+        from ccro_cycle.matrix_3x1 import review_growth
+        from ccro_cycle.sandhi_growth import catalogue_review
+        base = catalogue_review()["base"]
+        event = {**self.event, "from":"01.01", "to":"02.04", "prior":base,
+                 "attribute":"test-only", "preventive":"01.01","generative":"02.04"}
+        kwargs = dict(scope="pair", events=[event], base=base)
+        stopped = review_growth(set(), **kwargs)
+        complete = review_growth(set(topology()), **kwargs)
+        self.assertEqual(stopped["growth"],complete["growth"])
+        self.assertEqual(len(stopped["pending_nodes"]),27)
+        self.assertEqual(complete["pending_nodes"],[])
+        self.assertEqual(complete["growth"]["reference_count"],88)
+        self.assertFalse(complete["canonical_promotion"])

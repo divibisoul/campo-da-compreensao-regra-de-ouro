@@ -1,0 +1,420 @@
+{
+  "anchor": "9ce11092c20f0bc4c3fb72cc8778596c0e765ce66660da1b9c2ca08d6c9bdb00",
+  "compensated": "dc2d7ae6c08bfa09a87489c5b7f30b44f3b9f10bdae18555cf5c3d46b2b0784c",
+  "entry": {
+    "canonical_promotion": false,
+    "cohort_status": "LACUNA",
+    "contemporaries": [],
+    "cycle": "e26f547dcb63c69af84d9832404a037c6561faf9fe707c08a2c74768d039ec1a",
+    "degrau_jaco_e_retorno": {
+      "completed_local_fruits": 3,
+      "descent": [
+        {
+          "cycle_id": "3a3b403ac8cfbc5de8a3145052a2cd6b53ea3edc9aeba26af9807bdcbaf74d72",
+          "fruit_id": "SANDHI-FRUIT:ef93085258bc9f9ca0ed98518a06e8e3873a8bf748639e422acd753fefef01d1",
+          "instance_id": "CCRO-27-POSITION-UNIFIED-001",
+          "record_sha256": "9c8246d79128e467ee5576c2efbdbbad30b3af03d4394e36ab28b1c21079914a"
+        },
+        {
+          "cycle_id": "ec383a6ebff2317f3565f7bb40191eb25b4011372c122419820c270ecb75de1b",
+          "fruit_id": "SANDHI-FRUIT:f76262b72cc16616f654ee78f6d76995e3fe5c6ce6f3eb34b53685ebccc8d5b8",
+          "instance_id": "CCRO-27-POSITION-UNIFIED-001",
+          "record_sha256": "fca63daebb0594431f7324df15782853f1aeccfde590fa8f954110d60d694cff"
+        },
+        {
+          "cycle_id": "cdbb4184f9974127225f8ec12ff1d7b1891168a413425ed1dfbda46459ecea58",
+          "fruit_id": "SANDHI-FRUIT:e2a30b10c3a38e8fc44526a23f872fb5763bfbe83b9c9adc9137c6fccb315e07",
+          "instance_id": "CCRO-27-POSITION-UNIFIED-001",
+          "record_sha256": "5b896d48993cc035e7fa3b812ec9c306b10ad6c3a4b40e6700bc1f7292c34dd9"
+        }
+      ],
+      "next_position": 1
+    },
+    "dual_par": [
+      "CCRO-27-POSITION-UNIFIED-001",
+      "PRAKRITI_MANIFESTATION"
+    ],
+    "generativo": {
+      "facts_sha256": "6b299a2280c88aa96bdc1966820a3b2a5b39975a4dcdf38c3fff719589d533b5",
+      "laws": [
+        "L2.1",
+        "L2.2"
+      ],
+      "max_omissions": 1,
+      "principles": [
+        "P2.2",
+        "P2.3"
+      ],
+      "rules": [
+        "R2.1",
+        "R2.3"
+      ],
+      "schema": "ccro.matrix.protected-birth@1.0.0",
+      "scope": "DERIVED_DIGEST_INDEX_ONLY"
+    },
+    "hash_factual": "652a8f7c8f389d9a7ed525111a1f60e0df82e93aa83ff8d7bcaaeabb190c1339",
+    "matriz_3x1": {
+      "matriz_1": {
+        "B-em-B": {
+          "foundation": "F1.E",
+          "observation": "522629c3a9809ac427410027de089dc2038af4a179292788517657dfef962957",
+          "phase": "abertura_BS",
+          "source_step": 1
+        },
+        "B-em-S": {
+          "foundation": "F3.E",
+          "observation": "c9aee9c7499b03b953ec0dd0db3b98e1dad87d16555c21f19b714efb285276d3",
+          "phase": "transmutacao_SS",
+          "source_step": 1
+        },
+        "B-em-V": {
+          "foundation": "F2.E",
+          "observation": "a0dc80ab3db25d1e0af53f8428bb04621e6a963fa735cddbf8b8c6e263922021",
+          "phase": "sustentacao_VL",
+          "source_step": 1
+        },
+        "L-em-L": {
+          "foundation": "F2.M",
+          "observation": "c57ba422019edbae1ebc73620b72ebe81505b6022124fc03c117694a123112e7",
+          "phase": "sustentacao_VL",
+          "source_step": 2
+        },
+        "L-em-Sk": {
+          "foundation": "F3.M",
+          "observation": "39e61c14482757e535f3436c70304a3cf768af2bfe2359f6eb8eeb6035692e2d",
+          "phase": "transmutacao_SS",
+          "source_step": 2
+        },
+        "L-em-Sr": {
+          "foundation": "F1.M",
+          "observation": "fe94cfae6d5bebece431f4465b0fbc62d8b5b59822273ba97ade200d4863ecdf",
+          "phase": "abertura_BS",
+          "source_step": 2
+        },
+        "S-em-B": {
+          "foundation": "F1.E",
+          "observation": "7d567294e1cd4793613ac0fc9f5ca6ff72f0e68fa8508a625f7915691d84d91a",
+          "phase": "abertura_BS",
+          "source_step": 3
+        },
+        "S-em-S": {
+          "foundation": "F3.E",
+          "observation": "117bf9ce20dd22590746e2deb91794c30ba6e980bcd69917f83efd2807b457e0",
+          "phase": "transmutacao_SS",
+          "source_step": 3
+        },
+        "S-em-V": {
+          "foundation": "F2.E",
+          "observation": "1346f5799279d1067dc32bc9a8bbdf4fa2feaa2e0ea641cffc4301d5ce522e21",
+          "phase": "sustentacao_VL",
+          "source_step": 3
+        },
+        "Sk-em-L": {
+          "foundation": "F2.M",
+          "observation": "1346f5799279d1067dc32bc9a8bbdf4fa2feaa2e0ea641cffc4301d5ce522e21",
+          "phase": "sustentacao_VL",
+          "source_step": 3
+        },
+        "Sk-em-Sk": {
+          "foundation": "F3.M",
+          "observation": "117bf9ce20dd22590746e2deb91794c30ba6e980bcd69917f83efd2807b457e0",
+          "phase": "transmutacao_SS",
+          "source_step": 3
+        },
+        "Sk-em-Sr": {
+          "foundation": "F1.M",
+          "observation": "7d567294e1cd4793613ac0fc9f5ca6ff72f0e68fa8508a625f7915691d84d91a",
+          "phase": "abertura_BS",
+          "source_step": 3
+        },
+        "Sr-em-L": {
+          "foundation": "F2.M",
+          "observation": "a0dc80ab3db25d1e0af53f8428bb04621e6a963fa735cddbf8b8c6e263922021",
+          "phase": "sustentacao_VL",
+          "source_step": 1
+        },
+        "Sr-em-Sk": {
+          "foundation": "F3.M",
+          "observation": "c9aee9c7499b03b953ec0dd0db3b98e1dad87d16555c21f19b714efb285276d3",
+          "phase": "transmutacao_SS",
+          "source_step": 1
+        },
+        "Sr-em-Sr": {
+          "foundation": "F1.M",
+          "observation": "522629c3a9809ac427410027de089dc2038af4a179292788517657dfef962957",
+          "phase": "abertura_BS",
+          "source_step": 1
+        },
+        "V-em-B": {
+          "foundation": "F1.E",
+          "observation": "fe94cfae6d5bebece431f4465b0fbc62d8b5b59822273ba97ade200d4863ecdf",
+          "phase": "abertura_BS",
+          "source_step": 2
+        },
+        "V-em-S": {
+          "foundation": "F3.E",
+          "observation": "39e61c14482757e535f3436c70304a3cf768af2bfe2359f6eb8eeb6035692e2d",
+          "phase": "transmutacao_SS",
+          "source_step": 2
+        },
+        "V-em-V": {
+          "foundation": "F2.E",
+          "observation": "c57ba422019edbae1ebc73620b72ebe81505b6022124fc03c117694a123112e7",
+          "phase": "sustentacao_VL",
+          "source_step": 2
+        }
+      },
+      "matriz_2": {
+        "B/Sr@B/Sr": "39c9bc54717c3ebf9eae79ef2019c01790f2573a3d1b18adb311bb58309e806d",
+        "B/Sr@S/Sk": "5547fc1d286fb6e1d7d7090a509e4dd60298fa99fb41d10e8048a1f195d2f3d8",
+        "B/Sr@V/L": "766755cdfe14afac256b5bb6e9721d8372d3e721c833780c4770af5d7458bde0",
+        "S/Sk@B/Sr": "abd3ceb34574aaaa7c0fb12651c0c3674b18b93b9f1ac2d92101567d76ff2ed4",
+        "S/Sk@S/Sk": "d9dada2d92e78b248e8ad79ece82bf4fa63f4db69b8aac3ef8927e44d2e8cb90",
+        "S/Sk@V/L": "a57cfb3d527e63a1c7cdbb0a8c8ec0ad4ceb8fddef8e060ef694c17d5017f90e",
+        "V/L@B/Sr": "43bc5d8fcb2ab48d84446cf9f06c07e36833e7734d917bf9ad7ed07b873e1ee6",
+        "V/L@S/Sk": "f4048efa1130cd6eabcb8ff2531bbf279224cd5afd2d06c641384cfe5e6a8ac3",
+        "V/L@V/L": "93123a7c7279a08aaed5f1040c39d18dfcaa854b5c565271a3fbdd6bc05c303c"
+      },
+      "matriz_3": {
+        "axes": [
+          [
+            "B",
+            "V",
+            "S"
+          ],
+          [
+            "Sr",
+            "L",
+            "Sk"
+          ]
+        ],
+        "coverage": {
+          "blocked": [],
+          "cost": [
+            27,
+            21,
+            15,
+            9,
+            6,
+            3,
+            0
+          ],
+          "gamma": [
+            18,
+            18
+          ],
+          "internal": [
+            18,
+            18
+          ],
+          "missing": [],
+          "resume_at": null,
+          "scope": "LOCAL_INDEX_ONLY",
+          "state": "CONVERGED_LOCAL",
+          "transitions": [
+            9,
+            9
+          ]
+        },
+        "field": "3(6) x 1(2)",
+        "native_execution": false,
+        "order": [
+          "B/Sr",
+          "V/L",
+          "S/Sk"
+        ],
+        "physical_analogy_only": true,
+        "seal": "3844437dcda0913cc20b93b5568e6ab33c36cd73368ada6cf6032f2ed28b0812",
+        "technical_pair": [
+          "CCRO-27-POSITION-UNIFIED-001",
+          "PRAKRITI_MANIFESTATION"
+        ]
+      },
+      "registro_sandhi": {
+        "1_dual_par": [
+          "CCRO-27-POSITION-UNIFIED-001",
+          "PRAKRITI_MANIFESTATION"
+        ],
+        "2_estagio_predominante": "B/Sr",
+        "3_fruto_dual": {
+          "generativo": "56610a76c3006f6fea266d21570b6fe4ba0d53071e8f079711382f0111e6a12d",
+          "preventivo": "1fd889714d64270b88679f919026fc54a796a10248ae28ee6e381e043f965e6d"
+        },
+        "4_relacao_parceiro": {
+          "request": "NEXT-CYCLE-REVIEW:45af1764ab3354b27493bab610bf0a5c2eb31de70697ebcc3e397f445c04735c",
+          "return": "652a8f7c8f389d9a7ed525111a1f60e0df82e93aa83ff8d7bcaaeabb190c1339"
+        },
+        "5_infinito_finito": {
+          "cycle": "e26f547dcb63c69af84d9832404a037c6561faf9fe707c08a2c74768d039ec1a",
+          "max_rounds": 28
+        },
+        "6_profundidade_relacao_gamma": [
+          18,
+          18
+        ],
+        "7_relacao_triuna_interna": [
+          "7d567294e1cd4793613ac0fc9f5ca6ff72f0e68fa8508a625f7915691d84d91a",
+          "1346f5799279d1067dc32bc9a8bbdf4fa2feaa2e0ea641cffc4301d5ce522e21",
+          "117bf9ce20dd22590746e2deb91794c30ba6e980bcd69917f83efd2807b457e0"
+        ],
+        "8_promocao_fundamento_L1": "L1:bcbbf1be1257ef7347bccce23de20a20909552b0e4f8972271df9e77ec51f535",
+        "9_escada_jaco_360": [
+          "9c8246d79128e467ee5576c2efbdbbad30b3af03d4394e36ab28b1c21079914a",
+          "fca63daebb0594431f7324df15782853f1aeccfde590fa8f954110d60d694cff",
+          "5b896d48993cc035e7fa3b812ec9c306b10ad6c3a4b40e6700bc1f7292c34dd9"
+        ]
+      }
+    },
+    "native_inheritance": false,
+    "observer": "ccro_cycle.cc2_ro2_gate",
+    "preventivo": {
+      "ambiguous_held": 3,
+      "healthy_unchanged": true,
+      "mutant_policy_rejected": true,
+      "raw_repair": false,
+      "rechecked": 19,
+      "single_omissions_recovered": 19,
+      "tested_ids_sha256": "1a954551c077fe9f1ec63b62f1b79bb2625dfe7fd72fa05477920e254c8ed1d8"
+    },
+    "profundidade_relacao": {
+      "authenticated_round_trips_used": 1,
+      "layers_per_phase": 4,
+      "verified_parent_links": 2
+    },
+    "promovido_a_fundamento": "L1:bcbbf1be1257ef7347bccce23de20a20909552b0e4f8972271df9e77ec51f535",
+    "relacao_triuna": {
+      "abertura_BS": {
+        "fact": "third-phase:7d567294e1cd4793613ac0fc9f5ca6ff72f0e68fa8508a625f7915691d84d91a",
+        "hash": "7d567294e1cd4793613ac0fc9f5ca6ff72f0e68fa8508a625f7915691d84d91a",
+        "layers": [
+          "F1.E",
+          "F1.M",
+          "P1.1",
+          "P1.2",
+          "P1.3",
+          "L1.1",
+          "L1.2",
+          "L1.3",
+          "R1.1",
+          "R1.2",
+          "R1.3"
+        ],
+        "phase": "BEGINNING"
+      },
+      "sustentacao_VL": {
+        "fact": "third-phase:1346f5799279d1067dc32bc9a8bbdf4fa2feaa2e0ea641cffc4301d5ce522e21",
+        "hash": "1346f5799279d1067dc32bc9a8bbdf4fa2feaa2e0ea641cffc4301d5ce522e21",
+        "layers": [
+          "F2.E",
+          "F2.M",
+          "P2.1",
+          "P2.2",
+          "P2.3",
+          "L2.1",
+          "L2.2",
+          "L2.3",
+          "R2.1",
+          "R2.2",
+          "R2.3"
+        ],
+        "phase": "MIDDLE"
+      },
+      "transmutacao_SS": {
+        "fact": "third-phase:117bf9ce20dd22590746e2deb91794c30ba6e980bcd69917f83efd2807b457e0",
+        "hash": "117bf9ce20dd22590746e2deb91794c30ba6e980bcd69917f83efd2807b457e0",
+        "layers": [
+          "F3.E",
+          "F3.M",
+          "P3.1",
+          "P3.2",
+          "P3.3",
+          "L3.1",
+          "L3.2",
+          "L3.3",
+          "R3.1",
+          "R3.2",
+          "R3.3"
+        ],
+        "phase": "END"
+      }
+    },
+    "review_id": "NEXT-CYCLE-REVIEW:45af1764ab3354b27493bab610bf0a5c2eb31de70697ebcc3e397f445c04735c",
+    "schema": "RO-CICLO-30.v2",
+    "scope": "LOCAL_INDEX_ONLY",
+    "source_rule_receipt": "5a20e267c9245359340725687d379642c93534535c9b45dd1e3560bb77833e33",
+    "training_authorized": false
+  },
+  "heads": [
+    "c42be7e9ee609526b0b8f8f8213db21e47cfe15f",
+    "4fbfb05c5a5fa4d0b2d897f7c8427543683d1d62",
+    "7905e9d7ccfe7e0d1967213f6f80af74c1b225b7",
+    "3380ef3cc443c823c006e104ebdf0706923363ef"
+  ],
+  "inactive_after_withdrawal": true,
+  "restored_receipt": "5b0eb98e5d895031c78776b15f1586856535e566b72be55fc6848d838410d58f",
+  "scope": "RO30_SIGNED_LOCAL_FOUNDATION",
+  "replay": {
+    "scope": "MATRIX_3X1_SIGNED_REPLAY",
+    "rejected_omissions": 27,
+    "legacy_same_recovery": true,
+    "coverage": {
+      "scope": "LOCAL_INDEX_ONLY",
+      "internal": [
+        18,
+        18
+      ],
+      "transitions": [
+        9,
+        9
+      ],
+      "gamma": [
+        18,
+        18
+      ],
+      "cost": [
+        27,
+        21,
+        15,
+        9,
+        6,
+        3,
+        0
+      ],
+      "missing": [],
+      "blocked": [],
+      "resume_at": null,
+      "state": "CONVERGED_LOCAL"
+    }
+  },
+  "next_review": {
+    "durable_commit": false,
+    "foundation_recognition_receipt_sha256": "a333f17c26f8d11bfe5c51f982b6c5b2f4e91f0b2a5e50a3f2c4fe00a5067622",
+    "herdada": false,
+    "id": "NEXT-CYCLE-REVIEW:45af1764ab3354b27493bab610bf0a5c2eb31de70697ebcc3e397f445c04735c",
+    "identity_pair": [
+      "CCRO-27-POSITION-UNIFIED-001",
+      "PRAKRITI_MANIFESTATION"
+    ],
+    "learning_steps": [
+      0,
+      0
+    ],
+    "native_positions_verified": 0,
+    "new_cycle_id": "e26f547dcb63c69af84d9832404a037c6561faf9fe707c08a2c74768d039ec1a",
+    "new_cycle_position_1_recognized_locally": true,
+    "new_sandhi_registered": false,
+    "owner_receipt_sha256": "b932ff3d476ba1fcf7bb6f54cc2934e1d87b80ccdd4f63894ab341e5e9e6a2ac",
+    "phase": "BEGINNING",
+    "plan_sha256": "ecc2b125b28b210be5831f6d383b30a9aacfeaddd69fbf0110b5fc5efdadb706",
+    "position": 1,
+    "prior_cycle_id": "3a3b403ac8cfbc5de8a3145052a2cd6b53ea3edc9aeba26af9807bdcbaf74d72",
+    "prior_fruit_id": "SANDHI-FRUIT:ef93085258bc9f9ca0ed98518a06e8e3873a8bf748639e422acd753fefef01d1",
+    "raw_receipt_sha256": "5b0eb98e5d895031c78776b15f1586856535e566b72be55fc6848d838410d58f",
+    "reopened": true,
+    "schema": "ccro.matrix.next-cycle-review@1.0.0",
+    "scope": "RECIPROCAL_LOCAL_REVIEW_NOT_NATIVE_CYCLE_OR_INHERITANCE",
+    "source_snapshot": "7959f9f706ba4f3f5b77a2acea830ff15ee933e2cf5b14913c7e37c012b3ec70",
+    "training_authorized": false
+  },
+  "url": "https://github.com/divibisoul/Orquestrador-/actions/runs/53166485756/job/164638588474"
+}

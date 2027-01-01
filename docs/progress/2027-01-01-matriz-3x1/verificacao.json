@@ -1,0 +1,39 @@
+{
+  "partial_restorations_waiting_for_dependency": 2928,
+  "omissions_by_size": [
+    27,
+    351,
+    2925
+  ],
+  "paused_and_rechecked": 3303,
+  "base": {
+    "scope": "LOCAL_INDEX_ONLY",
+    "internal": [
+      18,
+      18
+    ],
+    "transitions": [
+      9,
+      9
+    ],
+    "gamma": [
+      18,
+      18
+    ],
+    "cost": [
+      27,
+      21,
+      15,
+      9,
+      6,
+      3,
+      0
+    ],
+    "missing": [],
+    "blocked": [],
+    "resume_at": null,
+    "state": "CONVERGED_LOCAL"
+  },
+  "digest_changes_detected": 27,
+  "effect": "LOCAL_EXTRACT_ONLY"
+}

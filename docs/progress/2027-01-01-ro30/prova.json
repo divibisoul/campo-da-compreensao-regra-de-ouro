@@ -1,0 +1,364 @@
+{
+  "url": "https://github.com/divibisoul/Orquestrador-/actions/runs/53129073229/job/164521201677",
+  "local_ledger": {
+    "anchor": "c8f8c307bb35e6f1c1bef041a13c1f01e8dd2fa176cd72442ef99c152c74ae63",
+    "compensated": "3b99b545cf4ee0ec94d740555ded6739802ee0f41d9a6aa41c632f37d734b7f8",
+    "entry": {
+      "canonical_promotion": false,
+      "cohort_status": "LACUNA",
+      "contemporaries": [],
+      "cycle": "e26f547dcb63c69af84d9832404a037c6561faf9fe707c08a2c74768d039ec1a",
+      "degrau_jaco_e_retorno": {
+        "completed_local_fruits": 3,
+        "descent": [
+          {
+            "cycle_id": "3a3b403ac8cfbc5de8a3145052a2cd6b53ea3edc9aeba26af9807bdcbaf74d72",
+            "fruit_id": "SANDHI-FRUIT:ef93085258bc9f9ca0ed98518a06e8e3873a8bf748639e422acd753fefef01d1",
+            "instance_id": "CCRO-27-POSITION-UNIFIED-001",
+            "record_sha256": "27747daeffab073a7b4e47147ea84158fea8e77b7d08df0a9b878b5aa3732a0f"
+          },
+          {
+            "cycle_id": "ec383a6ebff2317f3565f7bb40191eb25b4011372c122419820c270ecb75de1b",
+            "fruit_id": "SANDHI-FRUIT:f76262b72cc16616f654ee78f6d76995e3fe5c6ce6f3eb34b53685ebccc8d5b8",
+            "instance_id": "CCRO-27-POSITION-UNIFIED-001",
+            "record_sha256": "661eee4fea427779db0d9b0a33cea01e365df7f84007b5bac5cf9770e93f7a81"
+          },
+          {
+            "cycle_id": "cdbb4184f9974127225f8ec12ff1d7b1891168a413425ed1dfbda46459ecea58",
+            "fruit_id": "SANDHI-FRUIT:e2a30b10c3a38e8fc44526a23f872fb5763bfbe83b9c9adc9137c6fccb315e07",
+            "instance_id": "CCRO-27-POSITION-UNIFIED-001",
+            "record_sha256": "5b896d48993cc035e7fa3b812ec9c306b10ad6c3a4b40e6700bc1f7292c34dd9"
+          }
+        ],
+        "next_position": 1
+      },
+      "dual_par": [
+        "CCRO-27-POSITION-UNIFIED-001",
+        "PRAKRITI_MANIFESTATION"
+      ],
+      "generativo": {
+        "facts_sha256": "e5e0d562cd45a9a1bed3bd309e62956dba3ad28d68c4883857b42b2be34e4829",
+        "laws": [
+          "L2.1",
+          "L2.2"
+        ],
+        "max_omissions": 1,
+        "principles": [
+          "P2.2",
+          "P2.3"
+        ],
+        "rules": [
+          "R2.1",
+          "R2.3"
+        ],
+        "schema": "ccro.matrix.protected-birth@1.0.0",
+        "scope": "DERIVED_DIGEST_INDEX_ONLY"
+      },
+      "hash_factual": "dd39db5fc560d879fe4b0a9c8272de84f172000ac97cb97523211c384fc7c3a8",
+      "native_inheritance": false,
+      "observer": "ccro_cycle.cc2_ro2_gate",
+      "preventivo": {
+        "ambiguous_held": 3,
+        "healthy_unchanged": true,
+        "mutant_policy_rejected": true,
+        "raw_repair": false,
+        "rechecked": 19,
+        "single_omissions_recovered": 19,
+        "tested_ids_sha256": "01f31aca13b420495c1527a3beabc302abb6dc47cb9c3fa8d61205111acfcc35"
+      },
+      "profundidade_relacao": {
+        "authenticated_round_trips_used": 1,
+        "layers_per_phase": 4,
+        "verified_parent_links": 2
+      },
+      "promovido_a_fundamento": "L1:1bceb20d11916e538bf4feb17705e14dd52ed76a165e79d4ebebfcb2746a8749",
+      "relacao_triuna": {
+        "abertura_BS": {
+          "fact": "third-phase:5701910c974401354129086e1efdccaed58de252a07ff656ba86d6513f62546a",
+          "hash": "5701910c974401354129086e1efdccaed58de252a07ff656ba86d6513f62546a",
+          "layers": [
+            "F1.E",
+            "F1.M",
+            "P1.1",
+            "P1.2",
+            "P1.3",
+            "L1.1",
+            "L1.2",
+            "L1.3",
+            "R1.1",
+            "R1.2",
+            "R1.3"
+          ],
+          "phase": "BEGINNING"
+        },
+        "sustentacao_VL": {
+          "fact": "third-phase:6e65859be2670697521df28808d6465e6cc71cc031b129d8e208e12558f38a0d",
+          "hash": "6e65859be2670697521df28808d6465e6cc71cc031b129d8e208e12558f38a0d",
+          "layers": [
+            "F2.E",
+            "F2.M",
+            "P2.1",
+            "P2.2",
+            "P2.3",
+            "L2.1",
+            "L2.2",
+            "L2.3",
+            "R2.1",
+            "R2.2",
+            "R2.3"
+          ],
+          "phase": "MIDDLE"
+        },
+        "transmutacao_SS": {
+          "fact": "third-phase:412a8f4f0c194642543021c44b31d7c40feae292ed29538e97f76c28446a7fff",
+          "hash": "412a8f4f0c194642543021c44b31d7c40feae292ed29538e97f76c28446a7fff",
+          "layers": [
+            "F3.E",
+            "F3.M",
+            "P3.1",
+            "P3.2",
+            "P3.3",
+            "L3.1",
+            "L3.2",
+            "L3.3",
+            "R3.1",
+            "R3.2",
+            "R3.3"
+          ],
+          "phase": "END"
+        }
+      },
+      "review_id": "NEXT-CYCLE-REVIEW:832ebb5844c04d3ca3bf0e21befdb1b874edc23dcc7e2239d3c976d4b1adb54e",
+      "schema": "RO-CICLO-30.v1",
+      "scope": "LOCAL_INDEX_ONLY",
+      "source_rule_receipt": "31aa1ad4f843c2a04d551528fc92e2aaa63e348a6e31589767471c0d71c25be5",
+      "training_authorized": false
+    },
+    "heads": [
+      "d6a3468e7578dbb92d5edef777aa50a0d60dfcc7",
+      "4fbfb05c5a5fa4d0b2d897f7c8427543683d1d62",
+      "e74461992e6a5963eb268abba373c2d71493dfdf",
+      "3380ef3cc443c823c006e104ebdf0706923363ef"
+    ],
+    "inactive_after_withdrawal": true,
+    "restored_receipt": "0283df5a45452b63b6446ac20bb34da7788bdb47e68e17f81273ddd0e41935ff",
+    "scope": "RO30_SIGNED_LOCAL_FOUNDATION"
+  },
+  "return_observation": {
+    "bindings": 24,
+    "ccro": "d6a3468e7578dbb92d5edef777aa50a0d60dfcc7",
+    "lineage": [
+      "SANDHI-FRUIT:e2a30b10c3a38e8fc44526a23f872fb5763bfbe83b9c9adc9137c6fccb315e07",
+      "SANDHI-FRUIT:f76262b72cc16616f654ee78f6d76995e3fe5c6ce6f3eb34b53685ebccc8d5b8",
+      "SANDHI-FRUIT:ef93085258bc9f9ca0ed98518a06e8e3873a8bf748639e422acd753fefef01d1"
+    ],
+    "local_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "n07": "e74461992e6a5963eb268abba373c2d71493dfdf",
+    "next_review": {
+      "durable_commit": false,
+      "foundation_recognition_receipt_sha256": "66a9703cfbf056d9e66ab6a3b4e940a0f71fdbfda7fb47c2ac9eb946541bae33",
+      "herdada": false,
+      "id": "NEXT-CYCLE-REVIEW:832ebb5844c04d3ca3bf0e21befdb1b874edc23dcc7e2239d3c976d4b1adb54e",
+      "identity_pair": [
+        "CCRO-27-POSITION-UNIFIED-001",
+        "PRAKRITI_MANIFESTATION"
+      ],
+      "learning_steps": [
+        0,
+        0
+      ],
+      "native_positions_verified": 0,
+      "new_cycle_id": "e26f547dcb63c69af84d9832404a037c6561faf9fe707c08a2c74768d039ec1a",
+      "new_cycle_position_1_recognized_locally": true,
+      "new_sandhi_registered": false,
+      "owner_receipt_sha256": "e4abfb72c11635f5daa93e26c8c27d1f59091426ce54967165e1f0ef6e04cf98",
+      "phase": "BEGINNING",
+      "plan_sha256": "0f8e40842d2334527bde9e7915c0ab51d5ee7fa50d7cf69758bce28c45630d09",
+      "position": 1,
+      "prior_cycle_id": "3a3b403ac8cfbc5de8a3145052a2cd6b53ea3edc9aeba26af9807bdcbaf74d72",
+      "prior_fruit_id": "SANDHI-FRUIT:ef93085258bc9f9ca0ed98518a06e8e3873a8bf748639e422acd753fefef01d1",
+      "raw_receipt_sha256": "0283df5a45452b63b6446ac20bb34da7788bdb47e68e17f81273ddd0e41935ff",
+      "reopened": true,
+      "schema": "ccro.matrix.next-cycle-review@1.0.0",
+      "scope": "RECIPROCAL_LOCAL_REVIEW_NOT_NATIVE_CYCLE_OR_INHERITANCE",
+      "source_snapshot": "526d4f3a3b416288d5e1d8690653246043820d7306a176ab0488a7ebc0b5897b",
+      "training_authorized": false
+    },
+    "record_hashes": [
+      "661eee4fea427779db0d9b0a33cea01e365df7f84007b5bac5cf9770e93f7a81",
+      "27747daeffab073a7b4e47147ea84158fea8e77b7d08df0a9b878b5aa3732a0f"
+    ],
+    "recovered_owner_digest": "07099b467a7e3dc07f68779f60faae74cb4b315c2588aad044d287a0bf041673",
+    "scope": "PROTECTED_MATRIX_LIVE_RETURN",
+    "source_count": 53,
+    "trial": {
+      "ambiguous_held": 3,
+      "healthy_unchanged": true,
+      "mutant_policy_rejected": true,
+      "raw_repair": false,
+      "rechecked": 9,
+      "single_omissions_recovered": 9,
+      "tested_ids_sha256": "c8a833f390bf1cb1cdfe5f92d9013755a85570d935e6aa2956fe5d5c4df99ffc"
+    }
+  },
+  "inventory": [
+    {
+      "repo": "divibisoul/aeternum-core-29",
+      "pr": 126,
+      "head": "4fbfb05c5a5fa4d0b2d897f7c8427543683d1d62",
+      "draft": true,
+      "state": "open",
+      "ci": [
+        [
+          52908428323,
+          "success"
+        ]
+      ]
+    },
+    {
+      "repo": "divibisoul/Eternium-",
+      "pr": 75,
+      "head": "5b064f987d8660ebe4cdb534b093c1ec6ce0d39c",
+      "draft": true,
+      "state": "open",
+      "ci": [
+        [
+          52881990802,
+          "success"
+        ]
+      ]
+    },
+    {
+      "repo": "divibisoul/nexus-aeternum-fusion",
+      "pr": 58,
+      "head": "64c9c8da2e79f7393a17b1f3dc8a6bbf6cbfe458",
+      "draft": true,
+      "state": "open",
+      "ci": [
+        [
+          52882022808,
+          "success"
+        ]
+      ]
+    },
+    {
+      "repo": "divibisoul/nextjs-ai-chatbots",
+      "pr": 59,
+      "head": "f2cd00cf54a6b5668a91558952f66fa6ac03ac44",
+      "draft": true,
+      "state": "open",
+      "ci": [
+        [
+          52880844871,
+          "success"
+        ]
+      ]
+    },
+    {
+      "repo": "divibisoul/nextjs-ai-chatbot",
+      "pr": 61,
+      "head": "af45eaa569bff646e4145038dc7f64e7cd7ae739",
+      "draft": true,
+      "state": "open",
+      "ci": [
+        [
+          52882297612,
+          "success"
+        ]
+      ]
+    },
+    {
+      "repo": "divibisoul/nextjs-ai-chatbot-2000",
+      "pr": 61,
+      "head": "e022352b51c4405ec68425fdb41c653889f81b33",
+      "draft": true,
+      "state": "open",
+      "ci": [
+        [
+          52901968294,
+          "success"
+        ]
+      ]
+    },
+    {
+      "repo": "divibisoul/Orquestrador-",
+      "pr": 217,
+      "head": "e74461992e6a5963eb268abba373c2d71493dfdf",
+      "draft": true,
+      "state": "open",
+      "ci": [
+        [
+          53129073229,
+          "success"
+        ]
+      ]
+    },
+    {
+      "repo": "divibisoul/SARA",
+      "pr": 82,
+      "head": "3380ef3cc443c823c006e104ebdf0706923363ef",
+      "draft": true,
+      "state": "open",
+      "ci": [
+        [
+          52892040191,
+          "success"
+        ]
+      ]
+    },
+    {
+      "repo": "divibisoul/jev-api",
+      "pr": 12,
+      "head": "ce5e03e3a1af696b3aa6ad896bd3060d35c7adae",
+      "draft": true,
+      "state": "open",
+      "ci": [
+        [
+          52866301596,
+          "success"
+        ]
+      ]
+    },
+    {
+      "repo": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "pr": 69,
+      "head": "d6a3468e7578dbb92d5edef777aa50a0d60dfcc7",
+      "draft": true,
+      "state": "open",
+      "ci": [
+        [
+          53128990679,
+          "success"
+        ]
+      ]
+    }
+  ]
+}

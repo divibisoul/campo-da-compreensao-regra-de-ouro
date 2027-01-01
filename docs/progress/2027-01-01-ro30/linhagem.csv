@@ -1,0 +1,59 @@
+Número,Commit,Comparação com #69,Commits apenas em #69,Commits apenas na PR,CI encontrada,Próxima verificação
+1,bd2b72ff9e07f1e6646bb7b75e551848e5183463,diverged,725,21,SUCESSO,Comparar conteúdo dos commits exclusivos
+2,f3c14c2db5c4f3324a066349bc92133a34fe8a11,diverged,718,12,SUCESSO,Comparar conteúdo dos commits exclusivos
+3,9e3381bd1f604d5a96cfac46c64cf2ffea4b6f7e,diverged,720,56,SUCESSO,Comparar conteúdo dos commits exclusivos
+4,be4b9e7aab4c396ed1f72090aff5578a2966f630,diverged,718,298,SUCESSO,Comparar conteúdo dos commits exclusivos
+5,43a31a1e5f5238d21a8e51ebf86b95ab4673f7f0,diverged,718,290,LACUNA,Comparar conteúdo dos commits exclusivos e obter prova no SHA
+6,fae6558ecbc8aa129a0e164c789f084690cfc527,diverged,718,7,SUCESSO,Comparar conteúdo dos commits exclusivos
+8,5b24194fd1ba9cebdd6fefb91457551055c84643,ahead,708,0,SUCESSO,Verificar comportamento herdado
+9,509ac5e6897884db78d8854bbaf5bc538089a5a4,diverged,718,3,FALHA,Comparar conteúdo dos commits exclusivos e reavaliar falha de origem
+10,02d3fb879ed06f3ae98abb7154e9bf4a72b252e8,ahead,558,0,SUCESSO,Verificar comportamento herdado
+11,9bdeff338be4a349c777f6cea0a629dff4a00376,diverged,718,21,SUCESSO,Comparar conteúdo dos commits exclusivos
+12,81729dc2700ee9f950f5da8fcf792ff275d6c17f,ahead,555,0,LACUNA,Verificar comportamento herdado e obter prova no SHA
+13,51b2797c1804f2349ed2c3a2fa8c747ef595307a,ahead,528,0,LACUNA,Verificar comportamento herdado e obter prova no SHA
+14,978a0337f0d807447f98d2d5133b6fe7e8a911c9,ahead,525,0,LACUNA,Verificar comportamento herdado e obter prova no SHA
+15,0d120c2b911d59b3e0260d16be375360b43bd647,ahead,482,0,LACUNA,Verificar comportamento herdado e obter prova no SHA
+16,32a4c12920a86755f8476175aa67ac554f4f7e40,diverged,515,4,LACUNA,Comparar conteúdo dos commits exclusivos e obter prova no SHA
+17,b6fdf34a27e7ea806d428df4197830c7f75b0fb8,diverged,510,2,LACUNA,Comparar conteúdo dos commits exclusivos e obter prova no SHA
+18,42b8ce5733809a6b5c306a7de9b874978e6393dd,diverged,510,9,LACUNA,Comparar conteúdo dos commits exclusivos e obter prova no SHA
+19,694b916ad1041d4e87e3d2a9f391396a41433f58,diverged,463,1,SUCESSO,Comparar conteúdo dos commits exclusivos
+20,2be0bdfa6456b4b85f3f3c39c4e9380e47966898,ahead,471,0,SUCESSO,Verificar comportamento herdado
+21,71bb01478547d5b03993973265726c20051eb71e,ahead,463,0,SUCESSO,Verificar comportamento herdado
+22,f30110e816a6713b9201a9f128cfc6f64d01b161,ahead,394,0,SUCESSO,Verificar comportamento herdado
+23,71475cb8362d2e150e68c4d1dee57727e2af8b25,ahead,426,0,FALHA,Verificar comportamento herdado e reavaliar falha de origem
+24,323f11fd39025dae9bb8b37271edf42d84215fd0,ahead,422,0,FALHA,Verificar comportamento herdado e reavaliar falha de origem
+25,35ef9b02eeeadeaa53b15fef92010b58331a0720,ahead,419,0,FALHA,Verificar comportamento herdado e reavaliar falha de origem
+26,1ae246fb939c0107afd28c698cedc97236156ebb,ahead,416,0,FALHA,Verificar comportamento herdado e reavaliar falha de origem
+27,a38c3a05bde97fd41690794d4337809f51ee7650,ahead,415,0,FALHA,Verificar comportamento herdado e reavaliar falha de origem
+28,68cea6081619dd66906663150e933fa30f52bfb9,ahead,414,0,SUCESSO,Verificar comportamento herdado
+29,347212622abe19853aae6beb886aa4b60d803a87,ahead,397,0,FALHA,Verificar comportamento herdado e reavaliar falha de origem
+30,f30110e816a6713b9201a9f128cfc6f64d01b161,ahead,394,0,SUCESSO,Verificar comportamento herdado
+31,55f1c24651ae0ef3d8b18e26a215bf21b3f5dd61,diverged,394,6,LACUNA,Comparar conteúdo dos commits exclusivos e obter prova no SHA
+32,5a3931a8e06f105341a95216c92f3114166b7147,ahead,382,0,LACUNA,Verificar comportamento herdado e obter prova no SHA
+33,7bf0663103a01d9f846b884908fcd9f4b6f55af9,diverged,338,49,LACUNA,Comparar conteúdo dos commits exclusivos e obter prova no SHA
+34,8e4e79221de7d149d5c5b9f8233466003d0dff7b,ahead,317,0,FALHA,Verificar comportamento herdado e reavaliar falha de origem
+35,56d5f57823bac73872e529dbef8cff3b0d8d3032,ahead,314,0,FALHA,Verificar comportamento herdado e reavaliar falha de origem
+36,19866ecdfbe4e2a7d16ed55b944932ceb4bbc7e1,ahead,311,0,FALHA,Verificar comportamento herdado e reavaliar falha de origem
+37,e22e9c48195397f22056f07d36bfb96b3068ac71,ahead,308,0,MISTA,Verificar comportamento herdado
+38,e22e9c48195397f22056f07d36bfb96b3068ac71,ahead,308,0,MISTA,Verificar comportamento herdado
+39,9f28288c71d69919d7edd0ccb79f1dff914ec69f,ahead,300,0,SUCESSO,Verificar comportamento herdado
+40,28af71b547befc337cc818345a2009ba349e2314,diverged,299,1,FALHA,Comparar conteúdo dos commits exclusivos e reavaliar falha de origem
+41,8cef324f4cf87ee05e78145e6796575742d2105b,diverged,263,7,SUCESSO,Comparar conteúdo dos commits exclusivos
+42,0582909b95df6bd0287f0dc14200a2d999f52f1a,diverged,299,8,LACUNA,Comparar conteúdo dos commits exclusivos e obter prova no SHA
+43,63fccfade91616e3c949e5ec2b180362a811fc9d,diverged,338,67,SUCESSO,Comparar conteúdo dos commits exclusivos
+44,c4c5f011b9371acb385d89dacd19f0e59486bf54,diverged,299,24,FALHA,Comparar conteúdo dos commits exclusivos e reavaliar falha de origem
+45,05c056b2082ecd01cbc9ed65c47ec13c3cb6b955,diverged,299,47,SUCESSO,Comparar conteúdo dos commits exclusivos
+46,fb2d9e1aaedaad2cb558aef0e1dc8c11f04a13d4,diverged,299,66,SUCESSO,Comparar conteúdo dos commits exclusivos
+47,8cf52904f8004cac5f7e995ec7ea219b089e63db,diverged,242,3,SUCESSO,Comparar conteúdo dos commits exclusivos
+48,f5207e570d3f697df7a03f3ad3f37c40efa96867,diverged,263,2,LACUNA,Comparar conteúdo dos commits exclusivos e obter prova no SHA
+49,d84ed89b46bfb7f46886d1253777d33c1ed63c3a,ahead,209,0,SUCESSO,Verificar comportamento herdado
+50,69d52055335c8fd0aa63666f8e4d7213839675e7,diverged,242,10,LACUNA,Comparar conteúdo dos commits exclusivos e obter prova no SHA
+51,27197e9e197950d9b757aa15433434a625b62f85,ahead,190,0,SUCESSO,Verificar comportamento herdado
+52,7327ad070ad383e59d5bb70b3b602a0fd1f12e44,diverged,263,13,SUCESSO,Comparar conteúdo dos commits exclusivos
+53,cad29b94a49b08b94406935e7774f29cbaa6e2b5,ahead,179,0,LACUNA,Verificar comportamento herdado e obter prova no SHA
+54,20ee109e91cd517455f6bcd069b225146c484553,diverged,55,1,SUCESSO,Comparar conteúdo dos commits exclusivos
+55,ed1588af663622f3042c48c27777bce317f0a9e6,ahead,54,0,LACUNA,Verificar comportamento herdado e obter prova no SHA
+56,544a6c17214418a6ccd0c87e3116b83736abc0df,ahead,53,0,LACUNA,Verificar comportamento herdado e obter prova no SHA
+57,46b5dcf8e64b6a5bc1203b35d51d6e3e18e81837,ahead,52,0,LACUNA,Verificar comportamento herdado e obter prova no SHA
+58,d46064d6ef55bfb859328f377b50211acf8b184b,ahead,51,0,LACUNA,Verificar comportamento herdado e obter prova no SHA
+59,58ed7210cd38af28a7a309a84342eaf651636bd3,ahead,50,0,LACUNA,Verificar comportamento herdado e obter prova no SHA

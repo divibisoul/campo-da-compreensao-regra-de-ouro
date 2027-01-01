@@ -14,6 +14,7 @@ from .sandhi_fruit import _read_prior
 from .sandhi_relations import project_fruit_network
 
 SCHEMA = "RO-CICLO-30.v1"
+V2 = "RO-CICLO-30.v2"
 PHASES = ("abertura_BS", "sustentacao_VL", "transmutacao_SS")
 
 
@@ -43,11 +44,11 @@ def _absorb(facts, prior_policy, prior_facts):
     return policy, trial
 
 
-def promote(state, *, anchor, **wire):
+def _legacy(state, *, anchor, **wire):
     """Verify the signed return, then append one local L1 without changing its source."""
     checks = preflight(state, anchor=anchor)
     facts = state["facts"]
-    _need(not any(f["tension_signature"] == SCHEMA for f in facts), "RO30_ALREADY_RECORDED")
+    _need(not any(f["tension_signature"] in (SCHEMA,V2) for f in facts), "RO30_ALREADY_RECORDED")
     review = reopen_next_review(state, **wire)
     _need(review["identity_pair"] == list(ROOT) and review["reopened"]
           and review["raw_receipt_sha256"] == facts[-2]["sha256"], "RO30_RETURN")
@@ -87,14 +88,39 @@ def promote(state, *, anchor, **wire):
     return {"state":saved, "entry":body, "anchor":snapshot_digest(saved)}
 
 
+def promote(state, *, anchor, **wire):
+    """Version 2 stores an additional view in the same single append."""
+    from .matrix_3x1 import materialize
+    checked = _legacy(state, anchor=anchor, **wire)
+    body = checked["entry"]
+    matrix = materialize(body, _read_prior(state))
+    entry = {**body, "schema":V2, "matriz_3x1":matrix}
+    saved = deepcopy(state)
+    saved["facts"].append(make_fact(entry["promovido_a_fundamento"],_canonical(entry),V2))
+    _need(snapshot_digest(state)==anchor,"RO30_SOURCE_CHANGED")
+    return {"state":saved, "entry":entry, "anchor":snapshot_digest(saved)}
+
+
 def use_foundation(saved, view, *, anchor, **wire):
     """Rebuild the record from owner evidence before using its stored rule."""
     preflight(saved, anchor=anchor)
     last = saved["facts"][-1]
-    _need(last["tension_signature"] == SCHEMA, "RO30_INACTIVE")
+    _need(last["tension_signature"] in (SCHEMA,V2), "RO30_INACTIVE")
     prefix = {**saved,"facts":saved["facts"][:-1]}
     expected = promote(prefix, anchor=snapshot_digest(prefix), **wire)
+    if last["tension_signature"] == SCHEMA:
+        old = dict(expected["entry"])
+        del old["matriz_3x1"]
+        old["schema"] = SCHEMA
+        original = make_fact(old["promovido_a_fundamento"],_canonical(old),SCHEMA)
+        _need(original == last,"RO30_LEGACY_DRIFT")
+        return _apply(saved, prefix, view, anchor)
     _need(expected["anchor"] == anchor, "RO30_RECORD_DRIFT")
+    return _apply(saved, prefix, view, anchor)
+
+
+def _apply(saved, prefix, view, anchor):
+    last = saved["facts"][-1]
     rule = json.loads(_raw(last))["generativo"]
     result = repair_index(prefix["facts"], view, rule,
                           expected_facts_sha256=_digest(prefix["facts"]))
@@ -106,10 +132,10 @@ def withdraw(saved, *, anchor, reason):
     """Append a compensating record. Earlier snapshots require independent custody."""
     preflight(saved, anchor=anchor)
     last = saved["facts"][-1]
-    _need(last["tension_signature"] == SCHEMA, "RO30_INACTIVE")
+    _need(last["tension_signature"] in (SCHEMA,V2), "RO30_INACTIVE")
     _need(type(reason) is str and 0 < len(reason.strip()) <= 256, "RO30_REASON")
     result = deepcopy(saved)
     body = {"withdrawn":last["id"],"reason":reason,"prior":anchor}
-    result["facts"].append(make_fact("RO30-WITHDRAW:"+_digest(body),_canonical(body),SCHEMA+".withdraw"))
+    result["facts"].append(make_fact("RO30-WITHDRAW:"+_digest(body),_canonical(body),last["tension_signature"]+".withdraw"))
     snapshot_digest(result)
     return result

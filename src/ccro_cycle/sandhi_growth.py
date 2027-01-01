@@ -3,7 +3,10 @@ from copy import deepcopy
 from .matrix_cycles import _digest
 
 KINDS = ("F", "P", "L", "R")
-DIRECTIONS = ("subida", "descida", "frente", "trás", "direita", "esquerda")
+AXES = {"vertical": ("subida", "descida"), "horizontal": ("frente", "trás"),
+        "lateral": ("direita", "esquerda"), "radial": ("dentro", "fora"),
+        "temporal": ("futuro", "passado")}
+DIRECTIONS = tuple(d for pair in AXES.values() for d in pair)
 
 
 def _require(ok, code):

@@ -128,3 +128,56 @@ class AttributeGrowthTests(unittest.TestCase):
         self.assertEqual(complete["pending_nodes"],[])
         self.assertEqual(complete["growth"]["reference_count"],88)
         self.assertFalse(complete["canonical_promotion"])
+
+
+class OmniReviewTests(unittest.TestCase):
+    def setUp(self):
+        from hashlib import sha256
+        from ccro_cycle.omni_review import examine
+        raw = b"sample origin"
+        anchor = sha256(raw).hexdigest()
+        fields = {"A1":anchor,"A2":["A","B"],
+                  "A3":{"stage":"B-Sr","mode":"abertura","phase":0},
+                  "A4":{"partner":"B","gamma0":0}}
+        self.kw = dict(fields=fields,classes={k:k for k in "FPLR"},original=raw,
+                       anchor=anchor,minimum=.5,available=set(topology()),
+                       evidence={k:k.encode() for k in "abcd"})
+        self.e = dict(origin="case",pair=["A","B"],direction="dentro",gamma=.5,
+                      prior=examine(events=[],**self.kw)["head"],
+                      attributes=dict(V_prev="a",H_gen="b",R_Sandhi="c"))
+
+    def test_axes_and_frontier(self):
+        from ccro_cycle.omni_review import examine, reopen
+        from ccro_cycle.sandhi_growth import DIRECTIONS
+        self.assertEqual(len(set(DIRECTIONS)),10)
+        for d in DIRECTIONS:
+            ev = dict(self.e,direction=d)
+            result = examine(events=[ev],**self.kw)
+            self.assertEqual(result["candidate_count"],3)
+            self.assertEqual(len(result["pending_directions"]),9)
+            self.assertEqual(reopen(result,trusted_head=result["head"],events=[ev],**self.kw),result)
+            self.assertFalse(result["canonical_promotion"])
+        self.kw["available"] = set()
+        ev["attributes"]["T_Jaco"]="d"
+        result = examine(events=[ev],**self.kw)
+        self.assertEqual(result["candidate_count"],4)
+        self.assertEqual(result["coverage"]["state"],"PAUSED_CONFLICT")
+        result["journal"][0]["event"]["direction"]="alterado"
+        with self.assertRaises(ValueError):
+            reopen(result,trusted_head=result["head"],events=[ev],**self.kw)
+
+    def test_incomplete_or_unbound(self):
+        from ccro_cycle.omni_review import examine
+        for k in self.kw["fields"]:
+            bad = {**self.kw["fields"]}
+            del bad[k]
+            with self.assertRaises(ValueError):
+                examine(events=[],**{**self.kw,"fields":bad})
+        for change in ({"gamma":True},{"gamma":float("nan")},{"gamma":.49},
+                       {"attributes":{"V_prev":"a","H_gen":"b"}},
+                       {"attributes":dict(self.e["attributes"],R_Sandhi="a")},
+                       {"prior":"other"},{"pair":["B","A"]},{"gate":"PASS"}):
+            with self.assertRaises(ValueError):
+                examine(events=[dict(self.e,**change)],**self.kw)
+        with self.assertRaises(ValueError):
+            examine(events=[],**{**self.kw,"original":b"altered"})

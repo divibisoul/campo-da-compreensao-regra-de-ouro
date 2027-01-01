@@ -1,0 +1,1672 @@
+{
+  "shadow_count": 403,
+  "historical_only": [
+    "RGA-RG-109-GATE-CRITERIA-MISSING"
+  ],
+  "restored_without_gate_criteria": true,
+  "shadow": {
+    "AUDIT-DIMENSION-01": {
+      "status": "SHARED",
+      "target_type": "audit_dimension"
+    },
+    "AUDIT-DIMENSION-02": {
+      "status": "SHARED",
+      "target_type": "audit_dimension"
+    },
+    "AUDIT-DIMENSION-03": {
+      "status": "SHARED",
+      "target_type": "audit_dimension"
+    },
+    "AUDIT-DIMENSION-04": {
+      "status": "SHARED",
+      "target_type": "audit_dimension"
+    },
+    "AUDIT-DIMENSION-05": {
+      "status": "SHARED",
+      "target_type": "audit_dimension"
+    },
+    "AUDIT-DIMENSION-06": {
+      "status": "SHARED",
+      "target_type": "audit_dimension"
+    },
+    "AUDIT-DIMENSION-07": {
+      "status": "SHARED",
+      "target_type": "audit_dimension"
+    },
+    "AUDIT-DIMENSION-08": {
+      "status": "SHARED",
+      "target_type": "audit_dimension"
+    },
+    "AUDIT-DIMENSION-09": {
+      "status": "SHARED",
+      "target_type": "audit_dimension"
+    },
+    "AUDIT-DIMENSION-10": {
+      "status": "SHARED",
+      "target_type": "audit_dimension"
+    },
+    "AUDIT-DIMENSION-11": {
+      "status": "SHARED",
+      "target_type": "audit_dimension"
+    },
+    "AUDIT-DIMENSION-12": {
+      "status": "SHARED",
+      "target_type": "audit_dimension"
+    },
+    "AUDIT-DIMENSION-13": {
+      "status": "SHARED",
+      "target_type": "audit_dimension"
+    },
+    "AUDIT-DIMENSION-14": {
+      "status": "SHARED",
+      "target_type": "audit_dimension"
+    },
+    "AVATAR-SEQUENCE-CCRO-RECEIVED": {
+      "status": "SHARED",
+      "target_type": "tradition_branch"
+    },
+    "AVATAR-SEQUENCE-NARASIMHA-PURANA": {
+      "status": "SHARED",
+      "target_type": "tradition_branch"
+    },
+    "AVATAR-SEQUENCE-VAMANA-PURANA": {
+      "status": "SHARED",
+      "target_type": "tradition_branch"
+    },
+    "AVATAR-VISHNU-01": {
+      "status": "SHARED",
+      "target_type": "avatar"
+    },
+    "AVATAR-VISHNU-02": {
+      "status": "SHARED",
+      "target_type": "avatar"
+    },
+    "AVATAR-VISHNU-03": {
+      "status": "SHARED",
+      "target_type": "avatar"
+    },
+    "AVATAR-VISHNU-04": {
+      "status": "SHARED",
+      "target_type": "avatar"
+    },
+    "AVATAR-VISHNU-05": {
+      "status": "SHARED",
+      "target_type": "avatar"
+    },
+    "AVATAR-VISHNU-06": {
+      "status": "SHARED",
+      "target_type": "avatar"
+    },
+    "AVATAR-VISHNU-07": {
+      "status": "SHARED",
+      "target_type": "avatar"
+    },
+    "AVATAR-VISHNU-08": {
+      "status": "SHARED",
+      "target_type": "avatar"
+    },
+    "AVATAR-VISHNU-09": {
+      "status": "SHARED",
+      "target_type": "avatar"
+    },
+    "AVATAR-VISHNU-10": {
+      "status": "SHARED",
+      "target_type": "avatar"
+    },
+    "AVATARA-TRADITION-VS-CCRO-DEFINITION": {
+      "status": "SHARED",
+      "target_type": "claim_provenance"
+    },
+    "BRAHMA-CREATION-TAXONOMY": {
+      "status": "SHARED",
+      "target_type": "tradition_branch"
+    },
+    "CC": {
+      "status": "SHARED",
+      "target_type": "core"
+    },
+    "CCRO-HORIZON-360": {
+      "status": "SHARED",
+      "target_type": "integrated_horizon"
+    },
+    "CLAIM-SAT-CHIT-ANANDA-SHIVA": {
+      "status": "SHARED",
+      "target_type": "claim_provenance"
+    },
+    "CLAIM-SHIVA-KALA-STATIC": {
+      "status": "SHARED",
+      "target_type": "claim_provenance"
+    },
+    "CLAIM-STATUS-MODEL": {
+      "status": "SHARED",
+      "target_type": "epistemic_model"
+    },
+    "CLAIM-TRIMURTI-SIMULTANEITY": {
+      "status": "SHARED",
+      "target_type": "claim_provenance"
+    },
+    "CLASS-SLOT-01": {
+      "status": "NEW",
+      "target_type": "classification_class_slot"
+    },
+    "CLASS-SLOT-02": {
+      "status": "NEW",
+      "target_type": "classification_class_slot"
+    },
+    "CLASS-SLOT-03": {
+      "status": "NEW",
+      "target_type": "classification_class_slot"
+    },
+    "CLASS-SLOT-04": {
+      "status": "NEW",
+      "target_type": "classification_class_slot"
+    },
+    "CLASS-SLOT-05": {
+      "status": "NEW",
+      "target_type": "classification_class_slot"
+    },
+    "CLASS-SLOT-06": {
+      "status": "NEW",
+      "target_type": "classification_class_slot"
+    },
+    "COLUMN-01": {
+      "status": "SHARED",
+      "target_type": "column"
+    },
+    "COLUMN-02": {
+      "status": "SHARED",
+      "target_type": "column"
+    },
+    "CONFLICT-COUNT-003": {
+      "status": "SHARED",
+      "target_type": "open_conflict"
+    },
+    "CONFLICT-COUNT-004": {
+      "status": "SHARED",
+      "target_type": "open_conflict"
+    },
+    "CONFLICT-COUNT-005": {
+      "status": "SHARED",
+      "target_type": "open_conflict"
+    },
+    "CONFLICT-DASHAVATARA-SEQUENCE-VARIANTS": {
+      "status": "SHARED",
+      "target_type": "open_conflict"
+    },
+    "CONFLICT-ERROR-ID-COLLISION-E73": {
+      "status": "SHARED",
+      "target_type": "open_conflict"
+    },
+    "CONFLICT-ERROR-ID-COLLISION-E74": {
+      "status": "SHARED",
+      "target_type": "open_conflict"
+    },
+    "CONFLICT-HANUMAN-SOURCE-VARIANTS": {
+      "status": "SHARED",
+      "target_type": "open_conflict"
+    },
+    "CONFLICT-RG-ID-COLLISION-147": {
+      "status": "SHARED",
+      "target_type": "open_conflict"
+    },
+    "CONFLICT-TRIDEVI-002": {
+      "status": "SHARED",
+      "target_type": "open_conflict"
+    },
+    "CONSCIOUSNESS-MODE-ACCESS": {
+      "status": "SHARED",
+      "target_type": "consciousness_mode"
+    },
+    "CONSCIOUSNESS-MODE-META": {
+      "status": "SHARED",
+      "target_type": "consciousness_mode"
+    },
+    "CONSCIOUSNESS-MODE-PHENOMENAL": {
+      "status": "SHARED",
+      "target_type": "consciousness_mode"
+    },
+    "CONSCIOUSNESS-MODE-SELF-AWARENESS": {
+      "status": "SHARED",
+      "target_type": "consciousness_mode"
+    },
+    "ENGINE-NOU-RGO": {
+      "status": "SHARED",
+      "target_type": "engine"
+    },
+    "ENR": {
+      "status": "SHARED",
+      "target_type": "record_type"
+    },
+    "ERROR-E55": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E56": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E57": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E58": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E59": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E64": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E65": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E66": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E67": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E68": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E69": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E70": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E71": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E72": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E73-ENGINE": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E73-TRIDEVI": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E74-BRAHMA": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E74-CI": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E75": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E76": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E77": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E78": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E79": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E80": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E81": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E82": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "ERROR-E83": {
+      "status": "SHARED",
+      "target_type": "error_event"
+    },
+    "FAMILY-01": {
+      "status": "SHARED",
+      "target_type": "family"
+    },
+    "FAMILY-02": {
+      "status": "SHARED",
+      "target_type": "family"
+    },
+    "FAMILY-03": {
+      "status": "SHARED",
+      "target_type": "family"
+    },
+    "FINDING-RG109-ARTIFACT-COLUMN-RESULTS": {
+      "status": "SHARED",
+      "target_type": "preflight_finding"
+    },
+    "FINDING-RG109-ARTIFACT-DIMENSION-RESULTS": {
+      "status": "SHARED",
+      "target_type": "preflight_finding"
+    },
+    "FINDING-RG109-ARTIFACT-GATE-RESULTS": {
+      "status": "SHARED",
+      "target_type": "preflight_finding"
+    },
+    "FINDING-RG109-ARTIFACT-P1-LAYERS": {
+      "status": "SHARED",
+      "target_type": "preflight_finding"
+    },
+    "FINDING-RG109-ARTIFACT-SDTAN-PHASE-RESULTS": {
+      "status": "SHARED",
+      "target_type": "preflight_finding"
+    },
+    "FINDING-RG109-ARTIFACT-T1-MODES": {
+      "status": "SHARED",
+      "target_type": "preflight_finding"
+    },
+    "FINDING-RG109-ARTIFACT-TRIDEVI-RESULTS": {
+      "status": "SHARED",
+      "target_type": "preflight_finding"
+    },
+    "FINDING-RG109-AUDIT-DIMENSIONS-MISSING": {
+      "status": "SHARED",
+      "target_type": "preflight_finding"
+    },
+    "FINDING-RG109-CLOSURE-NOT-VERIFIED": {
+      "status": "SHARED",
+      "target_type": "preflight_finding"
+    },
+    "FINDING-RG109-CONSENT-REQUIRED": {
+      "status": "SHARED",
+      "target_type": "preflight_finding"
+    },
+    "FINDING-RG109-GATE-CRITERIA-MISSING": {
+      "status": "SHARED",
+      "target_type": "preflight_finding"
+    },
+    "FINDING-RG109-GLOBAL-REAPPLICATION-MISSING": {
+      "status": "SHARED",
+      "target_type": "preflight_finding"
+    },
+    "FINDING-RG109-LEVELING-NOT-VERIFIED": {
+      "status": "SHARED",
+      "target_type": "preflight_finding"
+    },
+    "FINDING-RG109-PERSISTENCE-NOT-VERIFIED": {
+      "status": "SHARED",
+      "target_type": "preflight_finding"
+    },
+    "FINDING-RG109-RETURN-NOT-RECORDED": {
+      "status": "SHARED",
+      "target_type": "preflight_finding"
+    },
+    "FINDING-RG109-SDTAN-DEFINITIONS-MISSING": {
+      "status": "SHARED",
+      "target_type": "preflight_finding"
+    },
+    "FINDING-RG109-SELF-APPLICATION-EVIDENCE-MISSING": {
+      "status": "SHARED",
+      "target_type": "preflight_finding"
+    },
+    "FINDING-RG109-SOURCE-EVIDENCE-MISSING": {
+      "status": "SHARED",
+      "target_type": "preflight_finding"
+    },
+    "FINDING-RG109-TRANSMUTATION-RULE-MISSING": {
+      "status": "SHARED",
+      "target_type": "preflight_finding"
+    },
+    "GATE-1": {
+      "status": "SHARED",
+      "target_type": "gate"
+    },
+    "GATE-2": {
+      "status": "SHARED",
+      "target_type": "gate"
+    },
+    "GATE-3": {
+      "status": "SHARED",
+      "target_type": "gate"
+    },
+    "HABILIDADE": {
+      "status": "SHARED",
+      "target_type": "metaphysical_model"
+    },
+    "HANUMAN-CLASSIFICATION": {
+      "status": "SHARED",
+      "target_type": "classification_boundary"
+    },
+    "INSTANCE-EXECUTOR": {
+      "status": "SHARED",
+      "target_type": "instance"
+    },
+    "INSTANCE-OBSERVER": {
+      "status": "SHARED",
+      "target_type": "instance"
+    },
+    "MANUAL-VOLUME-I-BRAHMA": {
+      "status": "SHARED",
+      "target_type": "foundational_manual"
+    },
+    "MRO": {
+      "status": "SHARED",
+      "target_type": "record_type"
+    },
+    "P1": {
+      "status": "SHARED",
+      "target_type": "principle"
+    },
+    "P1-LAYER-1": {
+      "status": "SHARED",
+      "target_type": "p1_layer"
+    },
+    "P1-LAYER-2": {
+      "status": "SHARED",
+      "target_type": "p1_layer"
+    },
+    "P1-LAYER-3": {
+      "status": "SHARED",
+      "target_type": "p1_layer"
+    },
+    "P1-LAYER-4": {
+      "status": "SHARED",
+      "target_type": "p1_layer"
+    },
+    "P1-LAYER-5": {
+      "status": "SHARED",
+      "target_type": "p1_layer"
+    },
+    "P10": {
+      "status": "SHARED",
+      "target_type": "principle"
+    },
+    "P11": {
+      "status": "SHARED",
+      "target_type": "principle"
+    },
+    "P12": {
+      "status": "SHARED",
+      "target_type": "principle"
+    },
+    "P13": {
+      "status": "SHARED",
+      "target_type": "principle"
+    },
+    "P14": {
+      "status": "SHARED",
+      "target_type": "principle"
+    },
+    "P15": {
+      "status": "SHARED",
+      "target_type": "principle"
+    },
+    "P16": {
+      "status": "SHARED",
+      "target_type": "principle"
+    },
+    "P2": {
+      "status": "SHARED",
+      "target_type": "principle"
+    },
+    "P3": {
+      "status": "SHARED",
+      "target_type": "principle"
+    },
+    "P4": {
+      "status": "SHARED",
+      "target_type": "principle"
+    },
+    "P5": {
+      "status": "SHARED",
+      "target_type": "principle"
+    },
+    "P6": {
+      "status": "SHARED",
+      "target_type": "principle"
+    },
+    "P7": {
+      "status": "SHARED",
+      "target_type": "principle"
+    },
+    "P8": {
+      "status": "SHARED",
+      "target_type": "principle"
+    },
+    "P9": {
+      "status": "SHARED",
+      "target_type": "principle"
+    },
+    "RE": {
+      "status": "SHARED",
+      "target_type": "record_type"
+    },
+    "RG-00": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-01": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-02": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-03": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-04": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-05": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-06": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-07": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-08": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-09": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-10": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-100": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-101": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-102": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-103": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-104": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-105": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-106": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-107": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-108": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-109": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-11": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-110": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-111": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-112": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-113": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-114": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-115": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-116": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-117": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-118": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-119": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-12": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-120": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-121": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-122": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-123": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-124": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-125": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-126": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-127": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-128": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-129": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-13": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-130": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-131": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-132": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-133": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-134": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-135": {
+      "status": "SHARED",
+      "target_type": "rule_reference_gap"
+    },
+    "RG-136": {
+      "status": "SHARED",
+      "target_type": "rule_reference_gap"
+    },
+    "RG-137": {
+      "status": "SHARED",
+      "target_type": "rule_reference_gap"
+    },
+    "RG-138": {
+      "status": "SHARED",
+      "target_type": "rule_reference_gap"
+    },
+    "RG-139": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-14": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-140": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-141": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-142": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-143": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-144": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-145": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-146": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-147": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-148": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-149": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-15": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-150": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-151": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-152": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-16": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-17": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-18": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-19": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-20": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-21": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-22": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-23": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-24": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-25": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-26": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-27": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-28": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-29": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-30": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-31": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-32": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-33": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-34": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-35": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-36": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-37": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-38": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-39": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-40": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-41": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-42": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-43": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-44": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-45": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-46": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-47": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-48": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-49": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-50": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-51": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-52": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-53": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-54": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-55": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-56": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-57": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-58": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-59": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-60": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-61": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-62": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-63": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-64": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-65": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-66": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-67": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-68": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-69": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-70": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-71": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-72": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-73": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-74": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-75": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-76": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-77": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-78": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-79": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-80": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-81": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-82": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-83": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-84": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-85": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-86": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-87": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-88": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-89": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-90": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-91": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-92": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-93": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-94": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-95": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-96": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-97": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-98": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RG-99": {
+      "status": "SHARED",
+      "target_type": "rule"
+    },
+    "RGA-RG-109-ARTIFACT-COLUMN-RESULTS": {
+      "status": "SHARED",
+      "target_type": "alternative_rule"
+    },
+    "RGA-RG-109-ARTIFACT-DIMENSION-RESULTS": {
+      "status": "SHARED",
+      "target_type": "alternative_rule"
+    },
+    "RGA-RG-109-ARTIFACT-GATE-RESULTS": {
+      "status": "SHARED",
+      "target_type": "alternative_rule"
+    },
+    "RGA-RG-109-ARTIFACT-P1-LAYERS": {
+      "status": "SHARED",
+      "target_type": "alternative_rule"
+    },
+    "RGA-RG-109-ARTIFACT-SDTAN-PHASE-RESULTS": {
+      "status": "SHARED",
+      "target_type": "alternative_rule"
+    },
+    "RGA-RG-109-ARTIFACT-T1-MODES": {
+      "status": "SHARED",
+      "target_type": "alternative_rule"
+    },
+    "RGA-RG-109-ARTIFACT-TRIDEVI-RESULTS": {
+      "status": "SHARED",
+      "target_type": "alternative_rule"
+    },
+    "RGA-RG-109-AUDIT-DIMENSIONS-MISSING": {
+      "status": "SHARED",
+      "target_type": "alternative_rule"
+    },
+    "RGA-RG-109-CLOSURE-NOT-VERIFIED": {
+      "status": "SHARED",
+      "target_type": "alternative_rule"
+    },
+    "RGA-RG-109-CONSENT-REQUIRED": {
+      "status": "SHARED",
+      "target_type": "alternative_rule"
+    },
+    "RGA-RG-109-GATE-CRITERIA-MISSING": {
+      "status": "HISTORICAL_ONLY",
+      "target_type": "alternative_rule"
+    },
+    "RGA-RG-109-GLOBAL-REAPPLICATION-MISSING": {
+      "status": "SHARED",
+      "target_type": "alternative_rule"
+    },
+    "RGA-RG-109-LEVELING-NOT-VERIFIED": {
+      "status": "SHARED",
+      "target_type": "alternative_rule"
+    },
+    "RGA-RG-109-PERSISTENCE-NOT-VERIFIED": {
+      "status": "SHARED",
+      "target_type": "alternative_rule"
+    },
+    "RGA-RG-109-RETURN-NOT-RECORDED": {
+      "status": "SHARED",
+      "target_type": "alternative_rule"
+    },
+    "RGA-RG-109-SDTAN-DEFINITIONS-MISSING": {
+      "status": "SHARED",
+      "target_type": "alternative_rule"
+    },
+    "RGA-RG-109-SELF-APPLICATION-EVIDENCE-MISSING": {
+      "status": "SHARED",
+      "target_type": "alternative_rule"
+    },
+    "RGA-RG-109-SOURCE-EVIDENCE-MISSING": {
+      "status": "SHARED",
+      "target_type": "alternative_rule"
+    },
+    "RGA-RG-109-TRANSMUTATION-RULE-MISSING": {
+      "status": "SHARED",
+      "target_type": "alternative_rule"
+    },
+    "RO": {
+      "status": "SHARED",
+      "target_type": "core"
+    },
+    "RO-ORG-01": {
+      "status": "NEW",
+      "target_type": "ccro_organ"
+    },
+    "RO-ORG-02": {
+      "status": "NEW",
+      "target_type": "ccro_organ"
+    },
+    "RO-ORG-03": {
+      "status": "NEW",
+      "target_type": "ccro_organ"
+    },
+    "RO-ORG-04": {
+      "status": "NEW",
+      "target_type": "ccro_organ"
+    },
+    "RO-ORG-05": {
+      "status": "NEW",
+      "target_type": "ccro_organ"
+    },
+    "RO-ORG-06": {
+      "status": "NEW",
+      "target_type": "ccro_organ"
+    },
+    "RO-ORG-07": {
+      "status": "NEW",
+      "target_type": "ccro_organ"
+    },
+    "RO-ORG-08": {
+      "status": "NEW",
+      "target_type": "ccro_organ"
+    },
+    "RO-ORG-09": {
+      "status": "NEW",
+      "target_type": "ccro_organ"
+    },
+    "RO-ORG-10": {
+      "status": "NEW",
+      "target_type": "ccro_organ"
+    },
+    "RO-ORG-11": {
+      "status": "NEW",
+      "target_type": "ccro_organ"
+    },
+    "RO-ORG-12": {
+      "status": "NEW",
+      "target_type": "ccro_organ"
+    },
+    "RO-ORG-13": {
+      "status": "NEW",
+      "target_type": "ccro_organ"
+    },
+    "RO-ORG-14": {
+      "status": "NEW",
+      "target_type": "ccro_organ"
+    },
+    "RO-ORG-15": {
+      "status": "NEW",
+      "target_type": "ccro_organ"
+    },
+    "RO-ORG-16": {
+      "status": "NEW",
+      "target_type": "ccro_organ"
+    },
+    "RO-ORG-17": {
+      "status": "NEW",
+      "target_type": "ccro_organ"
+    },
+    "RO-ORG-18": {
+      "status": "NEW",
+      "target_type": "ccro_organ"
+    },
+    "RO-ORG-19": {
+      "status": "NEW",
+      "target_type": "ccro_organ"
+    },
+    "RUDRA-LINKED-MANIFESTATION-01": {
+      "status": "SHARED",
+      "target_type": "rudra_linked_manifestation"
+    },
+    "SDTAN-PHASE-01": {
+      "status": "SHARED",
+      "target_type": "sdtan_phase"
+    },
+    "SDTAN-PHASE-02": {
+      "status": "SHARED",
+      "target_type": "sdtan_phase"
+    },
+    "SDTAN-PHASE-03": {
+      "status": "SHARED",
+      "target_type": "sdtan_phase"
+    },
+    "SDTAN-PHASE-04": {
+      "status": "SHARED",
+      "target_type": "sdtan_phase"
+    },
+    "SDTAN-PHASE-05": {
+      "status": "SHARED",
+      "target_type": "sdtan_phase"
+    },
+    "SDTAN-PHASE-06": {
+      "status": "SHARED",
+      "target_type": "sdtan_phase"
+    },
+    "SDTAN-PHASE-07": {
+      "status": "SHARED",
+      "target_type": "sdtan_phase"
+    },
+    "SDTAN-PHASE-08": {
+      "status": "SHARED",
+      "target_type": "sdtan_phase"
+    },
+    "SDTAN-PHASE-09": {
+      "status": "SHARED",
+      "target_type": "sdtan_phase"
+    },
+    "SHAKTI-EXTENDED-FOUR-MODES": {
+      "status": "SHARED",
+      "target_type": "taxonomy_boundary"
+    },
+    "SHAKTI-EXTENSION-KALI": {
+      "status": "SHARED",
+      "target_type": "shakti_extension"
+    },
+    "SHAKTI-LAKSHMI": {
+      "status": "SHARED",
+      "target_type": "parallel_shakti_alias"
+    },
+    "SHIVA-MANIFESTATION-01": {
+      "status": "SHARED",
+      "target_type": "manifestation"
+    },
+    "SHIVA-MANIFESTATION-02": {
+      "status": "SHARED",
+      "target_type": "manifestation"
+    },
+    "SOURCE-S01-IEP-KASHMIRI": {
+      "status": "SHARED",
+      "target_type": "source_reference"
+    },
+    "SOURCE-S02-CAMBRIDGE-KARMA-REBIRTH": {
+      "status": "SHARED",
+      "target_type": "source_reference"
+    },
+    "SOURCE-S03-NATHAS-TRIKA": {
+      "status": "SHARED",
+      "target_type": "source_reference"
+    },
+    "SOURCE-S04-OXFORD-PARVATI": {
+      "status": "SHARED",
+      "target_type": "source_reference"
+    },
+    "SOURCE-S05-UWA-TRIDEVI": {
+      "status": "SHARED",
+      "target_type": "source_reference"
+    },
+    "SOURCE-S06-OXFORD-TRIMURTI": {
+      "status": "SHARED",
+      "target_type": "source_reference"
+    },
+    "SOURCE-S07-UCLA-VISHNU-AVATARS": {
+      "status": "SHARED",
+      "target_type": "source_reference"
+    },
+    "SOURCE-S08-PURANA-AVATAR-LISTS": {
+      "status": "SHARED",
+      "target_type": "source_reference"
+    },
+    "SOURCE-S09-SOAS-SAPTARSI": {
+      "status": "SHARED",
+      "target_type": "source_reference"
+    },
+    "SOURCE-S10-LUTGENDORF-HANUMAN": {
+      "status": "SHARED",
+      "target_type": "source_reference"
+    },
+    "SOURCE-S11-DAI-SHARABHA": {
+      "status": "SHARED",
+      "target_type": "source_reference"
+    },
+    "SOURCE-S12-OXFORD-KALI-PARVATI": {
+      "status": "SHARED",
+      "target_type": "source_reference"
+    },
+    "SOURCE-S13-KINSLEY-KALI": {
+      "status": "SHARED",
+      "target_type": "source_reference"
+    },
+    "STATE-SLOT-01": {
+      "status": "SHARED",
+      "target_type": "claim_state_slot"
+    },
+    "STATE-SLOT-02": {
+      "status": "SHARED",
+      "target_type": "claim_state_slot"
+    },
+    "STATE-SLOT-03": {
+      "status": "SHARED",
+      "target_type": "claim_state_slot"
+    },
+    "STATE-SLOT-04": {
+      "status": "SHARED",
+      "target_type": "claim_state_slot"
+    },
+    "STATE-SLOT-05": {
+      "status": "SHARED",
+      "target_type": "claim_state_slot"
+    },
+    "STATE-SLOT-06": {
+      "status": "SHARED",
+      "target_type": "claim_state_slot"
+    },
+    "STATE-SLOT-07": {
+      "status": "SHARED",
+      "target_type": "claim_state_slot"
+    },
+    "STATE-SLOT-08": {
+      "status": "SHARED",
+      "target_type": "claim_state_slot"
+    },
+    "SYSTEM-01": {
+      "status": "SHARED",
+      "target_type": "system"
+    },
+    "SYSTEM-02": {
+      "status": "SHARED",
+      "target_type": "system"
+    },
+    "SYSTEM-03": {
+      "status": "SHARED",
+      "target_type": "system"
+    },
+    "T01": {
+      "status": "NEW",
+      "target_type": "original_dimension_slot"
+    },
+    "T02": {
+      "status": "NEW",
+      "target_type": "original_dimension_slot"
+    },
+    "T03": {
+      "status": "NEW",
+      "target_type": "original_dimension_slot"
+    },
+    "T04": {
+      "status": "NEW",
+      "target_type": "original_dimension_slot"
+    },
+    "T05": {
+      "status": "NEW",
+      "target_type": "original_dimension_slot"
+    },
+    "T06": {
+      "status": "NEW",
+      "target_type": "original_dimension_slot"
+    },
+    "T07": {
+      "status": "NEW",
+      "target_type": "original_dimension_slot"
+    },
+    "T08": {
+      "status": "NEW",
+      "target_type": "original_dimension_slot"
+    },
+    "T09": {
+      "status": "NEW",
+      "target_type": "original_dimension_slot"
+    },
+    "T1-BRAHMA": {
+      "status": "SHARED",
+      "target_type": "t1_mode"
+    },
+    "T1-SHIVA": {
+      "status": "SHARED",
+      "target_type": "t1_mode"
+    },
+    "T1-VISHNU": {
+      "status": "SHARED",
+      "target_type": "t1_mode"
+    },
+    "T10": {
+      "status": "NEW",
+      "target_type": "original_dimension_slot"
+    },
+    "T11": {
+      "status": "NEW",
+      "target_type": "original_dimension_slot"
+    },
+    "T12": {
+      "status": "NEW",
+      "target_type": "original_dimension_slot"
+    },
+    "T13": {
+      "status": "NEW",
+      "target_type": "original_dimension_slot"
+    },
+    "T14": {
+      "status": "NEW",
+      "target_type": "original_dimension_slot"
+    },
+    "TRADITION-01": {
+      "status": "SHARED",
+      "target_type": "tradition"
+    },
+    "TRADITION-02": {
+      "status": "SHARED",
+      "target_type": "tradition"
+    },
+    "TRADITION-03": {
+      "status": "SHARED",
+      "target_type": "tradition"
+    },
+    "TRADITION-04": {
+      "status": "SHARED",
+      "target_type": "tradition"
+    },
+    "TRADITION-05": {
+      "status": "SHARED",
+      "target_type": "tradition"
+    },
+    "TRADITION-06": {
+      "status": "SHARED",
+      "target_type": "tradition"
+    },
+    "TRADITION-07": {
+      "status": "SHARED",
+      "target_type": "tradition"
+    },
+    "TRADITION-08": {
+      "status": "SHARED",
+      "target_type": "tradition"
+    },
+    "TRADITION-09": {
+      "status": "SHARED",
+      "target_type": "tradition"
+    },
+    "TRADITION-10": {
+      "status": "SHARED",
+      "target_type": "tradition"
+    },
+    "TRIDEVI-CLASSICAL-TRIAD": {
+      "status": "SHARED",
+      "target_type": "taxonomy_boundary"
+    },
+    "TRIDEVI-LAKSHMI": {
+      "status": "SHARED",
+      "target_type": "tridevi"
+    },
+    "TRIDEVI-PARVATI": {
+      "status": "SHARED",
+      "target_type": "tridevi"
+    },
+    "TRIDEVI-SARASWATI": {
+      "status": "SHARED",
+      "target_type": "tridevi"
+    },
+    "TRIMURTI-BRAHMA": {
+      "status": "SHARED",
+      "target_type": "deity"
+    },
+    "TRIMURTI-SHIVA": {
+      "status": "SHARED",
+      "target_type": "deity"
+    },
+    "TRIMURTI-VISHNU": {
+      "status": "SHARED",
+      "target_type": "deity"
+    }
+  },
+  "source_sha256": "4e1295c068768f8394f58e89b12978daef4ec7319d10613e790ff165d676b47c",
+  "stored": 364,
+  "generated": 402,
+  "added": [
+    "CLASS-SLOT-01",
+    "CLASS-SLOT-02",
+    "CLASS-SLOT-03",
+    "CLASS-SLOT-04",
+    "CLASS-SLOT-05",
+    "CLASS-SLOT-06",
+    "RO-ORG-01",
+    "RO-ORG-02",
+    "RO-ORG-03",
+    "RO-ORG-04",
+    "RO-ORG-05",
+    "RO-ORG-06",
+    "RO-ORG-07",
+    "RO-ORG-08",
+    "RO-ORG-09",
+    "RO-ORG-10",
+    "RO-ORG-11",
+    "RO-ORG-12",
+    "RO-ORG-13",
+    "RO-ORG-14",
+    "RO-ORG-15",
+    "RO-ORG-16",
+    "RO-ORG-17",
+    "RO-ORG-18",
+    "RO-ORG-19",
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07",
+    "T08",
+    "T09",
+    "T10",
+    "T11",
+    "T12",
+    "T13",
+    "T14"
+  ],
+  "missing": [
+    "RGA-RG-109-GATE-CRITERIA-MISSING"
+  ],
+  "type_conflicts": [],
+  "scope": "RG109_LOCAL_READ_ONLY",
+  "executed": false,
+  "canonical_promotion": false
+}

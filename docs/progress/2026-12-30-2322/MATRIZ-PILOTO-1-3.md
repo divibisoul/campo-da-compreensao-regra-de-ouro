@@ -1,0 +1,3 @@
+# Piloto 1–3
+
+Head d665b2523cbc3c4010a2daf2123b30c0412b68a8 tree98ad657a529e060f930e30246586136c54051f1f. Push [52885628419/job163724910124](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52885628419/job/163724910124) e PR [52885634362/job163724929186](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52885634362/job/163724929186): 160 testes + 40 subtestes cada, recibo determinístico SHA2ac1402acdfd7c6521eeddc502447073dd403b6d75f5d9012ccb49db3bb76386, executed_positions=[1,2,3], 4–27 não executados, native_manifestation_verified=false, new_sandhi_registered=false. Quatro testes focais verificam abertura, princípio, projeção do fruto, adulteração, duplicidade e falta de vínculo. Sem alegar geração real.

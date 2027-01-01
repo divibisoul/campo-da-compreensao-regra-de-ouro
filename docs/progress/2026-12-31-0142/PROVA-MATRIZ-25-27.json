@@ -1,0 +1,142 @@
+{
+  "local_wall_ns": 27141698908,
+  "position_receipts": [
+    "6606ec4c8ae6443498fc280e61a237e7df15cef5ebf0c43ee5d4795077e2ac5d",
+    "a03445a5bb98b3f564c9e3a16a8d19536b26d22d3e47d6a3f78b8da8048644e3",
+    "dd438542336e41a34793f68836591ab09c967da75f0e50de7650f675dc1d566d",
+    "a13773db6af0e8dcbffd50127408a68cdd674bcfc66d35e67fae5aa1ba054639",
+    "a76eda76359eb6e23577e89bebf4ce358ebb9faf1637f24831993da7ffc27ca3",
+    "d70eea066a7e100d47536d12d06533207c0e586239e5ebdd86288f8387e1679f",
+    "950064119bdca7e25d9917c1601582a1a59887c2a3c937fd394328e1ca37a395",
+    "c573ece6444830b93e4f81969e94d40923f28c0b03793e8f718c6229165c4ec0",
+    "c4bf2a09ffdcec802eff3b2ba76cad2cf39d6fdc74cae2cb479e92bb6ad871d4"
+  ],
+  "scope": "ACTUAL_LOCAL_MATRIX_THIRD_FRUIT",
+  "summary": {
+    "canonical_promotion": false,
+    "durable_commit": false,
+    "fruit_id": "SANDHI-FRUIT:ef93085258bc9f9ca0ed98518a06e8e3873a8bf748639e422acd753fefef01d1",
+    "grandparent": "SANDHI-FRUIT:e2a30b10c3a38e8fc44526a23f872fb5763bfbe83b9c9adc9137c6fccb315e07",
+    "herdada": false,
+    "lateral_cohort": "LACUNA",
+    "local_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "mctr_observations": [
+      {
+        "position": 19,
+        "receipt_sha256": "6606ec4c8ae6443498fc280e61a237e7df15cef5ebf0c43ee5d4795077e2ac5d",
+        "stage": "Recuperação"
+      },
+      {
+        "position": 20,
+        "receipt_sha256": "a03445a5bb98b3f564c9e3a16a8d19536b26d22d3e47d6a3f78b8da8048644e3",
+        "stage": "Acolhimento Triuno"
+      },
+      {
+        "position": 22,
+        "receipt_sha256": "a13773db6af0e8dcbffd50127408a68cdd674bcfc66d35e67fae5aa1ba054639",
+        "stage": "Investigação Relacional"
+      },
+      {
+        "position": 23,
+        "receipt_sha256": "a76eda76359eb6e23577e89bebf4ce358ebb9faf1637f24831993da7ffc27ca3",
+        "stage": "Aplicação da RO"
+      },
+      {
+        "position": 24,
+        "receipt_sha256": "d70eea066a7e100d47536d12d06533207c0e586239e5ebdd86288f8387e1679f",
+        "stage": "Manifestação Triuna"
+      },
+      {
+        "fruit_id": "SANDHI-FRUIT:ef93085258bc9f9ca0ed98518a06e8e3873a8bf748639e422acd753fefef01d1",
+        "record_sha256": "102dcc4eefb2aad9cf14accb9867287f6df3ce99d9f754d873b050d2dc70c922",
+        "stage": "Frutificação"
+      },
+      {
+        "position": 25,
+        "receipt_sha256": "950064119bdca7e25d9917c1601582a1a59887c2a3c937fd394328e1ca37a395",
+        "stage": "Validação"
+      },
+      {
+        "position": 26,
+        "receipt_sha256": "c573ece6444830b93e4f81969e94d40923f28c0b03793e8f718c6229165c4ec0",
+        "stage": "Vacina Recursiva"
+      },
+      {
+        "position": 27,
+        "receipt_sha256": "c4bf2a09ffdcec802eff3b2ba76cad2cf39d6fdc74cae2cb479e92bb6ad871d4",
+        "stage": "Retroalimentação"
+      }
+    ],
+    "mctr_scope": "LOCAL_POSITIONS_OBSERVED_NOT_COMPLETE_NATIVE_MCTR_GATE",
+    "native_manifestation_verified": false,
+    "native_positions_verified": 0,
+    "new_sandhi_registered": true,
+    "next_cycle_executed": false,
+    "next_cycle_id": "e26f547dcb63c69af84d9832404a037c6561faf9fe707c08a2c74768d039ec1a",
+    "parent": "SANDHI-FRUIT:f76262b72cc16616f654ee78f6d76995e3fe5c6ce6f3eb34b53685ebccc8d5b8",
+    "phase_refs": [
+      {
+        "evidence_fact_id": "third-phase:b10b010f67e257c6a66673b7408d80642e44468d6b586a5c55c4f4e5de02e0fa",
+        "evidence_sha256": "b10b010f67e257c6a66673b7408d80642e44468d6b586a5c55c4f4e5de02e0fa",
+        "outcome": "OBSERVED",
+        "phase": "BEGINNING",
+        "previous_evidence_fact_id": null
+      },
+      {
+        "evidence_fact_id": "third-phase:160c6ac146bb7b8cae76b504126d1729397ba35e272e8c7f590e18b6bc32f115",
+        "evidence_sha256": "160c6ac146bb7b8cae76b504126d1729397ba35e272e8c7f590e18b6bc32f115",
+        "outcome": "OBSERVED",
+        "phase": "MIDDLE",
+        "previous_evidence_fact_id": "third-phase:b10b010f67e257c6a66673b7408d80642e44468d6b586a5c55c4f4e5de02e0fa"
+      },
+      {
+        "evidence_fact_id": "third-phase:3baba97b0b7f050812a1ad672d1c54164f0993167ffe0ad2714835992b7a32f1",
+        "evidence_sha256": "3baba97b0b7f050812a1ad672d1c54164f0993167ffe0ad2714835992b7a32f1",
+        "outcome": "OBSERVED",
+        "phase": "END",
+        "previous_evidence_fact_id": "third-phase:160c6ac146bb7b8cae76b504126d1729397ba35e272e8c7f590e18b6bc32f115"
+      }
+    ],
+    "prior_facts_preserved": true,
+    "record_sha256": "102dcc4eefb2aad9cf14accb9867287f6df3ce99d9f754d873b050d2dc70c922",
+    "registered_snapshot_sha256": "e32dd74e67c167843a90c8033dbbc916d8e4efba46affaefd2e99fc1e933d272",
+    "reopened": true,
+    "schema": "ccro.matrix.local-third-cycle@1.0.0",
+    "scope": "LOCAL_DERIVED_INDEX_THIRD_CYCLE",
+    "source_export_lacuna": [
+      25,
+      31,
+      33
+    ],
+    "source_snapshot_sha256": "eefc1e93b09306b76701c49486a5134a0bbaab360362d894fc17f29e0922d839",
+    "summary_sha256": "ee9d82a82b59dab0bae5de98ed78f3364203cb3bcfd99b3e5a10d7d8e71e2a08"
+  }
+}

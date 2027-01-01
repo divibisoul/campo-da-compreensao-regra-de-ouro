@@ -1,0 +1,17 @@
+{
+  "scope": "FOUNDATIONAL_ORDER_REVIEW",
+  "order_sha256": "08a5f3cd1ccbe4425153c62a73110fb0fb2a4d10d972ae146ef3e2888ff2d942",
+  "first_unit": "6a78ee9253c5ab59f840b3726fe162a9d26a9a1bd12dfc5da120fd34d7e7b35a",
+  "descendants": [
+    "N01",
+    "N02",
+    "N03",
+    "N04",
+    "N05",
+    "N06",
+    "N07",
+    "SARA",
+    "JEV"
+  ],
+  "action_authorized": false
+}

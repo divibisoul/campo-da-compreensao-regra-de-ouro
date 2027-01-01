@@ -1,0 +1,12 @@
+# Primeiro ciclo completo de 27 operações estruturais locais da Matriz
+**01h42 BRT — [prova executada](https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/52902263642/job/163779604475), CCRO 14295dad4ba45626ac3efd9312bd61a5faad27db.**
+- 25: reexame CC×CC, reconstrução de fatos preservados e rejeição de agrupamento forjado.
+- 26: RO×RO, vacina recursiva rejeitou omissão de fonte, mutação de política, herança falsa e autocausa; reteve índice corrompido sem prejudicar caso saudável.
+- 27: retroalimentação verificável aos dois ciclos anteriores, novo Sandhi registrado e reaberto com três fases, 9 observações MCTR no recorte local, próximo ciclo reservado.
+- Fruto SANDHI-FRUIT:ef93085258bc9f9ca0ed98518a06e8e3873a8bf748639e422acd753fefef01d1, registro `102dcc4eefb2aad9cf14accb9867287f6df3ce99d9f754d873b050d2dc70c922`, ancestral imediato SANDHI-FRUIT:f76262b72cc16616f654ee78f6d76995e3fe5c6ce6f3eb34b53685ebccc8d5b8, anterior SANDHI-FRUIT:e2a30b10c3a38e8fc44526a23f872fb5763bfbe83b9c9adc9137c6fccb315e07, próximo ciclo reservado `e26f547dcb63c69af84d9832404a037c6561faf9fe707c08a2c74768d039ec1a`; **não executado**. Lateral/coorte LACUNA, HERDADA false, sem persistência durável ou execução nativa 0/27. 27/27 (100% apenas no critério de operações estruturais locais), nenhuma média global.
+- A revalidação das fontes de N06 e N07 ocorreu em paralelo, quatro mecanismos reexecutados (Ravana, Cognitive Workspace, ECC, Mycelium) e duas fronteiras atuais (Octos, Recuris). [Relatório retrospectivo](../2026-12-31-0137/RETORNO-GENEALOGICO-FONTES.md); [reexecução do par](../2026-12-31-0139/README.md). O novo ensaio de revisão é registro distinto do mesmo mecanismo, não nova capacidade.
+- A [contabilidade relacional das 53 fontes](../2026-12-31-0113/ORDEM-RELACIONAL-E-GENEALOGIA.md) permanece íntegra; três fontes sem exportação integral, não substituídas. A genealogia anterior de 17 IDs permanece; o adendo registra dois IDs observados adicionais sem imputar herança. Não é inventário total do SOUL.
+
+Próxima operação: reconhecimento real do terceiro fruto no novo ciclo, reabrir a Matriz↔Máquina pelo Mesh, verificar leitura recíproca e condições de herança na matéria, sem repin da autoridade operacional nem passo de treinamento sem autorização. A missão permanece em aberto.
+
+[Gráfico](progress.svg) · [Dados e escopos](progress.json) · [CSV](progress.csv) · [Prova do terceiro fruto](PROVA-MATRIZ-25-27.json) · [Adendo genealógico](ADENDO-GENEALOGIA.json)

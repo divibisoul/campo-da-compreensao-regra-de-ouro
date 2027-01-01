@@ -1,0 +1,149 @@
+{
+  "metadata": {
+    "mission": "SOUL — recuperar, conectar, testar e evoluir com CC–RO",
+    "snapshot_local": "2026-12-30 18:01 BRT",
+    "method": "Cada barra = evidências aprovadas no denominador explícito da sua etapa. Não é uma estimativa de tempo/complexidade, nem média global. As etapas são dimensões complementares de uma única missão, não projetos independentes. Marcos discretos são contados igualmente e descritos; N/M = não mensurado, não zero. Sem produção."
+  },
+  "rows": [
+    {
+      "group": "INÍCIO · inventário e fundamentos",
+      "label": "Inventário das ramificações",
+      "done": 964,
+      "total": 964,
+      "unit": "heads no inventário histórico",
+      "scope": "Snapshot auditado; 3.699 gitlinks. Não é execução das branches.",
+      "proof": "Inventário histórico arquivado; CC–RO #61.",
+      "percent": 100.0
+    },
+    {
+      "group": "INÍCIO · inventário e fundamentos",
+      "label": "Fontes históricas recuperadas",
+      "done": 10,
+      "total": 14,
+      "unit": "origens verificadas",
+      "scope": "9 capacidades recuperadas + NATS revalidado intacto; 4 lacunas.",
+      "proof": "ECC, Bijux, Autogenesis, FedML, Langfuse, Mem0, Mycelium, NATS, Cognitive Workspace, Ouro Loop; Octos, Recuris, Ravana, OpenMind pendentes.",
+      "percent": 71.4
+    },
+    {
+      "group": "INÍCIO · inventário e fundamentos",
+      "label": "Índice de regras RG",
+      "done": 149,
+      "total": 153,
+      "unit": "posições registradas",
+      "scope": "6 sem formulação canônica; 4 identificadores ausentes. Não mede habilidade executada.",
+      "proof": "RG-00..RG-152, índice preservado PRs CC–RO #62/#63; 149 registros.",
+      "percent": 97.4
+    },
+    {
+      "group": "INÍCIO · inventário e fundamentos",
+      "label": "Matriz de 27 posições",
+      "done": 27,
+      "total": 27,
+      "unit": "posições estruturadas",
+      "scope": "Modelagem e validação estrutural; cobertura de runtime por célula não aferida.",
+      "proof": "Matriz e constituição CC–RO #60/#62/#63.",
+      "percent": 100.0
+    },
+    {
+      "group": "MEIO · conexões e capacidades",
+      "label": "Malha de comunicação triúna",
+      "done": 270,
+      "total": 270,
+      "unit": "checagens de ligação em teste OFF",
+      "scope": "45 pares × 2 sentidos × 3 mecanismos; não equivale a todos os efeitos nativos ativos.",
+      "proof": "Prova de transporte/checagem anterior 270/270; Mesh, Event Bus, Nervo Vago.",
+      "percent": 100.0
+    },
+    {
+      "group": "MEIO · conexões e capacidades",
+      "label": "Núcleos simultâneos",
+      "done": 10,
+      "total": 10,
+      "unit": "donos com efeito local e fruto",
+      "scope": "10 ACKs, 10 efeitos e 41 fatos reabertos; lacuna de log N07 corrigida separadamente.",
+      "proof": "SARA #71: prova simultânea arquivada; N07 #210 é correção de telemetria posterior.",
+      "percent": 100.0
+    },
+    {
+      "group": "MEIO · conexões e capacidades",
+      "label": "HortaCore / regulação do Vago",
+      "done": 3,
+      "total": 4,
+      "unit": "marcos de aceitação",
+      "scope": "Identificação/guardas; prova 8→4; casos duais válidos. Falta prova HortaCore com cada dono.",
+      "proof": "SARA #67, #73, #74. Critérios 1–3 concluídos; 4 pendente.",
+      "percent": 75.0
+    },
+    {
+      "group": "MEIO · conexões e capacidades",
+      "label": "Matriz–aprendizado / agentes",
+      "done": 2,
+      "total": 4,
+      "unit": "marcos de aceitação",
+      "scope": "Inventário e 6 funções determinísticas nativas. Faltam agentes ativos completos e integração em todas as células.",
+      "proof": "N07 #208: 6 funções, 18 etapas, 1 fruto nativo. Perfis/templates não são agentes ativos.",
+      "percent": 50.0
+    },
+    {
+      "group": "FIM · manifestação e retorno",
+      "label": "Gate Sandhi positivo por dono",
+      "done": 1,
+      "total": 10,
+      "unit": "donos com verificação positiva local",
+      "scope": "SARA: 4 frutos, 6 arcos, 19 fatos; faltam provas positivas individuais nos demais 9.",
+      "proof": "SARA #74, resultado LOCAL_RECORD_LINKAGE_VERIFIED; não HERDADA.",
+      "percent": 10.0
+    },
+    {
+      "group": "FIM · manifestação e retorno",
+      "label": "Espelho / Yin–Yang / S1–S4",
+      "done": 2,
+      "total": 4,
+      "unit": "marcos de aceitação",
+      "scope": "Código CC–RO e teste focal SARA; falta regressão/publicação SARA e expansão aos donos.",
+      "proof": "CC–RO #63: 584 testes; SARA candidata: revisão focal assinada, 11 lacunas; não publicada.",
+      "percent": 50.0
+    },
+    {
+      "group": "FIM · manifestação e retorno",
+      "label": "Interfaces / front-ends",
+      "done": 3,
+      "total": 4,
+      "unit": "marcos de aceitação",
+      "scope": "3 front-ends com efeito nativo; consolidação em uma interface ainda pendente.",
+      "proof": "N04 #59, N05 #61, N06 #55/#56; sem apagar os repositórios.",
+      "percent": 75.0
+    },
+    {
+      "group": "FIM · manifestação e retorno",
+      "label": "Consulta técnica DeepSeek",
+      "done": 1,
+      "total": 2,
+      "unit": "marcos de aceitação",
+      "scope": "Prompt e suplemento entregues; não há resposta técnica confirmada e assimilada.",
+      "proof": "Prompts entregues; sem transmitir dados a um provedor externo.",
+      "percent": 50.0
+    },
+    {
+      "group": "FIM · manifestação e retorno",
+      "label": "Execução em todas as branches",
+      "done": null,
+      "total": null,
+      "unit": "não mensurável ainda",
+      "scope": "Não existe denominador de execução real por branch além do inventário de fontes.",
+      "proof": "Não confundir 964 heads auditadas com 964 branches executadas.",
+      "percent": null
+    },
+    {
+      "group": "FIM · manifestação e retorno",
+      "label": "Implantação em produção",
+      "done": 0,
+      "total": 1,
+      "unit": "deploy autorizado",
+      "scope": "Main e produção não alteradas; publicação apenas em PRs candidatas.",
+      "proof": "Nenhuma implantação autorizada/executada.",
+      "percent": 0.0
+    }
+  ]
+}

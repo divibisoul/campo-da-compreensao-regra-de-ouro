@@ -1,0 +1,437 @@
+{
+  "continuation": {
+    "canonical_promotion": false,
+    "continuation_receipt_sha256": "8ad4bb9a4abca3e308a316aefd856299da66d4381c447091373e49f0da067b81",
+    "cumulative_local_structural_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "executed_positions": [
+      13,
+      14,
+      15
+    ],
+    "matrix_identity": "CCRO-27-POSITION-UNIFIED-001",
+    "native_manifestation_verified": false,
+    "new_sandhi_registered": false,
+    "position_receipts": [
+      {
+        "native_manifestation_verified": false,
+        "operation": "DIAGNOSTICO_DE_SATURACAO",
+        "position": 13,
+        "position_receipt_sha256": "41dee0828a1b6487eba8601f43360517a648f04c7e391ec81452dc7cdc35e6ed",
+        "proof": {
+          "duplicate_raw_hash_group_count": 0,
+          "external_neighbor_saturation_state": "LACUNA",
+          "fact_count": 9,
+          "governing_refs": [
+            {
+              "id": "F2.M",
+              "kind": "FOUNDATION",
+              "record_sha256": "5745c047b122d46b5ba431f688161b986f91cc065cb3f56a13ee78346bffee08"
+            },
+            {
+              "id": "P2.2",
+              "kind": "PRINCIPLE",
+              "record_sha256": "d544810b24ff1692c4c8ba531683858bed7572d254b7a24c27c4528e1e60b01a"
+            },
+            {
+              "id": "L2.1",
+              "kind": "LAW",
+              "record_sha256": "66c7cb6ea74fe6a742fbe6e58b73a02fb8e5c0981213f247f449c79cf4e5cd72"
+            },
+            {
+              "id": "R2.3",
+              "kind": "RULE",
+              "record_sha256": "edfe3185bdb67f16386ee4628fc89932064bdfacf485fe1b43f545dffa7f288d"
+            }
+          ],
+          "previous_receipt_sha256": "c95bdc291ddeac972689db272035b54c6451c6b3dc7b85684b92eda599e61b01",
+          "return_relation": {
+            "actual_cross_fruit_state": "LACUNA",
+            "pair_ref": "6a78ee9253c5ab59f840b3726fe162a9d26a9a1bd12dfc5da120fd34d7e7b35a",
+            "projection_sha256": "350db90db2ba1c3a63cbebf7a5f437a28d985b9cc8bc00637c4d3833e2bd7079",
+            "scope": "AUTHENTICATED_LOCAL_REVIEW_ONLY",
+            "source_factual_sha256": "5b20de32850e50785aca18e89685d1e87f4eb8fa39dec6d79cbe9a6114416e11",
+            "source_observation_id": "PAIR-REVIEW:5f2bb482ad62c25a2406aad562ba5a26167303b905254f93c619fcc9326ec187",
+            "source_observation_sha256": "1b65e56d45d88723e5584edd5ffcd26cdd4088963107b99f83c9b41e1ff9553f"
+          },
+          "semantic_redundancy_state": "LACUNA",
+          "signature_group_count": 4,
+          "signature_group_sizes": [
+            1,
+            2,
+            3,
+            3
+          ]
+        },
+        "scope": "PINNED_SOURCE_RECORDS_ONLY",
+        "state": "EXECUTED_LOCAL_STRUCTURAL_OPERATION"
+      },
+      {
+        "native_manifestation_verified": false,
+        "operation": "PODA_PRESERVADORA",
+        "position": 14,
+        "position_receipt_sha256": "ae9bd3f386149f762f84cfb9be8830114df3d63519730b420ec1cfb47c2683e4",
+        "proof": {
+          "actual_poda_state": "LACUNA_NO_DEMONSTRATED_REDUNDANT_COMPONENT",
+          "byte_identical": true,
+          "governing_refs": [
+            {
+              "id": "F2.M",
+              "kind": "FOUNDATION",
+              "record_sha256": "5745c047b122d46b5ba431f688161b986f91cc065cb3f56a13ee78346bffee08"
+            },
+            {
+              "id": "P2.3",
+              "kind": "PRINCIPLE",
+              "record_sha256": "1c4434c003fc53e4a89fee74ab88015b09fa154bb1c779da5edcf10eabc483d2"
+            },
+            {
+              "id": "L2.2",
+              "kind": "LAW",
+              "record_sha256": "9834bba4e3e03b013506179fa9e4c54c7a3c7989193bf1e020fb65a74362227e"
+            },
+            {
+              "id": "R2.1",
+              "kind": "RULE",
+              "record_sha256": "bc348570698198022430ccd8a71caa2be9b474ae18a1bd7fc5c12b811c83490b"
+            }
+          ],
+          "hypothetical_removed_fact_id": "PAIR-REVIEW:5f2bb482ad62c25a2406aad562ba5a26167303b905254f93c619fcc9326ec187:receipt",
+          "previous_receipt_sha256": "41dee0828a1b6487eba8601f43360517a648f04c7e391ec81452dc7cdc35e6ed",
+          "raw_facts_sha256": "c1377ba40412a7d5529411161007a193cfe2c0e3ac724d1afc1775565d00a8aa",
+          "raw_pruned": false,
+          "reconstructed_count": 9,
+          "redistilled_missing_fact_rejected": true
+        },
+        "scope": "PINNED_SOURCE_RECORDS_ONLY",
+        "state": "EXECUTED_LOCAL_STRUCTURAL_OPERATION"
+      },
+      {
+        "native_manifestation_verified": false,
+        "operation": "EVOLUCAO_CONSISTENTE_DISCERNIMENTO",
+        "position": 15,
+        "position_receipt_sha256": "7bb7b8e82bb65714a7b79a5a2b6d69fe9697263ecce8045a23acca52991036a3",
+        "proof": {
+          "defective_candidate_mismatch": {
+            "finite_equivalence_observed": false,
+            "global_behavioral_equivalence": false,
+            "matched": 9,
+            "mismatches": [
+              "case-7"
+            ],
+            "next_state": "NOVA_INVESTIGAÇÃO",
+            "results": [
+              {
+                "candidate": {
+                  "return_sha256": "7076f752ce2318653618b98696c0ae0f7ca15df0d80d10f65020952ed6358f5e"
+                },
+                "input_sha256": "e078a0f9faf4ce096caa023c805cf50ebb90412a119fbe5f1234caf954d8b165",
+                "legacy": {
+                  "return_sha256": "7076f752ce2318653618b98696c0ae0f7ca15df0d80d10f65020952ed6358f5e"
+                },
+                "matched": true,
+                "scenario_id": "case-0"
+              },
+              {
+                "candidate": {
+                  "return_sha256": "5ac719d17a01ce6d7a5fcaca8cf8d8e5a7cc10bce8189d80680ea2ca0ff14bf1"
+                },
+                "input_sha256": "f7cffc0409ea4d6d4f4fecdfb6f2348ed055dd7f3f0d1713f8a7723a12f74d46",
+                "legacy": {
+                  "return_sha256": "5ac719d17a01ce6d7a5fcaca8cf8d8e5a7cc10bce8189d80680ea2ca0ff14bf1"
+                },
+                "matched": true,
+                "scenario_id": "case-1"
+              },
+              {
+                "candidate": {
+                  "return_sha256": "69457d92236e6642c5e7819916b54432235c394e986f30be27ce51a733a56865"
+                },
+                "input_sha256": "62349e417798a7d6408ead6097788b41d3f31c6816116f0475d37873d6ae509a",
+                "legacy": {
+                  "return_sha256": "69457d92236e6642c5e7819916b54432235c394e986f30be27ce51a733a56865"
+                },
+                "matched": true,
+                "scenario_id": "case-2"
+              },
+              {
+                "candidate": {
+                  "return_sha256": "bedc91657f52f6b86760b1e3faf27082d9b685a147fdf336d4b94c844c6a47de"
+                },
+                "input_sha256": "4424735078059ebcb4f147165b640203b9f63592b9a5a5e42c96d4297107e9e1",
+                "legacy": {
+                  "return_sha256": "bedc91657f52f6b86760b1e3faf27082d9b685a147fdf336d4b94c844c6a47de"
+                },
+                "matched": true,
+                "scenario_id": "case-3"
+              },
+              {
+                "candidate": {
+                  "return_sha256": "d3909e3791e855014b015a3879dd220aa9c22019419625523b6d38f50f3cfc9e"
+                },
+                "input_sha256": "de7e89f49661793e80d65141bb01655a0d9400e3726986cddf62403361d44e88",
+                "legacy": {
+                  "return_sha256": "d3909e3791e855014b015a3879dd220aa9c22019419625523b6d38f50f3cfc9e"
+                },
+                "matched": true,
+                "scenario_id": "case-4"
+              },
+              {
+                "candidate": {
+                  "return_sha256": "47ea9fbb5dd69c37157777f53cb3bfb10bc8f8124920e48c9fe389170239bb09"
+                },
+                "input_sha256": "da522f20f801978a8d043715d4d7990110477f6e13b33e3b17645ff3718dc2a6",
+                "legacy": {
+                  "return_sha256": "47ea9fbb5dd69c37157777f53cb3bfb10bc8f8124920e48c9fe389170239bb09"
+                },
+                "matched": true,
+                "scenario_id": "case-5"
+              },
+              {
+                "candidate": {
+                  "return_sha256": "0afc811102335c67171eab101f99f3db65cb384b575c2baaa86bbf02c8f9754f"
+                },
+                "input_sha256": "e6b3dfabaad1e26db1a94de4d701f0c92bdb866a178fa28d4e2fd94f5f82f0e0",
+                "legacy": {
+                  "return_sha256": "0afc811102335c67171eab101f99f3db65cb384b575c2baaa86bbf02c8f9754f"
+                },
+                "matched": true,
+                "scenario_id": "case-6"
+              },
+              {
+                "candidate": {
+                  "return_sha256": "8d60517b227f43ed5499e555a0eb451f2a4f3372cfcbf2e9c6643a42c0a965f5"
+                },
+                "input_sha256": "24b000b34e951f1e1ab4b928d8684633310d4aa3950d64ad2ab48d709c0b92cf",
+                "legacy": {
+                  "return_sha256": "669b94fc87dd8fff60a29c79908f980d21237e28d8212bfb8300883fcfdf3d4a"
+                },
+                "matched": false,
+                "scenario_id": "case-7"
+              },
+              {
+                "candidate": {
+                  "return_sha256": "b3d6bbd8d6a3ebc510f102481f3ba94a8cc3b1e098e9ea0a74f44d470babb13e"
+                },
+                "input_sha256": "52740cb87a2dd3fd5c143509cbbc184297c25aa1bfad71b1f0b6dd7e324deaf2",
+                "legacy": {
+                  "return_sha256": "b3d6bbd8d6a3ebc510f102481f3ba94a8cc3b1e098e9ea0a74f44d470babb13e"
+                },
+                "matched": true,
+                "scenario_id": "case-8"
+              },
+              {
+                "candidate": {
+                  "return_sha256": "8d60517b227f43ed5499e555a0eb451f2a4f3372cfcbf2e9c6643a42c0a965f5"
+                },
+                "input_sha256": "d8f702fb19df02225939f4e12287f14f6f5fce8b5ba3c78ce9f5882e6d80ce17",
+                "legacy": {
+                  "return_sha256": "8d60517b227f43ed5499e555a0eb451f2a4f3372cfcbf2e9c6643a42c0a965f5"
+                },
+                "matched": true,
+                "scenario_id": "case-9"
+              }
+            ],
+            "scope": "CALLER_AUTHORIZED_PURE_FINITE_FIXTURE_OUTPUT_DIGESTS",
+            "total": 10
+          },
+          "finite_read_comparison": {
+            "finite_equivalence_observed": true,
+            "global_behavioral_equivalence": false,
+            "matched": 10,
+            "mismatches": [],
+            "next_state": "FINITE_CORPUS_MATCH_OBSERVED",
+            "results": [
+              {
+                "candidate": {
+                  "return_sha256": "7076f752ce2318653618b98696c0ae0f7ca15df0d80d10f65020952ed6358f5e"
+                },
+                "input_sha256": "e078a0f9faf4ce096caa023c805cf50ebb90412a119fbe5f1234caf954d8b165",
+                "legacy": {
+                  "return_sha256": "7076f752ce2318653618b98696c0ae0f7ca15df0d80d10f65020952ed6358f5e"
+                },
+                "matched": true,
+                "scenario_id": "case-0"
+              },
+              {
+                "candidate": {
+                  "return_sha256": "5ac719d17a01ce6d7a5fcaca8cf8d8e5a7cc10bce8189d80680ea2ca0ff14bf1"
+                },
+                "input_sha256": "f7cffc0409ea4d6d4f4fecdfb6f2348ed055dd7f3f0d1713f8a7723a12f74d46",
+                "legacy": {
+                  "return_sha256": "5ac719d17a01ce6d7a5fcaca8cf8d8e5a7cc10bce8189d80680ea2ca0ff14bf1"
+                },
+                "matched": true,
+                "scenario_id": "case-1"
+              },
+              {
+                "candidate": {
+                  "return_sha256": "69457d92236e6642c5e7819916b54432235c394e986f30be27ce51a733a56865"
+                },
+                "input_sha256": "62349e417798a7d6408ead6097788b41d3f31c6816116f0475d37873d6ae509a",
+                "legacy": {
+                  "return_sha256": "69457d92236e6642c5e7819916b54432235c394e986f30be27ce51a733a56865"
+                },
+                "matched": true,
+                "scenario_id": "case-2"
+              },
+              {
+                "candidate": {
+                  "return_sha256": "bedc91657f52f6b86760b1e3faf27082d9b685a147fdf336d4b94c844c6a47de"
+                },
+                "input_sha256": "4424735078059ebcb4f147165b640203b9f63592b9a5a5e42c96d4297107e9e1",
+                "legacy": {
+                  "return_sha256": "bedc91657f52f6b86760b1e3faf27082d9b685a147fdf336d4b94c844c6a47de"
+                },
+                "matched": true,
+                "scenario_id": "case-3"
+              },
+              {
+                "candidate": {
+                  "return_sha256": "d3909e3791e855014b015a3879dd220aa9c22019419625523b6d38f50f3cfc9e"
+                },
+                "input_sha256": "de7e89f49661793e80d65141bb01655a0d9400e3726986cddf62403361d44e88",
+                "legacy": {
+                  "return_sha256": "d3909e3791e855014b015a3879dd220aa9c22019419625523b6d38f50f3cfc9e"
+                },
+                "matched": true,
+                "scenario_id": "case-4"
+              },
+              {
+                "candidate": {
+                  "return_sha256": "47ea9fbb5dd69c37157777f53cb3bfb10bc8f8124920e48c9fe389170239bb09"
+                },
+                "input_sha256": "da522f20f801978a8d043715d4d7990110477f6e13b33e3b17645ff3718dc2a6",
+                "legacy": {
+                  "return_sha256": "47ea9fbb5dd69c37157777f53cb3bfb10bc8f8124920e48c9fe389170239bb09"
+                },
+                "matched": true,
+                "scenario_id": "case-5"
+              },
+              {
+                "candidate": {
+                  "return_sha256": "0afc811102335c67171eab101f99f3db65cb384b575c2baaa86bbf02c8f9754f"
+                },
+                "input_sha256": "e6b3dfabaad1e26db1a94de4d701f0c92bdb866a178fa28d4e2fd94f5f82f0e0",
+                "legacy": {
+                  "return_sha256": "0afc811102335c67171eab101f99f3db65cb384b575c2baaa86bbf02c8f9754f"
+                },
+                "matched": true,
+                "scenario_id": "case-6"
+              },
+              {
+                "candidate": {
+                  "return_sha256": "669b94fc87dd8fff60a29c79908f980d21237e28d8212bfb8300883fcfdf3d4a"
+                },
+                "input_sha256": "24b000b34e951f1e1ab4b928d8684633310d4aa3950d64ad2ab48d709c0b92cf",
+                "legacy": {
+                  "return_sha256": "669b94fc87dd8fff60a29c79908f980d21237e28d8212bfb8300883fcfdf3d4a"
+                },
+                "matched": true,
+                "scenario_id": "case-7"
+              },
+              {
+                "candidate": {
+                  "return_sha256": "b3d6bbd8d6a3ebc510f102481f3ba94a8cc3b1e098e9ea0a74f44d470babb13e"
+                },
+                "input_sha256": "52740cb87a2dd3fd5c143509cbbc184297c25aa1bfad71b1f0b6dd7e324deaf2",
+                "legacy": {
+                  "return_sha256": "b3d6bbd8d6a3ebc510f102481f3ba94a8cc3b1e098e9ea0a74f44d470babb13e"
+                },
+                "matched": true,
+                "scenario_id": "case-8"
+              },
+              {
+                "candidate": {
+                  "return_sha256": "8d60517b227f43ed5499e555a0eb451f2a4f3372cfcbf2e9c6643a42c0a965f5"
+                },
+                "input_sha256": "d8f702fb19df02225939f4e12287f14f6f5fce8b5ba3c78ce9f5882e6d80ce17",
+                "legacy": {
+                  "return_sha256": "8d60517b227f43ed5499e555a0eb451f2a4f3372cfcbf2e9c6643a42c0a965f5"
+                },
+                "matched": true,
+                "scenario_id": "case-9"
+              }
+            ],
+            "scope": "CALLER_AUTHORIZED_PURE_FINITE_FIXTURE_OUTPUT_DIGESTS",
+            "total": 10
+          },
+          "governing_refs": [
+            {
+              "id": "F2.E",
+              "kind": "FOUNDATION",
+              "record_sha256": "92e888ca1da934ac2fb9d9a882e2f9bc9b974d2061e8bdfbf02fba1898846519"
+            },
+            {
+              "id": "P2.3",
+              "kind": "PRINCIPLE",
+              "record_sha256": "1c4434c003fc53e4a89fee74ab88015b09fa154bb1c779da5edcf10eabc483d2"
+            },
+            {
+              "id": "L2.1",
+              "kind": "LAW",
+              "record_sha256": "66c7cb6ea74fe6a742fbe6e58b73a02fb8e5c0981213f247f449c79cf4e5cd72"
+            },
+            {
+              "id": "R2.2",
+              "kind": "RULE",
+              "record_sha256": "00e4deafdc80770a3d634b6eabc4416f22930acef76546694047a4ebebdb984e"
+            }
+          ],
+          "native_cross_fruit_state": "LACUNA",
+          "previous_receipt_sha256": "ae9bd3f386149f762f84cfb9be8830114df3d63519730b420ec1cfb47c2683e4",
+          "raw_pruned": false,
+          "runtime_improvement_state": "LACUNA",
+          "verified_finite_corpus_only": true
+        },
+        "scope": "PINNED_SOURCE_RECORDS_ONLY",
+        "state": "EXECUTED_LOCAL_STRUCTURAL_OPERATION"
+      }
+    ],
+    "prior_cross_audit_receipt_sha256": "293879aea14f87fd87b493978c47c953773b1deed0120a8106bd7c78fa982c0d",
+    "raw_state_mutated": false,
+    "return_relation": {
+      "actual_cross_fruit_state": "LACUNA",
+      "pair_ref": "6a78ee9253c5ab59f840b3726fe162a9d26a9a1bd12dfc5da120fd34d7e7b35a",
+      "projection_sha256": "350db90db2ba1c3a63cbebf7a5f437a28d985b9cc8bc00637c4d3833e2bd7079",
+      "scope": "AUTHENTICATED_LOCAL_REVIEW_ONLY",
+      "source_factual_sha256": "5b20de32850e50785aca18e89685d1e87f4eb8fa39dec6d79cbe9a6114416e11",
+      "source_observation_id": "PAIR-REVIEW:5f2bb482ad62c25a2406aad562ba5a26167303b905254f93c619fcc9326ec187",
+      "source_observation_sha256": "1b65e56d45d88723e5584edd5ffcd26cdd4088963107b99f83c9b41e1ff9553f"
+    },
+    "schema": "ccro.matrix.return-continuation@1.0.0",
+    "scope": "LOCAL_RETURN_BOUND_REGRESSION_ONLY",
+    "source_snapshot_sha256": "372df7603ffbf546cd48e762f2d0afd8b07214e5933acd2d7103aed2c3332770",
+    "training_authorized": false,
+    "unexecuted_positions": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ]
+  },
+  "scope": "ACTUAL_RETURN_BOUND_MATRIX_CONTINUATION"
+}

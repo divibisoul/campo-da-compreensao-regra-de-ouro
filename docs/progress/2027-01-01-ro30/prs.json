@@ -1,0 +1,1354 @@
+{
+ "source": "d6a3468e7578dbb92d5edef777aa50a0d60dfcc7",
+ "prs": [
+  {
+   "n": 1,
+   "sha": "bd2b72ff9e07f1e6646bb7b75e551848e5183463",
+   "title": "Integrar Shiva–Shakti, Tridevi clássica e horizonte CC–RO v0.6.0",
+   "draft": false,
+   "state": "closed",
+   "base": "main",
+   "head": "ccro-shiva-shakti-tridevi-2026-12-22",
+   "merged": true,
+   "ci": {
+    "pull_request": [
+     {
+      "id": 51145027117,
+      "state": "success"
+     }
+    ],
+    "push": []
+   }
+  },
+  {
+   "n": 2,
+   "sha": "f3c14c2db5c4f3324a066349bc92133a34fe8a11",
+   "title": "Reaplicação semântica CC–RO — lote 001",
+   "draft": false,
+   "state": "open",
+   "base": "main",
+   "head": "ccro-reapplication-batch-001-2026-12-22",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": [
+     {
+      "id": 51880881083,
+      "state": "success"
+     }
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "sha": "9e3381bd1f604d5a96cfac46c64cf2ffea4b6f7e",
+   "title": "Draft: CC–RO + SOUL federated horizon and review contract",
+   "draft": true,
+   "state": "open",
+   "base": "main",
+   "head": "integration/ccro-soul-federation-2026-12-22",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": [
+     {
+      "id": 51195972496,
+      "state": "success"
+     }
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "sha": "be4b9e7aab4c396ed1f72090aff5578a2966f630",
+   "title": "feat(ccro): integrar RG-159–RG-170, auditoria 360° e AC",
+   "draft": true,
+   "state": "open",
+   "base": "main",
+   "head": "audit/rg159-170-soul-360-2026-12-22",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": [
+     {
+      "id": 51880896438,
+      "state": "success"
+     }
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "sha": "43a31a1e5f5238d21a8e51ebf86b95ab4673f7f0",
+   "title": "docs(ccro): protocolo federado para aplicação interplugins",
+   "draft": true,
+   "state": "open",
+   "base": "audit/rg159-170-soul-360-2026-12-22",
+   "head": "integration/ccro-interplugins-protocol-2026-12-23",
+   "merged": false,
+   "ci": {
+    "pull_request": [],
+    "push": []
+   }
+  },
+  {
+   "n": 6,
+   "sha": "fae6558ecbc8aa129a0e164c789f084690cfc527",
+   "title": "docs(ccro): aplicar RO-CICLO-04 à federação dos dez repositórios SOUL",
+   "draft": true,
+   "state": "open",
+   "base": "main",
+   "head": "integration/ro-ciclo-04-soul-federation-2026-12-24",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": [
+     {
+      "id": 51878132297,
+      "state": "success"
+     }
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "sha": "5b24194fd1ba9cebdd6fefb91457551055c84643",
+   "title": "feat(ccro): iniciar RO-CICLO-05 com auditoria obrigatória pré-pergunta",
+   "draft": true,
+   "state": "open",
+   "base": "main",
+   "head": "integration/ro-ciclo-05-prequestion-audit-2026-12-24",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": [
+     {
+      "id": 51620839373,
+      "state": "success"
+     }
+    ]
+   }
+  },
+  {
+   "n": 9,
+   "sha": "509ac5e6897884db78d8854bbaf5bc538089a5a4",
+   "title": "feat: evidence-gated CC–RO semantic cycle series",
+   "draft": true,
+   "state": "closed",
+   "base": "main",
+   "head": "ccro/semantic-cycle-series-150-20261225",
+   "merged": false,
+   "ci": {
+    "pull_request": [
+     {
+      "id": 51744917341,
+      "state": "failure"
+     }
+    ],
+    "push": []
+   }
+  },
+  {
+   "n": 10,
+   "sha": "02d3fb879ed06f3ae98abb7154e9bf4a72b252e8",
+   "title": "feat: RO-CICLO-05 + execução semântica rastreável dos 150 ciclos CC–RO",
+   "draft": true,
+   "state": "open",
+   "base": "main",
+   "head": "ccro/semantic-cycle-series-150-ro05-20261225",
+   "merged": false,
+   "ci": {
+    "pull_request": [
+     {
+      "id": 51882961397,
+      "state": "success"
+     }
+    ],
+    "push": []
+   }
+  },
+  {
+   "n": 11,
+   "sha": "9bdeff338be4a349c777f6cea0a629dff4a00376",
+   "title": "[DRAFT] docs(CC–RO): register foundational field and golden rule audit",
+   "draft": true,
+   "state": "open",
+   "base": "main",
+   "head": "docs/ccro-foundation-audit-20261225",
+   "merged": false,
+   "ci": {
+    "pull_request": [
+     {
+      "id": 51889200046,
+      "state": "success"
+     }
+    ],
+    "push": []
+   }
+  },
+  {
+   "n": 12,
+   "sha": "81729dc2700ee9f950f5da8fcf792ff275d6c17f",
+   "title": "fix(ccro): fail closed on malformed horizon and target records",
+   "draft": true,
+   "state": "open",
+   "base": "ccro/semantic-cycle-series-150-ro05-20261225",
+   "head": "fix/ccro-validator-malformed-inputs-20261226",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": []
+   }
+  },
+  {
+   "n": 13,
+   "sha": "51b2797c1804f2349ed2c3a2fa8c747ef595307a",
+   "title": "[DRAFT] docs(memory): register CC–RO persistent-memory crosswalk",
+   "draft": true,
+   "state": "open",
+   "base": "fix/ccro-validator-malformed-inputs-20261226",
+   "head": "feat/ccro-durable-memory-ledger-20261226",
+   "merged": false,
+   "ci": {
+    "pull_request": [],
+    "push": []
+   }
+  },
+  {
+   "n": 14,
+   "sha": "978a0337f0d807447f98d2d5133b6fe7e8a911c9",
+   "title": "[DRAFT] docs(ccro): expand relation, polarity, resonance and individual manifestation",
+   "draft": true,
+   "state": "open",
+   "base": "feat/ccro-durable-memory-ledger-20261226",
+   "head": "docs/relational-polarity-resonance-fruit-20261226",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": []
+   }
+  },
+  {
+   "n": 15,
+   "sha": "0d120c2b911d59b3e0260d16be375360b43bd647",
+   "title": "[DRAFT] feat(ccro): add dual-triad core and verified horizon preflight",
+   "draft": true,
+   "state": "open",
+   "base": "docs/relational-polarity-resonance-fruit-20261226",
+   "head": "feat/ccro-dual-triad-core-20261227",
+   "merged": false,
+   "ci": {
+    "pull_request": [],
+    "push": []
+   }
+  },
+  {
+   "n": 16,
+   "sha": "32a4c12920a86755f8476175aa67ac554f4f7e40",
+   "title": "[DRAFT] harden universal CC-RO capability manifestation",
+   "draft": true,
+   "state": "open",
+   "base": "feat/ccro-dual-triad-core-20261227",
+   "head": "feat/ccro-universal-capability-manifestation-20261227",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": []
+   }
+  },
+  {
+   "n": 17,
+   "sha": "b6fdf34a27e7ea806d428df4197830c7f75b0fb8",
+   "title": "[DRAFT] harden universal CC-RO capability manifestation (rebased on current dual-triad core)",
+   "draft": true,
+   "state": "open",
+   "base": "feat/ccro-dual-triad-core-20261227",
+   "head": "feat/ccro-universal-capability-manifestation-r2-20261227",
+   "merged": false,
+   "ci": {
+    "pull_request": [],
+    "push": []
+   }
+  },
+  {
+   "n": 18,
+   "sha": "42b8ce5733809a6b5c306a7de9b874978e6393dd",
+   "title": "[DRAFT] integrate CC-1-30-1 organs into global reapplication horizon",
+   "draft": true,
+   "state": "open",
+   "base": "feat/ccro-universal-capability-manifestation-r2-20261227",
+   "head": "feat/ccro-1-30-1-horizon-integration-20261227",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": []
+   }
+  },
+  {
+   "n": 19,
+   "sha": "694b916ad1041d4e87e3d2a9f391396a41433f58",
+   "title": "[DRAFT] feat(engine): gate engine_v2 on relational core preflight",
+   "draft": true,
+   "state": "open",
+   "base": "main",
+   "head": "feat/ccro-engine-v2-relational-preflight-20261227",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": [
+     {
+      "id": 52058697431,
+      "state": "success"
+     }
+    ]
+   }
+  },
+  {
+   "n": 20,
+   "sha": "2be0bdfa6456b4b85f3f3c39c4e9380e47966898",
+   "title": "[DRAFT] ci: verify corrected engine_v2 relational preflight stack",
+   "draft": true,
+   "state": "open",
+   "base": "main",
+   "head": "ci/ccro-engine-v2-relational-preflight-20261227",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": [
+     {
+      "id": 52058222462,
+      "state": "success"
+     },
+     {
+      "id": 52058189704,
+      "state": "success"
+     }
+    ]
+   }
+  },
+  {
+   "n": 21,
+   "sha": "71bb01478547d5b03993973265726c20051eb71e",
+   "title": "[DRAFT] ci: verify current CCRO engine and faith relation model",
+   "draft": true,
+   "state": "open",
+   "base": "main",
+   "head": "ci/ccro-engine-v2-relational-preflight-r2-20261227",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": [
+     {
+      "id": 52058595347,
+      "state": "success"
+     },
+     {
+      "id": 52058524629,
+      "state": "success"
+     }
+    ]
+   }
+  },
+  {
+   "n": 22,
+   "sha": "f30110e816a6713b9201a9f128cfc6f64d01b161",
+   "title": "[DRAFT] feat(manifestation): bind capability promotion to verifiable evidence",
+   "draft": true,
+   "state": "open",
+   "base": "main",
+   "head": "feat/ccro-manifestation-evidence-binding-20261227",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": [
+     {
+      "id": 52061938609,
+      "state": "success"
+     },
+     {
+      "id": 52061866394,
+      "state": "success"
+     }
+    ]
+   }
+  },
+  {
+   "n": 23,
+   "sha": "71475cb8362d2e150e68c4d1dee57727e2af8b25",
+   "title": "[DRAFT] ci: verify manifestation evidence gate and CC-1-30-1 horizon",
+   "draft": true,
+   "state": "open",
+   "base": "main",
+   "head": "ci/ccro-manifestation-1-30-1-20261227",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": [
+     {
+      "id": 52060316037,
+      "state": "failure"
+     },
+     {
+      "id": 52060236371,
+      "state": "failure"
+     }
+    ]
+   }
+  },
+  {
+   "n": 24,
+   "sha": "323f11fd39025dae9bb8b37271edf42d84215fd0",
+   "title": "[DRAFT] ci: verify corrected manifestation and 1-30-1 horizon",
+   "draft": true,
+   "state": "open",
+   "base": "main",
+   "head": "ci/ccro-manifestation-1-30-1-r2-20261227",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": [
+     {
+      "id": 52060490962,
+      "state": "failure"
+     },
+     {
+      "id": 52060419256,
+      "state": "failure"
+     }
+    ]
+   }
+  },
+  {
+   "n": 25,
+   "sha": "35ef9b02eeeadeaa53b15fef92010b58331a0720",
+   "title": "[DRAFT] ci: verify manifestation and 1-30-1 after claim-gate fixes",
+   "draft": true,
+   "state": "open",
+   "base": "main",
+   "head": "ci/ccro-manifestation-1-30-1-r3-20261227",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": [
+     {
+      "id": 52060619965,
+      "state": "failure"
+     },
+     {
+      "id": 52060563132,
+      "state": "failure"
+     }
+    ]
+   }
+  },
+  {
+   "n": 26,
+   "sha": "1ae246fb939c0107afd28c698cedc97236156ebb",
+   "title": "[DRAFT] ci: verify additive 404-target horizon without rewriting v2",
+   "draft": true,
+   "state": "open",
+   "base": "main",
+   "head": "ci/ccro-manifestation-1-30-1-r4-20261227",
+   "merged": false,
+   "ci": {
+    "pull_request": [
+     {
+      "id": 52060825610,
+      "state": "failure"
+     },
+     {
+      "id": 52060779354,
+      "state": "failure"
+     }
+    ],
+    "push": []
+   }
+  },
+  {
+   "n": 27,
+   "sha": "a38c3a05bde97fd41690794d4337809f51ee7650",
+   "title": "[DRAFT] ci: diagnose 1-30-1 target IDs at horizon queue boundary",
+   "draft": true,
+   "state": "open",
+   "base": "main",
+   "head": "ci/ccro-manifestation-1-30-1-r5-20261227",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": [
+     {
+      "id": 52060970035,
+      "state": "failure"
+     },
+     {
+      "id": 52060929333,
+      "state": "failure"
+     }
+    ]
+   }
+  },
+  {
+   "n": 28,
+   "sha": "68cea6081619dd66906663150e933fa30f52bfb9",
+   "title": "[DRAFT] ci: verify exact 1-30-1 source recovery route identity",
+   "draft": true,
+   "state": "open",
+   "base": "main",
+   "head": "ci/ccro-manifestation-1-30-1-r6-20261227",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": [
+     {
+      "id": 52061046419,
+      "state": "success"
+     },
+     {
+      "id": 52061007449,
+      "state": "success"
+     }
+    ]
+   }
+  },
+  {
+   "n": 29,
+   "sha": "347212622abe19853aae6beb886aa4b60d803a87",
+   "title": "[DRAFT] ci: verify CC-RO domain registry v1.3.0",
+   "draft": true,
+   "state": "open",
+   "base": "main",
+   "head": "ci/ccro-domain-registry-v1-3-20261227",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": [
+     {
+      "id": 52061792989,
+      "state": "failure"
+     },
+     {
+      "id": 52061717054,
+      "state": "failure"
+     }
+    ]
+   }
+  },
+  {
+   "n": 30,
+   "sha": "f30110e816a6713b9201a9f128cfc6f64d01b161",
+   "title": "[DRAFT] ci: verify complete CC–RO domain registry contracts",
+   "draft": true,
+   "state": "open",
+   "base": "main",
+   "head": "ci/ccro-domain-registry-v1-3-r2-20261227",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": [
+     {
+      "id": 52061938609,
+      "state": "success"
+     },
+     {
+      "id": 52061866394,
+      "state": "success"
+     }
+    ]
+   }
+  },
+  {
+   "n": 31,
+   "sha": "55f1c24651ae0ef3d8b18e26a215bf21b3f5dd61",
+   "title": "[DRAFT] feat(ccro): add six-aspect ontological containment 1≡2≡3≡6",
+   "draft": true,
+   "state": "open",
+   "base": "ci/ccro-domain-registry-v1-3-r2-20261227",
+   "head": "feat/ccro-ontology-1-2-3-6-successor-20261227",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": []
+   }
+  },
+  {
+   "n": 32,
+   "sha": "5a3931a8e06f105341a95216c92f3114166b7147",
+   "title": "[DRAFT] feat: add CC–RO six-aspect 1–2–3–6 ontology schema",
+   "draft": true,
+   "state": "open",
+   "base": "ci/ccro-domain-registry-v1-3-r2-20261227",
+   "head": "feat/ccro-ontology-1-2-3-6-v2-20261227",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": []
+   }
+  },
+  {
+   "n": 33,
+   "sha": "7bf0663103a01d9f846b884908fcd9f4b6f55af9",
+   "title": "[DRAFT] feat(ccro): implement generative genealogy and golden-rule passage gate",
+   "draft": true,
+   "state": "open",
+   "base": "feat/ccro-ontology-1-2-3-6-v2-20261227",
+   "head": "feat/ccro-generative-genealogy-20261227",
+   "merged": false,
+   "ci": {
+    "pull_request": [],
+    "push": []
+   }
+  },
+  {
+   "n": 34,
+   "sha": "8e4e79221de7d149d5c5b9f8233466003d0dff7b",
+   "title": "[DRAFT] integrate recursive foundation genealogy and package CC–RO domain contract",
+   "draft": true,
+   "state": "closed",
+   "base": "main",
+   "head": "integration/ccro-foundation-genealogy-20261227",
+   "merged": false,
+   "ci": {
+    "push": [
+     {
+      "id": 52169588810,
+      "state": "failure"
+     }
+    ],
+    "pull_request": [
+     {
+      "id": 52169630618,
+      "state": "failure"
+     },
+     {
+      "id": 52169630625,
+      "state": "failure"
+     },
+     {
+      "id": 52169591332,
+      "state": "failure"
+     },
+     {
+      "id": 52169591288,
+      "state": "failure"
+     }
+    ]
+   }
+  },
+  {
+   "n": 35,
+   "sha": "56d5f57823bac73872e529dbef8cff3b0d8d3032",
+   "title": "[DRAFT] CC–RO foundation genealogy integration verification",
+   "draft": true,
+   "state": "closed",
+   "base": "main",
+   "head": "integration/ccro-foundation-genealogy-20261227-ci",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": [
+     {
+      "id": 52169742584,
+      "state": "failure"
+     },
+     {
+      "id": 52169742512,
+      "state": "failure"
+     },
+     {
+      "id": 52169724786,
+      "state": "failure"
+     },
+     {
+      "id": 52169724785,
+      "state": "failure"
+     }
+    ]
+   }
+  },
+  {
+   "n": 36,
+   "sha": "19866ecdfbe4e2a7d16ed55b944932ceb4bbc7e1",
+   "title": "[DRAFT] CC–RO recursive foundation genealogy — final CI verification",
+   "draft": true,
+   "state": "closed",
+   "base": "main",
+   "head": "integration/ccro-foundation-genealogy-20261227-final-ci",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": [
+     {
+      "id": 52169878563,
+      "state": "failure"
+     },
+     {
+      "id": 52169878553,
+      "state": "failure"
+     },
+     {
+      "id": 52169868510,
+      "state": "failure"
+     },
+     {
+      "id": 52169868486,
+      "state": "failure"
+     }
+    ]
+   }
+  },
+  {
+   "n": 37,
+   "sha": "e22e9c48195397f22056f07d36bfb96b3068ac71",
+   "title": "[DRAFT] CC–RO foundation genealogy — verified contract candidate",
+   "draft": true,
+   "state": "closed",
+   "base": "main",
+   "head": "integration/ccro-foundation-genealogy-20261227-verify",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": [
+     {
+      "id": 52170001350,
+      "state": "success"
+     },
+     {
+      "id": 52170001559,
+      "state": "failure"
+     },
+     {
+      "id": 52169989904,
+      "state": "failure"
+     },
+     {
+      "id": 52169989918,
+      "state": "success"
+     }
+    ]
+   }
+  },
+  {
+   "n": 38,
+   "sha": "e22e9c48195397f22056f07d36bfb96b3068ac71",
+   "title": "[DRAFT] CC–RO recursive foundation genealogy — final validation",
+   "draft": true,
+   "state": "closed",
+   "base": "main",
+   "head": "integration/ccro-foundation-genealogy-20261227-final",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": [
+     {
+      "id": 52170001350,
+      "state": "success"
+     },
+     {
+      "id": 52170001559,
+      "state": "failure"
+     },
+     {
+      "id": 52169989904,
+      "state": "failure"
+     },
+     {
+      "id": 52169989918,
+      "state": "success"
+     }
+    ]
+   }
+  },
+  {
+   "n": 39,
+   "sha": "9f28288c71d69919d7edd0ccb79f1dff914ec69f",
+   "title": "[DRAFT] CC–RO foundation genealogy — CI with truthful horizon blockers",
+   "draft": true,
+   "state": "closed",
+   "base": "main",
+   "head": "integration/ccro-foundation-genealogy-20261227-ci-final",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": [
+     {
+      "id": 52171256688,
+      "state": "success"
+     },
+     {
+      "id": 52171256682,
+      "state": "success"
+     },
+     {
+      "id": 52171231693,
+      "state": "success"
+     },
+     {
+      "id": 52171231696,
+      "state": "success"
+     }
+    ]
+   }
+  },
+  {
+   "n": 40,
+   "sha": "28af71b547befc337cc818345a2009ba349e2314",
+   "title": "[DRAFT] CC–RO recursive foundation genealogy — full validation",
+   "draft": true,
+   "state": "open",
+   "base": "main",
+   "head": "integration/ccro-foundation-genealogy-20261227-final-check",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": [
+     {
+      "id": 52435180993,
+      "state": "failure"
+     },
+     {
+      "id": 52435180987,
+      "state": "failure"
+     }
+    ]
+   }
+  },
+  {
+   "n": 41,
+   "sha": "8cef324f4cf87ee05e78145e6796575742d2105b",
+   "title": "[DRAFT] Add CC–RO/SOUL structural affinity and non-destructive fusion",
+   "draft": true,
+   "state": "open",
+   "base": "integration/ccro-foundation-genealogy-20261227-final-check",
+   "head": "feat/ccro-soul-structural-fusion-20261228",
+   "merged": false,
+   "ci": {
+    "pull_request": [
+     {
+      "id": 52879558919,
+      "state": "success"
+     }
+    ],
+    "push": [
+     {
+      "id": 52879553329,
+      "state": "success"
+     }
+    ]
+   }
+  },
+  {
+   "n": 42,
+   "sha": "0582909b95df6bd0287f0dc14200a2d999f52f1a",
+   "title": "[DRAFT] CC–RO: reconciliar genealogia U1–U2–U3 entre PR #33 e #40",
+   "draft": true,
+   "state": "open",
+   "base": "integration/ccro-foundation-genealogy-20261227-final-check",
+   "head": "audit/ccro-u1-u2-u3-reconciliation-20261228",
+   "merged": false,
+   "ci": {
+    "pull_request": [],
+    "push": []
+   }
+  },
+  {
+   "n": 43,
+   "sha": "63fccfade91616e3c949e5ec2b180362a811fc9d",
+   "title": "[DRAFT] CC–RO: corrigir proveniência do inventário dos 19 órgãos no PR #33",
+   "draft": true,
+   "state": "open",
+   "base": "feat/ccro-generative-genealogy-20261227",
+   "head": "fix/ccro-pr33-organ-source-provenance-20261228",
+   "merged": false,
+   "ci": {
+    "push": [
+     {
+      "id": 52373335486,
+      "state": "success"
+     }
+    ],
+    "pull_request": [
+     {
+      "id": 52373345003,
+      "state": "success"
+     }
+    ]
+   }
+  },
+  {
+   "n": 44,
+   "sha": "c4c5f011b9371acb385d89dacd19f0e59486bf54",
+   "title": "feat(ccro): enforce U1 gate order and 1-30-1 structure",
+   "draft": false,
+   "state": "closed",
+   "base": "audit/ccro-u1-u2-u3-reconciliation-20261228",
+   "head": "feat/ccro-gate-order-contract-stack-20261228",
+   "merged": false,
+   "ci": {
+    "pull_request": [
+     {
+      "id": 52375105327,
+      "state": "failure"
+     },
+     {
+      "id": 52375048917,
+      "state": "failure"
+     }
+    ],
+    "push": [
+     {
+      "id": 52374975344,
+      "state": "failure"
+     }
+    ]
+   }
+  },
+  {
+   "n": 45,
+   "sha": "05c056b2082ecd01cbc9ed65c47ec13c3cb6b955",
+   "title": "feat(ccro): enforce U1 gate order and 1-30-1 structure",
+   "draft": true,
+   "state": "open",
+   "base": "audit/ccro-u1-u2-u3-reconciliation-20261228",
+   "head": "feat/ccro-gate-order-contract-stack-20261228",
+   "merged": false,
+   "ci": {
+    "push": [
+     {
+      "id": 52376663845,
+      "state": "success"
+     }
+    ],
+    "pull_request": []
+   }
+  },
+  {
+   "n": 46,
+   "sha": "fb2d9e1aaedaad2cb558aef0e1dc8c11f04a13d4",
+   "title": "feat(ccro): run bounded P4 semantic pilot for RO-ORG-07",
+   "draft": true,
+   "state": "open",
+   "base": "feat/ccro-gate-order-contract-stack-20261228",
+   "head": "feat/ccro-p4-semantic-pilot-20261228",
+   "merged": false,
+   "ci": {
+    "push": [
+     {
+      "id": 52378702551,
+      "state": "success"
+     }
+    ],
+    "pull_request": [
+     {
+      "id": 52378712385,
+      "state": "success"
+     }
+    ]
+   }
+  },
+  {
+   "n": 47,
+   "sha": "8cf52904f8004cac5f7e995ec7ea219b089e63db",
+   "title": "[DRAFT] CC–RO: autoaplicação da RO ao CC e sete mecanismos de recuperação",
+   "draft": true,
+   "state": "open",
+   "base": "feat/ccro-soul-structural-fusion-20261228",
+   "head": "feat/ccro-ro-self-application-recovery-20261228",
+   "merged": false,
+   "ci": {
+    "pull_request": [
+     {
+      "id": 52435123272,
+      "state": "success"
+     }
+    ],
+    "push": [
+     {
+      "id": 52435117982,
+      "state": "success"
+     }
+    ]
+   }
+  },
+  {
+   "n": 48,
+   "sha": "f5207e570d3f697df7a03f3ad3f37c40efa96867",
+   "title": "[DRAFT] docs(ccro): recursive RO self-application repair mechanisms",
+   "draft": true,
+   "state": "open",
+   "base": "feat/ccro-soul-structural-fusion-20261228",
+   "head": "feat/ccro-ro-self-application-repair-20261228",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": []
+   }
+  },
+  {
+   "n": 49,
+   "sha": "d84ed89b46bfb7f46886d1253777d33c1ed63c3a",
+   "title": "CC–RO: descida retroativa e reconstrução recursiva da Escada de Jacó",
+   "draft": true,
+   "state": "open",
+   "base": "feat/ccro-ro-self-application-recovery-20261228",
+   "head": "feat/ccro-jacobs-ladder-retroactive-descent-20261228",
+   "merged": false,
+   "ci": {
+    "push": [
+     {
+      "id": 52431424549,
+      "state": "success"
+     }
+    ],
+    "pull_request": [
+     {
+      "id": 52431430750,
+      "state": "success"
+     }
+    ]
+   }
+  },
+  {
+   "n": 50,
+   "sha": "69d52055335c8fd0aa63666f8e4d7213839675e7",
+   "title": "[DRAFT] docs(ccro): SOUL Prompt-Mestre v4 and Jacob ladder reconciliation plan",
+   "draft": true,
+   "state": "open",
+   "base": "feat/ccro-ro-self-application-recovery-20261228",
+   "head": "feat/ccro-jacob-v4-reconciliation-plan-20261228",
+   "merged": false,
+   "ci": {
+    "pull_request": [],
+    "push": []
+   }
+  },
+  {
+   "n": 51,
+   "sha": "27197e9e197950d9b757aa15433434a625b62f85",
+   "title": "[DRAFT] feat(ccro): append-only genealogy cascade graph",
+   "draft": true,
+   "state": "open",
+   "base": "feat/ccro-jacobs-ladder-retroactive-descent-20261228",
+   "head": "feat/ccro-genealogy-cascade-graph-20261228",
+   "merged": false,
+   "ci": {
+    "push": [
+     {
+      "id": 52435658104,
+      "state": "success"
+     }
+    ],
+    "pull_request": []
+   }
+  },
+  {
+   "n": 52,
+   "sha": "7327ad070ad383e59d5bb70b3b602a0fd1f12e44",
+   "title": "[DRAFT] feat(ccro): bind 27-position matrix to federated governance",
+   "draft": true,
+   "state": "open",
+   "base": "feat/ccro-27-position-operational-matrix-20261229",
+   "head": "feat/ccro-27-matrix-federation-binding-20261229",
+   "merged": false,
+   "ci": {
+    "push": [
+     {
+      "id": 52657621893,
+      "state": "success"
+     }
+    ],
+    "pull_request": [
+     {
+      "id": 52657628546,
+      "state": "success"
+     }
+    ]
+   }
+  },
+  {
+   "n": 53,
+   "sha": "cad29b94a49b08b94406935e7774f29cbaa6e2b5",
+   "title": "[DRAFT] feat(ccro): register universal reciprocal self-evolving skill",
+   "draft": true,
+   "state": "open",
+   "base": "feat/ccro-genealogy-cascade-graph-20261228",
+   "head": "feat/ccro-universal-ccro-self-evolving-skill-20261229",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": []
+   }
+  },
+  {
+   "n": 54,
+   "sha": "20ee109e91cd517455f6bcd069b225146c484553",
+   "title": "[DRAFT] feat(ccro): enforce internal dual audit-restructure and triune execution",
+   "draft": true,
+   "state": "open",
+   "base": "feat/ccro-universal-ccro-self-evolving-skill-20261229",
+   "head": "feat/ccro-dual-triune-operation-20261229",
+   "merged": false,
+   "ci": {
+    "push": [
+     {
+      "id": 52841053100,
+      "state": "success"
+     }
+    ],
+    "pull_request": []
+   }
+  },
+  {
+   "n": 55,
+   "sha": "ed1588af663622f3042c48c27777bce317f0a9e6",
+   "title": "[DRAFT] Matriz única 27: dupla leitura e retorno cumulativo à Escada",
+   "draft": true,
+   "state": "open",
+   "base": "feat/ccro-dual-triune-operation-20261229",
+   "head": "feat/ccro-matrix-dual-lens-jacob-20261230",
+   "merged": false,
+   "ci": {
+    "pull_request": [],
+    "push": []
+   }
+  },
+  {
+   "n": 56,
+   "sha": "544a6c17214418a6ccd0c87e3116b83736abc0df",
+   "title": "[DRAFT] Três ciclos: 33 F/P/L/R, Sandhi e destilação preservando fatos",
+   "draft": true,
+   "state": "open",
+   "base": "feat/ccro-matrix-dual-lens-jacob-20261230",
+   "head": "feat/ccro-matrix-cycle-fplr-sandhi-20261230",
+   "merged": false,
+   "ci": {
+    "push": [],
+    "pull_request": []
+   }
+  },
+  {
+   "n": 57,
+   "sha": "46b5dcf8e64b6a5bc1203b35d51d6e3e18e81837",
+   "title": "[DRAFT] Fundamentos em rede: template triúno aninhado e revisão retroativa",
+   "draft": true,
+   "state": "open",
+   "base": "feat/ccro-matrix-cycle-fplr-sandhi-20261230",
+   "head": "feat/ccro-nested-foundation-review-20261230",
+   "merged": false,
+   "ci": {
+    "pull_request": [],
+    "push": []
+   }
+  },
+  {
+   "n": 58,
+   "sha": "d46064d6ef55bfb859328f377b50211acf8b184b",
+   "title": "Sandhi como fruto dual: três fases e genealogia preservada",
+   "draft": true,
+   "state": "open",
+   "base": "feat/ccro-nested-foundation-review-20261230",
+   "head": "feat/ccro-sandhi-fruit-20261230",
+   "merged": false,
+   "ci": {
+    "pull_request": [],
+    "push": []
+   }
+  },
+  {
+   "n": 59,
+   "sha": "58ed7210cd38af28a7a309a84342eaf651636bd3",
+   "title": "Sandhi: retorno ancestral, presente relacional e semente de oportunidades",
+   "draft": true,
+   "state": "open",
+   "base": "feat/ccro-sandhi-fruit-20261230",
+   "head": "feat/ccro-sandhi-tri-temporal-opportunities-20261230",
+   "merged": false,
+   "ci": {
+    "pull_request": [],
+    "push": []
+   }
+  }
+ ],
+ "failures": {
+  "9": {
+   "run": 51744917341,
+   "job": 159964213537,
+   "step": "Run unit tests",
+   "methods": []
+  },
+  "23": {
+   "run": 52060316037,
+   "job": 160971589889,
+   "step": "Run unit tests",
+   "methods": [
+    "test_global_horizon_inventory:test_ctc_14_and_original_t01_t14_are_separate_namespaces",
+    "test_manifestation_capability:test_all_input_classes_are_accepted_without_equating_acceptance_to_truth",
+    "test_manifestation_capability:test_artifact_and_observation_manifest_but_do_not_verify",
+    "test_manifestation_capability:test_comprehension_is_distinct_from_formulation_and_design",
+    "test_manifestation_capability:test_events_are_append_only_and_preserve_previous_state",
+    "test_manifestation_capability:test_manifestation_engine_applies_its_own_gate",
+    "test_manifestation_capability:test_operating_claim_requires_runtime_evidence",
+    "test_manifestation_capability:test_specified_mechanism_is_projected_not_manifested",
+    "test_manifestation_capability:test_text_alone_remains_formulated_not_owned",
+    "test_manifestation_capability:test_verified_mechanism_requires_passed_tests_and_evidence",
+    "test_manifestation_capability:test_append_extends_hash_chain_with_expected_head",
+    "test_manifestation_capability:test_append_rejects_untyped_evidence_references",
+    "test_manifestation_capability:test_append_requires_compare_and_swap_token",
+    "test_manifestation_capability:test_artifact_and_observation_require_bound_artifact_and_evidence",
+    "test_manifestation_capability:test_artifact_content_hash_does_not_claim_remote_commit_verification",
+    "test_manifestation_capability:test_artifact_git_blob_sha1_mismatch_prevents_manifestation",
+    "test_manifestation_capability:test_artifact_hash_mismatch_prevents_manifestation",
+    "test_manifestation_capability:test_artifact_identity_must_match_capability_record",
+    "test_manifestation_capability:test_boolean_pass_count_is_not_accepted_as_integer_evidence",
+    "test_manifestation_capability:test_complete_comprehension_and_mechanism_produce_projection_only",
+    "test_manifestation_capability:test_durability_state_cannot_be_promoted_without_sara_proof",
+    "test_manifestation_capability:test_evidence_payload_must_match_reference_metadata",
+    "test_manifestation_capability:test_failed_test_count_blocks_verification",
+    "test_manifestation_capability:test_hash_chain_is_valid_at_creation",
+    "test_manifestation_capability:test_history_owner_and_cas_contract_cannot_be_replaced",
+    "test_manifestation_capability:test_input_acceptance_invariant_cannot_be_weakened",
+    "test_manifestation_capability:test_invalid_history_is_not_silently_reset_or_repaired",
+    "test_manifestation_capability:test_label_only_manifestation_reference_is_not_evidence",
+    "test_manifestation_capability:test_missing_artifact_reference_prevents_manifestation",
+    "test_manifestation_capability:test_production_operating_claim_requires_bound_production_evidence",
+    "test_manifestation_capability:test_runtime_result_hash_mismatch_does_not_promote_operation",
+    "test_manifestation_capability:test_runtime_scope_malformed_type_returns_finding_not_exception",
+    "test_manifestation_capability:test_schema_version_and_sara_persistence_boundary_are_explicit",
+    "test_manifestation_capability:test_tampered_history_blocks_all_promotion",
+    "test_manifestation_capability:test_test_capture_timestamp_must_match_evidence_bundle",
+    "test_manifestation_capability:test_test_environment_runtime_is_not_production_operation",
+    "test_manifestation_capability:test_test_evidence_must_match_artifact_commit",
+    "test_manifestation_capability:test_test_label_without_bound_test_log_does_not_verify",
+    "test_manifestation_capability:test_valid_test_bundle_verifies_capability",
+    "test_manifestation_capability:test_wrong_artifact_identity_in_evidence_is_rejected",
+    "test_manifestation_capability:test_wrong_capability_identity_in_evidence_is_rejected",
+    "test_manifestation_capability:test_wrong_source_commit_in_evidence_is_rejected",
+    "test_horizon_semantic_cycles:test_horizon_cycle_records_verified_relational_core_preflight"
+   ]
+  },
+  "24": {
+   "run": 52060490962,
+   "job": 160972147321,
+   "step": "Run unit tests",
+   "methods": [
+    "test_manifestation_capability:test_manifestation_engine_applies_its_own_gate",
+    "test_manifestation_capability:test_operating_claim_requires_runtime_evidence",
+    "test_manifestation_capability:test_verified_mechanism_requires_passed_tests_and_evidence",
+    "test_manifestation_capability:test_durability_state_cannot_be_promoted_without_sara_proof"
+   ]
+  },
+  "25": {
+   "run": 52060619965,
+   "job": 160972554548,
+   "step": "Initialize integrated horizon queue (not semantic execution)",
+   "methods": []
+  },
+  "26": {
+   "run": 52060825610,
+   "job": 160973204635,
+   "step": "Initialize integrated horizon queue (not semantic execution)",
+   "methods": []
+  },
+  "27": {
+   "run": 52060970035,
+   "job": 160973669758,
+   "step": "Initialize integrated horizon queue (not semantic execution)",
+   "methods": []
+  },
+  "29": {
+   "run": 52061792989,
+   "job": 160976306744,
+   "step": "Run unit tests",
+   "methods": [
+    "test_horizon_semantic_cycles:test_persistence_is_append_only_and_rejects_duplicate_cycle_file",
+    "test_engine_v2:test_engine_cycle_records_relational_preflight_pass",
+    "test_engine_v2:test_missing_original_rule_uses_contextual_alternative_without_claiming_source_recovery",
+    "test_engine_v2:test_rg109_finding_creates_nonterminal_global_reapplication",
+    "test_horizon_semantic_cycles:test_absorbs_non_error_perspective_as_a_valid_evolutionary_input",
+    "test_horizon_semantic_cycles:test_append_next_rung_advances_exactly_one_level",
+    "test_horizon_semantic_cycles:test_applies_full_formula_and_completes_only_after_global_validation",
+    "test_horizon_semantic_cycles:test_cycle_series_requires_sequential_predecessor_and_caps_at_150",
+    "test_horizon_semantic_cycles:test_descending_revisit_adds_layer_and_preserves_highest_rung",
+    "test_horizon_semantic_cycles:test_horizon_cycle_records_verified_relational_core_preflight",
+    "test_horizon_semantic_cycles:test_incomplete_attempt_is_preserved_without_consuming_cycle_number",
+    "test_horizon_semantic_cycles:test_ladder_step_completes_local_scope_without_reexecuting_global_horizon",
+    "test_horizon_semantic_cycles:test_missing_constant_application_at_any_formula_depth_blocks_cycle",
+    "test_horizon_semantic_cycles:test_missing_formula_stage_prevents_cycle_completion",
+    "test_horizon_semantic_cycles:test_missing_target_result_reports_primary_cause_without_cascade",
+    "test_horizon_semantic_cycles:test_partial_horizon_persists_full_application_trace_for_completed_target",
+    "test_horizon_semantic_cycles:test_requires_all_four_recursive_operations_and_self_application",
+    "test_horizon_semantic_cycles:test_requires_recursive_self_application_for_every_operation",
+    "test_horizon_semantic_cycles:test_self_application_must_cover_cc_ro_executor_and_horizon",
+    "test_horizon_semantic_cycles:test_step_persistence_accepts_local_completion_without_global_closure",
+    "test_horizon_semantic_cycles:test_step_still_requires_the_complete_formula_for_each_selected_target",
+    "test_horizon_semantic_cycles:test_universal_absorption_accepts_every_input_class",
+    "test_relational_core:test_cc_ro_center_requires_all_four_recursive_modes",
+    "test_relational_core:test_domain_registry_validates_four_layers_and_mechanisms",
+    "test_relational_core:test_faith_is_a_distinct_regra_de_ouro_relation_not_an_empirical_claim",
+    "test_relational_core:test_fruit_status_and_classification_are_independent",
+    "test_relational_core:test_valid_three_dual_nuclei_and_cross_relations"
+   ]
+  },
+  "34": {
+   "run": 52169630625,
+   "job": 161321453945,
+   "step": "Run unit and contract tests",
+   "methods": [
+    "test_engine_v2:test_rg109_finding_creates_nonterminal_global_reapplication"
+   ]
+  },
+  "35": {
+   "run": 52169742584,
+   "job": 161321807717,
+   "step": "Run unit and contract tests",
+   "methods": [
+    "test_engine_v2:test_rg109_finding_creates_nonterminal_global_reapplication"
+   ]
+  },
+  "36": {
+   "run": 52169878563,
+   "job": 161322247820,
+   "step": "Run unit tests",
+   "methods": [
+    "test_engine_v2:test_rg109_finding_creates_nonterminal_global_reapplication"
+   ]
+  },
+  "40": {
+   "run": 52435180993,
+   "job": 162204358959,
+   "step": "Run unit tests",
+   "methods": [
+    "test_horizon_semantic_cycles:test_persistence_is_append_only_and_rejects_duplicate_cycle_file",
+    "test_engine_v2:test_engine_cycle_records_relational_preflight_pass",
+    "test_engine_v2:test_missing_original_rule_uses_contextual_alternative_without_claiming_source_recovery",
+    "test_engine_v2:test_rg109_finding_creates_nonterminal_global_reapplication",
+    "test_horizon_semantic_cycles:test_absorbs_non_error_perspective_as_a_valid_evolutionary_input",
+    "test_horizon_semantic_cycles:test_append_next_rung_advances_exactly_one_level",
+    "test_horizon_semantic_cycles:test_applies_full_formula_and_completes_only_after_global_validation",
+    "test_horizon_semantic_cycles:test_cycle_series_requires_sequential_predecessor_and_caps_at_150",
+    "test_horizon_semantic_cycles:test_descending_revisit_adds_layer_and_preserves_highest_rung",
+    "test_horizon_semantic_cycles:test_horizon_cycle_records_verified_relational_core_preflight",
+    "test_horizon_semantic_cycles:test_incomplete_attempt_is_preserved_without_consuming_cycle_number",
+    "test_horizon_semantic_cycles:test_ladder_step_completes_local_scope_without_reexecuting_global_horizon",
+    "test_horizon_semantic_cycles:test_missing_constant_application_at_any_formula_depth_blocks_cycle",
+    "test_horizon_semantic_cycles:test_missing_formula_stage_prevents_cycle_completion",
+    "test_horizon_semantic_cycles:test_missing_target_result_reports_primary_cause_without_cascade",
+    "test_horizon_semantic_cycles:test_partial_horizon_persists_full_application_trace_for_completed_target",
+    "test_horizon_semantic_cycles:test_requires_all_four_recursive_operations_and_self_application",
+    "test_horizon_semantic_cycles:test_requires_recursive_self_application_for_every_operation",
+    "test_horizon_semantic_cycles:test_self_application_must_cover_cc_ro_executor_and_horizon",
+    "test_horizon_semantic_cycles:test_step_persistence_accepts_local_completion_without_global_closure",
+    "test_horizon_semantic_cycles:test_step_still_requires_the_complete_formula_for_each_selected_target",
+    "test_horizon_semantic_cycles:test_universal_absorption_accepts_every_input_class"
+   ]
+  },
+  "44": {
+   "run": 52375105327,
+   "job": 162001005981,
+   "step": "Run complete test suite",
+   "methods": [
+    "test_global_horizon_inventory:test_1_30_1_contains_19_organs_three_gates_and_eight_state_slots",
+    "test_horizon_semantic_cycles:test_horizon_cycle_records_verified_relational_core_preflight"
+   ]
+  }
+ }
+}

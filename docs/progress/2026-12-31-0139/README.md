@@ -1,0 +1,5 @@
+# Retorno da revisão de absorção após revalidação das fontes N07
+O [workflow atual](https://github.com/divibisoul/Orquestrador-/actions/runs/52902165480/job/163779284193) no HEAD cace5325d3cba4fb08d232c4427cf69cbb667d5f reexecutou o circuito com CCRO 41a09108 e N01 0adc333. Registra SANDHI-FRUIT:38210d4e16c3e11c70162c598196c30fb8e949add0397badc97b4ac26fecf100, hash b17f6de7ad4c3440a0ea2178677e6ce6d2d197db162ee4f6768b6545ecae002a, reaberto de forma local e passos 0→0. Preserva-se também a prova anterior SANDHI-FRUIT:33a7aaf57cfa8575648cfa07d84a8523298175f465747e0660ba23972622767f.
+
+Este é novo registro observado de execução independente do mesmo mecanismo de revisão, com nonce e cenário local reabertos, não uma nova capacidade herdada no destino, nem prova de ancestralidade entre ensaios. A relação comprovada é a repetição do mesmo contrato no ambiente de teste. Os quatro jobs focais de N07 concluíram em sucesso; jobs integrais/produção não executados. 
+[Registro da reexecução](REEXECUCAO-ABSORCAO-APOS-FONTES.json). 

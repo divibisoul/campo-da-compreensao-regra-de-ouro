@@ -1,0 +1,22 @@
+{
+  "head": "36c4f76b72865895b57a64a00c9119cbab032ab4",
+  "run": 52907832996,
+  "job": 163797819108,
+  "lines": [
+    "2026-12-31T05:21:07.9716994Z {\"scope\":\"N01_EVENTBUS_REPRODUCED_BASELINE\",\"finiteReentrantInvocations\":4,\"unrelatedSubscriberRemoved\":true,\"infiniteExecutionAttempted\":false}",
+    "2026-12-31T05:21:07.9811353Z {\"kind\":\"N01_EVENTBUS_LOCAL_DISPATCH_BOUNDARY\",\"correlation_id\":\"correlation-n01-event-local\",\"state\":\"PARTIAL\",\"failed\":0,\"rejected_descendants\":1}",
+    "2026-12-31T05:21:07.9822678Z {\"scope\":\"ACTUAL_N01_LOCAL_EVENTBUS_CAUSAL_BOUNDARY\",\"localOwnerReceipt\":\"CONSUMED\",\"receiptAuthenticated\":true,\"recursiveChildRejected\":true,\"duplicateRejected\":true,\"externalEffectClaim\":false,\"distributedLoopProtectionVerified\":false}",
+    "2026-12-31T05:21:07.9836426Z {\"kind\":\"N01_EVENTBUS_LOCAL_DISPATCH_BOUNDARY\",\"correlation_id\":\"5dc12873-170b-4c66-a50c-af940fe80a59\",\"state\":\"PARTIAL\",\"failed\":0,\"rejected_descendants\":1}",
+    "2026-12-31T05:21:07.9875700Z ✔ reproduce historical re-entry and topic-wide removal on the exact old checkout (13.991704ms)",
+    "2026-12-31T05:21:07.9899735Z ✔ facade unsubscribe is precise and emit awaits subscriber (2.053404ms)",
+    "2026-12-31T05:21:07.9900931Z ✔ bounded dispatch detects causal return A-B-A but permits independent concurrent roots (0.927817ms)",
+    "2026-12-31T05:21:07.9902147Z ✔ shared bounded fan-out budget rejects surplus without dropping valid unrelated listeners (0.963832ms)",
+    "2026-12-31T05:21:07.9903307Z ✔ failure remains visible while healthy sibling receives; error event cannot re-enter root (4.03542ms)",
+    "2026-12-31T05:21:07.9905158Z ✔ real N01 owner receiver uses bounded local event dispatch, signs effect and rejects duplicate (3.862778ms)",
+    "2026-12-31T05:21:07.9906298Z ✔ existing outbound bridge dispatches once and contains recursive observer (0.858773ms)",
+    "2026-12-31T05:21:08.0058813Z ℹ tests 7",
+    "2026-12-31T05:21:08.0060277Z ℹ pass 7",
+    "2026-12-31T05:21:08.0060648Z ℹ fail 0",
+    "2026-12-31T05:21:08.0061544Z ℹ skipped 0"
+  ]
+}

@@ -1,0 +1,367 @@
+[
+  {
+    "id": "N01",
+    "repo": "divibisoul/aeternum-core-29",
+    "pr": 126,
+    "sha": "4fbfb05c5a5fa4d0b2d897f7c8427543683d1d62",
+    "run": 52908428323,
+    "job": 163799757751,
+    "job_name": "N01 exact baseline and bounded causal EventBus local proof",
+    "url": "https://github.com/divibisoul/aeternum-core-29/actions/runs/52908428323/job/163799757751",
+    "local_test_extract": [
+      "✔ reproduce historical re-entry and topic-wide removal on the exact old checkout (15.390769ms)",
+      "✔ facade unsubscribe is precise and emit awaits subscriber (1.597478ms)",
+      "✔ bounded dispatch detects causal return A-B-A but permits independent concurrent roots (1.085767ms)",
+      "✔ shared bounded fan-out budget rejects surplus without dropping valid unrelated listeners (1.317678ms)",
+      "✔ failure remains visible while healthy sibling receives; error event cannot re-enter root (3.564111ms)",
+      "✔ real N01 owner receiver uses bounded local event dispatch, signs effect and rejects duplicate (4.301971ms)",
+      "✔ existing outbound bridge dispatches once and contains recursive observer (0.893359ms)",
+      "✔ signed N01 owner observations reject a renewed ID at the same root and a visited owner (8.074419ms)",
+      "✔ derive uses the declared prior root, rejects back-route, and maintains fixed budget (1.377379ms)"
+    ],
+    "inspected": {
+      "path": "src/core/mesh/FederatedCirculationReceiver.ts",
+      "blob": "147a4acb8f4c1e7dc4c6c93fcf18d220ece38dfc",
+      "link": "https://github.com/divibisoul/aeternum-core-29/blob/4fbfb05c5a5fa4d0b2d897f7c8427543683d1d62/src/core/mesh/FederatedCirculationReceiver.ts"
+    },
+    "contract_markers": {
+      "EVENT": [
+        6
+      ],
+      "CONTROL": [
+        7
+      ],
+      "HMAC": [
+        1,
+        27,
+        110
+      ]
+    }
+  },
+  {
+    "id": "N02",
+    "repo": "divibisoul/Eternium-",
+    "pr": 75,
+    "sha": "5b064f987d8660ebe4cdb534b093c1ec6ce0d39c",
+    "run": 52881990802,
+    "job": 163712708244,
+    "job_name": "N02 native local circulation and signed boundary contracts",
+    "url": "https://github.com/divibisoul/Eternium-/actions/runs/52881990802/job/163712708244",
+    "local_test_extract": [
+      "PASS N02 source event and independent control dispatch, local fixture only",
+      "PASS v3 source and owner proof bound to origin, target, capability and correlation",
+      "PASS real Vagus effect, signed pair transport, no effect/no flag/no retry",
+      "PASS SARA logical origin, exact N01 mediator, owner HMAC, receipt, gate, replay",
+      "PASS receiver subscriber, signed receipt, actual gate, auth + replay",
+      "PASS explicit N03 identity, signed receipt, per-origin independent gate and legacy"
+    ],
+    "inspected": {
+      "path": "src/soul-mesh/N01CirculationReceiver.ts",
+      "blob": "538287fb8267288ba87ce2b669dddb9ec23620ea",
+      "link": "https://github.com/divibisoul/Eternium-/blob/5b064f987d8660ebe4cdb534b093c1ec6ce0d39c/src/soul-mesh/N01CirculationReceiver.ts"
+    },
+    "contract_markers": {
+      "EVENT": [
+        5
+      ],
+      "CONTROL": [
+        6,
+        100
+      ],
+      "HMAC": [
+        3,
+        12,
+        27,
+        119
+      ]
+    }
+  },
+  {
+    "id": "N03",
+    "repo": "divibisoul/nexus-aeternum-fusion",
+    "pr": 58,
+    "sha": "64c9c8da2e79f7393a17b1f3dc8a6bbf6cbfe458",
+    "run": 52882022808,
+    "job": 163712814771,
+    "job_name": "N03 native local PCM and signed circulation boundaries",
+    "url": "https://github.com/divibisoul/nexus-aeternum-fusion/actions/runs/52882022808/job/163712814771",
+    "local_test_extract": [
+      "PASS SARA logical origin, exact N01 mediator, owner HMAC, receipt, gate, replay",
+      "PASS receiver subscriber, signed receipt, actual gate, auth + replay",
+      "PASS N03 source native EventEmitter, distinct control queue, identity and route",
+      "PASS explicit N02 identity, signed receipt, per-origin independent gate and legacy",
+      "PASS actual PCM transform, signed pair transport, no raw data/no flag/no retry"
+    ],
+    "inspected": {
+      "path": "src/soul-mesh/N01CirculationReceiver.ts",
+      "blob": "1b05eb3f81da85a72673028855e97c7b579920f7",
+      "link": "https://github.com/divibisoul/nexus-aeternum-fusion/blob/64c9c8da2e79f7393a17b1f3dc8a6bbf6cbfe458/src/soul-mesh/N01CirculationReceiver.ts"
+    },
+    "contract_markers": {
+      "EVENT": [
+        6
+      ],
+      "CONTROL": [
+        7
+      ],
+      "HMAC": [
+        2,
+        13,
+        28,
+        112
+      ]
+    }
+  },
+  {
+    "id": "N04",
+    "repo": "divibisoul/nextjs-ai-chatbots",
+    "pr": 59,
+    "sha": "f2cd00cf54a6b5668a91558952f66fa6ac03ac44",
+    "run": 52880844871,
+    "job": 163708903559,
+    "job_name": "N04 native local circulation and signed boundary contracts",
+    "url": "https://github.com/divibisoul/nextjs-ai-chatbots/actions/runs/52880844871/job/163708903559",
+    "local_test_extract": [
+      "PASS SARA logical origin, exact N01 mediator, owner HMAC, receipt, gate, replay",
+      "PASS receiver subscriber, signed receipt, actual gate, auth + replay",
+      "PASS bounded queue 32, no admission overflow, max 3 active",
+      "PASS N04 source native EventEmitter, distinct control queue, identity and route",
+      "PASS explicit N02 identity, signed receipt, per-origin independent gate and legacy",
+      "PASS real Vagus effect, signed pair transport, no effect/no flag/no retry"
+    ],
+    "inspected": {
+      "path": "lib/soul-mesh/N01CirculationReceiver.ts",
+      "blob": "dba0a76a83e0e4fc89032e5caadb2f055cd2d321",
+      "link": "https://github.com/divibisoul/nextjs-ai-chatbots/blob/f2cd00cf54a6b5668a91558952f66fa6ac03ac44/lib/soul-mesh/N01CirculationReceiver.ts"
+    },
+    "contract_markers": {
+      "EVENT": [
+        6
+      ],
+      "CONTROL": [
+        7,
+        100
+      ],
+      "HMAC": [
+        2,
+        13,
+        28,
+        119,
+        123,
+        128
+      ]
+    }
+  },
+  {
+    "id": "N05",
+    "repo": "divibisoul/nextjs-ai-chatbot",
+    "pr": 61,
+    "sha": "af45eaa569bff646e4145038dc7f64e7cd7ae739",
+    "run": 52882297612,
+    "job": 163713730128,
+    "job_name": "N05 native local circulation and signed boundary contracts",
+    "url": "https://github.com/divibisoul/nextjs-ai-chatbot/actions/runs/52882297612/job/163713730128",
+    "local_test_extract": [
+      "PASS SARA logical origin, exact N01 mediator, owner HMAC, receipt, gate, replay",
+      "PASS receiver subscriber, signed receipt, actual gate, auth + replay",
+      "PASS bounded queue 32, no admission overflow, max 3 active",
+      "PASS N05 source native EventEmitter, distinct control queue, identity and route",
+      "PASS explicit N02 identity, signed receipt, per-origin independent gate and legacy",
+      "PASS real Vagus effect, signed pair transport, no effect/no flag/no retry"
+    ],
+    "inspected": {
+      "path": "lib/soul-mesh/N01CirculationReceiver.ts",
+      "blob": "dce99f9b170e16e4c19facf0d858efd4a78a8309",
+      "link": "https://github.com/divibisoul/nextjs-ai-chatbot/blob/af45eaa569bff646e4145038dc7f64e7cd7ae739/lib/soul-mesh/N01CirculationReceiver.ts"
+    },
+    "contract_markers": {
+      "EVENT": [
+        6
+      ],
+      "CONTROL": [
+        7,
+        100
+      ],
+      "HMAC": [
+        2,
+        13,
+        28,
+        119,
+        123,
+        128
+      ]
+    }
+  },
+  {
+    "id": "N06",
+    "repo": "divibisoul/nextjs-ai-chatbot-2000",
+    "pr": 61,
+    "sha": "e022352b51c4405ec68425fdb41c653889f81b33",
+    "run": 52901968294,
+    "job": 163778647228,
+    "job_name": "N06 native local circulation and exact training permit boundaries",
+    "url": "https://github.com/divibisoul/nextjs-ai-chatbot-2000/actions/runs/52901968294/job/163778647228",
+    "local_test_extract": [
+      "PASS SARA logical origin, exact N01 mediator, owner HMAC, receipt, gate, replay",
+      "PASS receiver subscriber, signed receipt, actual gate, auth + replay",
+      "PASS bounded queue 32, no admission overflow, max 3 active",
+      "PASS N06 source native EventEmitter, distinct control queue, identity and route",
+      "PASS explicit N02 identity, signed receipt, per-origin independent gate and legacy",
+      "PASS real Vagus effect, signed pair transport, no effect/no flag/no retry"
+    ],
+    "inspected": {
+      "path": "lib/soul-mesh/N01CirculationReceiver.ts",
+      "blob": "77b09c7890d98c84a350689e08acf796d726c21e",
+      "link": "https://github.com/divibisoul/nextjs-ai-chatbot-2000/blob/e022352b51c4405ec68425fdb41c653889f81b33/lib/soul-mesh/N01CirculationReceiver.ts"
+    },
+    "contract_markers": {
+      "EVENT": [
+        6
+      ],
+      "CONTROL": [
+        7,
+        100
+      ],
+      "HMAC": [
+        2,
+        13,
+        28,
+        119,
+        123,
+        128
+      ]
+    }
+  },
+  {
+    "id": "N07",
+    "repo": "divibisoul/Orquestrador-",
+    "pr": 217,
+    "sha": "7905e9d7ccfe7e0d1967213f6f80af74c1b225b7",
+    "run": 53166485756,
+    "job": 164638588474,
+    "job_name": "matrix-learning-loopback",
+    "url": "https://github.com/divibisoul/Orquestrador-/actions/runs/53166485756/job/164638588474",
+    "local_test_extract": [],
+    "inspected": {
+      "path": "circulation/receiver.go",
+      "blob": "2b807f9b8821aaac66ecc39d55318807257278da",
+      "link": "https://github.com/divibisoul/Orquestrador-/blob/7905e9d7ccfe7e0d1967213f6f80af74c1b225b7/circulation/receiver.go"
+    },
+    "contract_markers": {
+      "EVENT": [
+        21
+      ],
+      "CONTROL": [
+        22
+      ],
+      "HMAC": [
+        9,
+        27,
+        35,
+        73
+      ]
+    }
+  },
+  {
+    "id": "SARA",
+    "repo": "divibisoul/SARA",
+    "pr": 82,
+    "sha": "3380ef3cc443c823c006e104ebdf0706923363ef",
+    "run": 52892040191,
+    "job": 163746144072,
+    "job_name": "SARA CCRO pin68 local ledger and authorization boundaries",
+    "url": "https://github.com/divibisoul/SARA/actions/runs/52892040191/job/163746144072",
+    "local_test_extract": [
+      "45 passed, 25 skipped in 30.60s"
+    ],
+    "inspected": {
+      "path": "src/sara/infra/n01_circulation.py",
+      "blob": "4a00c1b85632b6b7b16f77f86f72529995aa5fc4",
+      "link": "https://github.com/divibisoul/SARA/blob/3380ef3cc443c823c006e104ebdf0706923363ef/src/sara/infra/n01_circulation.py"
+    },
+    "contract_markers": {
+      "EVENT": [
+        152,
+        172
+      ],
+      "CONTROL": [
+        152
+      ],
+      "HMAC": [
+        7,
+        157,
+        158
+      ]
+    },
+    "sara_local_mapping": {
+      "EVENT": "soul.event.observation@1.0.0",
+      "CONTROL": "soul.vagus.calm@1.0.0"
+    }
+  },
+  {
+    "id": "JEV",
+    "repo": "divibisoul/jev-api",
+    "pr": 12,
+    "sha": "ce5e03e3a1af696b3aa6ad896bd3060d35c7adae",
+    "run": 52866301596,
+    "job": 163660327702,
+    "job_name": "contract",
+    "url": "https://github.com/divibisoul/jev-api/actions/runs/52866301596/job/163660327702",
+    "local_test_extract": [],
+    "inspected": {
+      "path": "scripts/jev_logical_source.py",
+      "blob": "fac7f74efb10b3db109f29e3701590e21c99cd75",
+      "link": "https://github.com/divibisoul/jev-api/blob/ce5e03e3a1af696b3aa6ad896bd3060d35c7adae/scripts/jev_logical_source.py"
+    },
+    "contract_markers": {
+      "EVENT": [
+        10
+      ],
+      "CONTROL": [
+        11
+      ],
+      "HMAC": [
+        5,
+        15,
+        29,
+        33,
+        34,
+        47,
+        57,
+        61
+      ]
+    }
+  },
+  {
+    "id": "CCRO",
+    "repo": "divibisoul/campo-da-compreensao-regra-de-ouro",
+    "pr": 69,
+    "sha": "c42be7e9ee609526b0b8f8f8213db21e47cfe15f",
+    "run": 53166431709,
+    "job": 164638420960,
+    "job_name": "matrix-operational-ancestry",
+    "url": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/actions/runs/53166431709/job/164638420960",
+    "local_test_extract": [],
+    "inspected": {
+      "path": "src/ccro_cycle/ro_ciclo_30.py",
+      "blob": "beb1e3dcee36798994008b4a0068cf4b16585a58",
+      "link": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/c42be7e9ee609526b0b8f8f8213db21e47cfe15f/src/ccro_cycle/ro_ciclo_30.py"
+    },
+    "transport": {
+      "path": "src/ccro_cycle/matrix_learning_return.py",
+      "blob": "f0fa15f1de6d885d8fc861b04fe65de0128ab52c",
+      "link": "https://github.com/divibisoul/campo-da-compreensao-regra-de-ouro/blob/c42be7e9ee609526b0b8f8f8213db21e47cfe15f/src/ccro_cycle/matrix_learning_return.py"
+    },
+    "contract_markers": {
+      "EVENT": [
+        12
+      ],
+      "CONTROL": [],
+      "HMAC": [
+        4,
+        30,
+        66
+      ]
+    }
+  }
+]

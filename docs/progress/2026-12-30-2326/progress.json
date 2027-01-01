@@ -1,0 +1,319 @@
+{
+  "metadata": {
+    "mission": "SOUL — recuperar, conectar, testar e evoluir com CC–RO",
+    "snapshot_local": "2026-12-30 23:26 BRT",
+    "method": "Cada barra = evidências aprovadas no denominador explícito da sua etapa. Não é uma estimativa de tempo/complexidade, nem média global. As etapas são dimensões complementares de uma única missão, não projetos independentes. Marcos discretos são contados igualmente e descritos; N/M = não mensurado, não zero. Sem produção."
+  },
+  "rows": [
+    {
+      "group": "INÍCIO · inventário e fundamentos",
+      "label": "Inventário das ramificações",
+      "done": 964,
+      "total": 964,
+      "unit": "heads no inventário histórico",
+      "scope": "Snapshot auditado; 3.699 gitlinks. Não é execução das branches.",
+      "proof": "Inventário histórico arquivado; CC–RO #61.",
+      "percent": 100
+    },
+    {
+      "group": "INÍCIO · inventário e fundamentos",
+      "label": "Fontes históricas recuperadas",
+      "done": 13,
+      "total": 14,
+      "unit": "origens verificadas",
+      "scope": "12 capacidades recuperadas + NATS revalidado intacto; 1 lacuna funcional.",
+      "proof": "ECC, Bijux, Autogenesis, FedML, Langfuse, Mem0, Mycelium, NATS, Cognitive Workspace, Ouro Loop, Octos #212, Recuris #213, Ravana N06 #57 (77 testes; agregação derivada da fonte e 4 fases nativas). OpenMind fonte localizada, função não executada.",
+      "percent": 92.9
+    },
+    {
+      "group": "INÍCIO · inventário e fundamentos",
+      "label": "Índice de regras RG",
+      "done": 149,
+      "total": 153,
+      "unit": "posições registradas",
+      "scope": "6 sem formulação canônica; 4 identificadores ausentes. Não mede habilidade executada.",
+      "proof": "RG-00..RG-152, índice preservado PRs CC–RO #62/#63; 149 registros.",
+      "percent": 97.4
+    },
+    {
+      "group": "INÍCIO · inventário e fundamentos",
+      "label": "Matriz de 27 posições",
+      "done": 27,
+      "total": 27,
+      "unit": "posições estruturadas",
+      "scope": "Modelagem e validação estrutural; cobertura de runtime por célula não aferida.",
+      "proof": "Matriz e constituição CC–RO #60/#62/#63.",
+      "percent": 100
+    },
+    {
+      "group": "INÍCIO · inventário e fundamentos",
+      "label": "Matriz-Sandhi: F/P/L/R vinculados",
+      "done": 33,
+      "total": 33,
+      "unit": "referências existentes resolvidas",
+      "scope": "Identidade existente, seis fontes, dois encadeamentos, três ciclos; sem duplicação ou promoção de manifestação.",
+      "proof": "CCRO #69 5c0304c... CI 150+32 subtestes push52884576458 e PR52884582396; 4 testes locais da identidade, hashes preservados. Causal v2 156+37 em push e PR; sucessão/feedback separados, geração desconhecida.",
+      "percent": 100
+    },
+    {
+      "group": "INÍCIO · inventário e fundamentos",
+      "label": "Matriz: operações estruturais locais",
+      "done": 9,
+      "total": 27,
+      "unit": "posições com operação e recibo local",
+      "scope": "Posições 1–9 verificadas localmente; 10–27 não executadas neste recorte; a quarentena é descartável, sem fruto nativo ou retomada durável.",
+      "proof": "CCRO #69 285c284... push52886052112 e PR52886057223: 165+40; mesmo continuation receipt SHAae524dea..., tempo observado separado.",
+      "percent": 33.3
+    },
+    {
+      "group": "INÍCIO · inventário e fundamentos",
+      "label": "Matriz: manifestação individual",
+      "done": 0,
+      "total": 27,
+      "unit": "posições com aceite de manifestação",
+      "scope": "27 estruturas localizadas; zero comprovação integral por posição neste critério. Não significa ausência de todos os mecanismos locais.",
+      "proof": "Revisão v1 lista 27 LACUNAS; N07 tem efeito nativo anterior não contável como 27 posições.",
+      "percent": 0
+    },
+    {
+      "group": "INÍCIO · inventário e fundamentos",
+      "label": "Inventário de PRs abertos",
+      "done": 516,
+      "total": 516,
+      "unit": "PRs com metadados auditados",
+      "scope": "340 drafts, 176 não-drafts; 194 conflitos sinalizados e 194 empilhados (sobreposição possível). Nenhum merge/fechamento.",
+      "proof": "Snapshot GitHub 30/12, 10 repositórios. 423 informados anteriormente não correspondem aos 516 do inventário.",
+      "percent": 100
+    },
+    {
+      "group": "INÍCIO · inventário e fundamentos",
+      "label": "Perfis originais da matriz",
+      "done": 6,
+      "total": 6,
+      "unit": "identidades com fonte histórica",
+      "scope": "Perfis existentes vinculados, não 6 agentes ativos.",
+      "proof": "CCRO #69, 10 caminhos de fonte histórica; sem nova identidade.",
+      "percent": 100
+    },
+    {
+      "group": "INÍCIO · inventário e fundamentos",
+      "label": "F/P/L/R individuais dos seis polos",
+      "done": 0,
+      "total": 24,
+      "unit": "lacunas individuais encerradas",
+      "scope": "6×4; seis referências contextuais não demonstram FPLR próprio.",
+      "proof": "CCRO #69 projeção de fontes: 24 LACUNAS.",
+      "percent": 0
+    },
+    {
+      "group": "MEIO · conexões e capacidades",
+      "label": "Malha de comunicação triúna",
+      "done": 270,
+      "total": 270,
+      "unit": "checagens de ligação em teste OFF",
+      "scope": "45 pares × 2 sentidos × 3 mecanismos; não equivale a todos os efeitos nativos ativos.",
+      "proof": "Prova de transporte/checagem anterior 270/270; Mesh, Event Bus, Nervo Vago.",
+      "percent": 100
+    },
+    {
+      "group": "MEIO · conexões e capacidades",
+      "label": "Núcleos simultâneos",
+      "done": 10,
+      "total": 10,
+      "unit": "donos com efeito local e fruto",
+      "scope": "10 ACKs, 10 efeitos e 41 fatos reabertos; lacuna de log N07 corrigida separadamente.",
+      "proof": "SARA #71: prova simultânea arquivada; N07 #210 é correção de telemetria posterior.",
+      "percent": 100
+    },
+    {
+      "group": "MEIO · conexões e capacidades",
+      "label": "HortaCore / regulação do Vago",
+      "done": 3,
+      "total": 4,
+      "unit": "marcos de aceitação",
+      "scope": "Guardas, prova 8→4, casos duais. 4 de 9 donos remotos comprovados; durabilidade HortaCore pendente.",
+      "proof": "SARA #67/#73/#74, N01 #125, #126/SARA #80: N02/N03 e SARA/CCRO, provas separadas.",
+      "percent": 75
+    },
+    {
+      "group": "MEIO · conexões e capacidades",
+      "label": "HortaCore · referências remotas",
+      "done": 4,
+      "total": 9,
+      "unit": "donos remotos com testemunho nativo",
+      "scope": "4/9 donos remotos com arquivo durável; outros 4 observados, arquivo bruto perdido; N07 pendente. Não reexecutar efeitos históricos.",
+      "proof": "SARA #80, N01 #126, dois recortes com 2 efeitos/2 refs e 9 fatos cada, ambos reabertos; CCRO é dono lógico dentro da SARA. Quatro observações N04/N05/N06/JEV sem arquivo bruto durável, mantidas como LACUNA.",
+      "percent": 44.4
+    },
+    {
+      "group": "MEIO · conexões e capacidades",
+      "label": "Matriz–aprendizado / agentes",
+      "done": 2,
+      "total": 4,
+      "unit": "marcos de aceitação",
+      "scope": "Inventário e 6 funções determinísticas nativas. Faltam agentes ativos completos e integração em todas as células.",
+      "proof": "N07 #208: 6 funções, 18 etapas, 1 fruto nativo. Perfis/templates não são agentes ativos.",
+      "percent": 50
+    },
+    {
+      "group": "MEIO · conexões e capacidades",
+      "label": "CI recente nos donos",
+      "done": 10,
+      "total": 10,
+      "unit": "heads recentes com CI focal ou superior",
+      "scope": "10/10 heads recentes com CI focal ou superior neste snapshot. SARA 40 pass e 12 skips explícitos de arquivo. Não houve teste full em todos.",
+      "proof": "N01 run52882028513; N02 run52881990802; N03 run52882022808; N04 run52880844871; N05 run52882297612; N06 run52882387887; N07 run52879663311; CCRO run52880411579 e JEV run52866301596. SARA run52882759397 #82 a805b5d... job163715270942. Atual CCRO #69 run52884582396 (150+32); SARA #82 run52883711482 (43 + 25 skips). CCRO atual d665b252... 160+40 em push e PR. CCRO atual 285c284... 165+40 em push e PR.",
+      "percent": 100
+    },
+    {
+      "group": "MEIO · conexões e capacidades",
+      "label": "Falhas das telas resolvidas",
+      "done": 3,
+      "total": 3,
+      "unit": "três frentes com prova CI no recorte",
+      "scope": "CCRO #41: 286 testes e 2 schemas, push+PR; N07 #217 focal, N04 #59 focal. Não toda a fila nem produção.",
+      "proof": "GitHub runs 52879553329/52879558919, 52879663311, 52880844871; escopos e jobs omitidos declarados.",
+      "percent": 100
+    },
+    {
+      "group": "MEIO · conexões e capacidades",
+      "label": "SANDHI-DATA × SANDHI-ENG",
+      "done": 1,
+      "total": 3,
+      "unit": "marcos operacionais definidos",
+      "scope": "Marco 1 aceito. Apoio isolado preservando #68 publicado; 19 testes locais; circuito Go→N01→avaliação isolada não executado após reset. Marco 2 ainda não aceito; marco 3 não executado.",
+      "proof": "CCRO #69 estrutural 64+20 CI; SARA candidata 14 focais e N07 2 focais; runtime candidate 27 LACUNAS e 12 fases preservadas; incompatibilidade de pin detectada; 15 locais passaram após restaurar #68. Sem publicação. SARA #82 head19485559... 43 pass e 25 skips no CI; 19 provas locais disjuntas; sem mudança na autoridade.",
+      "percent": 33.3
+    },
+    {
+      "group": "FIM · manifestação e retorno",
+      "label": "Identidade Sandhi registrada (local)",
+      "done": 10,
+      "total": 10,
+      "unit": "donos com registro persistido e reaberto",
+      "scope": "Um novo fruto nativo por cada dono na mesma prova local; 41 fatos reabertos. Não todas as junções nem todas as branches.",
+      "proof": "CC–RO #65/SARA #77, rodada original 10 efeitos/10 registros; 7 ACKs exportaram hash. N01 #125, N07 #216/JEV #12 e SARA #80/N01 #126 provas posteriores separadas, não somadas como rodada simultânea.",
+      "percent": 100
+    },
+    {
+      "group": "FIM · manifestação e retorno",
+      "label": "F/P/L/R específicos preexistentes",
+      "done": 5,
+      "total": 10,
+      "unit": "donos com cadeia já registrada e vinculada",
+      "scope": "5 cadeias preexistentes (20 refs), 5 candidatas (20 refs), novas provas lógicas preservam candidatos. Herança de ambos os polos ainda pendente.",
+      "proof": "CC–RO #66 + SARA #78: N01/N04/N05/N06/JEV existentes; N02/N03/N07/SARA/CCRO candidatas.",
+      "percent": 50
+    },
+    {
+      "group": "FIM · manifestação e retorno",
+      "label": "Certidão de herança auditada",
+      "done": 1,
+      "total": 10,
+      "unit": "donos com certidão persistida",
+      "scope": "Uma revisão N02, 8 lacunas de origem individual; 9 donos restantes. Não herança comprovada.",
+      "proof": "CCRO #68, SARA #82: registro LACUNA, 41 fatos / 10 frutos preservados; 294 testes em 13 grupos. Nenhuma fonte individual verdadeira promovida.",
+      "percent": 10
+    },
+    {
+      "group": "FIM · manifestação e retorno",
+      "label": "Herança completa dos dois polos",
+      "done": 0,
+      "total": 10,
+      "unit": "donos com F/P/L/R por polo provado",
+      "scope": "Certidão de revisão existe; vínculos individuais com autoridade e evidência reais ainda não demonstrados.",
+      "proof": "N02 #68/#82: oito lacunas. Demais donos não avaliados neste critério, nenhum completo.",
+      "percent": 0
+    },
+    {
+      "group": "FIM · manifestação e retorno",
+      "label": "Sandhi E2 com prova local vinculada",
+      "done": 10,
+      "total": 10,
+      "unit": "donos com head testado e evidência exata",
+      "scope": "8 donos do arquivo histórico + 2 novos frutos lógicos no head SARA #80, duas rodadas distintas; antigos SARA/CCRO staged seguem LACUNA.",
+      "proof": "CCRO #66/SARA #78: 8 históricos; CCRO #67/SARA #81: 2 novos E2 persistidos, 9 fatos reabertos; CCRO hospedado SARA, não runtime separado. Não CI/produção.",
+      "percent": 100
+    },
+    {
+      "group": "FIM · manifestação e retorno",
+      "label": "Sandhi completo E0–E5",
+      "done": 0,
+      "total": 10,
+      "unit": "donos com aceite integral demonstrado",
+      "scope": "E2 de pelo menos um fruto nos 10 donos em escopos distintos; E3–E5, revisão relacional e herança específica ainda não comprovados.",
+      "proof": "CC–RO #65/SARA #77 mantêm HERDADA=false e lacunas explícitas. 0 significa nenhum aceite integral demonstrado neste recorte.",
+      "percent": 0
+    },
+    {
+      "group": "FIM · manifestação e retorno",
+      "label": "Casos duais nativos por dono",
+      "done": 2,
+      "total": 10,
+      "unit": "donos com prova preventiva e generativa",
+      "scope": "Novo subcritério: SARA e N07 com casos nativos medidos. Não equivale a Gate completo. Restam oito donos.",
+      "proof": "SARA #73/#74; N07 #214 + SARA #76: aplicação 0→1, replay NO_EFFECT, HMAC/ACK; N07 Gate ainda LACUNA temporal.",
+      "percent": 20
+    },
+    {
+      "group": "FIM · manifestação e retorno",
+      "label": "Gate Sandhi positivo por dono",
+      "done": 1,
+      "total": 10,
+      "unit": "donos com verificação positiva local",
+      "scope": "SARA: 4 frutos, 6 arcos, 19 fatos; N07 tem dois casos, mas faltam três relações temporais. 9 donos sem Gate positivo.",
+      "proof": "SARA #74, resultado LOCAL_RECORD_LINKAGE_VERIFIED; não HERDADA.",
+      "percent": 10
+    },
+    {
+      "group": "FIM · manifestação e retorno",
+      "label": "Espelho / Yin–Yang / S1–S4",
+      "done": 3,
+      "total": 4,
+      "unit": "marcos de aceitação",
+      "scope": "Código CC–RO, focal SARA e regressão/PR. Falta expansão comprovada aos demais donos.",
+      "proof": "CC–RO #63: 584 testes; SARA #75: 269 testes, revisão autenticada com 11 lacunas, sem novos efeitos. N07 #214 + SARA #76: expansão focal com 17 lacunas; não encerra marco dos demais donos.",
+      "percent": 75
+    },
+    {
+      "group": "FIM · manifestação e retorno",
+      "label": "Interfaces / front-ends",
+      "done": 3,
+      "total": 4,
+      "unit": "marcos de aceitação",
+      "scope": "3 front-ends com efeito nativo; consolidação em uma interface ainda pendente.",
+      "proof": "N04 #59, N05 #61, N06 #55/#56; sem apagar os repositórios.",
+      "percent": 75
+    },
+    {
+      "group": "FIM · manifestação e retorno",
+      "label": "Consulta técnica DeepSeek",
+      "done": 1,
+      "total": 2,
+      "unit": "marcos de aceitação",
+      "scope": "Prompt e suplemento entregues; não há resposta técnica confirmada e assimilada.",
+      "proof": "Prompts entregues; sem transmitir dados a um provedor externo.",
+      "percent": 50
+    },
+    {
+      "group": "FIM · manifestação e retorno",
+      "label": "Execução em todas as branches",
+      "done": null,
+      "total": null,
+      "unit": "não mensurável ainda",
+      "scope": "Não existe denominador de execução real por branch além do inventário de fontes.",
+      "proof": "Não confundir 964 heads auditadas com 964 branches executadas.",
+      "percent": null
+    },
+    {
+      "group": "FIM · manifestação e retorno",
+      "label": "Implantação em produção",
+      "done": 0,
+      "total": 1,
+      "unit": "deploy autorizado",
+      "scope": "Main e produção não alteradas; publicação apenas em PRs candidatas.",
+      "proof": "Nenhuma implantação autorizada/executada.",
+      "percent": 0
+    }
+  ]
+}

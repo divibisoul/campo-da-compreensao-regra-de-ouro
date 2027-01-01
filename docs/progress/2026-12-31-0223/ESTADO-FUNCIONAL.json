@@ -1,0 +1,184 @@
+{
+  "schema": "ccro.soul.functional-state-audit@1.0.0",
+  "scope": "TEN_CURRENT_DRAFT_HEADS_FOCAL_AND_BOUNDED_OWNER_EFFECTS_NOT_FULL_PRODUCTION",
+  "states": [
+    "IMPLEMENTADO",
+    "TESTADO",
+    "OPERACIONAL",
+    "DOCUMENTADO",
+    "FALHO",
+    "INDETERMINADO"
+  ],
+  "heads_at_opening": [
+    {
+      "owner": "N01",
+      "repo": "divibisoul/aeternum-core-29",
+      "pr": 126,
+      "head": "0adc333fc2768930104024f51505507447337ab8",
+      "branch": "feat/ccro-horta-v3-attested-remote-20261230",
+      "draft": true,
+      "state": "open",
+      "workflow_run": 52882028513,
+      "status": "TESTADO_FOCAL_NO_HEAD",
+      "production": "NÃO DEMONSTRADO",
+      "successor": {
+        "head": "36c4f76b72865895b57a64a00c9119cbab032ab4",
+        "run": 52907832996,
+        "job": 163797819108,
+        "scope": "LOCAL_EVENTBUS_CAUSAL_PROOF_7_TESTS_ZERO_SKIPS"
+      }
+    },
+    {
+      "owner": "N02",
+      "repo": "divibisoul/Eternium-",
+      "pr": 75,
+      "head": "5b064f987d8660ebe4cdb534b093c1ec6ce0d39c",
+      "branch": "feat/ccro-sandhi-peer-reference-n02-20261230",
+      "draft": true,
+      "state": "open",
+      "workflow_run": 52881990802,
+      "status": "TESTADO_FOCAL_NO_HEAD",
+      "production": "NÃO DEMONSTRADO"
+    },
+    {
+      "owner": "N03",
+      "repo": "divibisoul/nexus-aeternum-fusion",
+      "pr": 58,
+      "head": "64c9c8da2e79f7393a17b1f3dc8a6bbf6cbfe458",
+      "branch": "feat/ccro-sandhi-peer-reference-n03-20261230",
+      "draft": true,
+      "state": "open",
+      "workflow_run": 52882022808,
+      "status": "TESTADO_FOCAL_NO_HEAD",
+      "production": "NÃO DEMONSTRADO"
+    },
+    {
+      "owner": "N04",
+      "repo": "divibisoul/nextjs-ai-chatbots",
+      "pr": 59,
+      "head": "f2cd00cf54a6b5668a91558952f66fa6ac03ac44",
+      "branch": "feat/ccro-sandhi-observations-n04-20261230",
+      "draft": true,
+      "state": "open",
+      "workflow_run": 52880844871,
+      "status": "TESTADO_FOCAL_NO_HEAD",
+      "production": "NÃO DEMONSTRADO"
+    },
+    {
+      "owner": "N05",
+      "repo": "divibisoul/nextjs-ai-chatbot",
+      "pr": 61,
+      "head": "af45eaa569bff646e4145038dc7f64e7cd7ae739",
+      "branch": "feat/ccro-sandhi-observations-n05-20261230",
+      "draft": true,
+      "state": "open",
+      "workflow_run": 52882297612,
+      "status": "TESTADO_FOCAL_NO_HEAD",
+      "production": "NÃO DEMONSTRADO"
+    },
+    {
+      "owner": "N06",
+      "repo": "divibisoul/nextjs-ai-chatbot-2000",
+      "pr": 61,
+      "head": "e022352b51c4405ec68425fdb41c653889f81b33",
+      "branch": "feat/ccro-n06-explicit-training-pin68-20261230",
+      "draft": true,
+      "state": "open",
+      "workflow_run": 52901968294,
+      "status": "TESTADO_FOCAL_NO_HEAD",
+      "production": "NÃO DEMONSTRADO"
+    },
+    {
+      "owner": "N07",
+      "repo": "divibisoul/Orquestrador-",
+      "pr": 217,
+      "head": "cace5325d3cba4fb08d232c4427cf69cbb667d5f",
+      "branch": "feat/ccro-n07-explicit-training-pin68-20261230",
+      "draft": true,
+      "state": "open",
+      "workflow_run": 52902165480,
+      "status": "TESTADO_FOCAL_NO_HEAD",
+      "production": "NÃO DEMONSTRADO"
+    },
+    {
+      "owner": "SARA",
+      "repo": "divibisoul/SARA",
+      "pr": 82,
+      "head": "3380ef3cc443c823c006e104ebdf0706923363ef",
+      "branch": "feat/ccro-fplr-inheritance-sidecar-20261230",
+      "draft": true,
+      "state": "open",
+      "workflow_run": 52892040191,
+      "status": "TESTADO_FOCAL_NO_HEAD",
+      "production": "NÃO DEMONSTRADO"
+    },
+    {
+      "owner": "CCRO",
+      "repo": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "pr": 69,
+      "head": "0bdcd09bd652f3e354c4e7085bd649a5808d0037",
+      "branch": "feat/ccro-pole-source-projection-20261230",
+      "draft": true,
+      "state": "open",
+      "workflow_run": 52903242668,
+      "status": "TESTADO_FOCAL_NO_HEAD",
+      "production": "NÃO DEMONSTRADO"
+    },
+    {
+      "owner": "JEV",
+      "repo": "divibisoul/jev-api",
+      "pr": 12,
+      "head": "ce5e03e3a1af696b3aa6ad896bd3060d35c7adae",
+      "branch": "feat/ccro-sandhi-owner-identity-return-20261230",
+      "draft": true,
+      "state": "open",
+      "workflow_run": 52866301596,
+      "status": "TESTADO_FOCAL_NO_HEAD",
+      "production": "NÃO DEMONSTRADO"
+    }
+  ],
+  "event_bus": {
+    "origin": "N01",
+    "source_head": "0adc333fc2768930104024f51505507447337ab8",
+    "implemented_sources": [
+      [
+        "src/core/EventBus.ts",
+        "ffdfd0ea1bb914e9e57e5e06e98330437c955407"
+      ],
+      [
+        "src/core/eventBus.ts",
+        "ccce99a5e30bf35d3fe710027b030bc009e2fc32"
+      ],
+      [
+        "lib/aeternum/EventBus.ts",
+        "2b2a5a0d7eec52f8890c4f5445fd2495405e10d5"
+      ],
+      [
+        "src/core/mesh/FederatedCirculationReceiver.ts",
+        "8405e98f32bd6ce16b5adfc94c30795b9d488ac0"
+      ],
+      [
+        "src/core/mesh/N01FederatedEventBridge.ts",
+        "0354e955d8df017081b2125c9aa4d5cc113215de"
+      ]
+    ],
+    "baseline_failure": {
+      "state": "FALHO",
+      "finite_recursion": 4,
+      "unrelated_subscriber_removed": true,
+      "proof_job": 163797819108
+    },
+    "current_repair": {
+      "state": "TESTADO",
+      "head": "36c4f76b72865895b57a64a00c9119cbab032ab4",
+      "proof_job": 163797819108,
+      "tests_passed": 7,
+      "skips": 0,
+      "local_owner_receipt_authenticated": true,
+      "scope": "PROCESS_LOCAL_EXPLICIT_CAUSAL_CONTEXT",
+      "distributed_cycle_protection": "INDETERMINADO",
+      "legacy_direct_emit": "NOT_COVERED_BY_NEW_CONTEXT"
+    }
+  },
+  "no_global_promotion": true
+}

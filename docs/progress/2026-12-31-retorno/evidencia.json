@@ -1,0 +1,253 @@
+{
+  "schema": "soul.matrix.trace.local.v1",
+  "source": "https://github.com/divibisoul/Orquestrador-/actions/runs/52984437631/job/164051300048",
+  "heads": {
+    "CCRO": "99b24fe37da663e392df7ab0798d33474f91fd47",
+    "N01": "0adc333fc2768930104024f51505507447337ab8",
+    "N07": "25fb70ea9af36a89348a8a9e6aa2f6c97ad49628",
+    "SARA_transport_source_only": "9c251a5b177b7e7babd90a38a4dcba8a56e6e22b"
+  },
+  "observed": {
+    "bindings": 24,
+    "ccro": "99b24fe37da663e392df7ab0798d33474f91fd47",
+    "lineage": [
+      "SANDHI-FRUIT:e2a30b10c3a38e8fc44526a23f872fb5763bfbe83b9c9adc9137c6fccb315e07",
+      "SANDHI-FRUIT:f76262b72cc16616f654ee78f6d76995e3fe5c6ce6f3eb34b53685ebccc8d5b8",
+      "SANDHI-FRUIT:ef93085258bc9f9ca0ed98518a06e8e3873a8bf748639e422acd753fefef01d1"
+    ],
+    "local_positions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "n07": "25fb70ea9af36a89348a8a9e6aa2f6c97ad49628",
+    "next_review": {
+      "durable_commit": false,
+      "foundation_recognition_receipt_sha256": "9d1c542c11d4a259a855adde53707ff618326b3c482bc1c280f58060cba4ab28",
+      "herdada": false,
+      "id": "NEXT-CYCLE-REVIEW:9a56ca39d4a9b16834b9deca81b177505fdeea6df292db9dd1669c3a2b8f7468",
+      "identity_pair": [
+        "CCRO-27-POSITION-UNIFIED-001",
+        "PRAKRITI_MANIFESTATION"
+      ],
+      "learning_steps": [
+        0,
+        0
+      ],
+      "native_positions_verified": 0,
+      "new_cycle_id": "e26f547dcb63c69af84d9832404a037c6561faf9fe707c08a2c74768d039ec1a",
+      "new_cycle_position_1_recognized_locally": true,
+      "new_sandhi_registered": false,
+      "owner_receipt_sha256": "d42001b9ab15012ae725a80956f15436b81c80d3e05c1d859e21b2c261d38ef7",
+      "phase": "BEGINNING",
+      "plan_sha256": "6db8e2f05c292f301e45ed67efc9f2fe803b2fa567715ddbc1aa308375857bd8",
+      "position": 1,
+      "prior_cycle_id": "3a3b403ac8cfbc5de8a3145052a2cd6b53ea3edc9aeba26af9807bdcbaf74d72",
+      "prior_fruit_id": "SANDHI-FRUIT:ef93085258bc9f9ca0ed98518a06e8e3873a8bf748639e422acd753fefef01d1",
+      "raw_receipt_sha256": "6d255118b9c731d0bd6a0649378b0769ad65a66d835b5c67334a1b076b276372",
+      "reopened": true,
+      "schema": "ccro.matrix.next-cycle-review@1.0.0",
+      "scope": "RECIPROCAL_LOCAL_REVIEW_NOT_NATIVE_CYCLE_OR_INHERITANCE",
+      "source_snapshot": "6813b916f00d9da45e6003c2eeeefcb60b0ec11773b4cee00aec2c1328ed11ca",
+      "training_authorized": false
+    },
+    "record_hashes": [
+      "7a58632969f2c35ea1ab13c1864f1d32c5e4c7ac3bec27580e21106d91120eeb",
+      "6d506211e9fd2bb21294017eec79992885b9aa032e4640be1bdbf1d2e989bc2e"
+    ],
+    "recovered_owner_digest": "538fcdffdf4985c979562c64736ea4bc229b42792b12956c9dd8725a4a1a6669",
+    "scope": "PROTECTED_MATRIX_LIVE_RETURN",
+    "source_count": 53,
+    "trial": {
+      "ambiguous_held": 3,
+      "healthy_unchanged": true,
+      "mutant_policy_rejected": true,
+      "raw_repair": false,
+      "rechecked": 9,
+      "single_omissions_recovered": 9,
+      "tested_ids_sha256": "dc49fc50c46d17a800fdf06fb17d556aa57ee372f23ed7149ffe6ce7123aa801"
+    }
+  },
+  "withdrawal": {
+    "scope": "MATRIX_VERIFIED_RETURN_REOPEN_WITHDRAW",
+    "owner_fact_sha256": "538fcdffdf4985c979562c64736ea4bc229b42792b12956c9dd8725a4a1a6669",
+    "review_id": "PAIR-REVIEW:fc754d7f41fbb97791ced1ef8e9d8007051b6178e2a990ba17ca796f53671229",
+    "prefix_preserved": true,
+    "reopened": true,
+    "withdrawal_enforced": true,
+    "sara_persisted": false
+  },
+  "donors": {
+    "SOUL.SuperAGIFabric": {
+      "fruit_id": "SANDHI-FRUIT:9d772a283e3b20c2dcfcf0cb90a574a5f735e8484426d67cd83791dd2c26e984",
+      "record_sha256": "6456faac0c8459a20a284436a92146a134f956e86de310ffe4eb3cb59f76260e"
+    },
+    "neural.Network": {
+      "fruit_id": "SANDHI-FRUIT:acd8eabee9067350cb4fc78a10a97f22e66b06f67d3fb6aea32f127e46544a16",
+      "record_sha256": "2304cb0fd50ca64b907b6d4445952dd1ba5bec5be63dff18b6ebc25e6f5546cb"
+    }
+  },
+  "inheritance_sha256": "b47fab9e967dd0911364ce93d183d69d19bb0fc9ff9f4deee33600f0e5caf60e",
+  "source_export_lacuna": [
+    25,
+    31,
+    33
+  ],
+  "lateral_cohort": "LACUNA",
+  "inventory": [
+    {
+      "repo": "divibisoul/aeternum-core-29",
+      "pr": 126,
+      "draft": true,
+      "state": "open",
+      "head": "4fbfb05c5a5fa4d0b2d897f7c8427543683d1d62",
+      "runs": [
+        [
+          52908428323,
+          "success"
+        ]
+      ]
+    },
+    {
+      "repo": "divibisoul/Eternium-",
+      "pr": 75,
+      "draft": true,
+      "state": "open",
+      "head": "5b064f987d8660ebe4cdb534b093c1ec6ce0d39c",
+      "runs": [
+        [
+          52881990802,
+          "success"
+        ]
+      ]
+    },
+    {
+      "repo": "divibisoul/nexus-aeternum-fusion",
+      "pr": 58,
+      "draft": true,
+      "state": "open",
+      "head": "64c9c8da2e79f7393a17b1f3dc8a6bbf6cbfe458",
+      "runs": [
+        [
+          52882022808,
+          "success"
+        ]
+      ]
+    },
+    {
+      "repo": "divibisoul/nextjs-ai-chatbots",
+      "pr": 59,
+      "draft": true,
+      "state": "open",
+      "head": "f2cd00cf54a6b5668a91558952f66fa6ac03ac44",
+      "runs": [
+        [
+          52880844871,
+          "success"
+        ]
+      ]
+    },
+    {
+      "repo": "divibisoul/nextjs-ai-chatbot",
+      "pr": 61,
+      "draft": true,
+      "state": "open",
+      "head": "af45eaa569bff646e4145038dc7f64e7cd7ae739",
+      "runs": [
+        [
+          52882297612,
+          "success"
+        ]
+      ]
+    },
+    {
+      "repo": "divibisoul/nextjs-ai-chatbot-2000",
+      "pr": 61,
+      "draft": true,
+      "state": "open",
+      "head": "e022352b51c4405ec68425fdb41c653889f81b33",
+      "runs": [
+        [
+          52901968294,
+          "success"
+        ]
+      ]
+    },
+    {
+      "repo": "divibisoul/Orquestrador-",
+      "pr": 217,
+      "draft": true,
+      "state": "open",
+      "head": "25fb70ea9af36a89348a8a9e6aa2f6c97ad49628",
+      "runs": [
+        [
+          52984437631,
+          "success"
+        ]
+      ]
+    },
+    {
+      "repo": "divibisoul/SARA",
+      "pr": 82,
+      "draft": true,
+      "state": "open",
+      "head": "3380ef3cc443c823c006e104ebdf0706923363ef",
+      "runs": [
+        [
+          52892040191,
+          "success"
+        ]
+      ]
+    },
+    {
+      "repo": "divibisoul/jev-api",
+      "pr": 12,
+      "draft": true,
+      "state": "open",
+      "head": "ce5e03e3a1af696b3aa6ad896bd3060d35c7adae",
+      "runs": [
+        [
+          52866301596,
+          "success"
+        ]
+      ]
+    },
+    {
+      "repo": "divibisoul/campo-da-compreensao-regra-de-ouro",
+      "pr": 69,
+      "draft": true,
+      "state": "open",
+      "head": "99b24fe37da663e392df7ab0798d33474f91fd47",
+      "runs": [
+        [
+          52949096554,
+          "success"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "soul.sandhi.precedence.v1",
+  "scope": "LOCAL_RECORD_AND_MATRIX_REVIEW",
+  "ontology": {
+    "status": "OWNER_MODEL_NOT_PHYSICAL_PROOF",
+    "pairs": [["Brahmā","Sarasvatī"],["Viṣṇu","Lakṣmī"],["Śiva","Śakti"]],
+    "relation": "SND-0000-RELACAO",
+    "operators": ["SND-0001-CC","SND-0002-RO"],
+    "proposed_identity": "SND-0003-SOUL-VIVO",
+    "causality": {"symbolic":["Śiva–Śakti","Viṣṇu–Lakṣmī"],"ethical":"reciprocidade da Regra de Ouro","engineering":"exige vínculo observado entre evento, efeito e nova condição"},
+    "quantum": "ANALOGY_ONLY"
+  },
+  "engineering": {
+    "disciplines": ["Ciência da Computação","Processamento de Dados"],
+    "operational_donors": ["neural.Network","SOUL.SuperAGIFabric"],
+    "root": ["CCRO-27-POSITION-UNIFIED-001","PRAKRITI_MANIFESTATION"],
+    "downstream": ["N01","N02","N03","N04","N05","N06","N07","SARA","JEV"],
+    "matrix": [9,9,9],
+    "preflight": ["CC2","RO2"],
+    "crossing": [19,20,21,22,23,24],
+    "recheck": [25,26],
+    "return": [27,1],
+    "layers": ["foundations","principles","laws","rules"],
+    "cycles_sha256": "22c2ca76e350a2195c7aa861b9569d5128d699c8b44a5f529e218428a83483af",
+    "relation_depth": "observed predecessor count, local metric only",
+    "preventive": "reject asymmetric admission and modified raw evidence",
+    "generative": "carry verified predecessor and layer references to next local cycle",
+    "native_inheritance": false,
+    "source_export_gaps": [25,31,33],
+    "image_transcription_unverified": [45]
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "state",
+    "decision",
+    "scope",
+    "request_sha256",
+    "owner",
+    "operation",
+    "correlation_id",
+    "trace_id",
+    "action_sha256",
+    "source_commit",
+    "artifact_sha256",
+    "contract_sha256",
+    "matrix_sha256",
+    "degree",
+    "positions",
+    "evidence_scale",
+    "authentication_verified",
+    "runtime_activation",
+    "canonical_promotion",
+    "action_authorized",
+    "state_mutated",
+    "external_execution_verified",
+    "automatic_rollback",
+    "deployment",
+    "evaluation_sha256"
+  ],
+  "properties": {
+    "schema": {
+      "const": "ccro.sandhi.regenerative-contract-receipt@1.0.0"
+    },
+    "state": {
+      "const": "STRUCTURAL_CHECKED_ONLY"
+    },
+    "decision": {
+      "const": "NOT_AUTHORIZED"
+    },
+    "scope": {
+      "const": "EXACT_STRUCTURE_AND_CONTEXT_LINKAGE_NOT_AUTHENTICATION_OR_EXECUTION"
+    },
+    "request_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "owner": {
+      "enum": [
+        "N01",
+        "N02",
+        "N03",
+        "N04",
+        "N05",
+        "N06",
+        "N07",
+        "SARA",
+        "CCRO",
+        "JEV"
+      ]
+    },
+    "operation": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.:@-]{1,128}$"
+    },
+    "correlation_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.:@-]{1,128}$"
+    },
+    "trace_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.:@-]{1,128}$"
+    },
+    "action_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "source_commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "artifact_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "contract_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "matrix_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "degree": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 64
+    },
+    "positions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "position",
+          "selected",
+          "state",
+          "gap",
+          "data_refs",
+          "eng_refs"
+        ],
+        "properties": {
+          "position": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 27
+          },
+          "selected": {
+            "type": "boolean"
+          },
+          "state": {
+            "const": "LACUNA"
+          },
+          "gap": {
+            "enum": [
+              "NO_VERIFIED_ANTI_REPETITION",
+              "NO_VERIFIED_NATIVE_POSITION_EVIDENCE"
+            ]
+          },
+          "data_refs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "position",
+                "kind",
+                "ref_id",
+                "sha256",
+                "verification"
+              ],
+              "properties": {
+                "position": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 27
+                },
+                "kind": {
+                  "enum": [
+                    "RAW_FACT",
+                    "SCHEMA",
+                    "PROVENANCE",
+                    "INTERPRETATION"
+                  ]
+                },
+                "ref_id": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9_.:@-]{1,128}$"
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "verification": {
+                  "const": "DECLARED_REFERENCE_NOT_VERIFIED"
+                }
+              }
+            },
+            "maxItems": 64,
+            "minItems": 0
+          },
+          "eng_refs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "position",
+                "kind",
+                "ref_id",
+                "sha256",
+                "verification"
+              ],
+              "properties": {
+                "position": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 27
+                },
+                "kind": {
+                  "enum": [
+                    "CONTRACT",
+                    "ADMISSION",
+                    "MECHANISM",
+                    "NEGATIVE_TEST",
+                    "REGRESSION_TEST",
+                    "BOUND",
+                    "ROLLBACK"
+                  ]
+                },
+                "ref_id": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9_.:@-]{1,128}$"
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "verification": {
+                  "const": "DECLARED_REFERENCE_NOT_VERIFIED"
+                }
+              }
+            },
+            "maxItems": 64,
+            "minItems": 0
+          }
+        }
+      },
+      "maxItems": 27,
+      "minItems": 27
+    },
+    "evidence_scale": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "properties": {
+        "E2": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state",
+            "reason"
+          ],
+          "properties": {
+            "state": {
+              "const": "LACUNA"
+            },
+            "reason": {
+              "const": "NO_VERIFIED_EVIDENCE_OF_EXECUTION"
+            }
+          }
+        },
+        "E3": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state",
+            "reason"
+          ],
+          "properties": {
+            "state": {
+              "const": "LACUNA"
+            },
+            "reason": {
+              "const": "NO_VERIFIED_EVIDENCE_OF_EXECUTION"
+            }
+          }
+        },
+        "E4": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state",
+            "reason"
+          ],
+          "properties": {
+            "state": {
+              "const": "LACUNA"
+            },
+            "reason": {
+              "const": "NO_VERIFIED_EVIDENCE_OF_EXECUTION"
+            }
+          }
+        },
+        "E5": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state",
+            "reason"
+          ],
+          "properties": {
+            "state": {
+              "const": "LACUNA"
+            },
+            "reason": {
+              "const": "NO_VERIFIED_EVIDENCE_OF_EXECUTION"
+            }
+          }
+        }
+      }
+    },
+    "authentication_verified": {
+      "const": false
+    },
+    "runtime_activation": {
+      "const": false
+    },
+    "canonical_promotion": {
+      "const": false
+    },
+    "action_authorized": {
+      "const": false
+    },
+    "state_mutated": {
+      "const": false
+    },
+    "external_execution_verified": {
+      "const": false
+    },
+    "automatic_rollback": {
+      "const": false
+    },
+    "deployment": {
+      "const": "NOT_EXECUTED"
+    },
+    "evaluation_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  }
+}

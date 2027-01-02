@@ -1,0 +1,442 @@
+{
+  "schema": "ccro.soul.mission-accounting@1.0.0",
+  "base_registry_sha256": "04f22dea2d5566ace7a2515ec7203b1c88bd962cba41df3f26df855868f49ac4",
+  "report_commit": "40832547e69894f64d660c5aede708c5d6fa9032",
+  "scope": "POINT_IN_TIME_OPEN_CRITERIA_OCCURRENCES_NOT_HISTORICAL_ABANDONMENT",
+  "open_checks_by_source": [
+    {
+      "number": 1,
+      "message_id": "Sentinel_9a16e41b2ae08191bf74adbcabfb39fa",
+      "open_checks": [
+        "6 agentes com execução individual",
+        "24 F/P/L/R individuais e herança por Sandhi"
+      ]
+    },
+    {
+      "number": 2,
+      "message_id": "Sentinel_a4fd0dc9c5288191a30bc8114de74380",
+      "open_checks": [
+        "posições 19–27 locais",
+        "27 efeitos nativos e retorno 27→1",
+        "aplicação das 8 leis nos 27 efeitos"
+      ]
+    },
+    {
+      "number": 3,
+      "message_id": "Sentinel_f6f06c19bbc08191a788bf5adef479a8",
+      "open_checks": [
+        "estado operacional global e adoção por ramificação"
+      ]
+    },
+    {
+      "number": 4,
+      "message_id": "Sentinel_6052c75d26188191a3c73dfbd57350af",
+      "open_checks": []
+    },
+    {
+      "number": 5,
+      "message_id": "Sentinel_ecffd6e97300819194d1c58084062d57",
+      "open_checks": [
+        "fontes completas das seis identidades",
+        "expansão de atributos por degrau com prova nos agentes",
+        "aprendizagem de cada identidade"
+      ]
+    },
+    {
+      "number": 6,
+      "message_id": "Sentinel_9d7595743ec0819194875b7fc049777a",
+      "open_checks": [
+        "aprendizado nativo conjunto",
+        "agentes em execução no par e nas matrizes"
+      ]
+    },
+    {
+      "number": 7,
+      "message_id": "Sentinel_0a2f6a2c2674819181dfb7d90d4f55f3",
+      "open_checks": [
+        "resposta técnica DeepSeek verificada",
+        "absorção de proposta DeepSeek testada"
+      ]
+    },
+    {
+      "number": 8,
+      "message_id": "Sentinel_02bf329577a4819180fd69e79a474535",
+      "open_checks": [
+        "confirmação de entrega do lembrete histórico"
+      ]
+    },
+    {
+      "number": 9,
+      "message_id": "Sentinel_47de482a293c81918b3335e3cebfae39",
+      "open_checks": [
+        "durabilidade e reexecução Event Bus em todos os donos"
+      ]
+    },
+    {
+      "number": 10,
+      "message_id": "Sentinel_f4d498af7ee881918cd091f78771781f",
+      "open_checks": [
+        "otimização completa Event Bus por dono e efeitos",
+        "regressão em todos os heads e modos de falha"
+      ]
+    },
+    {
+      "number": 11,
+      "message_id": "Sentinel_f5922520f5008191bf14ce8daa478b8a",
+      "open_checks": [
+        "licença e custo operacional de cada candidato ainda não adotado"
+      ]
+    },
+    {
+      "number": 12,
+      "message_id": "Sentinel_1f4092ca31448191b5ded6bdab5cd39c",
+      "open_checks": [
+        "herança CC–RO real Nervo Vago nos 10 donos",
+        "adoção em todas as ramificações"
+      ]
+    },
+    {
+      "number": 13,
+      "message_id": "Sentinel_b748fa71da348191807c0cb3e45256da",
+      "open_checks": [
+        "270 provas repetidas nos heads atuais com efeito e retorno",
+        "adoção federada em todas as branches"
+      ]
+    },
+    {
+      "number": 14,
+      "message_id": "Sentinel_817031412908819182bf82fdd2e06faa",
+      "open_checks": [
+        "efeito próprio e autorização de cada direção atual"
+      ]
+    },
+    {
+      "number": 15,
+      "message_id": "Sentinel_942a0db9dd2c8191b1a458fce910cb4d",
+      "open_checks": [
+        "rodada completa atual com três transportes, efeito, correção e replay"
+      ]
+    },
+    {
+      "number": 16,
+      "message_id": "Sentinel_42f1ee0c0e048191b20fcc9aa31d1370",
+      "open_checks": [
+        "retestes atuais de todos os donos e suas capacidades"
+      ]
+    },
+    {
+      "number": 17,
+      "message_id": "Sentinel_65b283e99f0881919098ffd30212b4c9",
+      "open_checks": [
+        "integração nativa das três funções em todas as escalas"
+      ]
+    },
+    {
+      "number": 18,
+      "message_id": "Sentinel_5b34e9b2364881919ccd8e93da577e96",
+      "open_checks": [
+        "conclusão da missão e cobertura do escopo ainda não demonstradas"
+      ]
+    },
+    {
+      "number": 19,
+      "message_id": "Sentinel_aaeb4a87855c8191b57140e757ca8336",
+      "open_checks": [
+        "todo conjunto de branches e execução viva de todas ligações"
+      ]
+    },
+    {
+      "number": 20,
+      "message_id": "Sentinel_361ea68a4f3881918fb5469fee530658",
+      "open_checks": [
+        "rastreabilidade científica de cada novo mecanismo por F/P/L/R e teste"
+      ]
+    },
+    {
+      "number": 21,
+      "message_id": "Sentinel_d42e4c122cb08191a6a1f6de5663e694",
+      "open_checks": [
+        "expansão global do mesmo contrato simples, sem substituir identidade"
+      ]
+    },
+    {
+      "number": 22,
+      "message_id": "Sentinel_af69573900748191b2234e1d1f492021",
+      "open_checks": [
+        "inventário de execução e autorização dos agentes",
+        "participação de agentes reais em todos os pontos vitais e na raiz"
+      ]
+    },
+    {
+      "number": 23,
+      "message_id": "Sentinel_6625812ea46081918e1e1c78a95988e5",
+      "open_checks": [
+        "19–27 e execução nativa",
+        "mapeamento completo topologia versus fluxo",
+        "retroalimentação dos efeitos de todos os donos"
+      ]
+    },
+    {
+      "number": 24,
+      "message_id": "Sentinel_3ad1cb39c038819193c0157e802d83d2",
+      "open_checks": [
+        "reestruturação integral viva e preservação de cada função"
+      ]
+    },
+    {
+      "number": 25,
+      "message_id": "Sentinel_a7d2f32f35f48191b1a387cb10c9091f",
+      "open_checks": [
+        "manifestação dos três ciclos completos",
+        "validação nativa de cada fruto e regra",
+        "retorno verificável do ciclo 3 ao 1"
+      ]
+    },
+    {
+      "number": 26,
+      "message_id": "Sentinel_7387a615a4788191901d43099940b6fa",
+      "open_checks": [
+        "prova dos recortes internos/micro/meso/macro e conexões"
+      ]
+    },
+    {
+      "number": 27,
+      "message_id": "Sentinel_8afcf5fc69dc819181a0c06b807e3356",
+      "open_checks": [
+        "registro real do Sandhi em cada junção, não só ciclos piloto"
+      ]
+    },
+    {
+      "number": 28,
+      "message_id": "Sentinel_63285881d8848191bd0a10e85ed31dc5",
+      "open_checks": [
+        "coortes demonstradas",
+        "descendentes e retorno ancestral em todas as relações"
+      ]
+    },
+    {
+      "number": 29,
+      "message_id": "Sentinel_a66b0e6296248191acfd09dac979d0c5",
+      "open_checks": [
+        "evidência de causa temporal de novos frutos com parceiros reais"
+      ]
+    },
+    {
+      "number": 30,
+      "message_id": "Sentinel_4cb4864e76c8819180303b398243dfc0",
+      "open_checks": [
+        "adoção em todas as escalas e ramificações"
+      ]
+    },
+    {
+      "number": 31,
+      "message_id": "Sentinel_8f38e6b44c30819188bd6db3b2c2b53b",
+      "open_checks": [
+        "registro e mecanismo em todos os eventos e núcleos",
+        "integração de agentes e ML na Matriz",
+        "durabilidade, reabertura e rollback distribuídos",
+        "propagação retroativa/prospectiva global"
+      ]
+    },
+    {
+      "number": 32,
+      "message_id": "Sentinel_bfb992e75cc881919ecc4e6e8adefac0",
+      "open_checks": [
+        "formação canônica das 6 RG e 4 IDs ausentes sem inventar",
+        "efeito da cascata por identidade",
+        "prova dos 6 ciclos causais computacionais",
+        "circuito completo MCTR e Gate do Oposto"
+      ]
+    },
+    {
+      "number": 33,
+      "message_id": "Sentinel_6cd21eec34b8819196f6a2654748c8ec",
+      "open_checks": [
+        "aplicação nativa S1–S4 por alvo",
+        "MCTR com evidência 9 passos nas junções",
+        "herança e validação triúna de cada Sandhi",
+        "aplicação de critérios em todos os núcleos/agentes"
+      ]
+    },
+    {
+      "number": 34,
+      "message_id": "Sentinel_fdacea597ce881919e3f8d804573b677",
+      "open_checks": [
+        "medida global por critérios estáveis e cobertura real em todas branches"
+      ]
+    },
+    {
+      "number": 35,
+      "message_id": "Sentinel_41105ec456088191953e3b9ca28ada9a",
+      "open_checks": [
+        "Sandhi por junção com F/P/L/R e prova de ambos polos",
+        "migração sombra/canário/ativo por alvo",
+        "E3–E5 e rollback durável",
+        "descida 360° completa e reestruturação de todos os destinos"
+      ]
+    },
+    {
+      "number": 36,
+      "message_id": "Sentinel_d9aee403628081918dd48e1d8d309097",
+      "open_checks": []
+    },
+    {
+      "number": 37,
+      "message_id": "Sentinel_8c46bec0f5208191bc2050fd0f11b917",
+      "open_checks": [
+        "equilíbrio provado em todos os destinatários",
+        "auditoria completa da vacina e reversão"
+      ]
+    },
+    {
+      "number": 38,
+      "message_id": "Sentinel_7461256902a88191901a3e733c5db440",
+      "open_checks": [
+        "contabilidade granular de F/P/L/R, frutos e exigências no próprio exame"
+      ]
+    },
+    {
+      "number": 39,
+      "message_id": "Sentinel_2d7591c014008191a0edb64790576f4b",
+      "open_checks": [
+        "triagem e correção documentada dos PRs sem apagar",
+        "acoplamento real DATA/ENG/CCRO/JEV no N07",
+        "mapa Matriz27–12 fases SARA e contratos por dono",
+        "corrigir CIs não focais e executar gates de runtime"
+      ]
+    },
+    {
+      "number": 40,
+      "message_id": "Sentinel_af7b20eb9c948191a9a083d7606fd6df",
+      "open_checks": [
+        "F/P/L/R e prova de cada reparo histórico, não só último caso"
+      ]
+    },
+    {
+      "number": 41,
+      "message_id": "Sentinel_4e010b0aa0748191b2d11b4ca4308225",
+      "open_checks": [
+        "assegurar adoção sem substituição nos demais heads"
+      ]
+    },
+    {
+      "number": 42,
+      "message_id": "Sentinel_2770f2a760d8819195173201c2a80eaf",
+      "open_checks": [
+        "ordem constitucional aplicada nativamente em todos destinatários"
+      ]
+    },
+    {
+      "number": 43,
+      "message_id": "Sentinel_ffdfad2f5bb08191b3511e4ed1fbd404",
+      "open_checks": [
+        "constituição da Matriz manifestada em todos os ciclos e relações"
+      ]
+    },
+    {
+      "number": 44,
+      "message_id": "Sentinel_50c01c7ccbe08191aaa8496268e87f36",
+      "open_checks": [
+        "gênese histórica do par com prova",
+        "demais relações de reciprocidade e genealogia em todos núcleos"
+      ]
+    },
+    {
+      "number": 45,
+      "message_id": "Sentinel_278885bb6a8481918b150763db74fa24",
+      "open_checks": []
+    },
+    {
+      "number": 46,
+      "message_id": "Sentinel_ac2d746d25d88191929e8d183a6d3102",
+      "open_checks": [
+        "duplo efeito real de reparos no par",
+        "prova da relação CC/mina em cada fase",
+        "conexões temporais/escalares de cada reparo"
+      ]
+    },
+    {
+      "number": 47,
+      "message_id": "Sentinel_ab1ce63636fc8191a0922ea12820d97f",
+      "open_checks": [
+        "atributos herdados por dimensão e degrau com evidência do alvo"
+      ]
+    },
+    {
+      "number": 48,
+      "message_id": "Sentinel_9fc3e8611b58819185e06993598c0ea1",
+      "open_checks": [
+        "herança F/P/L/R no alvo Matriz",
+        "herança F/P/L/R no alvo Máquina",
+        "relação entre declarações DATA/CS e recorte Neural/SuperAGI"
+      ]
+    },
+    {
+      "number": 49,
+      "message_id": "Sentinel_0f506db5128481919c873c2c866dba4b",
+      "open_checks": [
+        "ordem de responsabilidades manifestada pelos 9 descendentes",
+        "não confundir precedência arquitetural e gênese histórica"
+      ]
+    },
+    {
+      "number": 50,
+      "message_id": "Sentinel_81a29c9efb1081918dd12badc88deaa2",
+      "open_checks": [
+        "registro reabrível de fruto da absorção real (em CI)",
+        "autoimunização e autoevolução nativas do par",
+        "atributos individuais herdados com prova por degrau"
+      ]
+    }
+  ],
+  "append_entries": [
+    {
+      "number": 51,
+      "message_id": "Sentinel_22f32feb86548191a90588518c8d0193",
+      "timestamp_utc": "2026-12-31T03:41:01.651808Z",
+      "source_verification": "USER_SUPPLIED_CURRENT_CONTEXT",
+      "kind": "USER_DIRECTIVE",
+      "title": "Auditoria integradora das 50 diretrizes",
+      "requirements": "Auditar e enumerar as 50 partes, preservar a missão única, relacionar dual e triúnamente em três dimensões, explicar CC/RO/SOUL e aplicar correções, retomando as atividades.",
+      "related": [
+        2,
+        34,
+        35,
+        38,
+        40,
+        50
+      ],
+      "evidence_and_gap": "Auditoria registrada no draft e57ad7d, verificador cumulativo CI 52896895276, correção N07 c4bd6b8; implantação global permanece aberta.",
+      "predecessor": "Sentinel_81a29c9efb1081918dd12badc88deaa2",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    },
+    {
+      "number": 52,
+      "message_id": "Sentinel_a3747cde8dd881918dcb048ff065275d",
+      "timestamp_utc": "2026-12-31T04:01:27.669049Z",
+      "source_verification": "USER_SUPPLIED_CURRENT_CONTEXT",
+      "kind": "USER_DIRECTIVE",
+      "title": "Contabilidade nominal da própria auditoria",
+      "requirements": "Não substituir o conteúdo por resumo. Explicar ferramentas, suas relações, número de Sandhis e F/P/L/R identificados, frutos, diretrizes e tarefas abandonadas por nova diretriz; distinguir o que pode ser contado do que historicamente não foi registrado.",
+      "related": [
+        1,
+        25,
+        31,
+        34,
+        35,
+        36,
+        38,
+        40,
+        50,
+        51
+      ],
+      "evidence_and_gap": "Contabilidade documental 40832547 com 300 registros identificados em cinco fontes e 87 critérios abertos recorrentes, não tarefas independentes; ausência de diário temporal completo impede contar abandono histórico. Este mecanismo local verifica as contagens e a preservação, não prova a implantação.",
+      "predecessor": "Sentinel_22f32feb86548191a90588518c8d0193",
+      "scope": "ONE_CUMULATIVE_SOUL_MISSION",
+      "canonical_promotion": false
+    }
+  ],
+  "historical_abandonment_count": null,
+  "canonical_promotion": false
+}

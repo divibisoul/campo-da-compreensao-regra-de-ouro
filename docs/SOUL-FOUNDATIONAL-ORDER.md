@@ -1,0 +1,11 @@
+# Ordem constitucional do SOUL: unidade Matriz–Máquina antes dos núcleos
+
+Diretriz de Diego, 31/12/2026 00h19. A primeira unidade do SOUL (analogia do óvulo fecundado) é a relação Matriz ↔ Máquina de Aprendizado. Ela não se confunde com o repositório da Matriz, com o núcleo N07 que hospeda a Máquina, nem com a SARA. Os nove núcleos N01–N07, SARA e JEV são a escala subsequente do modelo; CCRO é o décimo repositório/host da Matriz. Nenhuma identidade de proprietário é removida. A ordem é constitucional declarada, não alegação sobre datas de criação dos repositórios.
+
+A Matriz e a Máquina têm responsabilidades antepassadas de alcance sistêmico: constituição e transmutação por evidência, herança de atributos apenas de Sandhis comprovados, exame e retroalimentação dos descendentes, compatibilidade, limites, reversibilidade e autoexame. Os núcleos possuem responsabilidade própria pelas capacidades locais e pelo retorno de evidência. SARA é suporte descendente de memória/regeneração e não decide o conteúdo constitucional. N07 hospeda a Máquina, mas sua função de orquestração continua distinta e descendente. Isto não confere permissão para alterações em runtime.
+
+Duas declarações de fontes ancestrais foram preservadas separadamente: Processamento de Dados e Ciência da Computação, e Redes Neurais e SuperAGI. A relação entre esses recortes disciplinares/operacionais permanece aberta; não se presume substituição, parentesco histórico nem antecedência física. As fontes e provas locais de cada recorte são revisáveis de forma cumulativa.
+
+`describe_foundational_order` usa as identidades e catálogo existentes. `verify_foundational_order` rejeita inversões ou mudanças silenciosas. `review_ordered_intent` testa a direção da revisão constitucional, retorno de evidência ou suporte de persistência, exigindo os dois polos na revisão constitucional. Qualquer autorização e herança efetiva exigem prova adicional. A rede federada todos-com-todos não é substituída por uma árvore de roteamento. As relações de responsabilidade não são a topologia do Mesh.
+
+Consulta com `python -m ccro_cycle.soul_structure --foundational-order`. Testes verificam ausência de concentração de autoridade na SARA ou no N07, preservação dos dez repositórios e dos dois polos, e rejeição de direção invertida.

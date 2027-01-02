@@ -1,0 +1,129 @@
+name: CCRO DATA-ENG Focal Validation
+
+on:
+  push:
+    branches:
+      - feat/ccro-pole-source-projection-20261230
+  pull_request:
+    branches:
+      - feat/ccro-sandhi-fplr-inheritance-20261230
+
+permissions:
+  contents: read
+
+jobs:
+  data-eng-focal:
+    if: github.event_name == 'push' || github.head_ref == 'feat/ccro-pole-source-projection-20261230'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install package and focal test dependencies
+        run: |
+          python -m pip install -e .
+          python -m pip install "pytest>=8,<10" "jsonschema>=4.21,<5"
+      - name: Run existing matrix, its identity, genealogical relations and DATA-ENG focal tests
+        run: |
+          python -m pytest tests/test_matrix_3x1.py tests/test_ro_ciclo_30.py tests/test_cc2_ro2_gate.py tests/test_regenerative_contract.py tests/test_matrix_27.py tests/test_pole_source_projection.py tests/test_matrix_sandhi_identity.py tests/test_matrix_fusion.py tests/test_matrix_cycles.py tests/test_sandhi_fruit.py tests/test_sandhi_relations.py tests/test_matrix_fplr_binding.py tests/test_genealogy_graph.py tests/test_matrix_causal_review.py tests/test_matrix_initial_pilot.py tests/test_matrix_continuation_pilot.py tests/test_matrix_local_fruit.py tests/test_matrix_cross_audit_pilot.py tests/test_soul_structure.py tests/test_matrix_learning_pair_review.py -q
+      - name: Check paired receipt, replay, reopening and compensation
+        run: python -m pytest tests/test_matrix_learning_return.py -q
+      - name: Verify constitutional order and reject authority inversion
+        run: python -m pytest tests/test_soul_foundational_order.py tests/test_soul_lineage.py -q -s
+      - name: Verify declared Data and Computer Science source fruits
+        run: python -m pytest tests/test_matrix_learning_ancestry.py -q -s
+      - name: Verify cumulative mission audit and no source loss
+        run: python -m pytest tests/test_soul_mission_audit.py -q -s
+      - name: Verify source-bound mission accounting and prevent silent closure
+        run: python -m pytest tests/test_mission_accounting.py -q -s
+      - name: Verify relational source conservation and Sandhi genealogy audit
+        run: python -m pytest tests/test_mission_affinity.py -q -s
+      - name: Verify retrospective source evidence and preserve historical gaps
+        run: python -m pytest tests/test_capability_evidence_review.py -q -s
+      - name: Verify two-source dual and triune absorption plan
+        run: python -m pytest tests/test_matrix_learning_absorption.py -q -s
+      - name: Verify canonical absorption owner receipt and local fruit reconstruction (fixture)
+        run: python -m pytest tests/test_matrix_absorption_return.py -q
+      - name: Emit deterministic evidence of three bounded local matrix operations
+        run: |
+          python - <<'PY'
+          from ccro_cycle.matrix_initial_pilot import source_fixture_facts,run_matrix_initial_positions
+          state={"facts":source_fixture_facts(),"interpretations":[],"links":[],"cursor":{"position":1,"step_id":"matrix-initial-local","offset":0}}
+          refs={k:"matrix-pilot:"+k for k in ("F1.E","F1.M","P1.1")}
+          result=run_matrix_initial_positions(state,fact_refs=refs)
+          print({"pilot_receipt_sha256":result["pilot_receipt_sha256"],"executed_positions":result["executed_positions"],"unexecuted_positions":result["unexecuted_positions"],"native_manifestation_verified":result["native_manifestation_verified"],"new_sandhi_registered":result["new_sandhi_registered"]})
+          PY
+      - name: Emit six additional local operation receipts and measured time
+        run: |
+          python - <<'PY'
+          from ccro_cycle.matrix_initial_pilot import source_fixture_facts,run_matrix_initial_positions
+          from ccro_cycle.matrix_continuation_pilot import run_matrix_continuation
+          state={"facts":source_fixture_facts(),"interpretations":[],"links":[],"cursor":{"position":1,"step_id":"matrix-initial-local","offset":0}}
+          refs={k:"matrix-pilot:"+k for k in ("F1.E","F1.M","P1.1")}
+          prior=run_matrix_initial_positions(state,fact_refs=refs)
+          result=run_matrix_continuation(state,fact_refs=refs,initial_receipt=prior)
+          print({"continuation_receipt_sha256":result["continuation_receipt_sha256"],"cumulative_local_structural_positions":result["cumulative_local_structural_positions"],"observed_timing":result["observed_timing"],"unexecuted_positions":result["unexecuted_positions"],"native_manifestation_verified":result["native_manifestation_verified"],"new_sandhi_registered":result["new_sandhi_registered"]})
+          PY
+      - name: Generate and reopen the matrix local fruit without native promotion
+        run: |
+          python - <<'PY'
+          from ccro_cycle.matrix_initial_pilot import source_fixture_facts
+          from ccro_cycle.matrix_local_fruit import record_initial_matrix_local_fruit
+          state={"facts":source_fixture_facts(),"interpretations":[],"links":[],"cursor":{"position":1,"step_id":"matrix-initial-local","offset":0}}
+          refs={k:"matrix-pilot:"+k for k in ("F1.E","F1.M","P1.1")}
+          result=record_initial_matrix_local_fruit(state,fact_refs=refs)
+          print(result["summary"])
+          PY
+      - name: Prove next local positions consume the actual registered Sandhi
+        run: |
+          python - <<'PY'
+          from ccro_cycle.matrix_initial_pilot import source_fixture_facts,run_matrix_initial_positions
+          from ccro_cycle.matrix_continuation_pilot import run_matrix_continuation
+          from ccro_cycle.matrix_local_fruit import record_initial_matrix_local_fruit
+          from ccro_cycle.matrix_cross_audit_pilot import run_matrix_cross_audit
+          state={"facts":source_fixture_facts(),"interpretations":[],"links":[],"cursor":{"position":1,"step_id":"matrix-initial-local","offset":0}}
+          refs={k:"matrix-pilot:"+k for k in ("F1.E","F1.M","P1.1")}
+          initial=run_matrix_initial_positions(state,fact_refs=refs)
+          prior=run_matrix_continuation(state,fact_refs=refs,initial_receipt=initial)
+          registered=record_initial_matrix_local_fruit(state,fact_refs=refs)
+          result=run_matrix_cross_audit(registered["state"],fact_refs=refs,continuation_receipt=prior,prior_fruit_id=registered["summary"]["fruit_id"],expected_recorded_snapshot_sha256=registered["summary"]["recorded_snapshot_sha256"])
+          print({"cross_audit_receipt_sha256":result["cross_audit_receipt_sha256"],"registered_predecessor":result["registered_predecessor"],"cumulative_local_structural_positions":result["cumulative_local_structural_positions"],"unexecuted_positions":result["unexecuted_positions"],"native_manifestation_verified":result["native_manifestation_verified"],"new_sandhi_registered":result["new_sandhi_registered"]})
+          PY
+      - name: Emit exact reciprocal plan context from existing local Sandhi
+        run: python -m pytest tests/test_matrix_learning_pair_review.py -k test_actual_both_side_read_only_plan_not_operational_approval -q -s
+
+  matrix-operational-ancestry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/checkout@v4
+        with:
+          repository: divibisoul/Orquestrador-
+          ref: 1cb0191d416b060494e9ffb17a807b53b2d8c88d
+          path: .donor-n07
+          sparse-checkout: |
+            neural
+            orchestrator
+          persist-credentials: false
+      - name: Verify both Sandhi source records and all four inherited bindings
+        run: PYTHONPATH=src:tests python scripts/verify_matrix_ancestry.py .donor-n07
+      - name: Verify recovery limits and protected birth at positions 16 to 18
+        run: |
+          PYTHONPATH=src python -m unittest discover -s tests -p test_birth_recovery.py -v
+          PYTHONPATH=src:tests python scripts/verify_protected_birth.py .donor-n07
+      - name: Verify protected matrix review consumes all original mission source references (19 to 21)
+        run: PYTHONPATH=src:tests python scripts/verify_audited_synthesis.py .donor-n07
+      - name: Verify actual local reciprocal S4 guard from the protected mission (22 to 24)
+        run: PYTHONPATH=src:tests python scripts/verify_reciprocal_guard.py .donor-n07
+      - name: Verify recursive vaccine and register/reopen complete third local Matrix fruit (25 to 27)
+        run: PYTHONPATH=src:tests python scripts/verify_third_local_cycle.py .donor-n07
+      - name: Recognize the actual third fruit as first position of the reserved next cycle
+        run: PYTHONPATH=src:tests python scripts/verify_next_cycle_recognition.py .donor-n07

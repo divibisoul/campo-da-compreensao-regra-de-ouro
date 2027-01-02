@@ -423,3 +423,101 @@ def validate_27_position_matrix(model: Any, *, genealogy: Any = None) -> dict[st
         result["findings"].append({"code":"FUSION_RESOURCE_UNREADABLE","path":RESOURCE})
         result.update(valid=False,status="BLOCKED")
     return result
+
+
+def sandhi_s4(decisions):
+    """Resolve a single action. A same-rank contradiction requires a stop."""
+    order = ("Fundamento", "Princípio", "Lei", "Regra", "Otimização", "Fechamento")
+    # Validate and arbitrate the same votes, including single-pass iterators.
+    decisions = tuple(decisions) if decisions is not None else ()
+    if not decisions or any(level not in order or type(value) is not bool for level, value in decisions):
+        raise ValueError("invalid S4 decision")
+    for level in order:
+        votes = {value for rank, value in decisions if rank == level}
+        if votes:
+            return {"rank": level, "action": "ALLOW" if votes == {True} else "STOP",
+                    "conflict": len(votes) > 1, "order": list(order)}
+
+
+def matrix_sandhi(events, history=()):
+    """Replay prior factual cycles before ranking the current audit. No authority to train."""
+    from collections import Counter
+    from copy import deepcopy
+    from .genealogy_graph import _impact_digest as digest, load_genealogy_graph
+    from .learning_gate import Candidate, assess
+    graph = load_genealogy_graph()
+    model = load_27_position_matrix()
+    if not validate_27_position_matrix(model, genealogy=graph)["valid"]:
+        raise ValueError("matrix or FPLR unavailable")
+    positions = {p["position"]:p for p in model["positions"]}
+    if not any(e["from"] == 27 and e["to"] == "1_PRIME" for e in model["edges"]):
+        raise ValueError("reopening missing")
+    seen, cycles, ancestors = set(), set(), []
+    blocked, total = Counter(), Counter()
+    genealogy = digest(graph)
+    # The validated model is constant within this replay only.
+    matrix_digest = digest(model)
+    for previous in [*history, None]:
+        batch = deepcopy(events if previous is None else previous["events"])
+        if not batch:
+            raise ValueError("empty cycle")
+        cycle = batch[0]["correlation_id"]
+        if not isinstance(cycle,str) or not cycle.strip() or cycle in cycles:
+            raise ValueError("cycle identity missing or reused")
+        cycles.add(cycle)
+        keys = []
+        for event in batch:
+            data = event["payload"]
+            identity = (event["source"], event["id"])
+            if (event["id"] in seen or event["event_type"] != "cycle.step"
+                    or not all(isinstance(x,str) and x.strip() for x in (*identity,data["module"],data["phase"],event["time"]))
+                    or event["id"] != event["event_id"] or digest(event["data"]) != digest(data)
+                    or event["target_module"] != data["module"] or type(data["ok"]) is not bool
+                    or event["correlation_id"] != cycle or data["cycle_id"] != cycle):
+                raise ValueError("duplicate or inconsistent Vagus evidence")
+            seen.add(event["id"])
+            keys.append(json.dumps([data["phase"],data["module"]],ensure_ascii=False))
+        # Only the preceding cycles supply the ranking. Preserve the actual bus order.
+        order = sorted(range(len(keys)), key=lambda i: -(blocked[keys[i]]+1)/(total[keys[i]]+2))
+        failures = [i for i in order if not batch[i]["payload"]["ok"]]
+        for i in order:
+            total[keys[i]] += 1
+            blocked[keys[i]] += int(not batch[i]["payload"]["ok"])
+        primary = {3:[e["id"] for e in batch],6:dict(total),9:dict(blocked)}
+        cross = {12:sum(total.values()),15:dict((k,(blocked[k]+1)/(n+2)) for k,n in total.items()),
+                 18:[batch[i]["id"] for i in failures]}
+        # S4 governs promotion of the whole observation only.
+        decision = sandhi_s4([("Fundamento",not failures),("Otimização",True)])
+        trigger = "Changed evidence, matrix, partner, scope, failed check or new cycle"
+        source = digest(batch)
+        gate = assess(Candidate(cycle,(source,genealogy),frozenset(("U2","U3")),
+                                tuple(ancestors or [MATRIX_FPLR_MECHANISM]),trigger,
+                                conflict=decision["conflict"]))
+        fruit = {
+            "cycle":cycle, "events":batch, "hash_factual_imutavel":source,
+            "dual_par":["Matriz","Aprendizado"], "estagio_predominante":"S–S",
+            "relacao_parceiro":"SARA.VagusBus/cycle.step",
+            "infinito_finito":"One bounded revision per distinct observed cycle",
+            "estado_epistemologico":"REAL", "scope":"LOCAL_AUDIT_ONLY",
+            "conexoes_rede":{"ancestrais":list(ancestors),"contemporaneos":primary[3],
+                             "descendentes":[],"internos":[3,6,9,12,15,18,24,26,27],
+                             "genealogia_versao":genealogy},
+            "matrix_sha256":matrix_digest,"FPLR":[list(c) for c in MATRIX_FPLR_CHAINS],
+            "primary":{str(k):v for k,v in primary.items()},
+            "cross":{str(k):v for k,v in cross.items()},
+            "fruto_dual":{"preventivo":{"decision":decision["action"],"failed_ids":cross[18]},
+                          "generativo":{"review_order":[batch[i]["id"] for i in order],
+                                        "next_priority":cross[15]}},
+            "critério_desempate_S4":decision,"candidate_gate":[gate[0],list(gate[1])],
+            "evidencia_validacao_triuna":{"Fidelidade":digest(json.loads(json.dumps(batch)))==source,
+                "Coerência":sorted(order)==list(range(len(keys))),
+                "Responsabilidade":not failures or decision["action"]=="STOP"},
+            "reopen_trigger":trigger,"canonical_promotion":False,
+            "return_edge":[positions[27]["title"],positions[1]["title"]],
+        }
+        if not all(fruit["evidencia_validacao_triuna"].values()):
+            raise ValueError("triune check failed")
+        if previous is not None and digest(previous)!=digest(fruit):
+            raise ValueError("ancestor replay mismatch")
+        ancestors.append(digest(fruit))
+    return fruit

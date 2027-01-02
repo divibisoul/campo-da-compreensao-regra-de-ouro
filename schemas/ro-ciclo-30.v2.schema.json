@@ -1,0 +1,1060 @@
+{
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "RO-CICLO-30.v2"
+    },
+    "hash_factual": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "observer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dual_par": {
+      "const": [
+        "CCRO-27-POSITION-UNIFIED-001",
+        "PRAKRITI_MANIFESTATION"
+      ]
+    },
+    "review_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cycle": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "source_rule_receipt": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "profundidade_relacao": {
+      "type": "object",
+      "properties": {
+        "verified_parent_links": {
+          "const": 2
+        },
+        "authenticated_round_trips_used": {
+          "const": 1
+        },
+        "layers_per_phase": {
+          "const": 4
+        }
+      },
+      "required": [
+        "verified_parent_links",
+        "authenticated_round_trips_used",
+        "layers_per_phase"
+      ],
+      "additionalProperties": false
+    },
+    "relacao_triuna": {
+      "type": "object",
+      "properties": {
+        "abertura_BS": {
+          "type": "object",
+          "properties": {
+            "phase": {
+              "const": "BEGINNING"
+            },
+            "fact": {
+              "type": "string",
+              "minLength": 1
+            },
+            "hash": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "layers": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 11,
+              "maxItems": 11,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "phase",
+            "fact",
+            "hash",
+            "layers"
+          ],
+          "additionalProperties": false
+        },
+        "sustentacao_VL": {
+          "type": "object",
+          "properties": {
+            "phase": {
+              "const": "MIDDLE"
+            },
+            "fact": {
+              "type": "string",
+              "minLength": 1
+            },
+            "hash": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "layers": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 11,
+              "maxItems": 11,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "phase",
+            "fact",
+            "hash",
+            "layers"
+          ],
+          "additionalProperties": false
+        },
+        "transmutacao_SS": {
+          "type": "object",
+          "properties": {
+            "phase": {
+              "const": "END"
+            },
+            "fact": {
+              "type": "string",
+              "minLength": 1
+            },
+            "hash": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "layers": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 11,
+              "maxItems": 11,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "phase",
+            "fact",
+            "hash",
+            "layers"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "abertura_BS",
+        "sustentacao_VL",
+        "transmutacao_SS"
+      ],
+      "additionalProperties": false
+    },
+    "promovido_a_fundamento": {
+      "type": "string",
+      "pattern": "^L1:[a-f0-9]{64}$"
+    },
+    "degrau_jaco_e_retorno": {
+      "type": "object",
+      "properties": {
+        "completed_local_fruits": {
+          "const": 3
+        },
+        "descent": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "properties": {
+              "fruit_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "record_sha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "cycle_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "instance_id": {
+                "const": "CCRO-27-POSITION-UNIFIED-001"
+              }
+            },
+            "required": [
+              "fruit_id",
+              "record_sha256",
+              "cycle_id",
+              "instance_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "next_position": {
+          "const": 1
+        }
+      },
+      "required": [
+        "completed_local_fruits",
+        "descent",
+        "next_position"
+      ],
+      "additionalProperties": false
+    },
+    "contemporaries": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "cohort_status": {
+      "enum": [
+        "LACUNA",
+        "OBSERVED"
+      ]
+    },
+    "preventivo": {
+      "type": "object",
+      "properties": {
+        "single_omissions_recovered": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "rechecked": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "tested_ids_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "healthy_unchanged": {
+          "const": true
+        },
+        "ambiguous_held": {
+          "const": 3
+        },
+        "mutant_policy_rejected": {
+          "const": true
+        },
+        "raw_repair": {
+          "const": false
+        }
+      },
+      "required": [
+        "single_omissions_recovered",
+        "rechecked",
+        "tested_ids_sha256",
+        "healthy_unchanged",
+        "ambiguous_held",
+        "mutant_policy_rejected",
+        "raw_repair"
+      ],
+      "additionalProperties": false
+    },
+    "generativo": {
+      "type": "object",
+      "properties": {
+        "schema": {
+          "type": "string",
+          "minLength": 1
+        },
+        "facts_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "scope": {
+          "const": "DERIVED_DIGEST_INDEX_ONLY"
+        },
+        "max_omissions": {
+          "const": 1
+        },
+        "principles": {
+          "const": [
+            "P2.2",
+            "P2.3"
+          ]
+        },
+        "laws": {
+          "const": [
+            "L2.1",
+            "L2.2"
+          ]
+        },
+        "rules": {
+          "const": [
+            "R2.1",
+            "R2.3"
+          ]
+        }
+      },
+      "required": [
+        "schema",
+        "facts_sha256",
+        "scope",
+        "max_omissions",
+        "principles",
+        "laws",
+        "rules"
+      ],
+      "additionalProperties": false
+    },
+    "scope": {
+      "const": "LOCAL_INDEX_ONLY"
+    },
+    "training_authorized": {
+      "const": false
+    },
+    "canonical_promotion": {
+      "const": false
+    },
+    "native_inheritance": {
+      "const": false
+    },
+    "matriz_3x1": {
+      "type": "object",
+      "properties": {
+        "matriz_1": {
+          "type": "object",
+          "properties": {
+            "B-em-B": {
+              "type": "object",
+              "properties": {
+                "foundation": {
+                  "const": "F1.E"
+                },
+                "observation": {
+                  "$ref": "#/$defs/hash"
+                },
+                "source_step": {
+                  "const": 1
+                },
+                "phase": {
+                  "const": "abertura_BS"
+                }
+              },
+              "required": [
+                "foundation",
+                "observation",
+                "source_step",
+                "phase"
+              ],
+              "additionalProperties": false
+            },
+            "V-em-B": {
+              "type": "object",
+              "properties": {
+                "foundation": {
+                  "const": "F1.E"
+                },
+                "observation": {
+                  "$ref": "#/$defs/hash"
+                },
+                "source_step": {
+                  "const": 2
+                },
+                "phase": {
+                  "const": "abertura_BS"
+                }
+              },
+              "required": [
+                "foundation",
+                "observation",
+                "source_step",
+                "phase"
+              ],
+              "additionalProperties": false
+            },
+            "S-em-B": {
+              "type": "object",
+              "properties": {
+                "foundation": {
+                  "const": "F1.E"
+                },
+                "observation": {
+                  "$ref": "#/$defs/hash"
+                },
+                "source_step": {
+                  "const": 3
+                },
+                "phase": {
+                  "const": "abertura_BS"
+                }
+              },
+              "required": [
+                "foundation",
+                "observation",
+                "source_step",
+                "phase"
+              ],
+              "additionalProperties": false
+            },
+            "Sr-em-Sr": {
+              "type": "object",
+              "properties": {
+                "foundation": {
+                  "const": "F1.M"
+                },
+                "observation": {
+                  "$ref": "#/$defs/hash"
+                },
+                "source_step": {
+                  "const": 1
+                },
+                "phase": {
+                  "const": "abertura_BS"
+                }
+              },
+              "required": [
+                "foundation",
+                "observation",
+                "source_step",
+                "phase"
+              ],
+              "additionalProperties": false
+            },
+            "L-em-Sr": {
+              "type": "object",
+              "properties": {
+                "foundation": {
+                  "const": "F1.M"
+                },
+                "observation": {
+                  "$ref": "#/$defs/hash"
+                },
+                "source_step": {
+                  "const": 2
+                },
+                "phase": {
+                  "const": "abertura_BS"
+                }
+              },
+              "required": [
+                "foundation",
+                "observation",
+                "source_step",
+                "phase"
+              ],
+              "additionalProperties": false
+            },
+            "Sk-em-Sr": {
+              "type": "object",
+              "properties": {
+                "foundation": {
+                  "const": "F1.M"
+                },
+                "observation": {
+                  "$ref": "#/$defs/hash"
+                },
+                "source_step": {
+                  "const": 3
+                },
+                "phase": {
+                  "const": "abertura_BS"
+                }
+              },
+              "required": [
+                "foundation",
+                "observation",
+                "source_step",
+                "phase"
+              ],
+              "additionalProperties": false
+            },
+            "B-em-V": {
+              "type": "object",
+              "properties": {
+                "foundation": {
+                  "const": "F2.E"
+                },
+                "observation": {
+                  "$ref": "#/$defs/hash"
+                },
+                "source_step": {
+                  "const": 1
+                },
+                "phase": {
+                  "const": "sustentacao_VL"
+                }
+              },
+              "required": [
+                "foundation",
+                "observation",
+                "source_step",
+                "phase"
+              ],
+              "additionalProperties": false
+            },
+            "V-em-V": {
+              "type": "object",
+              "properties": {
+                "foundation": {
+                  "const": "F2.E"
+                },
+                "observation": {
+                  "$ref": "#/$defs/hash"
+                },
+                "source_step": {
+                  "const": 2
+                },
+                "phase": {
+                  "const": "sustentacao_VL"
+                }
+              },
+              "required": [
+                "foundation",
+                "observation",
+                "source_step",
+                "phase"
+              ],
+              "additionalProperties": false
+            },
+            "S-em-V": {
+              "type": "object",
+              "properties": {
+                "foundation": {
+                  "const": "F2.E"
+                },
+                "observation": {
+                  "$ref": "#/$defs/hash"
+                },
+                "source_step": {
+                  "const": 3
+                },
+                "phase": {
+                  "const": "sustentacao_VL"
+                }
+              },
+              "required": [
+                "foundation",
+                "observation",
+                "source_step",
+                "phase"
+              ],
+              "additionalProperties": false
+            },
+            "Sr-em-L": {
+              "type": "object",
+              "properties": {
+                "foundation": {
+                  "const": "F2.M"
+                },
+                "observation": {
+                  "$ref": "#/$defs/hash"
+                },
+                "source_step": {
+                  "const": 1
+                },
+                "phase": {
+                  "const": "sustentacao_VL"
+                }
+              },
+              "required": [
+                "foundation",
+                "observation",
+                "source_step",
+                "phase"
+              ],
+              "additionalProperties": false
+            },
+            "L-em-L": {
+              "type": "object",
+              "properties": {
+                "foundation": {
+                  "const": "F2.M"
+                },
+                "observation": {
+                  "$ref": "#/$defs/hash"
+                },
+                "source_step": {
+                  "const": 2
+                },
+                "phase": {
+                  "const": "sustentacao_VL"
+                }
+              },
+              "required": [
+                "foundation",
+                "observation",
+                "source_step",
+                "phase"
+              ],
+              "additionalProperties": false
+            },
+            "Sk-em-L": {
+              "type": "object",
+              "properties": {
+                "foundation": {
+                  "const": "F2.M"
+                },
+                "observation": {
+                  "$ref": "#/$defs/hash"
+                },
+                "source_step": {
+                  "const": 3
+                },
+                "phase": {
+                  "const": "sustentacao_VL"
+                }
+              },
+              "required": [
+                "foundation",
+                "observation",
+                "source_step",
+                "phase"
+              ],
+              "additionalProperties": false
+            },
+            "B-em-S": {
+              "type": "object",
+              "properties": {
+                "foundation": {
+                  "const": "F3.E"
+                },
+                "observation": {
+                  "$ref": "#/$defs/hash"
+                },
+                "source_step": {
+                  "const": 1
+                },
+                "phase": {
+                  "const": "transmutacao_SS"
+                }
+              },
+              "required": [
+                "foundation",
+                "observation",
+                "source_step",
+                "phase"
+              ],
+              "additionalProperties": false
+            },
+            "V-em-S": {
+              "type": "object",
+              "properties": {
+                "foundation": {
+                  "const": "F3.E"
+                },
+                "observation": {
+                  "$ref": "#/$defs/hash"
+                },
+                "source_step": {
+                  "const": 2
+                },
+                "phase": {
+                  "const": "transmutacao_SS"
+                }
+              },
+              "required": [
+                "foundation",
+                "observation",
+                "source_step",
+                "phase"
+              ],
+              "additionalProperties": false
+            },
+            "S-em-S": {
+              "type": "object",
+              "properties": {
+                "foundation": {
+                  "const": "F3.E"
+                },
+                "observation": {
+                  "$ref": "#/$defs/hash"
+                },
+                "source_step": {
+                  "const": 3
+                },
+                "phase": {
+                  "const": "transmutacao_SS"
+                }
+              },
+              "required": [
+                "foundation",
+                "observation",
+                "source_step",
+                "phase"
+              ],
+              "additionalProperties": false
+            },
+            "Sr-em-Sk": {
+              "type": "object",
+              "properties": {
+                "foundation": {
+                  "const": "F3.M"
+                },
+                "observation": {
+                  "$ref": "#/$defs/hash"
+                },
+                "source_step": {
+                  "const": 1
+                },
+                "phase": {
+                  "const": "transmutacao_SS"
+                }
+              },
+              "required": [
+                "foundation",
+                "observation",
+                "source_step",
+                "phase"
+              ],
+              "additionalProperties": false
+            },
+            "L-em-Sk": {
+              "type": "object",
+              "properties": {
+                "foundation": {
+                  "const": "F3.M"
+                },
+                "observation": {
+                  "$ref": "#/$defs/hash"
+                },
+                "source_step": {
+                  "const": 2
+                },
+                "phase": {
+                  "const": "transmutacao_SS"
+                }
+              },
+              "required": [
+                "foundation",
+                "observation",
+                "source_step",
+                "phase"
+              ],
+              "additionalProperties": false
+            },
+            "Sk-em-Sk": {
+              "type": "object",
+              "properties": {
+                "foundation": {
+                  "const": "F3.M"
+                },
+                "observation": {
+                  "$ref": "#/$defs/hash"
+                },
+                "source_step": {
+                  "const": 3
+                },
+                "phase": {
+                  "const": "transmutacao_SS"
+                }
+              },
+              "required": [
+                "foundation",
+                "observation",
+                "source_step",
+                "phase"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "B-em-B",
+            "V-em-B",
+            "S-em-B",
+            "Sr-em-Sr",
+            "L-em-Sr",
+            "Sk-em-Sr",
+            "B-em-V",
+            "V-em-V",
+            "S-em-V",
+            "Sr-em-L",
+            "L-em-L",
+            "Sk-em-L",
+            "B-em-S",
+            "V-em-S",
+            "S-em-S",
+            "Sr-em-Sk",
+            "L-em-Sk",
+            "Sk-em-Sk"
+          ],
+          "additionalProperties": false
+        },
+        "matriz_2": {
+          "type": "object",
+          "properties": {
+            "B/Sr@B/Sr": {
+              "$ref": "#/$defs/hash"
+            },
+            "B/Sr@V/L": {
+              "$ref": "#/$defs/hash"
+            },
+            "B/Sr@S/Sk": {
+              "$ref": "#/$defs/hash"
+            },
+            "V/L@B/Sr": {
+              "$ref": "#/$defs/hash"
+            },
+            "V/L@V/L": {
+              "$ref": "#/$defs/hash"
+            },
+            "V/L@S/Sk": {
+              "$ref": "#/$defs/hash"
+            },
+            "S/Sk@B/Sr": {
+              "$ref": "#/$defs/hash"
+            },
+            "S/Sk@V/L": {
+              "$ref": "#/$defs/hash"
+            },
+            "S/Sk@S/Sk": {
+              "$ref": "#/$defs/hash"
+            }
+          },
+          "required": [
+            "B/Sr@B/Sr",
+            "B/Sr@V/L",
+            "B/Sr@S/Sk",
+            "V/L@B/Sr",
+            "V/L@V/L",
+            "V/L@S/Sk",
+            "S/Sk@B/Sr",
+            "S/Sk@V/L",
+            "S/Sk@S/Sk"
+          ],
+          "additionalProperties": false
+        },
+        "matriz_3": {
+          "type": "object",
+          "properties": {
+            "axes": {
+              "const": [
+                [
+                  "B",
+                  "V",
+                  "S"
+                ],
+                [
+                  "Sr",
+                  "L",
+                  "Sk"
+                ]
+              ]
+            },
+            "order": {
+              "const": [
+                "B/Sr",
+                "V/L",
+                "S/Sk"
+              ]
+            },
+            "coverage": {
+              "const": {
+                "scope": "LOCAL_INDEX_ONLY",
+                "internal": [
+                  18,
+                  18
+                ],
+                "transitions": [
+                  9,
+                  9
+                ],
+                "gamma": [
+                  18,
+                  18
+                ],
+                "cost": [
+                  27,
+                  21,
+                  15,
+                  9,
+                  6,
+                  3,
+                  0
+                ],
+                "missing": [],
+                "blocked": [],
+                "resume_at": null,
+                "state": "CONVERGED_LOCAL"
+              }
+            },
+            "seal": {
+              "$ref": "#/$defs/hash"
+            },
+            "technical_pair": {
+              "const": [
+                "CCRO-27-POSITION-UNIFIED-001",
+                "PRAKRITI_MANIFESTATION"
+              ]
+            },
+            "field": {
+              "const": "3(6) x 1(2)"
+            },
+            "native_execution": {
+              "const": false
+            },
+            "physical_analogy_only": {
+              "const": true
+            }
+          },
+          "required": [
+            "axes",
+            "order",
+            "coverage",
+            "seal",
+            "technical_pair",
+            "field",
+            "native_execution",
+            "physical_analogy_only"
+          ],
+          "additionalProperties": false
+        },
+        "registro_sandhi": {
+          "type": "object",
+          "properties": {
+            "1_dual_par": {
+              "const": [
+                "CCRO-27-POSITION-UNIFIED-001",
+                "PRAKRITI_MANIFESTATION"
+              ]
+            },
+            "2_estagio_predominante": {
+              "const": "B/Sr"
+            },
+            "3_fruto_dual": {
+              "type": "object",
+              "properties": {
+                "preventivo": {
+                  "$ref": "#/$defs/hash"
+                },
+                "generativo": {
+                  "$ref": "#/$defs/hash"
+                }
+              },
+              "required": [
+                "preventivo",
+                "generativo"
+              ],
+              "additionalProperties": false
+            },
+            "4_relacao_parceiro": {
+              "type": "object",
+              "properties": {
+                "request": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "return": {
+                  "$ref": "#/$defs/hash"
+                }
+              },
+              "required": [
+                "request",
+                "return"
+              ],
+              "additionalProperties": false
+            },
+            "5_infinito_finito": {
+              "type": "object",
+              "properties": {
+                "cycle": {
+                  "$ref": "#/$defs/hash"
+                },
+                "max_rounds": {
+                  "const": 28
+                }
+              },
+              "required": [
+                "cycle",
+                "max_rounds"
+              ],
+              "additionalProperties": false
+            },
+            "6_profundidade_relacao_gamma": {
+              "const": [
+                18,
+                18
+              ]
+            },
+            "7_relacao_triuna_interna": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/hash"
+              },
+              "minItems": 3,
+              "maxItems": 3,
+              "uniqueItems": true
+            },
+            "8_promocao_fundamento_L1": {
+              "type": "string",
+              "pattern": "^L1:[a-f0-9]{64}$"
+            },
+            "9_escada_jaco_360": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/hash"
+              },
+              "minItems": 3,
+              "maxItems": 3,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "1_dual_par",
+            "2_estagio_predominante",
+            "3_fruto_dual",
+            "4_relacao_parceiro",
+            "5_infinito_finito",
+            "6_profundidade_relacao_gamma",
+            "7_relacao_triuna_interna",
+            "8_promocao_fundamento_L1",
+            "9_escada_jaco_360"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "matriz_1",
+        "matriz_2",
+        "matriz_3",
+        "registro_sandhi"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema",
+    "hash_factual",
+    "observer",
+    "dual_par",
+    "review_id",
+    "cycle",
+    "source_rule_receipt",
+    "profundidade_relacao",
+    "relacao_triuna",
+    "promovido_a_fundamento",
+    "degrau_jaco_e_retorno",
+    "contemporaries",
+    "cohort_status",
+    "preventivo",
+    "generativo",
+    "scope",
+    "training_authorized",
+    "canonical_promotion",
+    "native_inheritance",
+    "matriz_3x1"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  }
+}

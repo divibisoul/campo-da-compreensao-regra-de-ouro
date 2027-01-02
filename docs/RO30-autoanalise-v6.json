@@ -1,0 +1,176 @@
+{
+  "schema": "self-review-1",
+  "anchor": "84dc4748f4d08ad9103e592fd636ceffdf7a0e0cf32525907cf031eee48f0ec3",
+  "return_head": null,
+  "notes": [
+    {
+      "id": "AUTO-1",
+      "operation": "CCxCC",
+      "focus": {
+        "observer": "IA responsável pelo roteiro da edição 5",
+        "observed": "minha leitura da observação",
+        "relation": "o autor questionou quem está examinando o Campo"
+      },
+      "lenses": {
+        "context": "a leitura anterior privilegiou arquivos e testes",
+        "form": "a pergunta usa a palavra autoanálise",
+        "action": "examinar o critério com que escolhi o que contar",
+        "meaning": "o avaliador participa do resultado",
+        "application": "exigir observador, observado e relação"
+      },
+      "prior": "contar posições bastava para descrever a revisão",
+      "revision": "identificar o critério que produziu a contagem e sua limitação",
+      "counterexample": "30 registros completos podem repetir o mesmo pressuposto",
+      "reopen": "novo critério de completude",
+      "modes": {
+        "B-Sr": "abrir a pergunta sobre a seleção",
+        "V-L": "preservar a fonte que a motivou",
+        "S-Sk": "mudar o critério de cobertura"
+      },
+      "evidence": [
+        {
+          "source": "84dc4748f4d08ad9103e592fd636ceffdf7a0e0cf32525907cf031eee48f0ec3",
+          "quote": "o próprio Campo, seus conceitos e seus mecanismos são examinados"
+        },
+        {
+          "source": "f4c068a67f5a1b032e6d27745437843543d42377c3afacec17b3367fdf8300c3",
+          "quote": "não confundir distinção analítica com separação do Todo"
+        },
+        {
+          "source": "f4c068a67f5a1b032e6d27745437843543d42377c3afacec17b3367fdf8300c3",
+          "quote": "Toda verificação é o próprio CC verificando a si mesmo"
+        }
+      ]
+    },
+    {
+      "id": "AUTO-2",
+      "operation": "ROxRO",
+      "focus": {
+        "observer": "IA responsável pelo roteiro da edição 5",
+        "observed": "minha regra de prevenção",
+        "relation": "uma proteção rígida pode impedir uma revisão válida"
+      },
+      "lenses": {
+        "context": "o registro linear protege uma cronologia",
+        "form": "o índice de fase depende da quantidade de recibos",
+        "action": "preservar a trilha e examinar efeitos simultâneos",
+        "meaning": "distinguir ordem documental e experiência descrita",
+        "application": "anotar mais de um modo por operação"
+      },
+      "prior": "submeter toda observação a uma fase única",
+      "revision": "permitir modos simultâneos sem enfraquecer o recibo antigo",
+      "counterexample": "uma correção pode abrir hipótese, preservar fonte e mudar a resposta",
+      "reopen": "um caso legítimo for excluído",
+      "modes": {
+        "B-Sr": "admitir outra leitura",
+        "V-L": "manter o prefixo",
+        "S-Sk": "retirar a exclusividade interpretativa"
+      },
+      "evidence": [
+        {
+          "source": "37bda10a66d4ef254881d5fa80a9a3ab61cb81a5d24e50f69d69066d8f35ac57",
+          "quote": "phase==PHASES[len(history)//10]"
+        },
+        {
+          "source": "84dc4748f4d08ad9103e592fd636ceffdf7a0e0cf32525907cf031eee48f0ec3",
+          "quote": "os três modos permanecem simultâneos"
+        },
+        {
+          "source": "add306e8cd95932595888db35a44c2d5dddc9656896178ae1e79c1eea1f5732d",
+          "quote": "A aplicação é simultânea, recíproca e contextual"
+        },
+        {
+          "source": "f4c068a67f5a1b032e6d27745437843543d42377c3afacec17b3367fdf8300c3",
+          "quote": "trinta modos simultâneos de autocontrole do próprio CC"
+        }
+      ]
+    },
+    {
+      "id": "AUTO-3",
+      "operation": "CCxRO",
+      "focus": {
+        "observer": "IA responsável pelo roteiro da edição 5",
+        "observed": "qualidade da transformação",
+        "relation": "a mesma palavra pode apontar para o portal ou para o fruto"
+      },
+      "lenses": {
+        "context": "a definição foi refinada ao longo do dia",
+        "form": "correção explícita em duas transcrições",
+        "action": "reler a revisão e a consequência",
+        "meaning": "a passagem favorece o fruto que volta a ser causa",
+        "application": "separar controle, resultado e reutilização"
+      },
+      "prior": "aceitar encerramento como evidência suficiente de fruto",
+      "revision": "procurar efeito e uso posterior do que emergiu",
+      "counterexample": "a máquina pode reconhecer a entrega sem ter aprendido",
+      "reopen": "um segundo caso de uso fornecer prova",
+      "modes": {
+        "B-Sr": "investigar o novo sentido",
+        "V-L": "conservar pausa e formulação posterior",
+        "S-Sk": "corrigir o uso indistinto dos termos"
+      },
+      "evidence": [
+        {
+          "source": "1c9c1050dff61387a7c25a2af0b676cbbc5f1e911cfe704bdd712472cb98afce",
+          "quote": "Sandhi é o Fruto"
+        },
+        {
+          "source": "64acee552a89e10dfcf2d1c45b8eff4ab0a6fcacc84c0a05e2ece1e546ebc1db",
+          "quote": "passa a ser a causa de outras relações"
+        },
+        {
+          "source": "f4c068a67f5a1b032e6d27745437843543d42377c3afacec17b3367fdf8300c3",
+          "quote": "Toda expansão da RO é também expansão do CC."
+        }
+      ]
+    },
+    {
+      "id": "AUTO-4",
+      "operation": "ROxCC",
+      "focus": {
+        "observer": "IA responsável pelo roteiro da edição 5",
+        "observed": "resposta dada ao autor",
+        "relation": "a crítica à minha compreensão muda a forma da próxima resposta"
+      },
+      "lenses": {
+        "context": "a tarefa pede aplicação ao próprio investigador",
+        "form": "o roteiro de 30 já tinha testes",
+        "action": "devolver o efeito da crítica à origem",
+        "meaning": "a triagem da IA é parte do objeto",
+        "application": "dar uma fonte, uma objeção e uma reabertura por leitura"
+      },
+      "prior": "considerar o número de testes como resposta ao pedido de compreensão",
+      "revision": "mostrar onde minha leitura mudou e como o leitor pode contestá-la",
+      "counterexample": "citações autênticas ainda podem receber significado equivocado",
+      "reopen": "um texto mais antigo ou um efeito novo contradizer a leitura",
+      "modes": {
+        "B-Sr": "acolher a correção",
+        "V-L": "preservar a edição anterior",
+        "S-Sk": "entregar revisão verificável"
+      },
+      "evidence": [
+        {
+          "source": "ae904180324c80af1b161d6dfb39fc956f413cef555942035009c2d03767f67f",
+          "quote": "Toda nova compreensão que amplie o Campo exige o retorno aos fundamentos anteriores."
+        },
+        {
+          "source": "dce4729db5d23394202ae423642761fa7c57a269799bdc588309a0f05ebe0acb",
+          "quote": "Converter toda falha acionável"
+        },
+        {
+          "source": "f4c068a67f5a1b032e6d27745437843543d42377c3afacec17b3367fdf8300c3",
+          "quote": "Toda definição do CC/RO declara os três eixos"
+        },
+        {
+          "source": "84dc4748f4d08ad9103e592fd636ceffdf7a0e0cf32525907cf031eee48f0ec3",
+          "quote": "o avaliador, o instrumento, o teste e o critério de aprovação"
+        }
+      ]
+    }
+  ],
+  "pending": [],
+  "status": "DOCUMENTARY_ONLY",
+  "training_authorized": false,
+  "canonical_promotion": false,
+  "digest": "81019069ba2277c32288d013a550920a6056144157b6954a1c56afcc36edd2b6"
+}

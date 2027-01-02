@@ -280,3 +280,105 @@ class DirectionTests(unittest.TestCase):
         self.assertIsNone(classify(gamma=self.g,**self.kw)["fruto"])
         with self.assertRaises(ValueError):
             classify(gamma=self.g,**dict(self.kw,original=b"edited"))
+
+
+class ReturnTests(unittest.TestCase):
+    def setUp(self):
+        case = DirectionTests()
+        case.setUp()
+        self.data = dict(**case.kw,gamma=case.g,capabilities={"pessoa":[],"madeira":["madeira"]},
+                         receipts=[],sources={})
+
+    def add(self,phase,direction):
+        from hashlib import sha256
+        from ccro_cycle.review_return import DIMENSIONS
+        from ccro_cycle.directional_v4 import revisit
+        head = revisit(**self.data)["return"]["head"]
+        effects = {}
+        n = len(self.data["receipts"])
+        for owner in self.data["capabilities"]:
+            state = {d:owner for d in DIMENSIONS}
+            effect = dict(before=dict(state,function=str(n)),
+                          after=dict(state,function=str(n+1)))
+            binding = dict(prior=head,phase=phase,direction=direction,owner=owner,**effect)
+            raw = json.dumps(binding,ensure_ascii=False,sort_keys=True,separators=(",",":")).encode()
+            ref = sha256(raw).hexdigest()
+            self.data["sources"][ref] = raw
+            effects[owner] = dict(**effect,source=ref)
+        self.data["receipts"].append(dict(prior=head,phase=phase,direction=direction,effects=effects))
+
+    def test_ordered_returns(self):
+        from ccro_cycle.review_return import PHASES,DIRECTIONS
+        from ccro_cycle.directional_v4 import revisit
+        for p in PHASES:
+            for d in DIRECTIONS:
+                self.add(p,d)
+        r = revisit(**self.data)["return"]
+        self.assertEqual(r["pending"],[])
+        self.assertFalse(r["canonical_promotion"])
+        self.assertEqual(r["learning_status"],"BLOCKED")
+        self.assertEqual(len({x["head"] for x in r["history"]}),30)
+        self.assertFalse(r["history"][0]["preserved"]["pessoa"]["function"])
+        self.data["receipts"].append({})
+        with self.assertRaisesRegex(ValueError,"RETURN_BUDGET"):
+            revisit(**self.data)
+
+    def test_partial_and_conflict(self):
+        import sqlite3
+        from ccro_cycle.directional_v4 import revisit
+        db = sqlite3.connect(":memory:")
+        self.add("B-Sr","subida")
+        root = self.data["receipts"][0]["prior"]
+        first = revisit(db=db,expected=root,**self.data)["return"]
+        self.assertEqual(len(first["pending"]),29)
+        self.add("B-Sr","descida")
+        with self.assertRaisesRegex(ValueError,"RETURN_CONFLICT"):
+            revisit(db=db,expected=root,**self.data)
+        revisit(db=db,expected=first["head"],**self.data)
+        self.data["receipts"][1]["effects"]["madeira"]["before"]["function"]="new"
+        with self.assertRaisesRegex(ValueError,"RETURN_CONTINUITY"):
+            revisit(**self.data)
+        self.assertEqual(db.execute("select count(*) from ro30_returns_v1").fetchone()[0],2)
+        db.close()
+
+    def test_bad_receipts(self):
+        from ccro_cycle.directional_v4 import revisit
+        self.add("B-Sr","subida")
+        self.add("B-Sr","subida")
+        with self.assertRaisesRegex(ValueError,"RETURN_ORDER"):
+            revisit(**self.data)
+        self.data["receipts"].pop()
+        e = self.data["receipts"][0]["effects"]
+        e["madeira"]["source"]=e["pessoa"]["source"]
+        with self.assertRaisesRegex(ValueError,"RETURN_SOURCE"):
+            revisit(**self.data)
+        del e["madeira"]
+        with self.assertRaisesRegex(ValueError,"RETURN_POLES"):
+            revisit(**self.data)
+
+    def test_context_and_windows(self):
+        from ccro_cycle.review_return import windows
+        from ccro_cycle.directional_v4 import revisit
+        for x,a,b in ((.55,True,False),(.84,False,True),(.6,True,False),(.8,False,True)):
+            self.assertEqual((windows(x)["by_coupling"],windows(x)["by_ratio"]),(a,b))
+        self.data["capabilities"]={"pessoa":["madeira"],"madeira":[]}
+        self.assertIn("MATERIAL_OWNER_UNSUPPORTED",revisit(**self.data)["return"]["reasons"])
+        self.data["gamma"]["direction"]=[0,0,1,0,0]
+        self.assertIn("REQUIRES_LIVING_CONTEXT",revisit(**self.data)["return"]["reasons"])
+
+    def test_owner_binding_and_replay(self):
+        import sqlite3
+        from ccro_cycle.directional_v4 import revisit
+        self.add("B-Sr","descida")
+        e = self.data["receipts"][0]
+        db = sqlite3.connect(":memory:")
+        head = revisit(**self.data,db=db,expected=e["prior"])["return"]["head"]
+        db.execute("UPDATE ro30_returns_v1 SET body='alterado'")
+        db.commit()
+        with self.assertRaisesRegex(ValueError,"RETURN_REWRITE"):
+            revisit(**self.data,db=db,expected=head)
+        db.close()
+        a,b = e["effects"].values()
+        a["source"],b["source"]=b["source"],a["source"]
+        with self.assertRaisesRegex(ValueError,"RETURN_BINDING"):
+            revisit(**self.data)

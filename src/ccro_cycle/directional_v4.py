@@ -43,3 +43,15 @@ def classify(*, gamma, profiles, **inputs):
                   observed=None, meets_minimum=magnitude >= inputs["minimum"],
                   review=review, canonical_promotion=False, transfer_authorized=False)
     return {**record, "digest":_digest(record)}
+
+
+def revisit(*, capabilities, receipts, sources, db=None, expected=None, **inputs):
+    """Rebuild the forecast from original inputs, then verify the bilateral return."""
+    from .review_return import checkpoint, review
+    forecast = classify(**inputs)
+    args = dict(forecast=forecast, capabilities=capabilities, receipts=receipts, sources=sources)
+    if db is None:
+        result = review(**args)
+    else:
+        result = checkpoint(db, expected=expected, **args)
+    return {"forecast":forecast, "return":result}

@@ -45,13 +45,22 @@ def classify(*, gamma, profiles, **inputs):
     return {**record, "digest":_digest(record)}
 
 
-def revisit(*, capabilities, receipts, sources, db=None, expected=None, **inputs):
+def revisit(*, capabilities, receipts, sources, db=None, expected=None, reflection=None, **inputs):
     """Rebuild the forecast from original inputs, then verify the bilateral return."""
     from .review_return import checkpoint, review
     forecast = classify(**inputs)
     args = dict(forecast=forecast, capabilities=capabilities, receipts=receipts, sources=sources)
+    extra = {}
+    if reflection is not None:
+        from .review_return import self_review
+        _require(type(reflection) is dict and set(reflection)=={"notes","documents"},
+                 "SELF_REQUEST")
+        # Check before any write. Optional commentary has no transaction authority.
+        preview = review(**args)
+        extra["self_review"] = self_review(**reflection,anchor=inputs["anchor"],
+                                          return_head=preview["head"])
     if db is None:
-        result = review(**args)
+        result = preview if reflection is not None else review(**args)
     else:
         result = checkpoint(db, expected=expected, **args)
-    return {"forecast":forecast, "return":result}
+    return {"forecast":forecast, "return":result, **extra}

@@ -382,3 +382,60 @@ class ReturnTests(unittest.TestCase):
         a["source"],b["source"]=b["source"],a["source"]
         with self.assertRaisesRegex(ValueError,"RETURN_BINDING"):
             revisit(**self.data)
+
+
+class SelfReviewTests(unittest.TestCase):
+    def setUp(self):
+        from ccro_cycle.review_return import FOCI, LENSES, PHASES
+        case = ReturnTests()
+        case.setUp()
+        self.data = case.data
+        self.ref = dict(source=self.data["anchor"],quote="sample origin")
+        self.note = dict(id="r1",operation="ROxCC",focus={k:k for k in FOCI},
+                         lenses={k:k for k in LENSES},modes={k:k for k in PHASES},
+                         prior="sequential",revision="also simultaneous",
+                         counterexample="a schedule is not an observed process",
+                         reopen="new text",evidence=[self.ref])
+        self.packet = dict(notes=[self.note],documents={self.ref["source"]:self.data["original"]})
+
+    def test_simultaneity_does_not_consume_old_slots(self):
+        from ccro_cycle.directional_v4 import revisit
+        old = revisit(**self.data)
+        fresh = revisit(**self.data,reflection=self.packet)
+        overlay = fresh.pop("self_review")
+        self.assertEqual(old,fresh)
+        self.assertEqual(len(overlay["pending"]),9)
+        self.assertEqual(len(old["return"]["pending"]),30)
+        self.assertEqual(overlay["return_head"],old["return"]["head"])
+        self.note["modes"].clear()
+        self.assertEqual(len(overlay["notes"][0]["modes"]),3)
+
+    def test_refuse_relabelling_or_missing_observer(self):
+        from ccro_cycle.directional_v4 import revisit
+        self.packet["notes"].append(dict(self.note,id="r2",operation="CCxCC"))
+        with self.assertRaisesRegex(ValueError,"SELF_RELABEL"):
+            revisit(**self.data,reflection=self.packet)
+        del self.note["focus"]["observer"]
+        with self.assertRaisesRegex(ValueError,"SELF_SCOPE"):
+            revisit(**self.data,reflection=self.packet)
+
+    def test_no_commit_for_unlocated_quote(self):
+        import sqlite3
+        from ccro_cycle.directional_v4 import revisit
+        db=sqlite3.connect(":memory:")
+        self.ref["quote"]="never present"
+        with self.assertRaisesRegex(ValueError,"SELF_SOURCE"):
+            revisit(**self.data,reflection=self.packet,db=db)
+        self.assertEqual(db.execute("SELECT count(*) FROM sqlite_master").fetchone()[0],0)
+        db.close()
+
+    def test_no_automatic_authority(self):
+        from ccro_cycle.review_return import self_review,OPERATIONS
+        self.packet["notes"]=[dict(self.note,id=op,operation=op,revision="reading "+op)
+                              for op in OPERATIONS]
+        result=self_review(**self.packet,anchor=self.data["anchor"])
+        self.assertEqual(result["pending"],[])
+        self.assertFalse(result["canonical_promotion"] or result["training_authorized"])
+        self.packet["documents"][self.data["anchor"]]=b"other"
+        with self.assertRaisesRegex(ValueError,"SELF_ANCHOR"):
+            self_review(**self.packet,anchor=self.data["anchor"])

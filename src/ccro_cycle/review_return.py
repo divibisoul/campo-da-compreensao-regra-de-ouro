@@ -118,3 +118,57 @@ def checkpoint(db, *, forecast, capabilities, receipts, sources, expected):
         db.rollback()
         raise
     return result
+
+
+OPERATIONS = ("CCxCC", "ROxRO", "CCxRO", "ROxCC")
+LENSES = ("context", "form", "action", "meaning", "application")
+FOCI = ("observer", "observed", "relation")
+
+
+def self_review(notes, *, documents, anchor, return_head=None):
+    """Review the instrument as well as the object, independent of the 30-slot route.
+
+    References locate exact passages. Neither a textual match nor full coverage
+    proves the interpretation, the attributed effect or the author's identity.
+    """
+    from copy import deepcopy
+    _require(type(notes) is list and type(documents) is dict and _text(anchor)
+             and (return_head is None or _text(return_head)), "SELF_INPUT")
+    _require(anchor in documents and type(documents[anchor]) is bytes
+             and documents[anchor].strip() and sha256(documents[anchor]).hexdigest()==anchor,
+             "SELF_ANCHOR")
+    seen, rows, claims = set(), [], set()
+    for note in notes:
+        _require(type(note) is dict and set(note)=={
+            "id","operation","focus","lenses","modes","prior","revision","counterexample",
+            "reopen","evidence"
+        } and _text(note["id"]) and note["id"] not in seen and
+            note["operation"] in OPERATIONS, "SELF_NOTE")
+        seen.add(note["id"])
+        for name, keys in (("focus",FOCI),("lenses",LENSES)):
+            group = note[name]
+            _require(type(group) is dict and set(group)==set(keys)
+                     and all(map(_text,group.values())), "SELF_SCOPE")
+        modes = note["modes"]
+        _require(type(modes) is dict and modes and set(modes)<=set(PHASES)
+                 and all(map(_text,modes.values())), "SELF_MODES")
+        _require(all(_text(note[k]) for k in ("prior","revision","counterexample","reopen")),
+                 "SELF_REASON")
+        refs = note["evidence"]
+        _require(type(refs) is list and refs, "SELF_EVIDENCE")
+        for ref in refs:
+            _require(type(ref) is dict and set(ref)=={"source","quote"}
+                     and _text(ref["source"]) and _text(ref["quote"]), "SELF_REF")
+            raw = documents.get(ref["source"])
+            _require(type(raw) is bytes and sha256(raw).hexdigest()==ref["source"]
+                     and ref["quote"].encode("utf8") in raw, "SELF_SOURCE")
+        signature = _digest({k:v for k,v in note.items() if k not in ("id","operation")})
+        _require(signature not in claims, "SELF_RELABEL")
+        claims.add(signature)
+        rows.append(deepcopy(note))
+    pending = [[op,m] for op in OPERATIONS for m in PHASES
+               if not any(r["operation"]==op and m in r["modes"] for r in rows)]
+    body = dict(schema="self-review-1", anchor=anchor, return_head=return_head,
+                notes=rows, pending=pending, status="DOCUMENTARY_ONLY",
+                training_authorized=False, canonical_promotion=False)
+    return {**body,"digest":_digest(body)}

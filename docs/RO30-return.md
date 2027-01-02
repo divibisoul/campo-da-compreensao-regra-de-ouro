@@ -58,3 +58,11 @@ As linhas abaixo preservam as formulações dos pareceres como hipóteses de tra
 - SOUL-Campo-e-Regra-v4.html  2f57641a7b11c7cd2fdb82b9c93f5b75191f61f706177d01314527040e0f070d
 
 - SOUL-Campo-e-Regra-v4.pdf  6c0e90837e9eecb5fdc10985e2425fad89d0a76d55fe2a572b1633fc8962c226
+
+## Revisão do observador • 2 de janeiro de 2027
+
+A seção 7.5 de CCRO-AUTOAPLICACAO-HABILIDADES-DIVINAS-CENTRO-CICLOS-2026-12-26 admite os três modos simultâneos. A seção 9.1 pede alvo, entrada, saída e evidência próprios para quatro operações. A limitação que encontramos foi tratar o roteiro local de 30 posições como se descrevesse todo o movimento. As fases predominantes do roteiro ficam preservadas. Cada observação agora pode registrar abertura, sustentação e transformação simultâneas.
+
+Use review_return.self_review(notes, documents=..., anchor=...) para análise documental ou passe reflection com notes e documents a directional_v4.revisit. Os bytes da âncora e dos documentos citados devem estar em documents por SHA-256. Cada nota distingue o observador, o observado, a relação, contexto, forma, ação, significado, aplicação, hipótese anterior, revisão, contraprova, condição de reabertura e trechos exatos localizados. SelfReviewTests demonstra o contrato.
+
+A camada é opcional e a saída é separada. O consumidor preserva o resultado e as fontes. A tabela histórica SQLite continua exclusiva dos recibos. Nenhuma mudança é feita nos relatos antigos. Uma nota pode contribuir com um ou mais modos de uma operação. As 12 combinações aferem presença documental. O software detecta a cópia literal com troca de operação e ID, mas não certifica sentido, independência, autoria, experiência subjetiva ou mudança de comportamento. A verificação de significado exige retorno ao conteúdo e às consequências observadas.

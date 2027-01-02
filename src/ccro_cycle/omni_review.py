@@ -32,13 +32,18 @@ def birth(fields, classes, *, original, anchor):
     return {"fields": deepcopy(fields), "classes": seed(pair[0], classes)}
 
 
-def examine(fields, classes, events, *, original, anchor, evidence, available, minimum):
+def examine(fields, classes, events, *, original, anchor, evidence, available, minimum, profiles=None):
     """Finite re-examination. No supplied PASS, automatic inheritance or global convergence."""
     start = birth(fields, classes, original=original, anchor=anchor)
     _require(_measure(minimum) and minimum > 0 and type(events) is list
              and type(evidence) is dict, "OMNI_POLICY")
     coverage = audit(available, scope="OMNI_LOCAL")
     head = _digest([start,minimum])
+    domain = None
+    if profiles is not None:
+        from .domain_review import bind
+        domain = bind(fields["A2"], profiles, classes)
+        head = _digest([head, domain])
     journal, seen, used = [], set(), set()
     for event in events:
         _require(type(event) is dict and set(event) == {
@@ -62,7 +67,7 @@ def examine(fields, classes, events, *, original, anchor, evidence, available, m
         seen.add(owner)
         head = _digest([event,proofs])
         journal.append({"event":deepcopy(event),"proofs":proofs,"head":head})
-    return {"birth":start,"journal":journal,"head":head,"coverage":coverage,
+    return {**({"domain":domain} if domain is not None else {}), "birth":start,"journal":journal,"head":head,"coverage":coverage,
             "candidate_count":len(used),"review_directions":list(DIRECTIONS) if events else [],
             "reported_directions":sorted({e["direction"] for e in events}),
             "pending_directions":sorted(set(DIRECTIONS)-{e["direction"] for e in events}),

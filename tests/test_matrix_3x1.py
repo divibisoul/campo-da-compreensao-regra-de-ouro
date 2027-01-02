@@ -181,3 +181,102 @@ class OmniReviewTests(unittest.TestCase):
                 examine(events=[dict(self.e,**change)],**self.kw)
         with self.assertRaises(ValueError):
             examine(events=[],**{**self.kw,"original":b"altered"})
+
+
+class SituatedTests(unittest.TestCase):
+    def setUp(self):
+        case = OmniReviewTests()
+        case.setUp()
+        self.kw = case.kw
+        self.ev = case.e
+        self.sides = [dict(owner=o, nature="living",realm=realm, place="site",
+                           time="observation",scale="individual",kind="case",degree="local",
+                           fplr={k:o+k for k in "FPLR"},mechanism=o+"-mechanism",source=o+"-source")
+                      for o,realm in (("A","animal"),("B","plant"))]
+        self.kw["classes"] = self.sides[0]["fplr"]
+
+    def test_context_changes_invalidate_prior_without_deleting_history(self):
+        from ccro_cycle.omni_review import examine, reopen
+        from ccro_cycle.domain_review import DIMENSIONS
+        original = examine(events=[],profiles=self.sides,**self.kw)
+        self.assertEqual(original["domain"]["comparison"],"ANALOGY_ONLY")
+        self.assertEqual(len(original["domain"]["questions"]),2)
+        self.assertFalse(original["domain"]["transfer_authorized"])
+        legacy = examine(events=[],**self.kw)
+        self.assertNotEqual(legacy["head"],original["head"])
+        self.ev["prior"] = original["head"]
+        result = examine(events=[self.ev],profiles=self.sides,**self.kw)
+        self.assertEqual(reopen(result,trusted_head=result["head"],events=[self.ev],
+                                profiles=self.sides,**self.kw),result)
+        for field in (*DIMENSIONS,"source","mechanism"):
+            with self.subTest(field=field):
+                pair = [self.sides[0],{**self.sides[1],field:"new"}]
+                with self.assertRaisesRegex(ValueError,"OMNI_ORDER"):
+                    examine(events=[self.ev],profiles=pair,**self.kw)
+        self.assertEqual(original["domain"]["profiles"],self.sides)
+
+    def test_all_registered_rules_are_situated(self):
+        from ccro_cycle.domain_review import bind, registry_rules
+        rules = registry_rules()
+        self.assertEqual(len(rules),8)
+        for key,r in rules.items():
+            with self.subTest(rule=key):
+                refs = dict(F=r["foundation_ref"],P=r["principle_ref"],L=r["law_refs"][0],R=key)
+                left = dict(self.sides[0],realm=r["scope"],fplr=refs,
+                            mechanism=r["mechanism_refs"][0],nature="software")
+                result = bind(["A","B"],[left,self.sides[1]],refs)
+                self.assertEqual(result["known_rules"],[True,False])
+                with self.assertRaisesRegex(ValueError,"DOMAIN_RULE_SCOPE"):
+                    bind(["A","B"],[dict(left,realm="plant"),self.sides[1]],refs)
+
+    def test_each_pole_required_and_same_realm_does_not_prove_transfer(self):
+        from ccro_cycle.domain_review import bind
+        refs = self.kw["classes"]
+        right = dict(self.sides[1],realm="animal")
+        self.assertFalse(bind(["A","B"],[self.sides[0],right],refs)["transfer_authorized"])
+        for field in right:
+            incomplete = right.copy()
+            del incomplete[field]
+            with self.assertRaises(ValueError):
+                bind(["A","B"],[self.sides[0],incomplete],refs)
+        with self.assertRaises(ValueError):
+            bind(["A","B"],self.sides[::-1],refs)
+
+
+class DirectionTests(unittest.TestCase):
+    def setUp(self):
+        case = SituatedTests()
+        case.setUp()
+        self.kw = case.kw
+        self.kw.update(events=[],profiles=case.sides)
+        self.kw["fields"]["A2"] = ["pessoa","madeira"]
+        self.kw["fields"]["A4"]["partner"] = "madeira"
+        case.sides[0].update(owner="pessoa")
+        case.sides[1].update(owner="madeira",realm="material vegetal",nature="material")
+        self.g = dict(magnitude=.85,direction=[1,0,0,0,0])
+
+    def test_examples(self):
+        from ccro_cycle.directional_v4 import classify
+        for i,answer in enumerate([("escultura","arte_mineral",True),("mobília","doméstico",True),
+                                   ("floresta","vegetal",True),("lenha → cinza","mineral",False)]):
+            with self.subTest(i=i):
+                g = dict(self.g,direction=[int(i==j) for j in range(5)])
+                r = classify(gamma=g,**self.kw)
+                self.assertEqual((r["fruto"],r["reino_fruto_emergente"],r["forma_preservada"]),answer)
+                self.assertFalse(r["canonical_promotion"])
+                self.assertIsNone(r["observed"])
+                self.assertEqual(len(r["review"]["pending_directions"]),10)
+
+    def test_limits(self):
+        from ccro_cycle.directional_v4 import classify
+        for v in ([2,0,0,0,0],[0]*5,[1],[True,0,0,0,0],[float("nan")]*5):
+            with self.subTest(v=v), self.assertRaises(ValueError):
+                classify(gamma=dict(self.g,direction=v),**self.kw)
+        for v in ([-1,0,0,0,0],[0,0,0,0,1],[.5,.5,.5,.5,0]):
+            with self.subTest(v=v):
+                self.assertEqual(classify(gamma=dict(self.g,direction=v),**self.kw)["status"],"UNMAPPED")
+        self.assertTrue(classify(gamma=.85,**self.kw)["_compat_mode"])
+        self.kw["profiles"][1]["realm"]="plant"
+        self.assertIsNone(classify(gamma=self.g,**self.kw)["fruto"])
+        with self.assertRaises(ValueError):
+            classify(gamma=self.g,**dict(self.kw,original=b"edited"))
